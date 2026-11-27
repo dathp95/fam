@@ -1,5 +1,6 @@
 /** Sentence splitting, silence detection and aligning sentences to audio time. */
 
+import { mergeSubs } from './subtitles.ts'
 import { uid } from './id.ts'
 import type { TimedSentence } from './types.ts'
 
@@ -152,9 +153,11 @@ export function alignSentences(
 
 /** Merge two consecutive sentences into one covering both time ranges. */
 export function mergeSentences(a: TimedSentence, b: TimedSentence): TimedSentence {
+  const subs = mergeSubs(a.subs, b.subs)
   return {
     id: a.id,
     text: `${a.text.trim()} ${b.text.trim()}`.trim(),
+    ...(subs && { subs }),
     start: Math.min(a.start, b.start),
     end: Math.max(a.end, b.end),
   }

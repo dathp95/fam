@@ -75,13 +75,15 @@ export const formatSpeed = (rate: number): string => (Number.isInteger(rate) ? r
 export interface ListenPrefs {
   /** Show the English text of each sentence. */
   showText: boolean
-  /** Show the Vietnamese subtitle (only where a sentence has one). */
-  showVi: boolean
+  /** Show the translated subtitle (in `subLang`, where a sentence has one). */
+  showSub: boolean
+  /** Preferred subtitle language (a code like "vi"); used when the lesson has it. */
+  subLang: string
   /** Playback speed, one of SPEEDS. */
   rate: number
 }
 
-export const DEFAULT_LISTEN_PREFS: ListenPrefs = { showText: true, showVi: true, rate: 1 }
+export const DEFAULT_LISTEN_PREFS: ListenPrefs = { showText: true, showSub: true, subLang: 'vi', rate: 1 }
 
 const PREFS_KEY = 'fam.listen.prefs'
 
@@ -89,9 +91,11 @@ const PREFS_KEY = 'fam.listen.prefs'
 export function parseListenPrefs(raw: unknown): ListenPrefs {
   if (typeof raw !== 'object' || raw === null || Array.isArray(raw)) return { ...DEFAULT_LISTEN_PREFS }
   const r = raw as Record<string, unknown>
+  const showSub = typeof r.showSub === 'boolean' ? r.showSub : typeof r.showVi === 'boolean' ? r.showVi : DEFAULT_LISTEN_PREFS.showSub // showVi: older name
   return {
     showText: typeof r.showText === 'boolean' ? r.showText : DEFAULT_LISTEN_PREFS.showText,
-    showVi: typeof r.showVi === 'boolean' ? r.showVi : DEFAULT_LISTEN_PREFS.showVi,
+    showSub,
+    subLang: typeof r.subLang === 'string' && /^[a-z]{2,3}(?:-[a-z0-9]{2,8})?$/.test(r.subLang) ? r.subLang : DEFAULT_LISTEN_PREFS.subLang,
     rate: typeof r.rate === 'number' && SPEEDS.includes(r.rate) ? r.rate : DEFAULT_LISTEN_PREFS.rate,
   }
 }

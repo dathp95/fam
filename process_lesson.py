@@ -84,6 +84,7 @@ EDGE_SILENCE_SEC = 2.0
 MAX_UPLOAD_SEC = 600  # app giới hạn file tải lên 10 phút
 
 ID_RE = re.compile(r"^[a-z0-9-]+$")
+SUB_CODE_RE = re.compile(r"^[a-z]{2,3}(?:-[a-z0-9]{2,8})?$")  # key of a sentence's "subs" (language code)
 
 
 class LessonError(Exception):
@@ -462,6 +463,12 @@ def validate_lesson(lesson: dict[str, Any], levels: tuple[str, ...] = DEFAULT_LE
             errors.append(f"câu {n} thiếu start/end dạng số.")
         elif start < 0 or end <= start or (limit is not None and end > limit):
             errors.append(f"câu {n} có thời gian không hợp lệ (cần 0 <= start < end <= duration).")
+        subs = s.get("subs")
+        if subs is not None:
+            if not isinstance(subs, dict) or not all(
+                isinstance(code, str) and SUB_CODE_RE.match(code) and _text(text) for code, text in subs.items()
+            ):
+                errors.append(f"câu {n}: subs phải là {{mã ngôn ngữ: chữ}} (ví dụ {{\"vi\": \"...\"}}).")
         sid = s.get("id")
         if not _text(sid):
             errors.append(f"câu {n} thiếu id.")

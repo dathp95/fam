@@ -104,21 +104,40 @@ describe('parseLessonsFile', () => {
 })
 
 describe('parseStaticLesson', () => {
-  it('keeps an optional Vietnamese subtitle (vi) per sentence and ignores a blank or non-text one', () => {
+  it('keeps translated subtitles (subs) per sentence and drops blank, non-text or badly named ones', () => {
+    const r = parseStaticLesson(
+      lesson({
+        sentences: [
+          { id: 's1', text: 'Hello there.', subs: { vi: ' Xin chào. ', zh: '你好。', 'X Y': 'bad code', fr: '  ', de: 5 }, start: 0, end: 4 },
+          { id: 's2', text: 'How are you?', subs: 'nope', start: 4, end: 9.5 },
+          { id: 's3', text: 'Fine.', start: 9.5, end: 10 },
+        ],
+      }),
+    )
+    expect(r.ok).toBe(true)
+    if (r.ok) {
+      expect(r.value.sentences[0].subs).toEqual({ vi: 'Xin chào.', zh: '你好。' })
+      expect(r.value.sentences[1]).not.toHaveProperty('subs')
+      expect(r.value.sentences[2]).not.toHaveProperty('subs')
+    }
+  })
+
+  it('still reads the older single-language field vi as subs.vi (subs.vi wins)', () => {
     const r = parseStaticLesson(
       lesson({
         sentences: [
           { id: 's1', text: 'Hello there.', vi: 'Xin chào.', start: 0, end: 4 },
-          { id: 's2', text: 'How are you?', vi: '  ', start: 4, end: 9.5 },
+          { id: 's2', text: 'How are you?', vi: 'Cũ', subs: { vi: 'Mới' }, start: 4, end: 9.5 },
           { id: 's3', text: 'Fine.', vi: 5, start: 9.5, end: 10 },
         ],
       }),
     )
     expect(r.ok).toBe(true)
     if (r.ok) {
-      expect(r.value.sentences[0].vi).toBe('Xin chào.')
-      expect(r.value.sentences[1]).not.toHaveProperty('vi')
-      expect(r.value.sentences[2]).not.toHaveProperty('vi')
+      expect(r.value.sentences[0].subs).toEqual({ vi: 'Xin chào.' })
+      expect(r.value.sentences[0]).not.toHaveProperty('vi')
+      expect(r.value.sentences[1].subs).toEqual({ vi: 'Mới' })
+      expect(r.value.sentences[2]).not.toHaveProperty('subs')
     }
   })
 

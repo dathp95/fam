@@ -136,3 +136,21 @@ describe('slugFromPath', () => {
     expect(slugFromPath('C:\\audio\\My File.WAV')).toBe('my-file')
   })
 })
+
+describe('buildStaticLesson: translated subtitles', () => {
+  it('keeps the subs of every sentence (all languages) in the exported lesson', () => {
+    const r = buildStaticLesson(
+      input({
+        sentences: [
+          { id: 's1', text: 'Hello there.', subs: { vi: 'Xin chào.', zh: '你好。' }, start: 0, end: 4 },
+          { id: 's2', text: 'How are you?', start: 4, end: 9 },
+        ],
+      }),
+    )
+    expect(r.ok).toBe(true)
+    if (r.ok) {
+      expect(r.value.sentences[0].subs).toEqual({ vi: 'Xin chào.', zh: '你好。' })
+      expect(r.value.sentences[1]).not.toHaveProperty('subs')
+    }
+  })
+})

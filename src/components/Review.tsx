@@ -5,6 +5,7 @@ import { buildStaticLesson, downloadJson } from '../lib/export.ts'
 import { hasAdminParam } from '../lib/features.ts'
 import { getLanguage } from '../lib/languages.ts'
 import { mergeSentences, splitSentenceAt } from '../lib/segment.ts'
+import { applySubtitleLines, countSubs, subLabel, SUB_LANGUAGES, withSub } from '../lib/subtitles.ts'
 import { LEVELS, type Draft, type MediaLesson, type StaticLesson, type TimedSentence } from '../lib/types.ts'
 
 interface Props {
@@ -39,6 +40,9 @@ export function Review({ draft, onSave, onCancel, catalogLessons }: Props) {
   const [exportNote, setExportNote] = useState('')
   const [canReplace, setCanReplace] = useState(false)
   const [publishing, setPublishing] = useState(false)
+  const [subLang, setSubLang] = useState('vi')
+  const [pasted, setPasted] = useState('')
+  const [subNote, setSubNote] = useState<{ ok: boolean; text: string } | null>(null)
   const player = useSegmentPlayer(draft.media)
   const lang = getLanguage(draft.langId)
 
@@ -49,6 +53,24 @@ export function Review({ draft, onSave, onCancel, catalogLessons }: Props) {
     problem(s, draft.duration, lang.tokenize(s.text).length > 0),
   )
   const invalid = problems.some(Boolean) || sentences.length === 0
+
+  /** Admin: set (or clear) the subtitle of one sentence in the language being edited. */
+  const updateSub = (i: number, text: string) =>
+    setSentences((list) => list.map((s, k) => (k === i ? withSub(s, subLang, text) : s)))
+
+  function applyPasted() {
+    const result = applySubtitleLines(sentences, subLang, pasted)
+    if (!result.ok) {
+      setSubNote({
+        ok: false,
+        text: `Bạn dán ${result.lines} dòng nhưng bài có ${result.expected} câu. Mỗi câu cần đúng một dòng (dòng trống được bỏ qua).`,
+      })
+      return
+    }
+    setSentences(result.sentences)
+    setSubNote({ ok: true, text: `Đã điền phụ đề ${subLabel(subLang)} cho ${result.sentences.length} câu.` })
+    setPasted('')
+  }
 
   function merge(i: number) {
     setSentences((list) => [
@@ -151,6 +173,51 @@ export function Review({ draft, onSave, onCancel, catalogLessons }: Props) {
         <label htmlFor="title">Tên bài</label>
         <input id="title" type="text" value={title} onChange={(e) => setTitle(e.target.value)} />
       </div>
+      {showPublish && (
+        <section className="card publish" aria-labelledby="subs-title">
+          <h3 id="subs-title">Phụ đề dịch</h3>
+          <div className="form">
+            <label>
+              Ngôn ngữ đang sửa
+              <select
+                value={subLang}
+                onChange={(e) => {
+                  setSubLang(e.target.value)
+                  setSubNote(null)
+                }}
+              >
+                {SUB_LANGUAGES.map((l) => (
+                  <option key={l.id} value={l.id}>
+                    {l.label} ({l.id})
+                  </option>
+                ))}
+              </select>
+            </label>
+            <p className="muted wide">
+              Đã có {countSubs(sentences, subLang)}/{sentences.length} câu. Gõ vào ô "Phụ đề" của từng câu bên dưới, hoặc dán cả bản dịch
+              (mỗi câu một dòng, theo thứ tự) rồi bấm "Điền theo dòng". Tách câu sẽ xóa phụ đề của câu đó; gộp câu sẽ nối phụ đề lại.
+            </p>
+            <textarea
+              className="wide"
+              rows={4}
+              aria-label="Dán bản dịch, mỗi câu một dòng"
+              placeholder="Dán bản dịch, mỗi câu một dòng"
+              value={pasted}
+              onChange={(e) => setPasted(e.target.value)}
+            />
+            <div className="row wide">
+              <button className="btn" onClick={applyPasted} disabled={pasted.trim() === ''}>
+                Điền theo dòng
+              </button>
+            </div>
+            {subNote && (
+              <p className={subNote.ok ? 'status wide' : 'err wide'} role={subNote.ok ? 'status' : 'alert'}>
+                {subNote.text}
+              </p>
+            )}
+          </div>
+        </section>
+      )}
       <ol className="review-list">
         {sentences.map((s, i) => (
           <ReviewRow
@@ -161,6 +228,8 @@ export function Review({ draft, onSave, onCancel, catalogLessons }: Props) {
             isLast={i === sentences.length - 1}
             canRemove={sentences.length > 1}
             onChange={(patch) => update(i, patch)}
+            subLang={showPublish ? subLang : undefined}
+            onSub={(text) => updateSub(i, text)}
             onPlay={() => player.play(s.start, s.end)}
             onMerge={() => merge(i)}
             onSplit={(caret) => split(i, caret)}
@@ -238,9 +307,12 @@ interface RowProps {
   onMerge: () => void
   onSplit: (caret: number) => void
   onRemove: () => void
+  /** Admin only: the subtitle language being edited (undefined hides the subtitle field). */
+  subLang?: string
+  onSub: (text: string) => void
 }
 
-function ReviewRow({ index, sentence: s, problem, isLast, canRemove, onChange, onPlay, onMerge, onSplit, onRemove }: RowProps) {
+function ReviewRow({ index, sentence: s, problem, isLast, canRemove, onChange, onPlay, onMerge, onSplit, onRemove, subLang, onSub }: RowProps) {
   const ref = useRef<HTMLTextAreaElement>(null)
   const n = index + 1
   const time = (key: 'start' | 'end') => (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -262,6 +334,18 @@ function ReviewRow({ index, sentence: s, problem, isLast, canRemove, onChange, o
         value={s.text}
         onChange={(e) => onChange({ text: e.target.value })}
       />
+      {subLang && (
+        <label className="sub-field">
+          Phụ đề {subLabel(subLang)}
+          <input
+            type="text"
+            lang={subLang}
+            aria-label={`Phụ đề ${subLabel(subLang)} câu ${n}`}
+            value={s.subs?.[subLang] ?? ''}
+            onChange={(e) => onSub(e.target.value)}
+          />
+        </label>
+      )}
       <div className="times">
         <label>
           Bắt đầu (giây)

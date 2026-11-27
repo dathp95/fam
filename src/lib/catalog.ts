@@ -1,5 +1,6 @@
 /** Catalogs of built-in lessons (public/lessons/index.json) and pictures (public/pictures/index.json): loading and runtime validation. */
 
+import { parseSubs } from './subtitles.ts'
 import { LEVELS, type Picture, type PictureCommentary, type StaticLesson, type TimedSentence } from './types.ts'
 
 export interface Catalog {
@@ -56,8 +57,8 @@ function parseSentences(raw: unknown, lessonId: string, duration: number): Parse
     const id = text(s.id) ?? `${lessonId}-${n}`
     if (seen.has(id)) return fail(`câu ${n} trùng id "${id}".`)
     seen.add(id)
-    const vi = text(s.vi)
-    out.push({ id, text: body, ...(vi && { vi }), start: s.start, end: s.end })
+    const subs = parseSubs(s.subs, s.vi) // `vi` is the older single-language field
+    out.push({ id, text: body, ...(subs && { subs }), start: s.start, end: s.end })
   }
   return { ok: true, value: out }
 }

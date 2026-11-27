@@ -399,7 +399,8 @@ class BuildLessonTests(unittest.TestCase):
         existing = json.loads((ROOT / "public" / "lessons" / "index.json").read_text(encoding="utf-8"))["lessons"][0]
         expected = [k for k in existing if k not in ("seriesId", "order")]
         self.assertEqual(list(good_lesson().keys()), expected)
-        self.assertEqual(list(good_lesson()["sentences"][0].keys()), list(existing["sentences"][0].keys()))
+        # "subs" (translated subtitles) is optional and added by hand, so it is not part of the generated order
+        self.assertEqual(list(good_lesson()["sentences"][0].keys()), [k for k in existing["sentences"][0].keys() if k != "subs"])
         self.assertEqual(list(good_lesson()["source"].keys()), list(existing["source"].keys()))
 
     def test_order_comes_last_and_only_when_given(self):
@@ -1295,3 +1296,21 @@ class DeleteLessonTests(AudioFixture):
         self.assertEqual((code, result["action"]), (0, "dry"))
         self.assertEqual(self.catalog_path.read_bytes(), before)
         self.assertTrue((self.converted / "voa-l90-a.mp3").exists())
+
+
+class SubsValidationTests(unittest.TestCase):
+    def errors(self, **sentence_over):
+        lesson = good_lesson()
+        lesson["sentences"][0].update(sentence_over)
+        return pl.validate_lesson(lesson, ("A1", "A2"))
+
+    def test_subs_are_optional(self):
+        self.assertEqual(self.errors(), [])
+
+    def test_valid_subs_pass(self):
+        self.assertEqual(self.errors(subs={"vi": "Xin chào.", "zh": "你好。", "pt-br": "Olá."}), [])
+
+    def test_bad_subs_are_reported(self):
+        for bad in ("text", ["vi"], {"VI": "x"}, {"vi": ""}, {"vi": 3}, {"not a code": "x"}):
+            errors = self.errors(subs=bad)
+            self.assertTrue(any("subs" in e for e in errors), (bad, errors))
