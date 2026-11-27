@@ -140,13 +140,21 @@ describe('listen prefs', () => {
   })
 
   it('default to subtitles on at normal speed', () => {
-    expect(DEFAULT_LISTEN_PREFS).toEqual({ showText: true, showSub: true, subLang: 'vi', rate: 1 })
+    expect(DEFAULT_LISTEN_PREFS).toEqual({ showText: true, showSub: true, subLang: 'vi', rate: 1, repeat: 'off', shuffle: false })
     expect(parseListenPrefs(null)).toEqual(DEFAULT_LISTEN_PREFS)
     expect(parseListenPrefs([])).toEqual(DEFAULT_LISTEN_PREFS)
   })
 
   it('keep valid values and replace wrong ones', () => {
-    expect(parseListenPrefs({ showText: false, showSub: false, subLang: 'zh', rate: 1.5 })).toEqual({ showText: false, showSub: false, subLang: 'zh', rate: 1.5 })
+    expect(parseListenPrefs({ showText: false, showSub: false, subLang: 'zh', rate: 1.5, repeat: 'all', shuffle: true })).toEqual({
+      showText: false,
+      showSub: false,
+      subLang: 'zh',
+      rate: 1.5,
+      repeat: 'all',
+      shuffle: true,
+    })
+    expect(parseListenPrefs({ repeat: 'loop', shuffle: 'yes' })).toEqual(DEFAULT_LISTEN_PREFS)
     expect(parseListenPrefs({ showText: 'no', showSub: 1, subLang: 'Chinese!', rate: 3 })).toEqual(DEFAULT_LISTEN_PREFS)
     expect(parseListenPrefs({ showVi: false })).toEqual({ ...DEFAULT_LISTEN_PREFS, showSub: false }) // older saved name
     expect(parseListenPrefs({ rate: 1.23 }).rate).toBe(1)
@@ -158,9 +166,10 @@ describe('listen prefs', () => {
       getItem: (k: string) => store.get(k) ?? null,
       setItem: (k: string, v: string) => void store.set(k, v),
     })
-    saveListenPrefs({ showText: false, showSub: true, subLang: 'fr', rate: 0.8 })
+    const saved = { showText: false, showSub: true, subLang: 'fr', rate: 0.8, repeat: 'one' as const, shuffle: true }
+    saveListenPrefs(saved)
     expect(store.has('fam.listen.prefs')).toBe(true)
-    expect(loadListenPrefs()).toEqual({ showText: false, showSub: true, subLang: 'fr', rate: 0.8 })
+    expect(loadListenPrefs()).toEqual(saved)
     store.set('fam.listen.prefs', '{not json')
     expect(loadListenPrefs()).toEqual(DEFAULT_LISTEN_PREFS)
     vi.stubGlobal('localStorage', {

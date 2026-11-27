@@ -1,5 +1,6 @@
+import { useState } from 'react'
 import type { LoadedCatalog } from '../lib/catalog.ts'
-import { currentLesson, defaultTab, recentLessons, stepTab, tabsFor, type HomeTab } from '../lib/homeTabs.ts'
+import { currentLesson, defaultTab, orderedLessons, recentLessons, stepTab, tabsFor, type HomeTab } from '../lib/homeTabs.ts'
 import { groupStaticLessons } from '../lib/lessonGroups.ts'
 import { formatDuration } from '../lib/listen.ts'
 import { bonusLessonId, buildBonusLesson } from '../lib/pictures.ts'
@@ -25,6 +26,8 @@ interface Props {
   onStart: (lesson: Lesson) => void
   /** Listening: open the player for a lesson. */
   onListen: (lesson: StaticLesson | MediaLesson) => void
+  /** Listening: play several lessons one after another (the learner's selection, in list order). */
+  onListenMany: (lessons: (StaticLesson | MediaLesson)[]) => void
   onEdit: (lesson: MediaLesson) => void
   /** Admin only (dev + ?admin): edit a catalog lesson. Absent for learners. */
   onEditStatic?: (lesson: StaticLesson) => void
@@ -50,6 +53,7 @@ export function Home({
   message,
   onStart,
   onListen,
+  onListenMany,
   onEdit,
   onEditStatic,
   onDeleteStatic,
@@ -60,6 +64,15 @@ export function Home({
   onTab,
 }: Props) {
   const tabs = tabsFor(dictation)
+  // Listening: pick several lessons to play as a list.
+  const [selecting, setSelecting] = useState(false)
+  const [selected, setSelected] = useState<ReadonlySet<string>>(new Set())
+  const toggleSelected = (id: string) =>
+    setSelected((set) => {
+      const next = new Set(set)
+      if (!next.delete(id)) next.add(id)
+      return next
+    })
   // A tab that does not exist in this mode (e.g. after the flag changed) falls back to the first one.
   const tab = tabs.some((t) => t.id === requestedTab) ? requestedTab : defaultTab(dictation)
 
@@ -97,6 +110,9 @@ export function Home({
         key={l.id}
         lesson={l}
         info={listenInfo(l.id)}
+        selecting={selecting}
+        selected={selected.has(l.id)}
+        onToggle={() => toggleSelected(l.id)}
         onListen={() => onListen(l)}
         onEdit={onEditStatic && (() => onEditStatic(l))}
         onDelete={onDeleteStatic && (() => onDeleteStatic(l))}
@@ -173,6 +189,9 @@ export function Home({
             lesson={l}
             info={listenInfo(l.id)}
             mine
+            selecting={selecting}
+            selected={selected.has(l.id)}
+            onToggle={() => toggleSelected(l.id)}
             onListen={() => onListen(l)}
             onEdit={() => onEdit(l)}
             onDelete={() => onDelete(l)}
@@ -180,6 +199,23 @@ export function Home({
         ),
       )}
     </section>
+  )
+
+  // Every lesson that can be listened to, in the order the lists show them.
+  const listenable: (StaticLesson | MediaLesson)[] = [...orderedLessons(catalog?.lessons ?? []), ...userLessons]
+  const chosen = listenable.filter((l) => selected.has(l.id))
+  const allChosen = listenable.length > 0 && chosen.length === listenable.length
+
+  const selectionBar = !dictation && selecting && (
+    <div className="select-bar" role="group" aria-label="Chọn bài để nghe liền">
+      <span>Đã chọn {chosen.length} bài</span>
+      <button className="btn" onClick={() => setSelected(allChosen ? new Set() : new Set(listenable.map((l) => l.id)))}>
+        {allChosen ? 'Bỏ chọn hết' : 'Chọn tất cả'}
+      </button>
+      <button className="btn primary" disabled={chosen.length === 0} onClick={() => onListenMany(chosen)}>
+        Nghe danh sách{chosen.length > 0 ? ` (${chosen.length})` : ''}
+      </button>
+    </div>
   )
 
   const recent = recentLessons<StaticLesson | MediaLesson>([...(catalog?.lessons ?? []), ...userLessons], progress.listens)
@@ -233,6 +269,20 @@ export function Home({
 
         {(tab === 'lessons' || tab === 'listen') && (
           <>
+            {tab === 'listen' && listenable.length > 1 && (
+              <div className="row">
+                <button
+                  className="btn chip"
+                  aria-pressed={selecting}
+                  onClick={() => {
+                    setSelecting(!selecting)
+                    setSelected(new Set())
+                  }}
+                >
+                  {selecting ? 'Xong' : 'Chọn nhiều bài để nghe liền'}
+                </button>
+              </div>
+            )}
             {sourcesSection}
             {catalogList}
             {mineSection}
@@ -269,6 +319,8 @@ export function Home({
           {message}
         </p>
       )}
+
+      {selectionBar}
     </div>
   )
 }
@@ -278,6 +330,9 @@ function ListenCard({
   lesson: l,
   info,
   mine = false,
+  selecting = false,
+  selected = false,
+  onToggle,
   onListen,
   onEdit,
   onDelete,
@@ -286,11 +341,29 @@ function ListenCard({
   info: ListenInfo | undefined
   /** A lesson from the user's own file (shows the "File của bạn" tag). */
   mine?: boolean
+  /** Selection mode (to build a list): shows a checkbox instead of the buttons. */
+  selecting?: boolean
+  selected?: boolean
+  onToggle?: () => void
   onListen: () => void
   onEdit?: () => void
   onDelete?: () => void
 }) {
   const heard = info !== undefined && info.count > 0
+  if (selecting) {
+    return (
+      <label className={`card lesson select${selected ? ' picked' : ''}`}>
+        <input type="checkbox" checked={selected} onChange={onToggle} aria-label={`Chọn ${l.title}`} />
+        <span className="select-title">
+          <b>{l.title}</b>
+          <span className="muted">
+            {l.sentences.length} câu · {formatDuration(l.duration)}
+          </span>
+        </span>
+        {heard && <span className="tag ok">✓ Đã nghe</span>}
+      </label>
+    )
+  }
   return (
     <div className={`card lesson${heard ? ' done' : ''}`}>
       <div>

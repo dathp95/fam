@@ -1,15 +1,18 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { clampTime } from '../lib/listen.ts'
-import { isVideoUrl } from '../lib/media.ts'
 import type { PlaybackSource } from '../lib/types.ts'
 
 interface Options {
   /** Playback speed. */
   rate: number
-  /** Where to start (seconds), e.g. the place the learner stopped last time. */
+  /** Where to start the current source (seconds), e.g. the place the learner stopped last time. */
   startAt: number
-  /** Called now and then while playing, on pause, when the tab is hidden and when the player closes. */
+  /** Start playing as soon as the source is loaded (used when a queue moves on to the next lesson). */
+  autoPlay: boolean
+  /** Called now and then while playing, on pause, when the tab is hidden and when the source changes or closes. */
   onSave: (seconds: number) => void
+  /** The audio played to its end. */
+  onEnded: () => void
 }
 
 const SAVE_EVERY_MS = 5000
@@ -17,49 +20,52 @@ const SAVE_EVERY_MS = 5000
 const TIME_STEP = 0.1
 
 /**
- * Plays a WHOLE lesson through one media element (not segment slices). A Blob source is played through
- * an object URL created and revoked with the element. `time` follows the element: timeupdate while
- * paused, requestAnimationFrame only while playing.
+ * Plays whole lessons through ONE media element that lives as long as the screen: a queue moving on
+ * to the next lesson only changes its `src`, so browsers that need a tap before playing (iOS) keep
+ * allowing playback. A Blob source is played through an object URL created and revoked with it.
+ * `time` follows the element: timeupdate while paused, requestAnimationFrame only while playing.
  */
-export function useListenPlayer(source: PlaybackSource, { rate, startAt, onSave }: Options) {
-  const elRef = useRef<HTMLMediaElement | null>(null)
+export function useListenPlayer(source: PlaybackSource, { rate, startAt, autoPlay, onSave, onEnded }: Options) {
+  const elRef = useRef<HTMLAudioElement | null>(null)
   const [playing, setPlaying] = useState(false)
   const [time, setTime] = useState(startAt)
   const [duration, setDuration] = useState(0)
   const [failed, setFailed] = useState(false)
-  /** Bumped by retry() to rebuild the element. */
+  /** The source whose metadata has loaded: until it is `source`, `time` may still belong to the previous lesson. */
+  const [readySource, setReadySource] = useState<PlaybackSource>(null)
+  const sourceRef = useRef<PlaybackSource>(null)
+  /** Bumped by retry() to load the source again. */
   const [attempt, setAttempt] = useState(0)
 
   const rateRef = useRef(rate)
   const startRef = useRef(startAt)
+  const autoPlayRef = useRef(autoPlay)
   const saveRef = useRef(onSave)
+  const endedRef = useRef(onEnded)
   const pendingSeek = useRef<number | null>(null)
   const played = useRef(false)
+  const shownRef = useRef(-1)
 
   useEffect(() => {
     rateRef.current = rate
+    startRef.current = startAt
+    autoPlayRef.current = autoPlay
     saveRef.current = onSave
+    endedRef.current = onEnded
     const el = elRef.current
     if (el) el.playbackRate = rate
-  }, [rate, onSave])
+  }, [rate, startAt, autoPlay, onSave, onEnded])
 
+  // The element and its listeners: created once.
   useEffect(() => {
-    if (!source) return
-    const isBlob = typeof source !== 'string'
-    const url = isBlob ? URL.createObjectURL(source) : source
-    const isVideo = isBlob ? source.type.startsWith('video') : isVideoUrl(source)
-    const el = document.createElement(isVideo ? 'video' : 'audio')
+    const el = new Audio()
     el.preload = 'auto'
-    if (el instanceof HTMLVideoElement) el.playsInline = true
-    el.playbackRate = rateRef.current
     elRef.current = el
-    played.current = false
 
     let raf = 0
-    let shown = -1
     const show = (t: number) => {
-      if (Math.abs(t - shown) >= TIME_STEP || shown < 0) {
-        shown = t
+      if (shownRef.current < 0 || Math.abs(t - shownRef.current) >= TIME_STEP) {
+        shownRef.current = t
         setTime(t)
       }
     }
@@ -78,7 +84,14 @@ export function useListenPlayer(source: PlaybackSource, { rate, startAt, onSave 
       if (!el.paused) save()
     }, SAVE_EVERY_MS)
 
+    const onLoadStart = () => {
+      shownRef.current = -1
+      setTime(startRef.current)
+      setDuration(0)
+      setFailed(false)
+    }
     const onMeta = () => {
+      setReadySource(sourceRef.current)
       setDuration(Number.isFinite(el.duration) ? el.duration : 0)
       el.playbackRate = rateRef.current
       const target = pendingSeek.current ?? startRef.current
@@ -87,6 +100,7 @@ export function useListenPlayer(source: PlaybackSource, { rate, startAt, onSave 
         el.currentTime = clampTime(target, el.duration)
         show(el.currentTime)
       }
+      if (autoPlayRef.current) void el.play().catch(() => {})
     }
     const onPlay = () => {
       played.current = true
@@ -100,15 +114,18 @@ export function useListenPlayer(source: PlaybackSource, { rate, startAt, onSave 
       show(el.currentTime)
       save()
     }
-    const onEnded = () => {
+    const onEnd = () => {
       stopTick()
       setPlaying(false)
       show(el.duration)
+      endedRef.current()
     }
     const onTimeUpdate = () => {
       if (el.paused) show(el.currentTime)
     }
     const onError = () => {
+      // An error while no source is set (we clear it ourselves) is not a failure.
+      if (!el.getAttribute('src')) return
       stopTick()
       setPlaying(false)
       setFailed(true)
@@ -117,25 +134,43 @@ export function useListenPlayer(source: PlaybackSource, { rate, startAt, onSave 
       if (document.visibilityState === 'hidden') save()
     }
 
+    el.addEventListener('loadstart', onLoadStart)
     el.addEventListener('loadedmetadata', onMeta)
     el.addEventListener('play', onPlay)
     el.addEventListener('pause', onPause)
-    el.addEventListener('ended', onEnded)
+    el.addEventListener('ended', onEnd)
     el.addEventListener('timeupdate', onTimeUpdate)
     el.addEventListener('error', onError)
     document.addEventListener('visibilitychange', onHidden)
-    el.src = url
 
     return () => {
       stopTick()
       window.clearInterval(timer)
       document.removeEventListener('visibilitychange', onHidden)
-      save()
+      el.pause()
+      el.removeAttribute('src')
+      el.load()
+      elRef.current = null
+    }
+  }, [])
+
+  // The source: set when it changes; the previous one is saved and released.
+  useEffect(() => {
+    const el = elRef.current
+    if (!el || !source) return
+    played.current = false
+    sourceRef.current = source
+    const isBlob = typeof source !== 'string'
+    const url = isBlob ? URL.createObjectURL(source) : source
+    el.src = url
+    el.playbackRate = rateRef.current
+    return () => {
+      if (played.current) saveRef.current(el.currentTime)
+      played.current = false
       el.pause()
       el.removeAttribute('src')
       el.load()
       if (isBlob) URL.revokeObjectURL(url)
-      elRef.current = null
     }
   }, [source, attempt])
 
@@ -186,5 +221,5 @@ export function useListenPlayer(source: PlaybackSource, { rate, startAt, onSave 
     setAttempt((n) => n + 1)
   }, [])
 
-  return { playing, time, duration, failed, play, pause, toggle, seek, skip, playFrom, retry }
+  return { playing, time, duration, failed, ready: readySource === source, play, pause, toggle, seek, skip, playFrom, retry }
 }

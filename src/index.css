@@ -261,3 +261,12 @@ body:has(.album-detail) { overscroll-behavior-x: none; }
 @media (prefers-reduced-motion: no-preference) { .sentence-row { transition: background 0.15s, border-color 0.15s; } }
 .sub-field { display: flex; flex-direction: column; gap: 4px; font-size: 14px; color: var(--muted); }
 .sub-field input { padding: 8px 10px; color: var(--ink); }
+
+/* Choosing several lessons to listen to in a row */
+.card.lesson.select { display: flex; align-items: center; gap: 12px; cursor: pointer; }
+.card.lesson.select.picked { border-color: var(--accent); background: var(--ok-bg); }
+.card.lesson.select input { width: 22px; height: 22px; accent-color: var(--accent); flex: none; }
+.select-title { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.select-bar { position: sticky; bottom: 0; z-index: 5; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 10px 0 calc(10px + env(safe-area-inset-bottom)); background: var(--bg); border-top: 1px solid var(--line); }
+.select-bar span { flex: 1; min-width: 100px; font-weight: 600; }
+.listen-chips { flex-wrap: wrap; }

@@ -42,7 +42,7 @@ type View =
   | { name: 'about' }
   | { name: 'donate'; from: 'home' | 'about' }
   | { name: 'review'; draft: Draft }
-  | { name: 'listen'; lesson: StaticLesson | MediaLesson; source: PlaybackSource; startAt: number }
+  | { name: 'listen'; queue: (StaticLesson | MediaLesson)[]; index: number; source: PlaybackSource; startAt: number }
   | { name: 'practice'; lesson: Lesson; source: PlaybackSource; run: number }
   | {
       name: 'result'
@@ -141,11 +141,14 @@ export default function App() {
   }
 
   /** Listening: open the player for a lesson. */
-  async function listen(lesson: StaticLesson | MediaLesson) {
+  async function listen(lessons: (StaticLesson | MediaLesson)[]) {
+    if (lessons.length === 0) return
     setMessage('')
-    const source = await loadSource(lesson)
+    const source = await loadSource(lessons[0])
     if (source === undefined) return
-    setView({ name: 'listen', lesson, source, startAt: resumePosition(progress, lesson.id) })
+    // A single lesson continues where it stopped; a list starts each lesson from the beginning.
+    const startAt = lessons.length === 1 ? resumePosition(progress, lessons[0].id) : 0
+    setView({ name: 'listen', queue: lessons, index: 0, source, startAt })
   }
 
   async function edit(lesson: MediaLesson) {
@@ -277,7 +280,8 @@ File audio được chuyển vào inbox/lessons/done/, index.json được sao l
           loading={loading}
           message={message}
           onStart={start}
-          onListen={listen}
+          onListen={(lesson) => void listen([lesson])}
+          onListenMany={(lessons) => void listen(lessons)}
           onEdit={edit}
           onEditStatic={import.meta.env.DEV && hasAdminParam(window.location.search) ? editStatic : undefined}
           onDeleteStatic={import.meta.env.DEV && hasAdminParam(window.location.search) ? deleteStatic : undefined}
@@ -290,12 +294,14 @@ File audio được chuyển vào inbox/lessons/done/, index.json được sao l
       )}
       {view.name === 'listen' && (
         <Listen
-          key={view.lesson.id}
-          lesson={view.lesson}
+          key={view.queue.map((l) => l.id).join('|')}
+          queue={view.queue}
+          index={view.index}
           source={view.source}
           startAt={view.startAt}
-          onFinished={() => setProgress((p) => recordListen(p, view.lesson.id))}
-          onPosition={(seconds) => setProgress((p) => recordPosition(p, view.lesson.id, seconds))}
+          resolveSource={loadSource}
+          onFinished={(id) => setProgress((p) => recordListen(p, id))}
+          onPosition={(id, seconds) => setProgress((p) => recordPosition(p, id, seconds))}
           onBack={goHome}
         />
       )}

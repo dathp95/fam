@@ -346,3 +346,9 @@ Quyết định (Milestone 0): bỏ Albums, Home chỉ có tab "Nghe" | "Gần �
 - Dữ liệu: mỗi câu có thể có `subs: {mã ngôn ngữ: chữ}` (thay cho `vi` đơn lẻ; `vi` cũ vẫn đọc được). `src/lib/subtitles.ts`: `parseSubs`, `availableSubLangs`, `withSub`, `mergeSubs`, `applySubtitleLines`, `SUB_LANGUAGES`; `process_lesson.py` kiểm tra `subs` hợp lệ. Dữ liệu `index.json` của 3 bài đã có bản dịch tiếng Việt (`subs.vi`, 61 câu, bản dịch do Claude viết, cần đọc lại).
 - Người học: trong trình phát, mỗi ngôn ngữ mà bài có là một nút chọn (chỉ một ngôn ngữ dịch cùng lúc, bấm lại để tắt); lựa chọn nhớ trong `fam.listen.prefs` (`showSub`, `subLang`; khóa cũ `showVi` vẫn đọc được). Nút mắt từng câu hiện chữ English và bản dịch của ngôn ngữ đang chọn.
 - Admin (`npm run dev` + `?admin`): màn Review có mục "Phụ đề dịch" (chọn ngôn ngữ, đếm số câu đã có, dán nhiều dòng) và ô phụ đề cho từng câu. Gộp câu nối các phụ đề; tách câu xóa phụ đề của câu đó. Xuất bài và "Đưa vào danh mục" giữ nguyên `subs`.
+
+## Task L — nghe danh sách nhiều bài
+
+- Tab "Nghe": nút "Chọn nhiều bài để nghe liền" bật chế độ chọn (hộp tick trên mỗi bài, "Chọn tất cả / Bỏ chọn hết", "Nghe danh sách (N)"); bài được phát theo thứ tự hiển thị.
+- Trình phát nhận một hàng đợi (`queue`; một bài = hàng đợi 1 bài). Hết bài thì tự chuyển bài sau và phát luôn; nút "‹ Bài trước", "Bài sau ›", "Bài x/n", nút "Ngẫu nhiên" (bài đang phát giữ nguyên, các bài còn lại xáo trộn) và nút "Lặp: Tắt | Cả danh sách | Một bài" (bài lẻ chỉ có Tắt | Một bài). Lựa chọn nhớ trong `fam.listen.prefs` (`repeat`, `shuffle`). Màn hình khóa: bài trước/sau chuyển bài khi có danh sách.
+- Logic thuần ở `src/lib/playlist.ts` (có test): `makeOrder`, `afterEnd`, `stepPosition`, `nextRepeat`. Phần tử audio được dùng lại cho mọi bài (chỉ đổi `src`) để iOS không chặn việc tự phát bài sau. Mỗi bài vẫn được tính một lần nghe (XP, chuỗi) và lưu vị trí riêng; danh sách bắt đầu từng bài từ đầu.

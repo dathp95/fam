@@ -12,19 +12,34 @@ import {
   SPEEDS,
   type ListenPrefs,
 } from '../lib/listen.ts'
+import { afterEnd, makeOrder, nextRepeat, positionOf, repeatFor, REPEAT_LABEL, stepPosition } from '../lib/playlist.ts'
 import { availableSubLangs, subLabel, subText } from '../lib/subtitles.ts'
-import type { Lesson, PlaybackSource, TimedSentence } from '../lib/types.ts'
+import type { MediaLesson, PlaybackSource, StaticLesson, TimedSentence } from '../lib/types.ts'
+
+type LessonItem = StaticLesson | MediaLesson
 
 interface Props {
-  lesson: Lesson
+  /** The lessons to listen to, in list order (one lesson = a normal single listen). */
+  queue: LessonItem[]
+  /** Index in `queue` of the lesson to start with; its source is already resolved. */
+  index: number
   source: PlaybackSource
-  /** Where to continue from (seconds); 0 starts at the beginning. */
+  /** Where to continue the first lesson from (seconds); 0 starts at the beginning. */
   startAt: number
-  /** Playback reached the end of the last sentence: counts as one listen. */
-  onFinished: () => void
-  /** Where the learner is (seconds); saved so the lesson can be continued. */
-  onPosition: (seconds: number) => void
+  /** Finds where a lesson's audio comes from; undefined when it cannot be opened. */
+  resolveSource: (lesson: LessonItem) => Promise<PlaybackSource | undefined>
+  /** Playback reached the end of the last sentence of a lesson: counts as one listen. */
+  onFinished: (lessonId: string) => void
+  /** Where the learner is in a lesson (seconds); saved so it can be continued. */
+  onPosition: (lessonId: string, seconds: number) => void
   onBack: () => void
+}
+
+interface Current {
+  lesson: LessonItem
+  source: PlaybackSource
+  startAt: number
+  autoPlay: boolean
 }
 
 /** After the learner scrolls by hand, auto-scroll stays off for this long. */
@@ -32,9 +47,16 @@ const MANUAL_SCROLL_PAUSE_MS = 3000
 
 const reducedMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
 
-export function Listen({ lesson, source, startAt, onFinished, onPosition, onBack }: Props) {
-  const sentences: TimedSentence[] = useMemo(() => (lesson.kind === 'tts' ? [] : lesson.sentences), [lesson])
+export function Listen({ queue, index, source, startAt, resolveSource, onFinished, onPosition, onBack }: Props) {
   const [prefs, setPrefs] = useState<ListenPrefs>(loadListenPrefs)
+  // A list starts playing at once; a single lesson waits for the play button (browsers may block autoplay).
+  const [current, setCurrent] = useState<Current>({ lesson: queue[index], source, startAt, autoPlay: queue.length > 1 })
+  const [order, setOrder] = useState<number[]>(() => makeOrder(queue.length, index, loadListenPrefs().shuffle))
+  const [pos, setPos] = useState(() => positionOf(order, index))
+  const [queueError, setQueueError] = useState('')
+  const lesson = current.lesson
+  const sentences: TimedSentence[] = useMemo(() => lesson.sentences, [lesson])
+  const repeat = repeatFor(prefs.repeat, queue.length)
   const [speedOpen, setSpeedOpen] = useState(false)
   const [showJump, setShowJump] = useState(false)
   /** Sentences whose text the learner revealed with the eye button while subtitles are off. */
@@ -42,14 +64,70 @@ export function Listen({ lesson, source, startAt, onFinished, onPosition, onBack
 
   // A listen is counted once per pass: it re-arms when the learner goes back before the last sentence.
   const finished = useRef(false)
+  const currentRef = useRef(current)
   const save = useCallback(
     (seconds: number) => {
-      if (!finished.current) onPosition(seconds)
+      if (!finished.current) onPosition(currentRef.current.lesson.id, seconds)
     },
     [onPosition],
   )
-  const player = useListenPlayer(source, { rate: prefs.rate, startAt, onSave: save })
+  // Latest queue handlers for the audio's "ended" event and the lock screen.
+  const queueHandlers = useRef({ onEnded: () => {}, goStep: (_dir: 1 | -1) => {} })
+  const onEnded = useCallback(() => queueHandlers.current.onEnded(), [])
+  const player = useListenPlayer(current.source, { rate: prefs.rate, startAt: current.startAt, autoPlay: current.autoPlay, onSave: save, onEnded })
   const { time, duration, playing } = player
+
+  // After the source changed (a new lesson): the lesson id and the counting flag follow. This runs
+  // after the player released the previous lesson, which still saw the old values.
+  useEffect(() => {
+    currentRef.current = current
+    finished.current = false
+  }, [current])
+
+  /** Move to the lesson at `newPos` in the play order and start it. */
+  const goToPos = useCallback(
+    async (newPos: number, newOrder: number[]) => {
+      const next = queue[newOrder[newPos]]
+      if (!next) return
+      const src = await resolveSource(next)
+      if (src === undefined) {
+        setQueueError(`Không mở được "${next.title}".`)
+        return
+      }
+      setQueueError('')
+      setOrder(newOrder)
+      setPos(newPos)
+      setRevealed(new Set())
+      setCurrent({ lesson: next, source: src, startAt: 0, autoPlay: true })
+      window.scrollTo(0, 0)
+    },
+    [queue, resolveSource],
+  )
+
+  useEffect(() => {
+    queueHandlers.current = {
+      onEnded: () => {
+        const step = afterEnd(queue.length, pos, repeat)
+        if (step.kind === 'replay') player.playFrom(0)
+        else if (step.kind === 'goto') void goToPos(step.pos, order)
+      },
+      goStep: (dir) => {
+        const to = stepPosition(queue.length, pos, dir, repeat)
+        if (to !== null) void goToPos(to, order)
+      },
+    }
+  })
+
+  const canStep = (dir: 1 | -1) => stepPosition(queue.length, pos, dir, repeat) !== null
+
+  function toggleShuffle() {
+    const shuffle = !prefs.shuffle
+    updatePrefs({ shuffle })
+    const currentIndex = queue.indexOf(lesson)
+    const newOrder = makeOrder(queue.length, currentIndex, shuffle)
+    setOrder(newOrder)
+    setPos(positionOf(newOrder, currentIndex))
+  }
 
   const active = useMemo(() => activeSentenceIndex(sentences, time), [sentences, time])
   // Translation languages this lesson has; the learner's preferred one is used when it is among them.
@@ -57,15 +135,16 @@ export function Listen({ lesson, source, startAt, onFinished, onPosition, onBack
   const subLang = subLangs.includes(prefs.subLang) ? prefs.subLang : null
 
   useEffect(() => {
+    if (!player.ready) return // `time` may still belong to the previous lesson
     if (reachedEnd(sentences, time, duration)) {
       if (!finished.current) {
         finished.current = true
-        onFinished()
+        onFinished(currentRef.current.lesson.id)
       }
     } else if (finished.current && sentences.length > 0 && time < sentences[sentences.length - 1].start) {
       finished.current = false
     }
-  }, [sentences, time, duration, onFinished])
+  }, [sentences, time, duration, onFinished, player.ready])
 
   function updatePrefs(patch: Partial<ListenPrefs>) {
     const next = { ...prefs, ...patch }
@@ -125,9 +204,9 @@ export function Listen({ lesson, source, startAt, onFinished, onPosition, onBack
   }
 
   // Latest handlers for the keyboard and lock-screen callbacks, which are registered only once.
-  const latest = useRef({ toggle: player.toggle, skip: player.skip, goPrevious, goNext })
+  const latest = useRef({ toggle: player.toggle, skip: player.skip, goPrevious, goNext, goStep: (_dir: 1 | -1) => {}, many: false })
   useEffect(() => {
-    latest.current = { toggle: player.toggle, skip: player.skip, goPrevious, goNext }
+    latest.current = { toggle: player.toggle, skip: player.skip, goPrevious, goNext, goStep: (dir: 1 | -1) => queueHandlers.current.goStep(dir), many: queue.length > 1 }
   })
 
   // ---- keyboard: Space plays/pauses, ← / → previous / next sentence
@@ -161,8 +240,9 @@ export function Listen({ lesson, source, startAt, onFinished, onPosition, onBack
       ms.setActionHandler('pause', () => latest.current.toggle())
       ms.setActionHandler('seekbackward', () => latest.current.skip(-5))
       ms.setActionHandler('seekforward', () => latest.current.skip(5))
-      ms.setActionHandler('previoustrack', () => latest.current.goPrevious())
-      ms.setActionHandler('nexttrack', () => latest.current.goNext())
+      // With a list, the lock-screen "previous / next" move between lessons; otherwise between sentences.
+      ms.setActionHandler('previoustrack', () => (latest.current.many ? latest.current.goStep(-1) : latest.current.goPrevious()))
+      ms.setActionHandler('nexttrack', () => (latest.current.many ? latest.current.goStep(1) : latest.current.goNext()))
     } catch {
       /* some actions are not supported everywhere */
     }
@@ -187,7 +267,7 @@ export function Listen({ lesson, source, startAt, onFinished, onPosition, onBack
     }
   }, [time, duration, prefs.rate])
 
-  const total = duration || (lesson.kind === 'tts' ? 0 : lesson.duration)
+  const total = duration || lesson.duration
 
   return (
     <div className="stack listen">
@@ -196,6 +276,11 @@ export function Listen({ lesson, source, startAt, onFinished, onPosition, onBack
           ← Về danh sách
         </button>
         <h2>{lesson.title}</h2>
+        {queue.length > 1 && (
+          <span className="muted">
+            Bài {pos + 1}/{queue.length}
+          </span>
+        )}
       </div>
 
       <div className="listen-prefs" role="group" aria-label="Phụ đề">
@@ -216,6 +301,12 @@ export function Listen({ lesson, source, startAt, onFinished, onPosition, onBack
           )
         })}
       </div>
+
+      {queueError && (
+        <p className="err" role="alert">
+          {queueError}
+        </p>
+      )}
 
       {player.failed && (
         <p className="err" role="alert">
@@ -260,6 +351,33 @@ export function Listen({ lesson, source, startAt, onFinished, onPosition, onBack
             onClose={() => setSpeedOpen(false)}
           />
         )}
+        <div className="listen-chips">
+          {queue.length > 1 && (
+            <>
+              <button className="btn chip" disabled={!canStep(-1)} onClick={() => queueHandlers.current.goStep(-1)}>
+                ‹ Bài trước
+              </button>
+              <button className="btn chip" disabled={!canStep(1)} onClick={() => queueHandlers.current.goStep(1)}>
+                Bài sau ›
+              </button>
+            </>
+          )}
+        </div>
+        <div className="listen-chips">
+          {queue.length > 1 && (
+            <button className="btn chip" aria-pressed={prefs.shuffle} onClick={toggleShuffle}>
+              Ngẫu nhiên
+            </button>
+          )}
+          <button
+            className="btn chip"
+            aria-pressed={repeat !== 'off'}
+            title="Tự động lặp lại"
+            onClick={() => updatePrefs({ repeat: nextRepeat(repeat, queue.length) })}
+          >
+            Lặp: {REPEAT_LABEL[repeat]}
+          </button>
+        </div>
         <div className="listen-chips">
           <button className="btn chip" aria-haspopup="listbox" aria-expanded={speedOpen} onClick={() => setSpeedOpen((o) => !o)}>
             Tốc độ: {formatSpeed(prefs.rate)}

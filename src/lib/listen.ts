@@ -1,5 +1,6 @@
 /** Pure helpers of the listening mode (no React, no DOM except the small prefs storage). */
 
+import { isRepeatMode, type RepeatMode } from './playlist.ts'
 import type { TimedSentence } from './types.ts'
 
 /** Seconds as "m:ss" (e.g. 95 -> "1:35"); bad input gives "0:00". */
@@ -81,9 +82,13 @@ export interface ListenPrefs {
   subLang: string
   /** Playback speed, one of SPEEDS. */
   rate: number
+  /** What happens when a lesson ends (see playlist.ts). */
+  repeat: RepeatMode
+  /** Play a list of lessons in random order. */
+  shuffle: boolean
 }
 
-export const DEFAULT_LISTEN_PREFS: ListenPrefs = { showText: true, showSub: true, subLang: 'vi', rate: 1 }
+export const DEFAULT_LISTEN_PREFS: ListenPrefs = { showText: true, showSub: true, subLang: 'vi', rate: 1, repeat: 'off', shuffle: false }
 
 const PREFS_KEY = 'fam.listen.prefs'
 
@@ -97,6 +102,8 @@ export function parseListenPrefs(raw: unknown): ListenPrefs {
     showSub,
     subLang: typeof r.subLang === 'string' && /^[a-z]{2,3}(?:-[a-z0-9]{2,8})?$/.test(r.subLang) ? r.subLang : DEFAULT_LISTEN_PREFS.subLang,
     rate: typeof r.rate === 'number' && SPEEDS.includes(r.rate) ? r.rate : DEFAULT_LISTEN_PREFS.rate,
+    repeat: isRepeatMode(r.repeat) ? r.repeat : DEFAULT_LISTEN_PREFS.repeat,
+    shuffle: typeof r.shuffle === 'boolean' ? r.shuffle : DEFAULT_LISTEN_PREFS.shuffle,
   }
 }
 
