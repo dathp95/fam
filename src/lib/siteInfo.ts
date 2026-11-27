@@ -16,7 +16,7 @@ export const QR_IMAGE = 'images/support-qr.jpg'
 export const ABOUT = {
   title: 'Giới thiệu và nguồn',
   intro:
-    'FAM là viết tắt của FAMILY: một gia đình cùng học mỗi ngày. Hiện FAM luyện nghe chép chính tả tiếng Anh, và trong tương lai sẽ có thêm nhiều ngôn ngữ khác. Cái tên cũng gần với "farm": mỗi ngày cày một chút, bài nghe là hạt giống, bức tranh mở dần là mùa gặt.',
+    'FAM là viết tắt của FAMILY: một gia đình cùng học mỗi ngày. Hiện FAM luyện nghe tiếng Anh, và trong tương lai sẽ có thêm nhiều ngôn ngữ khác. Cái tên cũng gần với "farm": mỗi ngày cày một chút, bài nghe là hạt giống, mỗi lần nghe là một lần tưới.',
   nonProfit: 'FAM là dự án phi lợi nhuận, miễn phí, không cần đăng ký.',
   sourcesTitle: 'Nguồn',
   lessonSource: {

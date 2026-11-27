@@ -11,6 +11,7 @@ const sample = (): Progress => ({
   picture: { id: 'met-1', opened: 3, order: [3, 1, 5, 0, 2, 4] },
   picturesDone: ['met-9'],
   album: ['met-9', 'met-8'],
+  listens: {},
   history: { 'voa-l01-welcome': [40, 75, 92] },
 })
 
@@ -102,8 +103,18 @@ describe('parseBackup: sanitises the progress', () => {
       picturesDone: ['a'],
       album: ['a'],
       history: { l1: [50, 77] },
+      listens: {},
     })
     expect('junk' in r.progress).toBe(false)
+  })
+
+  it('round-trips listening progress and reads an older backup without it', () => {
+    const p = { ...sample(), listens: { l1: { count: 2, last: '2026-11-20T10:00:00.000Z', position: 15 } } }
+    const r = parseBackup(exportProgress(p, new Date('2026-11-21T00:00:00')))
+    expect(r.ok && r.progress.listens).toEqual(p.listens)
+    const { listens: _omit, ...old } = sample()
+    const r2 = parseBackup(wrap({ progress: old }))
+    expect(r2.ok && r2.progress.listens).toEqual({})
   })
 
   it('ignores a __proto__ key in lessonsDone and history', () => {

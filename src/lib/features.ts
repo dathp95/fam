@@ -6,6 +6,12 @@
  */
 export const SOURCE_PICKER_ENABLED = false
 
+/**
+ * Dictation (Practice, Result, XP per answer, pictures, albums) is hidden for now: FAM is a listening
+ * app. The code and its tests stay in the repo; set this to true to bring the old Home back.
+ */
+export const DICTATION_ENABLED: boolean = false
+
 /** True when the query string has an `admin` parameter, e.g. "?admin". A convenience, not security. */
 export const hasAdminParam = (search: string): boolean => new URLSearchParams(search).has('admin')
 

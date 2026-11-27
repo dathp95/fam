@@ -1,15 +1,40 @@
 /** The three tabs of the Home screen, and which lesson "Đang học" shows. */
 
 import { groupStaticLessons } from './lessonGroups.ts'
+import type { ListenInfo } from './progress.ts'
 import type { StaticLesson } from './types.ts'
 
-export type HomeTab = 'learning' | 'lessons' | 'album'
+export type HomeTab = 'learning' | 'lessons' | 'album' | 'listen' | 'recent'
 
-export const HOME_TABS: readonly { id: HomeTab; label: string }[] = [
+type TabDef = { id: HomeTab; label: string }
+
+/** Tabs while dictation is enabled (DICTATION_ENABLED). */
+export const HOME_TABS: readonly TabDef[] = [
   { id: 'learning', label: 'Đang học' },
   { id: 'lessons', label: 'Bài tập' },
   { id: 'album', label: 'Albums' },
 ]
+
+/** Tabs of the listening app. */
+export const LISTEN_TABS: readonly TabDef[] = [
+  { id: 'listen', label: 'Nghe' },
+  { id: 'recent', label: 'Gần đây' },
+]
+
+export const tabsFor = (dictation: boolean): readonly TabDef[] => (dictation ? HOME_TABS : LISTEN_TABS)
+
+/** The tab Home opens on. */
+export const defaultTab = (dictation: boolean): HomeTab => tabsFor(dictation)[0].id
+
+/**
+ * Lessons the learner has listened to (fully or partly), most recent first. Ids without a lesson in
+ * `lessons` (e.g. a lesson that was removed) are skipped.
+ */
+export function recentLessons<L extends { id: string }>(lessons: L[], listens: Record<string, ListenInfo>): L[] {
+  return lessons
+    .filter((l) => Object.hasOwn(listens, l.id) && listens[l.id].last !== '')
+    .sort((a, b) => listens[b.id].last.localeCompare(listens[a.id].last))
+}
 
 /** Lessons in the order Home lists them: by level, then `order`. */
 export function orderedLessons(lessons: StaticLesson[]): StaticLesson[] {
@@ -26,7 +51,7 @@ export function currentLesson(lessons: StaticLesson[], isDone: (lessonId: string
 }
 
 /** Next/previous tab for ← / → on the tab bar, wrapping around. */
-export function stepTab(current: HomeTab, delta: 1 | -1): HomeTab {
-  const i = HOME_TABS.findIndex((t) => t.id === current)
-  return HOME_TABS[(i + delta + HOME_TABS.length) % HOME_TABS.length].id
+export function stepTab(current: HomeTab, delta: 1 | -1, tabs: readonly TabDef[] = HOME_TABS): HomeTab {
+  const i = Math.max(0, tabs.findIndex((t) => t.id === current))
+  return tabs[(i + delta + tabs.length) % tabs.length].id
 }

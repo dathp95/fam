@@ -5,6 +5,7 @@ import {
   albumPictures,
   ensureActivePicture,
   levelOf,
+  LISTEN_XP,
   loadProgress,
   PASS_SCORE,
   pickNextPicture,
@@ -12,7 +13,11 @@ import {
   recordAnswer,
   recordAttempt,
   recordLessonDone,
+  recordListen,
   recordPicturePass,
+  recordPosition,
+  resumePosition,
+  parseProgress,
   xpIntoLevel,
   type Progress,
 } from './progress.ts'
@@ -32,6 +37,7 @@ const progress = (over: Partial<Progress> = {}): Progress => ({
   picturesDone: [],
   album: [],
   history: {},
+  listens: {},
   ...over,
 })
 
@@ -732,5 +738,68 @@ describe('attempt history', () => {
     for (const s of [40, 80, 95]) p = recordAttempt(p, 'l1', s)
     stored(JSON.parse(JSON.stringify(p)))
     expect(loadProgress().history).toEqual({ l1: [40, 80, 95] })
+  })
+})
+
+describe('listening progress', () => {
+  const at = (iso: string) => new Date(iso)
+
+  it('recordListen counts the listen, gives XP and starts the streak', () => {
+    const p = recordListen(progress(), 'l1', at('2026-11-20T10:00:00'))
+    expect(p.listens.l1).toEqual({ count: 1, last: at('2026-11-20T10:00:00').toISOString() })
+    expect(p.xp).toBe(LISTEN_XP)
+    expect(p.streak).toBe(1)
+    expect(p.last).toBe('2026-11-20')
+  })
+
+  it('a second listen adds 1 to the count, drops the position and keeps the streak on the same day', () => {
+    let p = recordPosition(progress(), 'l1', 42, at('2026-11-20T09:00:00'))
+    p = recordListen(p, 'l1', at('2026-11-20T10:00:00'))
+    p = recordListen(p, 'l1', at('2026-11-20T11:00:00'))
+    expect(p.listens.l1.count).toBe(2)
+    expect(p.listens.l1.position).toBeUndefined()
+    expect(p.streak).toBe(1)
+    expect(p.xp).toBe(LISTEN_XP * 2)
+  })
+
+  it('listening on consecutive days grows the streak; a gap resets it', () => {
+    let p = recordListen(progress(), 'l1', at('2026-11-20T10:00:00'))
+    p = recordListen(p, 'l2', at('2026-11-21T10:00:00'))
+    expect(p.streak).toBe(2)
+    p = recordListen(p, 'l1', at('2026-11-24T10:00:00'))
+    expect(p.streak).toBe(1)
+  })
+
+  it('recordPosition stores where to continue without XP or streak, and under 1 s clears it', () => {
+    const p = recordPosition(progress(), 'l1', 73.5, at('2026-11-20T10:00:00'))
+    expect(p.listens.l1).toMatchObject({ count: 0, position: 73.5 })
+    expect(p.xp).toBe(0)
+    expect(p.streak).toBe(0)
+    expect(resumePosition(p, 'l1')).toBe(73.5)
+    expect(recordPosition(p, 'l1', 0.4).listens.l1.position).toBeUndefined()
+  })
+
+  it('recordPosition ignores bad values; resumePosition is 0 without a saved place', () => {
+    const p = progress()
+    expect(recordPosition(p, 'l1', Number.NaN)).toBe(p)
+    expect(recordPosition(p, 'l1', -3)).toBe(p)
+    expect(resumePosition(p, 'nope')).toBe(0)
+    expect(resumePosition(p, '__proto__')).toBe(0)
+  })
+
+  it('parseProgress reads listens, drops bad entries and old data has none', () => {
+    expect(parseProgress({}).listens).toEqual({})
+    const p = parseProgress({
+      listens: {
+        ok: { count: 2, last: '2026-11-20T10:00:00.000Z', position: 12 },
+        noPos: { count: 1, last: 'x', position: -1 },
+        badCount: { count: 'a', last: 'x' },
+        badLast: { count: 1, last: 5 },
+        junk: 7,
+      },
+    })
+    expect(Object.keys(p.listens).sort()).toEqual(['noPos', 'ok'])
+    expect(p.listens.ok).toEqual({ count: 2, last: '2026-11-20T10:00:00.000Z', position: 12 })
+    expect(p.listens.noPos).toEqual({ count: 1, last: 'x' })
   })
 })

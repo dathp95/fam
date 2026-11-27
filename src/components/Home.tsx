@@ -1,8 +1,9 @@
 import type { LoadedCatalog } from '../lib/catalog.ts'
-import { currentLesson, HOME_TABS, stepTab, type HomeTab } from '../lib/homeTabs.ts'
+import { currentLesson, defaultTab, recentLessons, stepTab, tabsFor, type HomeTab } from '../lib/homeTabs.ts'
 import { groupStaticLessons } from '../lib/lessonGroups.ts'
+import { formatDuration } from '../lib/listen.ts'
 import { bonusLessonId, buildBonusLesson } from '../lib/pictures.ts'
-import { PASS_SCORE, type LessonDone, type Progress } from '../lib/progress.ts'
+import { PASS_SCORE, type LessonDone, type ListenInfo, type Progress } from '../lib/progress.ts'
 import { LESSON_SOURCES, type LessonSourceId } from '../lib/sources.ts'
 import type { Lesson, MediaLesson, Picture, StaticLesson } from '../lib/types.ts'
 import { Album } from './Album.tsx'
@@ -10,6 +11,8 @@ import { PictureCard } from './PictureCard.tsx'
 
 interface Props {
   progress: Progress
+  /** Dictation enabled (DICTATION_ENABLED): the old three tabs. Otherwise the listening list. */
+  dictation: boolean
   /** Lessons the user created from their own files. */
   userLessons: MediaLesson[]
   /** Show "Chọn nguồn bài" and the (possibly empty) "Bài của bạn" section. Off for regular learners. */
@@ -18,7 +21,10 @@ interface Props {
   catalog: LoadedCatalog | null
   loading: boolean
   message: string
+  /** Dictation: practise a lesson. */
   onStart: (lesson: Lesson) => void
+  /** Listening: open the player for a lesson. */
+  onListen: (lesson: StaticLesson | MediaLesson) => void
   onEdit: (lesson: MediaLesson) => void
   /** Admin only (dev + ?admin): edit a catalog lesson. Absent for learners. */
   onEditStatic?: (lesson: StaticLesson) => void
@@ -36,21 +42,27 @@ const CATALOG_SECTION_ID = 'catalog-section'
 
 export function Home({
   progress,
+  dictation,
   userLessons,
   showSources,
   catalog,
   loading,
   message,
   onStart,
+  onListen,
   onEdit,
   onEditStatic,
   onDeleteStatic,
   onDelete,
   onNew,
   album,
-  tab,
+  tab: requestedTab,
   onTab,
 }: Props) {
+  const tabs = tabsFor(dictation)
+  // A tab that does not exist in this mode (e.g. after the flag changed) falls back to the first one.
+  const tab = tabs.some((t) => t.id === requestedTab) ? requestedTab : defaultTab(dictation)
+
   function pickSource(id: LessonSourceId) {
     switch (id) {
       case 'catalog':
@@ -68,23 +80,109 @@ export function Home({
   // Level -> lessons by `order`; a single level has no heading.
   const levels = catalog ? groupStaticLessons(catalog.lessons) : []
   const isDone = (id: string) => Object.hasOwn(progress.lessonsDone, id)
-  const rowFor = (l: StaticLesson) => (
-    <StaticLessonCard
-      key={l.id}
-      lesson={l}
-      done={isDone(l.id) ? progress.lessonsDone[l.id] : undefined}
-      attempts={Object.hasOwn(progress.history, l.id) ? progress.history[l.id] : undefined}
-      onStart={() => onStart(l)}
-      onEdit={onEditStatic && (() => onEditStatic(l))}
-      onDelete={onDeleteStatic && (() => onDeleteStatic(l))}
-    />
-  )
+  const listenInfo = (id: string) => (Object.hasOwn(progress.listens, id) ? progress.listens[id] : undefined)
+  const rowFor = (l: StaticLesson) =>
+    dictation ? (
+      <StaticLessonCard
+        key={l.id}
+        lesson={l}
+        done={isDone(l.id) ? progress.lessonsDone[l.id] : undefined}
+        attempts={Object.hasOwn(progress.history, l.id) ? progress.history[l.id] : undefined}
+        onStart={() => onStart(l)}
+        onEdit={onEditStatic && (() => onEditStatic(l))}
+        onDelete={onDeleteStatic && (() => onDeleteStatic(l))}
+      />
+    ) : (
+      <ListenCard
+        key={l.id}
+        lesson={l}
+        info={listenInfo(l.id)}
+        onListen={() => onListen(l)}
+        onEdit={onEditStatic && (() => onEditStatic(l))}
+        onDelete={onDeleteStatic && (() => onDeleteStatic(l))}
+      />
+    )
   // The lesson to continue, and the picture being uncovered (missing while the catalog loads).
   const current = catalog ? currentLesson(catalog.lessons, isDone) : undefined
   const activePicture = progress.picture ? catalog?.pictures.find((p) => p.id === progress.picture?.id) : undefined
 
   // Lessons the user already saved stay reachable even when the picker is hidden.
   const showMine = showSources || userLessons.length > 0
+
+  const sourcesSection = showSources && (
+    <section className="stack" aria-labelledby="sources-title">
+      <h2 id="sources-title">Chọn nguồn bài</h2>
+      <div className="sources">
+        {LESSON_SOURCES.map((s) => (
+          <button key={s.id} className="card source" disabled={!s.available} onClick={() => pickSource(s.id)}>
+            <span className="source-label">
+              {s.label}
+              {!s.available && <span className="tag">Sắp có</span>}
+            </span>
+            <span className="muted">{s.description}</span>
+          </button>
+        ))}
+      </div>
+    </section>
+  )
+
+  const catalogList = (
+    <div className="stack" id={CATALOG_SECTION_ID}>
+      {catalog === null && <p className="status">Đang tải bài có sẵn…</p>}
+      {catalog?.error && <p className="muted">{catalog.error}</p>}
+      {catalog && !catalog.error && levels.length === 0 && <p className="muted">Chưa có bài có sẵn.</p>}
+      {levels.map((g) => (
+        <div className="stack" key={g.level}>
+          {levels.length > 1 && <h3 className="group-title">{g.level}</h3>}
+          {g.lessons.map(rowFor)}
+        </div>
+      ))}
+    </div>
+  )
+
+  const mineSection = showMine && (
+    <section className="stack" aria-labelledby="mine-title">
+      <h2 id="mine-title">Bài của bạn</h2>
+      {loading && <p className="status">Đang tải bài học đã lưu…</p>}
+      {!loading && userLessons.length === 0 && (
+        <p className="muted">Chưa có bài nào. Chọn "Tải file của bạn" ở trên để tạo bài.</p>
+      )}
+      {userLessons.map((l) =>
+        dictation ? (
+          <div className="card lesson" key={l.id}>
+            <div>
+              <h3>{l.title}</h3>
+              <span className="muted">{l.sentences.length} câu </span>
+              <span className="tag">File của bạn</span>
+            </div>
+            <div className="row">
+              <button className="btn" onClick={() => onEdit(l)}>
+                Chỉnh sửa
+              </button>
+              <button className="btn" onClick={() => onDelete(l)}>
+                Xóa
+              </button>
+              <button className="btn primary" onClick={() => onStart(l)}>
+                Luyện tập
+              </button>
+            </div>
+          </div>
+        ) : (
+          <ListenCard
+            key={l.id}
+            lesson={l}
+            info={listenInfo(l.id)}
+            mine
+            onListen={() => onListen(l)}
+            onEdit={() => onEdit(l)}
+            onDelete={() => onDelete(l)}
+          />
+        ),
+      )}
+    </section>
+  )
+
+  const recent = recentLessons<StaticLesson | MediaLesson>([...(catalog?.lessons ?? []), ...userLessons], progress.listens)
 
   return (
     <div className="stack">
@@ -95,12 +193,12 @@ export function Home({
         onKeyDown={(e) => {
           if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return
           e.preventDefault()
-          const next = stepTab(tab, e.key === 'ArrowRight' ? 1 : -1)
+          const next = stepTab(tab, e.key === 'ArrowRight' ? 1 : -1, tabs)
           onTab(next)
           document.getElementById(`tab-${next}`)?.focus()
         }}
       >
-        {HOME_TABS.map((t) => (
+        {tabs.map((t) => (
           <button
             key={t.id}
             id={`tab-${t.id}`}
@@ -133,66 +231,26 @@ export function Home({
           </>
         )}
 
-        {tab === 'lessons' && (
+        {(tab === 'lessons' || tab === 'listen') && (
           <>
-            {showSources && (
-              <section className="stack" aria-labelledby="sources-title">
-                <h2 id="sources-title">Chọn nguồn bài</h2>
-                <div className="sources">
-                  {LESSON_SOURCES.map((s) => (
-                    <button key={s.id} className="card source" disabled={!s.available} onClick={() => pickSource(s.id)}>
-                      <span className="source-label">
-                        {s.label}
-                        {!s.available && <span className="tag">Sắp có</span>}
-                      </span>
-                      <span className="muted">{s.description}</span>
-                    </button>
-                  ))}
-                </div>
-              </section>
-            )}
+            {sourcesSection}
+            {catalogList}
+            {mineSection}
+          </>
+        )}
 
-            <div className="stack" id={CATALOG_SECTION_ID}>
-              {catalog === null && <p className="status">Đang tải bài có sẵn…</p>}
-              {catalog?.error && <p className="muted">{catalog.error}</p>}
-              {catalog && !catalog.error && levels.length === 0 && <p className="muted">Chưa có bài có sẵn.</p>}
-              {levels.map((g) => (
-                <div className="stack" key={g.level}>
-                  {levels.length > 1 && <h3 className="group-title">{g.level}</h3>}
-                  {g.lessons.map(rowFor)}
-                </div>
-              ))}
-            </div>
-
-          {showMine && (
-            <section className="stack" aria-labelledby="mine-title">
-              <h2 id="mine-title">Bài của bạn</h2>
-              {loading && <p className="status">Đang tải bài học đã lưu…</p>}
-              {!loading && userLessons.length === 0 && (
-                <p className="muted">Chưa có bài nào. Chọn "Tải file của bạn" ở trên để tạo bài.</p>
-              )}
-              {userLessons.map((l) => (
-                <div className="card lesson" key={l.id}>
-                  <div>
-                    <h3>{l.title}</h3>
-                    <span className="muted">{l.sentences.length} câu </span>
-                    <span className="tag">File của bạn</span>
-                  </div>
-                  <div className="row">
-                    <button className="btn" onClick={() => onEdit(l)}>
-                      Chỉnh sửa
-                    </button>
-                    <button className="btn" onClick={() => onDelete(l)}>
-                      Xóa
-                    </button>
-                    <button className="btn primary" onClick={() => onStart(l)}>
-                      Luyện tập
-                    </button>
-                  </div>
-                </div>
-              ))}
-            </section>
-          )}
+        {tab === 'recent' && (
+          <>
+            {recent.length === 0 && <p className="muted">Bạn chưa nghe bài nào. Chọn một bài ở tab "Nghe" để bắt đầu.</p>}
+            {recent.map((l) => (
+              <ListenCard
+                key={l.id}
+                lesson={l}
+                info={listenInfo(l.id)}
+                mine={l.kind === 'media'}
+                onListen={() => onListen(l)}
+              />
+            ))}
           </>
         )}
 
@@ -211,6 +269,54 @@ export function Home({
           {message}
         </p>
       )}
+    </div>
+  )
+}
+
+/** A lesson row of the listening list: title, sentences · length, listened badge, "Nghe". */
+function ListenCard({
+  lesson: l,
+  info,
+  mine = false,
+  onListen,
+  onEdit,
+  onDelete,
+}: {
+  lesson: StaticLesson | MediaLesson
+  info: ListenInfo | undefined
+  /** A lesson from the user's own file (shows the "File của bạn" tag). */
+  mine?: boolean
+  onListen: () => void
+  onEdit?: () => void
+  onDelete?: () => void
+}) {
+  const heard = info !== undefined && info.count > 0
+  return (
+    <div className={`card lesson${heard ? ' done' : ''}`}>
+      <div>
+        <h3>{l.title}</h3>
+        <span className="muted">
+          {l.sentences.length} câu · {formatDuration(l.duration)}{' '}
+        </span>
+        {mine && <span className="tag">File của bạn</span>}
+        {info?.position !== undefined && <span className="muted"> · dừng ở {formatDuration(info.position)}</span>}
+      </div>
+      <div className="row">
+        {heard && <span className="tag ok">✓ Đã nghe{info.count > 1 ? ` · ${info.count} lần` : ''}</span>}
+        {onEdit && (
+          <button className="btn" onClick={onEdit}>
+            Chỉnh sửa
+          </button>
+        )}
+        {onDelete && (
+          <button className="btn" onClick={onDelete}>
+            Xóa
+          </button>
+        )}
+        <button className="btn primary" onClick={onListen}>
+          {info?.position !== undefined ? 'Nghe tiếp' : 'Nghe'}
+        </button>
+      </div>
     </div>
   )
 }

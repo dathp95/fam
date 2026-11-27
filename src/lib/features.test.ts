@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { hasAdminParam, isAdminMode, isSourcePickerVisible, SOURCE_PICKER_ENABLED } from './features.ts'
+import { DICTATION_ENABLED, hasAdminParam, isAdminMode, isSourcePickerVisible, SOURCE_PICKER_ENABLED } from './features.ts'
 
 describe('hasAdminParam', () => {
   it('detects the admin parameter, with or without a value', () => {
@@ -41,5 +41,11 @@ describe('admin mode only exists in dev', () => {
   it('keeps the source picker hidden on a production build even with ?admin', () => {
     expect(isSourcePickerVisible('?admin', false, false)).toBe(false)
     expect(isSourcePickerVisible('?admin', false, true)).toBe(true)
+  })
+})
+
+describe('DICTATION_ENABLED', () => {
+  it('is off while FAM is a listening app', () => {
+    expect(DICTATION_ENABLED).toBe(false)
   })
 })

@@ -16,7 +16,7 @@ export function TopBar({ progress, theme, onToggleTheme, onHome }: Props) {
     <header className="top">
       <button className="brand" onClick={onHome} aria-label="FAM, về trang chủ">
         <FamLogo variant="wordmark" height={36} />
-        <small>Nghe chép chính tả · {LANGUAGES[DEFAULT_LANGUAGE_ID].name}</small>
+        <small>Luyện nghe · {LANGUAGES[DEFAULT_LANGUAGE_ID].name}</small>
       </button>
       <ProgressStats progress={progress} />
       <button

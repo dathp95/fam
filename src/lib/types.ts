@@ -3,6 +3,8 @@
 export interface Sentence {
   id: string
   text: string
+  /** Optional Vietnamese translation (shown as a subtitle in the listening player). */
+  vi?: string
 }
 
 /** A sentence that maps to a time range inside an uploaded media file (seconds). */

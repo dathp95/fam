@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { currentLesson, HOME_TABS, orderedLessons, stepTab } from './homeTabs.ts'
+import { currentLesson, defaultTab, HOME_TABS, LISTEN_TABS, orderedLessons, recentLessons, stepTab, tabsFor } from './homeTabs.ts'
 import type { Level, StaticLesson } from './types.ts'
 
 const l = (id: string, level: Level, order?: number): StaticLesson => ({
@@ -55,5 +55,40 @@ describe('stepTab', () => {
     expect(stepTab('album', 1)).toBe('learning')
     expect(stepTab('learning', -1)).toBe('album')
     expect(stepTab('lessons', -1)).toBe('learning')
+  })
+})
+
+describe('listening tabs', () => {
+  it('are Nghe and Gần đây, Nghe first', () => {
+    expect(LISTEN_TABS.map((t) => t.label)).toEqual(['Nghe', 'Gần đây'])
+    expect(tabsFor(false)).toBe(LISTEN_TABS)
+    expect(tabsFor(true)).toBe(HOME_TABS)
+    expect(defaultTab(false)).toBe('listen')
+    expect(defaultTab(true)).toBe('learning')
+  })
+
+  it('stepTab wraps inside the given tabs', () => {
+    expect(stepTab('listen', 1, LISTEN_TABS)).toBe('recent')
+    expect(stepTab('recent', 1, LISTEN_TABS)).toBe('listen')
+    expect(stepTab('listen', -1, LISTEN_TABS)).toBe('recent')
+  })
+})
+
+describe('recentLessons', () => {
+  const lessons = [{ id: 'a' }, { id: 'b' }, { id: 'c' }, { id: 'd' }]
+  const listens = {
+    a: { count: 1, last: '2026-11-20T10:00:00.000Z' },
+    b: { count: 0, last: '2026-11-22T10:00:00.000Z', position: 30 },
+    c: { count: 3, last: '2026-11-21T10:00:00.000Z' },
+    gone: { count: 1, last: '2026-11-23T10:00:00.000Z' },
+  }
+
+  it('lists listened lessons, newest first, skipping unknown ids and untouched lessons', () => {
+    expect(recentLessons(lessons, listens).map((l) => l.id)).toEqual(['b', 'c', 'a'])
+  })
+
+  it('is empty without listens and does not change the input', () => {
+    expect(recentLessons(lessons, {})).toEqual([])
+    expect(lessons.map((l) => l.id)).toEqual(['a', 'b', 'c', 'd'])
   })
 })

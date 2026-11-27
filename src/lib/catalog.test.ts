@@ -104,6 +104,24 @@ describe('parseLessonsFile', () => {
 })
 
 describe('parseStaticLesson', () => {
+  it('keeps an optional Vietnamese subtitle (vi) per sentence and ignores a blank or non-text one', () => {
+    const r = parseStaticLesson(
+      lesson({
+        sentences: [
+          { id: 's1', text: 'Hello there.', vi: 'Xin chào.', start: 0, end: 4 },
+          { id: 's2', text: 'How are you?', vi: '  ', start: 4, end: 9.5 },
+          { id: 's3', text: 'Fine.', vi: 5, start: 9.5, end: 10 },
+        ],
+      }),
+    )
+    expect(r.ok).toBe(true)
+    if (r.ok) {
+      expect(r.value.sentences[0].vi).toBe('Xin chào.')
+      expect(r.value.sentences[1]).not.toHaveProperty('vi')
+      expect(r.value.sentences[2]).not.toHaveProperty('vi')
+    }
+  })
+
   it('applies defaults for langId, createdAt and missing sentence ids', () => {
     const r = parseStaticLesson(
       lesson({ langId: undefined, createdAt: undefined, sentences: [{ text: 'Hi.', start: 0, end: 2 }] }),

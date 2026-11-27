@@ -2,6 +2,8 @@
 
 Website nghe chép chính tả kiểu game cho người mới học tiếng Anh. Tải audio/video ngắn (khoảng 5 phút, tối đa 10 phút), dán transcript, tách câu, chỉnh lại thời điểm, rồi luyện từng câu và nhận điểm, XP, level, streak. Bài học (kể cả file audio) được lưu trong IndexedDB của trình duyệt. Mỗi lần qua bài (điểm trung bình từ 60) mở thêm một mảnh của một bức tranh ngẫu nhiên trong bộ sưu tập (Met Open Access); mở đủ 6 mảnh thì xem mô tả và làm bài thưởng.
 
+**Chế độ nghe (Task L):** hiện FAM là ứng dụng luyện nghe. Chép chính tả (Practice, điểm, tranh, album) được ẩn sau cờ `DICTATION_ENABLED = false` trong `src/lib/features.ts`; mã và test vẫn còn, đặt `true` để bật lại giao diện cũ. Home có hai tab "Nghe" (danh sách bài theo trình độ, kèm số câu, độ dài, dấu ✓ và số lần đã nghe) và "Gần đây" (bài nghe gần nhất lên đầu). Nghe trọn một bài được cộng XP (`LISTEN_XP`) và giữ chuỗi ngày; tiến độ nghe và vị trí đang nghe dở lưu trong `fam.prog` (trường `listens`, file cũ vẫn đọc được). Mỗi câu của bài có thể có thêm `vi` (phụ đề tiếng Việt, tùy chọn). Trong hướng dẫn admin bên dưới, tab "Bài tập" nay là tab "Nghe".
+
 ## Cách chạy
 
 ```bash

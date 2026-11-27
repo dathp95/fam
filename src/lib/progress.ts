@@ -34,6 +34,17 @@ export interface Progress {
   album: string[]
   /** Average score of every finished attempt per lesson id (oldest first, last HISTORY_LIMIT kept). */
   history: Record<string, number[]>
+  /** Listening: full listens and the place where the learner stopped, per lesson id. */
+  listens: Record<string, ListenInfo>
+}
+
+export interface ListenInfo {
+  /** Times the lesson was listened to the end. */
+  count: number
+  /** When it was last listened to (ISO timestamp); the "Gần đây" tab sorts by this. */
+  last: string
+  /** Where the learner stopped (seconds), to continue from; absent once a listen is finished. */
+  position?: number
 }
 
 const KEY = 'fam.prog'
@@ -42,6 +53,8 @@ export const XP_PER_LEVEL = 100
 export const PASS_SCORE = 60
 /** How many finished attempts are remembered per lesson. */
 export const HISTORY_LIMIT = 30
+/** XP for one full listen of a lesson (replays included). */
+export const LISTEN_XP = 20
 
 const emptyProgress = (): Progress => ({
   xp: 0,
@@ -53,6 +66,7 @@ const emptyProgress = (): Progress => ({
   picturesDone: [],
   album: [],
   history: {},
+  listens: {},
 })
 
 const dayString = (d: Date) => d.toLocaleDateString('en-CA')
@@ -81,6 +95,18 @@ function parseHistory(raw: unknown): Record<string, number[]> {
     if (id === '__proto__' || !Array.isArray(v)) continue
     const scores = (v as unknown[]).filter((x): x is number => finite(x) && x >= 0 && x <= 100)
     if (scores.length > 0) out[id] = scores.slice(-HISTORY_LIMIT)
+  }
+  return out
+}
+
+/** Well-formed listen entries only; `position` is kept when it is a non-negative number. */
+function parseListens(raw: unknown): Record<string, ListenInfo> {
+  const out: Record<string, ListenInfo> = {}
+  if (!isRecord(raw)) return out
+  for (const [id, v] of Object.entries(raw)) {
+    if (id === '__proto__' || !isRecord(v)) continue
+    if (!finite(v.count) || v.count < 0 || typeof v.last !== 'string') continue
+    out[id] = { count: Math.floor(v.count), last: v.last, ...(finite(v.position) && v.position >= 0 && { position: v.position }) }
   }
   return out
 }
@@ -131,6 +157,7 @@ export function parseProgress(raw: unknown): Progress {
     // Saved before the album existed: start it from what is known to be completed.
     album: Array.isArray(raw.album) ? parseIds(raw.album) : legacyAlbum(picturesDone, picture),
     history: parseHistory(raw.history),
+    listens: parseListens(raw.listens),
   }
 }
 
@@ -153,15 +180,51 @@ export function saveProgress(p: Progress): void {
 export const levelOf = (xp: number) => Math.floor(xp / XP_PER_LEVEL) + 1
 export const xpIntoLevel = (xp: number) => xp % XP_PER_LEVEL
 
-/** Returns the updated progress after answering one sentence. Pure. */
-export function recordAnswer(p: Progress, xp: number, now = new Date()): Progress {
+/** Streak and last day after activity at `now`: +1 on a new consecutive day, 1 after a gap. */
+function touchDay(p: Progress, now: Date): Pick<Progress, 'streak' | 'last'> {
   const today = dayString(now)
   let streak = p.streak
   if (p.last !== today) {
     const yesterday = dayString(new Date(now.getTime() - 864e5))
     streak = p.last === yesterday ? p.streak + 1 : 1
   }
-  return { ...p, xp: p.xp + xp, streak, last: today, sentences: p.sentences + 1 }
+  return { streak, last: today }
+}
+
+/** Returns the updated progress after answering one sentence. Pure. */
+export function recordAnswer(p: Progress, xp: number, now = new Date()): Progress {
+  return { ...p, ...touchDay(p, now), xp: p.xp + xp, sentences: p.sentences + 1 }
+}
+
+/**
+ * A lesson was listened to the end: count it, remember when, forget the resume position, give
+ * LISTEN_XP and keep the day streak going. Pure.
+ */
+export function recordListen(p: Progress, lessonId: string, now = new Date()): Progress {
+  const before = Object.hasOwn(p.listens, lessonId) ? p.listens[lessonId].count : 0
+  return {
+    ...p,
+    ...touchDay(p, now),
+    xp: p.xp + LISTEN_XP,
+    listens: { ...p.listens, [lessonId]: { count: before + 1, last: now.toISOString() } },
+  }
+}
+
+/**
+ * Remember where the learner stopped (seconds) so the lesson can be continued. Under 1 s clears it.
+ * Does not count as a listen (no XP, no streak) but makes the lesson "recent". Non-finite or negative
+ * values are ignored (same object returned). Pure.
+ */
+export function recordPosition(p: Progress, lessonId: string, seconds: number, now = new Date()): Progress {
+  if (!finite(seconds) || seconds < 0) return p
+  const before = Object.hasOwn(p.listens, lessonId) ? p.listens[lessonId] : undefined
+  const info: ListenInfo = { count: before?.count ?? 0, last: now.toISOString(), ...(seconds >= 1 && { position: seconds }) }
+  return { ...p, listens: { ...p.listens, [lessonId]: info } }
+}
+
+/** Where to continue a lesson from (seconds), or 0 to start at the beginning. */
+export function resumePosition(p: Progress, lessonId: string): number {
+  return (Object.hasOwn(p.listens, lessonId) ? p.listens[lessonId].position : undefined) ?? 0
 }
 
 /**

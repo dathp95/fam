@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { About } from './components/About.tsx'
 import { Donate } from './components/Donate.tsx'
 import { Home } from './components/Home.tsx'
+import { Listen } from './components/Listen.tsx'
 import { NewLesson } from './components/NewLesson.tsx'
 import { Practice } from './components/Practice.tsx'
 import { Result } from './components/Result.tsx'
@@ -12,9 +13,9 @@ import { useTheme } from './hooks/useTheme.ts'
 import { deleteCatalogLesson } from './lib/adminPublish.ts'
 import { assetUrl, loadCatalog, type LoadedCatalog } from './lib/catalog.ts'
 import { averageScore } from './lib/diff.ts'
-import type { HomeTab } from './lib/homeTabs.ts'
+import { defaultTab, type HomeTab } from './lib/homeTabs.ts'
 import { draftFromStaticLesson } from './lib/editStatic.ts'
-import { hasAdminParam, isSourcePickerVisible } from './lib/features.ts'
+import { DICTATION_ENABLED, hasAdminParam, isSourcePickerVisible } from './lib/features.ts'
 import { ALL_TILES, bonusPictureId, isBonusLesson, revealedTiles } from './lib/pictures.ts'
 import {
   advancePicture,
@@ -24,6 +25,7 @@ import {
   recordAnswer,
   recordAttempt,
   recordLessonDone,
+  recordListen,
   recordPicturePass,
   saveProgress,
   type PictureOutcome,
@@ -38,6 +40,7 @@ type View =
   | { name: 'about' }
   | { name: 'donate'; from: 'home' | 'about' }
   | { name: 'review'; draft: Draft }
+  | { name: 'listen'; lesson: StaticLesson | MediaLesson; source: PlaybackSource }
   | { name: 'practice'; lesson: Lesson; source: PlaybackSource; run: number }
   | {
       name: 'result'
@@ -57,7 +60,7 @@ export default function App() {
   const [loading, setLoading] = useState(true)
   const [message, setMessage] = useState('')
   const [view, setView] = useState<View>({ name: 'home' })
-  const [homeTab, setHomeTab] = useState<HomeTab>('learning')
+  const [homeTab, setHomeTab] = useState<HomeTab>(defaultTab(DICTATION_ENABLED))
 
   const refresh = useCallback(async () => {
     try {
@@ -127,11 +130,20 @@ export default function App() {
   }
 
   async function start(lesson: Lesson) {
+    if (!DICTATION_ENABLED) return // dictation is hidden: there is no way into Practice
     setMessage('')
     const source = await loadSource(lesson)
     if (source === undefined) return
     beginAttempt(lesson)
     setView({ name: 'practice', lesson, source, run: 0 })
+  }
+
+  /** Listening: open the player for a lesson. */
+  async function listen(lesson: StaticLesson | MediaLesson) {
+    setMessage('')
+    const source = await loadSource(lesson)
+    if (source === undefined) return
+    setView({ name: 'listen', lesson, source })
   }
 
   async function edit(lesson: MediaLesson) {
@@ -256,12 +268,14 @@ File audio được chuyển vào inbox/lessons/done/, index.json được sao l
       {view.name === 'home' && (
         <Home
           progress={progress}
+          dictation={DICTATION_ENABLED}
           userLessons={saved}
           showSources={isSourcePickerVisible(window.location.search)}
           catalog={catalog}
           loading={loading}
           message={message}
           onStart={start}
+          onListen={listen}
           onEdit={edit}
           onEditStatic={import.meta.env.DEV && hasAdminParam(window.location.search) ? editStatic : undefined}
           onDeleteStatic={import.meta.env.DEV && hasAdminParam(window.location.search) ? deleteStatic : undefined}
@@ -270,6 +284,15 @@ File audio được chuyển vào inbox/lessons/done/, index.json được sao l
           album={albumPictures(progress, catalog?.pictures ?? [])}
           tab={homeTab}
           onTab={setHomeTab}
+        />
+      )}
+      {view.name === 'listen' && (
+        <Listen
+          key={view.lesson.id}
+          lesson={view.lesson}
+          source={view.source}
+          onFinished={() => setProgress((p) => recordListen(p, view.lesson.id))}
+          onBack={goHome}
         />
       )}
       {view.name === 'about' && (

@@ -56,7 +56,8 @@ function parseSentences(raw: unknown, lessonId: string, duration: number): Parse
     const id = text(s.id) ?? `${lessonId}-${n}`
     if (seen.has(id)) return fail(`câu ${n} trùng id "${id}".`)
     seen.add(id)
-    out.push({ id, text: body, start: s.start, end: s.end })
+    const vi = text(s.vi)
+    out.push({ id, text: body, ...(vi && { vi }), start: s.start, end: s.end })
   }
   return { ok: true, value: out }
 }

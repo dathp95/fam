@@ -333,3 +333,10 @@ Chỉ tổ chức lại dữ liệu và bộ nạp; không đổi giao diện, l
 
 - Nguyên nhân: Cloudflare (Workers Assets) chuyển hướng `/index.html` sang `/`. Service worker lấy `index.html`, nhận phản hồi đã qua chuyển hướng (`redirected`) và trả thẳng cho trang điều hướng; Safari từ chối loại phản hồi này.
 - Cách sửa (`public/sw.js`): điều hướng và cài đặt lấy địa chỉ gốc (`/`, không bị chuyển hướng); mọi phản hồi `redirected` được dựng lại thành phản hồi thường (`clean`), cả khi lấy từ cache; tăng `CACHE_VERSION` lên 3 để bỏ bản `index.html` đã lưu hỏng ở máy đã truy cập. Có test cho `clean`.
+
+## Task L — Chế độ nghe (listening)
+
+Quyết định (Milestone 0): bỏ Albums, Home chỉ có tab "Nghe" | "Gần đây"; nghe trọn bài vẫn có XP và chuỗi ngày (dữ liệu giữ để xử lý sau); nghe tiếp từ chỗ dừng; phụ đề mặc định BẬT (nhớ ở `fam.listen.prefs`); phụ đề tiếng Việt làm luôn (trường `vi` tùy chọn mỗi câu); đổi chữ thành "Luyện nghe" và sửa giới thiệu.
+
+- [x] **M1 — Ẩn chép chính tả, Home thành danh sách Nghe.** `DICTATION_ENABLED = false` (`features.ts`); `Home` nhận `dictation`: tắt thì chỉ có tab Nghe | Gần đây (`LISTEN_TABS`, `tabsFor`, `defaultTab`, `recentLessons` trong `homeTabs.ts`), không có nút "Luyện tập", tranh hay album; `App.start` không làm gì khi cờ tắt nên không có đường vào `practice`/`result`. Thẻ bài: tên, số câu · độ dài (`formatDuration`), ✓ Đã nghe · N lần, "Nghe" (hoặc "Nghe tiếp" khi có vị trí dừng). Dữ liệu `listens` trong `progress.ts` (`recordListen`, `recordPosition`, `resumePosition`, `LISTEN_XP = 20`), tương thích file cũ và sao lưu. `Sentence.vi?` được đọc và bỏ qua nếu rỗng. Màn `Listen.tsx` hiện chỉ là bản tạm (thẻ audio của trình duyệt + danh sách câu), được thay ở M2. About bỏ phần nguồn tranh khi cờ tắt.
+- [ ] M2 — Trình phát nghe cả bài (`useListenPlayer`, `activeSentenceIndex`, Media Session).

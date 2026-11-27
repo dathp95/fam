@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react'
 import { exportProgressFile, readBackupFile } from '../lib/backupFile.ts'
+import { DICTATION_ENABLED } from '../lib/features.ts'
 import type { Progress } from '../lib/progress.ts'
 import { ABOUT, BACKUP, CONTACT_EMAIL, INSTALL_HINT, mailto } from '../lib/siteInfo.ts'
 
@@ -55,13 +56,17 @@ export function About({ onBack, onDonate, progress, onImportProgress }: Props) {
             {ABOUT.lessonSource.linkLabel}
           </a>
         </p>
-        <p>
-          {ABOUT.pictureSource.text}{' '}
-          <a href={ABOUT.pictureSource.url} {...external}>
-            {ABOUT.pictureSource.linkLabel}
-          </a>
-        </p>
-        <p className="muted">{ABOUT.creditNote}</p>
+        {DICTATION_ENABLED && (
+          <>
+            <p>
+              {ABOUT.pictureSource.text}{' '}
+              <a href={ABOUT.pictureSource.url} {...external}>
+                {ABOUT.pictureSource.linkLabel}
+              </a>
+            </p>
+            <p className="muted">{ABOUT.creditNote}</p>
+          </>
+        )}
       </section>
       <section className="card stack" aria-labelledby="backup-heading">
         <h3 id="backup-heading">{BACKUP.title}</h3>

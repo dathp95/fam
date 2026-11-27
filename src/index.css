@@ -225,3 +225,7 @@ body:has(.album-detail) { overscroll-behavior-x: none; }
 .tabs { display: flex; border-bottom: 1px solid var(--line); }
 .tabs button { flex: 1; min-height: 44px; padding: 10px 8px; margin-bottom: -1px; background: none; border: 0; border-bottom: 3px solid transparent; font-weight: 600; color: var(--muted); cursor: pointer; }
 .tabs button[aria-selected='true'] { color: var(--ink); border-bottom-color: var(--accent); }
+
+.tag.ok { color: var(--ok); border-color: var(--ok); background: var(--ok-bg); }
+.listen-sentences { display: flex; flex-direction: column; gap: 6px; }
+.listen-sentences .vi { color: var(--muted); font-size: 14px; }
