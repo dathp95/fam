@@ -26,6 +26,8 @@ import {
   recordAttempt,
   recordLessonDone,
   recordListen,
+  recordPosition,
+  resumePosition,
   recordPicturePass,
   saveProgress,
   type PictureOutcome,
@@ -40,7 +42,7 @@ type View =
   | { name: 'about' }
   | { name: 'donate'; from: 'home' | 'about' }
   | { name: 'review'; draft: Draft }
-  | { name: 'listen'; lesson: StaticLesson | MediaLesson; source: PlaybackSource }
+  | { name: 'listen'; lesson: StaticLesson | MediaLesson; source: PlaybackSource; startAt: number }
   | { name: 'practice'; lesson: Lesson; source: PlaybackSource; run: number }
   | {
       name: 'result'
@@ -143,7 +145,7 @@ export default function App() {
     setMessage('')
     const source = await loadSource(lesson)
     if (source === undefined) return
-    setView({ name: 'listen', lesson, source })
+    setView({ name: 'listen', lesson, source, startAt: resumePosition(progress, lesson.id) })
   }
 
   async function edit(lesson: MediaLesson) {
@@ -291,7 +293,9 @@ File audio được chuyển vào inbox/lessons/done/, index.json được sao l
           key={view.lesson.id}
           lesson={view.lesson}
           source={view.source}
+          startAt={view.startAt}
           onFinished={() => setProgress((p) => recordListen(p, view.lesson.id))}
+          onPosition={(seconds) => setProgress((p) => recordPosition(p, view.lesson.id, seconds))}
           onBack={goHome}
         />
       )}

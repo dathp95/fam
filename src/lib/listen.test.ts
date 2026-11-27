@@ -1,5 +1,24 @@
-import { describe, expect, it } from 'vitest'
-import { formatDuration } from './listen.ts'
+import { afterEach, describe, expect, it, vi } from 'vitest'
+import {
+  activeSentenceIndex,
+  clampTime,
+  DEFAULT_LISTEN_PREFS,
+  formatDuration,
+  formatSpeed,
+  loadListenPrefs,
+  nextSentenceStart,
+  parseListenPrefs,
+  previousSentenceStart,
+  reachedEnd,
+  saveListenPrefs,
+  SPEEDS,
+} from './listen.ts'
+
+const S = [
+  { start: 1, end: 3 },
+  { start: 4, end: 6 },
+  { start: 6, end: 9 },
+]
 
 describe('formatDuration', () => {
   it('formats seconds as m:ss', () => {
@@ -12,5 +31,146 @@ describe('formatDuration', () => {
     expect(formatDuration(59.6)).toBe('1:00')
     expect(formatDuration(Number.NaN)).toBe('0:00')
     expect(formatDuration(-5)).toBe('0:00')
+  })
+})
+
+describe('activeSentenceIndex', () => {
+  it('is -1 before the first sentence and for bad times', () => {
+    expect(activeSentenceIndex(S, 0)).toBe(-1)
+    expect(activeSentenceIndex(S, 0.99)).toBe(-1)
+    expect(activeSentenceIndex(S, Number.NaN)).toBe(-1)
+    expect(activeSentenceIndex([], 5)).toBe(-1)
+  })
+
+  it('picks the sentence that contains the time, including its start', () => {
+    expect(activeSentenceIndex(S, 1)).toBe(0)
+    expect(activeSentenceIndex(S, 2.9)).toBe(0)
+    expect(activeSentenceIndex(S, 4)).toBe(1)
+    expect(activeSentenceIndex(S, 7)).toBe(2)
+  })
+
+  it('keeps the previous sentence active in a gap', () => {
+    expect(activeSentenceIndex(S, 3)).toBe(0)
+    expect(activeSentenceIndex(S, 3.9)).toBe(0)
+  })
+
+  it('stays on the last sentence after its end', () => {
+    expect(activeSentenceIndex(S, 9)).toBe(2)
+    expect(activeSentenceIndex(S, 500)).toBe(2)
+  })
+
+  it('works for a single sentence and for many (binary search)', () => {
+    expect(activeSentenceIndex([{ start: 0, end: 2 }], 1)).toBe(0)
+    const many = Array.from({ length: 1000 }, (_, i) => ({ start: i * 2, end: i * 2 + 1.5 }))
+    for (const i of [0, 1, 499, 998, 999]) expect(activeSentenceIndex(many, i * 2 + 0.1)).toBe(i)
+    expect(activeSentenceIndex(many, 1999)).toBe(999)
+  })
+})
+
+describe('previousSentenceStart / nextSentenceStart', () => {
+  it('previous restarts the current sentence after a while, otherwise goes to the one before', () => {
+    expect(previousSentenceStart(S, 5.5)).toBe(1) // exactly RESTART_AFTER into sentence 2: still goes back
+    expect(previousSentenceStart(S, 5.9)).toBe(4) // restart
+    expect(previousSentenceStart(S, 4.5)).toBe(1) // just started: the previous one
+    expect(previousSentenceStart(S, 1.2)).toBe(1) // first sentence: its own start
+  })
+
+  it('previous goes to 0 before the first sentence and for no sentences', () => {
+    expect(previousSentenceStart(S, 0.5)).toBe(0)
+    expect(previousSentenceStart([], 3)).toBe(0)
+  })
+
+  it('next goes to the following sentence, from a gap or before the first, and is null at the last', () => {
+    expect(nextSentenceStart(S, 2)).toBe(4)
+    expect(nextSentenceStart(S, 3.5)).toBe(4) // gap: still sentence 1
+    expect(nextSentenceStart(S, 0)).toBe(1) // before the first one
+    expect(nextSentenceStart(S, 8)).toBeNull()
+    expect(nextSentenceStart([], 1)).toBeNull()
+  })
+})
+
+describe('reachedEnd', () => {
+  it('is true from the end of the last sentence', () => {
+    expect(reachedEnd(S, 8.9, 10)).toBe(false)
+    expect(reachedEnd(S, 8.96, 10)).toBe(true)
+    expect(reachedEnd(S, 9.5, 10)).toBe(true)
+  })
+  it('uses the audio length when it ends before the last sentence', () => {
+    expect(reachedEnd(S, 8.99, 8.99)).toBe(true)
+  })
+  it('is false without sentences or for a bad time', () => {
+    expect(reachedEnd([], 5, 10)).toBe(false)
+    expect(reachedEnd(S, Number.NaN, 10)).toBe(false)
+  })
+  it('ignores an unknown duration', () => {
+    expect(reachedEnd(S, 9, 0)).toBe(true)
+    expect(reachedEnd(S, 5, 0)).toBe(false)
+  })
+})
+
+describe('clampTime', () => {
+  it('keeps time inside the audio', () => {
+    expect(clampTime(-3, 10)).toBe(0)
+    expect(clampTime(4, 10)).toBe(4)
+    expect(clampTime(12, 10)).toBe(10)
+    expect(clampTime(12, 0)).toBe(12)
+    expect(clampTime(Number.NaN, 10)).toBe(0)
+  })
+})
+
+describe('speeds', () => {
+  it('formats like the speed list', () => {
+    expect(formatSpeed(1)).toBe('1.0')
+    expect(formatSpeed(2)).toBe('2.0')
+    expect(formatSpeed(0.25)).toBe('0.25')
+    expect(formatSpeed(1.75)).toBe('1.75')
+    expect(formatSpeed(0.9)).toBe('0.9')
+  })
+  it('offers 0.25 to 2.0 in increasing order including normal speed', () => {
+    expect(SPEEDS[0]).toBe(0.25)
+    expect(SPEEDS.at(-1)).toBe(2)
+    expect(SPEEDS).toContain(1)
+    expect([...SPEEDS].sort((a, b) => a - b)).toEqual([...SPEEDS])
+  })
+})
+
+describe('listen prefs', () => {
+  afterEach(() => {
+    vi.unstubAllGlobals()
+  })
+
+  it('default to subtitles on at normal speed', () => {
+    expect(DEFAULT_LISTEN_PREFS).toEqual({ showText: true, showVi: true, rate: 1 })
+    expect(parseListenPrefs(null)).toEqual(DEFAULT_LISTEN_PREFS)
+    expect(parseListenPrefs([])).toEqual(DEFAULT_LISTEN_PREFS)
+  })
+
+  it('keep valid values and replace wrong ones', () => {
+    expect(parseListenPrefs({ showText: false, showVi: false, rate: 1.5 })).toEqual({ showText: false, showVi: false, rate: 1.5 })
+    expect(parseListenPrefs({ showText: 'no', showVi: 1, rate: 3 })).toEqual(DEFAULT_LISTEN_PREFS)
+    expect(parseListenPrefs({ rate: 1.23 }).rate).toBe(1)
+  })
+
+  it('round-trip through localStorage and survive broken storage', () => {
+    const store = new Map<string, string>()
+    vi.stubGlobal('localStorage', {
+      getItem: (k: string) => store.get(k) ?? null,
+      setItem: (k: string, v: string) => void store.set(k, v),
+    })
+    saveListenPrefs({ showText: false, showVi: true, rate: 0.8 })
+    expect(store.has('fam.listen.prefs')).toBe(true)
+    expect(loadListenPrefs()).toEqual({ showText: false, showVi: true, rate: 0.8 })
+    store.set('fam.listen.prefs', '{not json')
+    expect(loadListenPrefs()).toEqual(DEFAULT_LISTEN_PREFS)
+    vi.stubGlobal('localStorage', {
+      getItem: () => {
+        throw new Error('blocked')
+      },
+      setItem: () => {
+        throw new Error('blocked')
+      },
+    })
+    expect(loadListenPrefs()).toEqual(DEFAULT_LISTEN_PREFS)
+    expect(() => saveListenPrefs(DEFAULT_LISTEN_PREFS)).not.toThrow()
   })
 })

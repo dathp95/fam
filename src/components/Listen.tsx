@@ -1,55 +1,365 @@
-import { useEffect, useRef } from 'react'
-import { formatDuration } from '../lib/listen.ts'
-import type { Lesson, PlaybackSource } from '../lib/types.ts'
+import { memo, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { useListenPlayer } from '../hooks/useListenPlayer.ts'
+import {
+  activeSentenceIndex,
+  formatDuration,
+  formatSpeed,
+  loadListenPrefs,
+  nextSentenceStart,
+  previousSentenceStart,
+  reachedEnd,
+  saveListenPrefs,
+  SPEEDS,
+  type ListenPrefs,
+} from '../lib/listen.ts'
+import type { Lesson, PlaybackSource, TimedSentence } from '../lib/types.ts'
 
 interface Props {
   lesson: Lesson
   source: PlaybackSource
-  /** The audio played to the end: counts as one listen. */
+  /** Where to continue from (seconds); 0 starts at the beginning. */
+  startAt: number
+  /** Playback reached the end of the last sentence: counts as one listen. */
   onFinished: () => void
+  /** Where the learner is (seconds); saved so the lesson can be continued. */
+  onPosition: (seconds: number) => void
   onBack: () => void
 }
 
-/**
- * Basic listening screen (Milestone 1): the whole lesson through the browser's own audio controls
- * and the sentence list. Milestone 2 replaces it with the full player.
- */
-export function Listen({ lesson, source, onFinished, onBack }: Props) {
-  const audioRef = useRef<HTMLAudioElement>(null)
+/** After the learner scrolls by hand, auto-scroll stays off for this long. */
+const MANUAL_SCROLL_PAUSE_MS = 3000
 
-  // The source is attached imperatively so a Blob's object URL is created and revoked with the screen.
+const reducedMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
+
+export function Listen({ lesson, source, startAt, onFinished, onPosition, onBack }: Props) {
+  const sentences: TimedSentence[] = useMemo(() => (lesson.kind === 'tts' ? [] : lesson.sentences), [lesson])
+  const [prefs, setPrefs] = useState<ListenPrefs>(loadListenPrefs)
+  const [speedOpen, setSpeedOpen] = useState(false)
+  const [showJump, setShowJump] = useState(false)
+
+  // A listen is counted once per pass: it re-arms when the learner goes back before the last sentence.
+  const finished = useRef(false)
+  const save = useCallback(
+    (seconds: number) => {
+      if (!finished.current) onPosition(seconds)
+    },
+    [onPosition],
+  )
+  const player = useListenPlayer(source, { rate: prefs.rate, startAt, onSave: save })
+  const { time, duration, playing } = player
+
+  const active = useMemo(() => activeSentenceIndex(sentences, time), [sentences, time])
+  const hasVi = sentences.some((s) => s.vi)
+
   useEffect(() => {
-    const el = audioRef.current
-    if (!el || source === null) return
-    const isBlob = typeof source !== 'string'
-    const url = isBlob ? URL.createObjectURL(source) : source
-    el.src = url
-    return () => {
-      el.pause()
-      el.removeAttribute('src')
-      el.load()
-      if (isBlob) URL.revokeObjectURL(url)
+    if (reachedEnd(sentences, time, duration)) {
+      if (!finished.current) {
+        finished.current = true
+        onFinished()
+      }
+    } else if (finished.current && sentences.length > 0 && time < sentences[sentences.length - 1].start) {
+      finished.current = false
     }
-  }, [source])
+  }, [sentences, time, duration, onFinished])
+
+  function updatePrefs(patch: Partial<ListenPrefs>) {
+    const next = { ...prefs, ...patch }
+    setPrefs(next)
+    saveListenPrefs(next)
+  }
+
+  // ---- auto-scroll to the active sentence, unless the learner scrolled by hand a moment ago
+  const listRef = useRef<HTMLOListElement>(null)
+  const manualUntil = useRef(0)
+
+  const scrollToActive = useCallback((smooth: boolean) => {
+    const row = listRef.current?.querySelector<HTMLElement>('[data-active="true"]')
+    row?.scrollIntoView({ block: 'center', behavior: smooth && !reducedMotion() ? 'smooth' : 'auto' })
+  }, [])
+
+  useEffect(() => {
+    const onUser = () => {
+      manualUntil.current = Date.now() + MANUAL_SCROLL_PAUSE_MS
+      setShowJump(true)
+    }
+    window.addEventListener('wheel', onUser, { passive: true })
+    window.addEventListener('touchmove', onUser, { passive: true })
+    return () => {
+      window.removeEventListener('wheel', onUser)
+      window.removeEventListener('touchmove', onUser)
+    }
+  }, [])
+
+  useEffect(() => {
+    if (active < 0 || Date.now() < manualUntil.current) return
+    scrollToActive(true)
+    const id = window.setTimeout(() => setShowJump(false), 0) // auto-scroll is back: no jump button needed
+    return () => window.clearTimeout(id)
+  }, [active, scrollToActive])
+
+  function backToActive() {
+    manualUntil.current = 0
+    setShowJump(false)
+    scrollToActive(true)
+  }
+
+  const playSentence = useCallback((i: number) => player.playFrom(sentences[i].start), [player, sentences])
+  const goPrevious = () => player.playFrom(previousSentenceStart(sentences, time))
+  const goNext = () => {
+    const to = nextSentenceStart(sentences, time)
+    if (to !== null) player.playFrom(to)
+  }
+
+  // Latest handlers for the keyboard and lock-screen callbacks, which are registered only once.
+  const latest = useRef({ toggle: player.toggle, skip: player.skip, goPrevious, goNext })
+  useEffect(() => {
+    latest.current = { toggle: player.toggle, skip: player.skip, goPrevious, goNext }
+  })
+
+  // ---- keyboard: Space plays/pauses, ← / → previous / next sentence
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.altKey || e.ctrlKey || e.metaKey) return
+      const t = e.target as HTMLElement | null
+      if (t?.closest('button, input, select, textarea, [role="tab"]')) return
+      if (e.key === ' ') {
+        e.preventDefault()
+        latest.current.toggle()
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault()
+        latest.current.goPrevious()
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault()
+        latest.current.goNext()
+      }
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [])
+
+  // ---- lock-screen controls (title, play/pause, back/forward) when the browser has them
+  useEffect(() => {
+    if (!('mediaSession' in navigator)) return
+    const ms = navigator.mediaSession
+    try {
+      ms.metadata = new MediaMetadata({ title: lesson.title, artist: 'FAM' })
+      ms.setActionHandler('play', () => latest.current.toggle())
+      ms.setActionHandler('pause', () => latest.current.toggle())
+      ms.setActionHandler('seekbackward', () => latest.current.skip(-5))
+      ms.setActionHandler('seekforward', () => latest.current.skip(5))
+      ms.setActionHandler('previoustrack', () => latest.current.goPrevious())
+      ms.setActionHandler('nexttrack', () => latest.current.goNext())
+    } catch {
+      /* some actions are not supported everywhere */
+    }
+    return () => {
+      for (const a of ['play', 'pause', 'seekbackward', 'seekforward', 'previoustrack', 'nexttrack'] as const) {
+        try {
+          ms.setActionHandler(a, null)
+        } catch {
+          /* ignore */
+        }
+      }
+      ms.metadata = null
+    }
+  }, [lesson.title])
+
+  useEffect(() => {
+    if (!('mediaSession' in navigator) || !(duration > 0)) return
+    try {
+      navigator.mediaSession.setPositionState({ duration, position: Math.min(time, duration), playbackRate: prefs.rate })
+    } catch {
+      /* ignore */
+    }
+  }, [time, duration, prefs.rate])
+
+  const total = duration || (lesson.kind === 'tts' ? 0 : lesson.duration)
 
   return (
-    <div className="stack">
-      <button className="btn" onClick={onBack}>
-        ← Về danh sách
-      </button>
-      <h2>{lesson.title}</h2>
-      <span className="muted">
-        {lesson.sentences.length} câu · {formatDuration(lesson.kind === 'tts' ? 0 : lesson.duration)}
-      </span>
-      <audio ref={audioRef} controls preload="auto" onEnded={onFinished} style={{ width: '100%' }} />
-      <ol className="listen-sentences">
-        {lesson.sentences.map((s) => (
-          <li key={s.id}>
-            {s.text}
-            {s.vi && <div className="vi">{s.vi}</div>}
-          </li>
+    <div className="stack listen">
+      <div className="listen-head">
+        <button className="btn" onClick={onBack}>
+          ← Về danh sách
+        </button>
+        <h2>{lesson.title}</h2>
+      </div>
+
+      <div className="listen-prefs" role="group" aria-label="Phụ đề">
+        <button className="btn chip" aria-pressed={prefs.showText} onClick={() => updatePrefs({ showText: !prefs.showText })}>
+          Phụ đề English
+        </button>
+        {hasVi && (
+          <button className="btn chip" aria-pressed={prefs.showVi} onClick={() => updatePrefs({ showVi: !prefs.showVi })}>
+            Tiếng Việt
+          </button>
+        )}
+      </div>
+
+      {player.failed && (
+        <p className="err" role="alert">
+          Không phát được audio của bài này.{' '}
+          <button className="btn" onClick={player.retry}>
+            Thử lại
+          </button>
+        </p>
+      )}
+
+      <ol className="sentence-list" ref={listRef}>
+        {sentences.map((s, i) => (
+          <SentenceRow
+            key={s.id}
+            index={i}
+            sentence={s}
+            active={i === active}
+            showText={prefs.showText}
+            showVi={prefs.showVi}
+            onPlay={playSentence}
+          />
         ))}
       </ol>
+
+      {showJump && active >= 0 && (
+        <button className="btn primary jump-btn" onClick={backToActive}>
+          Về câu đang phát
+        </button>
+      )}
+
+      <div className="listen-bar" role="group" aria-label="Điều khiển phát">
+        {speedOpen && (
+          <SpeedMenu
+            rate={prefs.rate}
+            onPick={(rate) => {
+              updatePrefs({ rate })
+              setSpeedOpen(false)
+            }}
+            onClose={() => setSpeedOpen(false)}
+          />
+        )}
+        <div className="listen-chips">
+          <button className="btn chip" aria-haspopup="listbox" aria-expanded={speedOpen} onClick={() => setSpeedOpen((o) => !o)}>
+            Tốc độ: {formatSpeed(prefs.rate)}
+          </button>
+          <span className="chip time">
+            {formatDuration(time)} / {formatDuration(total)}
+          </span>
+        </div>
+        <input
+          className="seek"
+          type="range"
+          min={0}
+          max={total || 1}
+          step={0.1}
+          value={Math.min(time, total || 1)}
+          aria-label="Vị trí phát"
+          aria-valuetext={`${formatDuration(time)} trên ${formatDuration(total)}`}
+          onChange={(e) => player.seek(Number(e.target.value))}
+        />
+        <div className="listen-controls">
+          <ControlButton label="Câu trước" onClick={goPrevious}>
+            <Icon d="M6 5h2v14H6zM20 5v14L9 12z" />
+          </ControlButton>
+          <ControlButton label="Lùi 5 giây" onClick={() => player.skip(-5)}>
+            <span className="skip">−5</span>
+          </ControlButton>
+          <ControlButton label={playing ? 'Tạm dừng' : 'Phát'} big onClick={player.toggle}>
+            {playing ? <Icon d="M7 5h4v14H7zM13 5h4v14h-4z" /> : <Icon d="M8 5v14l11-7z" />}
+          </ControlButton>
+          <ControlButton label="Tiến 5 giây" onClick={() => player.skip(5)}>
+            <span className="skip">+5</span>
+          </ControlButton>
+          <ControlButton label="Câu sau" onClick={goNext}>
+            <Icon d="M16 5h2v14h-2zM4 5v14l11-7z" />
+          </ControlButton>
+        </div>
+      </div>
+    </div>
+  )
+}
+
+function Icon({ d }: { d: string }) {
+  return (
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d={d} />
+    </svg>
+  )
+}
+
+function ControlButton({ label, big, onClick, children }: { label: string; big?: boolean; onClick: () => void; children: ReactNode }) {
+  return (
+    <button className={`ctl${big ? ' big' : ''}`} aria-label={label} title={label} onClick={onClick}>
+      {children}
+    </button>
+  )
+}
+
+const SentenceRow = memo(function SentenceRow({
+  index,
+  sentence,
+  active,
+  showText,
+  showVi,
+  onPlay,
+}: {
+  index: number
+  sentence: TimedSentence
+  active: boolean
+  showText: boolean
+  showVi: boolean
+  onPlay: (index: number) => void
+}) {
+  return (
+    <li>
+      <button
+        className={`sentence-row${active ? ' active' : ''}`}
+        data-active={active}
+        aria-current={active ? 'true' : undefined}
+        aria-label={`Nghe câu ${index + 1}`}
+        onClick={() => onPlay(index)}
+      >
+        <span className="replay" aria-hidden="true">
+          ↺
+        </span>
+        <span className="sentence-text">
+          {showText ? <span className="en">{sentence.text}</span> : <span className="en muted">Câu {index + 1}</span>}
+          {showVi && sentence.vi && <span className="vi">{sentence.vi}</span>}
+        </span>
+      </button>
+    </li>
+  )
+})
+
+/** The list of speeds: tap one to pick it; a tap outside or Escape closes it. */
+function SpeedMenu({ rate, onPick, onClose }: { rate: number; onPick: (rate: number) => void; onClose: () => void }) {
+  const ref = useRef<HTMLDivElement>(null)
+  const closeRef = useRef(onClose)
+  useEffect(() => {
+    closeRef.current = onClose
+  })
+  useEffect(() => {
+    const onDown = (e: Event) => {
+      const target = e.target as HTMLElement
+      if (!ref.current?.contains(target) && !target.closest?.('[aria-haspopup="listbox"]')) closeRef.current()
+    }
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') closeRef.current()
+    }
+    document.addEventListener('pointerdown', onDown)
+    document.addEventListener('keydown', onKey)
+    const menu = ref.current
+    const on = menu?.querySelector<HTMLElement>('[aria-selected="true"]')
+    if (menu && on) menu.scrollTop = on.offsetTop - menu.clientHeight / 2 + on.clientHeight / 2 // only the list scrolls, not the page
+    return () => {
+      document.removeEventListener('pointerdown', onDown)
+      document.removeEventListener('keydown', onKey)
+    }
+  }, [])
+  return (
+    <div className="speed-menu" role="listbox" aria-label="Tốc độ phát" ref={ref}>
+      {[...SPEEDS].reverse().map((r) => (
+        <button key={r} role="option" aria-selected={r === rate} className={r === rate ? 'on' : ''} onClick={() => onPick(r)}>
+          Tốc độ: {formatSpeed(r)}
+        </button>
+      ))}
     </div>
   )
 }

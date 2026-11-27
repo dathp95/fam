@@ -1,7 +1,113 @@
-/** Pure helpers of the listening mode. */
+/** Pure helpers of the listening mode (no React, no DOM except the small prefs storage). */
+
+import type { TimedSentence } from './types.ts'
 
 /** Seconds as "m:ss" (e.g. 95 -> "1:35"); bad input gives "0:00". */
 export function formatDuration(seconds: number): string {
   const total = Number.isFinite(seconds) && seconds > 0 ? Math.round(seconds) : 0
   return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, '0')}`
+}
+
+type Timed = Pick<TimedSentence, 'start' | 'end'>
+
+/**
+ * Index of the sentence to highlight at `time` (seconds): the last sentence that has started.
+ * A gap between two sentences keeps the previous one active; after the last sentence the last one
+ * stays active; before the first one (or for a bad time) it is -1. Sentences must be sorted by start.
+ */
+export function activeSentenceIndex(sentences: readonly Timed[], time: number): number {
+  if (!Number.isFinite(time)) return -1
+  let lo = 0
+  let hi = sentences.length - 1
+  let found = -1
+  while (lo <= hi) {
+    const mid = (lo + hi) >> 1
+    if (sentences[mid].start <= time) {
+      found = mid
+      lo = mid + 1
+    } else {
+      hi = mid - 1
+    }
+  }
+  return found
+}
+
+/** Pressing "previous" more than this many seconds into a sentence restarts that sentence. */
+export const RESTART_AFTER = 1.5
+
+/** Where "previous sentence" goes: the start of the current sentence if it has played a while, else of the one before. */
+export function previousSentenceStart(sentences: readonly Timed[], time: number): number {
+  if (sentences.length === 0) return 0
+  const i = activeSentenceIndex(sentences, time)
+  if (i < 0) return 0
+  if (time - sentences[i].start > RESTART_AFTER || i === 0) return sentences[i].start
+  return sentences[i - 1].start
+}
+
+/** Where "next sentence" goes: the start of the following sentence, or null when already at the last one. */
+export function nextSentenceStart(sentences: readonly Timed[], time: number): number | null {
+  const i = activeSentenceIndex(sentences, time)
+  return i + 1 < sentences.length ? sentences[i + 1].start : null
+}
+
+/** True once playback has reached the end of the last sentence (or of the audio, if that comes first). */
+export function reachedEnd(sentences: readonly Timed[], time: number, duration: number): boolean {
+  if (sentences.length === 0 || !Number.isFinite(time)) return false
+  const last = sentences[sentences.length - 1].end
+  const end = Number.isFinite(duration) && duration > 0 ? Math.min(last, duration) : last
+  return time >= end - 0.05
+}
+
+/** `time + delta` kept inside [0, duration] (duration 0/unknown: only the lower bound). */
+export function clampTime(time: number, duration: number): number {
+  const t = Math.max(0, Number.isFinite(time) ? time : 0)
+  return Number.isFinite(duration) && duration > 0 ? Math.min(t, duration) : t
+}
+
+/** Playback speeds offered in the speed list (fastest first is how the list is shown). */
+export const SPEEDS: readonly number[] = [0.25, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4, 1.5, 1.75, 2]
+
+/** "1" -> "1.0", "1.75" -> "1.75". */
+export const formatSpeed = (rate: number): string => (Number.isInteger(rate) ? rate.toFixed(1) : String(rate))
+
+// ---------------------------------------------------------------- preferences (fam.listen.prefs)
+
+export interface ListenPrefs {
+  /** Show the English text of each sentence. */
+  showText: boolean
+  /** Show the Vietnamese subtitle (only where a sentence has one). */
+  showVi: boolean
+  /** Playback speed, one of SPEEDS. */
+  rate: number
+}
+
+export const DEFAULT_LISTEN_PREFS: ListenPrefs = { showText: true, showVi: true, rate: 1 }
+
+const PREFS_KEY = 'fam.listen.prefs'
+
+/** Sanitise any value into valid prefs: wrong types fall back to the defaults. Never throws. */
+export function parseListenPrefs(raw: unknown): ListenPrefs {
+  if (typeof raw !== 'object' || raw === null || Array.isArray(raw)) return { ...DEFAULT_LISTEN_PREFS }
+  const r = raw as Record<string, unknown>
+  return {
+    showText: typeof r.showText === 'boolean' ? r.showText : DEFAULT_LISTEN_PREFS.showText,
+    showVi: typeof r.showVi === 'boolean' ? r.showVi : DEFAULT_LISTEN_PREFS.showVi,
+    rate: typeof r.rate === 'number' && SPEEDS.includes(r.rate) ? r.rate : DEFAULT_LISTEN_PREFS.rate,
+  }
+}
+
+export function loadListenPrefs(): ListenPrefs {
+  try {
+    return parseListenPrefs(JSON.parse(localStorage.getItem(PREFS_KEY) ?? 'null'))
+  } catch {
+    return { ...DEFAULT_LISTEN_PREFS }
+  }
+}
+
+export function saveListenPrefs(prefs: ListenPrefs): void {
+  try {
+    localStorage.setItem(PREFS_KEY, JSON.stringify(prefs))
+  } catch {
+    /* storage may be full or disabled */
+  }
 }
