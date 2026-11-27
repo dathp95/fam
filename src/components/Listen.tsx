@@ -36,6 +36,8 @@ export function Listen({ lesson, source, startAt, onFinished, onPosition, onBack
   const [prefs, setPrefs] = useState<ListenPrefs>(loadListenPrefs)
   const [speedOpen, setSpeedOpen] = useState(false)
   const [showJump, setShowJump] = useState(false)
+  /** Sentences whose text the learner revealed with the eye button while subtitles are off. */
+  const [revealed, setRevealed] = useState<ReadonlySet<number>>(new Set())
 
   // A listen is counted once per pass: it re-arms when the learner goes back before the last sentence.
   const finished = useRef(false)
@@ -66,7 +68,16 @@ export function Listen({ lesson, source, startAt, onFinished, onPosition, onBack
     const next = { ...prefs, ...patch }
     setPrefs(next)
     saveListenPrefs(next)
+    if (patch.showText !== undefined || patch.showVi !== undefined) setRevealed(new Set()) // the switches decide again
   }
+
+  const toggleReveal = useCallback((i: number) => {
+    setRevealed((set) => {
+      const next = new Set(set)
+      if (!next.delete(i)) next.add(i)
+      return next
+    })
+  }, [])
 
   // ---- auto-scroll to the active sentence, unless the learner scrolled by hand a moment ago
   const listRef = useRef<HTMLOListElement>(null)
@@ -213,7 +224,9 @@ export function Listen({ lesson, source, startAt, onFinished, onPosition, onBack
             active={i === active}
             showText={prefs.showText}
             showVi={prefs.showVi}
+            revealed={revealed.has(i)}
             onPlay={playSentence}
+            onToggleReveal={toggleReveal}
           />
         ))}
       </ol>
@@ -298,35 +311,57 @@ const SentenceRow = memo(function SentenceRow({
   active,
   showText,
   showVi,
+  revealed,
   onPlay,
+  onToggleReveal,
 }: {
   index: number
   sentence: TimedSentence
   active: boolean
   showText: boolean
   showVi: boolean
+  /** The learner revealed this sentence with the eye button (shows English and Vietnamese). */
+  revealed: boolean
   onPlay: (index: number) => void
+  onToggleReveal: (index: number) => void
 }) {
+  const text = showText || revealed
+  const vi = showVi || revealed
+  // The eye only matters when something of this sentence is hidden by the switches.
+  const canReveal = !showText || (!showVi && !!sentence.vi)
   return (
-    <li>
-      <button
-        className={`sentence-row${active ? ' active' : ''}`}
-        data-active={active}
-        aria-current={active ? 'true' : undefined}
-        aria-label={`Nghe câu ${index + 1}`}
-        onClick={() => onPlay(index)}
-      >
-        <span className="replay" aria-hidden="true">
-          ↺
-        </span>
-        <span className="sentence-text">
-          {showText ? <span className="en">{sentence.text}</span> : <span className="en muted">Câu {index + 1}</span>}
-          {showVi && sentence.vi && <span className="vi">{sentence.vi}</span>}
-        </span>
+    <li className={`sentence-row${active ? ' active' : ''}`} data-active={active} aria-current={active ? 'true' : undefined}>
+      <button className="replay" aria-label={`Nghe câu ${index + 1}`} title="Nghe câu này" onClick={() => onPlay(index)}>
+        ↺
       </button>
+      <button className="sentence-text" onClick={() => onPlay(index)} tabIndex={-1}>
+        {text ? <span className="en">{sentence.text}</span> : <span className="en muted">Câu {index + 1}</span>}
+        {vi && sentence.vi && <span className="vi">{sentence.vi}</span>}
+      </button>
+      {canReveal && (
+        <button
+          className="eye"
+          aria-label={revealed ? `Ẩn phụ đề câu ${index + 1}` : `Hiện phụ đề câu ${index + 1}`}
+          aria-pressed={revealed}
+          title={revealed ? 'Ẩn phụ đề câu này' : 'Hiện phụ đề câu này'}
+          onClick={() => onToggleReveal(index)}
+        >
+          <EyeIcon off={revealed} />
+        </button>
+      )}
     </li>
   )
 })
+
+function EyeIcon({ off }: { off: boolean }) {
+  return (
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" />
+      <circle cx="12" cy="12" r="3" />
+      {off && <path d="M4 4l16 16" />}
+    </svg>
+  )
+}
 
 /** The list of speeds: tap one to pick it; a tap outside or Escape closes it. */
 function SpeedMenu({ rate, onPick, onClose }: { rate: number; onPick: (rate: number) => void; onClose: () => void }) {
