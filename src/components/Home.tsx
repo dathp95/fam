@@ -203,7 +203,7 @@ export function Home({
       {catalog && !catalog.error && levels.length === 0 && <p className="muted">Chưa có bài có sẵn.</p>}
       {levels.map((g) => (
         <div className="stack" key={g.name}>
-          {(levels.length > 1 || activeFolder) && <h3 className="group-title">{g.name}</h3>}
+          {levels.length > 1 && !activeFolder && <h3 className="group-title">{g.name}</h3>}
           {g.lessons.map(rowFor)}
         </div>
       ))}
@@ -339,27 +339,27 @@ export function Home({
 
         {(tab === 'lessons' || tab === 'listen') && (
           <>
-            {tab === 'listen' && !dictation && activeFolder && (
+            {tab === 'listen' && ((!dictation && activeFolder) || listenable.length > 1) && (
               <div className="row">
-                <button className="btn chip" aria-label={`Bỏ lọc thư mục ${activeFolder}, xem tất cả`} title="Xem tất cả" onClick={() => openFolder(null)}>
-                  {activeFolder} <XIcon size={16} />
-                </button>
-              </div>
-            )}
-            {tab === 'listen' && listenable.length > 1 && (
-              <div className="row">
-                <button
-                  className="btn chip icon-chip"
-                  aria-pressed={selecting}
-                  aria-label={selecting ? 'Xong, thoát chế độ chọn bài' : 'Chọn nhiều bài để nghe liền'}
-                  title={selecting ? 'Xong' : 'Chọn nhiều bài để nghe liền'}
-                  onClick={() => {
-                    setSelecting(!selecting)
-                    setSelected(new Set())
-                  }}
-                >
-                  {selecting ? <CheckIcon /> : <ListChecksIcon />}
-                </button>
+                {!dictation && activeFolder && (
+                  <button className="btn chip" aria-label={`Bỏ lọc thư mục ${activeFolder}, xem tất cả`} title="Xem tất cả" onClick={() => openFolder(null)}>
+                    {activeFolder} <XIcon size={16} />
+                  </button>
+                )}
+                {listenable.length > 1 && (
+                  <button
+                    className="btn chip icon-chip"
+                    aria-pressed={selecting}
+                    aria-label={selecting ? 'Xong, thoát chế độ chọn bài' : 'Chọn nhiều bài để nghe liền'}
+                    title={selecting ? 'Xong' : 'Chọn nhiều bài để nghe liền'}
+                    onClick={() => {
+                      setSelecting(!selecting)
+                      setSelected(new Set())
+                    }}
+                  >
+                    {selecting ? <CheckIcon /> : <ListChecksIcon />}
+                  </button>
+                )}
               </div>
             )}
             {sourcesSection}
