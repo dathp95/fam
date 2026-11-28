@@ -9,19 +9,21 @@ import type { TimedSentence } from './types.ts'
 export interface SubLanguage {
   /** Code stored in the lesson JSON (BCP 47 style, lower case). */
   id: string
-  /** Name shown to learners, in the language itself. */
+  /** Name of the language, in the language itself (admin lists, screen readers). */
   label: string
+  /** Two-letter tag shown on the learner's subtitle button. */
+  short: string
 }
 
 /** Languages offered for editing. To add one, append it here: nothing else needs to change. */
 export const SUB_LANGUAGES: readonly SubLanguage[] = [
-  { id: 'vi', label: 'Tiếng Việt' },
-  { id: 'zh', label: '中文' },
-  { id: 'fr', label: 'Français' },
-  { id: 'ja', label: '日本語' },
-  { id: 'ko', label: '한국어' },
-  { id: 'es', label: 'Español' },
-  { id: 'de', label: 'Deutsch' },
+  { id: 'vi', label: 'Tiếng Việt', short: 'VN' },
+  { id: 'zh', label: '中文', short: 'CH' },
+  { id: 'fr', label: 'Français', short: 'FR' },
+  { id: 'ja', label: '日本語', short: 'JP' },
+  { id: 'ko', label: '한국어', short: 'KR' },
+  { id: 'es', label: 'Español', short: 'ES' },
+  { id: 'de', label: 'Deutsch', short: 'DE' },
 ]
 
 /** Language codes as stored in the data: "vi", "zh", "pt-br". */
@@ -31,6 +33,9 @@ const CODE = /^[a-z]{2,3}(?:-[a-z0-9]{2,8})?$/
 export function subLabel(id: string): string {
   return SUB_LANGUAGES.find((l) => l.id === id)?.label ?? id.toUpperCase()
 }
+
+/** The tag on the subtitle button: "VN", "CH"…; an unknown code is shown in upper case. */
+export const subShort = (id: string): string => SUB_LANGUAGES.find((l) => l.id === id)?.short ?? id.toUpperCase()
 
 const nonBlank = (v: unknown): v is string => typeof v === 'string' && v.trim() !== ''
 

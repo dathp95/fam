@@ -3,17 +3,20 @@ import { useListenPlayer } from '../hooks/useListenPlayer.ts'
 import {
   activeSentenceIndex,
   formatDuration,
+  formatCountdown,
   formatRate,
   loadListenPrefs,
   nextSentenceStart,
   previousSentenceStart,
   reachedEnd,
   saveListenPrefs,
+  sleepRemaining,
+  SLEEP_MINUTES,
   SPEEDS,
   type ListenPrefs,
 } from '../lib/listen.ts'
 import { afterEnd, makeOrder, nextRepeat, positionOf, repeatFor, REPEAT_LABEL, stepPosition } from '../lib/playlist.ts'
-import { availableSubLangs, subLabel, subText } from '../lib/subtitles.ts'
+import { availableSubLangs, subLabel, subShort, subText } from '../lib/subtitles.ts'
 import type { MediaLesson, PlaybackSource, StaticLesson, TimedSentence } from '../lib/types.ts'
 
 type LessonItem = StaticLesson | MediaLesson
@@ -204,10 +207,32 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   }
 
   // Latest handlers for the keyboard and lock-screen callbacks, which are registered only once.
-  const latest = useRef({ toggle: player.toggle, skip: player.skip, goPrevious, goNext, goStep: (_dir: 1 | -1) => {}, many: false })
+  const latest = useRef({ toggle: player.toggle, pause: player.pause, skip: player.skip, goPrevious, goNext, goStep: (_dir: 1 | -1) => {}, many: false })
   useEffect(() => {
-    latest.current = { toggle: player.toggle, skip: player.skip, goPrevious, goNext, goStep: (dir: 1 | -1) => queueHandlers.current.goStep(dir), many: queue.length > 1 }
+    latest.current = { toggle: player.toggle, pause: player.pause, skip: player.skip, goPrevious, goNext, goStep: (dir: 1 | -1) => queueHandlers.current.goStep(dir), many: queue.length > 1 }
   })
+
+  // ---- sleep timer: playback pauses by itself when the time is up
+  const [sleep, setSleep] = useState<{ minutes: number; endsAt: number } | null>(null)
+  const [sleepLeft, setSleepLeft] = useState(0)
+  const [sleepOpen, setSleepOpen] = useState(false)
+  useEffect(() => {
+    if (!sleep) return
+    const check = () => {
+      const left = sleepRemaining(sleep.endsAt, Date.now())
+      if (left <= 0) {
+        latest.current.pause()
+        setSleep(null)
+      }
+      setSleepLeft(left)
+    }
+    const first = window.setTimeout(check, 0)
+    const id = window.setInterval(check, 1000)
+    return () => {
+      window.clearTimeout(first)
+      window.clearInterval(id)
+    }
+  }, [sleep])
 
   // ---- keyboard: Space plays/pauses, ← / → previous / next sentence
   useEffect(() => {
@@ -283,9 +308,15 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
         )}
       </div>
 
-      <div className="listen-prefs" role="group" aria-label="Phụ đề">
-        <button className="btn chip" aria-pressed={prefs.showText} onClick={() => updatePrefs({ showText: !prefs.showText })}>
-          Phụ đề English
+      <div className="listen-prefs" role="group" aria-label="Phụ đề và hẹn giờ">
+        <button
+          className="btn chip"
+          aria-pressed={prefs.showText}
+          aria-label="Phụ đề English"
+          title="Phụ đề English"
+          onClick={() => updatePrefs({ showText: !prefs.showText })}
+        >
+          EN
         </button>
         {subLangs.map((code) => {
           const on = prefs.showSub && subLang === code
@@ -294,12 +325,40 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
               key={code}
               className="btn chip"
               aria-pressed={on}
+              aria-label={`Phụ đề ${subLabel(code)}`}
+              title={`Phụ đề ${subLabel(code)}`}
               onClick={() => updatePrefs(on ? { showSub: false } : { subLang: code, showSub: true })}
             >
-              {subLabel(code)}
+              {subShort(code)}
             </button>
           )
         })}
+        <div className="sleep-wrap">
+          <button
+            className="btn chip sleep-btn"
+            data-menu="sleep"
+            aria-pressed={sleep !== null}
+            aria-haspopup="listbox"
+            aria-expanded={sleepOpen}
+            aria-label={sleep ? `Hẹn giờ tắt: còn ${formatCountdown(sleepLeft)}` : 'Hẹn giờ tắt'}
+            title="Hẹn giờ tắt"
+            onClick={() => setSleepOpen((o) => !o)}
+          >
+            <ClockIcon />
+            {sleep && <span className="sleep-left">{formatCountdown(sleepLeft)}</span>}
+          </button>
+          {sleepOpen && (
+            <SleepMenu
+              minutes={sleep?.minutes ?? null}
+              onPick={(minutes) => {
+                setSleep(minutes === null ? null : { minutes, endsAt: Date.now() + minutes * 60_000 })
+                setSleepLeft(minutes === null ? 0 : minutes * 60_000)
+                setSleepOpen(false)
+              }}
+              onClose={() => setSleepOpen(false)}
+            />
+          )}
+        </div>
       </div>
 
       {queueError && (
@@ -335,8 +394,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       </ol>
 
       {showJump && active >= 0 && (
-        <button className="btn primary jump-btn" onClick={backToActive}>
-          Về câu đang phát
+        <button className="btn primary jump-btn" aria-label="Về câu đang phát" title="Về câu đang phát" onClick={backToActive}>
+          <LocateIcon />
         </button>
       )}
 
@@ -354,6 +413,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
         <div className="listen-seekrow">
           <button
             className="speed-btn"
+            data-menu="speed"
             aria-haspopup="listbox"
             aria-expanded={speedOpen}
             aria-label={`Tốc độ phát ${formatRate(prefs.rate)}`}
@@ -468,6 +528,26 @@ function LineIcon({ children }: { children: ReactNode }) {
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       {children}
     </svg>
+  )
+}
+
+function ClockIcon() {
+  return (
+    <LineIcon>
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 7v5l3 2" />
+    </LineIcon>
+  )
+}
+
+/** "Back to the sentence being played". */
+function LocateIcon() {
+  return (
+    <LineIcon>
+      <circle cx="12" cy="12" r="7" />
+      <circle cx="12" cy="12" r="2" />
+      <path d="M12 1v4M12 19v4M1 12h4M19 12h4" />
+    </LineIcon>
   )
 }
 
@@ -587,7 +667,7 @@ function SpeedMenu({ rate, onPick, onClose }: { rate: number; onPick: (rate: num
   useEffect(() => {
     const onDown = (e: Event) => {
       const target = e.target as HTMLElement
-      if (!ref.current?.contains(target) && !target.closest?.('[aria-haspopup="listbox"]')) closeRef.current()
+      if (!ref.current?.contains(target) && !target.closest?.('[data-menu="speed"]')) closeRef.current()
     }
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') closeRef.current()
@@ -607,6 +687,42 @@ function SpeedMenu({ rate, onPick, onClose }: { rate: number; onPick: (rate: num
       {[...SPEEDS].reverse().map((r) => (
         <button key={r} role="option" aria-selected={r === rate} className={r === rate ? 'on' : ''} onClick={() => onPick(r)}>
           {formatRate(r)}
+        </button>
+      ))}
+    </div>
+  )
+}
+
+/** The sleep timer choices: off, or listen for 5 / 10 / 15… more minutes. */
+function SleepMenu({ minutes, onPick, onClose }: { minutes: number | null; onPick: (minutes: number | null) => void; onClose: () => void }) {
+  const ref = useRef<HTMLDivElement>(null)
+  const closeRef = useRef(onClose)
+  useEffect(() => {
+    closeRef.current = onClose
+  })
+  useEffect(() => {
+    const onDown = (e: Event) => {
+      const target = e.target as HTMLElement
+      if (!ref.current?.contains(target) && !target.closest?.('[data-menu="sleep"]')) closeRef.current()
+    }
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') closeRef.current()
+    }
+    document.addEventListener('pointerdown', onDown)
+    document.addEventListener('keydown', onKey)
+    return () => {
+      document.removeEventListener('pointerdown', onDown)
+      document.removeEventListener('keydown', onKey)
+    }
+  }, [])
+  return (
+    <div className="sleep-menu" role="listbox" aria-label="Hẹn giờ tắt" ref={ref}>
+      <button role="option" aria-selected={minutes === null} className={minutes === null ? 'on' : ''} onClick={() => onPick(null)}>
+        Tắt hẹn giờ
+      </button>
+      {SLEEP_MINUTES.map((m) => (
+        <button key={m} role="option" aria-selected={m === minutes} className={m === minutes ? 'on' : ''} onClick={() => onPick(m)}>
+          {m} phút
         </button>
       ))}
     </div>

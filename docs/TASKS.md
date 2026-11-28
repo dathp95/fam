@@ -356,3 +356,9 @@ Quyết định (Milestone 0): bỏ Albums, Home chỉ có tab "Nghe" | "Gần �
 - Thanh điều khiển chỉ dùng biểu tượng (không chữ): Ngẫu nhiên, Bài trước, Lùi 5 giây, Phát/Tạm dừng, Tiến 5 giây, Bài sau, Lặp (biểu tượng có số 1 khi lặp một bài). Nút bật thì đổi sang màu nhấn; tên đầy đủ nằm ở `aria-label` và tooltip. Khi nghe một bài lẻ, hai nút trước/sau chuyển câu (nhãn "Câu trước/Câu sau") và nút Ngẫu nhiên ẩn; khi nghe danh sách chúng chuyển bài (mờ đi khi không còn bài).
 
 - Tốc độ là nút biểu tượng viền bo góc ghi "1x", "1.5x", "0.25x" ở bên trái; thanh tua ở giữa; thời gian "đã phát / tổng" ở bên phải (một hàng); bấm nút tốc độ mở danh sách 0.25x–2x phía trên. Bộ nút biểu tượng điều khiển nằm hàng dưới. (`formatRate` thay cho `formatSpeed`.)
+
+## Task L — ưu tiên biểu tượng, EN/VN/CH, hẹn giờ tắt
+
+- Nguyên tắc mới (ghi ở README): giao diện ưu tiên biểu tượng để tối giản; chữ nằm ở `aria-label` và tooltip.
+- Nút "Về câu đang phát" thành biểu tượng tròn (◎, `LocateIcon`). Nút phụ đề: `EN` cho English, mã hai chữ cái cho ngôn ngữ dịch (`short` trong `SUB_LANGUAGES`: VN, CH, FR, JP, KR, ES, DE; mã lạ viết hoa; `subShort`). Admin vẫn thấy tên đầy đủ trong danh sách chọn ngôn ngữ.
+- Hẹn giờ tắt: biểu tượng đồng hồ ở bên phải hàng phụ đề; menu Tắt hẹn giờ / 5 / 10 / 15 / 30 / 45 / 60 phút; khi đang hẹn, biểu tượng sáng màu và hiện số phút còn lại; hết giờ thì tạm dừng (vị trí vẫn được lưu để nghe tiếp). Không lưu giữa các lần mở (mỗi lần nghe tự đặt). Logic thuần: `SLEEP_MINUTES`, `sleepRemaining`, `formatCountdown` trong `src/lib/listen.ts`.

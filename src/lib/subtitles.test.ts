@@ -7,6 +7,7 @@ import {
   mergeSubs,
   parseSubs,
   subLabel,
+  subShort,
   subText,
   withSub,
 } from './subtitles.ts'
@@ -50,6 +51,12 @@ describe('availableSubLangs / subLabel / subText / countSubs', () => {
     expect(subLabel('vi')).toBe('Tiếng Việt')
     expect(subLabel('zh')).toBe('中文')
     expect(subLabel('xx')).toBe('XX')
+  })
+  it('tags languages with two letters: VN, CH…, and the upper-case code when unknown', () => {
+    expect(subShort('vi')).toBe('VN')
+    expect(subShort('zh')).toBe('CH')
+    expect(subShort('fr')).toBe('FR')
+    expect(subShort('xx')).toBe('XX')
   })
   it('reads one sentence subtitle and counts per language', () => {
     expect(subText(list[0], 'vi')).toBe('1')

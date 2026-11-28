@@ -4,6 +4,7 @@ import {
   clampTime,
   DEFAULT_LISTEN_PREFS,
   formatDuration,
+  formatCountdown,
   formatRate,
   loadListenPrefs,
   nextSentenceStart,
@@ -11,6 +12,8 @@ import {
   previousSentenceStart,
   reachedEnd,
   saveListenPrefs,
+  sleepRemaining,
+  SLEEP_MINUTES,
   SPEEDS,
 } from './listen.ts'
 
@@ -182,5 +185,25 @@ describe('listen prefs', () => {
     })
     expect(loadListenPrefs()).toEqual(DEFAULT_LISTEN_PREFS)
     expect(() => saveListenPrefs(DEFAULT_LISTEN_PREFS)).not.toThrow()
+  })
+})
+
+describe('sleep timer', () => {
+  it('offers 5 to 60 minutes in increasing order', () => {
+    expect(SLEEP_MINUTES[0]).toBe(5)
+    expect(SLEEP_MINUTES).toContain(10)
+    expect(SLEEP_MINUTES).toContain(15)
+    expect([...SLEEP_MINUTES].sort((a, b) => a - b)).toEqual([...SLEEP_MINUTES])
+  })
+  it('counts the time left and never goes below zero', () => {
+    expect(sleepRemaining(10_000, 4_000)).toBe(6_000)
+    expect(sleepRemaining(10_000, 10_000)).toBe(0)
+    expect(sleepRemaining(10_000, 99_000)).toBe(0)
+  })
+  it('formats the countdown as m:ss, rounding up', () => {
+    expect(formatCountdown(5 * 60_000)).toBe('5:00')
+    expect(formatCountdown(9_001)).toBe('0:10')
+    expect(formatCountdown(0)).toBe('0:00')
+    expect(formatCountdown(-5)).toBe('0:00')
   })
 })

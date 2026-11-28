@@ -71,6 +71,17 @@ export const SPEEDS: readonly number[] = [0.25, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1,
 /** Speed as shown on the speed button: 1 -> "1x", 0.25 -> "0.25x", 1.75 -> "1.75x". */
 export const formatRate = (rate: number): string => `${rate}x`
 
+// ---------------------------------------------------------------- sleep timer
+
+/** Minutes offered by the sleep timer (listening stops by itself after that long). */
+export const SLEEP_MINUTES: readonly number[] = [5, 10, 15, 30, 45, 60]
+
+/** Milliseconds left until `endsAt` (never negative). */
+export const sleepRemaining = (endsAt: number, now: number): number => Math.max(0, endsAt - now)
+
+/** Countdown label for the timer: "9:58". */
+export const formatCountdown = (ms: number): string => formatDuration(Math.ceil(Math.max(0, ms) / 1000))
+
 // ---------------------------------------------------------------- preferences (fam.listen.prefs)
 
 export interface ListenPrefs {
