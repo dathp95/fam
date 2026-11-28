@@ -358,10 +358,13 @@ File audio được chuyển vào inbox/lessons/done/, index.json được sao l
         />
       )}
       {celebration && <CelebrationToast key={celebration.id} data={celebration} onDone={dismissCelebration} />}
-      <SiteFooter
-        onAbout={() => setView({ name: 'about' })}
-        onDonate={() => setView({ name: 'donate', from: view.name === 'about' ? 'about' : 'home' })}
-      />
+      {/* The footer would sit below the control bar and push it up at the end of the list. */}
+      {view.name !== 'listen' && (
+        <SiteFooter
+          onAbout={() => setView({ name: 'about' })}
+          onDonate={() => setView({ name: 'donate', from: view.name === 'about' ? 'about' : 'home' })}
+        />
+      )}
     </div>
   )
 }

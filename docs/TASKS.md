@@ -391,3 +391,5 @@ Quyết định (Milestone 0): bỏ Albums, Home chỉ có tab "Nghe" | "Gần �
 
 - Thanh trên cùng (màn hẹp): hàng 1 là logo | ngọn lửa chuỗi | cấp độ | nút theme; hàng 2 là thanh XP dài hết chiều ngang. Màn rộng: logo ... chuỗi | cấp | thanh XP | theme (CSS `order`).
 - Sau mỗi lần nghe tới hết bài: một thẻ chúc mừng nổi ở đầu màn hình (`Celebration.tsx`, `src/lib/celebrate.ts`): ngôi sao bật lên, tiêu đề chúc mừng (câu riêng cho lần đầu, mỗi 5 lần và khi lên cấp, còn lại chọn ngẫu nhiên), "+20 XP" bật lên, thanh XP chạy từ mức cũ lên mức mới (đầy thanh khi lên cấp), ngọn lửa chuỗi, và pháo giấy (CSS thuần). Tự tắt sau khoảng 4,5 giây hoặc chạm để tắt; không chặn việc nghe (nghe danh sách vẫn chạy tiếp, mỗi bài một lần chúc mừng). Tôn trọng `prefers-reduced-motion` (không pháo giấy, không chuyển động).
+
+- Sửa: cuối danh sách câu, thanh điều khiển không còn bị đẩy lên. Nguyên nhân là chân trang ("Giới thiệu và nguồn", "Ủng hộ") nằm dưới thanh dính nên đẩy nó lên khi cuộn hết; nay màn nghe không hiển thị chân trang và không có đệm đáy, nên thanh luôn sát đáy màn hình.
