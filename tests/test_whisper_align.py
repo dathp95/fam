@@ -30,12 +30,20 @@ TEXTS = [
 
 class AlignTests(unittest.TestCase):
     def test_exact_words(self):
-        words, truth = make_words(TEXTS)
+        words, truth = make_words(TEXTS, gap=wa.LEAD_PAD + wa.TAIL_PAD + 0.4)  # silence wide enough for both pads
         out = wa.align_sentences_to_words(TEXTS, words, duration=40)
         for a, (s, e) in zip(out, truth):
             self.assertAlmostEqual(a["start"], s - wa.LEAD_PAD, places=1)
             self.assertAlmostEqual(a["end"], e + wa.TAIL_PAD, places=1)
             self.assertEqual(a["score"], 1.0)
+
+    def test_narrow_gap_is_split_in_the_middle(self):
+        words, truth = make_words(TEXTS, gap=0.4)  # narrower than LEAD_PAD + TAIL_PAD
+        out = wa.align_sentences_to_words(TEXTS, words, duration=40)
+        for a, b in zip(out, out[1:]):
+            self.assertEqual(a["end"], b["start"])  # no overlap, no hole
+        for k in range(len(TEXTS) - 1):
+            self.assertAlmostEqual(out[k]["end"], truth[k][1] + 0.2, places=1)  # middle of the 0.4 s gap
 
     def test_whisper_mishears_some_words(self):
         words, truth = make_words(TEXTS)

@@ -19,8 +19,8 @@ from pathlib import Path
 from typing import Any, Callable
 
 DEFAULT_MODEL = "small.en"
-LEAD_PAD = 0.08  # giây: lùi start trước từ đầu của câu
-TAIL_PAD = 0.15  # giây: kéo end sau từ cuối của câu (cùng giá trị với process_lesson.TAIL_PAD)
+LEAD_PAD = 0.3  # giây: lùi start trước từ đầu của câu (đo trên 21 câu Mikey's Town đã sửa tay: 0,08 cắt sát hơn người nghe)
+TAIL_PAD = 0.3  # giây: kéo end sau từ cuối của câu (cách chia theo độ dài chữ trong process_lesson vẫn dùng 0,15)
 MIN_SENTENCE_SEC = 0.3
 LOW_SCORE = 0.6  # câu khớp dưới tỉ lệ này thì in cảnh báo "cần nghe lại"
 MIN_OVERALL = 0.5  # khớp tổng thể dưới mức này thì bỏ kết quả Whisper (audio khác hẳn chữ?)
