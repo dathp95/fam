@@ -83,6 +83,12 @@ export function useListenPlayer(source: PlaybackSource, { rate, startAt, autoPla
     const timer = window.setInterval(() => {
       if (!el.paused) save()
     }, SAVE_EVERY_MS)
+    // Watchdog: the highlight must never stay behind a playing audio (e.g. after repeat restarted it).
+    const watchdog = window.setInterval(() => {
+      if (el.paused) return
+      show(el.currentTime)
+      if (!raf) raf = requestAnimationFrame(tick)
+    }, 1000)
 
     const onLoadStart = () => {
       shownRef.current = -1
@@ -109,6 +115,9 @@ export function useListenPlayer(source: PlaybackSource, { rate, startAt, autoPla
       if (!raf) raf = requestAnimationFrame(tick)
     }
     const onPause = () => {
+      // A late "pause" (iOS can deliver the one of the end of the audio after repeat already restarted it)
+      // must not stop the clock of a playing element.
+      if (!el.paused) return
       stopTick()
       setPlaying(false)
       show(el.currentTime)
@@ -118,7 +127,7 @@ export function useListenPlayer(source: PlaybackSource, { rate, startAt, autoPla
       stopTick()
       setPlaying(false)
       show(el.duration)
-      endedRef.current()
+      endedRef.current() // repeat restarts the audio from here
     }
     // Also while playing: a safety net for when requestAnimationFrame stops (iOS after the screen was
     // locked or the app was in the background) while the audio goes on.
@@ -159,6 +168,7 @@ export function useListenPlayer(source: PlaybackSource, { rate, startAt, autoPla
     return () => {
       stopTick()
       window.clearInterval(timer)
+      window.clearInterval(watchdog)
       document.removeEventListener('visibilitychange', onHidden)
       el.pause()
       el.removeAttribute('src')
