@@ -370,3 +370,7 @@ Quyết định (Milestone 0): bỏ Albums, Home chỉ có tab "Nghe" | "Gần �
 - Thanh trên cùng: thay "N ngày / Chuỗi liên tiếp" bằng ngọn lửa có số (`FlameIcon`, màu `--xp`, xám khi chuỗi bằng 0); bấm vào mở màn Chuỗi (`Streak.tsx`, view `streak`).
 - Màn Chuỗi: ngọn lửa lớn với số ngày, câu nhắc ("Hôm nay bạn đã nghe rồi" / "Nghe hôm nay để giữ chuỗi nhé!"), hàng tuần này (T2…CN, tuần bắt đầu từ thứ Hai) và lịch từng tháng (mũi tên tháng trước/sau, từ tháng của ngày đầu tiên đến nay); ngày đã nghe là ngọn lửa có số ngày, hôm nay có chấm, ngày ngoài tháng/tương lai mờ.
 - Dữ liệu: `Progress.days` (các ngày có hoạt động, `YYYY-MM-DD`, tối đa `DAYS_LIMIT` = 800), cập nhật khi nghe hoặc trả lời; dữ liệu cũ chưa có `days` được dựng lại từ `streak` và `last` (chuỗi N ngày kết thúc ở ngày cuối). `effectiveStreak` cho số hiển thị: chỉ tính khi ngày cuối là hôm nay hoặc hôm qua, nếu không là 0. Logic lịch thuần ở `src/lib/streak.ts` (`monthGrid`, `weekDays`, `monthsBetween`), có test; sao lưu/nhập tiến độ mang theo `days`.
+
+## Theme tối dịu hơn
+
+- Tối trước đây là xanh đậm `#17382A` với chữ kem sáng `#FFF7E6` (chói, thẻ và nền cùng tông xanh khó phân biệt). Nay: nền xám than ngả xanh `--fam-night-800` (`#222926`), chữ kem nhạt `--fam-cream-200` (`#ECE6D6`); xanh bạc hà và vàng giữ nguyên. Đổi ở `src/styles/theme.css` (bản sao ở `fam-brand/tokens/theme.css` và `tokens.json`); không đụng đến theme sáng.

@@ -8,6 +8,9 @@
   --fam-yellow-500: #F2A81D;
   --fam-yellow-400: #F5B82E;
   --fam-cream-50:  #FFF7E6;
+  /* Tối dịu: nền xám than ngả xanh và chữ kem nhạt, đỡ chói hơn xanh đậm + kem sáng */
+  --fam-night-800: #222926;
+  --fam-cream-200: #ECE6D6;
 }
 
 /* 2) Màu theo vai trò (semantic) — Sáng là mặc định */
@@ -29,20 +32,20 @@
 /* 3) Tối: theo hệ thống, trừ khi ép theme sáng */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --fam-surface: var(--fam-green-900);
-    --fam-text:    var(--fam-cream-50);
+    --fam-surface: var(--fam-night-800);
+    --fam-text:    var(--fam-cream-200);
     --fam-primary: var(--fam-green-400);
     --fam-accent:  var(--fam-yellow-400);
-    --fam-logo-body: var(--fam-cream-50);
+    --fam-logo-body: var(--fam-cream-200);
     --fam-logo-leaf: var(--fam-yellow-400);
   }
 }
 /* ...hoặc ép tay bằng <html data-theme="dark"> */
 [data-theme="dark"] {
-  --fam-surface: var(--fam-green-900);
-  --fam-text:    var(--fam-cream-50);
+  --fam-surface: var(--fam-night-800);
+  --fam-text:    var(--fam-cream-200);
   --fam-primary: var(--fam-green-400);
   --fam-accent:  var(--fam-yellow-400);
-  --fam-logo-body: var(--fam-cream-50);
+  --fam-logo-body: var(--fam-cream-200);
   --fam-logo-leaf: var(--fam-yellow-400);
 }
