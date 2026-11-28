@@ -12,6 +12,7 @@ const sample = (): Progress => ({
   picturesDone: ['met-9'],
   album: ['met-9', 'met-8'],
   listens: {},
+  days: ['2026-11-13', '2026-11-14'],
   history: { 'voa-l01-welcome': [40, 75, 92] },
 })
 
@@ -104,6 +105,7 @@ describe('parseBackup: sanitises the progress', () => {
       album: ['a'],
       history: { l1: [50, 77] },
       listens: {},
+      days: [],
     })
     expect('junk' in r.progress).toBe(false)
   })

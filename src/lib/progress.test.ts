@@ -4,6 +4,9 @@ import {
   advancePicture,
   albumPictures,
   ensureActivePicture,
+  dayString,
+  DAYS_LIMIT,
+  effectiveStreak,
   levelOf,
   LISTEN_XP,
   loadProgress,
@@ -38,6 +41,7 @@ const progress = (over: Partial<Progress> = {}): Progress => ({
   album: [],
   history: {},
   listens: {},
+  days: [],
   ...over,
 })
 
@@ -83,7 +87,7 @@ describe('recordAnswer', () => {
 
   it('starts a streak at 1 for a first answer', () => {
     expect(recordAnswer(progress(), 7, day(10))).toEqual(
-      progress({ xp: 7, streak: 1, last: '2026-06-10', sentences: 1 }),
+      progress({ xp: 7, streak: 1, last: '2026-06-10', sentences: 1, days: ['2026-06-10'] }),
     )
   })
 
@@ -136,7 +140,10 @@ describe('loadProgress', () => {
 
   it('reads data saved before pictures existed', () => {
     stored({ xp: 120, streak: 4, last: '2026-06-10', sentences: 30 })
-    expect(loadProgress()).toEqual(progress({ xp: 120, streak: 4, last: '2026-06-10', sentences: 30 }))
+    // no calendar yet: the 4-day run that ends on the last day is rebuilt
+    expect(loadProgress()).toEqual(
+      progress({ xp: 120, streak: 4, last: '2026-06-10', sentences: 30, days: ['2026-06-07', '2026-06-08', '2026-06-09', '2026-06-10'] }),
+    )
   })
 
   it('tolerates the series-era format (passes counters, no picture)', () => {
@@ -801,5 +808,48 @@ describe('listening progress', () => {
     expect(Object.keys(p.listens).sort()).toEqual(['noPos', 'ok'])
     expect(p.listens.ok).toEqual({ count: 2, last: '2026-11-20T10:00:00.000Z', position: 12 })
     expect(p.listens.noPos).toEqual({ count: 1, last: 'x' })
+  })
+})
+
+describe('streak days', () => {
+  const at = (iso: string) => new Date(iso)
+
+  it('listening and answering add today to the calendar once', () => {
+    let p = recordListen(progress(), 'l1', at('2026-11-20T10:00:00'))
+    p = recordListen(p, 'l2', at('2026-11-20T18:00:00'))
+    p = recordAnswer(p, 5, at('2026-11-21T09:00:00'))
+    expect(p.days).toEqual(['2026-11-20', '2026-11-21'])
+  })
+
+  it('keeps only the last DAYS_LIMIT days', () => {
+    const many = Array.from({ length: DAYS_LIMIT }, (_, i) => dayString(new Date(2020, 0, 1 + i)))
+    const p = recordListen(progress({ days: many }), 'l1', at('2026-11-20T10:00:00'))
+    expect(p.days).toHaveLength(DAYS_LIMIT)
+    expect(p.days.at(-1)).toBe('2026-11-20')
+    expect(p.days[0]).toBe(many[1])
+  })
+
+  it('parseProgress keeps valid unique sorted days and drops the rest', () => {
+    const p = parseProgress({ days: ['2026-11-03', '2026-11-01', 'x', 5, '2026-11-03', '2026-1-1'] })
+    expect(p.days).toEqual(['2026-11-01', '2026-11-03'])
+  })
+
+  it('data saved before the calendar rebuilds the run of days that ends on the last day', () => {
+    expect(parseProgress({ streak: 3, last: '2026-11-20' }).days).toEqual(['2026-11-18', '2026-11-19', '2026-11-20'])
+    expect(parseProgress({ streak: 0, last: '2026-11-20' }).days).toEqual([])
+    expect(parseProgress({ streak: 4, last: 'nope' }).days).toEqual([])
+    expect(parseProgress({ streak: 2, last: '2026-03-01' }).days).toEqual(['2026-02-28', '2026-03-01'])
+  })
+
+  it('an explicit empty list is respected (no rebuilding)', () => {
+    expect(parseProgress({ streak: 3, last: '2026-11-20', days: [] }).days).toEqual([])
+  })
+
+  it('effectiveStreak counts only while the last active day is today or yesterday', () => {
+    const p = { streak: 5, last: '2026-11-20' }
+    expect(effectiveStreak(p, at('2026-11-20T23:00:00'))).toBe(5)
+    expect(effectiveStreak(p, at('2026-11-21T08:00:00'))).toBe(5)
+    expect(effectiveStreak(p, at('2026-11-22T08:00:00'))).toBe(0)
+    expect(effectiveStreak({ streak: 0, last: '' }, at('2026-11-22T08:00:00'))).toBe(0)
   })
 })

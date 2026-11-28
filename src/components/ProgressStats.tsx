@@ -1,8 +1,12 @@
-import { levelOf, xpIntoLevel, XP_PER_LEVEL, type Progress } from '../lib/progress.ts'
+import { effectiveStreak, levelOf, xpIntoLevel, XP_PER_LEVEL, type Progress } from '../lib/progress.ts'
+import { FlameIcon } from './icons.tsx'
 
 /** Level, total XP (with the bar to the next level) and the day streak. Shared by Home and Practice. */
-export function ProgressStats({ progress }: { progress: Progress }) {
+export function ProgressStats({ progress, onStreak }: { progress: Progress; /** Opens the streak calendar (the flame becomes a button). */ onStreak?: () => void }) {
   const pct = xpIntoLevel(progress.xp)
+  const streak = effectiveStreak(progress)
+  const flame = <FlameIcon size={36} number={streak} active={streak > 0} />
+  const streakLabel = `Chuỗi ${streak} ngày liên tiếp`
   return (
     <>
       <div className="stat">
@@ -17,10 +21,15 @@ export function ProgressStats({ progress }: { progress: Progress }) {
           {progress.xp} XP · còn {XP_PER_LEVEL - pct} lên cấp
         </span>
       </div>
-      <div className="stat">
-        <b>{progress.streak} ngày</b>
-        <span>Chuỗi liên tiếp</span>
-      </div>
+      {onStreak ? (
+        <button className="stat streak-stat" aria-label={streakLabel} title={streakLabel} onClick={onStreak}>
+          {flame}
+        </button>
+      ) : (
+        <div className="stat streak-stat" role="img" aria-label={streakLabel} title={streakLabel}>
+          {flame}
+        </div>
+      )}
     </>
   )
 }

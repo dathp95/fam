@@ -73,3 +73,25 @@ export const PausedIcon = ({ size = 16 }: IconProps) => (
     <path d="M7 5h4v14H7zM13 5h4v14h-4z" />
   </svg>
 )
+
+/**
+ * The streak flame, with a number inside. Filled with the XP colour while the streak is alive, grey
+ * otherwise. The number is dark green (a brand token) so it reads on the yellow in both themes.
+ */
+export function FlameIcon({ size = 24, number, active = true }: { size?: number; number?: number; active?: boolean }) {
+  const text = number === undefined ? '' : String(number)
+  const fontSize = text.length >= 3 ? 8 : text.length === 2 ? 10 : 12
+  return (
+    <svg width={size} height={(size * 28) / 24} viewBox="0 0 24 28" aria-hidden="true" focusable="false">
+      <path
+        d="M12 1.5c.6 3.2 2.6 4.6 4.3 7C18.1 11 19 13.4 19 16.5a7 7 0 0 1-14 0c0-2.1.8-3.8 2-5.3.4 1.2 1 2 1.9 2.5C8.4 9 9.7 4.2 12 1.5z"
+        fill={active ? 'var(--xp)' : 'var(--line)'}
+      />
+      {text && (
+        <text x="12" y="19" textAnchor="middle" fontSize={fontSize} fontWeight="800" fill="var(--fam-green-900)" fontFamily="var(--display)">
+          {text}
+        </text>
+      )}
+    </svg>
+  )
+}

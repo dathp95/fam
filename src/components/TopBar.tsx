@@ -9,16 +9,18 @@ interface Props {
   onToggleTheme: () => void
   /** Tapping the logo goes back to the home screen. */
   onHome: () => void
+  /** The flame was tapped: show the streak calendar. */
+  onStreak: () => void
 }
 
-export function TopBar({ progress, theme, onToggleTheme, onHome }: Props) {
+export function TopBar({ progress, theme, onToggleTheme, onHome, onStreak }: Props) {
   return (
     <header className="top">
       <button className="brand" onClick={onHome} aria-label="FAM, về trang chủ">
         <FamLogo variant="wordmark" height={36} />
         <small>Luyện nghe · {LANGUAGES[DEFAULT_LANGUAGE_ID].name}</small>
       </button>
-      <ProgressStats progress={progress} />
+      <ProgressStats progress={progress} onStreak={onStreak} />
       <button
         className="theme-toggle"
         onClick={onToggleTheme}

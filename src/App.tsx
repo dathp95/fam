@@ -7,6 +7,7 @@ import { NewLesson } from './components/NewLesson.tsx'
 import { Practice } from './components/Practice.tsx'
 import { Result } from './components/Result.tsx'
 import { Review } from './components/Review.tsx'
+import { Streak } from './components/Streak.tsx'
 import { SiteFooter } from './components/SiteFooter.tsx'
 import { TopBar } from './components/TopBar.tsx'
 import { useTheme } from './hooks/useTheme.ts'
@@ -40,6 +41,7 @@ type View =
   | { name: 'home' }
   | { name: 'new' }
   | { name: 'about' }
+  | { name: 'streak' }
   | { name: 'donate'; from: 'home' | 'about' }
   | { name: 'review'; draft: Draft }
   | { name: 'listen'; queue: (StaticLesson | MediaLesson)[]; index: number; source: PlaybackSource; startAt: number }
@@ -269,7 +271,7 @@ File audio được chuyển vào inbox/lessons/done/, index.json được sao l
 
   return (
     <div className="wrap">
-      <TopBar progress={progress} theme={theme} onToggleTheme={toggle} onHome={goHome} />
+      <TopBar progress={progress} theme={theme} onToggleTheme={toggle} onHome={goHome} onStreak={() => setView({ name: 'streak' })} />
       {view.name === 'home' && (
         <Home
           progress={progress}
@@ -305,6 +307,7 @@ File audio được chuyển vào inbox/lessons/done/, index.json được sao l
           onBack={goHome}
         />
       )}
+      {view.name === 'streak' && <Streak progress={progress} onBack={goHome} />}
       {view.name === 'about' && (
         <About
           onBack={goHome}

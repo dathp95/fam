@@ -304,3 +304,20 @@ body:has(.album-detail) { overscroll-behavior-x: none; }
 .tabs button { display: flex; align-items: center; justify-content: center; }
 .tag.ok { display: inline-flex; align-items: center; gap: 2px; }
 .resume-at { display: inline-flex; align-items: center; gap: 4px; }
+
+/* Streak: the flame button in the top bar and the streak screen */
+.streak-stat { min-width: 0; align-items: center; justify-content: center; background: none; border: 0; padding: 0; cursor: pointer; color: inherit; }
+button.streak-stat:hover svg { filter: brightness(1.08); }
+.streak-stat:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 8px; }
+.streak-hero { display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; }
+.streak-hero p { margin: 0; }
+.streak-title { font-family: var(--display); font-size: 24px; font-weight: 700; }
+.week-row, .calendar { display: grid; grid-template-columns: repeat(7, 1fr); row-gap: 6px; width: 100%; justify-items: center; }
+.week-row { margin-top: 16px; }
+.weekday { font-size: 13px; font-weight: 600; color: var(--muted); }
+.day { position: relative; display: grid; place-items: center; width: 100%; height: 48px; }
+.day .num { font-weight: 600; font-variant-numeric: tabular-nums; }
+.day.outside .num, .day.future .num { color: var(--muted); opacity: 0.55; }
+.day.outside svg { opacity: 0.45; }
+.day .dot { position: absolute; bottom: 2px; width: 5px; height: 5px; border-radius: 50%; background: var(--ink); }
+.month-nav { display: flex; align-items: center; justify-content: space-between; }

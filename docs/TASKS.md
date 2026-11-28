@@ -364,3 +364,9 @@ Quyết định (Milestone 0): bỏ Albums, Home chỉ có tab "Nghe" | "Gần �
 - Hẹn giờ tắt: biểu tượng đồng hồ ở bên phải hàng phụ đề; menu Tắt hẹn giờ / 5 / 10 / 15 / 30 / 45 / 60 phút; khi đang hẹn, biểu tượng sáng màu và hiện số phút còn lại; hết giờ thì tạm dừng (vị trí vẫn được lưu để nghe tiếp). Không lưu giữa các lần mở (mỗi lần nghe tự đặt). Logic thuần: `SLEEP_MINUTES`, `sleepRemaining`, `formatCountdown` trong `src/lib/listen.ts`.
 
 - Đổi tiếp sang biểu tượng (`src/components/icons.tsx`): tab Nghe (tai nghe) và Gần đây (lịch sử), nút "Về danh sách" (mũi tên trái), "Chọn nhiều bài để nghe liền" (danh sách có tick; "Xong" là dấu tick), chọn tất cả / bỏ chọn (✓✓), "Nghe danh sách" (tai nghe kèm số bài), nút nghe trên mỗi bài (tai nghe; ▶ khi có vị trí dừng để "nghe tiếp"), nhãn đã nghe (✓ kèm số lần) và "dừng ở" (⏸ kèm thời gian). Tên đầy đủ nằm ở `aria-label`/tooltip. Nút admin (Chỉnh sửa, Xóa) và các nút ở màn Review vẫn là chữ.
+
+## Task L — chuỗi liên tiếp kiểu lịch ngọn lửa
+
+- Thanh trên cùng: thay "N ngày / Chuỗi liên tiếp" bằng ngọn lửa có số (`FlameIcon`, màu `--xp`, xám khi chuỗi bằng 0); bấm vào mở màn Chuỗi (`Streak.tsx`, view `streak`).
+- Màn Chuỗi: ngọn lửa lớn với số ngày, câu nhắc ("Hôm nay bạn đã nghe rồi" / "Nghe hôm nay để giữ chuỗi nhé!"), hàng tuần này (T2…CN, tuần bắt đầu từ thứ Hai) và lịch từng tháng (mũi tên tháng trước/sau, từ tháng của ngày đầu tiên đến nay); ngày đã nghe là ngọn lửa có số ngày, hôm nay có chấm, ngày ngoài tháng/tương lai mờ.
+- Dữ liệu: `Progress.days` (các ngày có hoạt động, `YYYY-MM-DD`, tối đa `DAYS_LIMIT` = 800), cập nhật khi nghe hoặc trả lời; dữ liệu cũ chưa có `days` được dựng lại từ `streak` và `last` (chuỗi N ngày kết thúc ở ngày cuối). `effectiveStreak` cho số hiển thị: chỉ tính khi ngày cuối là hôm nay hoặc hôm qua, nếu không là 0. Logic lịch thuần ở `src/lib/streak.ts` (`monthGrid`, `weekDays`, `monthsBetween`), có test; sao lưu/nhập tiến độ mang theo `days`.
