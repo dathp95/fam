@@ -324,6 +324,7 @@ File audio được chuyển vào inbox/lessons/done/, index.json được sao l
           onBack={goHome}
           theme={theme}
           onToggleTheme={toggle}
+          celebrating={celebration !== null}
         />
       )}
       {view.name === 'streak' && <Streak progress={progress} onBack={goHome} />}

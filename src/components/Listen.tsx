@@ -15,7 +15,7 @@ import {
   SPEEDS,
   type ListenPrefs,
 } from '../lib/listen.ts'
-import { afterEnd, makeOrder, nextRepeat, positionOf, repeatFor, REPEAT_LABEL, stepPosition } from '../lib/playlist.ts'
+import { afterEnd, type AfterEnd, makeOrder, nextRepeat, positionOf, repeatFor, REPEAT_LABEL, stepPosition } from '../lib/playlist.ts'
 import { availableSubLangs, subLabel, subShort, subText } from '../lib/subtitles.ts'
 import { BackIcon, LineIcon } from './icons.tsx'
 import type { MediaLesson, PlaybackSource, StaticLesson, TimedSentence } from '../lib/types.ts'
@@ -40,6 +40,8 @@ interface Props {
   /** Current theme and its switch (the top bar with the usual switch is hidden while listening). */
   theme: 'light' | 'dark'
   onToggleTheme: () => void
+  /** The "well done" card is on screen: what comes after the end of a lesson waits until it is gone. */
+  celebrating: boolean
 }
 
 interface Current {
@@ -54,7 +56,7 @@ const MANUAL_SCROLL_PAUSE_MS = 3000
 
 const reducedMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
 
-export function Listen({ queue, index, source, startAt, resolveSource, onFinished, onPosition, onBack, theme, onToggleTheme }: Props) {
+export function Listen({ queue, index, source, startAt, resolveSource, onFinished, onPosition, onBack, theme, onToggleTheme, celebrating }: Props) {
   const [prefs, setPrefs] = useState<ListenPrefs>(loadListenPrefs)
   // A list starts playing at once; a single lesson waits for the play button (browsers may block autoplay).
   const [current, setCurrent] = useState<Current>({ lesson: queue[index], source, startAt, autoPlay: queue.length > 1 })
@@ -80,6 +82,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   )
   // Latest queue handlers for the audio's "ended" event and the lock screen.
   const queueHandlers = useRef({ onEnded: () => {}, goStep: (_dir: 1 | -1) => {} })
+  /** What to do once the celebration is gone: replay the lesson or move on to the next one. */
+  const pendingStep = useRef<AfterEnd | null>(null)
   const onEnded = useCallback(() => queueHandlers.current.onEnded(), [])
   const player = useListenPlayer(current.source, { rate: prefs.rate, startAt: current.startAt, autoPlay: current.autoPlay, onSave: save, onEnded })
   const { time, duration, playing } = player
@@ -112,18 +116,36 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   )
 
   useEffect(() => {
+    const run = (step: AfterEnd) => {
+      if (step.kind === 'replay') player.playFrom(0)
+      else if (step.kind === 'goto') void goToPos(step.pos, order)
+    }
     queueHandlers.current = {
       onEnded: () => {
         const step = afterEnd(queue.length, pos, repeat)
-        if (step.kind === 'replay') player.playFrom(0)
-        else if (step.kind === 'goto') void goToPos(step.pos, order)
+        if (step.kind === 'stop') return
+        // Let the learner enjoy the celebration first; the effect below carries on when it is gone.
+        if (celebrating) pendingStep.current = step
+        else run(step)
       },
       goStep: (dir) => {
+        pendingStep.current = null
         const to = stepPosition(queue.length, pos, dir, repeat)
         if (to !== null) void goToPos(to, order)
       },
     }
+    // The celebration just ended while the lesson had already finished: carry on now.
+    if (!celebrating && pendingStep.current) {
+      const step = pendingStep.current
+      pendingStep.current = null
+      run(step)
+    }
   })
+
+  // Pressing play (or anything that starts the audio) cancels a step that was waiting.
+  useEffect(() => {
+    if (playing) pendingStep.current = null
+  }, [playing])
 
   const canStep = (dir: 1 | -1) => stepPosition(queue.length, pos, dir, repeat) !== null
 
