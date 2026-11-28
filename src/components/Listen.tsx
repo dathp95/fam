@@ -423,30 +423,19 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
           />
         )}
         <div className="listen-seekrow">
-          <button
-            className="speed-btn"
-            data-menu="speed"
-            aria-haspopup="listbox"
-            aria-expanded={speedOpen}
-            aria-label={`Tốc độ phát ${formatRate(prefs.rate)}`}
-            title="Tốc độ phát"
-            onClick={() => setSpeedOpen((o) => !o)}
-          >
-            {formatRate(prefs.rate)}
-          </button>
-          {queue.length > 1 && (
-            <ControlButton small label={`Ngẫu nhiên: ${prefs.shuffle ? 'bật' : 'tắt'}`} pressed={prefs.shuffle} onClick={toggleShuffle}>
-              <ShuffleIcon />
-            </ControlButton>
-          )}
-          <ControlButton
-            small
-            label={`Lặp: ${REPEAT_LABEL[repeat]}`}
-            pressed={repeat !== 'off'}
-            onClick={() => updatePrefs({ repeat: nextRepeat(repeat, queue.length) })}
-          >
-            <RepeatIcon one={repeat === 'one'} />
-          </ControlButton>
+          <div className="seek-side">
+            <button
+              className="speed-btn"
+              data-menu="speed"
+              aria-haspopup="listbox"
+              aria-expanded={speedOpen}
+              aria-label={`Tốc độ phát ${formatRate(prefs.rate)}`}
+              title="Tốc độ phát"
+              onClick={() => setSpeedOpen((o) => !o)}
+            >
+              {formatRate(prefs.rate)}
+            </button>
+          </div>
           <input
             className="seek"
             type="range"
@@ -458,9 +447,21 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             aria-valuetext={`${formatDuration(time)} trên ${formatDuration(total)}`}
             onChange={(e) => player.seek(Number(e.target.value))}
           />
-          <span className="time-label">
-            {formatDuration(time)} / {formatDuration(total)}
-          </span>
+          <div className="seek-side end">
+            {queue.length > 1 && (
+              <ControlButton small label={`Ngẫu nhiên: ${prefs.shuffle ? 'bật' : 'tắt'}`} pressed={prefs.shuffle} onClick={toggleShuffle}>
+                <ShuffleIcon />
+              </ControlButton>
+            )}
+            <ControlButton
+              small
+              label={`Lặp: ${REPEAT_LABEL[repeat]}`}
+              pressed={repeat !== 'off'}
+              onClick={() => updatePrefs({ repeat: nextRepeat(repeat, queue.length) })}
+            >
+              <RepeatIcon one={repeat === 'one'} />
+            </ControlButton>
+          </div>
         </div>
         <div className="listen-controls">
           {/* With a list the previous / next buttons move between lessons, otherwise between sentences. */}

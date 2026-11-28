@@ -9,7 +9,7 @@ FAM là ứng dụng luyện nghe tiếng Anh cho người mới học: danh sá
 | Chỗ | Biểu tượng | Ý nghĩa |
 | --- | --- | --- |
 | Trình phát, hàng dưới | ⏮ ↺5 ▶/⏸ ↻5 ⏭ | bài (hoặc câu) trước, lùi 5 giây, phát/dừng, tiến 5 giây, bài (hoặc câu) sau |
-| Hàng thanh tua | `1x` · ⇄ · 🔁 · thanh tua · `0:12 / 0:30` | tốc độ (0.25x–2x), ngẫu nhiên (khi nghe danh sách), lặp (số 1 khi lặp một bài), vị trí, thời gian |
+| Hàng thanh tua | `1x` · thanh tua · ⇄ 🔁 | tốc độ (0.25x–2x) bên trái; vị trí (thanh nằm giữa, không hiện số thời gian); ngẫu nhiên (khi nghe danh sách) và lặp (số 1 khi lặp một bài) bên phải |
 | Hàng phụ đề | `EN` `VN` `CH`… | bật/tắt chữ English và phụ đề dịch (mã hai chữ cái của ngôn ngữ, khai báo ở `SUB_LANGUAGES` trong `src/lib/subtitles.ts`) |
 | Hàng phụ đề, bên phải | đồng hồ | hẹn giờ tắt: 5, 10, 15, 30, 45, 60 phút, hiện số phút còn lại |
 | Khi tự cuộn đang tạm dừng | ◎ | về câu đang phát |
