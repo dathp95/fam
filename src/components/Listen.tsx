@@ -352,33 +352,6 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
           />
         )}
         <div className="listen-chips">
-          {queue.length > 1 && (
-            <>
-              <button className="btn chip" disabled={!canStep(-1)} onClick={() => queueHandlers.current.goStep(-1)}>
-                ‹ Bài trước
-              </button>
-              <button className="btn chip" disabled={!canStep(1)} onClick={() => queueHandlers.current.goStep(1)}>
-                Bài sau ›
-              </button>
-            </>
-          )}
-        </div>
-        <div className="listen-chips">
-          {queue.length > 1 && (
-            <button className="btn chip" aria-pressed={prefs.shuffle} onClick={toggleShuffle}>
-              Ngẫu nhiên
-            </button>
-          )}
-          <button
-            className="btn chip"
-            aria-pressed={repeat !== 'off'}
-            title="Tự động lặp lại"
-            onClick={() => updatePrefs({ repeat: nextRepeat(repeat, queue.length) })}
-          >
-            Lặp: {REPEAT_LABEL[repeat]}
-          </button>
-        </div>
-        <div className="listen-chips">
           <button className="btn chip" aria-haspopup="listbox" aria-expanded={speedOpen} onClick={() => setSpeedOpen((o) => !o)}>
             Tốc độ: {formatSpeed(prefs.rate)}
           </button>
@@ -398,20 +371,45 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
           onChange={(e) => player.seek(Number(e.target.value))}
         />
         <div className="listen-controls">
-          <ControlButton label="Câu trước" onClick={goPrevious}>
-            <Icon d="M6 5h2v14H6zM20 5v14L9 12z" />
-          </ControlButton>
+          {queue.length > 1 && (
+            <ControlButton label={`Ngẫu nhiên: ${prefs.shuffle ? 'bật' : 'tắt'}`} pressed={prefs.shuffle} onClick={toggleShuffle}>
+              <ShuffleIcon />
+            </ControlButton>
+          )}
+          {/* With a list the previous / next buttons move between lessons, otherwise between sentences. */}
+          {queue.length > 1 ? (
+            <ControlButton label="Bài trước" disabled={!canStep(-1)} onClick={() => queueHandlers.current.goStep(-1)}>
+              <Icon d="M6 5h2v14H6zM20 5v14L9 12z" />
+            </ControlButton>
+          ) : (
+            <ControlButton label="Câu trước" onClick={goPrevious}>
+              <Icon d="M6 5h2v14H6zM20 5v14L9 12z" />
+            </ControlButton>
+          )}
           <ControlButton label="Lùi 5 giây" onClick={() => player.skip(-5)}>
-            <span className="skip">−5</span>
+            <SkipIcon forward={false} />
           </ControlButton>
           <ControlButton label={playing ? 'Tạm dừng' : 'Phát'} big onClick={player.toggle}>
             {playing ? <Icon d="M7 5h4v14H7zM13 5h4v14h-4z" /> : <Icon d="M8 5v14l11-7z" />}
           </ControlButton>
           <ControlButton label="Tiến 5 giây" onClick={() => player.skip(5)}>
-            <span className="skip">+5</span>
+            <SkipIcon forward />
           </ControlButton>
-          <ControlButton label="Câu sau" onClick={goNext}>
-            <Icon d="M16 5h2v14h-2zM4 5v14l11-7z" />
+          {queue.length > 1 ? (
+            <ControlButton label="Bài sau" disabled={!canStep(1)} onClick={() => queueHandlers.current.goStep(1)}>
+              <Icon d="M16 5h2v14h-2zM4 5v14l11-7z" />
+            </ControlButton>
+          ) : (
+            <ControlButton label="Câu sau" onClick={goNext}>
+              <Icon d="M16 5h2v14h-2zM4 5v14l11-7z" />
+            </ControlButton>
+          )}
+          <ControlButton
+            label={`Lặp: ${REPEAT_LABEL[repeat]}`}
+            pressed={repeat !== 'off'}
+            onClick={() => updatePrefs({ repeat: nextRepeat(repeat, queue.length) })}
+          >
+            <RepeatIcon one={repeat === 'one'} />
           </ControlButton>
         </div>
       </div>
@@ -427,11 +425,87 @@ function Icon({ d }: { d: string }) {
   )
 }
 
-function ControlButton({ label, big, onClick, children }: { label: string; big?: boolean; onClick: () => void; children: ReactNode }) {
+function ControlButton({
+  label,
+  big,
+  pressed,
+  disabled,
+  onClick,
+  children,
+}: {
+  label: string
+  big?: boolean
+  /** A toggle (shuffle, repeat): shown in the accent colour while on. */
+  pressed?: boolean
+  disabled?: boolean
+  onClick: () => void
+  children: ReactNode
+}) {
   return (
-    <button className={`ctl${big ? ' big' : ''}`} aria-label={label} title={label} onClick={onClick}>
+    <button
+      className={`ctl${big ? ' big' : ''}`}
+      aria-label={label}
+      title={label}
+      aria-pressed={pressed}
+      disabled={disabled}
+      onClick={onClick}
+    >
       {children}
     </button>
+  )
+}
+
+/** Line icons (24x24, stroke): shuffle, repeat (with a "1" for one lesson) and "back/forward 5 seconds". */
+function LineIcon({ children }: { children: ReactNode }) {
+  return (
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      {children}
+    </svg>
+  )
+}
+
+function ShuffleIcon() {
+  return (
+    <LineIcon>
+      <path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22" />
+      <path d="m18 2 4 4-4 4" />
+      <path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2" />
+      <path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8" />
+      <path d="m18 14 4 4-4 4" />
+    </LineIcon>
+  )
+}
+
+function RepeatIcon({ one }: { one: boolean }) {
+  return (
+    <LineIcon>
+      <path d="m17 2 4 4-4 4" />
+      <path d="M3 11v-1a4 4 0 0 1 4-4h14" />
+      <path d="m7 22-4-4 4-4" />
+      <path d="M21 13v1a4 4 0 0 1-4 4H3" />
+      {one && <path d="M11 10h1v4" />}
+    </LineIcon>
+  )
+}
+
+function SkipIcon({ forward }: { forward: boolean }) {
+  return (
+    <LineIcon>
+      {forward ? (
+        <>
+          <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8" />
+          <path d="M21 3v5h-5" />
+        </>
+      ) : (
+        <>
+          <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+          <path d="M3 3v5h5" />
+        </>
+      )}
+      <text x="12" y="15.5" fontSize="8" fontWeight="700" textAnchor="middle" fill="currentColor" stroke="none">
+        5
+      </text>
+    </LineIcon>
   )
 }
 
