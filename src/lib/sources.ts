@@ -46,3 +46,22 @@ export const DEFAULT_LESSON_SOURCE = {
   url: 'https://learningenglish.voanews.com/',
   license: 'public domain',
 } as const
+
+/** Source of a lesson that is not from VOA: the admin pastes the link of the original (reference only). */
+export const REFERENCE_SOURCE_NAME = 'Nguồn tham khảo'
+export const REFERENCE_LICENSE = 'Chỉ để tham khảo, không phải public domain'
+
+/** A valid http(s) link (trimmed), or null. */
+export function referenceUrl(value: string): string | null {
+  const v = value.trim()
+  try {
+    const u = new URL(v)
+    return u.protocol === 'http:' || u.protocol === 'https:' ? v : null
+  } catch {
+    return null
+  }
+}
+
+/** The link to show in the "Nguồn tham khảo" field for a lesson's source ('' for the default VOA source). */
+export const referenceLinkOf = (source: { name: string; url: string }): string =>
+  source.name === REFERENCE_SOURCE_NAME ? source.url : ''

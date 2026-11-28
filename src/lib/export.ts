@@ -1,7 +1,7 @@
 /** Build a StaticLesson (for public/lessons/index.json) from the review screen, and download it. */
 
 import { parseStaticLesson, type ParseResult } from './catalog.ts'
-import { DEFAULT_LESSON_SOURCE } from './sources.ts'
+import { DEFAULT_LESSON_SOURCE, REFERENCE_LICENSE, REFERENCE_SOURCE_NAME, referenceUrl } from './sources.ts'
 import { LEVELS, type StaticLesson, type TimedSentence } from './types.ts'
 
 export interface PublishInput {
@@ -15,6 +15,8 @@ export interface PublishInput {
   fileName: string
   /** Lessons of the loaded catalog, used to pick the order (may be empty). */
   existing: StaticLesson[]
+  /** Link of the original (video, article...). Empty = the default VOA source; otherwise a reference source. */
+  sourceUrl?: string
 }
 
 const fail = (error: string): { ok: false; error: string } => ({ ok: false, error })
@@ -61,6 +63,10 @@ export function buildStaticLesson(input: PublishInput): ParseResult<StaticLesson
   const level = LEVELS.find((l) => l === input.level)
   if (!level) return fail(`Hãy chọn trình độ (${LEVELS.join(' hoặc ')}).`)
 
+  const link = (input.sourceUrl ?? '').trim()
+  const ref = link ? referenceUrl(link) : null
+  if (link && !ref) return fail('Nguồn tham khảo phải là một đường dẫn http:// hoặc https://.')
+
   const result = parseStaticLesson({
     id,
     kind: 'static',
@@ -71,7 +77,7 @@ export function buildStaticLesson(input: PublishInput): ParseResult<StaticLesson
     duration: input.duration,
     sentences: input.sentences,
     level,
-    source: DEFAULT_LESSON_SOURCE,
+    source: ref ? { name: REFERENCE_SOURCE_NAME, url: ref, license: REFERENCE_LICENSE } : DEFAULT_LESSON_SOURCE,
     order: nextOrder(input.existing, id, level),
   })
   return result.ok ? result : fail(`Dữ liệu chưa hợp lệ: ${result.error}`)

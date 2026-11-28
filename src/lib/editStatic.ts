@@ -1,5 +1,6 @@
 /** Admin only: turn a catalog lesson into a Draft for the Review screen. */
 
+import { referenceLinkOf } from './sources.ts'
 import type { Draft, StaticLesson } from './types.ts'
 
 /**
@@ -18,5 +19,6 @@ export function draftFromStaticLesson(lesson: StaticLesson, media: Blob): Draft 
     timing: 'saved',
     fileName: `${lesson.id}.mp3`,
     level: lesson.level,
+    sourceUrl: referenceLinkOf(lesson.source),
   }
 }

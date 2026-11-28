@@ -127,4 +127,6 @@ export interface Draft {
   fileName?: string
   /** Level of the catalog lesson being edited (admin); preselects the "Trình độ" select. */
   level?: string
+  /** Link of the reference source of the catalog lesson being edited (admin); prefills the source field. */
+  sourceUrl?: string
 }

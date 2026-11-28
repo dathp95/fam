@@ -37,6 +37,7 @@ export function Review({ draft, onSave, onCancel, catalogLessons }: Props) {
   const [error, setError] = useState('')
   const [level, setLevel] = useState(draft.level ?? '')
   // Admin: the lesson id = the audio file name (without .mp3); editable, starts from the file name or the title.
+  const [sourceUrl, setSourceUrl] = useState(draft.sourceUrl ?? '')
   const [lessonId, setLessonId] = useState(() => slugFromPath(draft.fileName ?? draft.title))
   const [exportError, setExportError] = useState('')
   const [exportNote, setExportNote] = useState('')
@@ -103,6 +104,7 @@ export function Review({ draft, onSave, onCancel, catalogLessons }: Props) {
       level,
       // Saved lessons do not remember the original file name; their title is the best stand-in.
       fileName: lessonId,
+      sourceUrl,
       existing: catalogLessons,
     })
   }
@@ -277,6 +279,19 @@ export function Review({ draft, onSave, onCancel, catalogLessons }: Props) {
               </button>
             )}
           </div>
+          {showPublish && (
+            <label className="wide">
+              Nguồn tham khảo (link)
+              <input
+                type="url"
+                value={sourceUrl}
+                onChange={(e) => setSourceUrl(e.target.value)}
+                placeholder="https://… (để trống = Voice of America)"
+                spellCheck={false}
+              />
+              <span className="muted">Dán link video hoặc bài gốc nếu bài không phải của Voice of America.</span>
+            </label>
+          )}
           {showPublish && (
             <label className="wide">
               Mã bài (tên file audio)

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { parseLessonsFile } from './catalog.ts'
 import { audioUrlFor, buildStaticLesson, nextOrder, slugFromPath, typingSlug, type PublishInput } from './export.ts'
-import { DEFAULT_LESSON_SOURCE } from './sources.ts'
+import { DEFAULT_LESSON_SOURCE, REFERENCE_LICENSE, REFERENCE_SOURCE_NAME, referenceLinkOf, referenceUrl } from './sources.ts'
 import type { Level, StaticLesson } from './types.ts'
 
 /** Catalog lesson fixture (test data only, not real content). */
@@ -161,5 +161,26 @@ describe('typingSlug', () => {
     expect(typingSlug('voa-l05-')).toBe('voa-l05-')
     expect(typingSlug('  --Hello')).toBe('hello')
     expect(slugFromPath(typingSlug('voa-l05-'))).toBe('voa-l05')
+  })
+})
+
+describe('reference source', () => {
+  it('a pasted link becomes the lesson source; empty keeps the default', () => {
+    const r = buildStaticLesson(input({ sourceUrl: '  https://www.youtube.com/watch?v=abc  ' }))
+    expect(r.ok && r.value.source).toEqual({ name: REFERENCE_SOURCE_NAME, url: 'https://www.youtube.com/watch?v=abc', license: REFERENCE_LICENSE })
+    const d = buildStaticLesson(input({ sourceUrl: '   ' }))
+    expect(d.ok && d.value.source).toEqual(DEFAULT_LESSON_SOURCE)
+  })
+  it('rejects something that is not an http(s) link', () => {
+    for (const bad of ['youtube', 'ftp://x.com/a', 'javascript:alert(1)']) {
+      const r = buildStaticLesson(input({ sourceUrl: bad }))
+      expect(r.ok).toBe(false)
+    }
+  })
+  it('referenceUrl and referenceLinkOf', () => {
+    expect(referenceUrl('https://a.b/c')).toBe('https://a.b/c')
+    expect(referenceUrl('nope')).toBeNull()
+    expect(referenceLinkOf({ name: REFERENCE_SOURCE_NAME, url: 'https://a.b' })).toBe('https://a.b')
+    expect(referenceLinkOf(DEFAULT_LESSON_SOURCE)).toBe('')
   })
 })
