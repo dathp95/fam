@@ -838,6 +838,132 @@
         "license": "public domain"
       },
       "order": 4
+    },
+    {
+      "id": "voa-l05-where-are-you",
+      "kind": "static",
+      "title": "Lesson 5: Anna's House Tour",
+      "langId": "en",
+      "createdAt": 1795848490484,
+      "audioUrl": "lessons/voa/voa-l05-where-are-you.mp3",
+      "duration": 60.643265,
+      "sentences": [
+        {
+          "id": "smx01tnn8plg33d",
+          "text": "Hello, everyone! Today my friend Marsha is at her friend's house.",
+          "subs": {
+            "vi": "Xin chào mọi người! Hôm nay bạn mình là Marsha đang ở nhà bạn của cô ấy."
+          },
+          "start": 0,
+          "end": 7.63
+        },
+        {
+          "id": "smx01tnn8gmfshv",
+          "text": "She says it is beautiful.",
+          "subs": {
+            "vi": "Cô ấy nói ngôi nhà rất đẹp."
+          },
+          "start": 7.48,
+          "end": 10.5
+        },
+        {
+          "id": "smx01tnn8rusbmx",
+          "text": "I want to see this house! Here we are!",
+          "subs": {
+            "vi": "Mình muốn xem ngôi nhà này! Chúng ta đến rồi đây!"
+          },
+          "start": 10.35,
+          "end": 15
+        },
+        {
+          "id": "smx01tnn8iwqa0s",
+          "text": "Marsha, I am in the kitchen! It is a beautiful kitchen!",
+          "subs": {
+            "vi": "Marsha, mình đang ở trong bếp! Một căn bếp thật đẹp!"
+          },
+          "start": 15,
+          "end": 22
+        },
+        {
+          "id": "smx01tnn8ulnac3",
+          "text": "It is beautiful. We cook in the kitchen.",
+          "subs": {
+            "vi": "Đẹp thật. Chúng ta nấu ăn trong bếp."
+          },
+          "start": 22,
+          "end": 27
+        },
+        {
+          "id": "smx01tnn8nhptbd",
+          "text": "I eat in the kitchen.",
+          "subs": {
+            "vi": "Mình ăn trong bếp."
+          },
+          "start": 27,
+          "end": 30
+        },
+        {
+          "id": "smx01tnn8dyc07l",
+          "text": "We relax in the living room.",
+          "subs": {
+            "vi": "Chúng ta thư giãn trong phòng khách."
+          },
+          "start": 30,
+          "end": 34.45
+        },
+        {
+          "id": "smx01tnn8y0njvh",
+          "text": "I relax in the living room. Marsha, let's go upstairs!",
+          "subs": {
+            "vi": "Mình thư giãn trong phòng khách. Marsha, mình lên lầu đi!"
+          },
+          "start": 34.3,
+          "end": 41
+        },
+        {
+          "id": "smx01tnn8jmnjgw",
+          "text": "Anna? Where are you?",
+          "subs": {
+            "vi": "Anna? Cậu đang ở đâu vậy?"
+          },
+          "start": 41,
+          "end": 45.25
+        },
+        {
+          "id": "smx01tnn87qnlz7",
+          "text": "Marsha, I am in the bathroom! I wash in the bathroom.",
+          "subs": {
+            "vi": "Marsha, mình đang ở trong phòng tắm! Mình tắm rửa trong phòng tắm."
+          },
+          "start": 45.1,
+          "end": 51.25
+        },
+        {
+          "id": "smx01tnn8x5z1m1",
+          "text": "I am in the bedroom. We sleep in the bedroom.",
+          "subs": {
+            "vi": "Mình đang ở trong phòng ngủ. Chúng ta ngủ trong phòng ngủ."
+          },
+          "start": 51.1,
+          "end": 56
+        },
+        {
+          "id": "smx01tnn865gku0",
+          "text": "I sleep in the bedroom!",
+          "subs": {
+            "vi": "Mình ngủ trong phòng ngủ!"
+          },
+          "start": 56,
+          "end": 60.64
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "Voice of America",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "public domain"
+      },
+      "order": 5
     }
   ]
 }
