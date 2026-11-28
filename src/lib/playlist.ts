@@ -9,20 +9,40 @@ export const REPEAT_MODES: readonly RepeatMode[] = ['off', 'all', 'one']
 
 export const isRepeatMode = (v: unknown): v is RepeatMode => typeof v === 'string' && (REPEAT_MODES as readonly string[]).includes(v)
 
-/** Label of the repeat button for a mode. */
-export const REPEAT_LABEL: Record<RepeatMode, string> = { off: 'Tắt', all: 'Cả danh sách', one: 'Một bài' }
-
 /**
- * The mode after pressing the repeat button: off -> all -> one -> off. With a single lesson there is
- * no difference between "all" and "one", so it goes off -> one -> off.
+ * The one "play mode" button: off (play through once), all (start again after the last lesson),
+ * one (repeat the current lesson) or shuffle (random order, going on and on). With a single lesson
+ * only off and one exist; shuffle needs a list.
  */
-export function nextRepeat(mode: RepeatMode, queueLength: number): RepeatMode {
-  if (queueLength <= 1) return mode === 'off' ? 'one' : 'off'
-  return mode === 'off' ? 'all' : mode === 'all' ? 'one' : 'off'
+export type PlayMode = RepeatMode | 'shuffle'
+
+/** Label of a mode (tooltip and screen reader). */
+export const MODE_LABEL: Record<PlayMode, string> = {
+  off: 'Không lặp',
+  all: 'Lặp cả danh sách',
+  one: 'Lặp một bài',
+  shuffle: 'Ngẫu nhiên',
 }
 
-/** A repeat mode that makes sense for this queue (a single lesson cannot "repeat all"). */
-export const repeatFor = (mode: RepeatMode, queueLength: number): RepeatMode => (queueLength <= 1 && mode === 'all' ? 'one' : mode)
+/** The mode behind the two saved settings: shuffle wins over the repeat setting. */
+export const modeOf = (repeat: RepeatMode, shuffleOn: boolean): PlayMode => (shuffleOn ? 'shuffle' : repeat)
+
+/** A mode that makes sense for this queue: a single lesson cannot "repeat all" or shuffle. */
+export function modeFor(mode: PlayMode, queueLength: number): PlayMode {
+  if (queueLength > 1) return mode
+  return mode === 'one' || mode === 'all' ? 'one' : 'off'
+}
+
+/** The mode after pressing the button: off -> all -> one -> shuffle -> off; a single lesson: off -> one -> off. */
+export function nextMode(mode: PlayMode, queueLength: number): PlayMode {
+  const current = modeFor(mode, queueLength)
+  if (queueLength <= 1) return current === 'off' ? 'one' : 'off'
+  return current === 'off' ? 'all' : current === 'all' ? 'one' : current === 'one' ? 'shuffle' : 'off'
+}
+
+/** The saved settings of a mode (shuffle goes on and on, so it also repeats the whole list). */
+export const settingsOf = (mode: PlayMode): { repeat: RepeatMode; shuffle: boolean } =>
+  mode === 'shuffle' ? { repeat: 'all', shuffle: true } : { repeat: mode, shuffle: false }
 
 /**
  * Play order as indexes into the queue. In order: 0..n-1. Shuffled: the lesson being played comes

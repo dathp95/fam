@@ -1,28 +1,47 @@
 import { describe, expect, it } from 'vitest'
-import { afterEnd, isRepeatMode, makeOrder, nextRepeat, positionOf, repeatFor, stepPosition } from './playlist.ts'
+import { afterEnd, isRepeatMode, makeOrder, modeFor, modeOf, MODE_LABEL, nextMode, positionOf, settingsOf, stepPosition } from './playlist.ts'
 
 const seq = (...values: number[]) => {
   let i = 0
   return () => values[i++ % values.length]
 }
 
-describe('repeat modes', () => {
-  it('cycles off -> all -> one -> off for a list', () => {
-    expect(nextRepeat('off', 3)).toBe('all')
-    expect(nextRepeat('all', 3)).toBe('one')
-    expect(nextRepeat('one', 3)).toBe('off')
+describe('play modes', () => {
+  it('cycles off -> all -> one -> shuffle -> off for a list', () => {
+    expect(nextMode('off', 3)).toBe('all')
+    expect(nextMode('all', 3)).toBe('one')
+    expect(nextMode('one', 3)).toBe('shuffle')
+    expect(nextMode('shuffle', 3)).toBe('off')
   })
-  it('cycles off -> one -> off for a single lesson', () => {
-    expect(nextRepeat('off', 1)).toBe('one')
-    expect(nextRepeat('one', 1)).toBe('off')
-    expect(nextRepeat('all', 1)).toBe('off')
+  it('never offers shuffle (or "all") for a single lesson: off -> one -> off', () => {
+    expect(nextMode('off', 1)).toBe('one')
+    expect(nextMode('one', 1)).toBe('off')
+    expect(nextMode('all', 1)).toBe('off')
+    expect(nextMode('shuffle', 1)).toBe('one') // a saved shuffle shows as "off" for one lesson, so the next press is "one"
   })
-  it('turns "all" into "one" when there is only one lesson', () => {
-    expect(repeatFor('all', 1)).toBe('one')
-    expect(repeatFor('all', 2)).toBe('all')
-    expect(repeatFor('off', 1)).toBe('off')
+  it('modeFor turns a mode that does not fit the queue into one that does', () => {
+    expect(modeFor('shuffle', 1)).toBe('off')
+    expect(modeFor('all', 1)).toBe('one')
+    expect(modeFor('one', 1)).toBe('one')
+    expect(modeFor('shuffle', 2)).toBe('shuffle')
+    expect(modeFor('all', 2)).toBe('all')
   })
-  it('recognises valid modes only', () => {
+  it('modeOf and settingsOf go back and forth', () => {
+    expect(modeOf('off', false)).toBe('off')
+    expect(modeOf('one', false)).toBe('one')
+    expect(modeOf('off', true)).toBe('shuffle')
+    expect(modeOf('all', true)).toBe('shuffle')
+    for (const mode of ['off', 'all', 'one', 'shuffle'] as const) {
+      const s = settingsOf(mode)
+      expect(modeOf(s.repeat, s.shuffle)).toBe(mode)
+    }
+    expect(settingsOf('shuffle')).toEqual({ repeat: 'all', shuffle: true })
+  })
+  it('names every mode', () => {
+    expect(MODE_LABEL.shuffle).toBe('Ngẫu nhiên')
+    expect(Object.keys(MODE_LABEL).sort()).toEqual(['all', 'off', 'one', 'shuffle'])
+  })
+  it('recognises valid repeat modes only', () => {
     expect(isRepeatMode('all')).toBe(true)
     expect(isRepeatMode('loop')).toBe(false)
     expect(isRepeatMode(3)).toBe(false)

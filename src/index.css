@@ -373,3 +373,4 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
   .confetti { display: none; }
 }
 .wrap:has(.listen) { padding-bottom: 0; }
+.listen-seekrow.many { --side: 52px; } /* one mode button now: the bar is as wide for a list as for a single lesson */

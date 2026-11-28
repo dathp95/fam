@@ -15,7 +15,7 @@ import {
   SPEEDS,
   type ListenPrefs,
 } from '../lib/listen.ts'
-import { afterEnd, type AfterEnd, makeOrder, nextRepeat, positionOf, repeatFor, REPEAT_LABEL, stepPosition } from '../lib/playlist.ts'
+import { afterEnd, type AfterEnd, makeOrder, modeFor, modeOf, MODE_LABEL, nextMode, positionOf, settingsOf, stepPosition } from '../lib/playlist.ts'
 import { availableSubLangs, subLabel, subShort, subText } from '../lib/subtitles.ts'
 import { BackIcon, LineIcon } from './icons.tsx'
 import type { MediaLesson, PlaybackSource, StaticLesson, TimedSentence } from '../lib/types.ts'
@@ -65,7 +65,9 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   const [queueError, setQueueError] = useState('')
   const lesson = current.lesson
   const sentences: TimedSentence[] = useMemo(() => lesson.sentences, [lesson])
-  const repeat = repeatFor(prefs.repeat, queue.length)
+  // One button for repeat and shuffle; shuffle only exists for a list.
+  const mode = modeFor(modeOf(prefs.repeat, prefs.shuffle), queue.length)
+  const repeat = settingsOf(mode).repeat
   const [speedOpen, setSpeedOpen] = useState(false)
   const [showJump, setShowJump] = useState(false)
   /** Sentences whose text the learner revealed with the eye button while subtitles are off. */
@@ -149,13 +151,17 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
 
   const canStep = (dir: 1 | -1) => stepPosition(queue.length, pos, dir, repeat) !== null
 
-  function toggleShuffle() {
-    const shuffle = !prefs.shuffle
-    updatePrefs({ shuffle })
-    const currentIndex = queue.indexOf(lesson)
-    const newOrder = makeOrder(queue.length, currentIndex, shuffle)
-    setOrder(newOrder)
-    setPos(positionOf(newOrder, currentIndex))
+  /** The play-mode button: next mode; a change of shuffle re-makes the play order around the current lesson. */
+  function cycleMode() {
+    const next = nextMode(mode, queue.length)
+    const settings = settingsOf(next)
+    updatePrefs(settings)
+    if (settings.shuffle !== (mode === 'shuffle')) {
+      const currentIndex = queue.indexOf(lesson)
+      const newOrder = makeOrder(queue.length, currentIndex, settings.shuffle)
+      setOrder(newOrder)
+      setPos(positionOf(newOrder, currentIndex))
+    }
   }
 
   const active = useMemo(() => activeSentenceIndex(sentences, time), [sentences, time])
@@ -444,7 +450,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             onClose={() => setSpeedOpen(false)}
           />
         )}
-        <div className={`listen-seekrow${queue.length > 1 ? ' many' : ''}`}>
+        <div className="listen-seekrow">
           <div className="seek-side">
             <button
               className="speed-btn"
@@ -470,18 +476,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             onChange={(e) => player.seek(Number(e.target.value))}
           />
           <div className="seek-side end">
-            {queue.length > 1 && (
-              <ControlButton small label={`Ngẫu nhiên: ${prefs.shuffle ? 'bật' : 'tắt'}`} pressed={prefs.shuffle} onClick={toggleShuffle}>
-                <ShuffleIcon />
-              </ControlButton>
-            )}
-            <ControlButton
-              small
-              label={`Lặp: ${REPEAT_LABEL[repeat]}`}
-              pressed={repeat !== 'off'}
-              onClick={() => updatePrefs({ repeat: nextRepeat(repeat, queue.length) })}
-            >
-              <RepeatIcon one={repeat === 'one'} />
+            <ControlButton small label={`Chế độ phát: ${MODE_LABEL[mode]}`} pressed={mode !== 'off'} onClick={cycleMode}>
+              {mode === 'shuffle' ? <ShuffleIcon /> : <RepeatIcon one={mode === 'one'} />}
             </ControlButton>
           </div>
         </div>
