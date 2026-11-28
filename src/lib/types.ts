@@ -34,6 +34,8 @@ export interface MediaLesson extends LessonBase {
   sentences: TimedSentence[]
   /** Name of the file it was made from; the admin publish derives the catalog id from it. */
   fileName?: string
+  /** Vocabulary typed in the admin review screen (kept so saving does not lose it). */
+  vocab?: VocabItem[]
 }
 
 export type Level = 'A1' | 'A2'
@@ -62,10 +64,14 @@ export interface StaticLesson extends LessonBase {
   vocab?: VocabItem[]
 }
 
-/** One word to look at before listening: the English word and its Vietnamese meaning. */
+/** One word to look at before listening: the English word, its Vietnamese meaning, and optionally its pronunciation and an example. */
 export interface VocabItem {
   word: string
   meaning: string
+  /** Pronunciation, e.g. "/ruː'tiːn/". */
+  ipa?: string
+  /** An example sentence. */
+  example?: string
 }
 
 export type Lesson = SampleLesson | MediaLesson | StaticLesson

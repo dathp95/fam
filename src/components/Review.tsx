@@ -182,6 +182,11 @@ export function Review({ draft, onSave, onCancel, catalogLessons, catalogFolders
     setSaving(true)
     setError('')
     player.stop()
+    const vocab = parseVocabText(vocabText)
+    if (!vocab.ok) {
+      setSaving(false)
+      return setError(vocab.error)
+    }
     const lesson: MediaLesson = {
       id: draft.id,
       kind: 'media',
@@ -191,6 +196,7 @@ export function Review({ draft, onSave, onCancel, catalogLessons, catalogFolders
       duration: draft.duration,
       sentences: sentences.map((s) => ({ ...s, text: s.text.trim() })),
       ...(draft.fileName ? { fileName: draft.fileName } : {}),
+      ...(vocab.value.length > 0 ? { vocab: vocab.value } : {}),
     }
     try {
       await onSave(lesson, draft.media)
@@ -263,7 +269,7 @@ export function Review({ draft, onSave, onCancel, catalogLessons, catalogFolders
           <h3 id="vocab-title">Từ vựng</h3>
           <div className="form">
             <p className="muted wide">
-              Mỗi dòng một từ, dạng <b>từ - nghĩa</b> (cũng nhận dấu |, = hoặc Tab nếu dán từ bảng tính). Người học xem danh sách này trước khi nghe.
+              Mỗi dòng một từ, dạng <b>từ - nghĩa</b>, hoặc dán từ bảng tính các cột <b>từ, phiên âm, nghĩa, câu ví dụ</b> (cách nhau bằng Tab; phiên âm và ví dụ không bắt buộc). Người học xem danh sách này trước khi nghe.
               {countVocab(vocabText) > 0 && ` Đang có ${countVocab(vocabText)} từ.`}
             </p>
             <textarea

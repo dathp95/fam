@@ -178,6 +178,7 @@ export default function App() {
         sentences: lesson.sentences,
         timing: 'saved',
         fileName: lesson.fileName,
+        vocab: lesson.vocab,
       },
     })
   }

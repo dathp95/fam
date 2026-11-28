@@ -236,7 +236,9 @@ body:has(.album-detail) { overscroll-behavior-x: none; }
 .card.vocab dl > div { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; border-bottom: 1px solid var(--line); }
 .card.vocab dl > div:last-child { border-bottom: 0; }
 .card.vocab dt { font-weight: 700; }
+.card.vocab dt .ipa { display: block; font-weight: 400; font-size: 14px; color: var(--muted); }
 .card.vocab dd { margin: 0; color: var(--muted); text-align: right; }
+.card.vocab dd .example { display: block; font-size: 14px; font-style: italic; }
 
 /* Menu tab: the folder list */
 .stack.tight { gap: 6px; }

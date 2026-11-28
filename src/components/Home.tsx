@@ -475,7 +475,7 @@ function ListenCard({
 }) {
   const heard = info !== undefined && info.count > 0
   const [vocabOpen, setVocabOpen] = useState(false)
-  const vocab = l.kind === 'static' ? (l.vocab ?? []) : []
+  const vocab = l.vocab ?? []
   if (selecting) {
     return (
       <label className={`card lesson select${selected ? ' picked' : ''}`}>
@@ -553,8 +553,14 @@ function ListenCard({
         <dl>
           {vocab.map((v, i) => (
             <div key={i}>
-              <dt>{v.word}</dt>
-              <dd>{v.meaning}</dd>
+              <dt>
+                {v.word}
+                {v.ipa && <span className="ipa">{v.ipa}</span>}
+              </dt>
+              <dd>
+                {v.meaning}
+                {v.example && <span className="example">{v.example}</span>}
+              </dd>
             </div>
           ))}
         </dl>

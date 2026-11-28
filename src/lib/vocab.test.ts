@@ -44,3 +44,34 @@ describe('parseVocabText', () => {
     expect(parseVocabText(formatVocab(items))).toEqual({ ok: true, value: items })
   })
 })
+
+describe('spreadsheet columns: word, pronunciation, meaning, example', () => {
+  it('reads the pronunciation at the end of the first cell or in a cell of its own', () => {
+    const r = parseVocabText("routine /ruː'tiːn/\tthói quen hằng ngày\tThis is my daily routine.\nwake up\t/weɪk ʌp/\tthức dậy\tI wake up at six.")
+    expect(r).toEqual({
+      ok: true,
+      value: [
+        { word: 'routine', ipa: "/ruː'tiːn/", meaning: 'thói quen hằng ngày', example: 'This is my daily routine.' },
+        { word: 'wake up', ipa: '/weɪk ʌp/', meaning: 'thức dậy', example: 'I wake up at six.' },
+      ],
+    })
+  })
+  it('also splits on two or more spaces, and the example and pronunciation are optional', () => {
+    expect(parseVocabText("shower  /'ʃaʊ.ɚ/  tắm vòi sen")).toEqual({ ok: true, value: [{ word: 'shower', ipa: "/'ʃaʊ.ɚ/", meaning: 'tắm vòi sen' }] })
+    expect(parseVocabText('brush\tđánh răng')).toEqual({ ok: true, value: [{ word: 'brush', meaning: 'đánh răng' }] })
+  })
+  it('formatVocab keeps the pronunciation and example (tab columns) and round-trips', () => {
+    const items = [
+      { word: 'routine', ipa: "/ruː'tiːn/", meaning: 'thói quen', example: 'This is my routine.' },
+      { word: 'brush', meaning: 'đánh răng', example: 'I brush my teeth.' },
+      { word: 'hello', meaning: 'xin chào' },
+    ]
+    expect(parseVocabText(formatVocab(items))).toEqual({ ok: true, value: items })
+  })
+  it('catalog validation limits pronunciation and example', () => {
+    expect(parseVocab([{ word: 'a', meaning: 'b', ipa: 'x'.repeat(61) }]).ok).toBe(false)
+    expect(parseVocab([{ word: 'a', meaning: 'b', example: 'x'.repeat(301) }]).ok).toBe(false)
+    expect(parseVocab([{ word: 'a', meaning: 'b', ipa: '' }]).ok).toBe(false)
+    expect(parseVocab([{ word: 'a', meaning: 'b', ipa: '/a/', example: 'An a.' }]).ok).toBe(true)
+  })
+})

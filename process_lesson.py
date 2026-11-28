@@ -472,6 +472,10 @@ def validate_lesson(lesson: dict[str, Any], levels: tuple[str, ...] = DEFAULT_LE
                 meaning = item.get("meaning") if isinstance(item, dict) else None
                 if not _text(word) or len(word.strip()) > 80 or not _text(meaning) or len(meaning.strip()) > 200:
                     errors.append(f'từ vựng {n} cần "word" (tối đa 80 ký tự) và "meaning" (tối đa 200 ký tự).')
+                for key, limit in (("ipa", 60), ("example", 300)):
+                    extra = item.get(key) if isinstance(item, dict) else None
+                    if isinstance(item, dict) and key in item and (not _text(extra) or len(extra.strip()) > limit):
+                        errors.append(f'từ vựng {n}: "{key}" phải là chuỗi không rỗng (tối đa {limit} ký tự).')
     if "order" in lesson:
         order = lesson["order"]
         if not isinstance(order, int) or isinstance(order, bool) or order < 1:
