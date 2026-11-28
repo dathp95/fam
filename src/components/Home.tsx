@@ -1,14 +1,14 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { LoadedCatalog } from '../lib/catalog.ts'
 import { currentLesson, defaultTab, orderedLessons, recentLessons, stepTab, tabsFor, type HomeTab } from '../lib/homeTabs.ts'
-import { groupStaticLessons } from '../lib/lessonGroups.ts'
+import { groupStaticLessons, levelCounts, levelLabel } from '../lib/lessonGroups.ts'
 import { formatDuration } from '../lib/listen.ts'
 import { bonusLessonId, buildBonusLesson } from '../lib/pictures.ts'
 import { PASS_SCORE, type LessonDone, type ListenInfo, type Progress } from '../lib/progress.ts'
 import { LESSON_SOURCES, type LessonSourceId } from '../lib/sources.ts'
-import type { Lesson, MediaLesson, Picture, StaticLesson } from '../lib/types.ts'
+import type { Level, Lesson, MediaLesson, Picture, StaticLesson } from '../lib/types.ts'
 import { Album } from './Album.tsx'
-import { CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, PausedIcon, PlayIcon } from './icons.tsx'
+import { CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, MenuIcon, PausedIcon, PlayIcon } from './icons.tsx'
 import { PictureCard } from './PictureCard.tsx'
 
 interface Props {
@@ -65,6 +65,9 @@ export function Home({
   onTab,
 }: Props) {
   const tabs = tabsFor(dictation)
+  // Listening: show only the lessons of one level (null = all), picked from the menu next to the tabs.
+  const [levelFilter, setLevelFilter] = useState<Level | null>(null)
+  const [menuOpen, setMenuOpen] = useState(false)
   // Listening: pick several lessons to play as a list.
   const [selecting, setSelecting] = useState(false)
   const [selected, setSelected] = useState<ReadonlySet<string>>(new Set())
@@ -92,7 +95,11 @@ export function Home({
   }
 
   // Level -> lessons by `order`; a single level has no heading.
-  const levels = catalog ? groupStaticLessons(catalog.lessons) : []
+  const allLevels = catalog ? groupStaticLessons(catalog.lessons) : []
+  const counts = catalog ? levelCounts(catalog.lessons) : []
+  // A filter whose level has no lessons any more (catalog changed) shows everything.
+  const activeFilter = !dictation && levelFilter !== null && allLevels.some((g) => g.level === levelFilter) ? levelFilter : null
+  const levels = activeFilter ? allLevels.filter((g) => g.level === activeFilter) : allLevels
   const isDone = (id: string) => Object.hasOwn(progress.lessonsDone, id)
   const listenInfo = (id: string) => (Object.hasOwn(progress.listens, id) ? progress.listens[id] : undefined)
   const rowFor = (l: StaticLesson) =>
@@ -150,7 +157,7 @@ export function Home({
       {catalog && !catalog.error && levels.length === 0 && <p className="muted">Chưa có bài có sẵn.</p>}
       {levels.map((g) => (
         <div className="stack" key={g.level}>
-          {levels.length > 1 && <h3 className="group-title">{g.level}</h3>}
+          {(levels.length > 1 || activeFilter) && <h3 className="group-title">{g.level}</h3>}
           {g.lessons.map(rowFor)}
         </div>
       ))}
@@ -236,6 +243,35 @@ export function Home({
 
   return (
     <div className="stack">
+      <div className="tabs-bar">
+        {!dictation && counts.length > 0 && (
+          <div className="level-menu-wrap">
+            <button
+              className="level-menu-btn"
+              data-menu="level"
+              aria-haspopup="listbox"
+              aria-expanded={menuOpen}
+              aria-label="Chọn trình độ"
+              title="Chọn trình độ"
+              onClick={() => setMenuOpen((o) => !o)}
+            >
+              <MenuIcon />
+            </button>
+            {menuOpen && (
+              <LevelMenu
+                counts={counts}
+                total={catalog?.lessons.length ?? 0}
+                value={activeFilter}
+                onPick={(level) => {
+                  setLevelFilter(level)
+                  setMenuOpen(false)
+                  onTab('listen')
+                }}
+                onClose={() => setMenuOpen(false)}
+              />
+            )}
+          </div>
+        )}
       <div
         className="tabs"
         role="tablist"
@@ -263,6 +299,7 @@ export function Home({
             {dictation ? t.label : <TabIcon id={t.id} />}
           </button>
         ))}
+      </div>
       </div>
 
       <div className="stack" id="home-panel" role="tabpanel" aria-labelledby={`tab-${tab}`}>
@@ -495,4 +532,52 @@ function AttemptSquares({ scores }: { scores: number[] }) {
 /** The tab icons of the listening app (the full name is the tab's aria-label). */
 function TabIcon({ id }: { id: HomeTab }) {
   return id === 'recent' ? <HistoryIcon /> : <HeadphonesIcon />
+}
+
+/** The level list opened by the menu icon: "Tất cả" and one line per level ("A1 (5 bài)"). */
+function LevelMenu({
+  counts,
+  total,
+  value,
+  onPick,
+  onClose,
+}: {
+  counts: { level: Level; count: number }[]
+  total: number
+  value: Level | null
+  onPick: (level: Level | null) => void
+  onClose: () => void
+}) {
+  const ref = useRef<HTMLDivElement>(null)
+  const closeRef = useRef(onClose)
+  useEffect(() => {
+    closeRef.current = onClose
+  })
+  useEffect(() => {
+    const onDown = (e: Event) => {
+      const target = e.target as HTMLElement
+      if (!ref.current?.contains(target) && !target.closest?.('[data-menu="level"]')) closeRef.current()
+    }
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') closeRef.current()
+    }
+    document.addEventListener('pointerdown', onDown)
+    document.addEventListener('keydown', onKey)
+    return () => {
+      document.removeEventListener('pointerdown', onDown)
+      document.removeEventListener('keydown', onKey)
+    }
+  }, [])
+  return (
+    <div className="level-menu" role="listbox" aria-label="Trình độ" ref={ref}>
+      <button role="option" aria-selected={value === null} className={value === null ? 'on' : ''} onClick={() => onPick(null)}>
+        Tất cả ({total} bài)
+      </button>
+      {counts.map((c) => (
+        <button key={c.level} role="option" aria-selected={value === c.level} className={value === c.level ? 'on' : ''} onClick={() => onPick(c.level)}>
+          {levelLabel(c.level, c.count)}
+        </button>
+      ))}
+    </div>
+  )
 }

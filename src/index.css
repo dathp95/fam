@@ -230,6 +230,16 @@ body:has(.album-detail) { overscroll-behavior-x: none; }
 
 .tabs { display: flex; border-bottom: 1px solid var(--line); }
 .tabs button { flex: 1; min-height: 44px; padding: 10px 8px; margin-bottom: -1px; background: none; border: 0; border-bottom: 3px solid transparent; font-weight: 600; color: var(--muted); cursor: pointer; }
+/* Menu icon (level list) at the left of the tabs */
+.tabs-bar { position: relative; display: flex; border-bottom: 1px solid var(--line); }
+.tabs-bar .tabs { flex: 1; min-width: 0; border-bottom: 0; }
+.level-menu-wrap { flex: 0 0 auto; }
+.level-menu-btn { display: flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 0 8px; background: none; border: 0; border-bottom: 3px solid transparent; margin-bottom: -1px; color: var(--ink); cursor: pointer; }
+.level-menu-btn[aria-expanded='true'] { color: var(--accent); }
+.level-menu { position: absolute; top: calc(100% + 6px); left: 0; z-index: 6; min-width: 190px; display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 14px; background: var(--card); box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3); overflow: hidden; }
+.level-menu button { border: 0; border-bottom: 1px solid var(--line); background: transparent; color: var(--ink); padding: 12px 16px; text-align: left; font: inherit; font-weight: 600; cursor: pointer; }
+.level-menu button:last-child { border-bottom: 0; }
+.level-menu button.on { color: var(--accent); background: var(--ok-bg); }
 .tabs button[aria-selected='true'] { color: var(--ink); border-bottom-color: var(--accent); }
 
 .tag.ok { color: var(--ok); border-color: var(--ok); background: var(--ok-bg); }

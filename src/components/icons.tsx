@@ -46,6 +46,14 @@ export const ListChecksIcon = ({ size }: IconProps) => (
   </LineIcon>
 )
 
+export const MenuIcon = ({ size }: IconProps) => (
+  <LineIcon size={size}>
+    <path d="M4 6h16" />
+    <path d="M4 12h16" />
+    <path d="M4 18h16" />
+  </LineIcon>
+)
+
 export const CheckIcon = ({ size }: IconProps) => (
   <LineIcon size={size}>
     <path d="M20 6 9 17l-5-5" />

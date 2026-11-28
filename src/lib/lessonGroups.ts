@@ -21,3 +21,11 @@ export function groupStaticLessons(lessons: StaticLesson[]): LevelGroup[] {
   }
   return groups
 }
+
+/** Number of lessons per level, in the order of LEVELS (levels without lessons are left out). */
+export function levelCounts(lessons: StaticLesson[]): { level: Level; count: number }[] {
+  return LEVELS.map((level) => ({ level, count: lessons.filter((l) => l.level === level).length })).filter((c) => c.count > 0)
+}
+
+/** "A1 (5 bài)". */
+export const levelLabel = (level: string, count: number): string => `${level} (${count} bài)`
