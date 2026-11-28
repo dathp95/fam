@@ -8,6 +8,7 @@ import { PASS_SCORE, type LessonDone, type ListenInfo, type Progress } from '../
 import { LESSON_SOURCES, type LessonSourceId } from '../lib/sources.ts'
 import type { Lesson, MediaLesson, Picture, StaticLesson } from '../lib/types.ts'
 import { Album } from './Album.tsx'
+import { CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, PausedIcon, PlayIcon } from './icons.tsx'
 import { PictureCard } from './PictureCard.tsx'
 
 interface Props {
@@ -208,12 +209,25 @@ export function Home({
 
   const selectionBar = !dictation && selecting && (
     <div className="select-bar" role="group" aria-label="Chọn bài để nghe liền">
-      <span>Đã chọn {chosen.length} bài</span>
-      <button className="btn" onClick={() => setSelected(allChosen ? new Set() : new Set(listenable.map((l) => l.id)))}>
-        {allChosen ? 'Bỏ chọn hết' : 'Chọn tất cả'}
+      <span>{chosen.length}/{listenable.length}</span>
+      <button
+        className="btn icon"
+        aria-label={allChosen ? 'Bỏ chọn hết' : 'Chọn tất cả'}
+        title={allChosen ? 'Bỏ chọn hết' : 'Chọn tất cả'}
+        aria-pressed={allChosen}
+        onClick={() => setSelected(allChosen ? new Set() : new Set(listenable.map((l) => l.id)))}
+      >
+        <CheckAllIcon />
       </button>
-      <button className="btn primary" disabled={chosen.length === 0} onClick={() => onListenMany(chosen)}>
-        Nghe danh sách{chosen.length > 0 ? ` (${chosen.length})` : ''}
+      <button
+        className="btn primary icon"
+        disabled={chosen.length === 0}
+        aria-label={`Nghe danh sách (${chosen.length} bài)`}
+        title="Nghe danh sách"
+        onClick={() => onListenMany(chosen)}
+      >
+        <HeadphonesIcon />
+        {chosen.length > 0 && <span className="count">{chosen.length}</span>}
       </button>
     </div>
   )
@@ -242,9 +256,11 @@ export function Home({
             aria-selected={tab === t.id}
             aria-controls="home-panel"
             tabIndex={tab === t.id ? 0 : -1}
+            aria-label={t.label}
+            title={t.label}
             onClick={() => onTab(t.id)}
           >
-            {t.label}
+            {dictation ? t.label : <TabIcon id={t.id} />}
           </button>
         ))}
       </div>
@@ -272,14 +288,16 @@ export function Home({
             {tab === 'listen' && listenable.length > 1 && (
               <div className="row">
                 <button
-                  className="btn chip"
+                  className="btn chip icon-chip"
                   aria-pressed={selecting}
+                  aria-label={selecting ? 'Xong, thoát chế độ chọn bài' : 'Chọn nhiều bài để nghe liền'}
+                  title={selecting ? 'Xong' : 'Chọn nhiều bài để nghe liền'}
                   onClick={() => {
                     setSelecting(!selecting)
                     setSelected(new Set())
                   }}
                 >
-                  {selecting ? 'Xong' : 'Chọn nhiều bài để nghe liền'}
+                  {selecting ? <CheckIcon /> : <ListChecksIcon />}
                 </button>
               </div>
             )}
@@ -360,7 +378,11 @@ function ListenCard({
             {l.sentences.length} câu · {formatDuration(l.duration)}
           </span>
         </span>
-        {heard && <span className="tag ok">✓ Đã nghe</span>}
+        {heard && (
+          <span className="tag ok" title="Đã nghe">
+            <CheckIcon size={14} />
+          </span>
+        )}
       </label>
     )
   }
@@ -372,10 +394,20 @@ function ListenCard({
           {l.sentences.length} câu · {formatDuration(l.duration)}{' '}
         </span>
         {mine && <span className="tag">File của bạn</span>}
-        {info?.position !== undefined && <span className="muted"> · dừng ở {formatDuration(info.position)}</span>}
+        {info?.position !== undefined && (
+          <span className="muted resume-at" title={`Dừng ở ${formatDuration(info.position)}`}>
+            {' '}
+            <PausedIcon /> {formatDuration(info.position)}
+          </span>
+        )}
       </div>
       <div className="row">
-        {heard && <span className="tag ok">✓ Đã nghe{info.count > 1 ? ` · ${info.count} lần` : ''}</span>}
+        {heard && (
+          <span className="tag ok" title={`Đã nghe ${info.count} lần`} aria-label={`Đã nghe ${info.count} lần`}>
+            <CheckIcon size={14} />
+            {info.count > 1 && <span> {info.count}</span>}
+          </span>
+        )}
         {onEdit && (
           <button className="btn" onClick={onEdit}>
             Chỉnh sửa
@@ -386,8 +418,13 @@ function ListenCard({
             Xóa
           </button>
         )}
-        <button className="btn primary" onClick={onListen}>
-          {info?.position !== undefined ? 'Nghe tiếp' : 'Nghe'}
+        <button
+          className="btn primary icon"
+          aria-label={`${info?.position !== undefined ? 'Nghe tiếp' : 'Nghe'}: ${l.title}`}
+          title={info?.position !== undefined ? 'Nghe tiếp' : 'Nghe'}
+          onClick={onListen}
+        >
+          {info?.position !== undefined ? <PlayIcon /> : <HeadphonesIcon />}
         </button>
       </div>
     </div>
@@ -453,4 +490,9 @@ function AttemptSquares({ scores }: { scores: number[] }) {
       })}
     </div>
   )
+}
+
+/** The tab icons of the listening app (the full name is the tab's aria-label). */
+function TabIcon({ id }: { id: HomeTab }) {
+  return id === 'recent' ? <HistoryIcon /> : <HeadphonesIcon />
 }

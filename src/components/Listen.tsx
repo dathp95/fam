@@ -17,6 +17,7 @@ import {
 } from '../lib/listen.ts'
 import { afterEnd, makeOrder, nextRepeat, positionOf, repeatFor, REPEAT_LABEL, stepPosition } from '../lib/playlist.ts'
 import { availableSubLangs, subLabel, subShort, subText } from '../lib/subtitles.ts'
+import { BackIcon, LineIcon } from './icons.tsx'
 import type { MediaLesson, PlaybackSource, StaticLesson, TimedSentence } from '../lib/types.ts'
 
 type LessonItem = StaticLesson | MediaLesson
@@ -297,8 +298,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   return (
     <div className="stack listen">
       <div className="listen-head">
-        <button className="btn" onClick={onBack}>
-          ← Về danh sách
+        <button className="btn icon" aria-label="Về danh sách" title="Về danh sách" onClick={onBack}>
+          <BackIcon />
         </button>
         <h2>{lesson.title}</h2>
         {queue.length > 1 && (
@@ -522,15 +523,7 @@ function ControlButton({
   )
 }
 
-/** Line icons (24x24, stroke): shuffle, repeat (with a "1" for one lesson) and "back/forward 5 seconds". */
-function LineIcon({ children }: { children: ReactNode }) {
-  return (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-      {children}
-    </svg>
-  )
-}
-
+/** Icons of the player controls. */
 function ClockIcon() {
   return (
     <LineIcon>
