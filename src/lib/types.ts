@@ -58,6 +58,14 @@ export interface StaticLesson extends LessonBase {
   order?: number
   /** Folder the admin put the lesson in (Menu tab); without it the folder is the level. */
   folder?: string
+  /** Vocabulary to look through before listening (admin writes it in the Review screen). */
+  vocab?: VocabItem[]
+}
+
+/** One word to look at before listening: the English word and its Vietnamese meaning. */
+export interface VocabItem {
+  word: string
+  meaning: string
 }
 
 export type Lesson = SampleLesson | MediaLesson | StaticLesson
@@ -133,4 +141,6 @@ export interface Draft {
   sourceUrl?: string
   /** Folder of the catalog lesson being edited (admin); prefills the folder field. */
   folder?: string
+  /** Vocabulary of the catalog lesson being edited (admin); prefills the vocabulary field. */
+  vocab?: VocabItem[]
 }

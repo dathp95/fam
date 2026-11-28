@@ -196,3 +196,13 @@ describe('folder', () => {
     expect(buildStaticLesson(input({ folder: 'x'.repeat(31) })).ok).toBe(false)
   })
 })
+
+describe('vocab', () => {
+  it('is written when there are words and left out otherwise', () => {
+    const v = [{ word: 'hello', meaning: 'xin chào' }]
+    const r = buildStaticLesson(input({ vocab: v }))
+    expect(r.ok && r.value.vocab).toEqual(v)
+    const e = buildStaticLesson(input({ vocab: [] }))
+    expect(e.ok && 'vocab' in e.value).toBe(false)
+  })
+})

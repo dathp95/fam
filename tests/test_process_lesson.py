@@ -1286,6 +1286,15 @@ class SetFolderTests(AudioFixture):
             self.assertEqual((code, result["ok"]), (1, False))
         self.assertEqual(self.catalog_path.read_bytes(), before)
 
+    def test_a_lesson_vocab_is_validated(self):
+        base = exported()
+        self.assertEqual(pl.validate_lesson({**base, "vocab": [{"word": "hello", "meaning": "xin chào"}]}), [])
+        self.assertEqual(pl.validate_lesson({**base, "vocab": []}), [])
+        self.assertTrue(pl.validate_lesson({**base, "vocab": "x"}))
+        self.assertTrue(pl.validate_lesson({**base, "vocab": [{"word": "hello"}]}))
+        self.assertTrue(pl.validate_lesson({**base, "vocab": [{"word": "x" * 81, "meaning": "a"}]}))
+        self.assertTrue(pl.validate_lesson({**base, "vocab": [{"word": "a", "meaning": "b"}] * 301}))
+
     def test_a_lesson_folder_is_validated(self):
         base = exported()
         self.assertEqual(pl.validate_lesson({**base, "folder": "Redo"}), [])

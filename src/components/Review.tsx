@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react'
 import { useSegmentPlayer } from '../hooks/useSegmentPlayer.ts'
+import { formatVocab, parseVocabText } from '../lib/vocab.ts'
 import { cleanFolderName, listFolders, type FolderDef } from '../lib/folders.ts'
 import { publishLesson, setFolderPassword, uploadLessonAudio } from '../lib/adminPublish.ts'
 import { buildStaticLesson, downloadJson, slugFromPath, typingSlug } from '../lib/export.ts'
@@ -40,6 +41,7 @@ export function Review({ draft, onSave, onCancel, catalogLessons, catalogFolders
   const [error, setError] = useState('')
   const [level, setLevel] = useState(draft.level ?? '')
   // Admin: the lesson id = the audio file name (without .mp3); editable, starts from the file name or the title.
+  const [vocabText, setVocabText] = useState(() => formatVocab(draft.vocab ?? []))
   const [folder, setFolder] = useState(draft.folder ?? '')
   const [folderPassword, setFolderPasswordText] = useState('')
   const [removeLock, setRemoveLock] = useState(false)
@@ -101,6 +103,8 @@ export function Review({ draft, onSave, onCancel, catalogLessons, catalogFolders
   }
 
   function buildLesson() {
+    const vocab = parseVocabText(vocabText)
+    if (!vocab.ok) return { ok: false as const, error: vocab.error }
     return buildStaticLesson({
       title,
       langId: draft.langId,
@@ -112,6 +116,7 @@ export function Review({ draft, onSave, onCancel, catalogLessons, catalogFolders
       fileName: lessonId,
       sourceUrl,
       folder,
+      vocab: vocab.value,
       existing: catalogLessons,
     })
   }
@@ -250,6 +255,25 @@ export function Review({ draft, onSave, onCancel, catalogLessons, catalogFolders
                 {subNote.text}
               </p>
             )}
+          </div>
+        </section>
+      )}
+      {showPublish && (
+        <section className="card publish" aria-labelledby="vocab-title">
+          <h3 id="vocab-title">Từ vựng</h3>
+          <div className="form">
+            <p className="muted wide">
+              Mỗi dòng một từ, dạng <b>từ - nghĩa</b> (cũng nhận dấu |, = hoặc Tab nếu dán từ bảng tính). Người học xem danh sách này trước khi nghe.
+              {countVocab(vocabText) > 0 && ` Đang có ${countVocab(vocabText)} từ.`}
+            </p>
+            <textarea
+              className="wide"
+              rows={6}
+              aria-label="Từ vựng, mỗi dòng một từ"
+              placeholder={'hello - xin chào\nwelcome - chào mừng'}
+              value={vocabText}
+              onChange={(e) => setVocabText(e.target.value)}
+            />
           </div>
         </section>
       )}
@@ -475,3 +499,6 @@ function ReviewRow({ index, sentence: s, problem, isLast, canRemove, onChange, o
     </li>
   )
 }
+
+/** Number of non-empty lines of the vocabulary text (shown as a count while typing). */
+const countVocab = (text: string): number => text.split(/\r?\n/).filter((l) => l.trim() !== '').length

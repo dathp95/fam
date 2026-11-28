@@ -1,8 +1,9 @@
 /** Catalogs of built-in lessons (public/lessons/index.json) and pictures (public/pictures/index.json): loading and runtime validation. */
 
 import { cleanFolderName, parseFolders, type FolderDef } from './folders.ts'
+import { parseVocab } from './vocab.ts'
 import { parseSubs } from './subtitles.ts'
-import { LEVELS, type Picture, type PictureCommentary, type StaticLesson, type TimedSentence } from './types.ts'
+import { LEVELS, type Picture, type PictureCommentary, type StaticLesson, type TimedSentence, type VocabItem } from './types.ts'
 
 export interface Catalog {
   lessons: StaticLesson[]
@@ -92,6 +93,13 @@ export function parseStaticLesson(raw: unknown): ParseResult<StaticLesson> {
     folder = f
   }
 
+  let vocab: VocabItem[] | undefined
+  if (raw.vocab !== undefined) {
+    const v = parseVocab(raw.vocab)
+    if (!v.ok) return fail(v.error)
+    if (v.value.length > 0) vocab = v.value
+  }
+
   let order: number | undefined
   if (raw.order !== undefined) {
     if (!finite(raw.order) || !Number.isInteger(raw.order) || raw.order < 1) {
@@ -118,6 +126,7 @@ export function parseStaticLesson(raw: unknown): ParseResult<StaticLesson> {
       source: { name, url, license },
       ...(order !== undefined && { order }),
       ...(folder !== undefined && { folder }),
+      ...(vocab !== undefined && { vocab }),
     },
   }
 }

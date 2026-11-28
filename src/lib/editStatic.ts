@@ -21,5 +21,6 @@ export function draftFromStaticLesson(lesson: StaticLesson, media: Blob): Draft 
     level: lesson.level,
     sourceUrl: referenceLinkOf(lesson.source),
     folder: lesson.folder,
+    vocab: lesson.vocab,
   }
 }

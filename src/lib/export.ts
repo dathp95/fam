@@ -3,7 +3,7 @@
 import { cleanFolderName } from './folders.ts'
 import { parseStaticLesson, type ParseResult } from './catalog.ts'
 import { DEFAULT_LESSON_SOURCE, REFERENCE_LICENSE, REFERENCE_SOURCE_NAME, referenceUrl } from './sources.ts'
-import { LEVELS, type StaticLesson, type TimedSentence } from './types.ts'
+import { LEVELS, type StaticLesson, type TimedSentence, type VocabItem } from './types.ts'
 
 export interface PublishInput {
   title: string
@@ -20,6 +20,8 @@ export interface PublishInput {
   sourceUrl?: string
   /** Folder of the lesson (Menu tab). Empty = the folder of its level (A1, A2). */
   folder?: string
+  /** Vocabulary of the lesson (empty = none). */
+  vocab?: VocabItem[]
 }
 
 const fail = (error: string): { ok: false; error: string } => ({ ok: false, error })
@@ -87,6 +89,7 @@ export function buildStaticLesson(input: PublishInput): ParseResult<StaticLesson
     source: ref ? { name: REFERENCE_SOURCE_NAME, url: ref, license: REFERENCE_LICENSE } : DEFAULT_LESSON_SOURCE,
     order: nextOrder(input.existing, id, level),
     ...(folder && { folder }),
+    ...(input.vocab && input.vocab.length > 0 && { vocab: input.vocab }),
   })
   return result.ok ? result : fail(`Dữ liệu chưa hợp lệ: ${result.error}`)
 }

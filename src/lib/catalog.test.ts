@@ -293,3 +293,16 @@ describe('folders in the lessons file', () => {
     expect(parseLessonsFile(catalog([lesson()])).folders).toBeUndefined()
   })
 })
+
+describe('vocab of a lesson', () => {
+  it('is optional, validated and left out when empty', () => {
+    const ok = parseStaticLesson(lesson({ vocab: [{ word: ' hello ', meaning: 'xin chào' }] }))
+    expect(ok.ok && ok.value.vocab).toEqual([{ word: 'hello', meaning: 'xin chào' }])
+    const none = parseStaticLesson(lesson())
+    expect(none.ok && 'vocab' in none.value).toBe(false)
+    const empty = parseStaticLesson(lesson({ vocab: [] }))
+    expect(empty.ok && 'vocab' in empty.value).toBe(false)
+    expect(parseStaticLesson(lesson({ vocab: 'x' })).ok).toBe(false)
+    expect(parseStaticLesson(lesson({ vocab: [{ word: 'a' }] })).ok).toBe(false)
+  })
+})

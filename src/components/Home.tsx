@@ -9,7 +9,7 @@ import { PASS_SCORE, type LessonDone, type ListenInfo, type Progress } from '../
 import { LESSON_SOURCES, type LessonSourceId } from '../lib/sources.ts'
 import type { Lesson, MediaLesson, Picture, StaticLesson } from '../lib/types.ts'
 import { Album } from './Album.tsx'
-import { CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PausedIcon, PlayIcon, UnlockIcon, XIcon } from './icons.tsx'
+import { BookIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PausedIcon, PlayIcon, UnlockIcon, XIcon } from './icons.tsx'
 import { PictureCard } from './PictureCard.tsx'
 
 interface Props {
@@ -474,6 +474,8 @@ function ListenCard({
   onDelete?: () => void
 }) {
   const heard = info !== undefined && info.count > 0
+  const [vocabOpen, setVocabOpen] = useState(false)
+  const vocab = l.kind === 'static' ? (l.vocab ?? []) : []
   if (selecting) {
     return (
       <label className={`card lesson select${selected ? ' picked' : ''}`}>
@@ -493,6 +495,7 @@ function ListenCard({
     )
   }
   return (
+    <>
     <div className={`card lesson${heard ? ' done' : ''}`}>
       <div>
         <h3>{l.title}</h3>
@@ -524,6 +527,17 @@ function ListenCard({
             Xóa
           </button>
         )}
+        {vocab.length > 0 && (
+          <button
+            className="btn icon"
+            aria-expanded={vocabOpen}
+            aria-label={`Từ vựng (${vocab.length} từ): ${l.title}`}
+            title={`Từ vựng (${vocab.length})`}
+            onClick={() => setVocabOpen((o) => !o)}
+          >
+            <BookIcon />
+          </button>
+        )}
         <button
           className="btn primary icon"
           aria-label={`${info?.position !== undefined ? 'Nghe tiếp' : 'Nghe'}: ${l.title}`}
@@ -534,6 +548,19 @@ function ListenCard({
         </button>
       </div>
     </div>
+    {vocabOpen && vocab.length > 0 && (
+      <section className="card vocab" aria-label={`Từ vựng của ${l.title}`}>
+        <dl>
+          {vocab.map((v, i) => (
+            <div key={i}>
+              <dt>{v.word}</dt>
+              <dd>{v.meaning}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+    )}
+    </>
   )
 }
 

@@ -420,6 +420,7 @@ def build_lesson(
 
 
 MAX_FOLDER_NAME = 30
+MAX_VOCAB = 300
 
 
 def clean_folder_name(value: Any) -> str | None:
@@ -461,6 +462,16 @@ def validate_lesson(lesson: dict[str, Any], levels: tuple[str, ...] = DEFAULT_LE
         errors.append("source cần đủ name, url và license.")
     if "folder" in lesson and clean_folder_name(lesson["folder"]) is None:
         errors.append(f"folder phải là tên thư mục từ 1 đến {MAX_FOLDER_NAME} ký tự.")
+    if "vocab" in lesson:
+        vocab = lesson["vocab"]
+        if not isinstance(vocab, list) or len(vocab) > MAX_VOCAB:
+            errors.append(f"vocab phải là danh sách tối đa {MAX_VOCAB} từ.")
+        else:
+            for n, item in enumerate(vocab, start=1):
+                word = item.get("word") if isinstance(item, dict) else None
+                meaning = item.get("meaning") if isinstance(item, dict) else None
+                if not _text(word) or len(word.strip()) > 80 or not _text(meaning) or len(meaning.strip()) > 200:
+                    errors.append(f'từ vựng {n} cần "word" (tối đa 80 ký tự) và "meaning" (tối đa 200 ký tự).')
     if "order" in lesson:
         order = lesson["order"]
         if not isinstance(order, int) or isinstance(order, bool) or order < 1:
