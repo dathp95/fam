@@ -511,6 +511,29 @@ class WarningsTests(unittest.TestCase):
         self.assertIn("Câu 1", out[0])
         self.assertEqual(pl.lesson_warnings(self.sentences(("Hi.", 0, 0.6)), 0.6, 0, 0), [])
 
+    def test_a_short_sentence_of_few_words_is_fine_when_it_is_not_too_short(self):
+        # "Hi." takes a moment to say: 0.7 s is reasonable, and it has no word rate to judge.
+        self.assertEqual(pl.lesson_warnings(self.sentences(("Hi.", 0, 0.7), ("Hello there.", 0.7, 3)), 3, 0, 0), [])
+
+    def test_five_words_in_half_a_second_is_reported_with_the_word_rate(self):
+        out = pl.lesson_warnings(self.sentences(("My town is quite big.", 0, 0.55), ("It has a park.", 0.55, 3)), 3, 0, 0)
+        self.assertEqual(len(out), 1)
+        self.assertIn("Câu 1 có 5 từ nhưng chỉ dài 0.55 giây (9.1 từ/giây): mốc có thể sai", out[0])
+
+    def test_word_rate_replaces_the_short_sentence_warning_from_three_words(self):
+        # 3 words in 0.59 s is 5.1 words/s: quick but possible, so no warning (it used to be "under 0.6 s").
+        self.assertEqual(pl.lesson_warnings(self.sentences(("I like it.", 0, 0.59)), 0.59, 0, 0), [])
+        out = pl.lesson_warnings(self.sentences(("I like it.", 0, 0.5)), 0.5, 0, 0)  # 6 words/s
+        self.assertEqual(len(out), 1)
+        self.assertIn("từ/giây", out[0])
+        self.assertNotIn("dưới", out[0])
+
+    def test_word_rate_limit_and_zero_length(self):
+        words = "one two three four five six"
+        self.assertEqual(pl.lesson_warnings(self.sentences((words, 0, 1.2)), 1.2, 0, 0), [])  # exactly 5.0/s: fine
+        self.assertEqual(len(pl.lesson_warnings(self.sentences((words, 0, 1.0)), 1.0, 0, 0)), 1)  # 6/s
+        self.assertEqual(len(pl.lesson_warnings(self.sentences((words, 2, 2)), 2, 0, 0)), 1)  # zero length: no crash
+
     def test_sentence_ending_with_a_comma(self):
         out = pl.lesson_warnings(self.sentences(("My new apartment,", 0, 3)), 3, 0, 0)
         self.assertEqual(len(out), 1)

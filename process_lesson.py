@@ -74,7 +74,7 @@ SNAP_RADIUS = 2.0  # giây: mốc câu chỉ "hít" vào quãng im lặng trong 
 SAMPLE_RATE = 16000  # tần số lấy mẫu khi giải mã để phân tích
 AUDIO_EXTS = (".mp3", ".m4a", ".wav")
 DEFAULT_LEVELS = ("A1", "A2")  # dự phòng nếu không đọc được LEVELS từ src/lib/types.ts
-HEADER_KEYS = ("title", "url", "level", "order")
+HEADER_KEYS = ("title", "url", "level", "order", "source")
 IGNORED_HEADER_KEYS = ("topic",)  # khóa cũ: vẫn đọc được file .txt cũ nhưng bỏ qua
 
 DEFAULT_LEVEL = "A1"
@@ -84,7 +84,9 @@ DEFAULT_URL = "https://learningenglish.voanews.com/"
 
 # Ngưỡng cảnh báo khi in bảng kết quả
 LONG_SENTENCE_WORDS = 16
-SHORT_SENTENCE_SEC = 0.6
+SHORT_SENTENCE_SEC = 0.6  # câu dưới 3 từ ngắn hơn mức này thì kiểm tra mốc
+MIN_WORDS_FOR_RATE = 3  # từ số từ này, kiểm tra tốc độ (từ/giây) thay cho độ dài
+MAX_WORDS_PER_SEC = 5.5  # nhanh hơn mức này là người nói không kịp: mốc có thể sai
 EDGE_SILENCE_SEC = 2.0
 MAX_UPLOAD_SEC = 600  # app giới hạn file tải lên 10 phút
 
@@ -306,6 +308,7 @@ class Meta:
     level: str
     order: int | None
     url_is_default: bool
+    source_name: str = ""  # khóa `source:` (ví dụ YouTube); rỗng = nguồn mặc định VOA
 
 
 def parse_lesson_text(raw: str) -> tuple[dict[str, str], str, list[str]]:
@@ -347,7 +350,12 @@ def resolve_meta(lesson_id: str, header: dict[str, str], levels: tuple[str, ...]
             raise LessonError(f'order "{text}" phải là số nguyên từ 1 trở lên.')
         order = int(text)
     url = header.get("url", "").strip()
-    url_is_default = not url
+    source_name = header.get("source", "").strip()
+    if source_name and not url:  # nguồn không có đường dẫn bài (sub chép từ bên thứ ba): không cảnh báo
+        url = "https://www.youtube.com/" if source_name.lower() == "youtube" else DEFAULT_URL
+        url_is_default = False
+    else:
+        url_is_default = not url
     if url_is_default:
         url = DEFAULT_URL
         warnings.append(
@@ -362,6 +370,7 @@ def resolve_meta(lesson_id: str, header: dict[str, str], levels: tuple[str, ...]
         level=level,
         order=order,
         url_is_default=url_is_default,
+        source_name=source_name,
     )
     return meta, warnings
 
@@ -391,6 +400,92 @@ def load_levels(root: Path) -> tuple[str, ...]:
 # --------------------------------------------------------------------------------------------
 # Bài học: dựng và kiểm tra (theo parseStaticLesson trong src/lib/catalog.ts)
 # --------------------------------------------------------------------------------------------
+# --------------------------------------------------------------------------------------------
+# Phần phụ trong file .txt: bản dịch tiếng Việt và bảng từ vựng (tùy chọn)
+# --------------------------------------------------------------------------------------------
+_SECTION_RE = re.compile(r"^\s*={2,}\s*(VI|VOCAB)\s*={2,}\s*$", re.IGNORECASE)
+
+
+def split_sections(transcript: str) -> tuple[str, dict[str, list[str]]]:
+    """Tách transcript tiếng Anh khỏi các phần `=== VI ===` và `=== VOCAB ===` (nếu có)."""
+    main: list[str] = []
+    sections: dict[str, list[str]] = {}
+    current = main
+    for line in transcript.split("\n"):
+        m = _SECTION_RE.match(line)
+        if m:
+            current = sections.setdefault(m.group(1).upper(), [])
+        else:
+            current.append(line)
+    return "\n".join(main), sections
+
+
+def texts_from_lines(transcript: str) -> list[str]:
+    """Mỗi dòng không trống là đúng một câu.
+
+    Dòng kết thúc bằng dấu phẩy/chấm phẩy/hai chấm, hoặc dòng mà dòng kế tiếp bắt đầu bằng chữ thường
+    (mệnh đề nối tiếp), được giữ nguyên và không bị thêm dấu chấm.
+    """
+    lines = [ln.strip() for ln in transcript.split("\n") if ln.strip()]
+    out: list[str] = []
+    for i, line in enumerate(lines):
+        tail = line[-1] if line[-1] in ",;:" else ""
+        base = line[:-1].rstrip() if tail else line
+        continues = i + 1 < len(lines) and lines[i + 1][:1].islower()
+        text = clean_transcript(base)[0].strip()
+        keep_open = bool(tail) or (continues and not re.search(r"[.!?][)\]}\"']*$", base))
+        if keep_open and text.endswith(".") and not base.endswith("."):
+            text = text[:-1]
+        text += tail
+        if text:
+            out.append(text)
+    return out
+
+
+def parse_vi_lines(lines: list[str], count: int) -> tuple[list[str] | None, str | None]:
+    """Mỗi dòng không trống là bản dịch của một câu. Lệch số câu thì bỏ cả phần và báo lại."""
+    vi = [ln.strip() for ln in lines if ln.strip()]
+    if not vi:
+        return None, None
+    if len(vi) != count:
+        return None, (
+            f"Bản dịch VI có {len(vi)} dòng nhưng bài có {count} câu: bỏ qua phần dịch. "
+            "Hãy sửa cho mỗi câu đúng một dòng rồi chạy lại với --force."
+        )
+    return vi, None
+
+
+def parse_vocab_lines(lines: list[str]) -> tuple[list[dict[str, str]], list[str]]:
+    """Bảng EN - phiên âm - VN - Example, cách nhau bằng Tab hoặc dấu | (dán thẳng bảng markdown được)."""
+    vocab: list[dict[str, str]] = []
+    notes: list[str] = []
+    for line in lines:
+        raw = line.strip()
+        if not raw:
+            continue
+        if "\t" in raw:
+            cells = [c.strip() for c in raw.split("\t")]
+        elif "|" in raw:
+            cells = [c.strip() for c in raw.strip("|").split("|")]
+        else:
+            notes.append(f'Bỏ qua dòng từ vựng không có Tab hoặc "|": "{raw[:40]}".')
+            continue
+        if all(re.fullmatch(r":?-{2,}:?", c) or not c for c in cells):
+            continue  # dòng kẻ của bảng markdown
+        if cells[0].lower() in ("en", "english", "word", "từ"):
+            continue  # dòng tiêu đề
+        if len(cells) < 3 or not cells[0] or not cells[2]:
+            notes.append(f'Bỏ qua dòng từ vựng thiếu cột: "{raw[:40]}".')
+            continue
+        item = {"word": cells[0][:80], "meaning": cells[2][:200]}
+        if cells[1]:
+            item["ipa"] = cells[1][:60]
+        if len(cells) > 3 and cells[3]:
+            item["example"] = cells[3][:300]
+        vocab.append(item)
+    return vocab, notes
+
+
 def build_lesson(
     lesson_id: str,
     meta: Meta,
@@ -412,7 +507,11 @@ def build_lesson(
             for n, s in enumerate(aligned, start=1)
         ],
         "level": meta.level,
-        "source": {"name": DEFAULT_SOURCE_NAME, "url": meta.url, "license": DEFAULT_LICENSE},
+        "source": {
+            "name": meta.source_name or DEFAULT_SOURCE_NAME,
+            "url": meta.url,
+            "license": "chưa rõ" if meta.source_name else DEFAULT_LICENSE,
+        },
     }
     if meta.order is not None:
         lesson["order"] = meta.order
@@ -533,7 +632,13 @@ def lesson_warnings(
         if words > LONG_SENTENCE_WORDS:
             out.append(f"Câu {n} có {words} từ (nhiều hơn {LONG_SENTENCE_WORDS}): nên tách ngắn hơn.")
         length = s["end"] - s["start"]
-        if length < SHORT_SENTENCE_SEC:
+        if words >= MIN_WORDS_FOR_RATE:
+            rate = words / length if length > 0 else float("inf")
+            if rate > MAX_WORDS_PER_SEC:
+                out.append(
+                    f"Câu {n} có {words} từ nhưng chỉ dài {length:.2f} giây ({rate:.1f} từ/giây): mốc có thể sai."
+                )
+        elif length < SHORT_SENTENCE_SEC:
             out.append(f"Câu {n} chỉ dài {length:.2f} giây (dưới {SHORT_SENTENCE_SEC}): kiểm tra mốc thời gian.")
         if s["text"].rstrip().endswith(","):
             out.append(f"Câu {n} kết thúc bằng dấu phẩy: kiểm tra lại cách tách câu.")
@@ -696,6 +801,7 @@ class Context:
     force: bool = False
     dry_run: bool = False
     keep_inbox: bool = False
+    whisper_model: str | None = None  # --whisper: căn mốc thời gian bằng Whisper thay cho cách chia theo độ dài chữ
     out: Any = field(default=print)
 
     @property
@@ -772,6 +878,32 @@ def move_to_done(item: Item, inbox: Path) -> list[Path]:
     return move_files_to_done([item.audio, item.text], inbox)
 
 
+def whisper_alignment(
+    ctx: Context, audio: Path, texts: list[str], duration: float, fallback: list[dict[str, Any]]
+) -> tuple[list[dict[str, Any]], list[str]]:
+    """Căn mốc bằng Whisper. Lỗi hoặc khớp quá thấp thì giữ cách chia theo độ dài chữ (fallback)."""
+    say = ctx.out
+    try:
+        import whisper_align as wa  # cùng thư mục với script này
+
+        words = wa.transcribe_words(audio, ctx.whisper_model or wa.DEFAULT_MODEL, log=say, ffmpeg=ctx.ffmpeg)
+        aligned = wa.align_sentences_to_words(texts, words, duration)
+    except Exception as e:  # thiếu faster-whisper, lỗi mô hình... không làm hỏng cả bài
+        say(f"CẢNH BÁO: không căn được bằng Whisper ({e}). Dùng cách chia theo độ dài chữ.")
+        return fallback, []
+    overall = wa.overall_score(aligned, texts)
+    say(f"Whisper nghe được {len(words)} từ; khớp {overall:.0%} với transcript.")
+    if overall < wa.MIN_OVERALL:
+        say("CẢNH BÁO: khớp quá thấp (audio có đúng là bài này không?). Dùng cách chia theo độ dài chữ.")
+        return fallback, []
+    low = [
+        f'Câu {n} ("{a["text"][:40]}") khớp {a["score"]:.0%}: nghe lại mốc thời gian.'
+        for n, a in enumerate(aligned, start=1)
+        if a["score"] < wa.LOW_SCORE
+    ]
+    return [{"text": a["text"], "start": a["start"], "end": a["end"]} for a in aligned], low
+
+
 def process_item(item: Item, ctx: Context) -> Result:
     say = ctx.out
     lesson_id = item.lesson_id
@@ -796,12 +928,18 @@ def process_item(item: Item, ctx: Context) -> Result:
         for w in header_warnings + meta_warnings:
             say(w)
 
+        transcript, sections = split_sections(transcript)
         cleaned, added = clean_transcript(transcript)
         if added:
             say(f"Lưu ý: đã thêm dấu chấm cuối {len(added)} dòng không có dấu kết câu:")
             for line in added:
                 say(f"    {line}")
         texts = split_sentences(cleaned)
+        line_texts = texts_from_lines(transcript)
+        vi_count = len([ln for ln in sections.get("VI", []) if ln.strip()])
+        if vi_count and vi_count == len(line_texts) != len(texts):
+            say(f"Lưu ý: bộ tách câu cho {len(texts)} câu nhưng file có {len(line_texts)} dòng khớp {vi_count} dòng dịch: dùng mỗi dòng là một câu.")
+            texts = line_texts
         if not texts:
             raise LessonError("Transcript trống: không có câu nào.")
         say(f"Tách được {len(texts)} câu.")
@@ -828,13 +966,31 @@ def process_item(item: Item, ctx: Context) -> Result:
         say(f"Độ dài {duration:.2f} giây; tìm thấy {len(silences)} quãng im lặng.")
 
         aligned = align_sentences(texts, duration, silences)
+        low_confidence: list[str] = []
+        if ctx.whisper_model:
+            aligned, low_confidence = whisper_alignment(ctx, analysis_src, texts, duration, aligned)
         lesson = build_lesson(lesson_id, meta, duration, aligned, int(time.time() * 1000))
+        vi, vi_note = parse_vi_lines(sections.get("VI", []), len(texts))
+        if vi_note:
+            say(vi_note)
+        if vi:
+            for sentence, text_vi in zip(lesson["sentences"], vi):
+                sentence["subs"] = {"vi": text_vi}
+            say(f"Đã gắn bản dịch tiếng Việt cho {len(vi)} câu.")
+        if "VOCAB" in sections:
+            vocab, vocab_notes = parse_vocab_lines(sections["VOCAB"])
+            for note in vocab_notes:
+                say(note)
+            if vocab:
+                lesson["vocab"] = vocab
+                say(f"Đã gắn {len(vocab)} từ/cụm từ vựng.")
         errors = validate_lesson(lesson, ctx.levels)
         if errors:
             raise LessonError("Bài không hợp lệ:\n    - " + "\n    - ".join(errors))
 
         say("\n" + format_table(lesson["sentences"]))
         warnings = lesson_warnings(lesson["sentences"], duration, lead, trail, len(silences))
+        warnings = low_confidence + warnings
         if warnings:
             say("\nCần kiểm tra:")
             for w in warnings:
@@ -1227,6 +1383,10 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--force", action="store_true", help="thay thế bài đã có cùng id (và ghi đè mp3 đã có)")
     parser.add_argument("--dry-run", action="store_true", help="chạy thử: in kế hoạch và bảng câu, không ghi gì")
     parser.add_argument("--keep-inbox", action="store_true", help="không chuyển file gốc sang inbox/lessons/done/")
+    parser.add_argument(
+        "--whisper", nargs="?", const="small.en", metavar="MODEL",
+        help="căn mốc thời gian từng câu bằng Whisper (pip install faster-whisper); MODEL mặc định small.en",
+    )
     parser.add_argument("--audio-only", action="store_true", help="chỉ chuyển audio inbox/lessons -> public/lessons/voa (không cần .txt)")
     parser.add_argument("--import-json", metavar="FILE", help='nhận một bài đã xuất từ màn Review ("-" = stdin) và thêm vào index.json')
     parser.add_argument("--delete-lesson", metavar="ID", help="bỏ bài có mã này khỏi index.json (mp3 được chuyển vào inbox/lessons/done/, không xóa hẳn)")
@@ -1254,6 +1414,7 @@ def main(argv: list[str] | None = None) -> int:
         force=args.force,
         dry_run=args.dry_run,
         keep_inbox=args.keep_inbox,
+        whisper_model=args.whisper,
         # --import-json: stdout chỉ dành cho dòng JSON kết quả, nhật ký đi vào stderr.
         out=(lambda line: print(line, file=sys.stderr, flush=True)) if importing else print,
     )
