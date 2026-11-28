@@ -340,5 +340,7 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .listen-prefs .theme-toggle + .sleep-wrap { margin-left: 0; }
 
 /* Seek row: speed on the left, repeat (and shuffle) on the right, the bar centred between two equal sides */
-.seek-side { flex: 0 0 92px; display: flex; align-items: center; gap: 8px; }
+.listen-seekrow { --side: 52px; gap: 6px; }
+.listen-seekrow.many { --side: 90px; } /* room for shuffle + repeat */
+.seek-side { flex: 0 0 var(--side); display: flex; align-items: center; gap: 8px; }
 .seek-side.end { justify-content: flex-end; }

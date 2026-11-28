@@ -384,3 +384,5 @@ Quyết định (Milestone 0): bỏ Albums, Home chỉ có tab "Nghe" | "Gần �
 - Nút đổi giao diện sáng/tối (☀️ / 🌕, cùng kiểu với thanh trên cùng) nằm trong hàng ghim của màn nghe, ngay trước đồng hồ; đổi theme khi đang nghe không làm gián đoạn phát.
 
 - Hàng thanh tua bỏ số thời gian: `1x` ở trái, thanh tua ở giữa, lặp (và ngẫu nhiên khi nghe danh sách) ở phải; hai bên rộng bằng nhau (92px) nên thanh tua luôn căn giữa màn hình. Vị trí và tổng thời gian vẫn được đọc cho trình đọc màn hình (`aria-valuetext`).
+
+- Thanh tua dài hơn: hai bên chỉ còn 52px khi nghe một bài (thanh rộng khoảng 246px trên màn 390px), và 90px khi nghe danh sách vì cần chỗ cho cả ngẫu nhiên và lặp (thanh khoảng 170px); luôn căn giữa. Chỉnh bằng biến `--side` của `.listen-seekrow` trong `src/index.css`.

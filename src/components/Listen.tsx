@@ -422,7 +422,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             onClose={() => setSpeedOpen(false)}
           />
         )}
-        <div className="listen-seekrow">
+        <div className={`listen-seekrow${queue.length > 1 ? ' many' : ''}`}>
           <div className="seek-side">
             <button
               className="speed-btn"
