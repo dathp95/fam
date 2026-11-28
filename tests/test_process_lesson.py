@@ -534,6 +534,25 @@ class WarningsTests(unittest.TestCase):
         self.assertEqual(len(pl.lesson_warnings(self.sentences((words, 0, 1.0)), 1.0, 0, 0)), 1)  # 6/s
         self.assertEqual(len(pl.lesson_warnings(self.sentences((words, 2, 2)), 2, 0, 0)), 1)  # zero length: no crash
 
+    def test_hole_between_two_sentences_is_reported(self):
+        # The real case: sentence 21 ends at 56.5 s, sentence 22 starts at 61.14 s (it was still a length-based estimate).
+        s = self.sentences(("Our city has a big population.", 54, 56.5), ("Many people live and work here.", 61.14, 63.5))
+        out = pl.lesson_warnings(s, 64, 0, 0)
+        self.assertEqual(len(out), 1)
+        self.assertIn("Câu 1 kết thúc ở 56.50", out[0])
+        self.assertIn("câu 2 bắt đầu ở 61.14", out[0])
+        self.assertIn("hở 4.64", out[0])
+        ok = self.sentences(("Hello there.", 0, 3), ("How are you?", 4.5, 7))  # exactly 1.5 s: a normal pause
+        self.assertEqual(pl.lesson_warnings(ok, 7, 0, 0), [])
+
+    def test_overlap_between_two_sentences_is_reported(self):
+        s = self.sentences(("It's icy and foggy.", 79, 81.5), ("Spring has flowers and rain.", 81, 84))
+        out = pl.lesson_warnings(s, 84, 0, 0)
+        self.assertEqual(len(out), 1)
+        self.assertIn("chồng nhau 0.50", out[0])
+        tiny = self.sentences(("Hello there.", 0, 3), ("How are you?", 2.85, 6))  # 0.15 s overlap is the usual
+        self.assertEqual(pl.lesson_warnings(tiny, 6, 0, 0), [])
+
     def test_sentence_ending_with_a_comma(self):
         out = pl.lesson_warnings(self.sentences(("My new apartment,", 0, 3)), 3, 0, 0)
         self.assertEqual(len(out), 1)

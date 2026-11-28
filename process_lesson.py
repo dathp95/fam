@@ -87,6 +87,8 @@ LONG_SENTENCE_WORDS = 16
 SHORT_SENTENCE_SEC = 0.6  # câu dưới 3 từ ngắn hơn mức này thì kiểm tra mốc
 MIN_WORDS_FOR_RATE = 3  # từ số từ này, kiểm tra tốc độ (từ/giây) thay cho độ dài
 MAX_WORDS_PER_SEC = 5.5  # nhanh hơn mức này là người nói không kịp: mốc có thể sai
+MAX_HOLE_SEC = 1.5  # hở giữa hai câu liền nhau lớn hơn mức này: mốc câu sau có thể chưa được căn
+MAX_OVERLAP_SEC = 0.3  # chồng nhau quá mức này: một trong hai mốc sai
 EDGE_SILENCE_SEC = 2.0
 MAX_UPLOAD_SEC = 600  # app giới hạn file tải lên 10 phút
 
@@ -642,6 +644,15 @@ def lesson_warnings(
             out.append(f"Câu {n} chỉ dài {length:.2f} giây (dưới {SHORT_SENTENCE_SEC}): kiểm tra mốc thời gian.")
         if s["text"].rstrip().endswith(","):
             out.append(f"Câu {n} kết thúc bằng dấu phẩy: kiểm tra lại cách tách câu.")
+    for n in range(1, len(sentences)):
+        gap = sentences[n]["start"] - sentences[n - 1]["end"]
+        if gap > MAX_HOLE_SEC:
+            out.append(
+                f"Câu {n} kết thúc ở {sentences[n - 1]['end']:.2f} giây nhưng câu {n + 1} bắt đầu ở "
+                f"{sentences[n]['start']:.2f} giây (hở {gap:.2f} giây): mốc có thể sai, hoặc là quãng nghỉ thật."
+            )
+        elif gap < -MAX_OVERLAP_SEC:
+            out.append(f"Câu {n} và câu {n + 1} chồng nhau {-gap:.2f} giây: kiểm tra mốc thời gian.")
     if lead_sec > EDGE_SILENCE_SEC:
         out.append(f"Đầu file im lặng {lead_sec:.1f} giây: câu 1 bắt đầu từ 0 nên sẽ có đoạn trống trước khi nói.")
     if trail_sec > EDGE_SILENCE_SEC:
