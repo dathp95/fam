@@ -177,6 +177,7 @@ export default function App() {
         duration: lesson.duration,
         sentences: lesson.sentences,
         timing: 'saved',
+        fileName: lesson.fileName,
       },
     })
   }

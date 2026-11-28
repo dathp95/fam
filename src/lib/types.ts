@@ -32,6 +32,8 @@ export interface MediaLesson extends LessonBase {
   kind: 'media'
   duration: number
   sentences: TimedSentence[]
+  /** Name of the file it was made from; the admin publish derives the catalog id from it. */
+  fileName?: string
 }
 
 export type Level = 'A1' | 'A2'

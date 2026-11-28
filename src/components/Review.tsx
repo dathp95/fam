@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react'
 import { useSegmentPlayer } from '../hooks/useSegmentPlayer.ts'
 import { publishLesson } from '../lib/adminPublish.ts'
-import { buildStaticLesson, downloadJson } from '../lib/export.ts'
+import { buildStaticLesson, downloadJson, slugFromPath } from '../lib/export.ts'
 import { hasAdminParam } from '../lib/features.ts'
 import { getLanguage } from '../lib/languages.ts'
 import { mergeSentences, splitSentenceAt } from '../lib/segment.ts'
@@ -151,6 +151,7 @@ export function Review({ draft, onSave, onCancel, catalogLessons }: Props) {
       createdAt: draft.createdAt,
       duration: draft.duration,
       sentences: sentences.map((s) => ({ ...s, text: s.text.trim() })),
+      ...(draft.fileName ? { fileName: draft.fileName } : {}),
     }
     try {
       await onSave(lesson, draft.media)
@@ -266,6 +267,12 @@ export function Review({ draft, onSave, onCancel, catalogLessons }: Props) {
               </button>
             )}
           </div>
+          {showPublish && (
+            <p className="muted wide">
+              Mã bài: <b>{slugFromPath(draft.fileName ?? draft.title)}</b>. Audio gốc cần nằm ở inbox/lessons/
+              {slugFromPath(draft.fileName ?? draft.title)}.mp3 (hoặc đã có trong public/lessons/voa).
+            </p>
+          )}
           {exportError && (
             <p className="err wide" role="alert">
               {exportError}
