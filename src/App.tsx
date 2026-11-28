@@ -1,5 +1,6 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { About } from './components/About.tsx'
+import { CelebrationToast } from './components/Celebration.tsx'
 import { Donate } from './components/Donate.tsx'
 import { Home } from './components/Home.tsx'
 import { Listen } from './components/Listen.tsx'
@@ -13,6 +14,7 @@ import { TopBar } from './components/TopBar.tsx'
 import { useTheme } from './hooks/useTheme.ts'
 import { deleteCatalogLesson } from './lib/adminPublish.ts'
 import { assetUrl, loadCatalog, type LoadedCatalog } from './lib/catalog.ts'
+import { buildCelebration, type Celebration } from './lib/celebrate.ts'
 import { averageScore } from './lib/diff.ts'
 import { defaultTab, type HomeTab } from './lib/homeTabs.ts'
 import { draftFromStaticLesson } from './lib/editStatic.ts'
@@ -65,6 +67,13 @@ export default function App() {
   const [message, setMessage] = useState('')
   const [view, setView] = useState<View>({ name: 'home' })
   const [homeTab, setHomeTab] = useState<HomeTab>(defaultTab(DICTATION_ENABLED))
+  const [celebration, setCelebration] = useState<Celebration | null>(null)
+  const dismissCelebration = useCallback(() => setCelebration(null), [])
+  // The latest progress, for handlers that run from effects (a finished listen).
+  const progressRef = useRef(progress)
+  useEffect(() => {
+    progressRef.current = progress
+  })
 
   const refresh = useCallback(async () => {
     try {
@@ -305,7 +314,12 @@ File audio được chuyển vào inbox/lessons/done/, index.json được sao l
           source={view.source}
           startAt={view.startAt}
           resolveSource={loadSource}
-          onFinished={(id) => setProgress((p) => recordListen(p, id))}
+          onFinished={(id) => {
+            const before = progressRef.current
+            const after = recordListen(before, id)
+            setProgress(after)
+            setCelebration(buildCelebration(before, after, id, Date.now(), Math.random()))
+          }}
           onPosition={(id, seconds) => setProgress((p) => recordPosition(p, id, seconds))}
           onBack={goHome}
           theme={theme}
@@ -343,6 +357,7 @@ File audio được chuyển vào inbox/lessons/done/, index.json được sao l
           onHome={goHome}
         />
       )}
+      {celebration && <CelebrationToast key={celebration.id} data={celebration} onDone={dismissCelebration} />}
       <SiteFooter
         onAbout={() => setView({ name: 'about' })}
         onDonate={() => setView({ name: 'donate', from: view.name === 'about' ? 'about' : 'home' })}

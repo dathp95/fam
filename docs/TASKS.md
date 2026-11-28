@@ -386,3 +386,8 @@ Quyết định (Milestone 0): bỏ Albums, Home chỉ có tab "Nghe" | "Gần �
 - Hàng thanh tua bỏ số thời gian: `1x` ở trái, thanh tua ở giữa, lặp (và ngẫu nhiên khi nghe danh sách) ở phải; hai bên rộng bằng nhau (92px) nên thanh tua luôn căn giữa màn hình. Vị trí và tổng thời gian vẫn được đọc cho trình đọc màn hình (`aria-valuetext`).
 
 - Thanh tua dài hơn: hai bên chỉ còn 52px khi nghe một bài (thanh rộng khoảng 246px trên màn 390px), và 90px khi nghe danh sách vì cần chỗ cho cả ngẫu nhiên và lặp (thanh khoảng 170px); luôn căn giữa. Chỉnh bằng biến `--side` của `.listen-seekrow` trong `src/index.css`.
+
+## Task L — thanh trên cùng mới và hiệu ứng chúc mừng
+
+- Thanh trên cùng (màn hẹp): hàng 1 là logo | ngọn lửa chuỗi | cấp độ | nút theme; hàng 2 là thanh XP dài hết chiều ngang. Màn rộng: logo ... chuỗi | cấp | thanh XP | theme (CSS `order`).
+- Sau mỗi lần nghe tới hết bài: một thẻ chúc mừng nổi ở đầu màn hình (`Celebration.tsx`, `src/lib/celebrate.ts`): ngôi sao bật lên, tiêu đề chúc mừng (câu riêng cho lần đầu, mỗi 5 lần và khi lên cấp, còn lại chọn ngẫu nhiên), "+20 XP" bật lên, thanh XP chạy từ mức cũ lên mức mới (đầy thanh khi lên cấp), ngọn lửa chuỗi, và pháo giấy (CSS thuần). Tự tắt sau khoảng 4,5 giây hoặc chạm để tắt; không chặn việc nghe (nghe danh sách vẫn chạy tiếp, mỗi bài một lần chúc mừng). Tôn trọng `prefers-reduced-motion` (không pháo giấy, không chuyển động).
