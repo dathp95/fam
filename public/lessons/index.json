@@ -1556,11 +1556,193 @@
       ],
       "level": "A2",
       "source": {
-        "name": "Voice of America",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "public domain"
+        "name": "Nguồn tham khảo",
+        "url": "https://www.youtube.com/watch?v=2otSxI_v5RA",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
-      "order": 1
+      "order": 1,
+      "vocab": [
+        {
+          "word": "routine",
+          "meaning": "thói quen hằng ngày",
+          "ipa": "/ruːˈtiːn/",
+          "example": "This is my daily routine."
+        },
+        {
+          "word": "wake up",
+          "meaning": "thức dậy",
+          "ipa": "/weɪk ʌp/",
+          "example": "I wake up at six."
+        },
+        {
+          "word": "brush",
+          "meaning": "đánh (răng), chải",
+          "ipa": "/brʌʃ/",
+          "example": "I brush my teeth."
+        },
+        {
+          "word": "shower",
+          "meaning": "tắm (vòi sen)",
+          "ipa": "/ˈʃaʊ.ɚ/",
+          "example": "Then, I take a shower."
+        },
+        {
+          "word": "dress",
+          "meaning": "mặc quần áo",
+          "ipa": "/dres/",
+          "example": "I go to my room and dress."
+        },
+        {
+          "word": "breakfast",
+          "meaning": "bữa sáng",
+          "ipa": "/ˈbrek.fəst/",
+          "example": "I eat breakfast at 6:30."
+        },
+        {
+          "word": "cereal",
+          "meaning": "ngũ cốc",
+          "ipa": "/ˈsɪr.i.əl/",
+          "example": "I like to eat cereal."
+        },
+        {
+          "word": "exercise",
+          "meaning": "tập thể dục",
+          "ipa": "/ˈek.sɚ.saɪz/",
+          "example": "At 7:00 am, I exercise."
+        },
+        {
+          "word": "clean",
+          "meaning": "dọn dẹp, lau chùi",
+          "ipa": "/kliːn/",
+          "example": "I clean my room."
+        },
+        {
+          "word": "cook",
+          "meaning": "nấu ăn",
+          "ipa": "/kʊk/",
+          "example": "I go to the kitchen and cook."
+        },
+        {
+          "word": "lunch",
+          "meaning": "bữa trưa",
+          "ipa": "/lʌntʃ/",
+          "example": "I make a lunch for work."
+        },
+        {
+          "word": "bus stop",
+          "meaning": "trạm xe buýt",
+          "ipa": "/ˈbʌs ˌstɑːp/",
+          "example": "I walk to the bus stop."
+        },
+        {
+          "word": "office",
+          "meaning": "văn phòng",
+          "ipa": "/ˈɑː.fɪs/",
+          "example": "I take the bus to my office."
+        },
+        {
+          "word": "shop",
+          "meaning": "mua sắm",
+          "ipa": "/ʃɑːp/",
+          "example": "I shop for food."
+        },
+        {
+          "word": "fresh",
+          "meaning": "tươi",
+          "ipa": "/freʃ/",
+          "example": "I like fresh vegetables."
+        },
+        {
+          "word": "relax",
+          "meaning": "thư giãn",
+          "ipa": "/rɪˈlæks/",
+          "example": "I arrive home and relax."
+        },
+        {
+          "word": "dinner",
+          "meaning": "bữa tối",
+          "ipa": "/ˈdɪn.ɚ/",
+          "example": "At 7:30 pm, I cook dinner."
+        },
+        {
+          "word": "dishes",
+          "meaning": "chén đĩa",
+          "ipa": "/ˈdɪʃ.ɪz/",
+          "example": "I wash the dishes."
+        },
+        {
+          "word": "pajamas",
+          "meaning": "đồ ngủ",
+          "ipa": "/pəˈdʒɑː.məz/",
+          "example": "I put on my pajamas."
+        },
+        {
+          "word": "balance",
+          "meaning": "sự cân bằng",
+          "ipa": "/ˈbæl.əns/",
+          "example": "I need a good balance in life."
+        },
+        {
+          "word": "work out",
+          "meaning": "tập thể dục",
+          "example": "I like to work out."
+        },
+        {
+          "word": "take a shower",
+          "meaning": "tắm",
+          "example": "Then, I take a shower."
+        },
+        {
+          "word": "put on",
+          "meaning": "mặc vào",
+          "example": "I put on my clothes."
+        },
+        {
+          "word": "put away",
+          "meaning": "cất đi",
+          "example": "I put away my clothes."
+        },
+        {
+          "word": "make my bed",
+          "meaning": "dọn giường",
+          "example": "I make my bed every day."
+        },
+        {
+          "word": "take the bus",
+          "meaning": "đi xe buýt",
+          "example": "I take the bus to work."
+        },
+        {
+          "word": "go for a walk",
+          "meaning": "đi dạo, đi bộ",
+          "example": "I go for a walk."
+        },
+        {
+          "word": "on the way home",
+          "meaning": "trên đường về nhà",
+          "example": "I shop on the way home."
+        },
+        {
+          "word": "go to bed",
+          "meaning": "đi ngủ",
+          "example": "At 10:00 pm, I go to bed."
+        },
+        {
+          "word": "turn off the light",
+          "meaning": "tắt đèn",
+          "example": "Then, I turn off the light."
+        },
+        {
+          "word": "lunch break",
+          "meaning": "giờ nghỉ trưa",
+          "example": "I meet friends at lunch break."
+        },
+        {
+          "word": "free time",
+          "meaning": "thời gian rảnh",
+          "example": "I do many things in my free time."
+        }
+      ]
     }
   ]
 }
