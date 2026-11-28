@@ -964,6 +964,303 @@
         "license": "public domain"
       },
       "order": 5
+    },
+    {
+      "id": "voa-l06-where-is-the-gym",
+      "kind": "static",
+      "title": "Lesson 6 : Where Is the Gym?",
+      "langId": "en",
+      "createdAt": 1795853686731,
+      "audioUrl": "lessons/voa/voa-l06-where-is-the-gym.mp3",
+      "duration": 108.029388,
+      "sentences": [
+        {
+          "id": "smx04x13f0v27ki",
+          "text": "Hi there! I'm Anna and I live in Washington, D.C",
+          "subs": {
+            "vi": "Xin chào! Mình là Anna và mình sống ở Washington, D.C."
+          },
+          "start": 1,
+          "end": 6.5
+        },
+        {
+          "id": "smx04x13fs4b3jz",
+          "text": "Every day I learn more about this great city.",
+          "subs": {
+            "vi": "Mỗi ngày mình lại biết thêm về thành phố tuyệt vời này."
+          },
+          "start": 6.5,
+          "end": 10.5
+        },
+        {
+          "id": "smx04x13f4ky8ef",
+          "text": "People in Washington like to work out!",
+          "subs": {
+            "vi": "Người dân Washington thích tập thể dục!"
+          },
+          "start": 10.5,
+          "end": 14
+        },
+        {
+          "id": "smx04ywggmg3fil",
+          "text": "Oh, hi, Pete. How's it going?",
+          "subs": {
+            "vi": "À, chào Pete. Dạo này sao rồi?"
+          },
+          "start": 14,
+          "end": 17
+        },
+        {
+          "id": "smx04x13f3y6vog",
+          "text": "Hi, Anna. It's going great.",
+          "subs": {
+            "vi": "Chào Anna. Mọi thứ đều tốt."
+          },
+          "start": 17,
+          "end": 21
+        },
+        {
+          "id": "smx04x13f64wkmm",
+          "text": "How's it going with you?",
+          "subs": {
+            "vi": "Còn cậu thì sao?"
+          },
+          "start": 21,
+          "end": 23
+        },
+        {
+          "id": "smx04x13faalyrm",
+          "text": "Things are awesome! Pete, I want to work out. Where is the gym?",
+          "subs": {
+            "vi": "Mọi thứ tuyệt vời! Pete, mình muốn tập thể dục. Phòng gym ở đâu vậy?"
+          },
+          "start": 23,
+          "end": 30
+        },
+        {
+          "id": "smx04x13fa09sm0",
+          "text": "The gym is across from the lounge.",
+          "subs": {
+            "vi": "Phòng gym ở đối diện phòng nghỉ."
+          },
+          "start": 30,
+          "end": 33.5
+        },
+        {
+          "id": "smx054oyfzj629a",
+          "text": "It's next to the mailroom. Go that way.",
+          "subs": {
+            "vi": "Nó nằm cạnh phòng thư. Đi lối đó."
+          },
+          "start": 33.5,
+          "end": 38
+        },
+        {
+          "id": "smx04x13fe0angd",
+          "text": "Thanks, Pete!",
+          "subs": {
+            "vi": "Cảm ơn Pete!"
+          },
+          "start": 38,
+          "end": 40
+        },
+        {
+          "id": "smx04x13fxw75ey",
+          "text": "No, Anna!",
+          "subs": {
+            "vi": "Không phải, Anna!"
+          },
+          "start": 40,
+          "end": 41
+        },
+        {
+          "id": "smx04x13f4ldzcl",
+          "text": "Not that way!",
+          "subs": {
+            "vi": "Không phải lối đó!"
+          },
+          "start": 41,
+          "end": 43
+        },
+        {
+          "id": "smx04x13f41a0us",
+          "text": "Go that way!",
+          "subs": {
+            "vi": "Đi lối kia!"
+          },
+          "start": 43,
+          "end": 45
+        },
+        {
+          "id": "smx04x13fa7qk0p",
+          "text": "Oh, Pete. This is not the gym.",
+          "subs": {
+            "vi": "Ôi, Pete. Đây không phải phòng gym."
+          },
+          "start": 45,
+          "end": 49
+        },
+        {
+          "id": "smx04x13f5yd3tx",
+          "text": "That's right, Anna. This is the mailroom.",
+          "subs": {
+            "vi": "Đúng rồi, Anna. Đây là phòng thư."
+          },
+          "start": 49,
+          "end": 54
+        },
+        {
+          "id": "smx04x13fu02uvl",
+          "text": "The gym is across from … what?",
+          "subs": {
+            "vi": "Phòng gym ở đối diện … cái gì nhỉ?"
+          },
+          "start": 54,
+          "end": 58
+        },
+        {
+          "id": "smx04x13fhemcmq",
+          "text": "The gym is across from the lounge.",
+          "subs": {
+            "vi": "Phòng gym ở đối diện phòng nghỉ."
+          },
+          "start": 58,
+          "end": 61.5
+        },
+        {
+          "id": "smx04x13f6g29nc",
+          "text": "Across from the lounge. Right. Thanks!",
+          "subs": {
+            "vi": "Đối diện phòng nghỉ. Được rồi. Cảm ơn!"
+          },
+          "start": 61.5,
+          "end": 65.5
+        },
+        {
+          "id": "smx04x13fmj1t6i",
+          "text": "Pete! This is not the gym!",
+          "subs": {
+            "vi": "Pete! Đây không phải phòng gym!"
+          },
+          "start": 65.5,
+          "end": 70
+        },
+        {
+          "id": "smx04x13fky08n7",
+          "text": "The gym is across from the lounge.",
+          "subs": {
+            "vi": "Phòng gym ở đối diện phòng nghỉ."
+          },
+          "start": 70,
+          "end": 73.5
+        },
+        {
+          "id": "smx04x13f56vpp7",
+          "text": "It is behind the lobby.",
+          "subs": {
+            "vi": "Nó nằm phía sau sảnh."
+          },
+          "start": 73.5,
+          "end": 76
+        },
+        {
+          "id": "smx04x13fw87oqz",
+          "text": "Right. Right. See you.",
+          "subs": {
+            "vi": "Được rồi. Được rồi. Hẹn gặp lại."
+          },
+          "start": 76,
+          "end": 78.5
+        },
+        {
+          "id": "smx04x13f5x20og",
+          "text": "See you, Anna!",
+          "subs": {
+            "vi": "Hẹn gặp lại, Anna!"
+          },
+          "start": 78.5,
+          "end": 80
+        },
+        {
+          "id": "smx04x13fsu1ew2",
+          "text": "See you.",
+          "subs": {
+            "vi": "Hẹn gặp lại."
+          },
+          "start": 80,
+          "end": 82
+        },
+        {
+          "id": "smx04x13fvu4tu9",
+          "text": "See you, Anna.",
+          "subs": {
+            "vi": "Hẹn gặp lại, Anna."
+          },
+          "start": 82,
+          "end": 84
+        },
+        {
+          "id": "smx04x13fvn2pqe",
+          "text": "(In the garage) This is not the gym. This is a parking garage.",
+          "subs": {
+            "vi": "Đây không phải phòng gym. Đây là bãi đậu xe."
+          },
+          "start": 84,
+          "end": 90
+        },
+        {
+          "id": "smx04x13f6p79kf",
+          "text": "Hello? Pete?",
+          "subs": {
+            "vi": "Alo? Pete?"
+          },
+          "start": 90,
+          "end": 93
+        },
+        {
+          "id": "smx04x13f4f5onn",
+          "text": "(On the rooftop) This is not a gym. This is a rooftop.",
+          "subs": {
+            "vi": "(Trên sân thượng) Đây không phải phòng gym. Đây là sân thượng."
+          },
+          "start": 93,
+          "end": 99
+        },
+        {
+          "id": "smx04x13fhewtlp",
+          "text": "(In the gym) Pete! Pete?",
+          "subs": {
+            "vi": "Pete! Pete?"
+          },
+          "start": 99,
+          "end": 102
+        },
+        {
+          "id": "smx04x13fccr7ah",
+          "text": "I want to work out too! Join me!",
+          "subs": {
+            "vi": "Mình cũng muốn tập! Tập cùng mình nhé!"
+          },
+          "start": 102,
+          "end": 106
+        },
+        {
+          "id": "smx04x13ftbe36l",
+          "text": "I'm good.",
+          "subs": {
+            "vi": "Thôi, mình ổn rồi."
+          },
+          "start": 106.38,
+          "end": 108.03
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "Voice of America",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "public domain"
+      },
+      "order": 6
     }
   ]
 }
