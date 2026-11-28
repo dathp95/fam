@@ -2540,6 +2540,709 @@
           "example": "Feel good in clothes."
         }
       ]
+    },
+    {
+      "id": "improve-vocabulary-a1-3-minute-story-weather-and-seasons",
+      "kind": "static",
+      "title": "Lesson A2-3: Katy's Weather and Seasons",
+      "langId": "en",
+      "createdAt": 1795863103857,
+      "audioUrl": "lessons/voa/improve-vocabulary-a1-3-minute-story-weather-and-seasons.mp3",
+      "duration": 155.910396,
+      "sentences": [
+        {
+          "id": "smx0aiveajyo19m",
+          "text": "Hi, everyone! My name is Katy.",
+          "subs": {
+            "vi": "Xin chào mọi người! Mình tên là Katy."
+          },
+          "start": 0,
+          "end": 2.5
+        },
+        {
+          "id": "smx0aivea5xeljj",
+          "text": "I am 30 years old, and I live with my husband and our dog.",
+          "subs": {
+            "vi": "Mình 30 tuổi, và mình sống cùng chồng và chú chó của chúng mình."
+          },
+          "start": 2.5,
+          "end": 6.4
+        },
+        {
+          "id": "smx0aiveafczbng",
+          "text": "I work as a teacher.",
+          "subs": {
+            "vi": "Mình làm giáo viên."
+          },
+          "start": 6.25,
+          "end": 8.1
+        },
+        {
+          "id": "smx0aiveaa74ptp",
+          "text": "I like to be outside with my family and friends.",
+          "subs": {
+            "vi": "Mình thích ở ngoài trời với gia đình và bạn bè."
+          },
+          "start": 7.95,
+          "end": 11.23
+        },
+        {
+          "id": "smx0aiveakr36r7",
+          "text": "Today, I want to talk about weather and seasons.",
+          "subs": {
+            "vi": "Hôm nay, mình muốn nói về thời tiết và các mùa."
+          },
+          "start": 11.08,
+          "end": 14.53
+        },
+        {
+          "id": "smx0aivea8lyiv4",
+          "text": "In my country, we have four seasons: spring, summer, autumn, and winter.",
+          "subs": {
+            "vi": "Ở đất nước mình, chúng mình có bốn mùa: xuân, hạ, thu và đông."
+          },
+          "start": 14.38,
+          "end": 20.5
+        },
+        {
+          "id": "smx0aivea3x0tna",
+          "text": "I like each season because they have different weather and things to do.",
+          "subs": {
+            "vi": "Mình thích mỗi mùa vì chúng có thời tiết khác nhau và những việc để làm khác nhau."
+          },
+          "start": 20.35,
+          "end": 24.7
+        },
+        {
+          "id": "smx0aiveaobh39v",
+          "text": "In spring, it gets warmer.",
+          "subs": {
+            "vi": "Vào mùa xuân, trời trở nên ấm hơn."
+          },
+          "start": 24.55,
+          "end": 26.5
+        },
+        {
+          "id": "smx0aivea3r7y1f",
+          "text": "It's wet, and the sun's shining.",
+          "subs": {
+            "vi": "Trời ẩm ướt, và mặt trời đang chiếu sáng."
+          },
+          "start": 26.73,
+          "end": 29.15
+        },
+        {
+          "id": "smx0aivea33zpia",
+          "text": "We have rain, and flowers grow.",
+          "subs": {
+            "vi": "Có mưa, và hoa nở rộ."
+          },
+          "start": 29,
+          "end": 31.63
+        },
+        {
+          "id": "smx0aiveavlng29",
+          "text": "Trees are green, and birds sing.",
+          "subs": {
+            "vi": "Cây cối xanh tươi, và chim hót."
+          },
+          "start": 31.48,
+          "end": 34.67
+        },
+        {
+          "id": "smx0aivearcpu9g",
+          "text": "I like spring because everything wakes up after the cold winter.",
+          "subs": {
+            "vi": "Mình thích mùa xuân  vì mọi thứ thức dậy sau mùa đông lạnh giá."
+          },
+          "start": 34.53,
+          "end": 38.7
+        },
+        {
+          "id": "smx0aivea9dbflc",
+          "text": "My friends and I like to walk and have picnics in the park.",
+          "subs": {
+            "vi": "Bạn bè mình và mình thích đi dạo và đi dã ngoại trong công viên."
+          },
+          "start": 38.55,
+          "end": 42
+        },
+        {
+          "id": "smx0amde3836tri",
+          "text": "Summer is the hottest season.",
+          "subs": {
+            "vi": "Mùa hè là mùa nóng nhất."
+          },
+          "start": 42,
+          "end": 44
+        },
+        {
+          "id": "smx0aivea18jbbg",
+          "text": "It's sunny, and the sun shines brightly.",
+          "subs": {
+            "vi": "Trời nắng, và mặt trời chiếu sáng rực rỡ."
+          },
+          "start": 44,
+          "end": 47
+        },
+        {
+          "id": "smx0aiveao01mgd",
+          "text": "Sometimes it's very hot, and we need to drink water.",
+          "subs": {
+            "vi": "Đôi khi trời rất nóng, và chúng mình cần uống nước."
+          },
+          "start": 47,
+          "end": 51
+        },
+        {
+          "id": "smx0aivealvv1ga",
+          "text": "I love going to the beach in summer.",
+          "subs": {
+            "vi": "Mình rất thích đi biển vào mùa hè."
+          },
+          "start": 51,
+          "end": 53
+        },
+        {
+          "id": "smx0aiveapytinu",
+          "text": "We swim in the sea and have cold drinks.",
+          "subs": {
+            "vi": "Chúng mình bơi ở biển và uống đồ uống lạnh."
+          },
+          "start": 53,
+          "end": 56.5
+        },
+        {
+          "id": "smx0aiveafffwul",
+          "text": "In the evening, we have barbecues and watch the sun go down.",
+          "subs": {
+            "vi": "Vào buổi tối, chúng mình có tiệc nướng và ngắm mặt trời lặn."
+          },
+          "start": 56.7,
+          "end": 60.45
+        },
+        {
+          "id": "smx0aiveajscmxg",
+          "text": "Summer is my favorite season because I can be outside all day.",
+          "subs": {
+            "vi": "Mùa hè là mùa yêu thích của mình vì mình có thể ở ngoài trời cả ngày."
+          },
+          "start": 60.3,
+          "end": 64.5
+        },
+        {
+          "id": "smx0aiveac08byg",
+          "text": "Autumn is when leaves change colors.",
+          "subs": {
+            "vi": "Mùa thu là lúc lá đổi màu."
+          },
+          "start": 64.5,
+          "end": 67.5
+        },
+        {
+          "id": "smx0aivea43l22j",
+          "text": "It's cloudy, and the days get cooler.",
+          "subs": {
+            "vi": "Trời nhiều mây, và những ngày trở nên mát hơn."
+          },
+          "start": 67.5,
+          "end": 70
+        },
+        {
+          "id": "smx0aivea25g9xs",
+          "text": "We need jackets again.",
+          "subs": {
+            "vi": "Chúng mình lại cần áo khoác."
+          },
+          "start": 70,
+          "end": 72
+        },
+        {
+          "id": "smx0aiveaa6vj4h",
+          "text": "The leaves fall to the ground.",
+          "subs": {
+            "vi": "Lá rơi xuống đất."
+          },
+          "start": 72,
+          "end": 74
+        },
+        {
+          "id": "smx0aivea3laxgt",
+          "text": "Sometimes it rains, and we use umbrellas.",
+          "subs": {
+            "vi": "Đôi khi trời mưa, và chúng mình dùng ô."
+          },
+          "start": 74,
+          "end": 77
+        },
+        {
+          "id": "smx0aiveakremf8",
+          "text": "Winter is the coldest season.",
+          "subs": {
+            "vi": "Mùa đông là mùa lạnh nhất."
+          },
+          "start": 77,
+          "end": 79
+        },
+        {
+          "id": "smx0aivea50iwz1",
+          "text": "It's icy and foggy.",
+          "subs": {
+            "vi": "Trời băng giá và có sương mù."
+          },
+          "start": 79,
+          "end": 81.5
+        },
+        {
+          "id": "smx0aiveaek2jr6",
+          "text": "The days are short, and it snows.",
+          "subs": {
+            "vi": "Ngày ngắn, và có tuyết rơi."
+          },
+          "start": 81,
+          "end": 83.98
+        },
+        {
+          "id": "smx0aiveaqeh8rz",
+          "text": "We wear warm clothes like coats, hats, gloves, and boots.",
+          "subs": {
+            "vi": "Chúng mình mặc quần áo ấm như áo choàng, mũ, găng tay và bốt."
+          },
+          "start": 83.83,
+          "end": 88.73
+        },
+        {
+          "id": "smx0aiveaphcxec",
+          "text": "I like walking in the snow.",
+          "subs": {
+            "vi": "Mình thích đi dạo trong tuyết."
+          },
+          "start": 88.58,
+          "end": 90.68
+        },
+        {
+          "id": "smx0aiveaase0ro",
+          "text": "When it's very cold, we can go ice-skating.",
+          "subs": {
+            "vi": "Khi trời rất lạnh, chúng mình có thể đi trượt băng."
+          },
+          "start": 90.53,
+          "end": 93.93
+        },
+        {
+          "id": "smx0aiveavfcdiw",
+          "text": "There is some weather I don't like too.",
+          "subs": {
+            "vi": "Cũng có một vài kiểu thời tiết mình không thích."
+          },
+          "start": 93.78,
+          "end": 96.58
+        },
+        {
+          "id": "smx0aiveakvnlxz",
+          "text": "I don't like when it's very windy. It is hard to walk outside.",
+          "subs": {
+            "vi": "Mình không thích khi trời nhiều gió. Thật khó để đi bộ ngoài trời."
+          },
+          "start": 96.43,
+          "end": 100.5
+        },
+        {
+          "id": "smx0aiveahseqig",
+          "text": "I also don't like when it's foggy.",
+          "subs": {
+            "vi": "Mình cũng không thích khi có sương mù."
+          },
+          "start": 100.5,
+          "end": 102.5
+        },
+        {
+          "id": "smx0aiveatqk1e3",
+          "text": "We can't see well, and it is difficult to drive.",
+          "subs": {
+            "vi": "Chúng mình không nhìn rõ, và việc lái xe rất khó khăn."
+          },
+          "start": 102.5,
+          "end": 106
+        },
+        {
+          "id": "smx0aiveafjkgjt",
+          "text": "All the seasons are special.",
+          "subs": {
+            "vi": "Mùa nào cũng đặc biệt."
+          },
+          "start": 106,
+          "end": 108
+        },
+        {
+          "id": "smx0aivea4icju8",
+          "text": "They have different weather and things to do.",
+          "subs": {
+            "vi": "Mỗi mùa có thời tiết khác nhau và những việc để làm khác nhau."
+          },
+          "start": 108,
+          "end": 110
+        },
+        {
+          "id": "smx0aiveaveu8vw",
+          "text": "Spring has flowers and rain.",
+          "subs": {
+            "vi": "Mùa xuân có hoa và mưa."
+          },
+          "start": 110,
+          "end": 113
+        },
+        {
+          "id": "smx0aiveale8kgr",
+          "text": "Summer is hot and sunny.",
+          "subs": {
+            "vi": "Mùa hè nóng và nắng."
+          },
+          "start": 112.5,
+          "end": 114.5
+        },
+        {
+          "id": "smx0aivea74sp8v",
+          "text": "Autumn has colorful leaves and cool days.",
+          "subs": {
+            "vi": "Mùa thu có lá nhiều màu và những ngày mát mẻ."
+          },
+          "start": 114.5,
+          "end": 118
+        },
+        {
+          "id": "smx0aiveajfbjwh",
+          "text": "Winter is cold and snowy.",
+          "subs": {
+            "vi": "Mùa đông lạnh và có tuyết."
+          },
+          "start": 118,
+          "end": 120
+        },
+        {
+          "id": "smx0aivea1zd04m",
+          "text": "I like living in a place with four seasons.",
+          "subs": {
+            "vi": "Mình thích sống ở nơi có bốn mùa."
+          },
+          "start": 120,
+          "end": 123
+        },
+        {
+          "id": "smx0aivea7q05d9",
+          "text": "The weather changes and life is interesting.",
+          "subs": {
+            "vi": "Thời tiết thay đổi và cuộc sống thật thú vị."
+          },
+          "start": 123,
+          "end": 126
+        },
+        {
+          "id": "smx0aivea7ad2kj",
+          "text": "The weather tomorrow will be nice.",
+          "subs": {
+            "vi": "Ngày mai thời tiết sẽ đẹp."
+          },
+          "start": 126,
+          "end": 128
+        },
+        {
+          "id": "smx0aiveaz8rtg7",
+          "text": "The sun will shine, and it will be warm.",
+          "subs": {
+            "vi": "Mặt trời sẽ chiếu sáng, và trời sẽ ấm áp."
+          },
+          "start": 128,
+          "end": 130.5
+        },
+        {
+          "id": "smx0aiveaf6otk1",
+          "text": "There will be no rain or wind.",
+          "subs": {
+            "vi": "Sẽ không có mưa hay gió."
+          },
+          "start": 130.5,
+          "end": 133
+        },
+        {
+          "id": "smx0aivea73rq8q",
+          "text": "I am happy because it is a perfect day to be outside.",
+          "subs": {
+            "vi": "Mình vui vì đây là một ngày hoàn hảo để ở ngoài trời."
+          },
+          "start": 133,
+          "end": 136
+        },
+        {
+          "id": "smx0aiveawlvpni",
+          "text": "I plan to go to the park with my family and friends.",
+          "subs": {
+            "vi": "Mình định đến công viên cùng gia đình và bạn bè."
+          },
+          "start": 136,
+          "end": 139.5
+        },
+        {
+          "id": "smx0aiveatusc9m",
+          "text": "We will have a picnic and play games.",
+          "subs": {
+            "vi": "Chúng mình sẽ có một buổi dã ngoại và chơi trò chơi."
+          },
+          "start": 139.5,
+          "end": 142
+        },
+        {
+          "id": "smx0aivea3pn0zi",
+          "text": "We will also take our dog for a walk.",
+          "subs": {
+            "vi": "Chúng mình cũng sẽ dắt chó đi dạo."
+          },
+          "start": 142,
+          "end": 144.5
+        },
+        {
+          "id": "smx0aivead3u365",
+          "text": "It is a good day to enjoy the nice weather and have fun together.",
+          "subs": {
+            "vi": "Đây là một ngày tốt để tận hưởng thời tiết đẹp và vui chơi cùng nhau."
+          },
+          "start": 144.5,
+          "end": 148
+        },
+        {
+          "id": "smx0aiveaytg95a",
+          "text": "What kind of weather do you like?",
+          "subs": {
+            "vi": "Bạn thích kiểu thời tiết nào?"
+          },
+          "start": 148,
+          "end": 155.91
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://www.youtube.com/watch?v=e2iADHT7bCw&list=PLk5EXqfctMInQ7Bym8XAOfj_c6NwjcwS2&index=3",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "order": 3,
+      "vocab": [
+        {
+          "word": "season",
+          "meaning": "mùa",
+          "ipa": "/ˈsiː.zən/",
+          "example": "We have four seasons."
+        },
+        {
+          "word": "weather",
+          "meaning": "thời tiết",
+          "ipa": "/ˈweð.ɚ/",
+          "example": "Different weather and things to do."
+        },
+        {
+          "word": "wet",
+          "meaning": "ẩm ướt, mưa nhiều",
+          "ipa": "/wet/",
+          "example": "It's wet in spring."
+        },
+        {
+          "word": "shine",
+          "meaning": "chiếu sáng",
+          "ipa": "/ʃaɪn/",
+          "example": "The sun will shine."
+        },
+        {
+          "word": "flower",
+          "meaning": "hoa",
+          "ipa": "/ˈflaʊ.ɚ/",
+          "example": "Flowers grow in spring."
+        },
+        {
+          "word": "picnic",
+          "meaning": "buổi dã ngoại",
+          "ipa": "/ˈpɪk.nɪk/",
+          "example": "We have picnics in the park."
+        },
+        {
+          "word": "beach",
+          "meaning": "bãi biển",
+          "ipa": "/biːtʃ/",
+          "example": "I love going to the beach."
+        },
+        {
+          "word": "barbecue",
+          "meaning": "tiệc nướng",
+          "ipa": "/ˈbɑːr.bə.kjuː/",
+          "example": "We have barbecues in the evening."
+        },
+        {
+          "word": "leaf (leaves)",
+          "meaning": "/liːf/ (/liːvz/)",
+          "example": "lá (số nhiều: leaves) Leaves change colors in autumn."
+        },
+        {
+          "word": "cloudy",
+          "meaning": "nhiều mây",
+          "ipa": "/ˈklaʊ.di/",
+          "example": "It's cloudy in autumn."
+        },
+        {
+          "word": "umbrella",
+          "meaning": "cái ô, dù",
+          "ipa": "/ʌmˈbrel.ə/",
+          "example": "We use umbrellas when it rains."
+        },
+        {
+          "word": "icy",
+          "meaning": "đóng băng, băng giá",
+          "ipa": "/ˈaɪ.si/",
+          "example": "Winter is icy and foggy."
+        },
+        {
+          "word": "foggy",
+          "meaning": "có sương mù",
+          "ipa": "/ˈfɑː.ɡi/",
+          "example": "I don't like foggy days."
+        },
+        {
+          "word": "windy",
+          "meaning": "có gió, gió to",
+          "ipa": "/ˈwɪn.di/",
+          "example": "I don't like windy days."
+        },
+        {
+          "word": "snow",
+          "meaning": "tuyết; rơi tuyết",
+          "ipa": "/snoʊ/",
+          "example": "I like walking in snow."
+        },
+        {
+          "word": "coat",
+          "meaning": "áo choàng, áo khoác dày",
+          "ipa": "/koʊt/",
+          "example": "We wear warm coats."
+        },
+        {
+          "word": "gloves",
+          "meaning": "găng tay",
+          "ipa": "/ɡlʌvz/",
+          "example": "We wear hats and gloves."
+        },
+        {
+          "word": "boots",
+          "meaning": "bốt, giày ống",
+          "ipa": "/buːts/",
+          "example": "We wear warm boots."
+        },
+        {
+          "word": "difficult",
+          "meaning": "khó, khó khăn",
+          "ipa": "/ˈdɪf.ə.kəlt/",
+          "example": "It is difficult to drive."
+        },
+        {
+          "word": "perfect",
+          "meaning": "hoàn hảo",
+          "ipa": "/ˈpɝː.fekt/",
+          "example": "It is a perfect day."
+        },
+        {
+          "word": "get warmer",
+          "meaning": "trở nên ấm hơn",
+          "ipa": "/ɡet ˈwɔːr.mɚ/",
+          "example": "In spring, it gets warmer."
+        },
+        {
+          "word": "wake up",
+          "meaning": "thức dậy, hồi sinh",
+          "ipa": "/weɪk ʌp/",
+          "example": "Everything wakes up after winter."
+        },
+        {
+          "word": "have a picnic",
+          "meaning": "đi dã ngoại",
+          "ipa": "/hæv ə ˈpɪk.nɪk/",
+          "example": "We will have a picnic."
+        },
+        {
+          "word": "go to the beach",
+          "meaning": "đi biển",
+          "ipa": "/ɡoʊ tuː ðə biːtʃ/",
+          "example": "I love going to the beach."
+        },
+        {
+          "word": "watch the sun go down",
+          "meaning": "ngắm mặt trời lặn",
+          "ipa": "/wɑːtʃ ðə sʌn ɡoʊ daʊn/",
+          "example": "We watch the sun go down."
+        },
+        {
+          "word": "be outside",
+          "meaning": "ở ngoài trời",
+          "ipa": "/bi ˌaʊtˈsaɪd/",
+          "example": "I can be outside all day."
+        },
+        {
+          "word": "change colors",
+          "meaning": "đổi màu",
+          "ipa": "/tʃeɪndʒ ˈkʌl.ɚz/",
+          "example": "Leaves change colors in autumn."
+        },
+        {
+          "word": "fall to the ground",
+          "meaning": "rơi xuống đất",
+          "ipa": "/fɔːl tuː ðə ɡraʊnd/",
+          "example": "The leaves fall to the ground."
+        },
+        {
+          "word": "go ice-skating",
+          "meaning": "đi trượt băng",
+          "ipa": "/ɡoʊ ˈaɪs ˌskeɪ.tɪŋ/",
+          "example": "We can go ice-skating."
+        },
+        {
+          "word": "take (the dog) for a walk",
+          "meaning": "dắt (chó) đi dạo",
+          "ipa": "/teɪk fɔːr ə wɑːk/",
+          "example": "Take our dog for a walk."
+        },
+        {
+          "word": "it is hard to...",
+          "meaning": "thật khó để...",
+          "ipa": "/ɪt ɪz hɑːrd tuː/",
+          "example": "It is hard to walk."
+        },
+        {
+          "word": "things to do",
+          "meaning": "những việc để làm",
+          "ipa": "/θɪŋz tə duː/",
+          "example": "Different weather and things to do."
+        },
+        {
+          "word": "enjoy the nice weather",
+          "meaning": "tận hưởng thời tiết đẹp",
+          "ipa": "/ɪnˈdʒɔɪ ðə naɪs ˈweð.ɚ/",
+          "example": "Enjoy the nice weather."
+        },
+        {
+          "word": "have fun together",
+          "meaning": "vui chơi cùng nhau",
+          "ipa": "/hæv fʌn təˈɡeð.ɚ/",
+          "example": "We will have fun together."
+        },
+        {
+          "word": "work as a",
+          "meaning": "làm nghề...",
+          "ipa": "/wɝːk æz ə/",
+          "example": "I work as a teacher."
+        },
+        {
+          "word": "live with",
+          "meaning": "sống cùng",
+          "ipa": "/lɪv wɪð/",
+          "example": "I live with my husband."
+        }
+      ]
     }
   ]
 }
