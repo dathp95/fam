@@ -380,3 +380,5 @@ Quyết định (Milestone 0): bỏ Albums, Home chỉ có tab "Nghe" | "Gần �
 - Hàng `EN | VN | … | đồng hồ` được ghim ở đầu màn hình khi cuộn danh sách câu (`position: sticky`), nên luôn bật/tắt được phụ đề và hẹn giờ; menu hẹn giờ mở ngay bên dưới. Thanh điều khiển dưới cùng (và thanh chọn bài) có thêm 28px đệm đáy để không bị thanh Home của iPhone che.
 
 - Màn nghe không còn thanh trên cùng (logo, cấp độ, XP, ngọn lửa) để dành chỗ cho nội dung bài; hàng ghim ở đầu giờ có thêm nút mũi tên quay lại ở bên trái (`←  EN  VN … đồng hồ`), tiêu đề bài nằm ngay dưới. Về trang chủ thì thanh trên cùng hiện lại.
+
+- Nút đổi giao diện sáng/tối (☀️ / 🌕, cùng kiểu với thanh trên cùng) nằm trong hàng ghim của màn nghe, ngay trước đồng hồ; đổi theme khi đang nghe không làm gián đoạn phát.

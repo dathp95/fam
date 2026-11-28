@@ -37,6 +37,9 @@ interface Props {
   /** Where the learner is in a lesson (seconds); saved so it can be continued. */
   onPosition: (lessonId: string, seconds: number) => void
   onBack: () => void
+  /** Current theme and its switch (the top bar with the usual switch is hidden while listening). */
+  theme: 'light' | 'dark'
+  onToggleTheme: () => void
 }
 
 interface Current {
@@ -51,7 +54,7 @@ const MANUAL_SCROLL_PAUSE_MS = 3000
 
 const reducedMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
 
-export function Listen({ queue, index, source, startAt, resolveSource, onFinished, onPosition, onBack }: Props) {
+export function Listen({ queue, index, source, startAt, resolveSource, onFinished, onPosition, onBack, theme, onToggleTheme }: Props) {
   const [prefs, setPrefs] = useState<ListenPrefs>(loadListenPrefs)
   // A list starts playing at once; a single lesson waits for the play button (browsers may block autoplay).
   const [current, setCurrent] = useState<Current>({ lesson: queue[index], source, startAt, autoPlay: queue.length > 1 })
@@ -325,6 +328,14 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             </button>
           )
         })}
+        <button
+          className="theme-toggle"
+          aria-label={theme === 'dark' ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối'}
+          title={theme === 'dark' ? 'Giao diện sáng' : 'Giao diện tối'}
+          onClick={onToggleTheme}
+        >
+          <span aria-hidden="true">{theme === 'dark' ? '☀️' : '🌕'}</span>
+        </button>
         <div className="sleep-wrap">
           <button
             className="btn chip sleep-btn"

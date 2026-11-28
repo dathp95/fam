@@ -308,6 +308,8 @@ File audio được chuyển vào inbox/lessons/done/, index.json được sao l
           onFinished={(id) => setProgress((p) => recordListen(p, id))}
           onPosition={(id, seconds) => setProgress((p) => recordPosition(p, id, seconds))}
           onBack={goHome}
+          theme={theme}
+          onToggleTheme={toggle}
         />
       )}
       {view.name === 'streak' && <Streak progress={progress} onBack={goHome} />}

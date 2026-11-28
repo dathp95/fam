@@ -335,3 +335,7 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .listen-prefs .back-btn { margin-right: 4px; }
 .listen-head h2 { margin: 0; font-size: 20px; }
 .wrap:has(.listen) { padding-top: 0; }
+
+/* Theme switch beside the sleep timer in the listening screen's pinned row */
+.listen-prefs .theme-toggle { margin-left: auto; flex: none; }
+.listen-prefs .theme-toggle + .sleep-wrap { margin-left: 0; }
