@@ -326,3 +326,7 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .listen-seekrow { gap: 8px; }
 .ctl.small { width: 40px; height: 40px; flex: none; }
 .listen-controls { justify-content: space-evenly; gap: 0; }
+
+/* The subtitle / timer row stays at the top while the list scrolls; the control bars keep clear of the iPhone home indicator */
+.listen-prefs { position: sticky; top: 0; z-index: 7; padding: 8px 0; background: var(--bg); border-bottom: 1px solid var(--line); }
+.listen-bar, .select-bar { padding-bottom: calc(28px + env(safe-area-inset-bottom)); }
