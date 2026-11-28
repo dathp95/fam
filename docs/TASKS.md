@@ -354,3 +354,5 @@ Quyết định (Milestone 0): bỏ Albums, Home chỉ có tab "Nghe" | "Gần �
 - Logic thuần ở `src/lib/playlist.ts` (có test): `makeOrder`, `afterEnd`, `stepPosition`, `nextRepeat`. Phần tử audio được dùng lại cho mọi bài (chỉ đổi `src`) để iOS không chặn việc tự phát bài sau. Mỗi bài vẫn được tính một lần nghe (XP, chuỗi) và lưu vị trí riêng; danh sách bắt đầu từng bài từ đầu.
 
 - Thanh điều khiển chỉ dùng biểu tượng (không chữ): Ngẫu nhiên, Bài trước, Lùi 5 giây, Phát/Tạm dừng, Tiến 5 giây, Bài sau, Lặp (biểu tượng có số 1 khi lặp một bài). Nút bật thì đổi sang màu nhấn; tên đầy đủ nằm ở `aria-label` và tooltip. Khi nghe một bài lẻ, hai nút trước/sau chuyển câu (nhãn "Câu trước/Câu sau") và nút Ngẫu nhiên ẩn; khi nghe danh sách chúng chuyển bài (mờ đi khi không còn bài).
+
+- Tốc độ là nút biểu tượng viền bo góc ghi "1x", "1.5x", "0.25x" ở bên trái; thanh tua ở giữa; thời gian "đã phát / tổng" ở bên phải (một hàng); bấm nút tốc độ mở danh sách 0.25x–2x phía trên. Bộ nút biểu tượng điều khiển nằm hàng dưới. (`formatRate` thay cho `formatSpeed`.)

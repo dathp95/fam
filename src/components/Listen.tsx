@@ -3,7 +3,7 @@ import { useListenPlayer } from '../hooks/useListenPlayer.ts'
 import {
   activeSentenceIndex,
   formatDuration,
-  formatSpeed,
+  formatRate,
   loadListenPrefs,
   nextSentenceStart,
   previousSentenceStart,
@@ -351,25 +351,32 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             onClose={() => setSpeedOpen(false)}
           />
         )}
-        <div className="listen-chips">
-          <button className="btn chip" aria-haspopup="listbox" aria-expanded={speedOpen} onClick={() => setSpeedOpen((o) => !o)}>
-            Tốc độ: {formatSpeed(prefs.rate)}
+        <div className="listen-seekrow">
+          <button
+            className="speed-btn"
+            aria-haspopup="listbox"
+            aria-expanded={speedOpen}
+            aria-label={`Tốc độ phát ${formatRate(prefs.rate)}`}
+            title="Tốc độ phát"
+            onClick={() => setSpeedOpen((o) => !o)}
+          >
+            {formatRate(prefs.rate)}
           </button>
-          <span className="chip time">
+          <input
+            className="seek"
+            type="range"
+            min={0}
+            max={total || 1}
+            step={0.1}
+            value={Math.min(time, total || 1)}
+            aria-label="Vị trí phát"
+            aria-valuetext={`${formatDuration(time)} trên ${formatDuration(total)}`}
+            onChange={(e) => player.seek(Number(e.target.value))}
+          />
+          <span className="time-label">
             {formatDuration(time)} / {formatDuration(total)}
           </span>
         </div>
-        <input
-          className="seek"
-          type="range"
-          min={0}
-          max={total || 1}
-          step={0.1}
-          value={Math.min(time, total || 1)}
-          aria-label="Vị trí phát"
-          aria-valuetext={`${formatDuration(time)} trên ${formatDuration(total)}`}
-          onChange={(e) => player.seek(Number(e.target.value))}
-        />
         <div className="listen-controls">
           {queue.length > 1 && (
             <ControlButton label={`Ngẫu nhiên: ${prefs.shuffle ? 'bật' : 'tắt'}`} pressed={prefs.shuffle} onClick={toggleShuffle}>
@@ -599,7 +606,7 @@ function SpeedMenu({ rate, onPick, onClose }: { rate: number; onPick: (rate: num
     <div className="speed-menu" role="listbox" aria-label="Tốc độ phát" ref={ref}>
       {[...SPEEDS].reverse().map((r) => (
         <button key={r} role="option" aria-selected={r === rate} className={r === rate ? 'on' : ''} onClick={() => onPick(r)}>
-          Tốc độ: {formatSpeed(r)}
+          {formatRate(r)}
         </button>
       ))}
     </div>

@@ -68,8 +68,8 @@ export function clampTime(time: number, duration: number): number {
 /** Playback speeds offered in the speed list (fastest first is how the list is shown). */
 export const SPEEDS: readonly number[] = [0.25, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4, 1.5, 1.75, 2]
 
-/** "1" -> "1.0", "1.75" -> "1.75". */
-export const formatSpeed = (rate: number): string => (Number.isInteger(rate) ? rate.toFixed(1) : String(rate))
+/** Speed as shown on the speed button: 1 -> "1x", 0.25 -> "0.25x", 1.75 -> "1.75x". */
+export const formatRate = (rate: number): string => `${rate}x`
 
 // ---------------------------------------------------------------- preferences (fam.listen.prefs)
 

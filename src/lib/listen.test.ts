@@ -4,7 +4,7 @@ import {
   clampTime,
   DEFAULT_LISTEN_PREFS,
   formatDuration,
-  formatSpeed,
+  formatRate,
   loadListenPrefs,
   nextSentenceStart,
   parseListenPrefs,
@@ -119,12 +119,12 @@ describe('clampTime', () => {
 })
 
 describe('speeds', () => {
-  it('formats like the speed list', () => {
-    expect(formatSpeed(1)).toBe('1.0')
-    expect(formatSpeed(2)).toBe('2.0')
-    expect(formatSpeed(0.25)).toBe('0.25')
-    expect(formatSpeed(1.75)).toBe('1.75')
-    expect(formatSpeed(0.9)).toBe('0.9')
+  it('formats like the speed button', () => {
+    expect(formatRate(1)).toBe('1x')
+    expect(formatRate(2)).toBe('2x')
+    expect(formatRate(0.25)).toBe('0.25x')
+    expect(formatRate(1.75)).toBe('1.75x')
+    expect(formatRate(0.9)).toBe('0.9x')
   })
   it('offers 0.25 to 2.0 in increasing order including normal speed', () => {
     expect(SPEEDS[0]).toBe(0.25)
