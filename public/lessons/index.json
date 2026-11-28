@@ -1884,6 +1884,662 @@
           "example": "I do many things in my free time."
         }
       ]
+    },
+    {
+      "id": "improve-vocabulary-a1-3-minute-story-clothes",
+      "kind": "static",
+      "title": "Lesson A2-2: Ricky's Favorite Clothes",
+      "langId": "en",
+      "createdAt": 1795860730944,
+      "audioUrl": "lessons/voa/improve-vocabulary-a1-3-minute-story-clothes.mp3",
+      "duration": 163.930438,
+      "sentences": [
+        {
+          "id": "smx0940g2d8ubsm",
+          "text": "Hi, I am Ricky.",
+          "subs": {
+            "vi": "Xin chào, mình là Ricky."
+          },
+          "start": 0,
+          "end": 2
+        },
+        {
+          "id": "smx0940g27vjcmd",
+          "text": "I work in a shop during the day and go to school in the evenings.",
+          "subs": {
+            "vi": "Ban ngày mình làm việc ở một cửa hàng và buổi tối đi học."
+          },
+          "start": 2,
+          "end": 5.5
+        },
+        {
+          "id": "smx0940g2iabi0w",
+          "text": "I want to talk about the clothes that I like to wear.",
+          "subs": {
+            "vi": "Mình muốn nói về những bộ quần áo mà mình thích mặc."
+          },
+          "start": 5.5,
+          "end": 8.5
+        },
+        {
+          "id": "smx0940g2gevb3m",
+          "text": "I like to wear clothes that are simple and comfortable.",
+          "subs": {
+            "vi": "Mình thích mặc quần áo đơn giản và thoải mái."
+          },
+          "start": 8.5,
+          "end": 12
+        },
+        {
+          "id": "smx0940g2a1yrhs",
+          "text": "My favorite color is blue.",
+          "subs": {
+            "vi": "Màu yêu thích của mình là màu xanh dương."
+          },
+          "start": 12,
+          "end": 14
+        },
+        {
+          "id": "smx0940g2u61sgf",
+          "text": "I think blue is a nice color because it looks good on everyone.",
+          "subs": {
+            "vi": "Mình nghĩ xanh dương là một màu đẹp vì nó hợp với tất cả mọi người."
+          },
+          "start": 14,
+          "end": 18
+        },
+        {
+          "id": "smx0940g2iqefvq",
+          "text": "I have many blue clothes in my wardrobe.",
+          "subs": {
+            "vi": "Mình có nhiều quần áo màu xanh dương trong tủ."
+          },
+          "start": 18,
+          "end": 21
+        },
+        {
+          "id": "smx0940g2x232rd",
+          "text": "I also like to wear other colors like white, black, and gray.",
+          "subs": {
+            "vi": "Mình cũng thích mặc các màu khác như trắng, đen và xám."
+          },
+          "start": 21,
+          "end": 26
+        },
+        {
+          "id": "smx0940g2bi2sue",
+          "text": "I like to wear T-shirts because they are easy to put on and take off.",
+          "subs": {
+            "vi": "Mình thích mặc áo thun vì chúng dễ mặc vào và cởi ra."
+          },
+          "start": 26,
+          "end": 30
+        },
+        {
+          "id": "smx0940g20svi7s",
+          "text": "T-shirts are made of soft material, like cotton.",
+          "subs": {
+            "vi": "Áo thun được làm từ chất liệu mềm, như cotton."
+          },
+          "start": 30,
+          "end": 34
+        },
+        {
+          "id": "smx0940g2tuairy",
+          "text": "Cotton is a natural material, and it feels nice on my skin.",
+          "subs": {
+            "vi": "Cotton là chất liệu tự nhiên, và nó mặc lên da rất dễ chịu."
+          },
+          "start": 34,
+          "end": 38
+        },
+        {
+          "id": "smx0940g2utrw0t",
+          "text": "I wear T-shirts in different sizes, but I usually wear size medium.",
+          "subs": {
+            "vi": "Mình mặc áo thun nhiều cỡ khác nhau, nhưng thường là cỡ M."
+          },
+          "start": 38,
+          "end": 43
+        },
+        {
+          "id": "smx0940g2qp07jx",
+          "text": "I like when my T-shirts are a bit bigger so that I can move around easily.",
+          "subs": {
+            "vi": "Mình thích áo thun rộng hơn một chút để có thể cử động thoải mái."
+          },
+          "start": 43,
+          "end": 48
+        },
+        {
+          "id": "smx0940g2ocen3q",
+          "text": "In the summer, I like to wear shorts.",
+          "subs": {
+            "vi": "Vào mùa hè, mình thích mặc quần short."
+          },
+          "start": 48,
+          "end": 50.5
+        },
+        {
+          "id": "smx0940g2sztkcz",
+          "text": "Shorts are perfect for hot weather because they are short and let my legs stay cool.",
+          "subs": {
+            "vi": "Quần short rất hợp với thời tiết nóng vì chúng ngắn và giúp đôi chân mát mẻ."
+          },
+          "start": 50.5,
+          "end": 56
+        },
+        {
+          "id": "smx0940g2u79k3u",
+          "text": "I usually wear shorts that come to my knees.",
+          "subs": {
+            "vi": "Mình thường mặc quần short dài đến đầu gối."
+          },
+          "start": 56,
+          "end": 58.5
+        },
+        {
+          "id": "smx0940g2w6ml88",
+          "text": "I like shorts made of cotton too.",
+          "subs": {
+            "vi": "Mình cũng thích quần short làm từ cotton."
+          },
+          "start": 58.5,
+          "end": 61
+        },
+        {
+          "id": "smx0940g213s64f",
+          "text": "My favorite color for shorts is dark gray",
+          "subs": {
+            "vi": "Màu quần short yêu thích của mình là xám đậm"
+          },
+          "start": 61,
+          "end": 64
+        },
+        {
+          "id": "smx09g0mpmzi9co",
+          "text": "because it is a neutral color that goes well with many different T-shirts.",
+          "subs": {
+            "vi": "vì đó là màu trung tính, hợp với nhiều loại áo thun khác nhau."
+          },
+          "start": 64,
+          "end": 68
+        },
+        {
+          "id": "smx0940g21p6dt1",
+          "text": "When it is cold outside, I like to wear jeans.",
+          "subs": {
+            "vi": "Khi trời lạnh, mình thích mặc quần jeans."
+          },
+          "start": 68,
+          "end": 71.5
+        },
+        {
+          "id": "smx0940g24hrdur",
+          "text": "Jeans are made of a strong material called denim.",
+          "subs": {
+            "vi": "Quần jeans được làm từ một chất liệu bền chắc gọi là denim."
+          },
+          "start": 71.5,
+          "end": 75
+        },
+        {
+          "id": "smx0940g2x1paig",
+          "text": "Denim is very strong and can keep me warm when the weather is cool.",
+          "subs": {
+            "vi": "Denim rất bền và có thể giữ ấm cho mình khi thời tiết se lạnh."
+          },
+          "start": 75,
+          "end": 80
+        },
+        {
+          "id": "smx0940g2tfng2h",
+          "text": "I usually wear jeans in dark blue.",
+          "subs": {
+            "vi": "Mình thường mặc quần jeans màu xanh dương đậm."
+          },
+          "start": 80,
+          "end": 82.5
+        },
+        {
+          "id": "smx0940g2bglj7t",
+          "text": "I also like to wear sweaters in the winter.",
+          "subs": {
+            "vi": "Mình cũng thích mặc áo len vào mùa đông."
+          },
+          "start": 82.5,
+          "end": 85
+        },
+        {
+          "id": "smx0940g29l227s",
+          "text": "Sweaters are made of wool or other warm materials.",
+          "subs": {
+            "vi": "Áo len được làm từ len hoặc các chất liệu ấm khác."
+          },
+          "start": 85,
+          "end": 89
+        },
+        {
+          "id": "smx0940g2dktyzy",
+          "text": "They can be thick or thin, depending on the weather.",
+          "subs": {
+            "vi": "Chúng có thể dày hoặc mỏng, tùy vào thời tiết."
+          },
+          "start": 89,
+          "end": 92
+        },
+        {
+          "id": "smx0940g26zbbkg",
+          "text": "I like sweaters in different colors, like red, beige, and black.",
+          "subs": {
+            "vi": "Mình thích áo len nhiều màu khác nhau, như đỏ, be và đen."
+          },
+          "start": 92,
+          "end": 97
+        },
+        {
+          "id": "smx0940g25zln0u",
+          "text": "My favorite sweater is a blue one that has a round neck and long sleeves.",
+          "subs": {
+            "vi": "Chiếc áo len yêu thích của mình là chiếc màu xanh dương, cổ tròn và tay dài."
+          },
+          "start": 97,
+          "end": 102
+        },
+        {
+          "id": "smx0940g2kut183",
+          "text": "It is very warm and soft.",
+          "subs": {
+            "vi": "Nó rất ấm và mềm."
+          },
+          "start": 102,
+          "end": 104
+        },
+        {
+          "id": "smx0940g21n5w2q",
+          "text": "When I go outside, I like to wear jackets.",
+          "subs": {
+            "vi": "Khi ra ngoài, mình thích mặc áo khoác."
+          },
+          "start": 104,
+          "end": 107
+        },
+        {
+          "id": "smx0940g2psjaay",
+          "text": "Jackets can be light or heavy, depending on the season.",
+          "subs": {
+            "vi": "Áo khoác có thể nhẹ hoặc nặng, tùy vào mùa."
+          },
+          "start": 107,
+          "end": 111
+        },
+        {
+          "id": "smx0940g2msjeoz",
+          "text": "In the spring and fall, I wear a light jacket.",
+          "subs": {
+            "vi": "Vào mùa xuân và mùa thu, mình mặc áo khoác nhẹ."
+          },
+          "start": 111,
+          "end": 114.5
+        },
+        {
+          "id": "smx0940g2ct9mgh",
+          "text": "My light jacket is black and has a hood,",
+          "subs": {
+            "vi": "Áo khoác nhẹ của mình màu đen và có mũ trùm,"
+          },
+          "start": 114.5,
+          "end": 118
+        },
+        {
+          "id": "smx0940g2z4s2uu",
+          "text": "so I can cover my head if it rains.",
+          "subs": {
+            "vi": "nên mình có thể che đầu khi trời mưa."
+          },
+          "start": 118,
+          "end": 120
+        },
+        {
+          "id": "smx0940g2jz8504",
+          "text": "In the winter, I wear a heavy jacket.",
+          "subs": {
+            "vi": "Vào mùa đông, mình mặc áo khoác dày."
+          },
+          "start": 120,
+          "end": 123
+        },
+        {
+          "id": "smx0940g23q7shd",
+          "text": "My heavy jacket is blue with a big collar to protect my neck from the cold.",
+          "subs": {
+            "vi": "Áo khoác dày của mình màu xanh dương, có cổ áo to để bảo vệ cổ khỏi cái lạnh."
+          },
+          "start": 123,
+          "end": 128
+        },
+        {
+          "id": "smx0940g2zzuk4i",
+          "text": "I also like to wear hats.",
+          "subs": {
+            "vi": "Mình cũng thích đội mũ."
+          },
+          "start": 128,
+          "end": 130
+        },
+        {
+          "id": "smx0940g2fahz5b",
+          "text": "Hats can protect me from the sun in the summer.",
+          "subs": {
+            "vi": "Mũ có thể che nắng cho mình vào mùa hè."
+          },
+          "start": 130,
+          "end": 133
+        },
+        {
+          "id": "smx0940g27u7d3g",
+          "text": "My baseball cap is black and has a small logo on the front.",
+          "subs": {
+            "vi": "Chiếc mũ lưỡi trai của mình màu đen và có một logo nhỏ ở phía trước."
+          },
+          "start": 133,
+          "end": 138
+        },
+        {
+          "id": "smx09rl2mfwch8j",
+          "text": "When it comes to shoes, I like to wear sneakers.",
+          "subs": {
+            "vi": "Nói đến giày, mình thích mang giày thể thao."
+          },
+          "start": 138,
+          "end": 142
+        },
+        {
+          "id": "smx09so8c41xf7u",
+          "text": "Sneakers are comfortable and easy to walk in.",
+          "subs": {
+            "vi": "Giày thể thao thoải mái và dễ đi bộ."
+          },
+          "start": 142,
+          "end": 145
+        },
+        {
+          "id": "smx09t18il3txv8",
+          "text": "I usually wear size ten sneakers because that is the size that fits my feet best.",
+          "subs": {
+            "vi": "Mình thường mang giày thể thao cỡ 10 vì đó là cỡ vừa với chân mình nhất."
+          },
+          "start": 145,
+          "end": 151
+        },
+        {
+          "id": "smx09tu8601x1ff",
+          "text": "I like to wear simple and comfortable clothes in different colors and materials.",
+          "subs": {
+            "vi": "Mình thích mặc quần áo đơn giản và thoải mái, với nhiều màu sắc và chất liệu khác nhau."
+          },
+          "start": 151,
+          "end": 155.5
+        },
+        {
+          "id": "smx09uf9xez886b",
+          "text": "I think it is important to feel good in clothes.",
+          "subs": {
+            "vi": "Mình nghĩ cảm thấy tự tin, dễ chịu trong bộ quần áo là điều quan trọng."
+          },
+          "start": 155.5,
+          "end": 163
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://www.youtube.com/watch?v=DLvtL58-i9E",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "order": 2,
+      "vocab": [
+        {
+          "word": "wardrobe",
+          "meaning": "tủ quần áo",
+          "ipa": "/ˈwɔːr.droʊb/",
+          "example": "Many clothes in my wardrobe."
+        },
+        {
+          "word": "comfortable",
+          "meaning": "thoải mái",
+          "ipa": "/ˈkʌmf.tɚ.bəl/",
+          "example": "Clothes that are simple and comfortable."
+        },
+        {
+          "word": "cotton",
+          "meaning": "vải cotton",
+          "ipa": "/ˈkɑː.tn̩/",
+          "example": "Cotton feels nice on my skin."
+        },
+        {
+          "word": "material",
+          "meaning": "chất liệu",
+          "ipa": "/məˈtɪr.i.əl/",
+          "example": "T-shirts are made of soft material."
+        },
+        {
+          "word": "natural",
+          "meaning": "tự nhiên",
+          "ipa": "/ˈnætʃ.ɚ.əl/",
+          "example": "Cotton is a natural material."
+        },
+        {
+          "word": "skin",
+          "meaning": "da",
+          "ipa": "/skɪn/",
+          "example": "It feels nice on my skin."
+        },
+        {
+          "word": "size",
+          "meaning": "cỡ, kích cỡ",
+          "ipa": "/saɪz/",
+          "example": "I usually wear size medium."
+        },
+        {
+          "word": "shorts",
+          "meaning": "quần short",
+          "ipa": "/ʃɔːrts/",
+          "example": "I like to wear shorts."
+        },
+        {
+          "word": "knee",
+          "meaning": "đầu gối",
+          "ipa": "/niː/",
+          "example": "Shorts that come to my knees."
+        },
+        {
+          "word": "neutral",
+          "meaning": "trung tính",
+          "ipa": "/ˈnuː.trəl/",
+          "example": "Gray is a neutral color."
+        },
+        {
+          "word": "jeans",
+          "meaning": "quần jeans",
+          "ipa": "/dʒiːnz/",
+          "example": "I like to wear jeans."
+        },
+        {
+          "word": "denim",
+          "meaning": "vải denim",
+          "ipa": "/ˈden.ɪm/",
+          "example": "Denim is very strong."
+        },
+        {
+          "word": "sweater",
+          "meaning": "áo len",
+          "ipa": "/ˈswet̬.ɚ/",
+          "example": "I like sweaters in different colors."
+        },
+        {
+          "word": "wool",
+          "meaning": "len",
+          "ipa": "/wʊl/",
+          "example": "Sweaters are made of wool."
+        },
+        {
+          "word": "sleeve",
+          "meaning": "tay áo",
+          "ipa": "/sliːv/",
+          "example": "A round neck and long sleeves."
+        },
+        {
+          "word": "jacket",
+          "meaning": "áo khoác",
+          "ipa": "/ˈdʒæk.ɪt/",
+          "example": "I like to wear jackets."
+        },
+        {
+          "word": "hood",
+          "meaning": "mũ trùm (của áo)",
+          "ipa": "/hʊd/",
+          "example": "My light jacket has a hood."
+        },
+        {
+          "word": "collar",
+          "meaning": "cổ áo",
+          "ipa": "/ˈkɑː.lɚ/",
+          "example": "A big collar protects my neck."
+        },
+        {
+          "word": "protect",
+          "meaning": "bảo vệ, che chắn",
+          "ipa": "/prəˈtekt/",
+          "example": "Hats protect me from the sun."
+        },
+        {
+          "word": "cap",
+          "meaning": "mũ lưỡi trai",
+          "ipa": "/kæp/",
+          "example": "My baseball cap is black."
+        },
+        {
+          "word": "be made of",
+          "meaning": "được làm từ",
+          "example": "Jeans are made of denim."
+        },
+        {
+          "word": "look good on",
+          "meaning": "hợp với (ai)",
+          "example": "Blue looks good on everyone."
+        },
+        {
+          "word": "go well with",
+          "meaning": "hợp với, phối tốt với",
+          "example": "Gray goes well with T-shirts."
+        },
+        {
+          "word": "put on / take off",
+          "meaning": "mặc vào / cởi ra",
+          "example": "T-shirts are easy to put on."
+        },
+        {
+          "word": "move around",
+          "meaning": "di chuyển, cử động",
+          "example": "I can move around easily."
+        },
+        {
+          "word": "a bit bigger",
+          "meaning": "rộng hơn một chút",
+          "example": "I like T-shirts a bit bigger."
+        },
+        {
+          "word": "hot weather",
+          "meaning": "thời tiết nóng",
+          "example": "Shorts are perfect for hot weather."
+        },
+        {
+          "word": "stay cool",
+          "meaning": "giữ mát",
+          "example": "Shorts let my legs stay cool."
+        },
+        {
+          "word": "keep me warm",
+          "meaning": "giữ ấm cho mình",
+          "example": "Denim can keep me warm."
+        },
+        {
+          "word": "depending on the weather",
+          "meaning": "tùy vào thời tiết",
+          "example": "Sweaters are thick or thin, depending on the weather."
+        },
+        {
+          "word": "round neck",
+          "meaning": "cổ tròn",
+          "example": "A blue sweater with round neck."
+        },
+        {
+          "word": "cover my head",
+          "meaning": "che đầu",
+          "example": "I can cover my head."
+        },
+        {
+          "word": "fit",
+          "meaning": "vừa, vừa vặn",
+          "ipa": "/fɪt/",
+          "example": "That size fits my feet."
+        },
+        {
+          "word": "feet",
+          "meaning": "bàn chân (số nhiều của foot)",
+          "ipa": "/fiːt/",
+          "example": "The size fits my feet best."
+        },
+        {
+          "word": "simple",
+          "meaning": "đơn giản",
+          "ipa": "/ˈsɪm.pəl/",
+          "example": "Simple and comfortable clothes."
+        },
+        {
+          "word": "different",
+          "meaning": "khác nhau",
+          "ipa": "/ˈdɪf.ɚ.ənt/",
+          "example": "Different colors and materials."
+        },
+        {
+          "word": "important",
+          "meaning": "quan trọng",
+          "ipa": "/ɪmˈpɔːr.tənt/",
+          "example": "It is important to feel good."
+        },
+        {
+          "word": "when it comes to",
+          "meaning": "nói đến, khi nói về",
+          "example": "When it comes to shoes."
+        },
+        {
+          "word": "easy to walk in",
+          "meaning": "dễ đi (khi mang)",
+          "example": "Sneakers are easy to walk in."
+        },
+        {
+          "word": "size ten",
+          "meaning": "cỡ 10",
+          "example": "I wear size ten sneakers."
+        },
+        {
+          "word": "fit my feet best",
+          "meaning": "vừa chân mình nhất",
+          "example": "The size fits my feet best."
+        },
+        {
+          "word": "in different colors and materials",
+          "meaning": "với nhiều màu sắc và chất liệu",
+          "example": "Clothes in different colors and materials."
+        },
+        {
+          "word": "feel good in",
+          "meaning": "cảm thấy dễ chịu khi mặc",
+          "example": "Feel good in clothes."
+        }
+      ]
     }
   ]
 }
