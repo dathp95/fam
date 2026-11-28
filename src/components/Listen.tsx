@@ -423,6 +423,19 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
           >
             {formatRate(prefs.rate)}
           </button>
+          {queue.length > 1 && (
+            <ControlButton small label={`Ngẫu nhiên: ${prefs.shuffle ? 'bật' : 'tắt'}`} pressed={prefs.shuffle} onClick={toggleShuffle}>
+              <ShuffleIcon />
+            </ControlButton>
+          )}
+          <ControlButton
+            small
+            label={`Lặp: ${REPEAT_LABEL[repeat]}`}
+            pressed={repeat !== 'off'}
+            onClick={() => updatePrefs({ repeat: nextRepeat(repeat, queue.length) })}
+          >
+            <RepeatIcon one={repeat === 'one'} />
+          </ControlButton>
           <input
             className="seek"
             type="range"
@@ -439,11 +452,6 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
           </span>
         </div>
         <div className="listen-controls">
-          {queue.length > 1 && (
-            <ControlButton label={`Ngẫu nhiên: ${prefs.shuffle ? 'bật' : 'tắt'}`} pressed={prefs.shuffle} onClick={toggleShuffle}>
-              <ShuffleIcon />
-            </ControlButton>
-          )}
           {/* With a list the previous / next buttons move between lessons, otherwise between sentences. */}
           {queue.length > 1 ? (
             <ControlButton label="Bài trước" disabled={!canStep(-1)} onClick={() => queueHandlers.current.goStep(-1)}>
@@ -472,13 +480,6 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
               <Icon d="M16 5h2v14h-2zM4 5v14l11-7z" />
             </ControlButton>
           )}
-          <ControlButton
-            label={`Lặp: ${REPEAT_LABEL[repeat]}`}
-            pressed={repeat !== 'off'}
-            onClick={() => updatePrefs({ repeat: nextRepeat(repeat, queue.length) })}
-          >
-            <RepeatIcon one={repeat === 'one'} />
-          </ControlButton>
         </div>
       </div>
     </div>
@@ -496,6 +497,7 @@ function Icon({ d }: { d: string }) {
 function ControlButton({
   label,
   big,
+  small,
   pressed,
   disabled,
   onClick,
@@ -503,6 +505,8 @@ function ControlButton({
 }: {
   label: string
   big?: boolean
+  /** A smaller button for the modes beside the speed (shuffle, repeat). */
+  small?: boolean
   /** A toggle (shuffle, repeat): shown in the accent colour while on. */
   pressed?: boolean
   disabled?: boolean
@@ -511,7 +515,7 @@ function ControlButton({
 }) {
   return (
     <button
-      className={`ctl${big ? ' big' : ''}`}
+      className={`ctl${big ? ' big' : ''}${small ? ' small' : ''}`}
       aria-label={label}
       title={label}
       aria-pressed={pressed}

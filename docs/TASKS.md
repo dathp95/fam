@@ -374,3 +374,5 @@ Quyết định (Milestone 0): bỏ Albums, Home chỉ có tab "Nghe" | "Gần �
 ## Theme tối dịu hơn
 
 - Tối trước đây là xanh đậm `#17382A` với chữ kem sáng `#FFF7E6` (chói, thẻ và nền cùng tông xanh khó phân biệt). Nay: nền xám than ngả xanh `--fam-night-800` (`#222926`), chữ kem nhạt `--fam-cream-200` (`#ECE6D6`); xanh bạc hà và vàng giữ nguyên. Đổi ở `src/styles/theme.css` (bản sao ở `fam-brand/tokens/theme.css` và `tokens.json`); không đụng đến theme sáng.
+
+- Bố cục thanh điều khiển (sửa theo iPhone): hàng trên là `1x` · (ngẫu nhiên khi nghe danh sách) · lặp · thanh tua · thời gian; hàng dưới chỉ còn 5 nút (bài/câu trước, lùi 5 giây, phát/dừng, tiến 5 giây, bài/câu sau) xếp đều quanh nút phát nên căn giữa chuẩn.

@@ -321,3 +321,8 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .day.outside svg { opacity: 0.45; }
 .day .dot { position: absolute; bottom: 2px; width: 5px; height: 5px; border-radius: 50%; background: var(--ink); }
 .month-nav { display: flex; align-items: center; justify-content: space-between; }
+
+/* Modes (shuffle, repeat) sit beside the speed; the control row below keeps five evenly spaced buttons */
+.listen-seekrow { gap: 8px; }
+.ctl.small { width: 40px; height: 40px; flex: none; }
+.listen-controls { justify-content: space-evenly; gap: 0; }
