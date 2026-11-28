@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest'
-import { deleteCatalogLesson, publishLesson } from './adminPublish.ts'
+import { deleteCatalogLesson, publishLesson, uploadLessonAudio } from './adminPublish.ts'
 import type { StaticLesson } from './types.ts'
 
 const lesson: StaticLesson = {
@@ -97,5 +97,24 @@ describe('deleteCatalogLesson', () => {
     expect(down.ok).toBe(false)
     const odd = await deleteCatalogLesson('x', reply(200, { ok: true }) as unknown as typeof fetch, '/')
     expect(odd.ok).toBe(false)
+  })
+})
+
+describe('uploadLessonAudio', () => {
+  const reply = (status: number, body: unknown) => vi.fn(() => Promise.resolve({ ok: status < 300, status, json: () => Promise.resolve(body) } as Response))
+  it('posts the raw audio to the upload path with the id', async () => {
+    const f = reply(200, { ok: true, id: 'voa-l90-a' })
+    const blob = new Blob(['abc'])
+    expect(await uploadLessonAudio('voa-l90-a', blob, f, '/')).toEqual({ ok: true })
+    const [url, init] = f.mock.calls[0] as unknown as [string, RequestInit]
+    expect(url).toBe('/__admin/upload-audio?id=voa-l90-a')
+    expect(init.method).toBe('POST')
+    expect(init.body).toBe(blob)
+  })
+  it('reports the server error, and a network failure', async () => {
+    expect(await uploadLessonAudio('x', new Blob(['a']), reply(413, { ok: false, error: 'Quá lớn' }), '/')).toEqual({ ok: false, error: 'Quá lớn' })
+    const down = vi.fn(() => Promise.reject(new Error('net')))
+    const r = await uploadLessonAudio('x', new Blob(['a']), down, '/')
+    expect(r.ok).toBe(false)
   })
 })

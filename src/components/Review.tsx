@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react'
 import { useSegmentPlayer } from '../hooks/useSegmentPlayer.ts'
-import { publishLesson } from '../lib/adminPublish.ts'
-import { buildStaticLesson, downloadJson, slugFromPath } from '../lib/export.ts'
+import { publishLesson, uploadLessonAudio } from '../lib/adminPublish.ts'
+import { buildStaticLesson, downloadJson, slugFromPath, typingSlug } from '../lib/export.ts'
 import { hasAdminParam } from '../lib/features.ts'
 import { getLanguage } from '../lib/languages.ts'
 import { mergeSentences, splitSentenceAt } from '../lib/segment.ts'
@@ -36,6 +36,8 @@ export function Review({ draft, onSave, onCancel, catalogLessons }: Props) {
   const [saving, setSaving] = useState(false)
   const [error, setError] = useState('')
   const [level, setLevel] = useState(draft.level ?? '')
+  // Admin: the lesson id = the audio file name (without .mp3); editable, starts from the file name or the title.
+  const [lessonId, setLessonId] = useState(() => slugFromPath(draft.fileName ?? draft.title))
   const [exportError, setExportError] = useState('')
   const [exportNote, setExportNote] = useState('')
   const [canReplace, setCanReplace] = useState(false)
@@ -100,7 +102,7 @@ export function Review({ draft, onSave, onCancel, catalogLessons }: Props) {
       sentences,
       level,
       // Saved lessons do not remember the original file name; their title is the best stand-in.
-      fileName: draft.fileName ?? draft.title,
+      fileName: lessonId,
       existing: catalogLessons,
     })
   }
@@ -129,6 +131,14 @@ export function Review({ draft, onSave, onCancel, catalogLessons }: Props) {
     const built = buildLesson()
     if (!built.ok) return setExportError(built.error)
     setPublishing(true)
+    // A lesson already in the catalog has its audio in public/; any other one brings its audio from the browser.
+    if (!catalogLessons.some((l) => l.id === built.value.id)) {
+      const up = await uploadLessonAudio(built.value.id, draft.media)
+      if (!up.ok) {
+        setPublishing(false)
+        return setExportError(up.error)
+      }
+    }
     const result = await publishLesson(built.value, force)
     setPublishing(false)
     if (result.ok) {
@@ -268,10 +278,19 @@ export function Review({ draft, onSave, onCancel, catalogLessons }: Props) {
             )}
           </div>
           {showPublish && (
-            <p className="muted wide">
-              Mã bài: <b>{slugFromPath(draft.fileName ?? draft.title)}</b>. Audio gốc cần nằm ở inbox/lessons/
-              {slugFromPath(draft.fileName ?? draft.title)}.mp3 (hoặc đã có trong public/lessons/voa).
-            </p>
+            <label className="wide">
+              Mã bài (tên file audio)
+              <input
+                type="text"
+                value={lessonId}
+                onChange={(e) => setLessonId(typingSlug(e.target.value))}
+                onBlur={() => setLessonId((v) => slugFromPath(v))}
+                spellCheck={false}
+              />
+              <span className="muted">
+                Audio sẽ được lưu thành public/lessons/voa/{slugFromPath(lessonId) || '…'}.mp3. Chỉ dùng chữ thường, số và dấu gạch ngang.
+              </span>
+            </label>
           )}
           {exportError && (
             <p className="err wide" role="alert">

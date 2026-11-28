@@ -29,6 +29,13 @@ export function slugFromPath(path: string): string {
     .replace(/^-+|-+$/g, '')
 }
 
+/** The id as typed in a text field: same characters as {@link slugFromPath} but dashes may trail while typing. */
+export const typingSlug = (value: string): string =>
+  value
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+/, '')
+
 /** Where the exported lesson's audio goes, relative to public/. */
 export const audioUrlFor = (id: string) => `lessons/voa/${id}.mp3`
 

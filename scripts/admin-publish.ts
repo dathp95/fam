@@ -10,12 +10,15 @@
  */
 
 import { spawn } from 'node:child_process'
+import { mkdir, rename, writeFile } from 'node:fs/promises'
 import type { IncomingMessage, ServerResponse } from 'node:http'
-import { resolve } from 'node:path'
+import { join, resolve } from 'node:path'
 import type { Plugin } from 'vite'
 
 export const PUBLISH_PATH = '/__admin/publish-lesson'
 export const DELETE_PATH = '/__admin/delete-lesson'
+export const AUDIO_PATH = '/__admin/upload-audio'
+export const MAX_AUDIO_BYTES = 200 * 1024 * 1024
 export const MAX_BODY_BYTES = 1024 * 1024
 const PYTHON_TIMEOUT_MS = 120_000
 
@@ -99,6 +102,13 @@ export function parseDeleteBody(contentType: string | undefined, raw: string): D
     return { ok: false, status: 400, error: 'Cần {id} là mã bài hợp lệ (chữ thường, số, dấu gạch ngang).' }
   }
   return { ok: true, id }
+}
+
+/** The lesson id of an audio upload (`?id=`): same safe form as for deletion, or null. */
+export function parseAudioId(url: string | undefined): string | null {
+  const query = (url ?? '').split('?')[1] ?? ''
+  const id = new URLSearchParams(query).get('id')
+  return id !== null && SAFE_ID.test(id) ? id : null
 }
 
 export interface ScriptResult {
@@ -189,6 +199,25 @@ function send(res: ServerResponse, status: number, body: unknown): void {
   res.end(JSON.stringify(body))
 }
 
+/** Raw request body into memory, capped at `max` bytes (null when it is larger). */
+function readRaw(req: IncomingMessage, max: number): Promise<Buffer | null> {
+  return new Promise((resolveBody) => {
+    const chunks: Buffer[] = []
+    let size = 0
+    req.on('data', (chunk: Buffer) => {
+      size += chunk.length
+      if (size > max) {
+        resolveBody(null)
+        req.destroy()
+        return
+      }
+      chunks.push(chunk)
+    })
+    req.on('end', () => resolveBody(Buffer.concat(chunks)))
+    req.on('error', () => resolveBody(null))
+  })
+}
+
 function readBody(req: IncomingMessage): Promise<{ ok: true; text: string } | { ok: false }> {
   return new Promise((resolveBody) => {
     const chunks: Buffer[] = []
@@ -220,12 +249,29 @@ export function adminPublish(): Plugin {
         const pathname = (req.url ?? '').split('?')[0]
         const isPublish = pathname.endsWith(PUBLISH_PATH)
         const isDelete = pathname.endsWith(DELETE_PATH)
-        if (!isPublish && !isDelete) return next()
+        const isAudio = pathname.endsWith(AUDIO_PATH)
+        if (!isPublish && !isDelete && !isAudio) return next()
 
         if (!isLoopbackAddress(req.socket.remoteAddress) || !isAllowedOrigin(req.headers.origin, req.headers.host)) {
           return send(res, 403, { ok: false, error: 'Chỉ nhận yêu cầu từ chính máy này.' })
         }
         if (req.method !== 'POST') return send(res, 405, { ok: false, error: 'Chỉ nhận POST.' })
+
+        if (isAudio) {
+          // The audio of a lesson made in the browser: saved as inbox/lessons/<id>.mp3 (ffmpeg detects the
+          // real format from the content), where `--import-json` picks it up.
+          const id = parseAudioId(req.url)
+          if (id === null) return send(res, 400, { ok: false, error: 'Cần ?id= là mã bài hợp lệ (chữ thường, số, dấu gạch ngang).' })
+          const audio = await readRaw(req, MAX_AUDIO_BYTES)
+          if (audio === null) return send(res, 413, { ok: false, error: 'File audio quá lớn (tối đa 200 MB).' })
+          if (audio.length === 0) return send(res, 400, { ok: false, error: 'File audio trống.' })
+          const dir = join(root, 'inbox', 'lessons')
+          const tmp = join(dir, `${id}.upload.tmp`)
+          await mkdir(dir, { recursive: true })
+          await writeFile(tmp, audio)
+          await rename(tmp, join(dir, `${id}.mp3`))
+          return send(res, 200, { ok: true, id, bytes: audio.length })
+        }
 
         const body = await readBody(req)
         if (!body.ok) return send(res, 413, { ok: false, error: 'Nội dung quá lớn (tối đa 1 MB).' })

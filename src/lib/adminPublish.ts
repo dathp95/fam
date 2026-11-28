@@ -76,3 +76,24 @@ export async function deleteCatalogLesson(
     return { ok: false, error: 'Không gọi được máy chủ dev. Hãy chạy bằng npm run dev (không phải bản build).' }
   }
 }
+
+export type UploadResult = { ok: true } | { ok: false; error: string }
+
+/** Send the lesson's audio to the dev server, which saves it as inbox/lessons/<id>.mp3. Never throws. */
+export async function uploadLessonAudio(
+  id: string,
+  audio: Blob,
+  fetchFn: typeof fetch = fetch,
+  base: string = import.meta.env.BASE_URL,
+): Promise<UploadResult> {
+  const url = `${base.endsWith('/') ? base : base + '/'}__admin/upload-audio?id=${encodeURIComponent(id)}`
+  try {
+    const res = await fetchFn(url, { method: 'POST', headers: { 'Content-Type': 'application/octet-stream' }, body: audio })
+    const data: unknown = await res.json().catch(() => null)
+    if (res.ok && typeof data === 'object' && data !== null && (data as { ok?: unknown }).ok === true) return { ok: true }
+    const error = typeof data === 'object' && data !== null ? (data as { error?: unknown }).error : undefined
+    return { ok: false, error: typeof error === 'string' && error ? error : `Không gửi được file audio (HTTP ${res.status}).` }
+  } catch {
+    return { ok: false, error: 'Không gọi được máy chủ dev. Hãy chạy bằng npm run dev (không phải bản build).' }
+  }
+}

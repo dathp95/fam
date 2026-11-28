@@ -10,6 +10,7 @@ import {
   parsePublishBody,
   pythonCandidates,
   scriptArgs,
+  parseAudioId,
 } from './admin-publish.ts'
 
 describe('isLoopbackAddress', () => {
@@ -142,5 +143,15 @@ describe('parseDeleteBody', () => {
   })
   it('builds a fixed argument list', () => {
     expect(deleteArgs({ command: 'py', prefix: ['-3'] }, 'a-1')).toEqual(['-3', 'process_lesson.py', '--delete-lesson=a-1'])
+  })
+})
+
+describe('parseAudioId', () => {
+  it('accepts a safe id and rejects the rest', () => {
+    expect(parseAudioId('/__admin/upload-audio?id=voa-l05-where')).toBe('voa-l05-where')
+    expect(parseAudioId('/__admin/upload-audio')).toBeNull()
+    expect(parseAudioId('/__admin/upload-audio?id=../x')).toBeNull()
+    expect(parseAudioId('/__admin/upload-audio?id=-rf')).toBeNull()
+    expect(parseAudioId(undefined)).toBeNull()
   })
 })

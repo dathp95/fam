@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { parseLessonsFile } from './catalog.ts'
-import { audioUrlFor, buildStaticLesson, nextOrder, slugFromPath, type PublishInput } from './export.ts'
+import { audioUrlFor, buildStaticLesson, nextOrder, slugFromPath, typingSlug, type PublishInput } from './export.ts'
 import { DEFAULT_LESSON_SOURCE } from './sources.ts'
 import type { Level, StaticLesson } from './types.ts'
 
@@ -152,5 +152,14 @@ describe('buildStaticLesson: translated subtitles', () => {
       expect(r.value.sentences[0].subs).toEqual({ vi: 'Xin chào.', zh: '你好。' })
       expect(r.value.sentences[1]).not.toHaveProperty('subs')
     }
+  })
+})
+
+describe('typingSlug', () => {
+  it('cleans what an admin types but lets a trailing dash stay', () => {
+    expect(typingSlug('Voa L05 Where')).toBe('voa-l05-where')
+    expect(typingSlug('voa-l05-')).toBe('voa-l05-')
+    expect(typingSlug('  --Hello')).toBe('hello')
+    expect(slugFromPath(typingSlug('voa-l05-'))).toBe('voa-l05')
   })
 })
