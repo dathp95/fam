@@ -30,6 +30,8 @@ interface Props {
   onListen: (lesson: StaticLesson | MediaLesson) => void
   /** Listening: play several lessons one after another (the learner's selection, in list order). */
   onListenMany: (lessons: (StaticLesson | MediaLesson)[]) => void
+  /** Open the vocabulary screen of a lesson. */
+  onVocab: (lesson: StaticLesson | MediaLesson) => void
   onEdit: (lesson: MediaLesson) => void
   /** Admin only (dev + ?admin): edit a catalog lesson. Absent for learners. */
   onEditStatic?: (lesson: StaticLesson) => void
@@ -56,6 +58,7 @@ export function Home({
   onStart,
   onListen,
   onListenMany,
+  onVocab,
   onEdit,
   onEditStatic,
   onDeleteStatic,
@@ -164,6 +167,7 @@ export function Home({
         selected={selected.has(l.id)}
         onToggle={() => toggleSelected(l.id)}
         onListen={() => onListen(l)}
+        onVocab={() => onVocab(l)}
         onEdit={onEditStatic && (() => onEditStatic(l))}
         onDelete={onDeleteStatic && (() => onDeleteStatic(l))}
       />
@@ -243,6 +247,7 @@ export function Home({
             selected={selected.has(l.id)}
             onToggle={() => toggleSelected(l.id)}
             onListen={() => onListen(l)}
+            onVocab={() => onVocab(l)}
             onEdit={() => onEdit(l)}
             onDelete={() => onDelete(l)}
           />
@@ -423,6 +428,7 @@ export function Home({
                 info={listenInfo(l.id)}
                 mine={l.kind === 'media'}
                 onListen={() => onListen(l)}
+                onVocab={() => onVocab(l)}
               />
             ))}
           </>
@@ -458,6 +464,7 @@ function ListenCard({
   selected = false,
   onToggle,
   onListen,
+  onVocab,
   onEdit,
   onDelete,
 }: {
@@ -470,11 +477,11 @@ function ListenCard({
   selected?: boolean
   onToggle?: () => void
   onListen: () => void
+  onVocab?: () => void
   onEdit?: () => void
   onDelete?: () => void
 }) {
   const heard = info !== undefined && info.count > 0
-  const [vocabOpen, setVocabOpen] = useState(false)
   const vocab = l.vocab ?? []
   if (selecting) {
     return (
@@ -527,13 +534,12 @@ function ListenCard({
             Xóa
           </button>
         )}
-        {vocab.length > 0 && (
+        {vocab.length > 0 && onVocab && (
           <button
             className="btn icon"
-            aria-expanded={vocabOpen}
             aria-label={`Từ vựng (${vocab.length} từ): ${l.title}`}
             title={`Từ vựng (${vocab.length})`}
-            onClick={() => setVocabOpen((o) => !o)}
+            onClick={onVocab}
           >
             <BookIcon />
           </button>
@@ -548,24 +554,6 @@ function ListenCard({
         </button>
       </div>
     </div>
-    {vocabOpen && vocab.length > 0 && (
-      <section className="card vocab" aria-label={`Từ vựng của ${l.title}`}>
-        <dl>
-          {vocab.map((v, i) => (
-            <div key={i}>
-              <dt>
-                {v.word}
-                {v.ipa && <span className="ipa">{v.ipa}</span>}
-              </dt>
-              <dd>
-                {v.meaning}
-                {v.example && <span className="example">{v.example}</span>}
-              </dd>
-            </div>
-          ))}
-        </dl>
-      </section>
-    )}
     </>
   )
 }

@@ -3,6 +3,7 @@ import { About } from './components/About.tsx'
 import { CelebrationToast } from './components/Celebration.tsx'
 import { Donate } from './components/Donate.tsx'
 import { Home } from './components/Home.tsx'
+import { Vocab } from './components/Vocab.tsx'
 import { Listen } from './components/Listen.tsx'
 import { NewLesson } from './components/NewLesson.tsx'
 import { Practice } from './components/Practice.tsx'
@@ -44,6 +45,7 @@ type View =
   | { name: 'new' }
   | { name: 'about' }
   | { name: 'streak' }
+  | { name: 'vocab'; lesson: StaticLesson | MediaLesson }
   | { name: 'donate'; from: 'home' | 'about' }
   | { name: 'review'; draft: Draft }
   | { name: 'listen'; queue: (StaticLesson | MediaLesson)[]; index: number; source: PlaybackSource; startAt: number }
@@ -298,6 +300,7 @@ File audio được chuyển vào inbox/lessons/done/, index.json được sao l
           onStart={start}
           onListen={(lesson) => void listen([lesson])}
           onListenMany={(lessons) => void listen(lessons)}
+          onVocab={(lesson) => setView({ name: 'vocab', lesson })}
           onEdit={edit}
           onEditStatic={import.meta.env.DEV && hasAdminParam(window.location.search) ? editStatic : undefined}
           onDeleteStatic={import.meta.env.DEV && hasAdminParam(window.location.search) ? deleteStatic : undefined}
@@ -308,6 +311,7 @@ File audio được chuyển vào inbox/lessons/done/, index.json được sao l
           onTab={setHomeTab}
         />
       )}
+      {view.name === 'vocab' && <Vocab lesson={view.lesson} onBack={goHome} onListen={() => void listen([view.lesson])} />}
       {view.name === 'listen' && (
         <Listen
           key={view.queue.map((l) => l.id).join('|')}
