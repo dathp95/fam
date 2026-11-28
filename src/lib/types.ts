@@ -56,6 +56,8 @@ export interface StaticLesson extends LessonBase {
   source: SourceInfo
   /** Position inside the same level (starts at 1). */
   order?: number
+  /** Folder the admin put the lesson in (Menu tab); without it the folder is the level. */
+  folder?: string
 }
 
 export type Lesson = SampleLesson | MediaLesson | StaticLesson
@@ -129,4 +131,6 @@ export interface Draft {
   level?: string
   /** Link of the reference source of the catalog lesson being edited (admin); prefills the source field. */
   sourceUrl?: string
+  /** Folder of the catalog lesson being edited (admin); prefills the folder field. */
+  folder?: string
 }

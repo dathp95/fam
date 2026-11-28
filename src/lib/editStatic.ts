@@ -20,5 +20,6 @@ export function draftFromStaticLesson(lesson: StaticLesson, media: Blob): Draft 
     fileName: `${lesson.id}.mp3`,
     level: lesson.level,
     sourceUrl: referenceLinkOf(lesson.source),
+    folder: lesson.folder,
   }
 }

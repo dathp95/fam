@@ -54,6 +54,27 @@ export const MenuIcon = ({ size }: IconProps) => (
   </LineIcon>
 )
 
+export const LockIcon = ({ size }: IconProps) => (
+  <LineIcon size={size}>
+    <rect x="4" y="11" width="16" height="10" rx="2" />
+    <path d="M8 11V8a4 4 0 0 1 8 0v3" />
+  </LineIcon>
+)
+
+export const UnlockIcon = ({ size }: IconProps) => (
+  <LineIcon size={size}>
+    <rect x="4" y="11" width="16" height="10" rx="2" />
+    <path d="M8 11V8a4 4 0 0 1 7.5-2" />
+  </LineIcon>
+)
+
+export const XIcon = ({ size }: IconProps) => (
+  <LineIcon size={size}>
+    <path d="M18 6 6 18" />
+    <path d="m6 6 12 12" />
+  </LineIcon>
+)
+
 export const CheckIcon = ({ size }: IconProps) => (
   <LineIcon size={size}>
     <path d="M20 6 9 17l-5-5" />

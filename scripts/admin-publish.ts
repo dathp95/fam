@@ -18,6 +18,7 @@ import type { Plugin } from 'vite'
 export const PUBLISH_PATH = '/__admin/publish-lesson'
 export const DELETE_PATH = '/__admin/delete-lesson'
 export const AUDIO_PATH = '/__admin/upload-audio'
+export const FOLDER_PATH = '/__admin/set-folder'
 export const MAX_AUDIO_BYTES = 200 * 1024 * 1024
 export const MAX_BODY_BYTES = 1024 * 1024
 const PYTHON_TIMEOUT_MS = 120_000
@@ -104,6 +105,31 @@ export function parseDeleteBody(contentType: string | undefined, raw: string): D
   return { ok: true, id }
 }
 
+export type FolderBody =
+  | { ok: true; name: string; password: string | null }
+  | { ok: false; status: number; error: string }
+
+/** Validate {name, password}: a folder name (1..30 characters) and a password string, or null to remove it. */
+export function parseFolderBody(contentType: string | undefined, raw: string): FolderBody {
+  if (!/^application\/json\s*(;|$)/i.test(contentType ?? '')) {
+    return { ok: false, status: 415, error: 'Content-Type phải là application/json.' }
+  }
+  let data: unknown
+  try {
+    data = JSON.parse(raw)
+  } catch {
+    return { ok: false, status: 400, error: 'Nội dung không phải JSON hợp lệ.' }
+  }
+  const rec = typeof data === 'object' && data !== null && !Array.isArray(data) ? (data as Record<string, unknown>) : {}
+  const name = typeof rec.name === 'string' ? rec.name.trim() : ''
+  if (name.length < 1 || name.length > 30) return { ok: false, status: 400, error: 'Tên thư mục phải từ 1 đến 30 ký tự.' }
+  const password = rec.password
+  if (password !== null && !(typeof password === 'string' && password.length > 0 && password.length <= 200)) {
+    return { ok: false, status: 400, error: 'Mật khẩu phải là chuỗi không rỗng (hoặc null để bỏ mật khẩu).' }
+  }
+  return { ok: true, name, password }
+}
+
 /** The lesson id of an audio upload (`?id=`): same safe form as for deletion, or null. */
 export function parseAudioId(url: string | undefined): string | null {
   const query = (url ?? '').split('?')[1] ?? ''
@@ -156,6 +182,8 @@ export const scriptArgs = (candidate: PythonCommand, force: boolean): string[] =
   '-',
   ...(force ? ['--force'] : []),
 ]
+
+export const folderArgs = (candidate: PythonCommand): string[] => [...candidate.prefix, 'process_lesson.py', '--set-folder', '-']
 
 export const deleteArgs = (candidate: PythonCommand, id: string): string[] => [
   ...candidate.prefix,
@@ -250,7 +278,8 @@ export function adminPublish(): Plugin {
         const isPublish = pathname.endsWith(PUBLISH_PATH)
         const isDelete = pathname.endsWith(DELETE_PATH)
         const isAudio = pathname.endsWith(AUDIO_PATH)
-        if (!isPublish && !isDelete && !isAudio) return next()
+        const isFolder = pathname.endsWith(FOLDER_PATH)
+        if (!isPublish && !isDelete && !isAudio && !isFolder) return next()
 
         if (!isLoopbackAddress(req.socket.remoteAddress) || !isAllowedOrigin(req.headers.origin, req.headers.host)) {
           return send(res, 403, { ok: false, error: 'Chỉ nhận yêu cầu từ chính máy này.' })
@@ -277,7 +306,12 @@ export function adminPublish(): Plugin {
         if (!body.ok) return send(res, 413, { ok: false, error: 'Nội dung quá lớn (tối đa 1 MB).' })
         let input = ''
         let makeArgs: (candidate: PythonCommand) => string[]
-        if (isDelete) {
+        if (isFolder) {
+          const parsed = parseFolderBody(req.headers['content-type'], body.text)
+          if (!parsed.ok) return send(res, parsed.status, { ok: false, error: parsed.error })
+          input = JSON.stringify({ name: parsed.name, password: parsed.password })
+          makeArgs = folderArgs
+        } else if (isDelete) {
           const parsed = parseDeleteBody(req.headers['content-type'], body.text)
           if (!parsed.ok) return send(res, parsed.status, { ok: false, error: parsed.error })
           makeArgs = (c) => deleteArgs(c, parsed.id)

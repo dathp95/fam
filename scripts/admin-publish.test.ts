@@ -11,6 +11,8 @@ import {
   pythonCandidates,
   scriptArgs,
   parseAudioId,
+  parseFolderBody,
+  folderArgs,
 } from './admin-publish.ts'
 
 describe('isLoopbackAddress', () => {
@@ -153,5 +155,24 @@ describe('parseAudioId', () => {
     expect(parseAudioId('/__admin/upload-audio?id=../x')).toBeNull()
     expect(parseAudioId('/__admin/upload-audio?id=-rf')).toBeNull()
     expect(parseAudioId(undefined)).toBeNull()
+  })
+})
+
+describe('parseFolderBody', () => {
+  const json = 'application/json'
+  it('accepts a name with a password or null', () => {
+    expect(parseFolderBody(json, '{"name":" Lubi ","password":"x"}')).toEqual({ ok: true, name: 'Lubi', password: 'x' })
+    expect(parseFolderBody(json, '{"name":"Lubi","password":null}')).toEqual({ ok: true, name: 'Lubi', password: null })
+  })
+  it('rejects bad content type, name and password', () => {
+    expect(parseFolderBody('text/plain', '{}')).toMatchObject({ ok: false, status: 415 })
+    expect(parseFolderBody(json, '{bad')).toMatchObject({ ok: false, status: 400 })
+    expect(parseFolderBody(json, '{"name":"","password":null}')).toMatchObject({ ok: false, status: 400 })
+    expect(parseFolderBody(json, `{"name":"${'x'.repeat(31)}","password":null}`)).toMatchObject({ ok: false, status: 400 })
+    expect(parseFolderBody(json, '{"name":"A","password":""}')).toMatchObject({ ok: false, status: 400 })
+    expect(parseFolderBody(json, '{"name":"A"}')).toMatchObject({ ok: false, status: 400 })
+  })
+  it('passes the password on stdin, never in the arguments', () => {
+    expect(folderArgs({ command: 'python', prefix: [] })).toEqual(['process_lesson.py', '--set-folder', '-'])
   })
 })

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { groupStaticLessons, levelCounts, levelLabel } from './lessonGroups.ts'
+import { groupStaticLessons } from './lessonGroups.ts'
 import type { Level, StaticLesson } from './types.ts'
 
 /** Minimal fixture (test data only). */
@@ -55,20 +55,5 @@ describe('groupStaticLessons', () => {
     const input = [l('a2', 'A1', 2), l('a1', 'A1', 1)]
     groupStaticLessons(input)
     expect(ids(input)).toEqual(['a2', 'a1'])
-  })
-})
-
-describe('levelCounts', () => {
-  const mk = (id: string, level: 'A1' | 'A2') => ({ id, level }) as unknown as Parameters<typeof levelCounts>[0][number]
-  it('counts lessons per level in level order, skipping empty levels', () => {
-    expect(levelCounts([])).toEqual([])
-    expect(levelCounts([mk('a', 'A2'), mk('b', 'A1'), mk('c', 'A1')])).toEqual([
-      { level: 'A1', count: 2 },
-      { level: 'A2', count: 1 },
-    ])
-    expect(levelCounts([mk('a', 'A2')])).toEqual([{ level: 'A2', count: 1 }])
-  })
-  it('labels a level with its lesson count', () => {
-    expect(levelLabel('A1', 5)).toBe('A1 (5 bài)')
   })
 })

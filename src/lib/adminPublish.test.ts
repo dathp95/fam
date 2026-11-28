@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest'
-import { deleteCatalogLesson, publishLesson, uploadLessonAudio } from './adminPublish.ts'
+import { deleteCatalogLesson, publishLesson, uploadLessonAudio, setFolderPassword } from './adminPublish.ts'
 import type { StaticLesson } from './types.ts'
 
 const lesson: StaticLesson = {
@@ -116,5 +116,20 @@ describe('uploadLessonAudio', () => {
     const down = vi.fn(() => Promise.reject(new Error('net')))
     const r = await uploadLessonAudio('x', new Blob(['a']), down, '/')
     expect(r.ok).toBe(false)
+  })
+})
+
+describe('setFolderPassword', () => {
+  const reply = (status: number, body: unknown) => vi.fn(() => Promise.resolve({ ok: status < 300, status, json: () => Promise.resolve(body) } as Response))
+  it('posts name and password as JSON', async () => {
+    const f = reply(200, { ok: true, locked: true })
+    expect(await setFolderPassword('Lubi', 'pw', f, '/')).toEqual({ ok: true, locked: true })
+    const [url, init] = f.mock.calls[0] as unknown as [string, RequestInit]
+    expect(url).toBe('/__admin/set-folder')
+    expect(JSON.parse(init.body as string)).toEqual({ name: 'Lubi', password: 'pw' })
+  })
+  it('reports server errors and network failure', async () => {
+    expect(await setFolderPassword('L', null, reply(400, { ok: false, error: 'Sai' }), '/')).toEqual({ ok: false, error: 'Sai' })
+    expect((await setFolderPassword('L', null, vi.fn(() => Promise.reject(new Error('x'))), '/')).ok).toBe(false)
   })
 })

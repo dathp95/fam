@@ -4,7 +4,7 @@ import { groupStaticLessons } from './lessonGroups.ts'
 import type { ListenInfo } from './progress.ts'
 import type { StaticLesson } from './types.ts'
 
-export type HomeTab = 'learning' | 'lessons' | 'album' | 'listen' | 'recent'
+export type HomeTab = 'learning' | 'lessons' | 'album' | 'menu' | 'listen' | 'recent'
 
 type TabDef = { id: HomeTab; label: string }
 
@@ -17,6 +17,7 @@ export const HOME_TABS: readonly TabDef[] = [
 
 /** Tabs of the listening app. */
 export const LISTEN_TABS: readonly TabDef[] = [
+  { id: 'menu', label: 'Thư mục' },
   { id: 'listen', label: 'Nghe' },
   { id: 'recent', label: 'Gần đây' },
 ]
@@ -24,7 +25,7 @@ export const LISTEN_TABS: readonly TabDef[] = [
 export const tabsFor = (dictation: boolean): readonly TabDef[] => (dictation ? HOME_TABS : LISTEN_TABS)
 
 /** The tab Home opens on. */
-export const defaultTab = (dictation: boolean): HomeTab => tabsFor(dictation)[0].id
+export const defaultTab = (dictation: boolean): HomeTab => (dictation ? tabsFor(dictation)[0].id : 'listen')
 
 /**
  * Lessons the learner has listened to (fully or partly), most recent first. Ids without a lesson in

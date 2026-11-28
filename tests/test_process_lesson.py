@@ -1243,6 +1243,57 @@ class ImportJsonTests(AudioFixture):
             pl.main(["--root", str(self.root), "--audio-only", "--import-json", "-"])
 
 
+class SetFolderTests(AudioFixture):
+    def run_set(self, payload, **kw):
+        import contextlib
+        import io
+
+        p = self.root / "folder.json"
+        p.write_text(json.dumps(payload), encoding="utf-8")
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            code = pl.run_set_folder(self.ctx(**kw), str(p))
+        lines = buf.getvalue().strip().splitlines()
+        return code, json.loads(lines[-1])
+
+    def test_sets_a_salted_hash_and_keeps_the_lessons(self):
+        before = self.catalog()["lessons"]
+        code, result = self.run_set({"name": " Lubi ", "password": "bí mật"})
+        self.assertEqual((code, result["ok"], result["locked"]), (0, True, True))
+        folders = self.catalog()["folders"]
+        self.assertEqual(len(folders), 1)
+        lock = folders[0]["lock"]
+        self.assertEqual(folders[0]["name"], "Lubi")
+        self.assertEqual(lock["hash"], pl.lock_hash(lock["salt"], "bí mật"))
+        self.assertNotIn("bí mật", self.catalog_path.read_text(encoding="utf-8"))
+        self.assertEqual(self.catalog()["lessons"], before)
+
+    def test_changing_the_password_uses_a_new_salt_and_null_removes_it(self):
+        self.run_set({"name": "Lubi", "password": "one"})
+        first = self.catalog()["folders"][0]["lock"]
+        self.run_set({"name": "lubi", "password": "two"})
+        folders = self.catalog()["folders"]
+        self.assertEqual(len(folders), 1)  # same name ignoring case
+        self.assertNotEqual(folders[0]["lock"]["salt"], first["salt"])
+        code, result = self.run_set({"name": "Lubi", "password": None})
+        self.assertEqual((code, result["locked"]), (0, False))
+        self.assertNotIn("lock", self.catalog()["folders"][0])
+
+    def test_bad_input_is_an_error_and_nothing_is_written(self):
+        before = self.catalog_path.read_bytes()
+        for payload in ({"name": "", "password": "x"}, {"name": "x" * 31, "password": "x"}, {"name": "A", "password": ""}, {"name": "A", "password": 5}, [1]):
+            code, result = self.run_set(payload)
+            self.assertEqual((code, result["ok"]), (1, False))
+        self.assertEqual(self.catalog_path.read_bytes(), before)
+
+    def test_a_lesson_folder_is_validated(self):
+        base = exported()
+        self.assertEqual(pl.validate_lesson({**base, "folder": "Redo"}), [])
+        self.assertTrue(pl.validate_lesson({**base, "folder": ""}))
+        self.assertTrue(pl.validate_lesson({**base, "folder": "x" * 31}))
+        self.assertTrue(pl.validate_lesson({**base, "folder": 3}))
+
+
 class DeleteLessonTests(AudioFixture):
     def run_delete(self, lesson_id, **kw):
         import contextlib

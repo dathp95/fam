@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import { useSegmentPlayer } from '../hooks/useSegmentPlayer.ts'
-import { publishLesson, uploadLessonAudio } from '../lib/adminPublish.ts'
+import { cleanFolderName, listFolders, type FolderDef } from '../lib/folders.ts'
+import { publishLesson, setFolderPassword, uploadLessonAudio } from '../lib/adminPublish.ts'
 import { buildStaticLesson, downloadJson, slugFromPath, typingSlug } from '../lib/export.ts'
 import { hasAdminParam } from '../lib/features.ts'
 import { getLanguage } from '../lib/languages.ts'
@@ -14,6 +15,8 @@ interface Props {
   onCancel: () => void
   /** Built-in lessons of the loaded catalog (for the automatic order). */
   catalogLessons: StaticLesson[]
+  /** Folders named in the catalog (admin: suggestions and password state). */
+  catalogFolders?: FolderDef[]
 }
 
 const TIMING_NOTE: Record<Draft['timing'], string> = {
@@ -30,13 +33,16 @@ function problem(s: TimedSentence, duration: number, hasWords: boolean): string 
   return ''
 }
 
-export function Review({ draft, onSave, onCancel, catalogLessons }: Props) {
+export function Review({ draft, onSave, onCancel, catalogLessons, catalogFolders = [] }: Props) {
   const [title, setTitle] = useState(draft.title)
   const [sentences, setSentences] = useState(draft.sentences)
   const [saving, setSaving] = useState(false)
   const [error, setError] = useState('')
   const [level, setLevel] = useState(draft.level ?? '')
   // Admin: the lesson id = the audio file name (without .mp3); editable, starts from the file name or the title.
+  const [folder, setFolder] = useState(draft.folder ?? '')
+  const [folderPassword, setFolderPasswordText] = useState('')
+  const [removeLock, setRemoveLock] = useState(false)
   const [sourceUrl, setSourceUrl] = useState(draft.sourceUrl ?? '')
   const [lessonId, setLessonId] = useState(() => slugFromPath(draft.fileName ?? draft.title))
   const [exportError, setExportError] = useState('')
@@ -105,6 +111,7 @@ export function Review({ draft, onSave, onCancel, catalogLessons }: Props) {
       // Saved lessons do not remember the original file name; their title is the best stand-in.
       fileName: lessonId,
       sourceUrl,
+      folder,
       existing: catalogLessons,
     })
   }
@@ -124,6 +131,8 @@ export function Review({ draft, onSave, onCancel, catalogLessons }: Props) {
   // Dev server only: `import.meta.env.DEV` is false in production builds, so this (and the whole
   // bridge client) is removed from the public bundle.
   const showPublish = import.meta.env.DEV && hasAdminParam(window.location.search)
+  const folderSuggestions = showPublish ? listFolders(catalogLessons, catalogFolders).map((f) => f.name) : []
+  const folderLocked = showPublish && catalogFolders.some((d) => d.lock !== undefined && d.name.toLowerCase() === folder.trim().toLowerCase())
 
   async function publishToCatalog(force: boolean) {
     if (!import.meta.env.DEV) return
@@ -132,7 +141,20 @@ export function Review({ draft, onSave, onCancel, catalogLessons }: Props) {
     setCanReplace(false)
     const built = buildLesson()
     if (!built.ok) return setExportError(built.error)
+    const folderName = cleanFolderName(folder)
+    const lockChange = folderPassword !== '' ? folderPassword : removeLock ? null : undefined
+    if (lockChange !== undefined && !folderName) return setExportError('Nhập tên thư mục trước khi đặt hoặc bỏ mật khẩu.')
     setPublishing(true)
+    // The folder password goes into index.json first (a soft lock; see README).
+    if (lockChange !== undefined && folderName) {
+      const lock = await setFolderPassword(folderName, lockChange)
+      if (!lock.ok) {
+        setPublishing(false)
+        return setExportError(lock.error)
+      }
+      setFolderPasswordText('')
+      setRemoveLock(false)
+    }
     // A lesson already in the catalog has its audio in public/; any other one brings its audio from the browser.
     if (!catalogLessons.some((l) => l.id === built.value.id)) {
       const up = await uploadLessonAudio(built.value.id, draft.media)
@@ -279,6 +301,43 @@ export function Review({ draft, onSave, onCancel, catalogLessons }: Props) {
               </button>
             )}
           </div>
+          {showPublish && (
+            <>
+              <label className="wide">
+                Thư mục
+                <input
+                  type="text"
+                  list="folder-names"
+                  value={folder}
+                  onChange={(e) => setFolder(e.target.value)}
+                  placeholder="Để trống = thư mục của trình độ (A1, A2…)"
+                  maxLength={30}
+                />
+                <datalist id="folder-names">
+                  {folderSuggestions.map((n) => (
+                    <option key={n} value={n} />
+                  ))}
+                </datalist>
+                <span className="muted">Gõ tên thư mục mới hoặc chọn thư mục đã có. Hiện ở tab Thư mục.</span>
+              </label>
+              <label className="wide">
+                Mật khẩu thư mục (tùy chọn)
+                <input
+                  type="text"
+                  autoComplete="off"
+                  value={folderPassword}
+                  onChange={(e) => setFolderPasswordText(e.target.value)}
+                  placeholder={folderLocked ? 'Thư mục đang có mật khẩu. Gõ mật khẩu mới để đổi' : 'Để trống = không đặt mật khẩu'}
+                />
+                <span className="muted">Khóa mềm: ẩn bài trong app cho tới khi nhập đúng; file bài vẫn công khai.</span>
+              </label>
+              {folderLocked && (
+                <label className="wide check">
+                  <input type="checkbox" checked={removeLock} onChange={(e) => setRemoveLock(e.target.checked)} /> Bỏ mật khẩu của thư mục này
+                </label>
+              )}
+            </>
+          )}
           {showPublish && (
             <label className="wide">
               Nguồn tham khảo (link)

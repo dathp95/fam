@@ -97,3 +97,24 @@ export async function uploadLessonAudio(
     return { ok: false, error: 'Không gọi được máy chủ dev. Hãy chạy bằng npm run dev (không phải bản build).' }
   }
 }
+
+export type FolderResult = { ok: true; locked: boolean } | { ok: false; error: string }
+
+/** Set (password string) or remove (null) the password of a folder in index.json. Never throws. */
+export async function setFolderPassword(
+  name: string,
+  password: string | null,
+  fetchFn: typeof fetch = fetch,
+  base: string = import.meta.env.BASE_URL,
+): Promise<FolderResult> {
+  const url = `${base.endsWith('/') ? base : base + '/'}__admin/set-folder`
+  try {
+    const res = await fetchFn(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name, password }) })
+    const data: unknown = await res.json().catch(() => null)
+    const answer = typeof data === 'object' && data !== null ? (data as { ok?: unknown; locked?: unknown; error?: unknown }) : {}
+    if (res.ok && answer.ok === true) return { ok: true, locked: answer.locked === true }
+    return { ok: false, error: typeof answer.error === 'string' && answer.error ? answer.error : `Không đặt được mật khẩu thư mục (HTTP ${res.status}).` }
+  } catch {
+    return { ok: false, error: 'Không gọi được máy chủ dev. Hãy chạy bằng npm run dev (không phải bản build).' }
+  }
+}

@@ -28,6 +28,9 @@ Các chế độ khác:
     --import-json FILE  nhận MỘT bài đã xuất từ màn Review ("-" = đọc stdin), chuyển audio gốc
                         inbox/lessons/<id>.mp3 nếu có, rồi thêm bài vào index.json. Nhật ký in ra
                         stderr; dòng cuối của stdout là một dòng JSON {"ok": ...} cho chương trình gọi.
+    --set-folder FILE   đặt hoặc bỏ mật khẩu của một thư mục (mục "folders" trong index.json) từ JSON
+                        {"name": "Lubi", "password": "..." | null} ("-" = stdin). Chỉ lưu muối + mã băm sha256;
+                        đây là khóa mềm, file index.json và audio vẫn công khai.
     --delete-lesson ID  bỏ bài có mã ID khỏi index.json (sao lưu .bak). File mp3 không bị xóa hẳn:
                         được chuyển vào inbox/lessons/done/. Cùng kiểu kết quả JSON ở dòng cuối stdout.
 
@@ -40,10 +43,12 @@ from __future__ import annotations
 
 import argparse
 import array
+import hashlib
 import json
 import math
 import os
 import re
+import secrets
 import shutil
 import subprocess
 import sys
@@ -414,6 +419,19 @@ def build_lesson(
     return lesson
 
 
+MAX_FOLDER_NAME = 30
+
+
+def clean_folder_name(value: Any) -> str | None:
+    """Tên thư mục: bỏ khoảng trắng thừa, 1..30 ký tự, không có ký tự điều khiển; ngược lại None (cùng luật với cleanFolderName)."""
+    if not isinstance(value, str):
+        return None
+    name = re.sub(r"\s+", " ", value.strip())
+    if not 1 <= len(name) <= MAX_FOLDER_NAME or re.search(r"[\x00-\x1f]", name):
+        return None
+    return name
+
+
 def _is_number(v: Any) -> bool:
     return isinstance(v, (int, float)) and not isinstance(v, bool) and math.isfinite(v)
 
@@ -441,6 +459,8 @@ def validate_lesson(lesson: dict[str, Any], levels: tuple[str, ...] = DEFAULT_LE
     source = lesson.get("source")
     if not isinstance(source, dict) or not all(_text(source.get(k)) for k in ("name", "url", "license")):
         errors.append("source cần đủ name, url và license.")
+    if "folder" in lesson and clean_folder_name(lesson["folder"]) is None:
+        errors.append(f"folder phải là tên thư mục từ 1 đến {MAX_FOLDER_NAME} ký tự.")
     if "order" in lesson:
         order = lesson["order"]
         if not isinstance(order, int) or isinstance(order, bool) or order < 1:
@@ -1065,6 +1085,70 @@ def delete_lesson(lesson_id: str, ctx: Context) -> dict[str, Any]:
     return {"id": lesson_id, "action": "deleted", "audio": audio_url or ""}
 
 
+def lock_hash(salt: str, password: str) -> str:
+    """sha256 hex của salt + mật khẩu (UTF-8); giống hashPassword trong src/lib/folders.ts."""
+    return hashlib.sha256((salt + password).encode("utf-8")).hexdigest()
+
+
+def set_folder(payload: Any, ctx: Context) -> dict[str, Any]:
+    """Đặt hoặc bỏ mật khẩu của một thư mục trong index.json ("folders"). payload: {"name": str, "password": str | None}.
+
+    Mật khẩu chỉ là khóa mềm (index.json và audio vẫn công khai); chỉ lưu muối và mã băm.
+    Trả về {"name", "locked", "action"}; ném LessonError khi lỗi.
+    """
+    if not isinstance(payload, dict):
+        raise LessonError('Cần một đối tượng {"name": ..., "password": ...}.')
+    name = clean_folder_name(payload.get("name"))
+    if name is None:
+        raise LessonError(f"Tên thư mục phải từ 1 đến {MAX_FOLDER_NAME} ký tự.")
+    password = payload.get("password")
+    if password is not None and not (isinstance(password, str) and password):
+        raise LessonError("Mật khẩu phải là chuỗi không rỗng (hoặc null để bỏ mật khẩu).")
+    catalog = load_catalog(ctx.catalog_path)
+    raw = catalog.get("folders")
+    folders = [dict(f) for f in raw if isinstance(f, dict)] if isinstance(raw, list) else []
+    entry = next((f for f in folders if isinstance(f.get("name"), str) and f["name"].casefold() == name.casefold()), None)
+    if entry is None:
+        entry = {"name": name}
+        folders.append(entry)
+    if password is None:
+        entry.pop("lock", None)
+        action = "unlocked"
+    else:
+        salt = secrets.token_hex(8)
+        entry["lock"] = {"salt": salt, "hash": lock_hash(salt, password)}
+        action = "locked"
+    if ctx.dry_run:
+        ctx.out(f"[CHẠY THỬ] Thư mục {entry['name']}: {action} (chưa ghi gì).")
+        return {"name": entry["name"], "locked": password is not None, "action": "dry"}
+    write_catalog(ctx.catalog_path, {**catalog, "folders": folders})
+    ctx.out(f"Đã cập nhật thư mục {entry['name']} trong {ctx.catalog_path} (bản sao lưu: index.json.bak).")
+    return {"name": entry["name"], "locked": password is not None, "action": action}
+
+
+def run_set_folder(ctx: Context, source: str, stdin_bytes: Any = None) -> int:
+    """--set-folder: JSON {"name", "password"} từ file hoặc stdin ("-"); dòng cuối của stdout là JSON kết quả."""
+    try:
+        if source == "-":
+            data = stdin_bytes() if stdin_bytes else sys.stdin.buffer.read()
+        else:
+            try:
+                data = Path(source).read_bytes()
+            except OSError as e:
+                raise LessonError(f"Không đọc được {source}: {e.strerror or e}") from None
+        try:
+            payload = json.loads(data.decode("utf-8-sig"))
+        except (UnicodeDecodeError, json.JSONDecodeError):
+            raise LessonError("Nội dung không phải JSON UTF-8 hợp lệ.") from None
+        result = {"ok": True, **set_folder(payload, ctx)}
+        code = 0
+    except LessonError as e:
+        ctx.out(f"LỖI: {e}")
+        result, code = {"ok": False, "error": str(e)}, 1
+    print(json.dumps(result, ensure_ascii=True), flush=True)
+    return code
+
+
 def run_delete(ctx: Context, lesson_id: str) -> int:
     """--delete-lesson: nhật ký ra ctx.out (stderr); dòng cuối của stdout là JSON kết quả."""
     try:
@@ -1131,6 +1215,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--audio-only", action="store_true", help="chỉ chuyển audio inbox/lessons -> public/lessons/voa (không cần .txt)")
     parser.add_argument("--import-json", metavar="FILE", help='nhận một bài đã xuất từ màn Review ("-" = stdin) và thêm vào index.json')
     parser.add_argument("--delete-lesson", metavar="ID", help="bỏ bài có mã này khỏi index.json (mp3 được chuyển vào inbox/lessons/done/, không xóa hẳn)")
+    parser.add_argument("--set-folder", metavar="FILE", help='đặt/bỏ mật khẩu thư mục từ JSON {"name", "password"} ("-" = stdin; password null = bỏ)')
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parent, help=argparse.SUPPRESS)
     parser.add_argument("--catalog", type=Path, help="đường dẫn index.json khác (mặc định: public/lessons/index.json)")
     args = parser.parse_args(argv)
@@ -1139,9 +1224,12 @@ def main(argv: list[str] | None = None) -> int:
         parser.error("--audio-only và --import-json không dùng cùng lúc.")
     if args.delete_lesson is not None and (args.audio_only or args.import_json is not None):
         parser.error("--delete-lesson không dùng cùng --audio-only hoặc --import-json.")
+    if args.set_folder is not None and (args.audio_only or args.import_json is not None or args.delete_lesson is not None):
+        parser.error("--set-folder không dùng cùng các chế độ khác.")
     root: Path = args.root.resolve()
     deleting = args.delete_lesson is not None
-    importing = args.import_json is not None or deleting
+    setting_folder = args.set_folder is not None
+    importing = args.import_json is not None or deleting or setting_folder
     ctx = Context(
         root=root,
         catalog_path=(args.catalog or root / "public" / "lessons" / "index.json").resolve(),
@@ -1154,6 +1242,8 @@ def main(argv: list[str] | None = None) -> int:
         # --import-json: stdout chỉ dành cho dòng JSON kết quả, nhật ký đi vào stderr.
         out=(lambda line: print(line, file=sys.stderr, flush=True)) if importing else print,
     )
+    if setting_folder:
+        return run_set_folder(ctx, args.set_folder)
     if deleting:
         return run_delete(ctx, args.delete_lesson)
     if importing:

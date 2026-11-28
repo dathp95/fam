@@ -275,3 +275,21 @@ describe('loadCatalog', () => {
     expect(r.warnings).toHaveLength(2)
   })
 })
+
+describe('folders in the lessons file', () => {
+  it('reads an optional lesson folder and rejects a bad one', () => {
+    const ok = parseStaticLesson(lesson({ folder: '  Redo ' }))
+    expect(ok.ok && ok.value.folder).toBe('Redo')
+    const none = parseStaticLesson(lesson())
+    expect(none.ok && 'folder' in none.value).toBe(false)
+    expect(parseStaticLesson(lesson({ folder: '' })).ok).toBe(false)
+    expect(parseStaticLesson(lesson({ folder: 'x'.repeat(31) })).ok).toBe(false)
+  })
+
+  it('reads the folders list (passwords) of the file', () => {
+    const hash = 'b'.repeat(64)
+    const r = parseLessonsFile({ version: 1, lessons: [lesson()], folders: [{ name: 'Lubi', lock: { salt: 's', hash } }] })
+    expect(r.folders).toEqual([{ name: 'Lubi', lock: { salt: 's', hash } }])
+    expect(parseLessonsFile(catalog([lesson()])).folders).toBeUndefined()
+  })
+})

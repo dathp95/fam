@@ -184,3 +184,15 @@ describe('reference source', () => {
     expect(referenceLinkOf(DEFAULT_LESSON_SOURCE)).toBe('')
   })
 })
+
+describe('folder', () => {
+  it('is written to the lesson when given, trimmed; empty means the level folder', () => {
+    const r = buildStaticLesson(input({ folder: '  Redo ' }))
+    expect(r.ok && r.value.folder).toBe('Redo')
+    const e = buildStaticLesson(input({ folder: '  ' }))
+    expect(e.ok && 'folder' in e.value).toBe(false)
+  })
+  it('rejects a name over 30 characters', () => {
+    expect(buildStaticLesson(input({ folder: 'x'.repeat(31) })).ok).toBe(false)
+  })
+})

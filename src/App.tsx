@@ -346,7 +346,7 @@ File audio được chuyển vào inbox/lessons/done/, index.json được sao l
       {view.name === 'new' && (
         <NewLesson onCancel={goHome} onAnalyzed={(draft) => setView({ name: 'review', draft })} />
       )}
-      {view.name === 'review' && <Review draft={view.draft} onSave={saveDraft} onCancel={goHome} catalogLessons={catalog?.lessons ?? []} />}
+      {view.name === 'review' && <Review draft={view.draft} onSave={saveDraft} onCancel={goHome} catalogLessons={catalog?.lessons ?? []} catalogFolders={catalog?.folders ?? []} />}
       {view.name === 'result' && (
         <Result
           scores={view.scores}

@@ -1,5 +1,6 @@
 /** Catalogs of built-in lessons (public/lessons/index.json) and pictures (public/pictures/index.json): loading and runtime validation. */
 
+import { cleanFolderName, parseFolders, type FolderDef } from './folders.ts'
 import { parseSubs } from './subtitles.ts'
 import { LEVELS, type Picture, type PictureCommentary, type StaticLesson, type TimedSentence } from './types.ts'
 
@@ -11,6 +12,8 @@ export interface Catalog {
 }
 
 export interface LoadedCatalog extends Catalog {
+  /** Folders named in the lessons file (passwords live here). */
+  folders: FolderDef[]
   /** Set when the lessons file could not be loaded at all (network or JSON error). */
   error: string | null
 }
@@ -82,6 +85,13 @@ export function parseStaticLesson(raw: unknown): ParseResult<StaticLesson> {
   const license = text(raw.source.license)
   if (!name || !url || !license) return fail('source cần đủ name, url và license.')
 
+  let folder: string | undefined
+  if (raw.folder !== undefined) {
+    const f = cleanFolderName(raw.folder)
+    if (!f) return fail('folder phải là tên thư mục từ 1 đến 30 ký tự.')
+    folder = f
+  }
+
   let order: number | undefined
   if (raw.order !== undefined) {
     if (!finite(raw.order) || !Number.isInteger(raw.order) || raw.order < 1) {
@@ -107,6 +117,7 @@ export function parseStaticLesson(raw: unknown): ParseResult<StaticLesson> {
       level,
       source: { name, url, license },
       ...(order !== undefined && { order }),
+      ...(folder !== undefined && { folder }),
     },
   }
 }
@@ -184,6 +195,8 @@ export function parsePicture(raw: unknown): ParseResult<Picture> {
 export interface LessonsFile {
   lessons: StaticLesson[]
   warnings: string[]
+  /** Only present when the file has a valid "folders" list. */
+  folders?: FolderDef[]
 }
 
 export interface PicturesFile {
@@ -226,7 +239,8 @@ export function parseLessonsFile(raw: unknown): LessonsFile {
       lessons.push(parsed.value)
     }
   })
-  return { lessons, warnings }
+  const folders = parseFolders(isRecord(raw) ? raw.folders : undefined)
+  return { lessons, warnings, ...(folders.length > 0 && { folders }) }
 }
 
 /** Validate the pictures file (public/pictures/index.json); invalid or duplicate pictures are skipped and listed in warnings. */
@@ -269,12 +283,14 @@ export async function loadCatalog(): Promise<LoadedCatalog> {
   const [lessonsRes, picturesRes] = await Promise.allSettled([fetchJson(LESSONS_INDEX), fetchJson(PICTURES_INDEX)])
   const warnings: string[] = []
   let lessons: StaticLesson[] = []
+  let folders: FolderDef[] = []
   let pictures: Picture[] = []
   let error: string | null = null
 
   if (lessonsRes.status === 'fulfilled') {
     const parsed = parseLessonsFile(lessonsRes.value)
     lessons = parsed.lessons
+    folders = parsed.folders ?? []
     warnings.push(...parsed.warnings)
   } else {
     error = LOAD_ERROR
@@ -286,5 +302,5 @@ export async function loadCatalog(): Promise<LoadedCatalog> {
   } else {
     warnings.push(PICTURES_LOAD_ERROR)
   }
-  return { lessons, pictures, warnings, error }
+  return { lessons, pictures, folders, warnings, error }
 }
