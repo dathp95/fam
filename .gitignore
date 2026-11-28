@@ -31,3 +31,9 @@ __pycache__/
 public/lessons/index.json.bak
 public/lessons/voa/*.bak
 public/lessons/voa/*.tmp.mp3
+# Local-only automation and alignment accuracy data (not shipped, not in git)
+/publish_lessons.py
+/rename_inbox.py
+/.claude/
+/docs/fam-lesson-prep.SKILL.md
+/tests/fixtures/
