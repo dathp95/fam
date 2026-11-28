@@ -604,6 +604,240 @@
         "license": "public domain"
       },
       "order": 3
+    },
+    {
+      "id": "voa-l04-what-is-it",
+      "kind": "static",
+      "title": "Lesson 4: What Is It?",
+      "langId": "en",
+      "createdAt": 1795840544916,
+      "audioUrl": "lessons/voa/voa-l04-what-is-it.mp3",
+      "duration": 89.247347,
+      "sentences": [
+        {
+          "id": "smwzx3ct0qkm4mt",
+          "text": "Pete, hi! Hi, we are here!",
+          "start": 0.0,
+          "end": 5.0,
+          "subs": {
+            "vi": "Pete, chào! Chào, bọn mình đến rồi đây!"
+          }
+        },
+        {
+          "id": "smwzx3ct0pzin9o",
+          "text": "Hi, Anna! Hi, Marsha!",
+          "start": 5.0,
+          "end": 8.0,
+          "subs": {
+            "vi": "Chào Anna! Chào Marsha!"
+          }
+        },
+        {
+          "id": "smwzx3ct0ybs9vf",
+          "text": "Hi!",
+          "start": 8.0,
+          "end": 8.7,
+          "subs": {
+            "vi": "Chào!"
+          }
+        },
+        {
+          "id": "smwzx3ct0ptf1cv",
+          "text": "How are you two?",
+          "start": 9.0,
+          "end": 11.0,
+          "subs": {
+            "vi": "Hai bạn khỏe không?"
+          }
+        },
+        {
+          "id": "smwzx3ct08zl6ji",
+          "text": "I am great!",
+          "start": 11.0,
+          "end": 13.0,
+          "subs": {
+            "vi": "Mình khỏe lắm!"
+          }
+        },
+        {
+          "id": "smwzx3ct0iwkntm",
+          "text": "You know, Pete, I am new to D.C. The city is big.",
+          "start": 13.3,
+          "end": 19.0,
+          "subs": {
+            "vi": "Cậu biết đấy, Pete, mình mới đến D.C. Thành phố này rộng quá."
+          }
+        },
+        {
+          "id": "smwzx3ct0yc8peo",
+          "text": "Yeah. But you learn a little more every day. How's the new apartment?",
+          "start": 19.0,
+          "end": 25.0,
+          "subs": {
+            "vi": "Ừ. Nhưng mỗi ngày cậu sẽ biết thêm một chút. Căn hộ mới thế nào?"
+          }
+        },
+        {
+          "id": "smwzx3ct05iyftd",
+          "text": "The new apartment is great! Let's get coffee!",
+          "start": 25.0,
+          "end": 30.5,
+          "subs": {
+            "vi": "Căn hộ mới tuyệt lắm! Đi uống cà phê nhé!"
+          }
+        },
+        {
+          "id": "smwzx3ct01gn9jy",
+          "text": "Anna, do you have a pen?",
+          "start": 30.5,
+          "end": 33.0,
+          "subs": {
+            "vi": "Anna, cậu có bút không?"
+          }
+        },
+        {
+          "id": "smwzx3ct0o1aezc",
+          "text": "Yes. I have a pen in my bag.",
+          "start": 33.0,
+          "end": 36.5,
+          "subs": {
+            "vi": "Có. Mình có một cây bút trong túi."
+          }
+        },
+        {
+          "id": "smwzx3ct04zzygl",
+          "text": "I have a …",
+          "start": 36.5,
+          "end": 38.5,
+          "subs": {
+            "vi": "Mình có một…"
+          }
+        },
+        {
+          "id": "smwzx3ct0r3d0zt",
+          "text": "It is not a pen...It is a book. It is a big book.",
+          "start": 38.5,
+          "end": 45.0,
+          "subs": {
+            "vi": "Đó không phải bút. Đó là một cuốn sách. Một cuốn sách to."
+          }
+        },
+        {
+          "id": "smwzx3ct0gkswky",
+          "text": "Yes. Yes it is, Pete. I know I have a pen, though…",
+          "start": 45.0,
+          "end": 51.5,
+          "subs": {
+            "vi": "Ừ. Đúng vậy, Pete. Nhưng mình biết là mình có bút mà…"
+          }
+        },
+        {
+          "id": "smwzx3ct0j869uo",
+          "text": "I have a ....",
+          "start": 51.5,
+          "end": 53.5,
+          "subs": {
+            "vi": "Mình có một ...."
+          }
+        },
+        {
+          "id": "smwzx3ct09y2wdi",
+          "text": "It is not a pen, Anna ... a toy?",
+          "start": 53.5,
+          "end": 59.0,
+          "subs": {
+            "vi": "Đó không phải bút đâu, Anna ... một món đồ chơi à?"
+          }
+        },
+        {
+          "id": "smwzx3ct0rux670",
+          "text": "I have a ....",
+          "start": 59.3,
+          "end": 61.84,
+          "subs": {
+            "vi": "Mình có một ...."
+          }
+        },
+        {
+          "id": "smwzxlqvam4v00a",
+          "text": "And it is a pillow!",
+          "start": 61.84,
+          "end": 64.68,
+          "subs": {
+            "vi": "Và đó là một cái gối!"
+          }
+        },
+        {
+          "id": "smwzx3ct05ofmy9",
+          "text": "Pete, Marsha, I know I have a pen.",
+          "start": 64.68,
+          "end": 69.1,
+          "subs": {
+            "vi": "Pete, Marsha, mình biết là mình có bút mà."
+          }
+        },
+        {
+          "id": "smwzx3ct0ekk9xs",
+          "text": "Anna, it is a map.",
+          "start": 68.91,
+          "end": 72.13,
+          "subs": {
+            "vi": "Anna, đó là một tấm bản đồ."
+          }
+        },
+        {
+          "id": "smwzx3ct0mrycz6",
+          "text": "Why do you have a map of the world?",
+          "start": 72.13,
+          "end": 75.8,
+          "subs": {
+            "vi": "Sao cậu lại có bản đồ thế giới vậy?"
+          }
+        },
+        {
+          "id": "smwzx3ct1vpvn1r",
+          "text": "Pete, Marsha. Now I know I have a pen.",
+          "start": 75.8,
+          "end": 80.4,
+          "subs": {
+            "vi": "Pete, Marsha. Giờ thì mình biết mình có bút rồi."
+          }
+        },
+        {
+          "id": "smwzx3ct1cwh61e",
+          "text": "And now you have a lamp.",
+          "start": 80.4,
+          "end": 83.5,
+          "subs": {
+            "vi": "Và giờ cậu có một cái đèn."
+          }
+        },
+        {
+          "id": "smwzx3ct1nvpb9u",
+          "text": "Anna.",
+          "start": 83.5,
+          "end": 84.5,
+          "subs": {
+            "vi": "Anna."
+          }
+        },
+        {
+          "id": "smwzx3ct1tgm4yd",
+          "text": "I have a pen! Let's get coffee!",
+          "start": 84.5,
+          "end": 89.25,
+          "subs": {
+            "vi": "Mình có bút mà! Đi uống cà phê nhé!"
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "Voice of America",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "public domain"
+      },
+      "order": 4
     }
   ]
 }
