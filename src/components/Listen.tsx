@@ -297,19 +297,10 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
 
   return (
     <div className="stack listen">
-      <div className="listen-head">
-        <button className="btn icon" aria-label="Về danh sách" title="Về danh sách" onClick={onBack}>
+      <div className="listen-prefs" role="group" aria-label="Phụ đề và hẹn giờ">
+        <button className="btn icon back-btn" aria-label="Về danh sách" title="Về danh sách" onClick={onBack}>
           <BackIcon />
         </button>
-        <h2>{lesson.title}</h2>
-        {queue.length > 1 && (
-          <span className="muted">
-            Bài {pos + 1}/{queue.length}
-          </span>
-        )}
-      </div>
-
-      <div className="listen-prefs" role="group" aria-label="Phụ đề và hẹn giờ">
         <button
           className="btn chip"
           aria-pressed={prefs.showText}
@@ -360,6 +351,15 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             />
           )}
         </div>
+      </div>
+
+      <div className="listen-head">
+        <h2>{lesson.title}</h2>
+        {queue.length > 1 && (
+          <span className="muted">
+            Bài {pos + 1}/{queue.length}
+          </span>
+        )}
       </div>
 
       {queueError && (

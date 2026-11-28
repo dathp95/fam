@@ -271,7 +271,10 @@ File audio được chuyển vào inbox/lessons/done/, index.json được sao l
 
   return (
     <div className="wrap">
-      <TopBar progress={progress} theme={theme} onToggleTheme={toggle} onHome={goHome} onStreak={() => setView({ name: 'streak' })} />
+      {/* While listening the whole screen is for the lesson: no logo, level or streak on top. */}
+      {view.name !== 'listen' && (
+        <TopBar progress={progress} theme={theme} onToggleTheme={toggle} onHome={goHome} onStreak={() => setView({ name: 'streak' })} />
+      )}
       {view.name === 'home' && (
         <Home
           progress={progress}
