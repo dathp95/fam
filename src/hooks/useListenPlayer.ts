@@ -23,7 +23,7 @@ const TIME_STEP = 0.1
  * Plays whole lessons through ONE media element that lives as long as the screen: a queue moving on
  * to the next lesson only changes its `src`, so browsers that need a tap before playing (iOS) keep
  * allowing playback. A Blob source is played through an object URL created and revoked with it.
- * `time` follows the element: timeupdate while paused, requestAnimationFrame only while playing.
+ * `time` follows the element: requestAnimationFrame while playing, with timeupdate as a fallback.
  */
 export function useListenPlayer(source: PlaybackSource, { rate, startAt, autoPlay, onSave, onEnded }: Options) {
   const elRef = useRef<HTMLAudioElement | null>(null)
@@ -120,8 +120,11 @@ export function useListenPlayer(source: PlaybackSource, { rate, startAt, autoPla
       show(el.duration)
       endedRef.current()
     }
+    // Also while playing: a safety net for when requestAnimationFrame stops (iOS after the screen was
+    // locked or the app was in the background) while the audio goes on.
     const onTimeUpdate = () => {
-      if (el.paused) show(el.currentTime)
+      show(el.currentTime)
+      if (!el.paused && !raf) raf = requestAnimationFrame(tick)
     }
     const onError = () => {
       // An error while no source is set (we clear it ourselves) is not a failure.
@@ -131,7 +134,16 @@ export function useListenPlayer(source: PlaybackSource, { rate, startAt, autoPla
       setFailed(true)
     }
     const onHidden = () => {
-      if (document.visibilityState === 'hidden') save()
+      if (document.visibilityState === 'hidden') {
+        save()
+        return
+      }
+      // Back in view: catch up with the audio and make sure the clock is running if it is playing.
+      show(el.currentTime)
+      if (!el.paused) {
+        cancelAnimationFrame(raf)
+        raf = requestAnimationFrame(tick)
+      }
     }
 
     el.addEventListener('loadstart', onLoadStart)
@@ -140,6 +152,7 @@ export function useListenPlayer(source: PlaybackSource, { rate, startAt, autoPla
     el.addEventListener('pause', onPause)
     el.addEventListener('ended', onEnd)
     el.addEventListener('timeupdate', onTimeUpdate)
+    el.addEventListener('playing', onTimeUpdate)
     el.addEventListener('error', onError)
     document.addEventListener('visibilitychange', onHidden)
 
@@ -195,6 +208,7 @@ export function useListenPlayer(source: PlaybackSource, { rate, startAt, autoPla
       return
     }
     el.currentTime = clampTime(seconds, el.duration)
+    shownRef.current = el.currentTime
     setTime(el.currentTime)
   }, [])
 
