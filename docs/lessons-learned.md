@@ -1,0 +1,25 @@
+# Bài học rút ra khi viết code
+
+Ghi ngắn, mới nhất ở trên cùng. Mỗi mục: chuyện gì xảy ra, vì sao, lần sau làm gì. (Bài học về chuẩn bị bài nghe nằm ở `docs/lesson-notes.md`.)
+
+## Rà soát tỉ mỉ các trường hợp biên (boundary)
+
+**Chuyện gì (shadow, 29/11/2026):** ở câu cuối, thẻ "+40 XP" hiện ra khi người học chưa kịp nói theo xong.
+
+**Vì sao:** "nghe xong bài" được nhận ra bằng một tín hiệu thay thế (thời gian phát đã tới cuối câu cuối), không phải bằng chính sự kiện cần có (khoảng dừng shadow của câu cuối đã hết). Với các câu giữa bài thì hai thứ trùng nhau nên không ai thấy; chỉ câu cuối mới lộ ra. Đi kèm là ba chỗ biên mà lần làm đầu chưa nghĩ tới:
+- **Âm thanh tự kết thúc trước khi đồng hồ kịp nhận ra:** trong 16 bài hiện có, 6 bài có câu cuối kết thúc đúng bằng độ dài file. Lúc đó sự kiện "ended" của audio đến trước, và nó chạy luôn bước kế tiếp (lặp, bài sau) mà bỏ qua khoảng dừng của câu cuối.
+- **Hai đường cùng kết thúc bài:** khoảng dừng của câu cuối xong lại gọi đúng hàm mà "ended" gọi, nên trong chế độ shadow có thể kết thúc hai lần hoặc lặp vô hạn.
+- **Các câu chồng nhau 0,15 giây:** đồng hồ đã sang câu kế khi câu trước còn chưa hết, nên dòng tô sáng nháy sang câu kế 0,1 giây trước mỗi lần dừng.
+
+**Đã sửa:** việc đếm lượt nghe và XP của chế độ shadow dời về đúng lúc khoảng dừng của câu cuối hết; sự kiện "ended" của audio khi shadow đang bật chỉ bắt đầu khoảng dừng câu cuối; kết thúc bài tách thành một hàm riêng (`endLesson`) mà cả hai đường dùng chung; dòng tô sáng không sang câu kế khi câu trước chưa hết.
+
+**Lần sau, trước khi coi một tính năng theo trình tự là xong, rà theo danh sách này:**
+1. **Liệt kê từng bước của trình tự** (phát, dừng, tiếp, kết thúc, lặp) và hỏi với mỗi **hiệu ứng phụ** (cộng XP, đếm lượt, lưu vị trí, hiện thẻ): nó gắn vào sự kiện thật, hay vào một tín hiệu gần giống? Gắn vào sự kiện thật.
+2. **Đứng ở hai đầu:** câu đầu, câu cuối, bài chỉ có một câu, bài không có câu, vị trí lưu lớn hơn số câu hiện có.
+3. **Đứng đúng trên ngưỡng:** bằng ngưỡng, dưới một chút, trên một chút (ví dụ hở đúng 1,5 giây, tốc độ đúng 5,5 từ/giây, 0,8 giây tối thiểu). Viết test cho cả ba điểm.
+4. **Đọc số liệu thật, không đoán:** tính từ danh mục thật các giá trị cực trị (đuôi sau câu cuối, độ chồng giữa hai câu, bài ngắn nhất) rồi chọn bài thử theo đó. Bài mẫu đầu tiên thường là bài "đẹp" và che mất lỗi.
+5. **Hai đường tới cùng một đích:** nếu một kết quả có thể đến từ hai sự kiện (audio kết thúc và đồng hồ chạy tới cuối), cả hai phải đi qua cùng một hàm và có cơ chế chống chạy hai lần.
+6. **Người dùng chen vào giữa chừng:** bấm phát, chạm câu khác, tua, tắt chế độ, đổi bài ngay lúc đang dừng; và các chế độ lặp (không lặp, lặp một bài, cả danh sách) cùng lúc thẻ chúc mừng đang hiện.
+7. **Thử chạy thật đến hết bài, cả hai kiểu:** một bài có đuôi dài sau câu cuối và một bài câu cuối trùng độ dài file. Ghi lại dòng thời gian (câu nào sáng, đang dừng hay không, thẻ chúc mừng) và so với thứ tự mong đợi; đừng chỉ kiểm tra kết quả cuối.
+
+**Cách đã dùng để kiểm tra:** trình duyệt Chrome không giao diện điều khiển qua DevTools, mỗi 0,1 giây ghi lại `câu đang sáng / đang dừng / thẻ chúc mừng`, chạy bài 1 (đuôi 0,05 giây) và bài 5 (đuôi 0 giây) ở tốc độ 2x và hệ số 1x cho nhanh, rồi thêm chế độ lặp một bài để chắc không kết thúc hai lần (5 vòng, đúng 5 lần cộng 40 XP).

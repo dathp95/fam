@@ -82,6 +82,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   const shadowOn = useRef(false)
   const shadowCur = useRef(-1)
   const waitTimer = useRef(0)
+  const shadowApi = useRef<{ begin: (i: number) => void; finish: (i: number) => void }>({ begin: () => {}, finish: () => {} })
   const cancelWait = useCallback(() => {
     window.clearTimeout(waitTimer.current)
     waitTimer.current = 0
@@ -102,8 +103,17 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     },
     [onPosition],
   )
+  /** Count one listen (once per pass) and give the XP; `shadowed` lessons give more. */
+  const finishLesson = useCallback(
+    (shadowed: boolean) => {
+      if (finished.current) return
+      finished.current = true
+      onFinished(currentRef.current.lesson.id, shadowed)
+    },
+    [onFinished],
+  )
   // Latest queue handlers for the audio's "ended" event and the lock screen.
-  const queueHandlers = useRef({ onEnded: () => {}, goStep: (_dir: 1 | -1) => {} })
+  const queueHandlers = useRef({ onEnded: () => {}, endLesson: () => {}, goStep: (_dir: 1 | -1) => {} })
   /** What to do once the celebration is gone: replay the lesson or move on to the next one. */
   const pendingStep = useRef<AfterEnd | null>(null)
   const onEnded = useCallback(() => queueHandlers.current.onEnded(), [])
@@ -143,14 +153,21 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       if (step.kind === 'replay') player.playFrom(0)
       else if (step.kind === 'goto') void goToPos(step.pos, order)
     }
+    /** The lesson is over (for shadow mode: its last pause too): carry on as the play mode says. */
+    const endLesson = () => {
+      const step = afterEnd(queue.length, pos, repeat)
+      if (step.kind === 'stop') return
+      // Let the learner enjoy the celebration first; the effect below carries on when it is gone.
+      if (celebrating) pendingStep.current = step
+      else run(step)
+    }
     queueHandlers.current = {
+      // The audio reached its end. In shadow mode the last sentence still gets its pause first.
       onEnded: () => {
-        const step = afterEnd(queue.length, pos, repeat)
-        if (step.kind === 'stop') return
-        // Let the learner enjoy the celebration first; the effect below carries on when it is gone.
-        if (celebrating) pendingStep.current = step
-        else run(step)
+        if (!shadowOn.current) endLesson()
+        else if (sentences.length > 0 && !waitTimer.current) shadowApi.current.begin(sentences.length - 1)
       },
+      endLesson,
       goStep: (dir) => {
         cancelWait()
         shadowCur.current = -1
@@ -188,7 +205,12 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   }
 
   // During a shadow pause the sentence to say stays highlighted (the clock has already reached the next one).
-  const active = useMemo(() => (waiting ? waiting.idx : activeSentenceIndex(sentences, time)), [sentences, time, waiting])
+  const active = useMemo(() => {
+    if (waiting) return waiting.idx
+    const a = activeSentenceIndex(sentences, time)
+    // Sentences overlap a little: in shadow mode the next one is not lit while the previous is still being said (no flicker before the pause).
+    return shadow && a > 0 && time < sentences[a - 1].end - 0.03 ? a - 1 : a
+  }, [sentences, time, waiting, shadow])
   // Translation languages this lesson has; the learner's preferred one is used when it is among them.
   const subLangs = useMemo(() => availableSubLangs(sentences), [sentences])
   const subLang = subLangs.includes(prefs.subLang) ? prefs.subLang : null
@@ -196,14 +218,12 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   useEffect(() => {
     if (!player.ready) return // `time` may still belong to the previous lesson
     if (reachedEnd(sentences, time, duration)) {
-      if (!finished.current) {
-        finished.current = true
-        onFinished(currentRef.current.lesson.id, shadowOn.current)
-      }
+      // In shadow mode the lesson counts after the pause of the last sentence (see finishWait), not when it stops playing.
+      if (!shadow) finishLesson(false)
     } else if (finished.current && sentences.length > 0 && time < sentences[sentences.length - 1].start) {
       finished.current = false
     }
-  }, [sentences, time, duration, onFinished, player.ready])
+  }, [sentences, time, duration, shadow, finishLesson, player.ready])
 
   function updatePrefs(patch: Partial<ListenPrefs>) {
     const next = { ...prefs, ...patch }
@@ -270,10 +290,10 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       player.playFrom(sentences[i + 1].start)
     } else {
       shadowCur.current = -1
-      queueHandlers.current.onEnded() // the lesson is over: carry on as the play mode says
+      finishLesson(true) // only now: the last sentence has been said
+      queueHandlers.current.endLesson()
     }
   }
-  const shadowApi = useRef({ begin: beginWait, finish: finishWait })
   useEffect(() => {
     shadowApi.current = { begin: beginWait, finish: finishWait }
   })
