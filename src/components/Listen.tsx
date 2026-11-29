@@ -78,7 +78,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   // Shadow mode: after each sentence the audio pauses so the learner can say it back (not remembered between visits).
   const [shadow, setShadow] = useState(false)
   /** The pause that is running (ms), for the countdown bar. */
-  const [waiting, setWaiting] = useState<{ ms: number; at: number } | null>(null)
+  const [waiting, setWaiting] = useState<{ ms: number; at: number; idx: number } | null>(null)
   const shadowOn = useRef(false)
   const shadowCur = useRef(-1)
   const waitTimer = useRef(0)
@@ -187,7 +187,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     }
   }
 
-  const active = useMemo(() => activeSentenceIndex(sentences, time), [sentences, time])
+  // During a shadow pause the sentence to say stays highlighted (the clock has already reached the next one).
+  const active = useMemo(() => (waiting ? waiting.idx : activeSentenceIndex(sentences, time)), [sentences, time, waiting])
   // Translation languages this lesson has; the learner's preferred one is used when it is among them.
   const subLangs = useMemo(() => availableSubLangs(sentences), [sentences])
   const subLang = subLangs.includes(prefs.subLang) ? prefs.subLang : null
@@ -258,7 +259,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   function beginWait(i: number) {
     player.pause()
     const ms = shadowPauseMs(sentences[i], prefs.rate, prefs.shadowFactor)
-    setWaiting({ ms, at: Date.now() })
+    setWaiting({ ms, at: Date.now(), idx: i })
     window.clearTimeout(waitTimer.current)
     waitTimer.current = window.setTimeout(() => shadowApi.current.finish(i), ms)
   }
