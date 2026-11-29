@@ -4106,6 +4106,4422 @@
           "example": "I call this city home"
         }
       ]
+    },
+    {
+      "id": "a2-stories-from-my-childhood",
+      "kind": "static",
+      "title": "Lesson A2-5 : Daisy's Childhood Memories",
+      "langId": "en",
+      "createdAt": 1795911290758,
+      "audioUrl": "lessons/voa/a2-stories-from-my-childhood.mp3",
+      "duration": 155.829125,
+      "sentences": [
+        {
+          "id": "a2-stories-from-my-childhood-1",
+          "text": "Hi, I am Daisy.",
+          "subs": {
+            "vi": "Xin chào, mình là Daisy."
+          },
+          "start": 0,
+          "end": 1.56
+        },
+        {
+          "id": "a2-stories-from-my-childhood-2",
+          "text": "I am 26 years old,",
+          "subs": {
+            "vi": "Mình 26 tuổi,"
+          },
+          "start": 1.8,
+          "end": 3.57
+        },
+        {
+          "id": "a2-stories-from-my-childhood-3",
+          "text": "and I want to share with you some memories from my childhood.",
+          "subs": {
+            "vi": "và mình muốn chia sẻ với các bạn một vài kỷ niệm thời thơ ấu."
+          },
+          "start": 3.57,
+          "end": 6.66
+        },
+        {
+          "id": "a2-stories-from-my-childhood-4",
+          "text": "When I was 10 years old,",
+          "subs": {
+            "vi": "Khi mình 10 tuổi,"
+          },
+          "start": 7.42,
+          "end": 9.1
+        },
+        {
+          "id": "a2-stories-from-my-childhood-5",
+          "text": "my parents gave me a bicycle as a present.",
+          "subs": {
+            "vi": "bố mẹ tặng mình một chiếc xe đạp làm quà."
+          },
+          "start": 9.1,
+          "end": 11.64
+        },
+        {
+          "id": "a2-stories-from-my-childhood-6",
+          "text": "I felt so happy",
+          "subs": {
+            "vi": "Mình cảm thấy vô cùng vui"
+          },
+          "start": 12.2,
+          "end": 13.46
+        },
+        {
+          "id": "a2-stories-from-my-childhood-7",
+          "text": "and thought it was the best gift ever.",
+          "subs": {
+            "vi": "và nghĩ đó là món quà tuyệt nhất từ trước đến nay."
+          },
+          "start": 13.46,
+          "end": 15.6
+        },
+        {
+          "id": "a2-stories-from-my-childhood-8",
+          "text": "I rode my bike to the park",
+          "subs": {
+            "vi": "Mình đạp xe đến công viên"
+          },
+          "start": 15.8,
+          "end": 17.38
+        },
+        {
+          "id": "a2-stories-from-my-childhood-9",
+          "text": "and made lots of new friends there.",
+          "subs": {
+            "vi": "và kết bạn với rất nhiều bạn mới ở đó."
+          },
+          "start": 17.38,
+          "end": 19.34
+        },
+        {
+          "id": "a2-stories-from-my-childhood-10",
+          "text": "I took my bike everywhere.",
+          "subs": {
+            "vi": "Mình mang xe đạp đi khắp nơi."
+          },
+          "start": 19.82,
+          "end": 21.8
+        },
+        {
+          "id": "a2-stories-from-my-childhood-11",
+          "text": "I went to school, to the park, and to my friends' houses.",
+          "subs": {
+            "vi": "Mình đi đến trường, đến công viên và đến nhà bạn bè."
+          },
+          "start": 21.9,
+          "end": 25.76
+        },
+        {
+          "id": "a2-stories-from-my-childhood-12",
+          "text": "My best friend was a girl named Lucy.",
+          "subs": {
+            "vi": "Bạn thân nhất của mình là một cô bé tên Lucy."
+          },
+          "start": 26.44,
+          "end": 29.22
+        },
+        {
+          "id": "a2-stories-from-my-childhood-13",
+          "text": "She came to my house every day,",
+          "subs": {
+            "vi": "Cô ấy đến nhà mình mỗi ngày,"
+          },
+          "start": 29.46,
+          "end": 31.46
+        },
+        {
+          "id": "a2-stories-from-my-childhood-14",
+          "text": "and we spent a lot of time together.",
+          "subs": {
+            "vi": "và chúng mình dành rất nhiều thời gian bên nhau."
+          },
+          "start": 31.46,
+          "end": 33.5
+        },
+        {
+          "id": "a2-stories-from-my-childhood-15",
+          "text": "We did our homework, played games, and gave each other gifts.",
+          "subs": {
+            "vi": "Chúng mình làm bài tập, chơi trò chơi và tặng quà cho nhau."
+          },
+          "start": 34.06,
+          "end": 37.84
+        },
+        {
+          "id": "a2-stories-from-my-childhood-16",
+          "text": "We made tea parties in the garden",
+          "subs": {
+            "vi": "Chúng mình tổ chức tiệc trà trong vườn"
+          },
+          "start": 38.04,
+          "end": 39.84
+        },
+        {
+          "id": "a2-stories-from-my-childhood-17",
+          "text": "and told stories to each other.",
+          "subs": {
+            "vi": "và kể chuyện cho nhau nghe."
+          },
+          "start": 39.84,
+          "end": 41.7
+        },
+        {
+          "id": "a2-stories-from-my-childhood-18",
+          "text": "She knew everything about me,",
+          "subs": {
+            "vi": "Cô ấy biết mọi điều về mình,"
+          },
+          "start": 42.24,
+          "end": 44.09
+        },
+        {
+          "id": "a2-stories-from-my-childhood-19",
+          "text": "and I knew everything about her.",
+          "subs": {
+            "vi": "và mình biết mọi điều về cô ấy."
+          },
+          "start": 44.09,
+          "end": 46.02
+        },
+        {
+          "id": "a2-stories-from-my-childhood-20",
+          "text": "We were very close.",
+          "subs": {
+            "vi": "Chúng mình rất thân thiết."
+          },
+          "start": 46.26,
+          "end": 47.74
+        },
+        {
+          "id": "a2-stories-from-my-childhood-21",
+          "text": "In summer, my family and I went to the beach.",
+          "subs": {
+            "vi": "Vào mùa hè, gia đình mình đi biển."
+          },
+          "start": 48.4,
+          "end": 51.52
+        },
+        {
+          "id": "a2-stories-from-my-childhood-22",
+          "text": "We had a great time.",
+          "subs": {
+            "vi": "Chúng mình đã có khoảng thời gian tuyệt vời."
+          },
+          "start": 51.56,
+          "end": 53.16
+        },
+        {
+          "id": "a2-stories-from-my-childhood-23",
+          "text": "We brought food from home.",
+          "subs": {
+            "vi": "Chúng mình mang đồ ăn từ nhà."
+          },
+          "start": 53.22,
+          "end": 55.02
+        },
+        {
+          "id": "a2-stories-from-my-childhood-24",
+          "text": "We built sandcastles and swam in the sea.",
+          "subs": {
+            "vi": "Chúng mình xây lâu đài cát và bơi ở biển."
+          },
+          "start": 55.46,
+          "end": 58.38
+        },
+        {
+          "id": "a2-stories-from-my-childhood-25",
+          "text": "I found many beautiful shells.",
+          "subs": {
+            "vi": "Mình nhặt được nhiều vỏ sò đẹp."
+          },
+          "start": 58.64,
+          "end": 60.64
+        },
+        {
+          "id": "a2-stories-from-my-childhood-26",
+          "text": "I put them in a bag and took them home.",
+          "subs": {
+            "vi": "Mình bỏ chúng vào một cái túi và mang về nhà."
+          },
+          "start": 60.88,
+          "end": 63.36
+        },
+        {
+          "id": "a2-stories-from-my-childhood-27",
+          "text": "Sometimes, we ran to our car",
+          "subs": {
+            "vi": "Đôi khi, chúng mình chạy về xe"
+          },
+          "start": 63.94,
+          "end": 65.8
+        },
+        {
+          "id": "a2-stories-from-my-childhood-28",
+          "text": "when it began to rain.",
+          "subs": {
+            "vi": "khi trời bắt đầu mưa."
+          },
+          "start": 65.8,
+          "end": 67.12
+        },
+        {
+          "id": "a2-stories-from-my-childhood-29",
+          "text": "In the winter, we loved playing in the snow.",
+          "subs": {
+            "vi": "Vào mùa đông, chúng mình thích chơi trong tuyết."
+          },
+          "start": 67.38,
+          "end": 70.46
+        },
+        {
+          "id": "a2-stories-from-my-childhood-30",
+          "text": "We built snowmen and had snowball fights.",
+          "subs": {
+            "vi": "Chúng mình làm người tuyết và ném tuyết vào nhau."
+          },
+          "start": 71.1,
+          "end": 74.08
+        },
+        {
+          "id": "a2-stories-from-my-childhood-31",
+          "text": "We also made snow angels and laughed a lot.",
+          "subs": {
+            "vi": "Chúng mình cũng làm thiên thần tuyết và cười rất nhiều."
+          },
+          "start": 74.18,
+          "end": 77.06
+        },
+        {
+          "id": "a2-stories-from-my-childhood-32",
+          "text": "We enjoyed the cold weather and the beautiful snow.",
+          "subs": {
+            "vi": "Chúng mình tận hưởng thời tiết lạnh và tuyết đẹp."
+          },
+          "start": 77.6,
+          "end": 80.66
+        },
+        {
+          "id": "a2-stories-from-my-childhood-33",
+          "text": "My mom and dad had a big surprise for me one day.",
+          "subs": {
+            "vi": "Một ngày nọ, bố mẹ mình dành cho mình một bất ngờ lớn."
+          },
+          "start": 81.08,
+          "end": 84.24
+        },
+        {
+          "id": "a2-stories-from-my-childhood-34",
+          "text": "We went to a big city.",
+          "subs": {
+            "vi": "Chúng mình đến một thành phố lớn."
+          },
+          "start": 84.66,
+          "end": 86.48
+        },
+        {
+          "id": "a2-stories-from-my-childhood-35",
+          "text": "We saw many tall buildings",
+          "subs": {
+            "vi": "Chúng mình thấy nhiều tòa nhà cao"
+          },
+          "start": 86.48,
+          "end": 88.12
+        },
+        {
+          "id": "a2-stories-from-my-childhood-36",
+          "text": "and visited a beautiful park",
+          "subs": {
+            "vi": "và ghé thăm một công viên đẹp"
+          },
+          "start": 88.12,
+          "end": 89.6
+        },
+        {
+          "id": "a2-stories-from-my-childhood-37",
+          "text": "where I took lots of pictures.",
+          "subs": {
+            "vi": "nơi mình chụp rất nhiều ảnh."
+          },
+          "start": 89.6,
+          "end": 91.26
+        },
+        {
+          "id": "a2-stories-from-my-childhood-38",
+          "text": "We went to a big museum.",
+          "subs": {
+            "vi": "Chúng mình đến một bảo tàng lớn."
+          },
+          "start": 91.86,
+          "end": 93.98
+        },
+        {
+          "id": "a2-stories-from-my-childhood-39",
+          "text": "We saw many interesting things there.",
+          "subs": {
+            "vi": "Chúng mình thấy nhiều thứ thú vị ở đó."
+          },
+          "start": 94.18,
+          "end": 96.66
+        },
+        {
+          "id": "a2-stories-from-my-childhood-40",
+          "text": "Another time, we went camping.",
+          "subs": {
+            "vi": "Một lần khác, chúng mình đi cắm trại."
+          },
+          "start": 97.2,
+          "end": 99.64
+        },
+        {
+          "id": "a2-stories-from-my-childhood-41",
+          "text": "We slept in the tent.",
+          "subs": {
+            "vi": "Chúng mình ngủ trong lều."
+          },
+          "start": 99.82,
+          "end": 101.41
+        },
+        {
+          "id": "a2-stories-from-my-childhood-42",
+          "text": "It was fun.",
+          "subs": {
+            "vi": "Thật vui."
+          },
+          "start": 101.41,
+          "end": 102.56
+        },
+        {
+          "id": "a2-stories-from-my-childhood-43",
+          "text": "We made a fire and cooked food.",
+          "subs": {
+            "vi": "Chúng mình nhóm lửa và nấu đồ ăn."
+          },
+          "start": 103.1,
+          "end": 105.36
+        },
+        {
+          "id": "a2-stories-from-my-childhood-44",
+          "text": "We sang songs and told stories.",
+          "subs": {
+            "vi": "Chúng mình hát và kể chuyện."
+          },
+          "start": 105.38,
+          "end": 107.84
+        },
+        {
+          "id": "a2-stories-from-my-childhood-45",
+          "text": "It was great!",
+          "subs": {
+            "vi": "Thật tuyệt!"
+          },
+          "start": 107.84,
+          "end": 109
+        },
+        {
+          "id": "a2-stories-from-my-childhood-46",
+          "text": "We often went to the library with my friends.",
+          "subs": {
+            "vi": "Chúng mình thường đến thư viện cùng bạn bè."
+          },
+          "start": 109.82,
+          "end": 112.5
+        },
+        {
+          "id": "a2-stories-from-my-childhood-47",
+          "text": "We liked to read books.",
+          "subs": {
+            "vi": "Chúng mình thích đọc sách."
+          },
+          "start": 112.68,
+          "end": 114.36
+        },
+        {
+          "id": "a2-stories-from-my-childhood-48",
+          "text": "I found a book about animals.",
+          "subs": {
+            "vi": "Mình tìm thấy một cuốn sách về động vật."
+          },
+          "start": 115.04,
+          "end": 117.04
+        },
+        {
+          "id": "a2-stories-from-my-childhood-49",
+          "text": "I read the book and learned many interesting things.",
+          "subs": {
+            "vi": "Mình đọc cuốn sách và học được nhiều điều thú vị."
+          },
+          "start": 117.2,
+          "end": 120.4
+        },
+        {
+          "id": "a2-stories-from-my-childhood-50",
+          "text": "I understood that it was important to take care of animals.",
+          "subs": {
+            "vi": "Mình hiểu rằng chăm sóc động vật là điều quan trọng."
+          },
+          "start": 120.56,
+          "end": 123.74
+        },
+        {
+          "id": "a2-stories-from-my-childhood-51",
+          "text": "I loved the book so much",
+          "subs": {
+            "vi": "Mình yêu cuốn sách đó đến mức"
+          },
+          "start": 124.34,
+          "end": 125.96
+        },
+        {
+          "id": "a2-stories-from-my-childhood-52",
+          "text": "that I decided to become a veterinarian.",
+          "subs": {
+            "vi": "mình quyết định trở thành bác sĩ thú y."
+          },
+          "start": 125.96,
+          "end": 127.98
+        },
+        {
+          "id": "a2-stories-from-my-childhood-53",
+          "text": "Now, I help animals and take care of them.",
+          "subs": {
+            "vi": "Bây giờ, mình giúp đỡ và chăm sóc động vật."
+          },
+          "start": 128.36,
+          "end": 131.56
+        },
+        {
+          "id": "a2-stories-from-my-childhood-54",
+          "text": "I learned a lot when I was young,",
+          "subs": {
+            "vi": "Mình đã học được rất nhiều khi còn nhỏ,"
+          },
+          "start": 132.22,
+          "end": 134.24
+        },
+        {
+          "id": "a2-stories-from-my-childhood-55",
+          "text": "and I am very thankful for all the good time I had.",
+          "subs": {
+            "vi": "và mình rất biết ơn tất cả khoảng thời gian tốt đẹp đã có."
+          },
+          "start": 134.24,
+          "end": 140
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Voice of America",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "public domain"
+      },
+      "order": 5,
+      "vocab": [
+        {
+          "word": "bicycle",
+          "meaning": "xe đạp",
+          "ipa": "/ˈbaɪ.sɪ.kəl/",
+          "example": "My parents gave me a bicycle"
+        },
+        {
+          "word": "present",
+          "meaning": "món quà",
+          "ipa": "/ˈprez.ənt/",
+          "example": "A bicycle as a present"
+        },
+        {
+          "word": "childhood",
+          "meaning": "thời thơ ấu",
+          "ipa": "/ˈtʃaɪld.hʊd/",
+          "example": "Memories from my childhood"
+        },
+        {
+          "word": "ride",
+          "meaning": "đi (xe đạp, xe máy), cưỡi",
+          "ipa": "/raɪd/",
+          "example": "I rode my bike everywhere"
+        },
+        {
+          "word": "homework",
+          "meaning": "bài tập về nhà",
+          "ipa": "/ˈhoʊm.wɝːk/",
+          "example": "We did our homework together"
+        },
+        {
+          "word": "garden",
+          "meaning": "khu vườn",
+          "ipa": "/ˈɡɑːr.dn̩/",
+          "example": "Tea parties in the garden"
+        },
+        {
+          "word": "close",
+          "meaning": "thân thiết, gần gũi",
+          "ipa": "/kloʊs/",
+          "example": "We were very close"
+        },
+        {
+          "word": "beach",
+          "meaning": "bãi biển",
+          "ipa": "/biːtʃ/",
+          "example": "We went to the beach"
+        },
+        {
+          "word": "sandcastle",
+          "meaning": "lâu đài cát",
+          "ipa": "/ˈsænd.kæs.əl/",
+          "example": "We built sandcastles at the beach"
+        },
+        {
+          "word": "shell",
+          "meaning": "vỏ sò, vỏ ốc",
+          "ipa": "/ʃel/",
+          "example": "I found many beautiful shells"
+        },
+        {
+          "word": "snowman",
+          "meaning": "người tuyết",
+          "ipa": "/ˈsnoʊ.mæn/",
+          "example": "We built snowmen in winter"
+        },
+        {
+          "word": "snowball",
+          "meaning": "quả cầu tuyết",
+          "ipa": "/ˈsnoʊ.bɔːl/",
+          "example": "We had snowball fights"
+        },
+        {
+          "word": "surprise",
+          "meaning": "điều bất ngờ",
+          "ipa": "/sərˈpraɪz/",
+          "example": "A big surprise for me"
+        },
+        {
+          "word": "museum",
+          "meaning": "bảo tàng",
+          "ipa": "/mjuˈziː.əm/",
+          "example": "We went to a big museum"
+        },
+        {
+          "word": "tent",
+          "meaning": "cái lều",
+          "ipa": "/tent/",
+          "example": "We slept in the tent"
+        },
+        {
+          "word": "library",
+          "meaning": "thư viện",
+          "ipa": "/ˈlaɪ.brer.i/",
+          "example": "We went to the library"
+        },
+        {
+          "word": "animal",
+          "meaning": "động vật",
+          "ipa": "/ˈæn.ə.məl/",
+          "example": "A book about animals"
+        },
+        {
+          "word": "veterinarian",
+          "meaning": "bác sĩ thú y",
+          "ipa": "/ˌvet.ɚ.ɪˈner.i.ən/",
+          "example": "I decided to become a veterinarian"
+        },
+        {
+          "word": "understand",
+          "meaning": "hiểu",
+          "ipa": "/ˌʌn.dɚˈstænd/",
+          "example": "I understood it was important"
+        },
+        {
+          "word": "important",
+          "meaning": "quan trọng",
+          "ipa": "/ɪmˈpɔːr.tənt/",
+          "example": "It was important to take care"
+        },
+        {
+          "word": "the best gift ever",
+          "meaning": "món quà tuyệt nhất từ trước đến nay",
+          "ipa": "/ðə best ɡɪft ˈev.ɚ/",
+          "example": "It was the best gift ever"
+        },
+        {
+          "word": "make new friends",
+          "meaning": "kết bạn mới",
+          "ipa": "/meɪk nuː frendz/",
+          "example": "I made lots of new friends"
+        },
+        {
+          "word": "spend time together",
+          "meaning": "dành thời gian bên nhau",
+          "ipa": "/spend taɪm təˈɡeð.ɚ/",
+          "example": "We spent time together"
+        },
+        {
+          "word": "each other",
+          "meaning": "nhau, lẫn nhau",
+          "ipa": "/iːtʃ ˈʌð.ɚ/",
+          "example": "We gave each other gifts"
+        },
+        {
+          "word": "tea party",
+          "meaning": "tiệc trà",
+          "ipa": "/ˈtiː ˌpɑːr.t̬i/",
+          "example": "We made tea parties"
+        },
+        {
+          "word": "everything about me",
+          "meaning": "mọi điều về mình",
+          "ipa": "/ˈev.ri.θɪŋ əˈbaʊt miː/",
+          "example": "She knew everything about me"
+        },
+        {
+          "word": "have a great time",
+          "meaning": "có khoảng thời gian tuyệt vời",
+          "ipa": "/hæv ə ɡreɪt taɪm/",
+          "example": "We had a great time"
+        },
+        {
+          "word": "begin to rain",
+          "meaning": "bắt đầu mưa",
+          "ipa": "/bɪˈɡɪn tuː reɪn/",
+          "example": "It began to rain"
+        },
+        {
+          "word": "snow angel",
+          "meaning": "thiên thần tuyết",
+          "ipa": "/snoʊ ˈeɪn.dʒəl/",
+          "example": "We made snow angels"
+        },
+        {
+          "word": "take pictures",
+          "meaning": "chụp ảnh",
+          "ipa": "/teɪk ˈpɪk.tʃɚz/",
+          "example": "I took lots of pictures"
+        },
+        {
+          "word": "go camping",
+          "meaning": "đi cắm trại",
+          "ipa": "/ɡoʊ ˈkæm.pɪŋ/",
+          "example": "Another time, we went camping"
+        },
+        {
+          "word": "make a fire",
+          "meaning": "nhóm lửa",
+          "ipa": "/meɪk ə ˈfaɪr/",
+          "example": "We made a fire"
+        },
+        {
+          "word": "take care of",
+          "meaning": "chăm sóc",
+          "ipa": "/teɪk ker əv/",
+          "example": "Take care of animals"
+        },
+        {
+          "word": "so much that",
+          "meaning": "nhiều đến mức",
+          "ipa": "/soʊ mʌtʃ ðæt/",
+          "example": "I loved it so much that"
+        },
+        {
+          "word": "decide to become",
+          "meaning": "quyết định trở thành",
+          "ipa": "/dɪˈsaɪd tə bɪˈkʌm/",
+          "example": "I decided to become a vet"
+        },
+        {
+          "word": "be thankful for",
+          "meaning": "biết ơn vì",
+          "ipa": "/bi ˈθæŋk.fəl fɔːr/",
+          "example": "I am thankful for everything"
+        }
+      ]
+    },
+    {
+      "id": "a2-using-a-computer",
+      "kind": "static",
+      "title": "Lesson A2-6 : Jeffrey Learns to Use a Computer",
+      "langId": "en",
+      "createdAt": 1795911367989,
+      "audioUrl": "lessons/voa/a2-using-a-computer.mp3",
+      "duration": 185.306854,
+      "sentences": [
+        {
+          "id": "a2-using-a-computer-1",
+          "text": "I am Jeffrey,",
+          "subs": {
+            "vi": "Mình là Jeffrey,"
+          },
+          "start": 0,
+          "end": 0.95
+        },
+        {
+          "id": "a2-using-a-computer-2",
+          "text": "and I want to learn how to use a computer",
+          "subs": {
+            "vi": "và mình muốn học cách sử dụng máy tính"
+          },
+          "start": 0.95,
+          "end": 2.76
+        },
+        {
+          "id": "a2-using-a-computer-3",
+          "text": "because it can help me with many things in my life.",
+          "subs": {
+            "vi": "vì nó có thể giúp mình nhiều việc trong cuộc sống."
+          },
+          "start": 2.76,
+          "end": 5.38
+        },
+        {
+          "id": "a2-using-a-computer-4",
+          "text": "A computer is a machine",
+          "subs": {
+            "vi": "Máy tính là một cỗ máy"
+          },
+          "start": 6.28,
+          "end": 7.44
+        },
+        {
+          "id": "a2-using-a-computer-5",
+          "text": "that can do many different things.",
+          "subs": {
+            "vi": "có thể làm nhiều việc khác nhau."
+          },
+          "start": 7.44,
+          "end": 9.22
+        },
+        {
+          "id": "a2-using-a-computer-6",
+          "text": "It can help me write letters, find information, and talk to people who are far away.",
+          "subs": {
+            "vi": "Nó có thể giúp mình viết thư, tìm thông tin và trò chuyện với những người ở xa."
+          },
+          "start": 9.38,
+          "end": 15.1
+        },
+        {
+          "id": "a2-using-a-computer-7",
+          "text": "I have a computer at home",
+          "subs": {
+            "vi": "Mình có một chiếc máy tính ở nhà"
+          },
+          "start": 15.52,
+          "end": 16.94
+        },
+        {
+          "id": "a2-using-a-computer-8",
+          "text": "that my grandchildren use for school.",
+          "subs": {
+            "vi": "mà các cháu của mình dùng để học."
+          },
+          "start": 16.94,
+          "end": 18.86
+        },
+        {
+          "id": "a2-using-a-computer-9",
+          "text": "They tell me it is easy to use",
+          "subs": {
+            "vi": "Các cháu nói với mình rằng nó dễ dùng"
+          },
+          "start": 19.44,
+          "end": 21.24
+        },
+        {
+          "id": "a2-using-a-computer-10",
+          "text": "and I can learn too.",
+          "subs": {
+            "vi": "và mình cũng có thể học được."
+          },
+          "start": 21.24,
+          "end": 22.44
+        },
+        {
+          "id": "a2-using-a-computer-11",
+          "text": "First, I need to turn on the computer.",
+          "subs": {
+            "vi": "Đầu tiên, mình cần bật máy tính lên."
+          },
+          "start": 22.84,
+          "end": 24.95
+        },
+        {
+          "id": "a2-using-a-computer-12",
+          "text": "There is a button on the front of the computer",
+          "subs": {
+            "vi": "Có một nút ở mặt trước của máy tính"
+          },
+          "start": 24.95,
+          "end": 27.02
+        },
+        {
+          "id": "a2-using-a-computer-13",
+          "text": "that I can press to make it start.",
+          "subs": {
+            "vi": "mà mình có thể nhấn để khởi động nó."
+          },
+          "start": 27.02,
+          "end": 28.8
+        },
+        {
+          "id": "a2-using-a-computer-14",
+          "text": "When the computer is on, I can see a screen with pictures and words.",
+          "subs": {
+            "vi": "Khi máy tính bật, mình có thể thấy một màn hình có hình ảnh và chữ."
+          },
+          "start": 29.68,
+          "end": 33.06
+        },
+        {
+          "id": "a2-using-a-computer-15",
+          "text": "These pictures are called icons",
+          "subs": {
+            "vi": "Những hình ảnh này được gọi là biểu tượng"
+          },
+          "start": 33.86,
+          "end": 35.64
+        },
+        {
+          "id": "a2-using-a-computer-16",
+          "text": "and they help me find what I want to do.",
+          "subs": {
+            "vi": "và chúng giúp mình tìm thứ mình muốn làm."
+          },
+          "start": 35.64,
+          "end": 37.8
+        },
+        {
+          "id": "a2-using-a-computer-17",
+          "text": "One of the basic actions I can do with a computer is to open a program.",
+          "subs": {
+            "vi": "Một trong những thao tác cơ bản với máy tính là mở một chương trình."
+          },
+          "start": 38.14,
+          "end": 41.72
+        },
+        {
+          "id": "a2-using-a-computer-18",
+          "text": "A program helps me do a specific job.",
+          "subs": {
+            "vi": "Một chương trình giúp mình làm một công việc cụ thể."
+          },
+          "start": 42.3,
+          "end": 45.02
+        },
+        {
+          "id": "a2-using-a-computer-19",
+          "text": "For example, there is a program called Word.",
+          "subs": {
+            "vi": "Ví dụ, có một chương trình tên là Word."
+          },
+          "start": 45.54,
+          "end": 48.12
+        },
+        {
+          "id": "a2-using-a-computer-20",
+          "text": "Word helps me write letters, stories and other things.",
+          "subs": {
+            "vi": "Word giúp mình viết thư, viết truyện và những thứ khác."
+          },
+          "start": 48.34,
+          "end": 51.42
+        },
+        {
+          "id": "a2-using-a-computer-21",
+          "text": "To open Word, I can click on its icon with a mouse.",
+          "subs": {
+            "vi": "Để mở Word, mình có thể nhấp vào biểu tượng của nó bằng chuột."
+          },
+          "start": 51.84,
+          "end": 55.18
+        },
+        {
+          "id": "a2-using-a-computer-22",
+          "text": "A mouse is a small object",
+          "subs": {
+            "vi": "Chuột là một vật nhỏ"
+          },
+          "start": 55.5,
+          "end": 57.04
+        },
+        {
+          "id": "a2-using-a-computer-23",
+          "text": "that I hold in my hand.",
+          "subs": {
+            "vi": "mà mình cầm trong tay."
+          },
+          "start": 57.04,
+          "end": 58.44
+        },
+        {
+          "id": "a2-using-a-computer-24",
+          "text": "I move it on the table",
+          "subs": {
+            "vi": "Mình di chuyển nó trên bàn"
+          },
+          "start": 58.5,
+          "end": 59.64
+        },
+        {
+          "id": "a2-using-a-computer-25",
+          "text": "and a cursor on the screen moves too.",
+          "subs": {
+            "vi": "và con trỏ trên màn hình cũng di chuyển theo."
+          },
+          "start": 59.64,
+          "end": 61.76
+        },
+        {
+          "id": "a2-using-a-computer-26",
+          "text": "When the cursor is on the Word icon,",
+          "subs": {
+            "vi": "Khi con trỏ nằm trên biểu tượng Word,"
+          },
+          "start": 62.62,
+          "end": 64.6
+        },
+        {
+          "id": "a2-using-a-computer-27",
+          "text": "I can click the mouse button to open the program.",
+          "subs": {
+            "vi": "mình có thể nhấn nút chuột để mở chương trình."
+          },
+          "start": 64.6,
+          "end": 67
+        },
+        {
+          "id": "a2-using-a-computer-28",
+          "text": "When the program is open, I can start typing on the keyboard.",
+          "subs": {
+            "vi": "Khi chương trình đã mở, mình có thể bắt đầu gõ trên bàn phím."
+          },
+          "start": 67.82,
+          "end": 71.52
+        },
+        {
+          "id": "a2-using-a-computer-29",
+          "text": "A keyboard has many keys with letters, numbers and symbols.",
+          "subs": {
+            "vi": "Bàn phím có nhiều phím với chữ cái, số và ký hiệu."
+          },
+          "start": 72.32,
+          "end": 75.72
+        },
+        {
+          "id": "a2-using-a-computer-30",
+          "text": "I can press these keys to make words and sentences.",
+          "subs": {
+            "vi": "Mình có thể nhấn các phím này để tạo thành từ và câu."
+          },
+          "start": 75.8,
+          "end": 78.72
+        },
+        {
+          "id": "a2-using-a-computer-31",
+          "text": "When I finish typing, I can save my work.",
+          "subs": {
+            "vi": "Khi gõ xong, mình có thể lưu bài làm của mình."
+          },
+          "start": 79.44,
+          "end": 82.14
+        },
+        {
+          "id": "a2-using-a-computer-32",
+          "text": "I can find the document later",
+          "subs": {
+            "vi": "Sau này mình có thể tìm lại tài liệu"
+          },
+          "start": 82.28,
+          "end": 83.68
+        },
+        {
+          "id": "a2-using-a-computer-33",
+          "text": "and change it if I want to.",
+          "subs": {
+            "vi": "và chỉnh sửa nếu muốn."
+          },
+          "start": 83.68,
+          "end": 85.48
+        },
+        {
+          "id": "a2-using-a-computer-34",
+          "text": "Another basic action I can do with a computer is to load a file.",
+          "subs": {
+            "vi": "Một thao tác cơ bản khác với máy tính là mở một tệp."
+          },
+          "start": 86.16,
+          "end": 89.58
+        },
+        {
+          "id": "a2-using-a-computer-35",
+          "text": "The computer can keep many files",
+          "subs": {
+            "vi": "Máy tính có thể lưu giữ nhiều tệp"
+          },
+          "start": 89.66,
+          "end": 91.46
+        },
+        {
+          "id": "a2-using-a-computer-36",
+          "text": "and they can have different types of information.",
+          "subs": {
+            "vi": "và chúng có thể chứa nhiều loại thông tin khác nhau."
+          },
+          "start": 91.46,
+          "end": 93.54
+        },
+        {
+          "id": "a2-using-a-computer-37",
+          "text": "For example, a file can have a letter, a picture, or a song.",
+          "subs": {
+            "vi": "Ví dụ, một tệp có thể chứa một bức thư, một bức ảnh hoặc một bài hát."
+          },
+          "start": 94.26,
+          "end": 97.74
+        },
+        {
+          "id": "a2-using-a-computer-38",
+          "text": "To load a file, I can click on the file icon with the mouse.",
+          "subs": {
+            "vi": "Để mở một tệp, mình có thể nhấp vào biểu tượng tệp bằng chuột."
+          },
+          "start": 97.82,
+          "end": 100.98
+        },
+        {
+          "id": "a2-using-a-computer-39",
+          "text": "Then I can see the information on the screen.",
+          "subs": {
+            "vi": "Sau đó mình có thể thấy thông tin trên màn hình."
+          },
+          "start": 101.52,
+          "end": 104.04
+        },
+        {
+          "id": "a2-using-a-computer-40",
+          "text": "I can also connect a computer to other devices.",
+          "subs": {
+            "vi": "Mình cũng có thể kết nối máy tính với các thiết bị khác."
+          },
+          "start": 104.1,
+          "end": 107
+        },
+        {
+          "id": "a2-using-a-computer-41",
+          "text": "A device is a machine",
+          "subs": {
+            "vi": "Thiết bị là một cỗ máy"
+          },
+          "start": 107.62,
+          "end": 109
+        },
+        {
+          "id": "a2-using-a-computer-42",
+          "text": "that can do a specific job.",
+          "subs": {
+            "vi": "có thể làm một công việc cụ thể."
+          },
+          "start": 109,
+          "end": 110.68
+        },
+        {
+          "id": "a2-using-a-computer-43",
+          "text": "For example, a printer is a device",
+          "subs": {
+            "vi": "Ví dụ, máy in là một thiết bị"
+          },
+          "start": 111.04,
+          "end": 112.76
+        },
+        {
+          "id": "a2-using-a-computer-44",
+          "text": "that can print information on paper.",
+          "subs": {
+            "vi": "có thể in thông tin ra giấy."
+          },
+          "start": 112.76,
+          "end": 114.52
+        },
+        {
+          "id": "a2-using-a-computer-45",
+          "text": "I can connect the computer to a printer with a cable.",
+          "subs": {
+            "vi": "Mình có thể kết nối máy tính với máy in bằng một sợi cáp."
+          },
+          "start": 115.28,
+          "end": 117.84
+        },
+        {
+          "id": "a2-using-a-computer-46",
+          "text": "I can plug one end into the computer",
+          "subs": {
+            "vi": "Mình có thể cắm một đầu vào máy tính"
+          },
+          "start": 118.36,
+          "end": 120.3
+        },
+        {
+          "id": "a2-using-a-computer-47",
+          "text": "and the other end into the printer.",
+          "subs": {
+            "vi": "và đầu còn lại vào máy in."
+          },
+          "start": 120.3,
+          "end": 121.92
+        },
+        {
+          "id": "a2-using-a-computer-48",
+          "text": "Then the computer can send information to the printer.",
+          "subs": {
+            "vi": "Sau đó máy tính có thể gửi thông tin đến máy in."
+          },
+          "start": 121.98,
+          "end": 124.62
+        },
+        {
+          "id": "a2-using-a-computer-49",
+          "text": "I can connect the computer to the Internet.",
+          "subs": {
+            "vi": "Mình có thể kết nối máy tính với Internet."
+          },
+          "start": 125.16,
+          "end": 127.54
+        },
+        {
+          "id": "a2-using-a-computer-50",
+          "text": "On the Internet, I can find information about everything.",
+          "subs": {
+            "vi": "Trên Internet, mình có thể tìm thông tin về mọi thứ."
+          },
+          "start": 127.92,
+          "end": 130.68
+        },
+        {
+          "id": "a2-using-a-computer-51",
+          "text": "For example, plants, books and music.",
+          "subs": {
+            "vi": "Ví dụ như cây cối, sách và âm nhạc."
+          },
+          "start": 130.68,
+          "end": 132.82
+        },
+        {
+          "id": "a2-using-a-computer-52",
+          "text": "To connect the computer to the Internet,",
+          "subs": {
+            "vi": "Để kết nối máy tính với Internet,"
+          },
+          "start": 133.46,
+          "end": 135.48
+        },
+        {
+          "id": "a2-using-a-computer-53",
+          "text": "I can use a cable or a wireless connection with a router.",
+          "subs": {
+            "vi": "mình có thể dùng dây cáp hoặc kết nối không dây với bộ định tuyến."
+          },
+          "start": 135.48,
+          "end": 138.44
+        },
+        {
+          "id": "a2-using-a-computer-54",
+          "text": "One great thing I can do with a computer is send an email.",
+          "subs": {
+            "vi": "Một điều tuyệt vời mình có thể làm với máy tính là gửi email."
+          },
+          "start": 139.52,
+          "end": 142.36
+        },
+        {
+          "id": "a2-using-a-computer-55",
+          "text": "An email is like a letter,",
+          "subs": {
+            "vi": "Email giống như một bức thư,"
+          },
+          "start": 142.64,
+          "end": 143.88
+        },
+        {
+          "id": "a2-using-a-computer-56",
+          "text": "but it goes through the internet.",
+          "subs": {
+            "vi": "nhưng nó đi qua internet."
+          },
+          "start": 143.88,
+          "end": 145.36
+        },
+        {
+          "id": "a2-using-a-computer-57",
+          "text": "Sometimes I want to send more than just words in an email.",
+          "subs": {
+            "vi": "Đôi khi mình muốn gửi nhiều hơn chỉ chữ trong một email."
+          },
+          "start": 146.16,
+          "end": 149.22
+        },
+        {
+          "id": "a2-using-a-computer-58",
+          "text": "I can send a document as an attachment.",
+          "subs": {
+            "vi": "Mình có thể gửi một tài liệu dưới dạng tệp đính kèm."
+          },
+          "start": 149.94,
+          "end": 152.3
+        },
+        {
+          "id": "a2-using-a-computer-59",
+          "text": "A document is a file",
+          "subs": {
+            "vi": "Tài liệu là một tệp"
+          },
+          "start": 152.42,
+          "end": 153.76
+        },
+        {
+          "id": "a2-using-a-computer-60",
+          "text": "that has information like a letter or a picture.",
+          "subs": {
+            "vi": "có thông tin như một bức thư hoặc một bức ảnh."
+          },
+          "start": 153.76,
+          "end": 156.48
+        },
+        {
+          "id": "a2-using-a-computer-61",
+          "text": "An attachment is like a small gift I add to the email.",
+          "subs": {
+            "vi": "Tệp đính kèm giống như một món quà nhỏ mình thêm vào email."
+          },
+          "start": 157.12,
+          "end": 160.32
+        },
+        {
+          "id": "a2-using-a-computer-62",
+          "text": "Using a computer also helps me stay organized.",
+          "subs": {
+            "vi": "Dùng máy tính cũng giúp mình sống ngăn nắp."
+          },
+          "start": 160.8,
+          "end": 163.92
+        },
+        {
+          "id": "a2-using-a-computer-63",
+          "text": "I can create a calendar to remember important dates like birthdays",
+          "subs": {
+            "vi": "Mình có thể tạo lịch để nhớ những ngày quan trọng như sinh nhật"
+          },
+          "start": 164.4,
+          "end": 167.68
+        },
+        {
+          "id": "a2-using-a-computer-64",
+          "text": "and set reminders for myself.",
+          "subs": {
+            "vi": "và đặt lời nhắc cho bản thân."
+          },
+          "start": 167.68,
+          "end": 169.44
+        },
+        {
+          "id": "a2-using-a-computer-65",
+          "text": "Learning how to use a computer is fun",
+          "subs": {
+            "vi": "Học cách dùng máy tính thật thú vị"
+          },
+          "start": 170.18,
+          "end": 171.9
+        },
+        {
+          "id": "a2-using-a-computer-66",
+          "text": "and it helps me a lot.",
+          "subs": {
+            "vi": "và nó giúp mình rất nhiều."
+          },
+          "start": 171.9,
+          "end": 173
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Voice of America",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "public domain"
+      },
+      "order": 6,
+      "vocab": [
+        {
+          "word": "computer",
+          "meaning": "máy tính",
+          "ipa": "/kəmˈpjuː.t̬ɚ/",
+          "example": "I want to use a computer"
+        },
+        {
+          "word": "machine",
+          "meaning": "cỗ máy, máy móc",
+          "ipa": "/məˈʃiːn/",
+          "example": "A computer is a machine"
+        },
+        {
+          "word": "grandchildren",
+          "meaning": "các cháu (con của con mình)",
+          "ipa": "/ˈɡrændˌtʃɪl.drən/",
+          "example": "My grandchildren use it for school"
+        },
+        {
+          "word": "information",
+          "meaning": "thông tin",
+          "ipa": "/ˌɪn.fɚˈmeɪ.ʃən/",
+          "example": "Find information about everything"
+        },
+        {
+          "word": "screen",
+          "meaning": "màn hình",
+          "ipa": "/skriːn/",
+          "example": "A screen with pictures and words"
+        },
+        {
+          "word": "icon",
+          "meaning": "biểu tượng",
+          "ipa": "/ˈaɪ.kɑːn/",
+          "example": "These pictures are called icons"
+        },
+        {
+          "word": "program",
+          "meaning": "chương trình",
+          "ipa": "/ˈproʊ.ɡræm/",
+          "example": "There is a program called Word"
+        },
+        {
+          "word": "mouse",
+          "meaning": "chuột máy tính",
+          "ipa": "/maʊs/",
+          "example": "I click with a mouse"
+        },
+        {
+          "word": "cursor",
+          "meaning": "con trỏ",
+          "ipa": "/ˈkɝː.sɚ/",
+          "example": "The cursor on the screen moves"
+        },
+        {
+          "word": "keyboard",
+          "meaning": "bàn phím",
+          "ipa": "/ˈkiː.bɔːrd/",
+          "example": "I start typing on the keyboard"
+        },
+        {
+          "word": "type",
+          "meaning": "gõ (chữ)",
+          "ipa": "/taɪp/",
+          "example": "I finish typing and save"
+        },
+        {
+          "word": "save",
+          "meaning": "lưu",
+          "ipa": "/seɪv/",
+          "example": "I can save my work"
+        },
+        {
+          "word": "file",
+          "meaning": "tệp, tập tin",
+          "ipa": "/faɪl/",
+          "example": "The computer keeps many files"
+        },
+        {
+          "word": "device",
+          "meaning": "thiết bị",
+          "ipa": "/dɪˈvaɪs/",
+          "example": "I can connect other devices"
+        },
+        {
+          "word": "printer",
+          "meaning": "máy in",
+          "ipa": "/ˈprɪn.t̬ɚ/",
+          "example": "A printer prints information on paper"
+        },
+        {
+          "word": "cable",
+          "meaning": "dây cáp",
+          "ipa": "/ˈkeɪ.bəl/",
+          "example": "I connect it with a cable"
+        },
+        {
+          "word": "router",
+          "meaning": "bộ định tuyến, bộ phát wifi",
+          "ipa": "/ˈraʊ.t̬ɚ/",
+          "example": "A cable or a router"
+        },
+        {
+          "word": "email",
+          "meaning": "thư điện tử",
+          "ipa": "/ˈiː.meɪl/",
+          "example": "An email is like a letter"
+        },
+        {
+          "word": "attachment",
+          "meaning": "tệp đính kèm",
+          "ipa": "/əˈtætʃ.mənt/",
+          "example": "A document as an attachment"
+        },
+        {
+          "word": "calendar",
+          "meaning": "lịch",
+          "ipa": "/ˈkæl.ən.dɚ/",
+          "example": "I can create a calendar"
+        },
+        {
+          "word": "reminder",
+          "meaning": "lời nhắc",
+          "ipa": "/rɪˈmaɪn.dɚ/",
+          "example": "Reminders for important dates"
+        },
+        {
+          "word": "turn on",
+          "meaning": "bật (máy)",
+          "ipa": "/tɝːn ɑːn/",
+          "example": "Turn on the computer first"
+        },
+        {
+          "word": "press a button",
+          "meaning": "nhấn một nút",
+          "ipa": "/pres ə ˈbʌt̬.n̩/",
+          "example": "I can press a button"
+        },
+        {
+          "word": "click on",
+          "meaning": "nhấp vào",
+          "ipa": "/klɪk ɑːn/",
+          "example": "Click on its icon"
+        },
+        {
+          "word": "open a program",
+          "meaning": "mở một chương trình",
+          "ipa": "/ˈoʊ.pən ə ˈproʊ.ɡræm/",
+          "example": "I can open a program"
+        },
+        {
+          "word": "load a file",
+          "meaning": "mở một tệp",
+          "ipa": "/loʊd ə faɪl/",
+          "example": "I can load a file"
+        },
+        {
+          "word": "a specific job",
+          "meaning": "một công việc cụ thể",
+          "ipa": "/ə spəˈsɪf.ɪk dʒɑːb/",
+          "example": "A program does a specific job"
+        },
+        {
+          "word": "far away",
+          "meaning": "ở xa",
+          "ipa": "/fɑːr əˈweɪ/",
+          "example": "People who are far away"
+        },
+        {
+          "word": "connect to",
+          "meaning": "kết nối với",
+          "ipa": "/kəˈnekt tuː/",
+          "example": "Connect the computer to the Internet"
+        },
+        {
+          "word": "plug into",
+          "meaning": "cắm vào",
+          "ipa": "/plʌɡ ˈɪn.tuː/",
+          "example": "Plug one end into the computer"
+        },
+        {
+          "word": "send information",
+          "meaning": "gửi thông tin",
+          "ipa": "/send ˌɪn.fɚˈmeɪ.ʃən/",
+          "example": "Send information to the printer"
+        },
+        {
+          "word": "wireless connection",
+          "meaning": "kết nối không dây",
+          "ipa": "/ˈwaɪr.ləs kəˈnek.ʃən/",
+          "example": "A wireless connection with a router"
+        },
+        {
+          "word": "send an email",
+          "meaning": "gửi email",
+          "ipa": "/send ən ˈiː.meɪl/",
+          "example": "I can send an email"
+        },
+        {
+          "word": "more than just",
+          "meaning": "nhiều hơn chỉ",
+          "ipa": "/mɔːr ðæn dʒʌst/",
+          "example": "More than just words"
+        },
+        {
+          "word": "stay organized",
+          "meaning": "sống ngăn nắp, có tổ chức",
+          "ipa": "/steɪ ˈɔːr.ɡə.naɪzd/",
+          "example": "It helps me stay organized"
+        },
+        {
+          "word": "important dates",
+          "meaning": "những ngày quan trọng",
+          "ipa": "/ɪmˈpɔːr.tənt deɪts/",
+          "example": "Remember important dates like birthdays"
+        },
+        {
+          "word": "set a reminder",
+          "meaning": "đặt lời nhắc",
+          "ipa": "/set ə rɪˈmaɪn.dɚ/",
+          "example": "I set reminders for myself"
+        }
+      ]
+    },
+    {
+      "id": "a2-emotions-feelings",
+      "kind": "static",
+      "title": "Lesson A2-7 : Emily's Emotions and Feelings",
+      "langId": "en",
+      "createdAt": 1795911428102,
+      "audioUrl": "lessons/voa/a2-emotions-feelings.mp3",
+      "duration": 136.405625,
+      "sentences": [
+        {
+          "id": "a2-emotions-feelings-1",
+          "text": "Hi, I am Emily.",
+          "subs": {
+            "vi": "Xin chào, mình là Emily."
+          },
+          "start": 0.38,
+          "end": 2.23
+        },
+        {
+          "id": "a2-emotions-feelings-2",
+          "text": "I am a university student",
+          "subs": {
+            "vi": "Mình là sinh viên đại học"
+          },
+          "start": 2.23,
+          "end": 3.86
+        },
+        {
+          "id": "a2-emotions-feelings-3",
+          "text": "and I love painting and spending time with my friends.",
+          "subs": {
+            "vi": "và mình thích vẽ tranh và dành thời gian cho bạn bè."
+          },
+          "start": 3.86,
+          "end": 6.62
+        },
+        {
+          "id": "a2-emotions-feelings-4",
+          "text": "Today, I want to tell you about the emotions and feelings",
+          "subs": {
+            "vi": "Hôm nay, mình muốn kể cho các bạn về những cảm xúc và cảm giác"
+          },
+          "start": 6.9,
+          "end": 9.84
+        },
+        {
+          "id": "a2-emotions-feelings-5",
+          "text": "that I feel in my everyday life.",
+          "subs": {
+            "vi": "mà mình trải qua trong cuộc sống hằng ngày."
+          },
+          "start": 9.84,
+          "end": 11.76
+        },
+        {
+          "id": "a2-emotions-feelings-6",
+          "text": "I feel excited",
+          "subs": {
+            "vi": "Mình cảm thấy hào hứng"
+          },
+          "start": 11.82,
+          "end": 13
+        },
+        {
+          "id": "a2-emotions-feelings-7",
+          "text": "when I see new things, go to new places, and meet new people.",
+          "subs": {
+            "vi": "khi thấy những điều mới, đến những nơi mới và gặp những người mới."
+          },
+          "start": 12.9,
+          "end": 16.7
+        },
+        {
+          "id": "a2-emotions-feelings-8",
+          "text": "Sometimes, I feel worried,",
+          "subs": {
+            "vi": "Đôi khi, mình cảm thấy lo lắng,"
+          },
+          "start": 17.06,
+          "end": 19.01
+        },
+        {
+          "id": "a2-emotions-feelings-9",
+          "text": "especially when I have a test at school.",
+          "subs": {
+            "vi": "nhất là khi có bài kiểm tra ở trường."
+          },
+          "start": 19.01,
+          "end": 21.14
+        },
+        {
+          "id": "a2-emotions-feelings-10",
+          "text": "I study hard,",
+          "subs": {
+            "vi": "Mình học chăm chỉ,"
+          },
+          "start": 21.28,
+          "end": 22.62
+        },
+        {
+          "id": "a2-emotions-feelings-11",
+          "text": "but I still feel nervous about the questions.",
+          "subs": {
+            "vi": "nhưng vẫn thấy hồi hộp về các câu hỏi."
+          },
+          "start": 22.62,
+          "end": 24.8
+        },
+        {
+          "id": "a2-emotions-feelings-12",
+          "text": "I also worry about my family,",
+          "subs": {
+            "vi": "Mình cũng lo cho gia đình,"
+          },
+          "start": 24.92,
+          "end": 26.91
+        },
+        {
+          "id": "a2-emotions-feelings-13",
+          "text": "especially when they are not feeling well.",
+          "subs": {
+            "vi": "nhất là khi mọi người không khỏe."
+          },
+          "start": 26.91,
+          "end": 29.03
+        },
+        {
+          "id": "a2-emotions-feelings-14",
+          "text": "There are times when I feel angry,",
+          "subs": {
+            "vi": "Có lúc mình cảm thấy tức giận,"
+          },
+          "start": 29.03,
+          "end": 31.29
+        },
+        {
+          "id": "a2-emotions-feelings-15",
+          "text": "like when someone is not nice to others.",
+          "subs": {
+            "vi": "như khi ai đó không tử tế với người khác."
+          },
+          "start": 31.29,
+          "end": 33.38
+        },
+        {
+          "id": "a2-emotions-feelings-16",
+          "text": "I believe that we should be respectful and kind to everyone.",
+          "subs": {
+            "vi": "Mình tin rằng chúng ta nên tôn trọng và tử tế với mọi người."
+          },
+          "start": 33.54,
+          "end": 36.78
+        },
+        {
+          "id": "a2-emotions-feelings-17",
+          "text": "I also get angry when I make a mistake.",
+          "subs": {
+            "vi": "Mình cũng tức giận khi mắc lỗi."
+          },
+          "start": 36.94,
+          "end": 39.18
+        },
+        {
+          "id": "a2-emotions-feelings-18",
+          "text": "I know it is normal to make mistakes,",
+          "subs": {
+            "vi": "Mình biết mắc lỗi là chuyện bình thường,"
+          },
+          "start": 39.3,
+          "end": 41.38
+        },
+        {
+          "id": "a2-emotions-feelings-19",
+          "text": "but it is still frustrating.",
+          "subs": {
+            "vi": "nhưng vẫn thấy bực bội."
+          },
+          "start": 41.38,
+          "end": 42.98
+        },
+        {
+          "id": "a2-emotions-feelings-20",
+          "text": "When I watch a scary movie, I feel frightened.",
+          "subs": {
+            "vi": "Khi xem phim kinh dị, mình cảm thấy sợ hãi."
+          },
+          "start": 43.24,
+          "end": 46.12
+        },
+        {
+          "id": "a2-emotions-feelings-21",
+          "text": "I know it is just a movie,",
+          "subs": {
+            "vi": "Mình biết đó chỉ là phim,"
+          },
+          "start": 46.2,
+          "end": 47.82
+        },
+        {
+          "id": "a2-emotions-feelings-22",
+          "text": "but I still get scared easily.",
+          "subs": {
+            "vi": "nhưng mình vẫn dễ bị hoảng sợ."
+          },
+          "start": 47.82,
+          "end": 49.7
+        },
+        {
+          "id": "a2-emotions-feelings-23",
+          "text": "One time, my parents surprised me with a birthday party.",
+          "subs": {
+            "vi": "Có một lần, bố mẹ làm mình bất ngờ với một bữa tiệc sinh nhật."
+          },
+          "start": 50.1,
+          "end": 53.5
+        },
+        {
+          "id": "a2-emotions-feelings-24",
+          "text": "I walked into the room",
+          "subs": {
+            "vi": "Mình bước vào phòng"
+          },
+          "start": 53.5,
+          "end": 54.84
+        },
+        {
+          "id": "a2-emotions-feelings-25",
+          "text": "and saw all my friends and family.",
+          "subs": {
+            "vi": "và thấy tất cả bạn bè và gia đình."
+          },
+          "start": 54.84,
+          "end": 56.42
+        },
+        {
+          "id": "a2-emotions-feelings-26",
+          "text": "I feel upset",
+          "subs": {
+            "vi": "Mình cảm thấy buồn bực"
+          },
+          "start": 56.42,
+          "end": 57.8
+        },
+        {
+          "id": "a2-emotions-feelings-27",
+          "text": "when I argue with my friends or when things do not go as planned.",
+          "subs": {
+            "vi": "khi cãi nhau với bạn bè hoặc khi mọi việc không diễn ra như kế hoạch."
+          },
+          "start": 57.8,
+          "end": 61.2
+        },
+        {
+          "id": "a2-emotions-feelings-28",
+          "text": "It is hard to feel happy all the time,",
+          "subs": {
+            "vi": "Thật khó để lúc nào cũng vui,"
+          },
+          "start": 61.44,
+          "end": 63.59
+        },
+        {
+          "id": "a2-emotions-feelings-29",
+          "text": "and sometimes we need to feel upset to understand our feelings better.",
+          "subs": {
+            "vi": "và đôi khi chúng ta cần cảm thấy buồn bực để hiểu cảm xúc của mình hơn."
+          },
+          "start": 63.59,
+          "end": 67.08
+        },
+        {
+          "id": "a2-emotions-feelings-30",
+          "text": "I am relaxed",
+          "subs": {
+            "vi": "Mình cảm thấy thư thái"
+          },
+          "start": 67.16,
+          "end": 68.2
+        },
+        {
+          "id": "a2-emotions-feelings-31",
+          "text": "when I am reading a good book or drinking a cup of hot chocolate on a rainy day.",
+          "subs": {
+            "vi": "khi đọc một cuốn sách hay hoặc uống một tách sô-cô-la nóng vào ngày mưa."
+          },
+          "start": 68.2,
+          "end": 72.26
+        },
+        {
+          "id": "a2-emotions-feelings-32",
+          "text": "It's a calm and peaceful feeling",
+          "subs": {
+            "vi": "Đó là cảm giác bình yên và êm đềm"
+          },
+          "start": 72.68,
+          "end": 74.58
+        },
+        {
+          "id": "a2-emotions-feelings-33",
+          "text": "that helps me enjoy the present moment.",
+          "subs": {
+            "vi": "giúp mình tận hưởng khoảnh khắc hiện tại."
+          },
+          "start": 74.58,
+          "end": 76.6
+        },
+        {
+          "id": "a2-emotions-feelings-34",
+          "text": "There are times when I feel proud.",
+          "subs": {
+            "vi": "Có lúc mình cảm thấy tự hào."
+          },
+          "start": 76.86,
+          "end": 78.84
+        },
+        {
+          "id": "a2-emotions-feelings-35",
+          "text": "This happens when I do something well, help others or finish a hard task at school.",
+          "subs": {
+            "vi": "Điều này xảy ra khi mình làm tốt một việc, giúp đỡ người khác hoặc hoàn thành một nhiệm vụ khó ở trường."
+          },
+          "start": 79.02,
+          "end": 83.97
+        },
+        {
+          "id": "a2-emotions-feelings-36",
+          "text": "I feel shy",
+          "subs": {
+            "vi": "Mình cảm thấy ngại ngùng"
+          },
+          "start": 83.97,
+          "end": 85.24
+        },
+        {
+          "id": "a2-emotions-feelings-37",
+          "text": "when I am around new people or in new places.",
+          "subs": {
+            "vi": "khi ở cạnh người mới hoặc ở những nơi mới."
+          },
+          "start": 85.24,
+          "end": 88.02
+        },
+        {
+          "id": "a2-emotions-feelings-38",
+          "text": "Meeting new friends or talking in front of many people can make me feel very shy.",
+          "subs": {
+            "vi": "Gặp bạn mới hoặc nói trước nhiều người có thể khiến mình rất ngại."
+          },
+          "start": 88.36,
+          "end": 92.72
+        },
+        {
+          "id": "a2-emotions-feelings-39",
+          "text": "When I don't understand something, I feel confused.",
+          "subs": {
+            "vi": "Khi không hiểu điều gì, mình cảm thấy bối rối."
+          },
+          "start": 93.04,
+          "end": 95.96
+        },
+        {
+          "id": "a2-emotions-feelings-40",
+          "text": "I usually ask someone to help me.",
+          "subs": {
+            "vi": "Mình thường nhờ ai đó giúp."
+          },
+          "start": 96.06,
+          "end": 98.28
+        },
+        {
+          "id": "a2-emotions-feelings-41",
+          "text": "Sometimes, I feel jealous.",
+          "subs": {
+            "vi": "Đôi khi, mình cảm thấy ghen tị."
+          },
+          "start": 98.28,
+          "end": 99.88
+        },
+        {
+          "id": "a2-emotions-feelings-42",
+          "text": "This feeling comes when someone has something I want.",
+          "subs": {
+            "vi": "Cảm giác này đến khi ai đó có thứ mình muốn."
+          },
+          "start": 99.96,
+          "end": 102.98
+        },
+        {
+          "id": "a2-emotions-feelings-43",
+          "text": "I feel jealous",
+          "subs": {
+            "vi": "Mình thấy ghen tị"
+          },
+          "start": 102.98,
+          "end": 103.9
+        },
+        {
+          "id": "a2-emotions-feelings-44",
+          "text": "when a friend gets a better grade or has a new car.",
+          "subs": {
+            "vi": "khi một người bạn được điểm cao hơn hoặc có xe mới."
+          },
+          "start": 103.9,
+          "end": 106.56
+        },
+        {
+          "id": "a2-emotions-feelings-45",
+          "text": "I try to remember to be happy with what I have.",
+          "subs": {
+            "vi": "Mình cố nhớ hài lòng với những gì mình có."
+          },
+          "start": 106.62,
+          "end": 109.45
+        },
+        {
+          "id": "a2-emotions-feelings-46",
+          "text": "I often feel thankful.",
+          "subs": {
+            "vi": "Mình thường cảm thấy biết ơn."
+          },
+          "start": 109.45,
+          "end": 110.84
+        },
+        {
+          "id": "a2-emotions-feelings-47",
+          "text": "When I see the good things in my life,",
+          "subs": {
+            "vi": "Khi mình thấy những điều tốt đẹp trong cuộc sống,"
+          },
+          "start": 110.84,
+          "end": 113.15
+        },
+        {
+          "id": "a2-emotions-feelings-48",
+          "text": "like my family, my health, and my friends.",
+          "subs": {
+            "vi": "như gia đình, sức khỏe và bạn bè."
+          },
+          "start": 113.15,
+          "end": 115.78
+        },
+        {
+          "id": "a2-emotions-feelings-49",
+          "text": "Being thankful helps me focus on the good things in my life.",
+          "subs": {
+            "vi": "Biết ơn giúp mình tập trung vào những điều tốt đẹp trong cuộc sống."
+          },
+          "start": 116.12,
+          "end": 119.44
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Voice of America",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "public domain"
+      },
+      "order": 6,
+      "vocab": [
+        {
+          "word": "excited",
+          "meaning": "hào hứng, phấn khích",
+          "ipa": "/ɪkˈsaɪ.t̬ɪd/",
+          "example": "I feel excited about new things"
+        },
+        {
+          "word": "worried",
+          "meaning": "lo lắng",
+          "ipa": "/ˈwɝː.id/",
+          "example": "Sometimes, I feel worried"
+        },
+        {
+          "word": "nervous",
+          "meaning": "hồi hộp, lo lắng",
+          "ipa": "/ˈnɝː.vəs/",
+          "example": "I still feel nervous"
+        },
+        {
+          "word": "angry",
+          "meaning": "tức giận",
+          "ipa": "/ˈæŋ.ɡri/",
+          "example": "I feel angry sometimes"
+        },
+        {
+          "word": "frustrating",
+          "meaning": "gây bực bội",
+          "ipa": "/ˈfrʌs.treɪ.t̬ɪŋ/",
+          "example": "It is still frustrating"
+        },
+        {
+          "word": "frightened",
+          "meaning": "sợ hãi",
+          "ipa": "/ˈfraɪ.tn̩d/",
+          "example": "A scary movie makes me frightened"
+        },
+        {
+          "word": "scared",
+          "meaning": "sợ, hoảng sợ",
+          "ipa": "/skerd/",
+          "example": "I still get scared easily"
+        },
+        {
+          "word": "upset",
+          "meaning": "buồn bực, khó chịu",
+          "ipa": "/ʌpˈset/",
+          "example": "I feel upset when I argue"
+        },
+        {
+          "word": "relaxed",
+          "meaning": "thư thái, thoải mái",
+          "ipa": "/rɪˈlækst/",
+          "example": "I am relaxed when reading"
+        },
+        {
+          "word": "peaceful",
+          "meaning": "bình yên",
+          "ipa": "/ˈpiːs.fəl/",
+          "example": "It's a peaceful feeling"
+        },
+        {
+          "word": "proud",
+          "meaning": "tự hào",
+          "ipa": "/praʊd/",
+          "example": "There are times I feel proud"
+        },
+        {
+          "word": "shy",
+          "meaning": "ngại ngùng, nhút nhát",
+          "ipa": "/ʃaɪ/",
+          "example": "I feel shy around new people"
+        },
+        {
+          "word": "confused",
+          "meaning": "bối rối, khó hiểu",
+          "ipa": "/kənˈfjuːzd/",
+          "example": "I feel confused sometimes"
+        },
+        {
+          "word": "jealous",
+          "meaning": "ghen tị",
+          "ipa": "/ˈdʒel.əs/",
+          "example": "Sometimes, I feel jealous"
+        },
+        {
+          "word": "thankful",
+          "meaning": "biết ơn",
+          "ipa": "/ˈθæŋk.fəl/",
+          "example": "I often feel thankful"
+        },
+        {
+          "word": "respectful",
+          "meaning": "tôn trọng, lễ phép",
+          "ipa": "/rɪˈspekt.fəl/",
+          "example": "We should be respectful and kind"
+        },
+        {
+          "word": "mistake",
+          "meaning": "lỗi, sai lầm",
+          "ipa": "/mɪˈsteɪk/",
+          "example": "It is normal to make mistakes"
+        },
+        {
+          "word": "argue",
+          "meaning": "cãi nhau, tranh cãi",
+          "ipa": "/ˈɑːr.ɡjuː/",
+          "example": "Do not argue with friends"
+        },
+        {
+          "word": "grade",
+          "meaning": "điểm số",
+          "ipa": "/ɡreɪd/",
+          "example": "A friend gets a better grade"
+        },
+        {
+          "word": "surprise",
+          "meaning": "làm ngạc nhiên",
+          "ipa": "/sərˈpraɪz/",
+          "example": "They surprised me with a party"
+        },
+        {
+          "word": "moment",
+          "meaning": "khoảnh khắc",
+          "ipa": "/ˈmoʊ.mənt/",
+          "example": "Enjoy the present moment"
+        },
+        {
+          "word": "spend time with",
+          "meaning": "dành thời gian cho",
+          "ipa": "/spend taɪm wɪð/",
+          "example": "Spending time with my friends"
+        },
+        {
+          "word": "meet new people",
+          "meaning": "gặp gỡ người mới",
+          "ipa": "/miːt nuː ˈpiː.pəl/",
+          "example": "I love to meet new people"
+        },
+        {
+          "word": "have a test",
+          "meaning": "có bài kiểm tra",
+          "ipa": "/hæv ə test/",
+          "example": "I have a test at school"
+        },
+        {
+          "word": "study hard",
+          "meaning": "học chăm chỉ",
+          "ipa": "/ˈstʌd.i hɑːrd/",
+          "example": "I study hard every day"
+        },
+        {
+          "word": "worry about",
+          "meaning": "lo lắng về",
+          "ipa": "/ˈwɝː.i əˈbaʊt/",
+          "example": "I worry about my family"
+        },
+        {
+          "word": "not feeling well",
+          "meaning": "không khỏe",
+          "ipa": "/nɑːt ˈfiː.lɪŋ wel/",
+          "example": "They are not feeling well"
+        },
+        {
+          "word": "get angry",
+          "meaning": "nổi giận",
+          "ipa": "/ɡet ˈæŋ.ɡri/",
+          "example": "I also get angry sometimes"
+        },
+        {
+          "word": "make a mistake",
+          "meaning": "mắc lỗi",
+          "ipa": "/meɪk ə mɪˈsteɪk/",
+          "example": "I make a mistake sometimes"
+        },
+        {
+          "word": "go as planned",
+          "meaning": "diễn ra như kế hoạch",
+          "ipa": "/ɡoʊ æz plænd/",
+          "example": "Things do not go as planned"
+        },
+        {
+          "word": "all the time",
+          "meaning": "lúc nào cũng, mọi lúc",
+          "ipa": "/ɔːl ðə taɪm/",
+          "example": "Happy all the time"
+        },
+        {
+          "word": "understand our feelings",
+          "meaning": "hiểu cảm xúc của mình",
+          "ipa": "/ˌʌn.dɚˈstænd aʊr ˈfiː.lɪŋz/",
+          "example": "Understand our feelings better"
+        },
+        {
+          "word": "a cup of hot chocolate",
+          "meaning": "một tách sô-cô-la nóng",
+          "ipa": "/ə kʌp əv hɑːt ˈtʃɑːk.lət/",
+          "example": "Drinking a cup of hot chocolate"
+        },
+        {
+          "word": "enjoy the present moment",
+          "meaning": "tận hưởng khoảnh khắc hiện tại",
+          "ipa": "/ɪnˈdʒɔɪ ðə ˈprez.ənt ˈmoʊ.mənt/",
+          "example": "Enjoy the present moment"
+        },
+        {
+          "word": "in front of",
+          "meaning": "trước mặt, trước",
+          "ipa": "/ɪn ˈfrʌnt əv/",
+          "example": "Talk in front of many people"
+        },
+        {
+          "word": "ask someone to help",
+          "meaning": "nhờ ai đó giúp",
+          "ipa": "/æsk ˈsʌm.wʌn tə help/",
+          "example": "I ask someone to help me"
+        },
+        {
+          "word": "be happy with",
+          "meaning": "hài lòng với",
+          "ipa": "/bi ˈhæp.i wɪð/",
+          "example": "Be happy with what I have"
+        },
+        {
+          "word": "focus on",
+          "meaning": "tập trung vào",
+          "ipa": "/ˈfoʊ.kəs ɑːn/",
+          "example": "Focus on the good things"
+        }
+      ]
+    },
+    {
+      "id": "a2-housing-and-furniture",
+      "kind": "static",
+      "title": "Lesson A2-8 : Anthony's House",
+      "langId": "en",
+      "createdAt": 1795911497941,
+      "audioUrl": "lessons/voa/a2-housing-and-furniture.mp3",
+      "duration": 172.988667,
+      "sentences": [
+        {
+          "id": "a2-housing-and-furniture-1",
+          "text": "Hello, I am Anthony.",
+          "subs": {
+            "vi": "Xin chào, mình là Anthony."
+          },
+          "start": 0,
+          "end": 1.58
+        },
+        {
+          "id": "a2-housing-and-furniture-2",
+          "text": "Today, I want to talk about my house.",
+          "subs": {
+            "vi": "Hôm nay, mình muốn nói về ngôi nhà của mình."
+          },
+          "start": 1.64,
+          "end": 4.14
+        },
+        {
+          "id": "a2-housing-and-furniture-3",
+          "text": "My house has many rooms.",
+          "subs": {
+            "vi": "Nhà mình có nhiều phòng."
+          },
+          "start": 4.68,
+          "end": 6.48
+        },
+        {
+          "id": "a2-housing-and-furniture-4",
+          "text": "When you enter my house,",
+          "subs": {
+            "vi": "Khi bạn bước vào nhà mình,"
+          },
+          "start": 6.84,
+          "end": 8.28
+        },
+        {
+          "id": "a2-housing-and-furniture-5",
+          "text": "you first see the living room.",
+          "subs": {
+            "vi": "bạn thấy phòng khách đầu tiên."
+          },
+          "start": 8.28,
+          "end": 10
+        },
+        {
+          "id": "a2-housing-and-furniture-6",
+          "text": "It is a large and comfortable room with big windows.",
+          "subs": {
+            "vi": "Đó là một căn phòng rộng và thoải mái với những ô cửa sổ lớn."
+          },
+          "start": 10,
+          "end": 13.04
+        },
+        {
+          "id": "a2-housing-and-furniture-7",
+          "text": "The living room has a white sofa and a big armchair.",
+          "subs": {
+            "vi": "Phòng khách có một chiếc ghế sofa trắng và một chiếc ghế bành lớn."
+          },
+          "start": 13.66,
+          "end": 17.04
+        },
+        {
+          "id": "a2-housing-and-furniture-8",
+          "text": "There is also a TV on a wooden stand.",
+          "subs": {
+            "vi": "Cũng có một chiếc TV đặt trên kệ gỗ."
+          },
+          "start": 17.1,
+          "end": 19.67
+        },
+        {
+          "id": "a2-housing-and-furniture-9",
+          "text": "I like to watch movies and play video games",
+          "subs": {
+            "vi": "Mình thích xem phim và chơi trò chơi điện tử"
+          },
+          "start": 19.67,
+          "end": 22.4
+        },
+        {
+          "id": "a2-housing-and-furniture-10",
+          "text": "with my friends and family in the living room.",
+          "subs": {
+            "vi": "với bạn bè và gia đình trong phòng khách."
+          },
+          "start": 22.26,
+          "end": 24.52
+        },
+        {
+          "id": "a2-housing-and-furniture-11",
+          "text": "Sometimes, we also sit on the floor on a soft carpet.",
+          "subs": {
+            "vi": "Đôi khi, chúng mình cũng ngồi trên sàn, trên một tấm thảm mềm."
+          },
+          "start": 25.12,
+          "end": 29.04
+        },
+        {
+          "id": "a2-housing-and-furniture-12",
+          "text": "Next to the living room is the kitchen.",
+          "subs": {
+            "vi": "Bên cạnh phòng khách là nhà bếp."
+          },
+          "start": 29.82,
+          "end": 32.03
+        },
+        {
+          "id": "a2-housing-and-furniture-13",
+          "text": "My mother cooks delicious food in the kitchen.",
+          "subs": {
+            "vi": "Mẹ mình nấu những món ăn ngon trong bếp."
+          },
+          "start": 32.03,
+          "end": 34.74
+        },
+        {
+          "id": "a2-housing-and-furniture-14",
+          "text": "There is a big refrigerator, a stove, and a dishwasher.",
+          "subs": {
+            "vi": "Có một chiếc tủ lạnh lớn, một cái bếp và một máy rửa chén."
+          },
+          "start": 34.86,
+          "end": 38.28
+        },
+        {
+          "id": "a2-housing-and-furniture-15",
+          "text": "On the kitchen counter, there is a microwave, a toaster, and a coffee machine.",
+          "subs": {
+            "vi": "Trên mặt bàn bếp có một lò vi sóng, một máy nướng bánh mì và một máy pha cà phê."
+          },
+          "start": 39.08,
+          "end": 44.22
+        },
+        {
+          "id": "a2-housing-and-furniture-16",
+          "text": "We also have a dining table with six chairs",
+          "subs": {
+            "vi": "Chúng mình cũng có một bàn ăn với sáu chiếc ghế"
+          },
+          "start": 44.84,
+          "end": 47.7
+        },
+        {
+          "id": "a2-housing-and-furniture-17",
+          "text": "where we eat our meals together.",
+          "subs": {
+            "vi": "nơi cả nhà cùng ăn các bữa ăn."
+          },
+          "start": 47.7,
+          "end": 49.66
+        },
+        {
+          "id": "a2-housing-and-furniture-18",
+          "text": "My favorite time in the kitchen is when we have breakfast in the morning.",
+          "subs": {
+            "vi": "Khoảng thời gian mình thích nhất trong bếp là khi cả nhà ăn sáng vào buổi sáng."
+          },
+          "start": 50.14,
+          "end": 54.1
+        },
+        {
+          "id": "a2-housing-and-furniture-19",
+          "text": "I love the smell of fresh coffee and toast.",
+          "subs": {
+            "vi": "Mình thích mùi cà phê tươi và bánh mì nướng."
+          },
+          "start": 54.1,
+          "end": 57.48
+        },
+        {
+          "id": "a2-housing-and-furniture-20",
+          "text": "We have three bedrooms in our house.",
+          "subs": {
+            "vi": "Nhà mình có ba phòng ngủ."
+          },
+          "start": 57.48,
+          "end": 60.46
+        },
+        {
+          "id": "a2-housing-and-furniture-21",
+          "text": "My bedroom is small",
+          "subs": {
+            "vi": "Phòng ngủ của mình nhỏ"
+          },
+          "start": 60.46,
+          "end": 62.1
+        },
+        {
+          "id": "a2-housing-and-furniture-22",
+          "text": "and there is a comfortable bed with blue sheets and a big pillow.",
+          "subs": {
+            "vi": "và có một chiếc giường thoải mái với ga trải giường màu xanh dương và một chiếc gối lớn."
+          },
+          "start": 62.1,
+          "end": 65.76
+        },
+        {
+          "id": "a2-housing-and-furniture-23",
+          "text": "It also has a wooden wardrobe",
+          "subs": {
+            "vi": "Phòng còn có một tủ quần áo bằng gỗ"
+          },
+          "start": 65.76,
+          "end": 68.7
+        },
+        {
+          "id": "a2-housing-and-furniture-24",
+          "text": "where I keep my clothes.",
+          "subs": {
+            "vi": "nơi mình để quần áo."
+          },
+          "start": 68.7,
+          "end": 70.08
+        },
+        {
+          "id": "a2-housing-and-furniture-25",
+          "text": "On the wall, there is a picture of a beautiful beach.",
+          "subs": {
+            "vi": "Trên tường có một bức tranh về một bãi biển đẹp."
+          },
+          "start": 70.08,
+          "end": 74.1
+        },
+        {
+          "id": "a2-housing-and-furniture-26",
+          "text": "My sister's bedroom is next to mine.",
+          "subs": {
+            "vi": "Phòng ngủ của chị gái mình ở cạnh phòng mình."
+          },
+          "start": 74.1,
+          "end": 77.52
+        },
+        {
+          "id": "a2-housing-and-furniture-27",
+          "text": "She has a pink bed and a white desk.",
+          "subs": {
+            "vi": "Chị có một chiếc giường màu hồng và một cái bàn làm việc màu trắng."
+          },
+          "start": 77.62,
+          "end": 79.9
+        },
+        {
+          "id": "a2-housing-and-furniture-28",
+          "text": "She loves to draw and paint.",
+          "subs": {
+            "vi": "Chị thích vẽ và tô màu."
+          },
+          "start": 80.5,
+          "end": 82.46
+        },
+        {
+          "id": "a2-housing-and-furniture-29",
+          "text": "On her walls, she has posters of her favorite bands and movies.",
+          "subs": {
+            "vi": "Trên tường phòng chị có áp phích về các ban nhạc và bộ phim yêu thích."
+          },
+          "start": 82.48,
+          "end": 86.28
+        },
+        {
+          "id": "a2-housing-and-furniture-30",
+          "text": "Sometimes, we do our homework together in her room.",
+          "subs": {
+            "vi": "Đôi khi, chúng mình làm bài tập về nhà cùng nhau trong phòng chị."
+          },
+          "start": 86.5,
+          "end": 89.26
+        },
+        {
+          "id": "a2-housing-and-furniture-31",
+          "text": "My parents' bedroom is the largest.",
+          "subs": {
+            "vi": "Phòng ngủ của bố mẹ mình là phòng lớn nhất."
+          },
+          "start": 89.82,
+          "end": 91.96
+        },
+        {
+          "id": "a2-housing-and-furniture-32",
+          "text": "There is a desk with a computer and a big wardrobe.",
+          "subs": {
+            "vi": "Có một chiếc bàn với máy tính và một tủ quần áo lớn."
+          },
+          "start": 91.96,
+          "end": 95.14
+        },
+        {
+          "id": "a2-housing-and-furniture-33",
+          "text": "My parents like to read,",
+          "subs": {
+            "vi": "Bố mẹ mình thích đọc sách,"
+          },
+          "start": 95.76,
+          "end": 97.28
+        },
+        {
+          "id": "a2-housing-and-furniture-34",
+          "text": "so they have many books on their shelves.",
+          "subs": {
+            "vi": "nên họ có nhiều sách trên kệ."
+          },
+          "start": 97.28,
+          "end": 99.44
+        },
+        {
+          "id": "a2-housing-and-furniture-35",
+          "text": "They also have a small balcony with two chairs",
+          "subs": {
+            "vi": "Họ cũng có một ban công nhỏ với hai chiếc ghế"
+          },
+          "start": 99.96,
+          "end": 102.66
+        },
+        {
+          "id": "a2-housing-and-furniture-36",
+          "text": "where they sit and drink tea in the evening.",
+          "subs": {
+            "vi": "nơi họ ngồi uống trà vào buổi tối."
+          },
+          "start": 102.66,
+          "end": 104.94
+        },
+        {
+          "id": "a2-housing-and-furniture-37",
+          "text": "We have two bathrooms in our house.",
+          "subs": {
+            "vi": "Nhà mình có hai phòng tắm."
+          },
+          "start": 105.36,
+          "end": 107.86
+        },
+        {
+          "id": "a2-housing-and-furniture-38",
+          "text": "The main bathroom is big",
+          "subs": {
+            "vi": "Phòng tắm chính rộng"
+          },
+          "start": 107.96,
+          "end": 109.38
+        },
+        {
+          "id": "a2-housing-and-furniture-39",
+          "text": "and has a bathtub, a shower, a sink, and a toilet.",
+          "subs": {
+            "vi": "và có bồn tắm, vòi sen, bồn rửa mặt và bồn cầu."
+          },
+          "start": 109.38,
+          "end": 113.18
+        },
+        {
+          "id": "a2-housing-and-furniture-40",
+          "text": "The second bathroom is smaller",
+          "subs": {
+            "vi": "Phòng tắm thứ hai nhỏ hơn"
+          },
+          "start": 113.9,
+          "end": 115.52
+        },
+        {
+          "id": "a2-housing-and-furniture-41",
+          "text": "and has only a sink and a toilet.",
+          "subs": {
+            "vi": "và chỉ có bồn rửa mặt và bồn cầu."
+          },
+          "start": 115.52,
+          "end": 117.92
+        },
+        {
+          "id": "a2-housing-and-furniture-42",
+          "text": "We share the main bathroom,",
+          "subs": {
+            "vi": "Chúng mình dùng chung phòng tắm chính,"
+          },
+          "start": 118.54,
+          "end": 120.15
+        },
+        {
+          "id": "a2-housing-and-furniture-43",
+          "text": "but my parents use the smaller one.",
+          "subs": {
+            "vi": "nhưng bố mẹ mình dùng phòng nhỏ hơn."
+          },
+          "start": 120.15,
+          "end": 122.3
+        },
+        {
+          "id": "a2-housing-and-furniture-44",
+          "text": "I like to take long, warm baths in the bathtub and relax.",
+          "subs": {
+            "vi": "Mình thích ngâm mình lâu trong bồn nước ấm và thư giãn."
+          },
+          "start": 122.88,
+          "end": 126.86
+        },
+        {
+          "id": "a2-housing-and-furniture-45",
+          "text": "Outside our house, we have a beautiful garden.",
+          "subs": {
+            "vi": "Bên ngoài nhà, chúng mình có một khu vườn đẹp."
+          },
+          "start": 127.74,
+          "end": 130.66
+        },
+        {
+          "id": "a2-housing-and-furniture-46",
+          "text": "There are many colorful flowers and green plants.",
+          "subs": {
+            "vi": "Có nhiều hoa nhiều màu và cây xanh."
+          },
+          "start": 131.12,
+          "end": 133.88
+        },
+        {
+          "id": "a2-housing-and-furniture-47",
+          "text": "We also have a small vegetable garden",
+          "subs": {
+            "vi": "Chúng mình cũng có một vườn rau nhỏ"
+          },
+          "start": 133.88,
+          "end": 136.3
+        },
+        {
+          "id": "a2-housing-and-furniture-48",
+          "text": "where we grow tomatoes, carrots and lettuce.",
+          "subs": {
+            "vi": "nơi trồng cà chua, cà rốt và rau diếp."
+          },
+          "start": 136.3,
+          "end": 139.48
+        },
+        {
+          "id": "a2-housing-and-furniture-49",
+          "text": "My father and I often work in the garden together.",
+          "subs": {
+            "vi": "Bố mình và mình thường làm việc trong vườn cùng nhau."
+          },
+          "start": 140.5,
+          "end": 143.3
+        },
+        {
+          "id": "a2-housing-and-furniture-50",
+          "text": "I love my house",
+          "subs": {
+            "vi": "Mình yêu ngôi nhà của mình"
+          },
+          "start": 143.32,
+          "end": 144.5
+        },
+        {
+          "id": "a2-housing-and-furniture-51",
+          "text": "because it is a place where I feel happy and safe.",
+          "subs": {
+            "vi": "vì đó là nơi mình cảm thấy vui vẻ và an toàn."
+          },
+          "start": 144.5,
+          "end": 147.78
+        },
+        {
+          "id": "a2-housing-and-furniture-52",
+          "text": "I spend time with my family, play with my cat,",
+          "subs": {
+            "vi": "Mình dành thời gian cho gia đình, chơi với mèo"
+          },
+          "start": 148.34,
+          "end": 151.61
+        },
+        {
+          "id": "a2-housing-and-furniture-53",
+          "text": "and do many activities together.",
+          "subs": {
+            "vi": "và cùng làm nhiều hoạt động."
+          },
+          "start": 151.61,
+          "end": 153.52
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Voice of America",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "public domain"
+      },
+      "order": 6,
+      "vocab": [
+        {
+          "word": "living room",
+          "meaning": "phòng khách",
+          "ipa": "/ˈlɪv.ɪŋ ruːm/",
+          "example": "I watch movies in the living room"
+        },
+        {
+          "word": "sofa",
+          "meaning": "ghế sofa",
+          "ipa": "/ˈsoʊ.fə/",
+          "example": "The living room has a sofa"
+        },
+        {
+          "word": "armchair",
+          "meaning": "ghế bành",
+          "ipa": "/ˈɑːrm.tʃer/",
+          "example": "There is a big armchair"
+        },
+        {
+          "word": "carpet",
+          "meaning": "tấm thảm",
+          "ipa": "/ˈkɑːr.pɪt/",
+          "example": "We sit on a soft carpet"
+        },
+        {
+          "word": "kitchen",
+          "meaning": "nhà bếp",
+          "ipa": "/ˈkɪtʃ.ən/",
+          "example": "My mother cooks in the kitchen"
+        },
+        {
+          "word": "refrigerator",
+          "meaning": "tủ lạnh",
+          "ipa": "/rɪˈfrɪdʒ.ɚ.eɪ.t̬ɚ/",
+          "example": "There is a big refrigerator"
+        },
+        {
+          "word": "stove",
+          "meaning": "bếp nấu",
+          "ipa": "/stoʊv/",
+          "example": "A stove in the kitchen"
+        },
+        {
+          "word": "dishwasher",
+          "meaning": "máy rửa chén",
+          "ipa": "/ˈdɪʃˌwɑː.ʃɚ/",
+          "example": "We have a dishwasher"
+        },
+        {
+          "word": "microwave",
+          "meaning": "lò vi sóng",
+          "ipa": "/ˈmaɪ.krə.weɪv/",
+          "example": "A microwave on the counter"
+        },
+        {
+          "word": "toaster",
+          "meaning": "máy nướng bánh mì",
+          "ipa": "/ˈtoʊ.stɚ/",
+          "example": "A toaster and a coffee machine"
+        },
+        {
+          "word": "bedroom",
+          "meaning": "phòng ngủ",
+          "ipa": "/ˈbed.ruːm/",
+          "example": "We have three bedrooms"
+        },
+        {
+          "word": "wardrobe",
+          "meaning": "tủ quần áo",
+          "ipa": "/ˈwɔːr.droʊb/",
+          "example": "A wooden wardrobe for my clothes"
+        },
+        {
+          "word": "pillow",
+          "meaning": "cái gối",
+          "ipa": "/ˈpɪl.oʊ/",
+          "example": "A bed with a big pillow"
+        },
+        {
+          "word": "shelf",
+          "meaning": "kệ, giá sách (số nhiều: shelves)",
+          "ipa": "/ʃelf/",
+          "example": "Many books on their shelves"
+        },
+        {
+          "word": "balcony",
+          "meaning": "ban công",
+          "ipa": "/ˈbæl.kə.ni/",
+          "example": "A small balcony with two chairs"
+        },
+        {
+          "word": "bathroom",
+          "meaning": "phòng tắm",
+          "ipa": "/ˈbæθ.ruːm/",
+          "example": "We have two bathrooms"
+        },
+        {
+          "word": "bathtub",
+          "meaning": "bồn tắm",
+          "ipa": "/ˈbæθ.tʌb/",
+          "example": "I relax in the bathtub"
+        },
+        {
+          "word": "shower",
+          "meaning": "vòi sen",
+          "ipa": "/ˈʃaʊ.ɚ/",
+          "example": "The bathroom has a shower"
+        },
+        {
+          "word": "sink",
+          "meaning": "bồn rửa",
+          "ipa": "/sɪŋk/",
+          "example": "Only a sink and a toilet"
+        },
+        {
+          "word": "garden",
+          "meaning": "khu vườn",
+          "ipa": "/ˈɡɑːr.dn̩/",
+          "example": "We have a beautiful garden"
+        },
+        {
+          "word": "vegetable",
+          "meaning": "rau củ",
+          "ipa": "/ˈvedʒ.tə.bəl/",
+          "example": "A small vegetable garden"
+        },
+        {
+          "word": "lettuce",
+          "meaning": "rau diếp",
+          "ipa": "/ˈlet̬.ɪs/",
+          "example": "We grow tomatoes and lettuce"
+        },
+        {
+          "word": "enter the house",
+          "meaning": "bước vào nhà",
+          "ipa": "/ˈen.t̬ɚ ðə haʊs/",
+          "example": "When you enter my house"
+        },
+        {
+          "word": "next to",
+          "meaning": "bên cạnh",
+          "ipa": "/ˈnekst tuː/",
+          "example": "Next to the living room"
+        },
+        {
+          "word": "play video games",
+          "meaning": "chơi trò chơi điện tử",
+          "ipa": "/pleɪ ˈvɪd.i.oʊ ɡeɪmz/",
+          "example": "I play video games with friends"
+        },
+        {
+          "word": "sit on the floor",
+          "meaning": "ngồi trên sàn",
+          "ipa": "/sɪt ɑːn ðə flɔːr/",
+          "example": "We sit on the floor"
+        },
+        {
+          "word": "dining table",
+          "meaning": "bàn ăn",
+          "ipa": "/ˈdaɪ.nɪŋ ˌteɪ.bəl/",
+          "example": "A dining table with six chairs"
+        },
+        {
+          "word": "coffee machine",
+          "meaning": "máy pha cà phê",
+          "ipa": "/ˈkɑː.fi məˌʃiːn/",
+          "example": "A coffee machine on the counter"
+        },
+        {
+          "word": "have breakfast",
+          "meaning": "ăn sáng",
+          "ipa": "/hæv ˈbrek.fəst/",
+          "example": "We have breakfast in the morning"
+        },
+        {
+          "word": "the smell of",
+          "meaning": "mùi của",
+          "ipa": "/ðə smel əv/",
+          "example": "I love the smell of coffee"
+        },
+        {
+          "word": "keep my clothes",
+          "meaning": "để quần áo của mình",
+          "ipa": "/kiːp maɪ kloʊðz/",
+          "example": "I keep my clothes there"
+        },
+        {
+          "word": "on the wall",
+          "meaning": "trên tường",
+          "ipa": "/ɑːn ðə wɔːl/",
+          "example": "A picture on the wall"
+        },
+        {
+          "word": "do homework together",
+          "meaning": "làm bài tập cùng nhau",
+          "ipa": "/duː ˈhoʊm.wɜːrk təˈɡeð.ɚ/",
+          "example": "We do our homework together"
+        },
+        {
+          "word": "take a bath",
+          "meaning": "tắm bồn, ngâm bồn tắm",
+          "ipa": "/teɪk ə bæθ/",
+          "example": "I like to take a bath"
+        },
+        {
+          "word": "share the bathroom",
+          "meaning": "dùng chung phòng tắm",
+          "ipa": "/ʃer ðə ˈbæθ.ruːm/",
+          "example": "We share the main bathroom"
+        },
+        {
+          "word": "grow tomatoes",
+          "meaning": "trồng cà chua",
+          "ipa": "/ɡroʊ təˈmeɪ.t̬oʊz/",
+          "example": "We grow tomatoes and carrots"
+        },
+        {
+          "word": "work in the garden",
+          "meaning": "làm việc trong vườn",
+          "ipa": "/wɝːk ɪn ðə ˈɡɑːr.dn̩/",
+          "example": "We often work in the garden"
+        },
+        {
+          "word": "feel happy and safe",
+          "meaning": "cảm thấy vui vẻ và an toàn",
+          "ipa": "/fiːl ˈhæp.i ænd seɪf/",
+          "example": "I feel happy and safe"
+        },
+        {
+          "word": "spend time with family",
+          "meaning": "dành thời gian cho gia đình",
+          "ipa": "/spend taɪm wɪð ˈfæm.əl.i/",
+          "example": "I spend time with my family"
+        }
+      ]
+    },
+    {
+      "id": "a2-health-wellness",
+      "kind": "static",
+      "title": "Lesson A2-9 : Kimberly's Health and Wellness",
+      "langId": "en",
+      "createdAt": 1795911573831,
+      "audioUrl": "lessons/voa/a2-health-wellness.mp3",
+      "duration": 193.294521,
+      "sentences": [
+        {
+          "id": "a2-health-wellness-1",
+          "text": "My name is Kimberly.",
+          "subs": {
+            "vi": "Mình tên là Kimberly."
+          },
+          "start": 0,
+          "end": 2.24
+        },
+        {
+          "id": "a2-health-wellness-2",
+          "text": "Today, I am here to talk about health and wellness.",
+          "subs": {
+            "vi": "Hôm nay, mình ở đây để nói về sức khỏe và sự khỏe mạnh toàn diện."
+          },
+          "start": 2.52,
+          "end": 5.58
+        },
+        {
+          "id": "a2-health-wellness-3",
+          "text": "It is important to take care of our bodies and minds.",
+          "subs": {
+            "vi": "Chăm sóc cơ thể và tinh thần của chúng ta là điều quan trọng."
+          },
+          "start": 6.24,
+          "end": 9.54
+        },
+        {
+          "id": "a2-health-wellness-4",
+          "text": "When we are healthy, we feel good and enjoy life.",
+          "subs": {
+            "vi": "Khi khỏe mạnh, chúng ta cảm thấy tốt và tận hưởng cuộc sống."
+          },
+          "start": 9.64,
+          "end": 13.02
+        },
+        {
+          "id": "a2-health-wellness-5",
+          "text": "I will share some easy tips that you can use every day.",
+          "subs": {
+            "vi": "Mình sẽ chia sẻ một vài mẹo đơn giản mà bạn có thể dùng mỗi ngày."
+          },
+          "start": 13.38,
+          "end": 17.3
+        },
+        {
+          "id": "a2-health-wellness-6",
+          "text": "First, we need to eat good food.",
+          "subs": {
+            "vi": "Trước hết, chúng ta cần ăn uống lành mạnh."
+          },
+          "start": 18,
+          "end": 20.72
+        },
+        {
+          "id": "a2-health-wellness-7",
+          "text": "This means eating fruits, vegetables, proteins, and grains.",
+          "subs": {
+            "vi": "Điều này nghĩa là ăn trái cây, rau củ, chất đạm và ngũ cốc."
+          },
+          "start": 20.76,
+          "end": 24.84
+        },
+        {
+          "id": "a2-health-wellness-8",
+          "text": "Fruits and vegetables give us vitamins and minerals.",
+          "subs": {
+            "vi": "Trái cây và rau củ cho chúng ta vitamin và khoáng chất."
+          },
+          "start": 25.3,
+          "end": 28.68
+        },
+        {
+          "id": "a2-health-wellness-9",
+          "text": "These help our bodies work well.",
+          "subs": {
+            "vi": "Những thứ này giúp cơ thể hoạt động tốt."
+          },
+          "start": 28.92,
+          "end": 31.04
+        },
+        {
+          "id": "a2-health-wellness-10",
+          "text": "Proteins, like meat, fish, and beans, help build muscles.",
+          "subs": {
+            "vi": "Chất đạm, như thịt, cá và đậu, giúp xây dựng cơ bắp."
+          },
+          "start": 31.72,
+          "end": 35.84
+        },
+        {
+          "id": "a2-health-wellness-11",
+          "text": "Grains, like rice and bread, give us energy.",
+          "subs": {
+            "vi": "Ngũ cốc, như gạo và bánh mì, cho chúng ta năng lượng."
+          },
+          "start": 36.78,
+          "end": 39.56
+        },
+        {
+          "id": "a2-health-wellness-12",
+          "text": "It is good to eat different colors of fruits and vegetables.",
+          "subs": {
+            "vi": "Ăn nhiều màu sắc khác nhau của trái cây và rau củ là điều tốt."
+          },
+          "start": 40.08,
+          "end": 43.24
+        },
+        {
+          "id": "a2-health-wellness-13",
+          "text": "This way, we get many types of vitamins and minerals.",
+          "subs": {
+            "vi": "Như vậy, chúng ta nhận được nhiều loại vitamin và khoáng chất."
+          },
+          "start": 43.24,
+          "end": 46.4
+        },
+        {
+          "id": "a2-health-wellness-14",
+          "text": "We should also eat smaller portions.",
+          "subs": {
+            "vi": "Chúng ta cũng nên ăn những khẩu phần nhỏ hơn."
+          },
+          "start": 47.1,
+          "end": 49.38
+        },
+        {
+          "id": "a2-health-wellness-15",
+          "text": "Eating too much can make us feel sick or gain weight.",
+          "subs": {
+            "vi": "Ăn quá nhiều có thể khiến chúng ta thấy khó chịu hoặc tăng cân."
+          },
+          "start": 49.44,
+          "end": 52.62
+        },
+        {
+          "id": "a2-health-wellness-16",
+          "text": "Next, we must drink water.",
+          "subs": {
+            "vi": "Tiếp theo, chúng ta phải uống nước."
+          },
+          "start": 53.06,
+          "end": 55.8
+        },
+        {
+          "id": "a2-health-wellness-17",
+          "text": "Water is very important for our bodies.",
+          "subs": {
+            "vi": "Nước rất quan trọng đối với cơ thể."
+          },
+          "start": 56.12,
+          "end": 58.64
+        },
+        {
+          "id": "a2-health-wellness-18",
+          "text": "It helps us think, move, and feel good.",
+          "subs": {
+            "vi": "Nó giúp chúng ta suy nghĩ, vận động và cảm thấy khỏe."
+          },
+          "start": 58.64,
+          "end": 61.6
+        },
+        {
+          "id": "a2-health-wellness-19",
+          "text": "We should try to drink around 6 to 8 cups of water each day.",
+          "subs": {
+            "vi": "Chúng ta nên cố uống khoảng 6 đến 8 cốc nước mỗi ngày."
+          },
+          "start": 62.2,
+          "end": 66.06
+        },
+        {
+          "id": "a2-health-wellness-20",
+          "text": "Drinking water also helps our skin look nice.",
+          "subs": {
+            "vi": "Uống nước cũng giúp da trông đẹp hơn."
+          },
+          "start": 66.16,
+          "end": 69.18
+        },
+        {
+          "id": "a2-health-wellness-21",
+          "text": "Exercise is important too.",
+          "subs": {
+            "vi": "Tập thể dục cũng quan trọng."
+          },
+          "start": 69.94,
+          "end": 71.84
+        },
+        {
+          "id": "a2-health-wellness-22",
+          "text": "We need to move our bodies to be healthy.",
+          "subs": {
+            "vi": "Chúng ta cần vận động cơ thể để khỏe mạnh."
+          },
+          "start": 71.9,
+          "end": 74.32
+        },
+        {
+          "id": "a2-health-wellness-23",
+          "text": "Exercise helps our hearts and muscles.",
+          "subs": {
+            "vi": "Tập thể dục tốt cho tim và cơ bắp."
+          },
+          "start": 74.9,
+          "end": 77.06
+        },
+        {
+          "id": "a2-health-wellness-24",
+          "text": "It also makes us feel happy.",
+          "subs": {
+            "vi": "Nó cũng khiến chúng ta thấy vui."
+          },
+          "start": 77.18,
+          "end": 79.24
+        },
+        {
+          "id": "a2-health-wellness-25",
+          "text": "There are many ways to exercise.",
+          "subs": {
+            "vi": "Có nhiều cách để tập thể dục."
+          },
+          "start": 79.76,
+          "end": 82.14
+        },
+        {
+          "id": "a2-health-wellness-26",
+          "text": "We can walk, run, dance, or play sports.",
+          "subs": {
+            "vi": "Chúng ta có thể đi bộ, chạy, nhảy hoặc chơi thể thao."
+          },
+          "start": 82.28,
+          "end": 85.6
+        },
+        {
+          "id": "a2-health-wellness-27",
+          "text": "We should try to exercise for at least 30 minutes each day.",
+          "subs": {
+            "vi": "Chúng ta nên cố tập ít nhất 30 phút mỗi ngày."
+          },
+          "start": 86.42,
+          "end": 90.28
+        },
+        {
+          "id": "a2-health-wellness-28",
+          "text": "If you are new to exercise,",
+          "subs": {
+            "vi": "Nếu bạn mới tập thể dục,"
+          },
+          "start": 90.28,
+          "end": 91.95
+        },
+        {
+          "id": "a2-health-wellness-29",
+          "text": "start slow and do more as you feel better.",
+          "subs": {
+            "vi": "hãy bắt đầu chậm và làm nhiều hơn khi bạn thấy khỏe hơn."
+          },
+          "start": 91.95,
+          "end": 94.82
+        },
+        {
+          "id": "a2-health-wellness-30",
+          "text": "Sleep is another important part of health.",
+          "subs": {
+            "vi": "Giấc ngủ là một phần quan trọng khác của sức khỏe."
+          },
+          "start": 95.46,
+          "end": 98
+        },
+        {
+          "id": "a2-health-wellness-31",
+          "text": "Our bodies need rest.",
+          "subs": {
+            "vi": "Cơ thể chúng ta cần nghỉ ngơi."
+          },
+          "start": 98.02,
+          "end": 99.82
+        },
+        {
+          "id": "a2-health-wellness-32",
+          "text": "We should try to sleep for 7 to 9 hours each night.",
+          "subs": {
+            "vi": "Chúng ta nên cố ngủ 7 đến 9 tiếng mỗi đêm."
+          },
+          "start": 99.86,
+          "end": 103.14
+        },
+        {
+          "id": "a2-health-wellness-33",
+          "text": "To sleep well, we can make our rooms dark and quiet.",
+          "subs": {
+            "vi": "Để ngủ ngon, chúng ta có thể làm phòng tối và yên tĩnh."
+          },
+          "start": 103.72,
+          "end": 107.58
+        },
+        {
+          "id": "a2-health-wellness-34",
+          "text": "We should also have a regular sleep schedule.",
+          "subs": {
+            "vi": "Chúng ta cũng nên có giờ giấc ngủ đều đặn."
+          },
+          "start": 107.66,
+          "end": 110.42
+        },
+        {
+          "id": "a2-health-wellness-35",
+          "text": "This means going to bed and waking up at the same time each day.",
+          "subs": {
+            "vi": "Điều này nghĩa là đi ngủ và thức dậy vào cùng một giờ mỗi ngày."
+          },
+          "start": 110.54,
+          "end": 114.38
+        },
+        {
+          "id": "a2-health-wellness-36",
+          "text": "Our mental health is important too.",
+          "subs": {
+            "vi": "Sức khỏe tinh thần cũng quan trọng."
+          },
+          "start": 115.2,
+          "end": 117.38
+        },
+        {
+          "id": "a2-health-wellness-37",
+          "text": "We need to take care of our minds.",
+          "subs": {
+            "vi": "Chúng ta cần chăm sóc tâm trí của mình."
+          },
+          "start": 117.54,
+          "end": 119.64
+        },
+        {
+          "id": "a2-health-wellness-38",
+          "text": "One way to do this is by managing stress.",
+          "subs": {
+            "vi": "Một cách để làm điều này là kiểm soát căng thẳng."
+          },
+          "start": 119.74,
+          "end": 122.52
+        },
+        {
+          "id": "a2-health-wellness-39",
+          "text": "Stress is a normal part of life.",
+          "subs": {
+            "vi": "Căng thẳng là một phần bình thường của cuộc sống."
+          },
+          "start": 123.56,
+          "end": 125.52
+        },
+        {
+          "id": "a2-health-wellness-40",
+          "text": "But too much stress can make us feel sick.",
+          "subs": {
+            "vi": "Nhưng quá nhiều căng thẳng có thể khiến chúng ta thấy không khỏe."
+          },
+          "start": 125.52,
+          "end": 128.18
+        },
+        {
+          "id": "a2-health-wellness-41",
+          "text": "We can manage stress by taking breaks, talking to friends, or doing something fun.",
+          "subs": {
+            "vi": "Chúng ta có thể kiểm soát căng thẳng bằng cách nghỉ giải lao, trò chuyện với bạn bè hoặc làm điều gì đó vui."
+          },
+          "start": 128.26,
+          "end": 133.48
+        },
+        {
+          "id": "a2-health-wellness-42",
+          "text": "Another way to take care of our minds is by learning new things.",
+          "subs": {
+            "vi": "Một cách khác để chăm sóc tâm trí là học những điều mới."
+          },
+          "start": 134.3,
+          "end": 137.84
+        },
+        {
+          "id": "a2-health-wellness-43",
+          "text": "We can read books, watch movies, or listen to music.",
+          "subs": {
+            "vi": "Chúng ta có thể đọc sách, xem phim hoặc nghe nhạc."
+          },
+          "start": 137.96,
+          "end": 141.62
+        },
+        {
+          "id": "a2-health-wellness-44",
+          "text": "We can also try new hobbies, like painting or gardening.",
+          "subs": {
+            "vi": "Chúng ta cũng có thể thử sở thích mới, như vẽ tranh hoặc làm vườn."
+          },
+          "start": 142.4,
+          "end": 146.3
+        },
+        {
+          "id": "a2-health-wellness-45",
+          "text": "Learning new things keeps our minds strong and happy.",
+          "subs": {
+            "vi": "Học những điều mới giúp tâm trí chúng ta khỏe mạnh và vui vẻ."
+          },
+          "start": 146.62,
+          "end": 150.12
+        },
+        {
+          "id": "a2-health-wellness-46",
+          "text": "Lastly, we should have good relationships with other people.",
+          "subs": {
+            "vi": "Cuối cùng, chúng ta nên có mối quan hệ tốt với những người khác."
+          },
+          "start": 151.12,
+          "end": 154.88
+        },
+        {
+          "id": "a2-health-wellness-47",
+          "text": "Friends and family help us feel loved and supported.",
+          "subs": {
+            "vi": "Bạn bè và gia đình giúp chúng ta cảm thấy được yêu thương và nâng đỡ."
+          },
+          "start": 155.02,
+          "end": 158.18
+        },
+        {
+          "id": "a2-health-wellness-48",
+          "text": "We can talk to them, laugh with them, and share our feelings.",
+          "subs": {
+            "vi": "Chúng ta có thể trò chuyện với họ, cười cùng họ và chia sẻ cảm xúc."
+          },
+          "start": 158.26,
+          "end": 162.26
+        },
+        {
+          "id": "a2-health-wellness-49",
+          "text": "Good relationships make us feel happy and healthy.",
+          "subs": {
+            "vi": "Những mối quan hệ tốt khiến chúng ta thấy vui vẻ và khỏe mạnh."
+          },
+          "start": 163.06,
+          "end": 166.34
+        },
+        {
+          "id": "a2-health-wellness-50",
+          "text": "In summary, to be healthy and well,",
+          "subs": {
+            "vi": "Tóm lại, để khỏe mạnh và sống tốt,"
+          },
+          "start": 167.04,
+          "end": 169.76
+        },
+        {
+          "id": "a2-health-wellness-51",
+          "text": "we should eat good food, drink water,",
+          "subs": {
+            "vi": "chúng ta nên ăn uống lành mạnh, uống nước,"
+          },
+          "start": 169.76,
+          "end": 172.37
+        },
+        {
+          "id": "a2-health-wellness-52",
+          "text": "exercise, sleep, manage stress,",
+          "subs": {
+            "vi": "tập thể dục, ngủ đủ, kiểm soát căng thẳng,"
+          },
+          "start": 172.37,
+          "end": 175.5
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Voice of America",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "public domain"
+      },
+      "order": 6,
+      "vocab": [
+        {
+          "word": "wellness",
+          "meaning": "sức khỏe toàn diện, sự khỏe mạnh",
+          "ipa": "/ˈwel.nəs/",
+          "example": "Talk about health and wellness"
+        },
+        {
+          "word": "healthy",
+          "meaning": "khỏe mạnh",
+          "ipa": "/ˈhel.θi/",
+          "example": "We want to be healthy"
+        },
+        {
+          "word": "tip",
+          "meaning": "mẹo, lời khuyên",
+          "ipa": "/tɪp/",
+          "example": "Some easy tips every day"
+        },
+        {
+          "word": "vitamin",
+          "meaning": "vitamin",
+          "ipa": "/ˈvaɪ.t̬ə.mɪn/",
+          "example": "Fruits give us vitamins and minerals"
+        },
+        {
+          "word": "mineral",
+          "meaning": "khoáng chất",
+          "ipa": "/ˈmɪn.ɚ.əl/",
+          "example": "Vitamins and minerals help our bodies"
+        },
+        {
+          "word": "protein",
+          "meaning": "chất đạm",
+          "ipa": "/ˈproʊ.tiːn/",
+          "example": "Proteins help build muscles"
+        },
+        {
+          "word": "grain",
+          "meaning": "ngũ cốc",
+          "ipa": "/ɡreɪn/",
+          "example": "Grains give us energy"
+        },
+        {
+          "word": "muscle",
+          "meaning": "cơ bắp",
+          "ipa": "/ˈmʌs.əl/",
+          "example": "Exercise helps our hearts and muscles"
+        },
+        {
+          "word": "energy",
+          "meaning": "năng lượng",
+          "ipa": "/ˈen.ɚ.dʒi/",
+          "example": "Rice and bread give energy"
+        },
+        {
+          "word": "portion",
+          "meaning": "khẩu phần",
+          "ipa": "/ˈpɔːr.ʃən/",
+          "example": "We should eat smaller portions"
+        },
+        {
+          "word": "skin",
+          "meaning": "da",
+          "ipa": "/skɪn/",
+          "example": "Water helps our skin look nice"
+        },
+        {
+          "word": "exercise",
+          "meaning": "tập thể dục",
+          "ipa": "/ˈek.sɚ.saɪz/",
+          "example": "Exercise is important too"
+        },
+        {
+          "word": "sleep",
+          "meaning": "giấc ngủ; ngủ",
+          "ipa": "/sliːp/",
+          "example": "Sleep is part of health"
+        },
+        {
+          "word": "rest",
+          "meaning": "sự nghỉ ngơi",
+          "ipa": "/rest/",
+          "example": "Our bodies need rest"
+        },
+        {
+          "word": "schedule",
+          "meaning": "lịch trình, giờ giấc",
+          "ipa": "/ˈskedʒ.uːl/",
+          "example": "Same schedule each day"
+        },
+        {
+          "word": "stress",
+          "meaning": "căng thẳng",
+          "ipa": "/stres/",
+          "example": "Too much stress is bad"
+        },
+        {
+          "word": "mental",
+          "meaning": "thuộc về tinh thần, tâm lý",
+          "ipa": "/ˈmen.t̬əl/",
+          "example": "Our mental health is important"
+        },
+        {
+          "word": "relationship",
+          "meaning": "mối quan hệ",
+          "ipa": "/rɪˈleɪ.ʃən.ʃɪp/",
+          "example": "Good relationships make us happy"
+        },
+        {
+          "word": "hobby",
+          "meaning": "sở thích",
+          "ipa": "/ˈhɑː.bi/",
+          "example": "We can try new hobbies"
+        },
+        {
+          "word": "supported",
+          "meaning": "được nâng đỡ, được hỗ trợ",
+          "ipa": "/səˈpɔːr.t̬ɪd/",
+          "example": "Friends help us feel supported"
+        },
+        {
+          "word": "take care of",
+          "meaning": "chăm sóc",
+          "ipa": "/teɪk ker əv/",
+          "example": "Take care of our bodies"
+        },
+        {
+          "word": "enjoy life",
+          "meaning": "tận hưởng cuộc sống",
+          "ipa": "/ɪnˈdʒɔɪ laɪf/",
+          "example": "We feel good and enjoy life"
+        },
+        {
+          "word": "drink water",
+          "meaning": "uống nước",
+          "ipa": "/drɪŋk ˈwɑː.t̬ɚ/",
+          "example": "We must drink water"
+        },
+        {
+          "word": "give us energy",
+          "meaning": "cho chúng ta năng lượng",
+          "ipa": "/ɡɪv ʌs ˈen.ɚ.dʒi/",
+          "example": "Grains give us energy"
+        },
+        {
+          "word": "gain weight",
+          "meaning": "tăng cân",
+          "ipa": "/ɡeɪn weɪt/",
+          "example": "It can make us gain weight"
+        },
+        {
+          "word": "at least",
+          "meaning": "ít nhất",
+          "ipa": "/æt liːst/",
+          "example": "Exercise at least 30 minutes"
+        },
+        {
+          "word": "start slow",
+          "meaning": "bắt đầu từ từ",
+          "ipa": "/stɑːrt sloʊ/",
+          "example": "Start slow and do more"
+        },
+        {
+          "word": "feel better",
+          "meaning": "cảm thấy khỏe hơn",
+          "ipa": "/fiːl ˈbet̬.ɚ/",
+          "example": "Do more as you feel better"
+        },
+        {
+          "word": "sleep schedule",
+          "meaning": "giờ giấc ngủ",
+          "ipa": "/sliːp ˈskedʒ.uːl/",
+          "example": "Have a regular sleep schedule"
+        },
+        {
+          "word": "go to bed",
+          "meaning": "đi ngủ",
+          "ipa": "/ɡoʊ tuː bed/",
+          "example": "Going to bed and waking up"
+        },
+        {
+          "word": "wake up",
+          "meaning": "thức dậy",
+          "ipa": "/weɪk ʌp/",
+          "example": "Waking up at the same time"
+        },
+        {
+          "word": "manage stress",
+          "meaning": "kiểm soát căng thẳng",
+          "ipa": "/ˈmæn.ɪdʒ stres/",
+          "example": "One way is managing stress"
+        },
+        {
+          "word": "take a break",
+          "meaning": "nghỉ giải lao",
+          "ipa": "/teɪk ə breɪk/",
+          "example": "We can take breaks"
+        },
+        {
+          "word": "a normal part of life",
+          "meaning": "một phần bình thường của cuộc sống",
+          "ipa": "/ə ˈnɔːr.məl pɑːrt əv laɪf/",
+          "example": "A normal part of life"
+        },
+        {
+          "word": "learn new things",
+          "meaning": "học những điều mới",
+          "ipa": "/lɝːn nuː θɪŋz/",
+          "example": "Learning new things keeps minds strong"
+        },
+        {
+          "word": "feel loved",
+          "meaning": "cảm thấy được yêu thương",
+          "ipa": "/fiːl lʌvd/",
+          "example": "Family helps us feel loved"
+        },
+        {
+          "word": "share our feelings",
+          "meaning": "chia sẻ cảm xúc",
+          "ipa": "/ʃer aʊr ˈfiː.lɪŋz/",
+          "example": "We can share our feelings"
+        },
+        {
+          "word": "in summary",
+          "meaning": "tóm lại",
+          "ipa": "/ɪn ˈsʌm.ɚ.i/",
+          "example": "In summary, we should eat well"
+        }
+      ]
+    },
+    {
+      "id": "a2-travelling-tips",
+      "kind": "static",
+      "title": "Lesson A2-10 : Terry's Travel Tips",
+      "langId": "en",
+      "createdAt": 1795911664207,
+      "audioUrl": "lessons/voa/a2-travelling-tips.mp3",
+      "duration": 179.281271,
+      "sentences": [
+        {
+          "id": "a2-travelling-tips-1",
+          "text": "Hello, I am Terry.",
+          "subs": {
+            "vi": "Xin chào, mình là Terry."
+          },
+          "start": 0.52,
+          "end": 2.6
+        },
+        {
+          "id": "a2-travelling-tips-2",
+          "text": "Today I am here to give you some good tips about travelling.",
+          "subs": {
+            "vi": "Hôm nay mình ở đây để chia sẻ với các bạn một vài mẹo hay về du lịch."
+          },
+          "start": 2.76,
+          "end": 5.38
+        },
+        {
+          "id": "a2-travelling-tips-3",
+          "text": "These tips will help you have a fun, safe, and stress-free trip.",
+          "subs": {
+            "vi": "Những mẹo này sẽ giúp bạn có một chuyến đi vui vẻ, an toàn và không căng thẳng."
+          },
+          "start": 6.68,
+          "end": 10.46
+        },
+        {
+          "id": "a2-travelling-tips-4",
+          "text": "First, let's talk about travelling.",
+          "subs": {
+            "vi": "Trước hết, hãy nói về việc đi du lịch."
+          },
+          "start": 10.7,
+          "end": 12.88
+        },
+        {
+          "id": "a2-travelling-tips-5",
+          "text": "When we travel, it is important to plan our trip well.",
+          "subs": {
+            "vi": "Khi đi du lịch, việc lên kế hoạch chuyến đi thật kỹ là điều quan trọng."
+          },
+          "start": 13.72,
+          "end": 17.08
+        },
+        {
+          "id": "a2-travelling-tips-6",
+          "text": "We should make a list of the places we want to visit.",
+          "subs": {
+            "vi": "Chúng ta nên lập danh sách những nơi muốn ghé thăm."
+          },
+          "start": 17.34,
+          "end": 20.12
+        },
+        {
+          "id": "a2-travelling-tips-7",
+          "text": "It is also good to know how to get there,",
+          "subs": {
+            "vi": "Cũng nên biết cách đến đó,"
+          },
+          "start": 20.8,
+          "end": 23.12
+        },
+        {
+          "id": "a2-travelling-tips-8",
+          "text": "the best time to go, and what to do.",
+          "subs": {
+            "vi": "thời điểm tốt nhất để đi và nên làm gì."
+          },
+          "start": 23.12,
+          "end": 26.02
+        },
+        {
+          "id": "a2-travelling-tips-9",
+          "text": "Planning can help us save time and money.",
+          "subs": {
+            "vi": "Lên kế hoạch có thể giúp chúng ta tiết kiệm thời gian và tiền bạc."
+          },
+          "start": 26.4,
+          "end": 28.78
+        },
+        {
+          "id": "a2-travelling-tips-10",
+          "text": "To travel, we can go by car, bus, train, or plane.",
+          "subs": {
+            "vi": "Để đi du lịch, chúng ta có thể đi bằng ô tô, xe buýt, tàu hỏa hoặc máy bay."
+          },
+          "start": 29.26,
+          "end": 34.12
+        },
+        {
+          "id": "a2-travelling-tips-11",
+          "text": "Each has its own benefits.",
+          "subs": {
+            "vi": "Mỗi phương tiện có lợi ích riêng."
+          },
+          "start": 34.52,
+          "end": 36.28
+        },
+        {
+          "id": "a2-travelling-tips-12",
+          "text": "Travelling by car gives us freedom,",
+          "subs": {
+            "vi": "Đi bằng ô tô cho chúng ta sự tự do,"
+          },
+          "start": 37.08,
+          "end": 38.56
+        },
+        {
+          "id": "a2-travelling-tips-13",
+          "text": "but it can be tiring.",
+          "subs": {
+            "vi": "nhưng có thể mệt."
+          },
+          "start": 38.56,
+          "end": 39.92
+        },
+        {
+          "id": "a2-travelling-tips-14",
+          "text": "Going by bus or train is slower,",
+          "subs": {
+            "vi": "Đi bằng xe buýt hoặc tàu hỏa chậm hơn,"
+          },
+          "start": 40.84,
+          "end": 42.86
+        },
+        {
+          "id": "a2-travelling-tips-15",
+          "text": "but we can see more of the country.",
+          "subs": {
+            "vi": "nhưng chúng ta có thể thấy nhiều hơn về đất nước."
+          },
+          "start": 42.86,
+          "end": 44.82
+        },
+        {
+          "id": "a2-travelling-tips-16",
+          "text": "Flying is fast but can be expensive.",
+          "subs": {
+            "vi": "Đi máy bay nhanh nhưng có thể đắt."
+          },
+          "start": 45.92,
+          "end": 48.06
+        },
+        {
+          "id": "a2-travelling-tips-17",
+          "text": "When we travel, we need a place to stay.",
+          "subs": {
+            "vi": "Khi đi du lịch, chúng ta cần một nơi để ở."
+          },
+          "start": 48.3,
+          "end": 51.04
+        },
+        {
+          "id": "a2-travelling-tips-18",
+          "text": "There are many types of hotels.",
+          "subs": {
+            "vi": "Có nhiều loại khách sạn."
+          },
+          "start": 51.48,
+          "end": 53.34
+        },
+        {
+          "id": "a2-travelling-tips-19",
+          "text": "We can choose a hotel that fits our budget and needs.",
+          "subs": {
+            "vi": "Chúng ta có thể chọn khách sạn phù hợp với ngân sách và nhu cầu."
+          },
+          "start": 53.64,
+          "end": 56.46
+        },
+        {
+          "id": "a2-travelling-tips-20",
+          "text": "To find a good hotel, we can use the internet.",
+          "subs": {
+            "vi": "Để tìm một khách sạn tốt, chúng ta có thể dùng internet."
+          },
+          "start": 57,
+          "end": 60.18
+        },
+        {
+          "id": "a2-travelling-tips-21",
+          "text": "There are useful websites",
+          "subs": {
+            "vi": "Có những trang web hữu ích"
+          },
+          "start": 60.48,
+          "end": 61.64
+        },
+        {
+          "id": "a2-travelling-tips-22",
+          "text": "that can help us find hotels with good reviews.",
+          "subs": {
+            "vi": "có thể giúp chúng ta tìm khách sạn có đánh giá tốt."
+          },
+          "start": 61.64,
+          "end": 64.16
+        },
+        {
+          "id": "a2-travelling-tips-23",
+          "text": "When booking a hotel, it is important to check the location.",
+          "subs": {
+            "vi": "Khi đặt khách sạn, kiểm tra vị trí là điều quan trọng."
+          },
+          "start": 65.02,
+          "end": 68.58
+        },
+        {
+          "id": "a2-travelling-tips-24",
+          "text": "We should choose a hotel near the places we want to visit.",
+          "subs": {
+            "vi": "Chúng ta nên chọn khách sạn gần những nơi muốn ghé thăm."
+          },
+          "start": 68.78,
+          "end": 71.82
+        },
+        {
+          "id": "a2-travelling-tips-25",
+          "text": "This will save us time and money on transport.",
+          "subs": {
+            "vi": "Điều này sẽ giúp tiết kiệm thời gian và tiền đi lại."
+          },
+          "start": 71.94,
+          "end": 74.54
+        },
+        {
+          "id": "a2-travelling-tips-26",
+          "text": "We should also look at the hotel's services.",
+          "subs": {
+            "vi": "Chúng ta cũng nên xem các dịch vụ của khách sạn."
+          },
+          "start": 75.28,
+          "end": 77.72
+        },
+        {
+          "id": "a2-travelling-tips-27",
+          "text": "Some hotels offer free breakfast, Wi-Fi, and parking.",
+          "subs": {
+            "vi": "Một số khách sạn có bữa sáng miễn phí, Wi-Fi và chỗ đậu xe."
+          },
+          "start": 77.86,
+          "end": 81.58
+        },
+        {
+          "id": "a2-travelling-tips-28",
+          "text": "These things can make our stay more comfortable.",
+          "subs": {
+            "vi": "Những thứ này có thể làm kỳ nghỉ của chúng ta thoải mái hơn."
+          },
+          "start": 81.84,
+          "end": 84.3
+        },
+        {
+          "id": "a2-travelling-tips-29",
+          "text": "It is also a good idea to book a hotel early.",
+          "subs": {
+            "vi": "Đặt khách sạn sớm cũng là một ý hay."
+          },
+          "start": 84.6,
+          "end": 87.26
+        },
+        {
+          "id": "a2-travelling-tips-30",
+          "text": "This can help us get a better price.",
+          "subs": {
+            "vi": "Điều này có thể giúp chúng ta có giá tốt hơn."
+          },
+          "start": 87.4,
+          "end": 89.42
+        },
+        {
+          "id": "a2-travelling-tips-31",
+          "text": "Sometimes, hotels offer discounts for early bookings.",
+          "subs": {
+            "vi": "Đôi khi, khách sạn giảm giá cho những người đặt sớm."
+          },
+          "start": 89.68,
+          "end": 92.94
+        },
+        {
+          "id": "a2-travelling-tips-32",
+          "text": "We should also be flexible with our travel dates.",
+          "subs": {
+            "vi": "Chúng ta cũng nên linh hoạt về ngày đi."
+          },
+          "start": 93.6,
+          "end": 96.44
+        },
+        {
+          "id": "a2-travelling-tips-33",
+          "text": "Travelling during low season can save us money on hotels and flights.",
+          "subs": {
+            "vi": "Đi du lịch vào mùa thấp điểm có thể giúp tiết kiệm tiền khách sạn và vé máy bay."
+          },
+          "start": 97.54,
+          "end": 101.18
+        },
+        {
+          "id": "a2-travelling-tips-34",
+          "text": "Before flying, we should check the airline's luggage rules.",
+          "subs": {
+            "vi": "Trước khi bay, chúng ta nên kiểm tra quy định hành lý của hãng hàng không."
+          },
+          "start": 102.08,
+          "end": 105.68
+        },
+        {
+          "id": "a2-travelling-tips-35",
+          "text": "Each airline has different rules about the size and weight of bags.",
+          "subs": {
+            "vi": "Mỗi hãng có quy định khác nhau về kích cỡ và cân nặng của túi."
+          },
+          "start": 106.06,
+          "end": 109.88
+        },
+        {
+          "id": "a2-travelling-tips-36",
+          "text": "At the airport, we should arrive early.",
+          "subs": {
+            "vi": "Ở sân bay, chúng ta nên đến sớm."
+          },
+          "start": 110.5,
+          "end": 112.73
+        },
+        {
+          "id": "a2-travelling-tips-37",
+          "text": "This will give us time to check in and go through security.",
+          "subs": {
+            "vi": "Điều này cho chúng ta thời gian làm thủ tục và qua kiểm tra an ninh."
+          },
+          "start": 112.73,
+          "end": 115.68
+        },
+        {
+          "id": "a2-travelling-tips-38",
+          "text": "We should also have our travel documents ready.",
+          "subs": {
+            "vi": "Chúng ta cũng nên chuẩn bị sẵn giấy tờ đi lại."
+          },
+          "start": 116.3,
+          "end": 118.98
+        },
+        {
+          "id": "a2-travelling-tips-39",
+          "text": "These include our passport and boarding pass.",
+          "subs": {
+            "vi": "Chúng bao gồm hộ chiếu và thẻ lên máy bay."
+          },
+          "start": 119.04,
+          "end": 121.76
+        },
+        {
+          "id": "a2-travelling-tips-40",
+          "text": "On the plane, we should try to relax.",
+          "subs": {
+            "vi": "Trên máy bay, chúng ta nên cố thư giãn."
+          },
+          "start": 122.38,
+          "end": 125.02
+        },
+        {
+          "id": "a2-travelling-tips-41",
+          "text": "We can bring a book, music, or a movie to help pass the time.",
+          "subs": {
+            "vi": "Chúng ta có thể mang theo sách, nhạc hoặc phim để giết thời gian."
+          },
+          "start": 125.08,
+          "end": 128.96
+        },
+        {
+          "id": "a2-travelling-tips-42",
+          "text": "It is also important to drink water and stretch our legs.",
+          "subs": {
+            "vi": "Uống nước và duỗi chân cũng quan trọng."
+          },
+          "start": 129.8,
+          "end": 133.1
+        },
+        {
+          "id": "a2-travelling-tips-43",
+          "text": "This will help us feel better during the flight.",
+          "subs": {
+            "vi": "Điều này sẽ giúp chúng ta thấy dễ chịu hơn trong chuyến bay."
+          },
+          "start": 133.36,
+          "end": 135.86
+        },
+        {
+          "id": "a2-travelling-tips-44",
+          "text": "When we arrive at our destination, it is important to be safe.",
+          "subs": {
+            "vi": "Khi đến nơi, việc giữ an toàn là điều quan trọng."
+          },
+          "start": 136.28,
+          "end": 140.44
+        },
+        {
+          "id": "a2-travelling-tips-45",
+          "text": "We should keep our things close and be careful.",
+          "subs": {
+            "vi": "Chúng ta nên giữ đồ đạc sát người và cẩn thận."
+          },
+          "start": 140.8,
+          "end": 143.38
+        },
+        {
+          "id": "a2-travelling-tips-46",
+          "text": "It is also a good idea to learn some basic phrases in the local language.",
+          "subs": {
+            "vi": "Học một vài cụm từ cơ bản bằng ngôn ngữ địa phương cũng là một ý hay."
+          },
+          "start": 144.22,
+          "end": 148.3
+        },
+        {
+          "id": "a2-travelling-tips-47",
+          "text": "This can help us communicate with the locals.",
+          "subs": {
+            "vi": "Điều này có thể giúp chúng ta giao tiếp với người dân địa phương."
+          },
+          "start": 148.7,
+          "end": 151.04
+        },
+        {
+          "id": "a2-travelling-tips-48",
+          "text": "Travelling can be wonderful.",
+          "subs": {
+            "vi": "Đi du lịch có thể thật tuyệt vời."
+          },
+          "start": 152,
+          "end": 153.78
+        },
+        {
+          "id": "a2-travelling-tips-49",
+          "text": "When we plan our trip, choose the right hotel,",
+          "subs": {
+            "vi": "Khi chúng ta lên kế hoạch chuyến đi, chọn đúng khách sạn,"
+          },
+          "start": 154.16,
+          "end": 157.21
+        },
+        {
+          "id": "a2-travelling-tips-50",
+          "text": "we can have a fun and stress-free journey.",
+          "subs": {
+            "vi": "chúng ta có thể có một hành trình vui vẻ và không căng thẳng."
+          },
+          "start": 157.21,
+          "end": 159.78
+        },
+        {
+          "id": "a2-travelling-tips-51",
+          "text": "I hope you find these tips helpful for your next travels.",
+          "subs": {
+            "vi": "Mình hy vọng các bạn thấy những mẹo này hữu ích cho những chuyến đi sắp tới."
+          },
+          "start": 160.24,
+          "end": 163.86
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Voice of America",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "public domain"
+      },
+      "order": 6,
+      "vocab": [
+        {
+          "word": "travel",
+          "meaning": "đi du lịch, di chuyển",
+          "ipa": "/ˈtræv.əl/",
+          "example": "It is fun to travel"
+        },
+        {
+          "word": "trip",
+          "meaning": "chuyến đi",
+          "ipa": "/trɪp/",
+          "example": "A fun and stress-free trip"
+        },
+        {
+          "word": "plan",
+          "meaning": "lên kế hoạch",
+          "ipa": "/plæn/",
+          "example": "Plan our trip well"
+        },
+        {
+          "word": "budget",
+          "meaning": "ngân sách",
+          "ipa": "/ˈbʌdʒ.ɪt/",
+          "example": "Choose a hotel within our budget"
+        },
+        {
+          "word": "review",
+          "meaning": "đánh giá, nhận xét",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Hotels with good reviews"
+        },
+        {
+          "word": "location",
+          "meaning": "vị trí",
+          "ipa": "/loʊˈkeɪ.ʃən/",
+          "example": "Check the location of hotels"
+        },
+        {
+          "word": "service",
+          "meaning": "dịch vụ",
+          "ipa": "/ˈsɝː.vɪs/",
+          "example": "Look at the hotel's services"
+        },
+        {
+          "word": "parking",
+          "meaning": "chỗ đậu xe",
+          "ipa": "/ˈpɑːr.kɪŋ/",
+          "example": "Free breakfast, Wi-Fi, and parking"
+        },
+        {
+          "word": "discount",
+          "meaning": "giảm giá",
+          "ipa": "/ˈdɪs.kaʊnt/",
+          "example": "Hotels offer discounts for early bookings"
+        },
+        {
+          "word": "flexible",
+          "meaning": "linh hoạt",
+          "ipa": "/ˈflek.sə.bəl/",
+          "example": "Be flexible with travel dates"
+        },
+        {
+          "word": "season",
+          "meaning": "mùa",
+          "ipa": "/ˈsiː.zən/",
+          "example": "Low season is cheaper"
+        },
+        {
+          "word": "expensive",
+          "meaning": "đắt",
+          "ipa": "/ɪkˈspen.sɪv/",
+          "example": "Flying can be expensive"
+        },
+        {
+          "word": "airline",
+          "meaning": "hãng hàng không",
+          "ipa": "/ˈer.laɪn/",
+          "example": "Check the airline's luggage rules"
+        },
+        {
+          "word": "luggage",
+          "meaning": "hành lý",
+          "ipa": "/ˈlʌɡ.ɪdʒ/",
+          "example": "The airline's luggage rules"
+        },
+        {
+          "word": "airport",
+          "meaning": "sân bay",
+          "ipa": "/ˈer.pɔːrt/",
+          "example": "At the airport, arrive early"
+        },
+        {
+          "word": "passport",
+          "meaning": "hộ chiếu",
+          "ipa": "/ˈpæs.pɔːrt/",
+          "example": "Have our passport ready"
+        },
+        {
+          "word": "boarding pass",
+          "meaning": "thẻ lên máy bay",
+          "ipa": "/ˈbɔːr.dɪŋ pæs/",
+          "example": "A passport and boarding pass"
+        },
+        {
+          "word": "security",
+          "meaning": "an ninh, kiểm tra an ninh",
+          "ipa": "/sɪˈkjʊr.ə.t̬i/",
+          "example": "Pass security at the airport"
+        },
+        {
+          "word": "flight",
+          "meaning": "chuyến bay",
+          "ipa": "/flaɪt/",
+          "example": "Feel better during the flight"
+        },
+        {
+          "word": "destination",
+          "meaning": "điểm đến",
+          "ipa": "/ˌdes.təˈneɪ.ʃən/",
+          "example": "When we arrive at our destination"
+        },
+        {
+          "word": "local",
+          "meaning": "địa phương; người địa phương",
+          "ipa": "/ˈloʊ.kəl/",
+          "example": "Learn the local language"
+        },
+        {
+          "word": "make a list",
+          "meaning": "lập danh sách",
+          "ipa": "/meɪk ə lɪst/",
+          "example": "Make a list of places"
+        },
+        {
+          "word": "save time and money",
+          "meaning": "tiết kiệm thời gian và tiền bạc",
+          "ipa": "/seɪv taɪm ænd ˈmʌn.i/",
+          "example": "Planning can save time and money"
+        },
+        {
+          "word": "go by car",
+          "meaning": "đi bằng ô tô",
+          "ipa": "/ɡoʊ baɪ kɑːr/",
+          "example": "We can go by car"
+        },
+        {
+          "word": "fit our budget",
+          "meaning": "phù hợp ngân sách",
+          "ipa": "/fɪt aʊr ˈbʌdʒ.ɪt/",
+          "example": "A hotel that fits our budget"
+        },
+        {
+          "word": "book a hotel",
+          "meaning": "đặt khách sạn",
+          "ipa": "/bʊk ə hoʊˈtel/",
+          "example": "Book a hotel early"
+        },
+        {
+          "word": "free breakfast",
+          "meaning": "bữa sáng miễn phí",
+          "ipa": "/friː ˈbrek.fəst/",
+          "example": "Some hotels offer free breakfast"
+        },
+        {
+          "word": "get a better price",
+          "meaning": "có giá tốt hơn",
+          "ipa": "/ɡet ə ˈbet̬.ɚ praɪs/",
+          "example": "Get a better price early"
+        },
+        {
+          "word": "low season",
+          "meaning": "mùa thấp điểm",
+          "ipa": "/loʊ ˈsiː.zən/",
+          "example": "Travel during low season"
+        },
+        {
+          "word": "arrive early",
+          "meaning": "đến sớm",
+          "ipa": "/əˈraɪv ˈɝː.li/",
+          "example": "We should arrive early"
+        },
+        {
+          "word": "check in",
+          "meaning": "làm thủ tục",
+          "ipa": "/tʃek ɪn/",
+          "example": "Time to check in"
+        },
+        {
+          "word": "go through security",
+          "meaning": "qua kiểm tra an ninh",
+          "ipa": "/ɡoʊ θruː sɪˈkjʊr.ə.t̬i/",
+          "example": "Time to go through security"
+        },
+        {
+          "word": "travel documents",
+          "meaning": "giấy tờ đi lại",
+          "ipa": "/ˈtræv.əl ˈdɑː.kjə.mənts/",
+          "example": "Have our travel documents ready"
+        },
+        {
+          "word": "pass the time",
+          "meaning": "giết thời gian",
+          "ipa": "/pæs ðə taɪm/",
+          "example": "Music helps pass the time"
+        },
+        {
+          "word": "stretch our legs",
+          "meaning": "duỗi chân",
+          "ipa": "/stretʃ aʊr leɡz/",
+          "example": "Drink water and stretch our legs"
+        },
+        {
+          "word": "keep our things close",
+          "meaning": "giữ đồ đạc sát người",
+          "ipa": "/kiːp aʊr θɪŋz kloʊs/",
+          "example": "Keep our things close"
+        },
+        {
+          "word": "basic phrases",
+          "meaning": "cụm từ cơ bản",
+          "ipa": "/ˈbeɪ.sɪk ˈfreɪ.zɪz/",
+          "example": "Learn some basic phrases"
+        },
+        {
+          "word": "communicate with",
+          "meaning": "giao tiếp với",
+          "ipa": "/kəˈmjuː.nə.keɪt wɪð/",
+          "example": "Communicate with the locals"
+        },
+        {
+          "word": "stress-free",
+          "meaning": "không căng thẳng",
+          "ipa": "/ˈstres.friː/",
+          "example": "A fun, safe, stress-free trip"
+        }
+      ]
     }
   ]
 }
