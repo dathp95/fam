@@ -23,6 +23,11 @@ describe('shadowPauseMs', () => {
     expect(shadowPauseMs({ start: 0, end: 3 }, 0.5)).toBe(7800)
     expect(shadowPauseMs({ start: 0, end: 3 }, 2)).toBe(1950)
   })
+  it('uses the factor the learner chose', () => {
+    expect(shadowPauseMs({ start: 0, end: 4 }, 1, 2)).toBe(8000)
+    expect(shadowPauseMs({ start: 0, end: 4 }, 1, 1)).toBe(4000)
+    expect(shadowPauseMs({ start: 0, end: 4 }, 1, 0)).toBe(5200) // a bad factor falls back to 1.3
+  })
   it('has a minimum for very short sentences and a maximum for very long ones', () => {
     expect(shadowPauseMs({ start: 0, end: 0.3 }, 1)).toBe(MIN_PAUSE_MS)
     expect(shadowPauseMs({ start: 0, end: 60 }, 1)).toBe(MAX_PAUSE_MS)

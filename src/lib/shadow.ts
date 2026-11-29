@@ -3,14 +3,14 @@
  * say it back, then goes on with the next one. Pure helpers; the timers live in Listen.tsx.
  */
 
-import { activeSentenceIndex } from './listen.ts'
+import { activeSentenceIndex, DEFAULT_SHADOW_FACTOR } from './listen.ts'
 import { LISTEN_XP } from './progress.ts'
 import type { TimedSentence } from './types.ts'
 
 type Timed = Pick<TimedSentence, 'start' | 'end'>
 
-/** The pause is this many times the length of the sentence. */
-export const SHADOW_FACTOR = 1.3
+/** The pause is this many times the length of the sentence (the default; the learner can change it). */
+export const SHADOW_FACTOR = DEFAULT_SHADOW_FACTOR
 /** XP of a lesson finished in shadow mode: twice a plain listen. */
 export const SHADOW_XP = LISTEN_XP * 2
 /** Shortest and longest pause (ms), so a one-word sentence still leaves time to speak. */
@@ -25,13 +25,14 @@ const JUMP_BEFORE = 0.3
 
 /**
  * How long to pause after a sentence (ms). The sentence plays at `rate`, so it takes
- * length / rate seconds on the clock; the learner gets SHADOW_FACTOR times that.
+ * length / rate seconds on the clock; the learner gets `factor` times that.
  */
-export function shadowPauseMs(sentence: Timed, rate: number): number {
+export function shadowPauseMs(sentence: Timed, rate: number, factor: number = SHADOW_FACTOR): number {
   const length = sentence.end - sentence.start
   const speed = Number.isFinite(rate) && rate > 0 ? rate : 1
+  const times = Number.isFinite(factor) && factor > 0 ? factor : SHADOW_FACTOR
   if (!Number.isFinite(length) || length <= 0) return MIN_PAUSE_MS
-  return Math.min(MAX_PAUSE_MS, Math.max(MIN_PAUSE_MS, Math.round(((length / speed) * SHADOW_FACTOR) * 1000)))
+  return Math.min(MAX_PAUSE_MS, Math.max(MIN_PAUSE_MS, Math.round(((length / speed) * times) * 1000)))
 }
 
 /**

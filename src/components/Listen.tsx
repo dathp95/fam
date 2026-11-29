@@ -6,6 +6,7 @@ import {
   formatCountdown,
   formatRate,
   loadListenPrefs,
+  SHADOW_FACTORS,
   nextSentenceStart,
   previousSentenceStart,
   reachedEnd,
@@ -70,6 +71,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   const mode = modeFor(modeOf(prefs.repeat, prefs.shuffle), queue.length)
   const repeat = settingsOf(mode).repeat
   const [speedOpen, setSpeedOpen] = useState(false)
+  const [shadowOpen, setShadowOpen] = useState(false)
   const [showJump, setShowJump] = useState(false)
   /** Sentences whose text the learner revealed with the eye button while subtitles are off. */
   const [revealed, setRevealed] = useState<ReadonlySet<number>>(new Set())
@@ -255,7 +257,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   // ---- shadow mode: pause after each sentence, then go on with the next one
   function beginWait(i: number) {
     player.pause()
-    const ms = shadowPauseMs(sentences[i], prefs.rate)
+    const ms = shadowPauseMs(sentences[i], prefs.rate, prefs.shadowFactor)
     setWaiting({ ms, at: Date.now() })
     window.clearTimeout(waitTimer.current)
     waitTimer.current = window.setTimeout(() => shadowApi.current.finish(i), ms)
@@ -523,6 +525,20 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             onClose={() => setSpeedOpen(false)}
           />
         )}
+        {shadowOpen && (
+          <SpeedMenu
+            rate={prefs.shadowFactor}
+            values={SHADOW_FACTORS}
+            label="Thời gian nói theo (gấp mấy lần độ dài câu)"
+            menuId="shadow"
+            end
+            onPick={(factor) => {
+              updatePrefs({ shadowFactor: factor })
+              setShadowOpen(false)
+            }}
+            onClose={() => setShadowOpen(false)}
+          />
+        )}
         {shadow && (
           <div className={`shadow-strip${waiting ? ' waiting' : ''}`} role="status">
             <MicIcon />
@@ -545,10 +561,16 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
               aria-expanded={speedOpen}
               aria-label={`Tốc độ phát ${formatRate(prefs.rate)}`}
               title="Tốc độ phát"
-              onClick={() => setSpeedOpen((o) => !o)}
+              onClick={() => {
+                setShadowOpen(false)
+                setSpeedOpen((o) => !o)
+              }}
             >
               {formatRate(prefs.rate)}
             </button>
+            <ControlButton small label={`Chế độ phát: ${MODE_LABEL[mode]}`} pressed={mode !== 'off'} onClick={cycleMode}>
+              {mode === 'shuffle' ? <ShuffleIcon /> : <RepeatIcon one={mode === 'one'} />}
+            </ControlButton>
           </div>
           <input
             className="seek"
@@ -565,14 +587,33 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             onChange={() => {}}
           />
           <div className="seek-side end shadow-side">
-            <ControlButton small label="Shadow: nghe rồi nói theo" pressed={shadow} onClick={() => {
+            {shadow && (
+              <button
+                className="speed-btn"
+                data-menu="shadow"
+                aria-haspopup="listbox"
+                aria-expanded={shadowOpen}
+                aria-label={`Thời gian nói theo: ${formatRate(prefs.shadowFactor)} độ dài câu`}
+                title="Thời gian nói theo (gấp mấy lần độ dài câu)"
+                onClick={() => {
+                  setSpeedOpen(false)
+                  setShadowOpen((o) => !o)
+                }}
+              >
+                {formatRate(prefs.shadowFactor)}
+              </button>
+            )}
+            <ControlButton
+              small
+              label="Shadow: nghe rồi nói theo"
+              pressed={shadow}
+              onClick={() => {
                 setShadow(!shadow)
+                setShadowOpen(false)
                 userMoved()
-              }}>
+              }}
+            >
               <MicIcon />
-            </ControlButton>
-            <ControlButton small label={`Chế độ phát: ${MODE_LABEL[mode]}`} pressed={mode !== 'off'} onClick={cycleMode}>
-              {mode === 'shuffle' ? <ShuffleIcon /> : <RepeatIcon one={mode === 'one'} />}
             </ControlButton>
           </div>
         </div>
@@ -790,7 +831,26 @@ function EyeIcon({ off }: { off: boolean }) {
 }
 
 /** The list of speeds: tap one to pick it; a tap outside or Escape closes it. */
-function SpeedMenu({ rate, onPick, onClose }: { rate: number; onPick: (rate: number) => void; onClose: () => void }) {
+function SpeedMenu({
+  rate,
+  onPick,
+  onClose,
+  values = SPEEDS,
+  label = 'Tốc độ phát',
+  menuId = 'speed',
+  end = false,
+}: {
+  rate: number
+  onPick: (rate: number) => void
+  onClose: () => void
+  /** The choices (default: the playback speeds). */
+  values?: readonly number[]
+  label?: string
+  /** Matches the `data-menu` of the button that opens it, so a press on that button is not a "click outside". */
+  menuId?: string
+  /** Open against the right edge (for a button on the right). */
+  end?: boolean
+}) {
   const ref = useRef<HTMLDivElement>(null)
   const closeRef = useRef(onClose)
   useEffect(() => {
@@ -799,7 +859,7 @@ function SpeedMenu({ rate, onPick, onClose }: { rate: number; onPick: (rate: num
   useEffect(() => {
     const onDown = (e: Event) => {
       const target = e.target as HTMLElement
-      if (!ref.current?.contains(target) && !target.closest?.('[data-menu="speed"]')) closeRef.current()
+      if (!ref.current?.contains(target) && !target.closest?.(`[data-menu="${menuId}"]`)) closeRef.current()
     }
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') closeRef.current()
@@ -813,10 +873,10 @@ function SpeedMenu({ rate, onPick, onClose }: { rate: number; onPick: (rate: num
       document.removeEventListener('pointerdown', onDown)
       document.removeEventListener('keydown', onKey)
     }
-  }, [])
+  }, [menuId])
   return (
-    <div className="speed-menu" role="listbox" aria-label="Tốc độ phát" ref={ref}>
-      {[...SPEEDS].reverse().map((r) => (
+    <div className={`speed-menu${end ? ' end' : ''}`} role="listbox" aria-label={label} ref={ref}>
+      {[...values].reverse().map((r) => (
         <button key={r} role="option" aria-selected={r === rate} className={r === rate ? 'on' : ''} onClick={() => onPick(r)}>
           {formatRate(r)}
         </button>

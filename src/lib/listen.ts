@@ -68,6 +68,10 @@ export function clampTime(time: number, duration: number): number {
 /** Playback speeds offered in the speed list (fastest first is how the list is shown). */
 export const SPEEDS: readonly number[] = [0.25, 0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4, 1.5, 1.75, 2]
 
+/** How long the shadow pause is, in times the length of the sentence (the "Nói theo" list). */
+export const SHADOW_FACTORS: readonly number[] = [1, 1.3, 1.5, 2, 2.5, 3]
+export const DEFAULT_SHADOW_FACTOR = 1.3
+
 /** Speed as shown on the speed button: 1 -> "1x", 0.25 -> "0.25x", 1.75 -> "1.75x". */
 export const formatRate = (rate: number): string => `${rate}x`
 
@@ -93,13 +97,15 @@ export interface ListenPrefs {
   subLang: string
   /** Playback speed, one of SPEEDS. */
   rate: number
+  /** Shadow mode: the pause after a sentence, in times its length, one of SHADOW_FACTORS. */
+  shadowFactor: number
   /** What happens when a lesson ends (see playlist.ts). */
   repeat: RepeatMode
   /** Play a list of lessons in random order. */
   shuffle: boolean
 }
 
-export const DEFAULT_LISTEN_PREFS: ListenPrefs = { showText: true, showSub: true, subLang: 'vi', rate: 1, repeat: 'off', shuffle: false }
+export const DEFAULT_LISTEN_PREFS: ListenPrefs = { showText: true, showSub: true, subLang: 'vi', rate: 1, shadowFactor: DEFAULT_SHADOW_FACTOR, repeat: 'off', shuffle: false }
 
 const PREFS_KEY = 'fam.listen.prefs'
 
@@ -113,6 +119,7 @@ export function parseListenPrefs(raw: unknown): ListenPrefs {
     showSub,
     subLang: typeof r.subLang === 'string' && /^[a-z]{2,3}(?:-[a-z0-9]{2,8})?$/.test(r.subLang) ? r.subLang : DEFAULT_LISTEN_PREFS.subLang,
     rate: typeof r.rate === 'number' && SPEEDS.includes(r.rate) ? r.rate : DEFAULT_LISTEN_PREFS.rate,
+    shadowFactor: typeof r.shadowFactor === 'number' && SHADOW_FACTORS.includes(r.shadowFactor) ? r.shadowFactor : DEFAULT_LISTEN_PREFS.shadowFactor,
     repeat: isRepeatMode(r.repeat) ? r.repeat : DEFAULT_LISTEN_PREFS.repeat,
     shuffle: typeof r.shuffle === 'boolean' ? r.shuffle : DEFAULT_LISTEN_PREFS.shuffle,
   }
