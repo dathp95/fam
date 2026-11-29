@@ -473,7 +473,10 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             value={Math.min(time, total || 1)}
             aria-label="Vị trí phát"
             aria-valuetext={`${formatDuration(time)} trên ${formatDuration(total)}`}
-            onChange={(e) => player.seek(Number(e.target.value))}
+            // Only shows the position: it cannot be dragged (jump with the sentences and the 5 s buttons).
+            readOnly
+            tabIndex={-1}
+            onChange={() => {}}
           />
           <div className="seek-side end">
             <ControlButton small label={`Chế độ phát: ${MODE_LABEL[mode]}`} pressed={mode !== 'off'} onClick={cycleMode}>

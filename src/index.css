@@ -278,7 +278,7 @@ body:has(.album-detail) { overscroll-behavior-x: none; }
 .sentence-text .vi { color: var(--muted); font-size: 14px; }
 .jump-btn { position: sticky; bottom: 150px; align-self: center; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25); }
 .listen-bar { position: sticky; bottom: 0; z-index: 5; display: flex; flex-direction: column; gap: 8px; padding: 10px 0 calc(10px + env(safe-area-inset-bottom)); background: var(--bg); border-top: 1px solid var(--line); }
-.seek { width: 100%; accent-color: var(--accent); }
+.seek { width: 100%; accent-color: var(--accent); pointer-events: none; }
 .listen-controls { display: flex; justify-content: center; align-items: center; gap: 14px; }
 .ctl { width: 52px; height: 52px; border-radius: 50%; border: 0; background: transparent; color: var(--ink); display: grid; place-items: center; cursor: pointer; }
 .ctl.big { width: 64px; height: 64px; background: var(--accent); color: var(--accent-ink); }
