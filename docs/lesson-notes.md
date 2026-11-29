@@ -2,6 +2,14 @@
 
 Ghi ngắn, mới nhất ở trên cùng. Mỗi mục: chuyện gì xảy ra, vì sao, lần sau làm gì.
 
+## A2-5 đến A2-10: căn Whisper ngay từ lần nạp đầu (326 câu)
+
+- **Kết quả:** Whisper khớp chữ 98 đến 100% ở cả 6 bài. Sau khi nghe và sửa tay, 208 trên 326 câu (64%) giữ nguyên mốc Whisper. Với 118 câu bạn sửa, lệch trung bình còn 0,11 giây ở đầu câu và 0,06 giây ở cuối câu; chỉ 15 trong 236 mốc lệch hơn 0,3 giây.
+- **Khoảng lùi:** thử lại lưới `LEAD_PAD` / `TAIL_PAD` trên 118 câu đã sửa (0,1 đến 0,4 giây): 0,3 / 0,3 vẫn tốt nhất, nên giữ nguyên.
+- **Chỗ sửa tay còn lại không theo quy luật:** A2-8 câu 19, 20, 23, 25, 26 đầu câu sớm hơn Whisper 0,7 đến 1,2 giây (người nghe thấy hơi thở hoặc chữ nhỏ trước câu); A2-5 câu cuối kéo dài thêm 2,6 giây. Chỉ vài câu, không đáng chỉnh tham số theo.
+- **Cuối file:** mỗi audio có 12 đến 18 giây nhạc hoặc lời kết sau câu cuối; mốc câu cuối nên giữ theo Whisper, không kéo đến hết file.
+- **Lần sau:** `process_lesson.py --id <mã> --whisper` rồi chỉ nghe lại các câu có cảnh báo và câu khớp dưới 70% là đủ. Whisper không cho kết quả giống hệt nhau mỗi lần (A2-8 câu 1 khớp 100% khi chạy thử, 50% khi nạp thật).
+
 ## Mikey's Town (A2-4): hở 4,6 giây giữa câu 21 và 22
 
 - **Chuyện gì:** sau khi sửa tay câu 1 đến 21, câu 21 kết thúc ở 56,5 giây nhưng câu 22 bắt đầu ở 61,14 giây.
