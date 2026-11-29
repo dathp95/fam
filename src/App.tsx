@@ -16,6 +16,7 @@ import { useTheme } from './hooks/useTheme.ts'
 import { deleteCatalogLesson } from './lib/adminPublish.ts'
 import { assetUrl, loadCatalog, type LoadedCatalog } from './lib/catalog.ts'
 import { buildCelebration, type Celebration } from './lib/celebrate.ts'
+import { dictationXp, forgetDictation, loadDictations, recordDictation, resumeDictation, saveDictations, type Dictations } from './lib/dictate.ts'
 import { averageScore } from './lib/diff.ts'
 import { defaultTab, type HomeTab } from './lib/homeTabs.ts'
 import { draftFromStaticLesson } from './lib/editStatic.ts'
@@ -28,6 +29,7 @@ import {
   loadProgress,
   recordAnswer,
   recordAttempt,
+  recordDictationDone,
   recordLessonDone,
   recordListen,
   recordPosition,
@@ -49,7 +51,15 @@ type View =
   | { name: 'donate'; from: 'home' | 'about' }
   | { name: 'review'; draft: Draft }
   | { name: 'listen'; queue: (StaticLesson | MediaLesson)[]; index: number; source: PlaybackSource; startAt: number }
-  | { name: 'practice'; lesson: Lesson; source: PlaybackSource; run: number }
+  | {
+      name: 'practice'
+      lesson: Lesson
+      source: PlaybackSource
+      run: number
+      /** Dictation started from the listening list: no picture, XP for the whole lesson, can be continued. */
+      plain?: boolean
+      resume?: { next: number; scores: number[] } | null
+    }
   | {
       name: 'result'
       lesson: Lesson
@@ -58,6 +68,7 @@ type View =
       scores: number[]
       gained: number
       outcome: PictureOutcome | null
+      plain?: boolean
     }
 
 export default function App() {
@@ -68,6 +79,7 @@ export default function App() {
   const [loading, setLoading] = useState(true)
   const [message, setMessage] = useState('')
   const [view, setView] = useState<View>({ name: 'home' })
+  const [dictations, setDictations] = useState<Dictations>(loadDictations)
   const [homeTab, setHomeTab] = useState<HomeTab>(defaultTab(DICTATION_ENABLED))
   const [celebration, setCelebration] = useState<Celebration | null>(null)
   const dismissCelebration = useCallback(() => setCelebration(null), [])
@@ -109,6 +121,9 @@ export default function App() {
   useEffect(() => {
     saveProgress(progress)
   }, [progress])
+  useEffect(() => {
+    saveDictations(dictations)
+  }, [dictations])
 
   // A new screen always starts at the top (iOS may leave the page scrolled after the keyboard closes).
   useEffect(() => {
@@ -151,6 +166,14 @@ export default function App() {
     if (source === undefined) return
     beginAttempt(lesson)
     setView({ name: 'practice', lesson, source, run: 0 })
+  }
+
+  /** Dictation from the listening list: continues where an unfinished one stopped. */
+  async function dictate(lesson: StaticLesson | MediaLesson) {
+    setMessage('')
+    const source = await loadSource(lesson)
+    if (source === undefined) return
+    setView({ name: 'practice', lesson, source, run: 0, plain: true, resume: resumeDictation(dictations, lesson.id, lesson.sentences.length) })
   }
 
   /** Listening: open the player for a lesson. */
@@ -249,6 +272,40 @@ File audio được chuyển vào inbox/lessons/done/, index.json được sao l
   }
 
   // The practice screen is full-height and has its own header, so it is rendered outside .wrap.
+  if (view.name === 'practice' && view.plain) {
+    // Dictation from the listening list: no picture; XP for the whole lesson; saved after each sentence.
+    const lesson = view.lesson
+    return (
+      <Practice
+        key={view.run}
+        lesson={lesson}
+        source={view.source}
+        progress={progress}
+        picture={null}
+        plain
+        startAt={view.resume?.next ?? 0}
+        startScores={view.resume?.scores ?? []}
+        onAnswered={() => {}}
+        onSave={(scores) => setDictations((d) => recordDictation(d, lesson.id, scores))}
+        onRestart={
+          view.resume
+            ? () => {
+                setDictations((d) => forgetDictation(d, lesson.id))
+                setView({ ...view, run: view.run + 1, resume: null })
+              }
+            : undefined
+        }
+        onQuit={goHome}
+        onFinish={(scores) => {
+          const avg = averageScore(scores)
+          const gained = dictationXp(avg)
+          setProgress((p) => recordDictationDone(p, lesson.id, avg, gained, scores.length))
+          setDictations((d) => forgetDictation(d, lesson.id))
+          setView({ ...view, name: 'result', scores, gained, outcome: null })
+        }}
+      />
+    )
+  }
   if (view.name === 'practice') {
     // The picture as it is BEFORE this attempt: tiles only open when the lesson ends. A bonus lesson
     // shows its own (finished) picture, whichever one is being uncovered now.
@@ -298,6 +355,8 @@ File audio được chuyển vào inbox/lessons/done/, index.json được sao l
           loading={loading}
           message={message}
           onStart={start}
+          onDictate={(lesson) => void dictate(lesson)}
+          dictations={dictations}
           onListen={(lesson) => void listen([lesson])}
           onListenMany={(lessons) => void listen(lessons)}
           onVocab={(lesson) => setView({ name: 'vocab', lesson })}
@@ -358,8 +417,8 @@ File audio được chuyển vào inbox/lessons/done/, index.json được sao l
           gained={view.gained}
           outcome={view.outcome}
           onAgain={() => {
-            beginAttempt(view.lesson)
-            setView({ name: 'practice', lesson: view.lesson, source: view.source, run: view.run + 1 })
+            if (!view.plain) beginAttempt(view.lesson)
+            setView({ name: 'practice', lesson: view.lesson, source: view.source, run: view.run + 1, plain: view.plain })
           }}
           onHome={goHome}
         />

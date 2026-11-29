@@ -5,11 +5,13 @@ import { checkPassword, isClosed, listFolders, loadUnlocked, lessonsInFolder, op
 import { groupStaticLessons } from '../lib/lessonGroups.ts'
 import { formatDuration } from '../lib/listen.ts'
 import { bonusLessonId, buildBonusLesson } from '../lib/pictures.ts'
+import type { Dictations } from '../lib/dictate.ts'
+import { resumeDictation } from '../lib/dictate.ts'
 import { PASS_SCORE, type LessonDone, type ListenInfo, type Progress } from '../lib/progress.ts'
 import { LESSON_SOURCES, type LessonSourceId } from '../lib/sources.ts'
 import type { Lesson, MediaLesson, Picture, StaticLesson } from '../lib/types.ts'
 import { Album } from './Album.tsx'
-import { BookIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PausedIcon, PlayIcon, UnlockIcon, XIcon } from './icons.tsx'
+import { BookIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PausedIcon, PencilIcon, PlayIcon, UnlockIcon, XIcon } from './icons.tsx'
 import { PictureCard } from './PictureCard.tsx'
 
 interface Props {
@@ -26,6 +28,10 @@ interface Props {
   message: string
   /** Dictation: practise a lesson. */
   onStart: (lesson: Lesson) => void
+  /** Dictation of a lesson of the listening list (continues where it was left when it is unfinished). */
+  onDictate: (lesson: StaticLesson | MediaLesson) => void
+  /** Unfinished dictations, to show where they stopped. */
+  dictations: Dictations
   /** Listening: open the player for a lesson. */
   onListen: (lesson: StaticLesson | MediaLesson) => void
   /** Listening: play several lessons one after another (the learner's selection, in list order). */
@@ -56,6 +62,8 @@ export function Home({
   loading,
   message,
   onStart,
+  onDictate,
+  dictations,
   onListen,
   onListenMany,
   onVocab,
@@ -168,6 +176,8 @@ export function Home({
         onToggle={() => toggleSelected(l.id)}
         onListen={() => onListen(l)}
         onVocab={() => onVocab(l)}
+        onDictate={() => onDictate(l)}
+        dictated={resumeDictation(dictations, l.id, l.sentences.length)}
         onEdit={onEditStatic && (() => onEditStatic(l))}
         onDelete={onDeleteStatic && (() => onDeleteStatic(l))}
       />
@@ -248,6 +258,8 @@ export function Home({
             onToggle={() => toggleSelected(l.id)}
             onListen={() => onListen(l)}
             onVocab={() => onVocab(l)}
+            onDictate={() => onDictate(l)}
+            dictated={resumeDictation(dictations, l.id, l.sentences.length)}
             onEdit={() => onEdit(l)}
             onDelete={() => onDelete(l)}
           />
@@ -429,6 +441,8 @@ export function Home({
                 mine={l.kind === 'media'}
                 onListen={() => onListen(l)}
                 onVocab={() => onVocab(l)}
+                onDictate={() => onDictate(l)}
+                dictated={resumeDictation(dictations, l.id, l.sentences.length)}
               />
             ))}
           </>
@@ -465,6 +479,8 @@ function ListenCard({
   onToggle,
   onListen,
   onVocab,
+  onDictate,
+  dictated = null,
   onEdit,
   onDelete,
 }: {
@@ -478,6 +494,10 @@ function ListenCard({
   onToggle?: () => void
   onListen: () => void
   onVocab?: () => void
+  /** Open the dictation of this lesson. */
+  onDictate?: () => void
+  /** Where an unfinished dictation of this lesson stopped, or null. */
+  dictated?: { next: number } | null
   onEdit?: () => void
   onDelete?: () => void
 }) {
@@ -516,6 +536,12 @@ function ListenCard({
             <PausedIcon /> {formatDuration(info.position)}
           </span>
         )}
+        {dictated && (
+          <span className="muted resume-at" title={`Đang chép dở: câu ${dictated.next + 1}`}>
+            {' '}
+            <PencilIcon size={14} /> {dictated.next}/{l.sentences.length}
+          </span>
+        )}
       </div>
       <div className="row">
         {heard && (
@@ -542,6 +568,16 @@ function ListenCard({
             onClick={onVocab}
           >
             <BookIcon />
+          </button>
+        )}
+        {onDictate && (
+          <button
+            className="btn icon"
+            aria-label={`${dictated ? 'Chép tiếp' : 'Chép chính tả'}: ${l.title}`}
+            title={dictated ? `Chép tiếp (câu ${dictated.next + 1})` : 'Chép chính tả'}
+            onClick={onDictate}
+          >
+            <PencilIcon />
           </button>
         )}
         <button

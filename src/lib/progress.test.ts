@@ -16,6 +16,7 @@ import {
   recordAnswer,
   recordAttempt,
   recordLessonDone,
+  recordDictationDone,
   recordListen,
   recordPicturePass,
   recordPosition,
@@ -745,6 +746,34 @@ describe('attempt history', () => {
     for (const s of [40, 80, 95]) p = recordAttempt(p, 'l1', s)
     stored(JSON.parse(JSON.stringify(p)))
     expect(loadProgress().history).toEqual({ l1: [40, 80, 95] })
+  })
+})
+
+describe('dictation from the listening list', () => {
+  const at = (iso: string) => new Date(iso)
+
+  it('recordDictationDone gives the XP, counts the sentences, keeps the attempt and starts the streak', () => {
+    const p = recordDictationDone(progress(), 'l1', 80, 80, 12, at('2026-11-20T10:00:00'))
+    expect(p.xp).toBe(80)
+    expect(p.sentences).toBe(12)
+    expect(p.history.l1).toEqual([80])
+    expect(p.lessonsDone.l1.best).toBe(80)
+    expect(p.streak).toBe(1)
+    expect(p.last).toBe('2026-11-20')
+    expect(p.picture).toBeNull() // no picture is touched
+  })
+
+  it('a failing average is kept in the history but is not a passed lesson', () => {
+    const p = recordDictationDone(progress(), 'l1', 40, 40, 5, at('2026-11-20T10:00:00'))
+    expect(p.history.l1).toEqual([40])
+    expect(p.lessonsDone).toEqual({})
+    expect(p.xp).toBe(40)
+  })
+
+  it('does not change the progress it was given', () => {
+    const base = progress()
+    recordDictationDone(base, 'l1', 90, 90, 3)
+    expect(base.xp).toBe(0)
   })
 })
 

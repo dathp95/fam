@@ -103,6 +103,14 @@ export const PlayIcon = ({ size = 24 }: IconProps) => (
   </svg>
 )
 
+/** Pencil: dictation ("chép chính tả"). */
+export const PencilIcon = ({ size }: IconProps) => (
+  <LineIcon size={size}>
+    <path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16z" />
+    <path d="M13.5 6.5l4 4" />
+  </LineIcon>
+)
+
 /** Two bars: "stopped here". */
 export const PausedIcon = ({ size = 16 }: IconProps) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">

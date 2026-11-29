@@ -248,6 +248,15 @@ export function recordListen(p: Progress, lessonId: string, now = new Date()): P
 }
 
 /**
+ * A dictation was finished: record its average score like any attempt, give `xp` (decided by the
+ * caller), count its sentences and keep the day streak going. Pure.
+ */
+export function recordDictationDone(p: Progress, lessonId: string, avgScore: number, xp: number, sentenceCount: number, now = new Date()): Progress {
+  const done = recordLessonDone(recordAttempt(p, lessonId, avgScore), lessonId, avgScore, now)
+  return { ...done, ...touchDay(done, now), xp: done.xp + xp, sentences: done.sentences + sentenceCount }
+}
+
+/**
  * Remember where the learner stopped (seconds) so the lesson can be continued. Under 1 s clears it.
  * Does not count as a listen (no XP, no streak) but makes the lesson "recent". Non-finite or negative
  * values are ignored (same object returned). Pure.

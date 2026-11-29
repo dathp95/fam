@@ -36,6 +36,15 @@ interface Props {
   onAnswered: (xp: number) => void
   onFinish: (scores: number[], gained: number) => void
   onQuit: () => void
+  /** Dictation from the listening list: the XP comes at the end of the lesson, so none is shown per sentence. */
+  plain?: boolean
+  /** The sentence to start at, and the scores before it (continuing an unfinished dictation). */
+  startAt?: number
+  startScores?: number[]
+  /** Called with the scores so far each time the learner moves on to the next sentence. */
+  onSave?: (scores: number[]) => void
+  /** Start the lesson again from the first sentence (offered when it was continued). */
+  onRestart?: () => void
 }
 
 /** The attempt that is on screen: its result and the XP it earned (0 for a retry). */
@@ -45,20 +54,35 @@ interface Shown {
 }
 
 const NO_TILES: number[] = []
+const NO_SCORES: number[] = []
 
-export function Practice({ lesson, source, progress, picture = null, revealed = NO_TILES, onAnswered, onFinish, onQuit }: Props) {
+export function Practice({
+  lesson,
+  source,
+  progress,
+  picture = null,
+  revealed = NO_TILES,
+  onAnswered,
+  onFinish,
+  onQuit,
+  plain = false,
+  startAt = 0,
+  startScores = NO_SCORES,
+  onSave,
+  onRestart,
+}: Props) {
   const lang = getLanguage(lesson.langId)
   const player = useSegmentPlayer(source)
   const inputRef = useRef<HTMLTextAreaElement>(null)
   const menuButtonRef = useRef<HTMLButtonElement>(null)
   const viewport = useVisualViewport()
 
-  const [i, setI] = useState(0)
+  const [i, setI] = useState(startAt)
   const [answer, setAnswer] = useState('')
   const [hints, setHints] = useState(0)
   const [msg, setMsg] = useState('')
   const [shown, setShown] = useState<Shown | null>(null)
-  const [tally, setTally] = useState<Tally>(EMPTY_TALLY)
+  const [tally, setTally] = useState<Tally>(() => (startScores.length ? { scores: [...startScores], gained: 0 } : EMPTY_TALLY))
   /** The current sentence already has a score (its first attempt was checked). */
   const [counted, setCounted] = useState(false)
   const [speed, setSpeed] = useState<Speed>(1)
@@ -137,6 +161,7 @@ export function Practice({ lesson, source, progress, picture = null, revealed = 
   function advance(t: Tally) {
     stopAll()
     if (i + 1 < n) {
+      onSave?.(t.scores)
       setI(i + 1)
       setShown(null)
       setHints(0)
@@ -177,7 +202,7 @@ export function Practice({ lesson, source, progress, picture = null, revealed = 
 
   // Auto-play each new sentence after "Tiếp" (not on the very first one: the
   // browser may block audio before any interaction, and StrictMode re-runs effects).
-  const playedIndex = useRef(0)
+  const playedIndex = useRef(startAt)
   useEffect(() => {
     if (playedIndex.current === i) return
     playedIndex.current = i
@@ -258,6 +283,18 @@ export function Practice({ lesson, source, progress, picture = null, revealed = 
             <div className="practice-backdrop" onClick={() => setMenuOpen(false)} />
             <div className="practice-menu" role="dialog" aria-label="Tiến độ của bạn">
               <ProgressStats progress={progress} />
+              {onRestart && (
+                <button
+                  className="btn"
+                  onClick={() => {
+                    stopAll()
+                    setMenuOpen(false)
+                    onRestart()
+                  }}
+                >
+                  Chép lại từ đầu
+                </button>
+              )}
             </div>
           </>
         )}
@@ -345,12 +382,18 @@ export function Practice({ lesson, source, progress, picture = null, revealed = 
           <div
             className="practice-result"
             role="group"
-            aria-label={`Kết quả: ${shown.res.score} điểm, cộng ${shown.xp} XP`}
+            aria-label={plain ? `Kết quả: ${shown.res.score} điểm` : `Kết quả: ${shown.res.score} điểm, cộng ${shown.xp} XP`}
           >
             <div className={`practice-score${verdict.pass ? '' : ' low'}`}>
               <b>{shown.res.score}</b>
               <span>
-                {verdict.label} · <strong>+{shown.xp} XP</strong>
+                {verdict.label}
+                {!plain && (
+                  <>
+                    {' '}
+                    · <strong>+{shown.xp} XP</strong>
+                  </>
+                )}
               </span>
             </div>
             <div className="diff" aria-label="So sánh từng từ">
