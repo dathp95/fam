@@ -374,6 +374,11 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .listen-seekrow.many { --side: 90px; } /* room for shuffle + repeat */
 .seek-side { flex: 0 0 var(--side); display: flex; align-items: center; gap: 8px; }
 .seek-side.end { justify-content: flex-end; }
+.seek-side.shadow-side { flex-basis: 92px; gap: 4px; }
+.shadow-strip { display: flex; align-items: center; gap: 8px; min-height: 24px; color: var(--accent); font-size: 14px; font-weight: 700; }
+.shadow-strip svg { width: 18px; height: 18px; flex: none; }
+.shadow-strip i { flex: 1; height: 4px; border-radius: 2px; background: var(--accent); transform-origin: left center; animation: shadow-shrink linear forwards; }
+@keyframes shadow-shrink { from { transform: scaleX(1); } to { transform: scaleX(0); } }
 
 /* Celebration after a lesson is listened to the end */
 .celebrate { position: fixed; top: 76px; left: 50%; transform: translateX(-50%); z-index: 60; width: min(340px, calc(100vw - 24px)); cursor: pointer; animation: celebrate-in 0.35s ease-out, celebrate-out 0.4s ease-in 4.1s forwards; }

@@ -16,6 +16,7 @@ import {
   type ListenPrefs,
 } from '../lib/listen.ts'
 import { afterEnd, type AfterEnd, makeOrder, modeFor, modeOf, MODE_LABEL, nextMode, positionOf, settingsOf, stepPosition } from '../lib/playlist.ts'
+import { shadowPauseMs, shadowStep } from '../lib/shadow.ts'
 import { availableSubLangs, subLabel, subShort, subText } from '../lib/subtitles.ts'
 import { BackIcon, LineIcon } from './icons.tsx'
 import type { MediaLesson, PlaybackSource, StaticLesson, TimedSentence } from '../lib/types.ts'
@@ -33,7 +34,7 @@ interface Props {
   /** Finds where a lesson's audio comes from; undefined when it cannot be opened. */
   resolveSource: (lesson: LessonItem) => Promise<PlaybackSource | undefined>
   /** Playback reached the end of the last sentence of a lesson: counts as one listen. */
-  onFinished: (lessonId: string) => void
+  onFinished: (lessonId: string, shadowed: boolean) => void
   /** Where the learner is in a lesson (seconds); saved so it can be continued. */
   onPosition: (lessonId: string, seconds: number) => void
   onBack: () => void
@@ -72,6 +73,23 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   const [showJump, setShowJump] = useState(false)
   /** Sentences whose text the learner revealed with the eye button while subtitles are off. */
   const [revealed, setRevealed] = useState<ReadonlySet<number>>(new Set())
+  // Shadow mode: after each sentence the audio pauses so the learner can say it back (not remembered between visits).
+  const [shadow, setShadow] = useState(false)
+  /** The pause that is running (ms), for the countdown bar. */
+  const [waiting, setWaiting] = useState<{ ms: number; at: number } | null>(null)
+  const shadowOn = useRef(false)
+  const shadowCur = useRef(-1)
+  const waitTimer = useRef(0)
+  const cancelWait = useCallback(() => {
+    window.clearTimeout(waitTimer.current)
+    waitTimer.current = 0
+    setWaiting(null)
+  }, [])
+  /** The learner moved by hand: whatever pause was running is over and the sentence to follow is chosen again. */
+  const userMoved = useCallback(() => {
+    cancelWait()
+    shadowCur.current = -1
+  }, [cancelWait])
 
   // A listen is counted once per pass: it re-arms when the learner goes back before the last sentence.
   const finished = useRef(false)
@@ -111,10 +129,11 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       setOrder(newOrder)
       setPos(newPos)
       setRevealed(new Set())
+      userMoved() // no pause carries over to the next lesson
       setCurrent({ lesson: next, source: src, startAt: 0, autoPlay: true })
       window.scrollTo(0, 0)
     },
-    [queue, resolveSource],
+    [queue, resolveSource, userMoved],
   )
 
   useEffect(() => {
@@ -131,6 +150,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
         else run(step)
       },
       goStep: (dir) => {
+        cancelWait()
+        shadowCur.current = -1
         pendingStep.current = null
         const to = stepPosition(queue.length, pos, dir, repeat)
         if (to !== null) void goToPos(to, order)
@@ -174,7 +195,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     if (reachedEnd(sentences, time, duration)) {
       if (!finished.current) {
         finished.current = true
-        onFinished(currentRef.current.lesson.id)
+        onFinished(currentRef.current.lesson.id, shadowOn.current)
       }
     } else if (finished.current && sentences.length > 0 && time < sentences[sentences.length - 1].start) {
       finished.current = false
@@ -231,17 +252,69 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     scrollToActive(true)
   }
 
-  const playSentence = useCallback((i: number) => player.playFrom(sentences[i].start), [player, sentences])
-  const goPrevious = () => player.playFrom(previousSentenceStart(sentences, time))
+  // ---- shadow mode: pause after each sentence, then go on with the next one
+  function beginWait(i: number) {
+    player.pause()
+    const ms = shadowPauseMs(sentences[i], prefs.rate)
+    setWaiting({ ms, at: Date.now() })
+    window.clearTimeout(waitTimer.current)
+    waitTimer.current = window.setTimeout(() => shadowApi.current.finish(i), ms)
+  }
+  function finishWait(i: number) {
+    cancelWait()
+    if (i + 1 < sentences.length) {
+      shadowCur.current = i + 1
+      player.playFrom(sentences[i + 1].start)
+    } else {
+      shadowCur.current = -1
+      queueHandlers.current.onEnded() // the lesson is over: carry on as the play mode says
+    }
+  }
+  const shadowApi = useRef({ begin: beginWait, finish: finishWait })
+  useEffect(() => {
+    shadowApi.current = { begin: beginWait, finish: finishWait }
+  })
+  useEffect(() => {
+    shadowOn.current = shadow
+  }, [shadow])
+  useEffect(() => () => window.clearTimeout(waitTimer.current), [])
+  useEffect(() => {
+    if (!shadow || !playing || waiting) return
+    const step = shadowStep(sentences, shadowCur.current, time)
+    shadowCur.current = step.cur
+    if (step.ended) shadowApi.current.begin(step.cur)
+  }, [shadow, playing, waiting, time, sentences])
+
+  /** The play button: during a pause it means "done, next sentence". */
+  const toggle = () => {
+    if (waitTimer.current) shadowApi.current.finish(shadowCur.current)
+    else player.toggle()
+  }
+  const skip = (delta: number) => {
+    userMoved()
+    player.skip(delta)
+  }
+  const playSentence = useCallback(
+    (i: number) => {
+      userMoved()
+      player.playFrom(sentences[i].start)
+    },
+    [player, sentences, userMoved],
+  )
+  const goPrevious = () => {
+    userMoved()
+    player.playFrom(previousSentenceStart(sentences, time))
+  }
   const goNext = () => {
     const to = nextSentenceStart(sentences, time)
+    userMoved()
     if (to !== null) player.playFrom(to)
   }
 
   // Latest handlers for the keyboard and lock-screen callbacks, which are registered only once.
-  const latest = useRef({ toggle: player.toggle, pause: player.pause, skip: player.skip, goPrevious, goNext, goStep: (_dir: 1 | -1) => {}, many: false })
+  const latest = useRef({ toggle, pause: player.pause, skip, goPrevious, goNext, goStep: (_dir: 1 | -1) => {}, many: false })
   useEffect(() => {
-    latest.current = { toggle: player.toggle, pause: player.pause, skip: player.skip, goPrevious, goNext, goStep: (dir: 1 | -1) => queueHandlers.current.goStep(dir), many: queue.length > 1 }
+    latest.current = { toggle, pause: player.pause, skip, goPrevious, goNext, goStep: (dir: 1 | -1) => queueHandlers.current.goStep(dir), many: queue.length > 1 }
   })
 
   // ---- sleep timer: playback pauses by itself when the time is up
@@ -450,6 +523,19 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             onClose={() => setSpeedOpen(false)}
           />
         )}
+        {shadow && (
+          <div className={`shadow-strip${waiting ? ' waiting' : ''}`} role="status">
+            <MicIcon />
+            {waiting ? (
+              <>
+                <span>Nói theo</span>
+                <i key={waiting.at} style={{ animationDuration: `${waiting.ms}ms` }} />
+              </>
+            ) : (
+              <span className="muted">Shadow: nghe rồi nói theo</span>
+            )}
+          </div>
+        )}
         <div className="listen-seekrow">
           <div className="seek-side">
             <button
@@ -478,7 +564,13 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             tabIndex={-1}
             onChange={() => {}}
           />
-          <div className="seek-side end">
+          <div className="seek-side end shadow-side">
+            <ControlButton small label="Shadow: nghe rồi nói theo" pressed={shadow} onClick={() => {
+                setShadow(!shadow)
+                userMoved()
+              }}>
+              <MicIcon />
+            </ControlButton>
             <ControlButton small label={`Chế độ phát: ${MODE_LABEL[mode]}`} pressed={mode !== 'off'} onClick={cycleMode}>
               {mode === 'shuffle' ? <ShuffleIcon /> : <RepeatIcon one={mode === 'one'} />}
             </ControlButton>
@@ -495,13 +587,13 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
               <Icon d="M6 5h2v14H6zM20 5v14L9 12z" />
             </ControlButton>
           )}
-          <ControlButton label="Lùi 5 giây" onClick={() => player.skip(-5)}>
+          <ControlButton label="Lùi 5 giây" onClick={() => skip(-5)}>
             <SkipIcon forward={false} />
           </ControlButton>
-          <ControlButton label={playing ? 'Tạm dừng' : 'Phát'} big onClick={player.toggle}>
+          <ControlButton label={playing ? 'Tạm dừng' : 'Phát'} big onClick={toggle}>
             {playing ? <Icon d="M7 5h4v14H7zM13 5h4v14h-4z" /> : <Icon d="M8 5v14l11-7z" />}
           </ControlButton>
-          <ControlButton label="Tiến 5 giây" onClick={() => player.skip(5)}>
+          <ControlButton label="Tiến 5 giây" onClick={() => skip(5)}>
             <SkipIcon forward />
           </ControlButton>
           {queue.length > 1 ? (
@@ -566,6 +658,16 @@ function ClockIcon() {
     <LineIcon>
       <circle cx="12" cy="12" r="9" />
       <path d="M12 7v5l3 2" />
+    </LineIcon>
+  )
+}
+
+/** Microphone: shadow mode ("nói theo"). */
+function MicIcon() {
+  return (
+    <LineIcon>
+      <rect x="9" y="3" width="6" height="11" rx="3" />
+      <path d="M5 11a7 7 0 0 0 14 0M12 18v3" />
     </LineIcon>
   )
 }

@@ -788,6 +788,12 @@ describe('listening progress', () => {
     expect(p.last).toBe('2026-11-20')
   })
 
+  it('recordListen can give another amount of XP (a shadowed lesson)', () => {
+    const p = recordListen(progress(), 'l1', at('2026-11-20T10:00:00'), LISTEN_XP * 2)
+    expect(p.xp).toBe(LISTEN_XP * 2)
+    expect(p.listens.l1.count).toBe(1)
+  })
+
   it('a second listen adds 1 to the count, drops the position and keeps the streak on the same day', () => {
     let p = recordPosition(progress(), 'l1', 42, at('2026-11-20T09:00:00'))
     p = recordListen(p, 'l1', at('2026-11-20T10:00:00'))

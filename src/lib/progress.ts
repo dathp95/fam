@@ -235,14 +235,14 @@ export function recordAnswer(p: Progress, xp: number, now = new Date()): Progres
 
 /**
  * A lesson was listened to the end: count it, remember when, forget the resume position, give
- * LISTEN_XP and keep the day streak going. Pure.
+ * `xp` (LISTEN_XP, or more for a shadowed lesson) and keep the day streak going. Pure.
  */
-export function recordListen(p: Progress, lessonId: string, now = new Date()): Progress {
+export function recordListen(p: Progress, lessonId: string, now = new Date(), xp = LISTEN_XP): Progress {
   const before = Object.hasOwn(p.listens, lessonId) ? p.listens[lessonId].count : 0
   return {
     ...p,
     ...touchDay(p, now),
-    xp: p.xp + LISTEN_XP,
+    xp: p.xp + xp,
     listens: { ...p.listens, [lessonId]: { count: before + 1, last: now.toISOString() } },
   }
 }

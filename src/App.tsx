@@ -18,6 +18,7 @@ import { assetUrl, loadCatalog, type LoadedCatalog } from './lib/catalog.ts'
 import { buildCelebration, type Celebration } from './lib/celebrate.ts'
 import { dictationXp, forgetDictation, loadDictations, recordDictation, resumeDictation, saveDictations, type Dictations } from './lib/dictate.ts'
 import { averageScore } from './lib/diff.ts'
+import { SHADOW_XP } from './lib/shadow.ts'
 import { defaultTab, type HomeTab } from './lib/homeTabs.ts'
 import { draftFromStaticLesson } from './lib/editStatic.ts'
 import { DICTATION_ENABLED, hasAdminParam, isSourcePickerVisible } from './lib/features.ts'
@@ -26,6 +27,7 @@ import {
   advancePicture,
   albumPictures,
   ensureActivePicture,
+  LISTEN_XP,
   loadProgress,
   recordAnswer,
   recordAttempt,
@@ -379,9 +381,9 @@ File audio được chuyển vào inbox/lessons/done/, index.json được sao l
           source={view.source}
           startAt={view.startAt}
           resolveSource={loadSource}
-          onFinished={(id) => {
+          onFinished={(id, shadowed) => {
             const before = progressRef.current
-            const after = recordListen(before, id)
+            const after = recordListen(before, id, new Date(), shadowed ? SHADOW_XP : LISTEN_XP)
             setProgress(after)
             setCelebration(buildCelebration(before, after, id, Date.now(), Math.random()))
           }}
