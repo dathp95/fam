@@ -10,8 +10,9 @@ import { resumeDictation } from '../lib/dictate.ts'
 import { PASS_SCORE, type LessonDone, type ListenInfo, type Progress } from '../lib/progress.ts'
 import { LESSON_SOURCES, type LessonSourceId } from '../lib/sources.ts'
 import type { Lesson, MediaLesson, Picture, StaticLesson } from '../lib/types.ts'
+import { favoritesFirst, loadFavorites, saveFavorites, toggleFolder, toggleLesson, type Favorites } from '../lib/favorites.ts'
 import { Album } from './Album.tsx'
-import { BookIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PausedIcon, PencilIcon, PlayIcon, UnlockIcon, XIcon } from './icons.tsx'
+import { BackIcon, BookIcon, FavoriteIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PausedIcon, PencilIcon, PlayIcon, UnlockIcon } from './icons.tsx'
 import { PictureCard } from './PictureCard.tsx'
 
 interface Props {
@@ -49,6 +50,9 @@ interface Props {
   album: Picture[]
   tab: HomeTab
   onTab: (tab: HomeTab) => void
+  /** The folder opened from the Menu tab (null = none); kept by the app so that coming back from a lesson returns to it. */
+  folder: string | null
+  onFolder: (name: string | null) => void
 }
 
 const CATALOG_SECTION_ID = 'catalog-section'
@@ -75,10 +79,16 @@ export function Home({
   album,
   tab: requestedTab,
   onTab,
+  folder: folderFilter,
+  onFolder: setFolderFilter,
 }: Props) {
   const tabs = tabsFor(dictation)
   // Listening: the folder picked in the Menu tab (null = every open folder), and the folders unlocked on this device.
-  const [folderFilter, setFolderFilter] = useState<string | null>(null)
+  const [favorites, setFavorites] = useState<Favorites>(loadFavorites)
+  const changeFavorites = (next: Favorites) => {
+    setFavorites(next)
+    saveFavorites(next)
+  }
   const [unlocked, setUnlocked] = useState<Set<string>>(loadUnlocked)
   const [asking, setAsking] = useState<string | null>(null)
   const [password, setPassword] = useState('')
@@ -99,6 +109,13 @@ export function Home({
     setFolderFilter(name)
     setAsking(null)
     onTab('listen')
+  }
+
+  /** Back from a folder to the Menu tab (the folder list). */
+  function closeFolder() {
+    setFolderFilter(null)
+    setAsking(null)
+    onTab('menu')
   }
 
   function pickFolder(name: string) {
@@ -143,7 +160,7 @@ export function Home({
   const defs = catalog?.folders ?? []
   // The admin (dev + ?admin) sees every folder, so a password can be changed or removed from a lesson of it.
   const isFolderClosed = (name: string) => onEditStatic === undefined && isClosed(defs, unlocked, name)
-  const folders = catalog ? listFolders(catalog.lessons, defs) : []
+  const folders = catalog ? favoritesFirst(listFolders(catalog.lessons, defs), (f) => favorites.folders.includes(f.name)) : []
   // A filter whose folder is gone (catalog changed) or closed shows everything.
   const activeFolder =
     !dictation && folderFilter !== null && folders.some((f) => f.name === folderFilter) && !isFolderClosed(folderFilter) ? folderFilter : null
@@ -153,7 +170,10 @@ export function Home({
       ? groupStaticLessons(catalog.lessons).map((g) => ({ name: g.level, lessons: g.lessons }))
       : folders
           .filter((f) => !isFolderClosed(f.name) && (activeFolder === null || f.name === activeFolder))
-          .map((f) => ({ name: f.name, lessons: groupStaticLessons(lessonsInFolder(catalog.lessons, f.name)).flatMap((g) => g.lessons) }))
+          .map((f) => ({
+            name: f.name,
+            lessons: favoritesFirst(groupStaticLessons(lessonsInFolder(catalog.lessons, f.name)).flatMap((g) => g.lessons), (l) => favorites.lessons.includes(l.id)),
+          }))
   const levels = groups
   const isDone = (id: string) => Object.hasOwn(progress.lessonsDone, id)
   const listenInfo = (id: string) => (Object.hasOwn(progress.listens, id) ? progress.listens[id] : undefined)
@@ -180,6 +200,8 @@ export function Home({
         onVocab={() => onVocab(l)}
         onDictate={() => onDictate(l)}
         dictated={resumeDictation(dictations, l.id, l.sentences.length)}
+        favorite={favorites.lessons.includes(l.id)}
+        onFavorite={() => changeFavorites(toggleLesson(favorites, l.id))}
         onEdit={onEditStatic && (() => onEditStatic(l))}
         onDelete={onDeleteStatic && (() => onDeleteStatic(l))}
       />
@@ -356,8 +378,8 @@ export function Home({
             {tab === 'listen' && ((!dictation && activeFolder) || listenable.length > 1) && (
               <div className="row">
                 {!dictation && activeFolder && (
-                  <button className="btn chip" aria-label={`Bỏ lọc thư mục ${activeFolder}, xem tất cả`} title="Xem tất cả" onClick={() => openFolder(null)}>
-                    {activeFolder} <XIcon size={16} />
+                  <button className="btn chip" aria-label={`Thư mục ${activeFolder}, quay lại Menu`} title="Quay lại Menu" onClick={() => closeFolder()}>
+                    <BackIcon size={16} /> {activeFolder}
                   </button>
                 )}
                 {listenable.length > 1 && (
@@ -391,6 +413,7 @@ export function Home({
                 const closed = isFolderClosed(f.name)
                 return (
                   <div className="stack tight" key={f.name}>
+                    <div className="folder-wrap">
                     <button
                       className="card folder"
                       aria-label={`${f.name}, ${f.count} bài${f.locked ? (closed ? ', có mật khẩu' : ', đã mở khóa') : ''}`}
@@ -401,6 +424,16 @@ export function Home({
                       <span className="muted">{f.count} bài</span>
                       {f.locked && (closed ? <LockIcon /> : <UnlockIcon />)}
                     </button>
+                    <button
+                      className="btn icon fav"
+                      aria-pressed={favorites.folders.includes(f.name)}
+                      aria-label={`${favorites.folders.includes(f.name) ? 'Bỏ yêu thích' : 'Yêu thích'}: ${f.name}`}
+                      title={favorites.folders.includes(f.name) ? 'Bỏ yêu thích' : 'Yêu thích (lên đầu danh sách)'}
+                      onClick={() => changeFavorites(toggleFolder(favorites, f.name))}
+                    >
+                      <FavoriteIcon filled={favorites.folders.includes(f.name)} />
+                    </button>
+                    </div>
                     {asking === f.name && closed && (
                       <form className="card folder-lock" onSubmit={(e) => tryUnlock(e, f.name)}>
                         <input
@@ -485,6 +518,8 @@ function ListenCard({
   dictated = null,
   onEdit,
   onDelete,
+  favorite = false,
+  onFavorite,
 }: {
   lesson: StaticLesson | MediaLesson
   info: ListenInfo | undefined
@@ -502,6 +537,8 @@ function ListenCard({
   dictated?: { next: number } | null
   onEdit?: () => void
   onDelete?: () => void
+  favorite?: boolean
+  onFavorite?: () => void
 }) {
   const heard = info !== undefined && info.count > 0
   const vocab = l.vocab ?? []
@@ -560,6 +597,17 @@ function ListenCard({
         {onDelete && (
           <button className="btn" onClick={onDelete}>
             Xóa
+          </button>
+        )}
+        {onFavorite && (
+          <button
+            className="btn icon fav"
+            aria-pressed={favorite}
+            aria-label={`${favorite ? 'Bỏ yêu thích' : 'Yêu thích'}: ${l.title}`}
+            title={favorite ? 'Bỏ yêu thích' : 'Yêu thích (lên đầu danh sách)'}
+            onClick={onFavorite}
+          >
+            <FavoriteIcon filled={favorite} />
           </button>
         )}
         {vocab.length > 0 && onVocab && (

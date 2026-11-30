@@ -140,3 +140,5 @@ Màn "Giới thiệu và nguồn" có thẻ "Sao lưu tiến độ": "Xuất ti�
 - `process_lesson.py`, `tests/`: nạp bài bằng Python và test của nó.
 - `public/lessons/index.json`: danh mục bài (`{ version, lessons }`); dán bài xuất từ màn Review ("Xuất bài (JSON)") vào mảng `lessons` ở đây. `process_lesson.py` ghi vào file này.
 - `public/pictures/index.json`: danh mục tranh (`{ version, pictures }`), do `npm run ingest:pictures -- --merge` ghi; `public/pictures/*.webp`: ảnh tranh.
+
+**Yêu thích và quay lại:** ngôi sao ở mỗi thư mục (tab Menu) và mỗi thẻ bài nghe đưa mục đó lên đầu danh sách (lưu trên máy này, `fam.favorites`). Mở một thư mục rồi vào Từ vựng hay bài nghe, nút quay lại về danh sách của thư mục đó; chip tên thư mục (mũi tên) quay lại Menu.

@@ -405,3 +405,8 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 }
 .wrap:has(.listen) { padding-bottom: 0; }
 .listen-seekrow.many { --side: 52px; } /* one mode button now: the bar is as wide for a list as for a single lesson */
+
+/* Favourites: the star beside a folder / a lesson */
+.folder-wrap { display: flex; align-items: stretch; gap: 8px; }
+.folder-wrap .card.folder { flex: 1; min-width: 0; }
+.btn.icon.fav[aria-pressed="true"] { border-color: var(--xp); }

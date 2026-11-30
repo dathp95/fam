@@ -83,6 +83,8 @@ export default function App() {
   const [view, setView] = useState<View>({ name: 'home' })
   const [dictations, setDictations] = useState<Dictations>(loadDictations)
   const [homeTab, setHomeTab] = useState<HomeTab>(defaultTab(DICTATION_ENABLED))
+  // The folder open in the listening list, kept while a lesson is open so "back" returns to it.
+  const [homeFolder, setHomeFolder] = useState<string | null>(null)
   const [celebration, setCelebration] = useState<Celebration | null>(null)
   const dismissCelebration = useCallback(() => setCelebration(null), [])
   // The latest progress, for handlers that run from effects (a finished listen).
@@ -370,6 +372,8 @@ File audio được chuyển vào inbox/lessons/done/, index.json được sao l
           album={albumPictures(progress, catalog?.pictures ?? [])}
           tab={homeTab}
           onTab={setHomeTab}
+          folder={homeFolder}
+          onFolder={setHomeFolder}
         />
       )}
       {view.name === 'vocab' && <Vocab lesson={view.lesson} onBack={goHome} onListen={() => void listen([view.lesson])} />}

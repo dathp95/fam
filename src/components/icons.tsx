@@ -146,3 +146,14 @@ export const StarIcon = ({ size = 24 }: IconProps) => (
     <path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z" />
   </svg>
 )
+
+/** A star to mark a favourite: outline, or filled when it is one. */
+export const FavoriteIcon = ({ size, filled = false }: IconProps & { filled?: boolean }) => (
+  <LineIcon size={size}>
+    <path
+      d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"
+      fill={filled ? 'var(--xp)' : 'none'}
+      stroke={filled ? 'var(--xp)' : 'currentColor'}
+    />
+  </LineIcon>
+)
