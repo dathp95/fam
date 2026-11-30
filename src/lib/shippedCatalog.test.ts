@@ -12,9 +12,9 @@ describe('shipped catalogs', () => {
   const lessonsFile = parseLessonsFile(shippedLessons as unknown)
   const catalog = { ...parsePicturesFile(shippedPictures as unknown), lessons: lessonsFile.lessons }
 
-  it('lessons file has no validation warnings and only version + lessons', () => {
+  it('lessons file has no validation warnings and only version + lessons (+ folders)', () => {
     expect(lessonsFile.warnings).toEqual([])
-    expect(Object.keys(shippedLessons).sort()).toEqual(['lessons', 'version'])
+    expect(Object.keys(shippedLessons).filter((k) => k !== 'folders').sort()).toEqual(['lessons', 'version'])
   })
 
   it('pictures file has no validation warnings and only version + pictures', () => {

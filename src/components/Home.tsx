@@ -102,7 +102,7 @@ export function Home({
   }
 
   function pickFolder(name: string) {
-    if (isClosed(defs, unlocked, name)) {
+    if (isFolderClosed(name)) {
       setAsking(asking === name ? null : name)
       setPassword('')
       setPasswordError(false)
@@ -141,16 +141,18 @@ export function Home({
 
   // Level -> lessons by `order`; a single level has no heading.
   const defs = catalog?.folders ?? []
+  // The admin (dev + ?admin) sees every folder, so a password can be changed or removed from a lesson of it.
+  const isFolderClosed = (name: string) => onEditStatic === undefined && isClosed(defs, unlocked, name)
   const folders = catalog ? listFolders(catalog.lessons, defs) : []
   // A filter whose folder is gone (catalog changed) or closed shows everything.
   const activeFolder =
-    !dictation && folderFilter !== null && folders.some((f) => f.name === folderFilter) && !isClosed(defs, unlocked, folderFilter) ? folderFilter : null
+    !dictation && folderFilter !== null && folders.some((f) => f.name === folderFilter) && !isFolderClosed(folderFilter) ? folderFilter : null
   const groups: { name: string; lessons: StaticLesson[] }[] = !catalog
     ? []
     : dictation
       ? groupStaticLessons(catalog.lessons).map((g) => ({ name: g.level, lessons: g.lessons }))
       : folders
-          .filter((f) => !isClosed(defs, unlocked, f.name) && (activeFolder === null || f.name === activeFolder))
+          .filter((f) => !isFolderClosed(f.name) && (activeFolder === null || f.name === activeFolder))
           .map((f) => ({ name: f.name, lessons: groupStaticLessons(lessonsInFolder(catalog.lessons, f.name)).flatMap((g) => g.lessons) }))
   const levels = groups
   const isDone = (id: string) => Object.hasOwn(progress.lessonsDone, id)
@@ -386,7 +388,7 @@ export function Home({
             {catalog && folders.length === 0 && <p className="muted">Chưa có thư mục nào.</p>}
             <div className="stack">
               {folders.map((f) => {
-                const closed = isClosed(defs, unlocked, f.name)
+                const closed = isFolderClosed(f.name)
                 return (
                   <div className="stack tight" key={f.name}>
                     <button
