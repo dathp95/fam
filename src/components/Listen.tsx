@@ -834,8 +834,10 @@ const SentenceRow = memo(function SentenceRow({
         ↺
       </button>
       <button className="sentence-text" onClick={() => onPlay(index)} tabIndex={-1}>
-        {text ? <span className="en">{sentence.text}</span> : <span className="en muted">Câu {index + 1}</span>}
+        {text && <span className="en">{sentence.text}</span>}
         {translated && sub && <span className="vi">{sub}</span>}
+        {/* The "Câu n" label only stands in when no text and no subtitle is shown. */}
+        {!text && !(translated && sub) && <span className="en muted">Câu {index + 1}</span>}
       </button>
       {canReveal && (
         <button
