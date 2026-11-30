@@ -9377,6 +9377,993 @@
           "example": "I also speak calmly"
         }
       ]
+    },
+    {
+      "id": "s1-how-ev-batteries-work",
+      "kind": "static",
+      "title": "Lesson S1 : How EV Batteries Work",
+      "langId": "en",
+      "createdAt": 1796016718379,
+      "audioUrl": "lessons/voa/s1-how-ev-batteries-work.mp3",
+      "duration": 121.536,
+      "sentences": [
+        {
+          "id": "s1-how-ev-batteries-work-1",
+          "text": "An E V battery is far more than lithium ions moving back and forth.",
+          "subs": {
+            "vi": "Pin xe điện không chỉ là các ion lithium chạy qua lại."
+          },
+          "start": 0,
+          "end": 4.9
+        },
+        {
+          "id": "s1-how-ev-batteries-work-2",
+          "text": "It is a system of cells, electronics, cooling, and software working together.",
+          "subs": {
+            "vi": "Đó là một hệ thống gồm cell, điện tử, làm mát và phần mềm cùng hoạt động."
+          },
+          "start": 5.69,
+          "end": 11.36
+        },
+        {
+          "id": "s1-how-ev-batteries-work-3",
+          "text": "Each cell has an anode, a cathode, an electrolyte, and a separator.",
+          "subs": {
+            "vi": "Mỗi cell có anode, cathode, chất điện phân và màng ngăn."
+          },
+          "start": 12.14,
+          "end": 17.33
+        },
+        {
+          "id": "s1-how-ev-batteries-work-4",
+          "text": "During charging, lithium ions move from the cathode to the anode and are stored there.",
+          "subs": {
+            "vi": "Khi sạc, các ion lithium di chuyển từ cathode sang anode và được lưu trữ ở đó."
+          },
+          "start": 18.12,
+          "end": 23.5
+        },
+        {
+          "id": "s1-how-ev-batteries-work-5",
+          "text": "While driving, the ions return, and the electrons flowing outside the cell give us electricity.",
+          "subs": {
+            "vi": "Khi lái xe, các ion quay lại, và các electron chạy bên ngoài cell tạo ra điện."
+          },
+          "start": 24.29,
+          "end": 30.51
+        },
+        {
+          "id": "s1-how-ev-batteries-work-6",
+          "text": "Cells come in three formats: cylindrical, prismatic, and pouch, each with its own trade-offs.",
+          "subs": {
+            "vi": "Cell có ba dạng: trụ, prismatic và pouch, mỗi dạng có những đánh đổi riêng."
+          },
+          "start": 31.3,
+          "end": 37.57
+        },
+        {
+          "id": "s1-how-ev-batteries-work-7",
+          "text": "A single cell gives about three point seven volts, but cars need much more.",
+          "subs": {
+            "vi": "Một cell đơn chỉ cho khoảng 3,7 volt, nhưng xe cần nhiều hơn nhiều."
+          },
+          "start": 38.35,
+          "end": 43.45
+        },
+        {
+          "id": "s1-how-ev-batteries-work-8",
+          "text": "Connecting cells in series adds voltage, and connecting them in parallel adds capacity.",
+          "subs": {
+            "vi": "Nối cell nối tiếp thì tăng điện áp, nối song song thì tăng dung lượng."
+          },
+          "start": 44.23,
+          "end": 50.07
+        },
+        {
+          "id": "s1-how-ev-batteries-work-9",
+          "text": "A ninety-six S six P layout means five hundred seventy-six cells in total.",
+          "subs": {
+            "vi": "Cấu hình 96S6P nghĩa là tổng cộng có 576 cell."
+          },
+          "start": 50.86,
+          "end": 56.19
+        },
+        {
+          "id": "s1-how-ev-batteries-work-10",
+          "text": "Cell-to-pack designs remove modules to save weight, space, and cost.",
+          "subs": {
+            "vi": "Thiết kế cell-to-pack bỏ module để tiết kiệm trọng lượng, không gian và chi phí."
+          },
+          "start": 56.98,
+          "end": 61.97
+        },
+        {
+          "id": "s1-how-ev-batteries-work-11",
+          "text": "The battery management system, or B M S, watches every cell hundreds of times per second.",
+          "subs": {
+            "vi": "Hệ thống quản lý pin, hay BMS, theo dõi từng cell hàng trăm lần mỗi giây."
+          },
+          "start": 62.76,
+          "end": 68.81
+        },
+        {
+          "id": "s1-how-ev-batteries-work-12",
+          "text": "It measures voltage, current, and temperature to keep the pack away from unsafe conditions.",
+          "subs": {
+            "vi": "Nó đo điện áp, dòng điện và nhiệt độ để giữ pack tránh xa các điều kiện không an toàn."
+          },
+          "start": 69.6,
+          "end": 75.44
+        },
+        {
+          "id": "s1-how-ev-batteries-work-13",
+          "text": "It also estimates state of charge, which works like a fuel gauge for the battery.",
+          "subs": {
+            "vi": "Nó cũng ước tính SOC, hoạt động như đồng hồ xăng của pin."
+          },
+          "start": 76.22,
+          "end": 81.49
+        },
+        {
+          "id": "s1-how-ev-batteries-work-14",
+          "text": "Cell balancing keeps all cells similar, so the weakest cell does not limit capacity.",
+          "subs": {
+            "vi": "Cân bằng cell giữ các cell đồng đều, để cell yếu nhất không giới hạn dung lượng."
+          },
+          "start": 82.27,
+          "end": 88.09
+        },
+        {
+          "id": "s1-how-ev-batteries-work-15",
+          "text": "Liquid cooling is the main method, keeping cells at about twenty-five to thirty-five degrees Celsius.",
+          "subs": {
+            "vi": "Làm mát bằng chất lỏng là phương pháp chính, giữ cell ở khoảng 25 đến 35 độ C."
+          },
+          "start": 88.87,
+          "end": 95.09
+        },
+        {
+          "id": "s1-how-ev-batteries-work-16",
+          "text": "Charging starts with constant current, then constant voltage, so the last ten to twenty percent is slow.",
+          "subs": {
+            "vi": "Sạc bắt đầu bằng dòng không đổi, rồi đến áp không đổi, nên 10 đến 20% cuối rất chậm."
+          },
+          "start": 95.88,
+          "end": 102.44
+        },
+        {
+          "id": "s1-how-ev-batteries-work-17",
+          "text": "Fast charging in the cold and high charge levels can speed up battery ageing.",
+          "subs": {
+            "vi": "Sạc nhanh khi trời lạnh và mức sạc cao có thể làm pin lão hóa nhanh hơn."
+          },
+          "start": 103.22,
+          "end": 108.2
+        },
+        {
+          "id": "s1-how-ev-batteries-work-18",
+          "text": "Cells store energy, the pack sets voltage, and the B M S keeps everything safe.",
+          "subs": {
+            "vi": "Cell lưu trữ năng lượng, pack quyết định điện áp, và BMS giữ mọi thứ an toàn."
+          },
+          "start": 108.98,
+          "end": 114.56
+        },
+        {
+          "id": "s1-how-ev-batteries-work-19",
+          "text": "Understanding these trade-offs helps with buying an E V or choosing a home battery.",
+          "subs": {
+            "vi": "Hiểu các đánh đổi này giúp ích khi mua xe điện hoặc chọn pin lưu trữ cho nhà."
+          },
+          "start": 115.34,
+          "end": 120.75
+        }
+      ],
+      "level": "B1",
+      "source": {
+        "name": "Voice of America",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "public domain"
+      },
+      "order": 1,
+      "folder": "Study",
+      "vocab": [
+        {
+          "word": "system",
+          "meaning": "hệ thống",
+          "ipa": "/ˈsɪstəm/",
+          "example": "a system of cells, electronics"
+        },
+        {
+          "word": "electronics",
+          "meaning": "điện tử",
+          "ipa": "/ɪˌlekˈtrɒnɪks/",
+          "example": "cells, electronics, cooling, and software"
+        },
+        {
+          "word": "software",
+          "meaning": "phần mềm",
+          "ipa": "/ˈsɒftweə/",
+          "example": "and software working together"
+        },
+        {
+          "word": "format",
+          "meaning": "dạng, kiểu",
+          "ipa": "/ˈfɔːmæt/",
+          "example": "Cells come in three formats"
+        },
+        {
+          "word": "trade-off",
+          "meaning": "sự đánh đổi",
+          "ipa": "/ˈtreɪd ɒf/",
+          "example": "each with its own trade-offs"
+        },
+        {
+          "word": "store",
+          "meaning": "lưu trữ",
+          "ipa": "/stɔː/",
+          "example": "and are stored there"
+        },
+        {
+          "word": "return",
+          "meaning": "quay lại",
+          "ipa": "/rɪˈtɜːn/",
+          "example": "While driving, the ions return"
+        },
+        {
+          "word": "electron",
+          "meaning": "electron, hạt mang điện âm",
+          "ipa": "/ɪˈlektrɒn/",
+          "example": "the electrons flowing outside the cell"
+        },
+        {
+          "word": "single",
+          "meaning": "đơn lẻ",
+          "ipa": "/ˈsɪŋɡl/",
+          "example": "A single cell gives about"
+        },
+        {
+          "word": "connect",
+          "meaning": "nối, kết nối",
+          "ipa": "/kəˈnekt/",
+          "example": "Connecting cells in series adds"
+        },
+        {
+          "word": "voltage",
+          "meaning": "điện áp",
+          "ipa": "/ˈvəʊltɪdʒ/",
+          "example": "series adds voltage, and"
+        },
+        {
+          "word": "capacity",
+          "meaning": "dung lượng",
+          "ipa": "/kəˈpæsəti/",
+          "example": "in parallel adds capacity"
+        },
+        {
+          "word": "layout",
+          "meaning": "cách bố trí, cấu hình",
+          "ipa": "/ˈleɪaʊt/",
+          "example": "six P layout means five hundred"
+        },
+        {
+          "word": "remove",
+          "meaning": "loại bỏ",
+          "ipa": "/rɪˈmuːv/",
+          "example": "designs remove modules to save"
+        },
+        {
+          "word": "unsafe",
+          "meaning": "không an toàn",
+          "ipa": "/ʌnˈseɪf/",
+          "example": "away from unsafe conditions"
+        },
+        {
+          "word": "estimate",
+          "meaning": "ước tính",
+          "ipa": "/ˈestɪmeɪt/",
+          "example": "It also estimates state of charge"
+        },
+        {
+          "word": "weakest",
+          "meaning": "yếu nhất",
+          "ipa": "/ˈwiːkɪst/",
+          "example": "the weakest cell does not limit"
+        },
+        {
+          "word": "limit",
+          "meaning": "giới hạn",
+          "ipa": "/ˈlɪmɪt/",
+          "example": "does not limit capacity"
+        },
+        {
+          "word": "slow",
+          "meaning": "chậm",
+          "ipa": "/sləʊ/",
+          "example": "twenty percent is slow"
+        },
+        {
+          "word": "ageing",
+          "meaning": "sự lão hóa",
+          "ipa": "/ˈeɪdʒɪŋ/",
+          "example": "speed up battery ageing"
+        },
+        {
+          "word": "back and forth",
+          "meaning": "qua lại",
+          "ipa": "/bæk ənd fɔːθ/",
+          "example": "ions moving back and forth"
+        },
+        {
+          "word": "in total",
+          "meaning": "tổng cộng",
+          "ipa": "/ɪn ˈtəʊtl/",
+          "example": "five hundred seventy-six cells in total"
+        },
+        {
+          "word": "in series",
+          "meaning": "nối tiếp",
+          "ipa": "/ɪn ˈsɪəriːz/",
+          "example": "Connecting cells in series adds"
+        },
+        {
+          "word": "in parallel",
+          "meaning": "song song",
+          "ipa": "/ɪn ˈpærəlel/",
+          "example": "in parallel adds capacity"
+        },
+        {
+          "word": "keep away from",
+          "meaning": "giữ tránh xa",
+          "ipa": "/kiːp əˈweɪ frəm/",
+          "example": "keep the pack away from"
+        },
+        {
+          "word": "hundreds of times per second",
+          "meaning": "hàng trăm lần mỗi giây",
+          "ipa": "/ˈhʌndrədz əv taɪmz pə ˈsekənd/",
+          "example": "hundreds of times per second"
+        },
+        {
+          "word": "speed up",
+          "meaning": "làm nhanh hơn",
+          "ipa": "/spiːd ʌp/",
+          "example": "can speed up battery ageing"
+        },
+        {
+          "word": "working together",
+          "meaning": "cùng hoạt động",
+          "ipa": "/ˈwɜːkɪŋ təˈɡeðə/",
+          "example": "and software working together"
+        },
+        {
+          "word": "help with",
+          "meaning": "giúp ích cho",
+          "ipa": "/help wɪð/",
+          "example": "helps with buying an E V"
+        },
+        {
+          "word": "cathode",
+          "meaning": "cực dương (catốt)",
+          "ipa": "/ˈkæθəʊd/",
+          "example": "from the cathode to the anode"
+        },
+        {
+          "word": "anode",
+          "meaning": "cực âm (anốt)",
+          "ipa": "/ˈænəʊd/",
+          "example": "the cathode to the anode"
+        },
+        {
+          "word": "electrolyte",
+          "meaning": "chất điện phân",
+          "ipa": "/ɪˈlektrəlaɪt/",
+          "example": "an electrolyte, and a separator"
+        },
+        {
+          "word": "separator",
+          "meaning": "màng ngăn",
+          "ipa": "/ˈsepəreɪtə/",
+          "example": "an electrolyte, and a separator"
+        },
+        {
+          "word": "module",
+          "meaning": "module (nhóm cell)",
+          "ipa": "/ˈmɒdjuːl/",
+          "example": "remove modules to save"
+        },
+        {
+          "word": "cell-to-pack (CTP)",
+          "meaning": "cell-to-pack, bỏ module",
+          "ipa": "/sel tə pæk/",
+          "example": "Cell-to-pack designs remove modules"
+        },
+        {
+          "word": "battery management system (BMS)",
+          "meaning": "hệ thống quản lý pin",
+          "ipa": "/ˈbætəri ˈmænɪdʒmənt ˈsɪstəm/",
+          "example": "The battery management system, or"
+        },
+        {
+          "word": "state of charge (SOC)",
+          "meaning": "trạng thái sạc",
+          "ipa": "/steɪt əv tʃɑːdʒ/",
+          "example": "estimates state of charge, which works"
+        },
+        {
+          "word": "cell balancing",
+          "meaning": "cân bằng cell",
+          "ipa": "/sel ˈbælənsɪŋ/",
+          "example": "Cell balancing keeps all cells similar"
+        },
+        {
+          "word": "liquid cooling",
+          "meaning": "làm mát bằng chất lỏng",
+          "ipa": "/ˈlɪkwɪd ˈkuːlɪŋ/",
+          "example": "Liquid cooling is the main method"
+        }
+      ]
+    },
+    {
+      "id": "a2-11-food-and-meals",
+      "kind": "static",
+      "title": "Lesson A2-11 : Food and Meals",
+      "langId": "en",
+      "createdAt": 1796018011250,
+      "audioUrl": "lessons/voa/a2-11-food-and-meals.mp3",
+      "duration": 173.28,
+      "sentences": [
+        {
+          "id": "a2-11-food-and-meals-1",
+          "text": "Food and drinks are vital parts of our lives, and we need them to stay healthy.",
+          "subs": {
+            "vi": "Đồ ăn và thức uống là phần thiết yếu trong cuộc sống, và chúng ta cần chúng để khỏe mạnh."
+          },
+          "start": 0,
+          "end": 4.93
+        },
+        {
+          "id": "a2-11-food-and-meals-2",
+          "text": "Today, we talk about different foods, meals, and cooking methods.",
+          "subs": {
+            "vi": "Hôm nay, chúng ta nói về các loại đồ ăn, các bữa ăn và cách nấu nướng."
+          },
+          "start": 5.71,
+          "end": 10.45
+        },
+        {
+          "id": "a2-11-food-and-meals-3",
+          "text": "Learning these words also helps with ordering food at a restaurant.",
+          "subs": {
+            "vi": "Học những từ này cũng giúp ích cho việc gọi món ở nhà hàng."
+          },
+          "start": 11.23,
+          "end": 15.7
+        },
+        {
+          "id": "a2-11-food-and-meals-4",
+          "text": "There are many types of food, such as fruits, vegetables, grains, and meats.",
+          "subs": {
+            "vi": "Có nhiều loại thực phẩm, chẳng hạn như trái cây, rau củ, ngũ cốc và thịt."
+          },
+          "start": 16.49,
+          "end": 21.8
+        },
+        {
+          "id": "a2-11-food-and-meals-5",
+          "text": "We also eat several different meals throughout the day, from morning to night.",
+          "subs": {
+            "vi": "Chúng ta cũng ăn nhiều bữa khác nhau suốt cả ngày, từ sáng đến tối."
+          },
+          "start": 22.58,
+          "end": 27.49
+        },
+        {
+          "id": "a2-11-food-and-meals-6",
+          "text": "Breakfast is the first meal of the day, with cereal, toast, eggs, or fruit.",
+          "subs": {
+            "vi": "Bữa sáng là bữa đầu tiên trong ngày, với ngũ cốc ăn sáng, bánh mì nướng, trứng hoặc trái cây."
+          },
+          "start": 28.27,
+          "end": 34.06
+        },
+        {
+          "id": "a2-11-food-and-meals-7",
+          "text": "Lunch is a light meal that we usually eat in the middle of the day.",
+          "subs": {
+            "vi": "Bữa trưa là bữa nhẹ mà chúng ta thường ăn vào giữa ngày."
+          },
+          "start": 34.85,
+          "end": 39.1
+        },
+        {
+          "id": "a2-11-food-and-meals-8",
+          "text": "Dinner is the main meal, and it often has meat and vegetables.",
+          "subs": {
+            "vi": "Bữa tối là bữa chính, và thường có thịt và rau củ."
+          },
+          "start": 39.89,
+          "end": 44.33
+        },
+        {
+          "id": "a2-11-food-and-meals-9",
+          "text": "It also has a side dish, like rice or pasta.",
+          "subs": {
+            "vi": "Bữa tối cũng có một món ăn kèm, như cơm hoặc mì ống."
+          },
+          "start": 45.12,
+          "end": 49.13
+        },
+        {
+          "id": "a2-11-food-and-meals-10",
+          "text": "Dessert is something sweet after dinner, such as cake, cookies, or ice cream.",
+          "subs": {
+            "vi": "Món tráng miệng là món ngọt sau bữa tối, chẳng hạn như bánh ngọt, bánh quy hoặc kem."
+          },
+          "start": 49.92,
+          "end": 55.06
+        },
+        {
+          "id": "a2-11-food-and-meals-11",
+          "text": "There are many ways to cook, like boiling, frying, grilling, and baking.",
+          "subs": {
+            "vi": "Có nhiều cách nấu ăn, như luộc, chiên, nướng vỉ và nướng lò."
+          },
+          "start": 55.85,
+          "end": 60.75
+        },
+        {
+          "id": "a2-11-food-and-meals-12",
+          "text": "Boiling means cooking food in hot water, like pasta, eggs, and potatoes.",
+          "subs": {
+            "vi": "Luộc là nấu thức ăn trong nước nóng, như mì ống, trứng và khoai tây."
+          },
+          "start": 61.54,
+          "end": 67.04
+        },
+        {
+          "id": "a2-11-food-and-meals-13",
+          "text": "Frying means cooking food in hot oil or fat, like French fries and fried chicken.",
+          "subs": {
+            "vi": "Chiên là nấu thức ăn trong dầu hoặc mỡ nóng, như khoai tây chiên và gà rán."
+          },
+          "start": 67.82,
+          "end": 73.11
+        },
+        {
+          "id": "a2-11-food-and-meals-14",
+          "text": "Grilling is a popular way to cook meat, like hamburgers and hot dogs.",
+          "subs": {
+            "vi": "Nướng vỉ là cách phổ biến để nấu thịt, như hamburger và xúc xích."
+          },
+          "start": 73.9,
+          "end": 78.89
+        },
+        {
+          "id": "a2-11-food-and-meals-15",
+          "text": "Baking uses an oven, and we often bake bread, cookies, and cakes.",
+          "subs": {
+            "vi": "Nướng lò dùng lò nướng, và chúng ta thường nướng bánh mì, bánh quy và bánh ngọt."
+          },
+          "start": 79.68,
+          "end": 84.56
+        },
+        {
+          "id": "a2-11-food-and-meals-16",
+          "text": "When we go to a restaurant, the waiter gives us the menu.",
+          "subs": {
+            "vi": "Khi đến nhà hàng, người phục vụ đưa cho chúng ta thực đơn."
+          },
+          "start": 85.34,
+          "end": 89.41
+        },
+        {
+          "id": "a2-11-food-and-meals-17",
+          "text": "The menu is a list of all the food and drinks the restaurant serves.",
+          "subs": {
+            "vi": "Thực đơn là danh sách tất cả đồ ăn và thức uống mà nhà hàng phục vụ."
+          },
+          "start": 90.19,
+          "end": 94.69
+        },
+        {
+          "id": "a2-11-food-and-meals-18",
+          "text": "It has sections for starters, main courses, side dishes, and desserts.",
+          "subs": {
+            "vi": "Thực đơn có các phần cho món khai vị, món chính, món ăn kèm và món tráng miệng."
+          },
+          "start": 95.47,
+          "end": 100.54
+        },
+        {
+          "id": "a2-11-food-and-meals-19",
+          "text": "Appetizers, or starters, are small dishes that we eat before the main course.",
+          "subs": {
+            "vi": "Món khai vị là những món nhỏ mà chúng ta ăn trước món chính."
+          },
+          "start": 101.33,
+          "end": 106.52
+        },
+        {
+          "id": "a2-11-food-and-meals-20",
+          "text": "The main course is the biggest part of the meal.",
+          "subs": {
+            "vi": "Món chính là phần lớn nhất của bữa ăn."
+          },
+          "start": 107.3,
+          "end": 110.72
+        },
+        {
+          "id": "a2-11-food-and-meals-21",
+          "text": "It usually comes with meat, vegetables, and a side dish.",
+          "subs": {
+            "vi": "Món chính thường đi kèm thịt, rau củ và một món ăn kèm."
+          },
+          "start": 111.5,
+          "end": 115.81
+        },
+        {
+          "id": "a2-11-food-and-meals-22",
+          "text": "A side dish is a small plate of food that goes with the main course.",
+          "subs": {
+            "vi": "Món ăn kèm là một đĩa thức ăn nhỏ đi kèm với món chính."
+          },
+          "start": 116.59,
+          "end": 120.92
+        },
+        {
+          "id": "a2-11-food-and-meals-23",
+          "text": "Common examples of side dishes are rice, potatoes, and some vegetables.",
+          "subs": {
+            "vi": "Các ví dụ phổ biến của món ăn kèm là cơm, khoai tây và một ít rau củ."
+          },
+          "start": 121.7,
+          "end": 126.87
+        },
+        {
+          "id": "a2-11-food-and-meals-24",
+          "text": "Desserts are sweet treats after the main course, like cake, pie, or ice cream.",
+          "subs": {
+            "vi": "Món tráng miệng là những món ngọt sau món chính, như bánh ngọt, bánh nướng nhân hoặc kem."
+          },
+          "start": 127.66,
+          "end": 132.89
+        },
+        {
+          "id": "a2-11-food-and-meals-25",
+          "text": "When we order, we need to tell the waiter what we want to eat.",
+          "subs": {
+            "vi": "Khi gọi món, chúng ta cần nói cho người phục vụ biết mình muốn ăn gì."
+          },
+          "start": 133.68,
+          "end": 137.91
+        },
+        {
+          "id": "a2-11-food-and-meals-26",
+          "text": "We can say, I would like to order the chicken and rice, please.",
+          "subs": {
+            "vi": "Chúng ta có thể nói: \"Tôi muốn gọi gà và cơm, làm ơn.\""
+          },
+          "start": 138.7,
+          "end": 142.97
+        },
+        {
+          "id": "a2-11-food-and-meals-27",
+          "text": "If we have a question about the menu, we can ask the waiter.",
+          "subs": {
+            "vi": "Nếu có câu hỏi về thực đơn, chúng ta có thể hỏi người phục vụ."
+          },
+          "start": 143.45,
+          "end": 147.68
+        },
+        {
+          "id": "a2-11-food-and-meals-28",
+          "text": "We can say, What is in the vegetable soup? or Can you recommend a good dessert?",
+          "subs": {
+            "vi": "Chúng ta có thể nói: \"Trong món súp rau có gì?\" hoặc \"Bạn có thể gợi ý một món tráng miệng ngon không?\""
+          },
+          "start": 148.46,
+          "end": 153.77
+        },
+        {
+          "id": "a2-11-food-and-meals-29",
+          "text": "After we finish eating, we need to pay for our meal.",
+          "subs": {
+            "vi": "Sau khi ăn xong, chúng ta cần trả tiền cho bữa ăn."
+          },
+          "start": 154.25,
+          "end": 158.14
+        },
+        {
+          "id": "a2-11-food-and-meals-30",
+          "text": "The waiter brings us the bill, which is a piece of paper.",
+          "subs": {
+            "vi": "Người phục vụ mang hóa đơn đến, đó là một tờ giấy."
+          },
+          "start": 158.93,
+          "end": 163.01
+        },
+        {
+          "id": "a2-11-food-and-meals-31",
+          "text": "The bill tells us how much our meal costs in total.",
+          "subs": {
+            "vi": "Hóa đơn cho chúng ta biết bữa ăn tốn bao nhiêu tiền tổng cộng."
+          },
+          "start": 163.8,
+          "end": 167.57
+        },
+        {
+          "id": "a2-11-food-and-meals-32",
+          "text": "If the service was good, we can leave a tip for the waiter.",
+          "subs": {
+            "vi": "Nếu dịch vụ tốt, chúng ta có thể để lại tiền boa cho người phục vụ."
+          },
+          "start": 168.36,
+          "end": 172.49
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Voice of America",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "public domain"
+      },
+      "order": 8,
+      "folder": "A2",
+      "vocab": [
+        {
+          "word": "vital",
+          "meaning": "thiết yếu, rất quan trọng",
+          "ipa": "/ˈvaɪtl/",
+          "example": "Food and drinks are vital parts"
+        },
+        {
+          "word": "healthy",
+          "meaning": "khỏe mạnh",
+          "ipa": "/ˈhelθi/",
+          "example": "we need them to stay healthy"
+        },
+        {
+          "word": "method",
+          "meaning": "phương pháp, cách",
+          "ipa": "/ˈmeθəd/",
+          "example": "meals, and cooking methods"
+        },
+        {
+          "word": "grain",
+          "meaning": "ngũ cốc",
+          "ipa": "/ɡreɪn/",
+          "example": "vegetables, grains, and meats"
+        },
+        {
+          "word": "cereal",
+          "meaning": "ngũ cốc ăn sáng",
+          "ipa": "/ˈsɪəriəl/",
+          "example": "with cereal, toast, eggs, or fruit"
+        },
+        {
+          "word": "toast",
+          "meaning": "bánh mì nướng",
+          "ipa": "/təʊst/",
+          "example": "cereal, toast, eggs, or fruit"
+        },
+        {
+          "word": "light",
+          "meaning": "nhẹ",
+          "ipa": "/laɪt/",
+          "example": "Lunch is a light meal"
+        },
+        {
+          "word": "sweet",
+          "meaning": "ngọt",
+          "ipa": "/swiːt/",
+          "example": "Dessert is something sweet after dinner"
+        },
+        {
+          "word": "fat",
+          "meaning": "mỡ, chất béo",
+          "ipa": "/fæt/",
+          "example": "in hot oil or fat"
+        },
+        {
+          "word": "popular",
+          "meaning": "phổ biến",
+          "ipa": "/ˈpɒpjələ/",
+          "example": "Grilling is a popular way"
+        },
+        {
+          "word": "oven",
+          "meaning": "lò nướng",
+          "ipa": "/ˈʌvn/",
+          "example": "Baking uses an oven, and"
+        },
+        {
+          "word": "serve",
+          "meaning": "phục vụ (món ăn)",
+          "ipa": "/sɜːv/",
+          "example": "drinks the restaurant serves"
+        },
+        {
+          "word": "section",
+          "meaning": "phần, mục",
+          "ipa": "/ˈsekʃn/",
+          "example": "It has sections for starters"
+        },
+        {
+          "word": "plate",
+          "meaning": "đĩa",
+          "ipa": "/pleɪt/",
+          "example": "a small plate of food"
+        },
+        {
+          "word": "treat",
+          "meaning": "món ngon, món ngọt",
+          "ipa": "/triːt/",
+          "example": "Desserts are sweet treats after"
+        },
+        {
+          "word": "recommend",
+          "meaning": "gợi ý, giới thiệu",
+          "ipa": "/ˌrekəˈmend/",
+          "example": "Can you recommend a good dessert"
+        },
+        {
+          "word": "waiter",
+          "meaning": "người phục vụ (nam)",
+          "ipa": "/ˈweɪtə/",
+          "example": "tell the waiter what we want"
+        },
+        {
+          "word": "service",
+          "meaning": "dịch vụ, cách phục vụ",
+          "ipa": "/ˈsɜːvɪs/",
+          "example": "If the service was good"
+        },
+        {
+          "word": "potato",
+          "meaning": "khoai tây",
+          "ipa": "/pəˈteɪtəʊ/",
+          "example": "rice, potatoes, and some vegetables"
+        },
+        {
+          "word": "pasta",
+          "meaning": "mì ống",
+          "ipa": "/ˈpæstə/",
+          "example": "like pasta, eggs, and potatoes"
+        },
+        {
+          "word": "vegetable",
+          "meaning": "rau củ",
+          "ipa": "/ˈvedʒtəbl/",
+          "example": "What is in the vegetable soup"
+        },
+        {
+          "word": "restaurant",
+          "meaning": "nhà hàng",
+          "ipa": "/ˈrestrɒnt/",
+          "example": "ordering food at a restaurant"
+        },
+        {
+          "word": "help with",
+          "meaning": "giúp ích cho",
+          "ipa": "/help wɪð/",
+          "example": "also helps with ordering food"
+        },
+        {
+          "word": "in total",
+          "meaning": "tổng cộng",
+          "ipa": "/ɪn ˈtəʊtl/",
+          "example": "meal costs in total"
+        },
+        {
+          "word": "such as",
+          "meaning": "chẳng hạn như",
+          "ipa": "/ˈsʌtʃ əz/",
+          "example": "after dinner, such as cake"
+        },
+        {
+          "word": "in the middle of",
+          "meaning": "ở giữa",
+          "ipa": "/ɪn ðə ˈmɪdl əv/",
+          "example": "in the middle of the day"
+        },
+        {
+          "word": "throughout the day",
+          "meaning": "suốt cả ngày",
+          "ipa": "/θruːˈaʊt ðə deɪ/",
+          "example": "meals throughout the day, from morning"
+        },
+        {
+          "word": "I would like to",
+          "meaning": "tôi muốn (lịch sự)",
+          "ipa": "/aɪ wʊd laɪk tuː/",
+          "example": "I would like to order"
+        },
+        {
+          "word": "goes with",
+          "meaning": "đi kèm với",
+          "ipa": "/ɡəʊz wɪð/",
+          "example": "that goes with the main"
+        },
+        {
+          "word": "pay for",
+          "meaning": "trả tiền cho",
+          "ipa": "/peɪ fɔː/",
+          "example": "need to pay for our meal"
+        },
+        {
+          "word": "leave a tip",
+          "meaning": "để lại tiền boa",
+          "ipa": "/liːv ə tɪp/",
+          "example": "we can leave a tip for"
+        },
+        {
+          "word": "a piece of paper",
+          "meaning": "một tờ giấy",
+          "ipa": "/ə piːs əv ˈpeɪpə/",
+          "example": "is a piece of paper"
+        },
+        {
+          "word": "appetizer",
+          "meaning": "món khai vị",
+          "ipa": "/ˈæpɪtaɪzə/",
+          "example": "Appetizers, or starters, are small dishes"
+        },
+        {
+          "word": "main course",
+          "meaning": "món chính",
+          "ipa": "/meɪn kɔːs/",
+          "example": "The main course is the biggest"
+        },
+        {
+          "word": "side dish",
+          "meaning": "món ăn kèm",
+          "ipa": "/saɪd dɪʃ/",
+          "example": "A side dish is a small"
+        },
+        {
+          "word": "dessert",
+          "meaning": "món tráng miệng",
+          "ipa": "/dɪˈzɜːt/",
+          "example": "Dessert is something sweet after"
+        },
+        {
+          "word": "menu",
+          "meaning": "thực đơn",
+          "ipa": "/ˈmenjuː/",
+          "example": "The menu is a list of"
+        },
+        {
+          "word": "boil",
+          "meaning": "luộc, đun sôi",
+          "ipa": "/bɔɪl/",
+          "example": "Boiling means cooking food in hot"
+        },
+        {
+          "word": "fry",
+          "meaning": "chiên, rán",
+          "ipa": "/fraɪ/",
+          "example": "Frying means cooking food in hot"
+        },
+        {
+          "word": "grill",
+          "meaning": "nướng vỉ",
+          "ipa": "/ɡrɪl/",
+          "example": "way to cook meat, like hamburgers"
+        },
+        {
+          "word": "bake",
+          "meaning": "nướng lò",
+          "ipa": "/beɪk/",
+          "example": "often bake bread, cookies, and cakes"
+        },
+        {
+          "word": "bill",
+          "meaning": "hóa đơn",
+          "ipa": "/bɪl/",
+          "example": "The waiter brings us the bill"
+        }
+      ]
     }
   ],
   "folders": [
