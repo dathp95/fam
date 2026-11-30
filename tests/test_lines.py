@@ -40,3 +40,31 @@ class AudioDecodeTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ExactAlignmentTests(unittest.TestCase):
+    def _item(self, tmp, payload):
+        import json
+
+        f = Path(tmp) / "x.times.json"
+        f.write_text(json.dumps(payload), encoding="utf-8")
+        return p.Item("x", Path(tmp) / "x.mp3", Path(tmp) / "x.txt", f)
+
+    def test_uses_times_and_scales_to_real_duration(self):
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as d:
+            item = self._item(d, {"total": 10.0, "sentences": [{"start": 0, "end": 2}, {"start": 3, "end": 5}]})
+            out, note = p.exact_alignment(item, ["A.", "B."], 10.1)
+            self.assertIsNotNone(out)
+            self.assertAlmostEqual(out[1]["start"], 3.03, places=2)
+            self.assertLessEqual(out[0]["end"], out[1]["start"])
+
+    def test_rejects_count_or_duration_mismatch(self):
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as d:
+            item = self._item(d, {"total": 10.0, "sentences": [{"start": 0, "end": 2}]})
+            self.assertIsNone(p.exact_alignment(item, ["A.", "B."], 10.0)[0])
+            item = self._item(d, {"total": 10.0, "sentences": [{"start": 0, "end": 2}, {"start": 3, "end": 5}]})
+            self.assertIsNone(p.exact_alignment(item, ["A.", "B."], 20.0)[0])

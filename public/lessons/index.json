@@ -8522,6 +8522,866 @@
           "example": "A fun, safe, stress-free trip"
         }
       ]
+    },
+    {
+      "id": "r1-recycling",
+      "kind": "static",
+      "title": "Lesson R1 : Recycling",
+      "langId": "en",
+      "createdAt": 1795999183523,
+      "audioUrl": "lessons/voa/r1-recycling.mp3",
+      "duration": 126.696,
+      "sentences": [
+        {
+          "id": "r1-recycling-1",
+          "text": "Did you recycle when you were a kid?",
+          "subs": {
+            "vi": "Bạn có tái chế khi còn nhỏ không?"
+          },
+          "start": 0,
+          "end": 2.98
+        },
+        {
+          "id": "r1-recycling-2",
+          "text": "Not really.",
+          "subs": {
+            "vi": "Không hẳn."
+          },
+          "start": 4.08,
+          "end": 6.1
+        },
+        {
+          "id": "r1-recycling-3",
+          "text": "When I was a child, I didn't care about recycling.",
+          "subs": {
+            "vi": "Hồi còn nhỏ, tôi không quan tâm đến việc tái chế."
+          },
+          "start": 6.89,
+          "end": 10.81
+        },
+        {
+          "id": "r1-recycling-4",
+          "text": "For example, my parents taught me to put plastic bottles and paper in the right bin.",
+          "subs": {
+            "vi": "Ví dụ, bố mẹ dạy tôi bỏ chai nhựa và giấy vào đúng thùng."
+          },
+          "start": 11.59,
+          "end": 17.36
+        },
+        {
+          "id": "r1-recycling-5",
+          "text": "But I preferred to throw them anywhere in my house.",
+          "subs": {
+            "vi": "Nhưng tôi thích vứt chúng ở bất cứ đâu trong nhà."
+          },
+          "start": 18.14,
+          "end": 21.73
+        },
+        {
+          "id": "r1-recycling-6",
+          "text": "However, now I have become more responsible.",
+          "subs": {
+            "vi": "Tuy nhiên, bây giờ tôi có trách nhiệm hơn."
+          },
+          "start": 22.51,
+          "end": 26.21
+        },
+        {
+          "id": "r1-recycling-7",
+          "text": "I often recycle plastic bottles to reduce waste and keep the environment clean.",
+          "subs": {
+            "vi": "Tôi thường tái chế chai nhựa để giảm rác thải và giữ môi trường sạch sẽ."
+          },
+          "start": 27,
+          "end": 32.6
+        },
+        {
+          "id": "r1-recycling-8",
+          "text": "How do you recycle things like paper and plastic?",
+          "subs": {
+            "vi": "Bạn tái chế những thứ như giấy và nhựa như thế nào?"
+          },
+          "start": 34.94,
+          "end": 38.55
+        },
+        {
+          "id": "r1-recycling-9",
+          "text": "Honestly, I usually sort the rubbish and put it in the recycling bin.",
+          "subs": {
+            "vi": "Thành thật mà nói, tôi thường phân loại rác và bỏ vào thùng tái chế."
+          },
+          "start": 39.65,
+          "end": 44.55
+        },
+        {
+          "id": "r1-recycling-10",
+          "text": "For example, I often reuse plastic bottles and old paper.",
+          "subs": {
+            "vi": "Ví dụ, tôi thường tái sử dụng chai nhựa và giấy cũ."
+          },
+          "start": 45.34,
+          "end": 50.31
+        },
+        {
+          "id": "r1-recycling-11",
+          "text": "I make useful things for my garden, like pots to grow vegetables.",
+          "subs": {
+            "vi": "Tôi làm những thứ hữu ích cho khu vườn, như chậu để trồng rau."
+          },
+          "start": 51.1,
+          "end": 55.9
+        },
+        {
+          "id": "r1-recycling-12",
+          "text": "Overall, it helps me clear my mind.",
+          "subs": {
+            "vi": "Nhìn chung, điều đó giúp đầu óc tôi thư thái."
+          },
+          "start": 56.69,
+          "end": 60.1
+        },
+        {
+          "id": "r1-recycling-13",
+          "text": "It also makes my daily life easier.",
+          "subs": {
+            "vi": "Nó cũng làm cuộc sống hằng ngày của tôi dễ dàng hơn."
+          },
+          "start": 60.89,
+          "end": 64.13
+        },
+        {
+          "id": "r1-recycling-14",
+          "text": "Is waste sorting common in your country?",
+          "subs": {
+            "vi": "Việc phân loại rác có phổ biến ở nước bạn không?"
+          },
+          "start": 66.48,
+          "end": 69.65
+        },
+        {
+          "id": "r1-recycling-15",
+          "text": "Not really.",
+          "subs": {
+            "vi": "Không hẳn."
+          },
+          "start": 70.75,
+          "end": 72.77
+        },
+        {
+          "id": "r1-recycling-16",
+          "text": "In my country, waste sorting is not common.",
+          "subs": {
+            "vi": "Ở nước tôi, việc phân loại rác chưa phổ biến."
+          },
+          "start": 73.56,
+          "end": 77.24
+        },
+        {
+          "id": "r1-recycling-17",
+          "text": "For example, in my area, people don't have the habit of using separate bins.",
+          "subs": {
+            "vi": "Ví dụ, ở khu vực của tôi, người dân chưa có thói quen dùng thùng riêng."
+          },
+          "start": 78.02,
+          "end": 83.77
+        },
+        {
+          "id": "r1-recycling-18",
+          "text": "They don't sort different types of waste.",
+          "subs": {
+            "vi": "Họ không phân loại các loại rác khác nhau."
+          },
+          "start": 84.55,
+          "end": 87.7
+        },
+        {
+          "id": "r1-recycling-19",
+          "text": "Overall, I think the government or local authorities should raise awareness of waste sorting.",
+          "subs": {
+            "vi": "Nhìn chung, tôi nghĩ chính phủ hoặc chính quyền địa phương nên nâng cao nhận thức về phân loại rác."
+          },
+          "start": 88.49,
+          "end": 94.47
+        },
+        {
+          "id": "r1-recycling-20",
+          "text": "What do you do when you see rubbish on the street?",
+          "subs": {
+            "vi": "Bạn làm gì khi thấy rác trên đường?"
+          },
+          "start": 96.82,
+          "end": 100.23
+        },
+        {
+          "id": "r1-recycling-21",
+          "text": "When I see rubbish on the street, I usually pick up the rubbish and put it in the bin.",
+          "subs": {
+            "vi": "Khi thấy rác trên đường, tôi thường nhặt rác lên và bỏ vào thùng."
+          },
+          "start": 101.33,
+          "end": 106.73
+        },
+        {
+          "id": "r1-recycling-22",
+          "text": "For example, last time, I saw some plastic bottles on the pavement.",
+          "subs": {
+            "vi": "Ví dụ, lần gần nhất, tôi thấy vài chai nhựa trên vỉa hè."
+          },
+          "start": 107.52,
+          "end": 112.73
+        },
+        {
+          "id": "r1-recycling-23",
+          "text": "I picked them up and put them in a bin nearby.",
+          "subs": {
+            "vi": "Tôi nhặt chúng lên và bỏ vào một thùng rác gần đó."
+          },
+          "start": 113.52,
+          "end": 116.98
+        },
+        {
+          "id": "r1-recycling-24",
+          "text": "Overall, I think we should keep the streets clean.",
+          "subs": {
+            "vi": "Nhìn chung, tôi nghĩ chúng ta nên giữ đường phố sạch sẽ."
+          },
+          "start": 117.77,
+          "end": 121.52
+        },
+        {
+          "id": "r1-recycling-25",
+          "text": "We should also be responsible for the community.",
+          "subs": {
+            "vi": "Chúng ta cũng nên có trách nhiệm với cộng đồng."
+          },
+          "start": 122.3,
+          "end": 125.91
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "Voice of America",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "public domain"
+      },
+      "order": 7,
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "recycle",
+          "meaning": "tái chế",
+          "ipa": "/ˌriːˈsaɪkl/",
+          "example": "I often recycle plastic bottles"
+        },
+        {
+          "word": "rubbish",
+          "meaning": "rác",
+          "ipa": "/ˈrʌbɪʃ/",
+          "example": "I usually sort the rubbish"
+        },
+        {
+          "word": "waste",
+          "meaning": "rác thải",
+          "ipa": "/weɪst/",
+          "example": "waste sorting is not common"
+        },
+        {
+          "word": "plastic",
+          "meaning": "nhựa",
+          "ipa": "/ˈplæstɪk/",
+          "example": "some plastic bottles on the pavement"
+        },
+        {
+          "word": "bottle",
+          "meaning": "cái chai",
+          "ipa": "/ˈbɒtl/",
+          "example": "I saw some plastic bottles"
+        },
+        {
+          "word": "paper",
+          "meaning": "giấy",
+          "ipa": "/ˈpeɪpər/",
+          "example": "reuse plastic bottles and old paper"
+        },
+        {
+          "word": "bin",
+          "meaning": "thùng rác",
+          "ipa": "/bɪn/",
+          "example": "put it in the bin"
+        },
+        {
+          "word": "pavement",
+          "meaning": "vỉa hè",
+          "ipa": "/ˈpeɪvmənt/",
+          "example": "bottles on the pavement"
+        },
+        {
+          "word": "garden",
+          "meaning": "khu vườn",
+          "ipa": "/ˈɡɑːdn/",
+          "example": "useful things for my garden"
+        },
+        {
+          "word": "vegetable",
+          "meaning": "rau",
+          "ipa": "/ˈvedʒtəbl/",
+          "example": "pots to grow vegetables"
+        },
+        {
+          "word": "environment",
+          "meaning": "môi trường",
+          "ipa": "/ɪnˈvaɪrənmənt/",
+          "example": "keep the environment clean"
+        },
+        {
+          "word": "community",
+          "meaning": "cộng đồng",
+          "ipa": "/kəˈmjuːnəti/",
+          "example": "responsible for the community"
+        },
+        {
+          "word": "government",
+          "meaning": "chính phủ",
+          "ipa": "/ˈɡʌvənmənt/",
+          "example": "the government or local authorities"
+        },
+        {
+          "word": "awareness",
+          "meaning": "nhận thức",
+          "ipa": "/əˈweənəs/",
+          "example": "raise awareness of waste sorting"
+        },
+        {
+          "word": "responsible",
+          "meaning": "có trách nhiệm",
+          "ipa": "/rɪˈspɒnsəbl/",
+          "example": "now I have become more responsible"
+        },
+        {
+          "word": "useful",
+          "meaning": "hữu ích",
+          "ipa": "/ˈjuːsfl/",
+          "example": "useful things for my garden"
+        },
+        {
+          "word": "reuse",
+          "meaning": "tái sử dụng",
+          "ipa": "/ˌriːˈjuːz/",
+          "example": "I often reuse plastic bottles"
+        },
+        {
+          "word": "nearby",
+          "meaning": "gần đó",
+          "ipa": "/ˌnɪəˈbaɪ/",
+          "example": "put them in a bin nearby"
+        },
+        {
+          "word": "honestly",
+          "meaning": "thành thật mà nói",
+          "ipa": "/ˈɒnɪstli/",
+          "example": "Honestly, I usually sort the rubbish"
+        },
+        {
+          "word": "habit",
+          "meaning": "thói quen",
+          "ipa": "/ˈhæbɪt/",
+          "example": "the habit of using separate bins"
+        },
+        {
+          "word": "sort the rubbish",
+          "meaning": "phân loại rác",
+          "ipa": "/sɔːt ðə ˈrʌbɪʃ/",
+          "example": "I usually sort the rubbish"
+        },
+        {
+          "word": "put it in the right bin",
+          "meaning": "bỏ vào đúng thùng",
+          "ipa": "/pʊt ɪt ɪn ðə raɪt bɪn/",
+          "example": "paper in the right bin"
+        },
+        {
+          "word": "reduce waste",
+          "meaning": "giảm rác thải",
+          "ipa": "/rɪˈdjuːs weɪst/",
+          "example": "plastic bottles to reduce waste"
+        },
+        {
+          "word": "keep the environment clean",
+          "meaning": "giữ môi trường sạch",
+          "ipa": "/kiːp ði ɪnˈvaɪrənmənt kliːn/",
+          "example": "waste and keep the environment clean"
+        },
+        {
+          "word": "pick up the rubbish",
+          "meaning": "nhặt rác lên",
+          "ipa": "/pɪk ʌp ðə ˈrʌbɪʃ/",
+          "example": "I usually pick up the rubbish"
+        },
+        {
+          "word": "raise awareness",
+          "meaning": "nâng cao nhận thức",
+          "ipa": "/reɪz əˈweənəs/",
+          "example": "authorities should raise awareness"
+        },
+        {
+          "word": "have the habit of",
+          "meaning": "có thói quen làm gì",
+          "ipa": "/hæv ðə ˈhæbɪt əv/",
+          "example": "people don't have the habit of"
+        },
+        {
+          "word": "be responsible for the community",
+          "meaning": "có trách nhiệm với cộng đồng",
+          "ipa": "/biː rɪˈspɒnsəbl fɔː ðə kəˈmjuːnəti/",
+          "example": "be responsible for the community"
+        },
+        {
+          "word": "make useful things",
+          "meaning": "làm những thứ hữu ích",
+          "ipa": "/meɪk ˈjuːsfl θɪŋz/",
+          "example": "make useful things for my garden"
+        },
+        {
+          "word": "grow vegetables",
+          "meaning": "trồng rau",
+          "ipa": "/ɡrəʊ ˈvedʒtəblz/",
+          "example": "pots to grow vegetables"
+        }
+      ]
+    },
+    {
+      "id": "r2-politeness",
+      "kind": "static",
+      "title": "Lesson R2 : Politeness",
+      "langId": "en",
+      "createdAt": 1796000775764,
+      "audioUrl": "lessons/voa/r2-politeness.mp3",
+      "duration": 124.008,
+      "sentences": [
+        {
+          "id": "r2-politeness-1",
+          "text": "How did you learn to be polite as a child?",
+          "subs": {
+            "vi": "Bạn đã học cách lịch sự như thế nào khi còn nhỏ?"
+          },
+          "start": 0,
+          "end": 3.27
+        },
+        {
+          "id": "r2-politeness-2",
+          "text": "When I was a child, my parents taught me to speak politely to others.",
+          "subs": {
+            "vi": "Hồi còn nhỏ, bố mẹ dạy tôi nói chuyện lịch sự với người khác."
+          },
+          "start": 4.37,
+          "end": 9.17
+        },
+        {
+          "id": "r2-politeness-3",
+          "text": "For example, when I met my grandparents or other older people, I always greeted them politely.",
+          "subs": {
+            "vi": "Ví dụ, khi gặp ông bà hoặc những người lớn tuổi khác, tôi luôn chào họ một cách lịch sự."
+          },
+          "start": 9.96,
+          "end": 16.33
+        },
+        {
+          "id": "r2-politeness-4",
+          "text": "I also showed good manners.",
+          "subs": {
+            "vi": "Tôi cũng cư xử đúng phép."
+          },
+          "start": 17.11,
+          "end": 19.9
+        },
+        {
+          "id": "r2-politeness-5",
+          "text": "Overall, it helps me get along well with others.",
+          "subs": {
+            "vi": "Nhìn chung, điều đó giúp tôi hòa hợp với mọi người."
+          },
+          "start": 20.69,
+          "end": 24.61
+        },
+        {
+          "id": "r2-politeness-6",
+          "text": "It also helps me make a good impression.",
+          "subs": {
+            "vi": "Nó cũng giúp tôi tạo ấn tượng tốt."
+          },
+          "start": 25.39,
+          "end": 28.64
+        },
+        {
+          "id": "r2-politeness-7",
+          "text": "What did you do to show your politeness as a child?",
+          "subs": {
+            "vi": "Hồi nhỏ bạn đã làm gì để thể hiện sự lịch sự?"
+          },
+          "start": 30.98,
+          "end": 34.52
+        },
+        {
+          "id": "r2-politeness-8",
+          "text": "When I was a child, I showed my politeness by saying please and thank you to others.",
+          "subs": {
+            "vi": "Hồi còn nhỏ, tôi thể hiện sự lịch sự bằng cách nói \"làm ơn\" và \"cảm ơn\" với người khác."
+          },
+          "start": 35.62,
+          "end": 41.29
+        },
+        {
+          "id": "r2-politeness-9",
+          "text": "For example, when we had guests, I always spoke politely to them.",
+          "subs": {
+            "vi": "Ví dụ, khi nhà có khách, tôi luôn nói chuyện lịch sự với họ."
+          },
+          "start": 42.07,
+          "end": 47
+        },
+        {
+          "id": "r2-politeness-10",
+          "text": "I also apologized when I made a mistake.",
+          "subs": {
+            "vi": "Tôi cũng xin lỗi khi mắc lỗi."
+          },
+          "start": 47.78,
+          "end": 51.27
+        },
+        {
+          "id": "r2-politeness-11",
+          "text": "Overall, it helps me get along well with others.",
+          "subs": {
+            "vi": "Nhìn chung, điều đó giúp tôi hòa hợp với mọi người."
+          },
+          "start": 52.06,
+          "end": 55.97
+        },
+        {
+          "id": "r2-politeness-12",
+          "text": "It also helps me make a good impression.",
+          "subs": {
+            "vi": "Nó cũng giúp tôi tạo ấn tượng tốt."
+          },
+          "start": 56.76,
+          "end": 60.01
+        },
+        {
+          "id": "r2-politeness-13",
+          "text": "Do you think being polite is very important?",
+          "subs": {
+            "vi": "Bạn có nghĩ việc lịch sự rất quan trọng không?"
+          },
+          "start": 62.35,
+          "end": 65.77
+        },
+        {
+          "id": "r2-politeness-14",
+          "text": "Yes, I think being polite is very important because it shows respect to others.",
+          "subs": {
+            "vi": "Có, tôi nghĩ lịch sự rất quan trọng vì nó thể hiện sự tôn trọng với người khác."
+          },
+          "start": 66.86,
+          "end": 72.37
+        },
+        {
+          "id": "r2-politeness-15",
+          "text": "For example, when I speak politely to my colleagues and show good manners, they feel more comfortable working with me.",
+          "subs": {
+            "vi": "Ví dụ, khi tôi nói chuyện lịch sự với đồng nghiệp và cư xử đúng phép, họ cảm thấy thoải mái hơn khi làm việc với tôi."
+          },
+          "start": 73.15,
+          "end": 80.43
+        },
+        {
+          "id": "r2-politeness-16",
+          "text": "Overall, it helps me build good relationships.",
+          "subs": {
+            "vi": "Nhìn chung, điều đó giúp tôi xây dựng các mối quan hệ tốt."
+          },
+          "start": 81.22,
+          "end": 85.16
+        },
+        {
+          "id": "r2-politeness-17",
+          "text": "It also helps me make a good impression.",
+          "subs": {
+            "vi": "Nó cũng giúp tôi tạo ấn tượng tốt."
+          },
+          "start": 85.94,
+          "end": 89.19
+        },
+        {
+          "id": "r2-politeness-18",
+          "text": "On what occasions should we be polite?",
+          "subs": {
+            "vi": "Chúng ta nên lịch sự vào những dịp nào?"
+          },
+          "start": 91.54,
+          "end": 94.61
+        },
+        {
+          "id": "r2-politeness-19",
+          "text": "I think we should be polite on many occasions.",
+          "subs": {
+            "vi": "Tôi nghĩ chúng ta nên lịch sự trong nhiều dịp."
+          },
+          "start": 95.71,
+          "end": 99.27
+        },
+        {
+          "id": "r2-politeness-20",
+          "text": "It is especially important when we talk to other people or meet someone for the first time.",
+          "subs": {
+            "vi": "Điều này đặc biệt quan trọng khi nói chuyện với người khác hoặc gặp ai đó lần đầu."
+          },
+          "start": 100.06,
+          "end": 105.61
+        },
+        {
+          "id": "r2-politeness-21",
+          "text": "For example, when I meet my older colleagues, I always greet them politely.",
+          "subs": {
+            "vi": "Ví dụ, khi gặp các đồng nghiệp lớn tuổi, tôi luôn chào họ một cách lịch sự."
+          },
+          "start": 106.39,
+          "end": 111.61
+        },
+        {
+          "id": "r2-politeness-22",
+          "text": "I also speak calmly.",
+          "subs": {
+            "vi": "Tôi cũng nói chuyện bình tĩnh."
+          },
+          "start": 112.39,
+          "end": 114.92
+        },
+        {
+          "id": "r2-politeness-23",
+          "text": "Overall, it helps me make a good impression.",
+          "subs": {
+            "vi": "Nhìn chung, điều đó giúp tôi tạo ấn tượng tốt."
+          },
+          "start": 115.7,
+          "end": 119.31
+        },
+        {
+          "id": "r2-politeness-24",
+          "text": "It also shows respect to others.",
+          "subs": {
+            "vi": "Nó cũng thể hiện sự tôn trọng với người khác."
+          },
+          "start": 120.1,
+          "end": 123.22
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Voice of America",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "public domain"
+      },
+      "order": 7,
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "polite",
+          "meaning": "lịch sự",
+          "ipa": "/pəˈlaɪt/",
+          "example": "being polite is very important"
+        },
+        {
+          "word": "politely",
+          "meaning": "một cách lịch sự",
+          "ipa": "/pəˈlaɪtli/",
+          "example": "speak politely to my colleagues"
+        },
+        {
+          "word": "manners",
+          "meaning": "cách cư xử, phép tắc",
+          "ipa": "/ˈmænəz/",
+          "example": "I also showed good manners"
+        },
+        {
+          "word": "respect",
+          "meaning": "sự tôn trọng",
+          "ipa": "/rɪˈspekt/",
+          "example": "it shows respect to others"
+        },
+        {
+          "word": "greet",
+          "meaning": "chào hỏi",
+          "ipa": "/ɡriːt/",
+          "example": "I always greeted them politely"
+        },
+        {
+          "word": "apologize",
+          "meaning": "xin lỗi",
+          "ipa": "/əˈpɒlədʒaɪz/",
+          "example": "apologized when I made a mistake"
+        },
+        {
+          "word": "mistake",
+          "meaning": "lỗi lầm",
+          "ipa": "/mɪˈsteɪk/",
+          "example": "when I made a mistake"
+        },
+        {
+          "word": "guest",
+          "meaning": "khách",
+          "ipa": "/ɡest/",
+          "example": "when we had guests"
+        },
+        {
+          "word": "colleague",
+          "meaning": "đồng nghiệp",
+          "ipa": "/ˈkɒliːɡ/",
+          "example": "my older colleagues"
+        },
+        {
+          "word": "relationship",
+          "meaning": "mối quan hệ",
+          "ipa": "/rɪˈleɪʃnʃɪp/",
+          "example": "helps me build good relationships"
+        },
+        {
+          "word": "impression",
+          "meaning": "ấn tượng",
+          "ipa": "/ɪmˈpreʃn/",
+          "example": "make a good impression"
+        },
+        {
+          "word": "comfortable",
+          "meaning": "thoải mái",
+          "ipa": "/ˈkʌmftəbl/",
+          "example": "feel more comfortable working with me"
+        },
+        {
+          "word": "especially",
+          "meaning": "đặc biệt",
+          "ipa": "/ɪˈspeʃəli/",
+          "example": "especially important when we talk"
+        },
+        {
+          "word": "occasion",
+          "meaning": "dịp, hoàn cảnh",
+          "ipa": "/əˈkeɪʒn/",
+          "example": "be polite on many occasions"
+        },
+        {
+          "word": "calmly",
+          "meaning": "một cách bình tĩnh",
+          "ipa": "/ˈkɑːmli/",
+          "example": "I also speak calmly"
+        },
+        {
+          "word": "grandparents",
+          "meaning": "ông bà",
+          "ipa": "/ˈɡrænpeərənts/",
+          "example": "I met my grandparents"
+        },
+        {
+          "word": "important",
+          "meaning": "quan trọng",
+          "ipa": "/ɪmˈpɔːtnt/",
+          "example": "It is especially important"
+        },
+        {
+          "word": "taught",
+          "meaning": "đã dạy",
+          "ipa": "/tɔːt/",
+          "example": "my parents taught me"
+        },
+        {
+          "word": "overall",
+          "meaning": "nhìn chung",
+          "ipa": "/ˌəʊvərˈɔːl/",
+          "example": "Overall, it helps me get along"
+        },
+        {
+          "word": "older",
+          "meaning": "lớn tuổi hơn",
+          "ipa": "/ˈəʊldər/",
+          "example": "other older people"
+        },
+        {
+          "word": "speak politely to others",
+          "meaning": "nói chuyện lịch sự với người khác",
+          "ipa": "/spiːk pəˈlaɪtli tuː ˈʌðəz/",
+          "example": "taught me to speak politely to others"
+        },
+        {
+          "word": "greet someone politely",
+          "meaning": "chào ai đó một cách lịch sự",
+          "ipa": "/ɡriːt ˈsʌmwʌn pəˈlaɪtli/",
+          "example": "I always greeted them politely"
+        },
+        {
+          "word": "show good manners",
+          "meaning": "cư xử đúng phép",
+          "ipa": "/ʃəʊ ɡʊd ˈmænəz/",
+          "example": "I also showed good manners"
+        },
+        {
+          "word": "get along well with others",
+          "meaning": "hòa hợp với người khác",
+          "ipa": "/ɡet əˈlɒŋ wel wɪð ˈʌðəz/",
+          "example": "helps me get along well with others"
+        },
+        {
+          "word": "make a good impression",
+          "meaning": "tạo ấn tượng tốt",
+          "ipa": "/meɪk ə ɡʊd ɪmˈpreʃn/",
+          "example": "helps me make a good impression"
+        },
+        {
+          "word": "say please and thank you",
+          "meaning": "nói \"làm ơn\" và \"cảm ơn\"",
+          "ipa": "/seɪ pliːz ænd θæŋk juː/",
+          "example": "saying please and thank you to others"
+        },
+        {
+          "word": "apologize when I make a mistake",
+          "meaning": "xin lỗi khi mắc lỗi",
+          "ipa": "/əˈpɒlədʒaɪz wen aɪ meɪk ə mɪˈsteɪk/",
+          "example": "apologized when I made a mistake"
+        },
+        {
+          "word": "show respect to others",
+          "meaning": "thể hiện sự tôn trọng người khác",
+          "ipa": "/ʃəʊ rɪˈspekt tuː ˈʌðəz/",
+          "example": "it shows respect to others"
+        },
+        {
+          "word": "feel comfortable working with someone",
+          "meaning": "thoải mái khi làm việc cùng ai",
+          "ipa": "/fiːl ˈkʌmftəbl ˈwɜːkɪŋ wɪð ˈsʌmwʌn/",
+          "example": "feel more comfortable working with me"
+        },
+        {
+          "word": "build good relationships",
+          "meaning": "xây dựng mối quan hệ tốt",
+          "ipa": "/bɪld ɡʊd rɪˈleɪʃnʃɪps/",
+          "example": "helps me build good relationships"
+        },
+        {
+          "word": "meet someone for the first time",
+          "meaning": "gặp ai đó lần đầu",
+          "ipa": "/miːt ˈsʌmwʌn fɔː ðə fɜːst taɪm/",
+          "example": "meet someone for the first time"
+        },
+        {
+          "word": "speak calmly",
+          "meaning": "nói chuyện bình tĩnh",
+          "ipa": "/spiːk ˈkɑːmli/",
+          "example": "I also speak calmly"
+        }
+      ]
+    }
+  ],
+  "folders": [
+    {
+      "name": "Redo 1"
     }
   ]
 }

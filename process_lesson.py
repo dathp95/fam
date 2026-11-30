@@ -74,7 +74,7 @@ SNAP_RADIUS = 2.0  # giây: mốc câu chỉ "hít" vào quãng im lặng trong 
 SAMPLE_RATE = 16000  # tần số lấy mẫu khi giải mã để phân tích
 AUDIO_EXTS = (".mp3", ".m4a", ".wav")
 DEFAULT_LEVELS = ("A1", "A2")  # dự phòng nếu không đọc được LEVELS từ src/lib/types.ts
-HEADER_KEYS = ("title", "url", "level", "order", "source")
+HEADER_KEYS = ("title", "url", "level", "order", "source", "folder")
 IGNORED_HEADER_KEYS = ("topic",)  # khóa cũ: vẫn đọc được file .txt cũ nhưng bỏ qua
 
 DEFAULT_LEVEL = "A1"
@@ -311,6 +311,7 @@ class Meta:
     order: int | None
     url_is_default: bool
     source_name: str = ""  # khóa `source:` (ví dụ YouTube); rỗng = nguồn mặc định VOA
+    folder: str = ""  # khóa `folder:` (ví dụ Redo 1); rỗng = thư mục theo level
 
 
 def parse_lesson_text(raw: str) -> tuple[dict[str, str], str, list[str]]:
@@ -354,7 +355,8 @@ def resolve_meta(lesson_id: str, header: dict[str, str], levels: tuple[str, ...]
     url = header.get("url", "").strip()
     source_name = header.get("source", "").strip()
     if source_name and not url:  # nguồn không có đường dẫn bài (sub chép từ bên thứ ba): không cảnh báo
-        url = "https://www.youtube.com/" if source_name.lower() == "youtube" else DEFAULT_URL
+        url = {"youtube": "https://www.youtube.com/", "fam": "https://github.com/dathp95/fam"}.get(
+            source_name.lower(), DEFAULT_URL)
         url_is_default = False
     else:
         url_is_default = not url
@@ -373,7 +375,10 @@ def resolve_meta(lesson_id: str, header: dict[str, str], levels: tuple[str, ...]
         order=order,
         url_is_default=url_is_default,
         source_name=source_name,
+        folder=re.sub(r"\s+", " ", header.get("folder", "")).strip(),
     )
+    if meta.folder and not (1 <= len(meta.folder) <= 30):
+        raise LessonError("folder phải có từ 1 đến 30 ký tự.")
     return meta, warnings
 
 
@@ -512,11 +517,17 @@ def build_lesson(
         "source": {
             "name": meta.source_name or DEFAULT_SOURCE_NAME,
             "url": meta.url,
-            "license": "chưa rõ" if meta.source_name else DEFAULT_LICENSE,
+            "license": (
+                "Tự biên soạn, giọng đọc tổng hợp"
+                if meta.source_name.lower() in ("fam", "tự biên soạn")
+                else "chưa rõ" if meta.source_name else DEFAULT_LICENSE
+            ),
         },
     }
     if meta.order is not None:
         lesson["order"] = meta.order
+    if meta.folder:
+        lesson["folder"] = meta.folder
     return lesson
 
 
@@ -829,6 +840,7 @@ class Item:
     lesson_id: str
     audio: Path
     text: Path
+    times: Path | None = None  # <id>.times.json do text_to_audio.py tạo: mốc chính xác từng câu
 
 
 @dataclass
@@ -861,7 +873,8 @@ def discover(inbox: Path, only_id: str | None = None) -> tuple[list[Item], list[
         if len(files) > 1:
             notes.append(f'Bỏ qua "{stem}": có nhiều file audio cùng tên ({", ".join(f.name for f in files)}).')
             continue
-        items.append(Item(stem, files[0], txt))
+        times = inbox / f"{stem}.times.json"
+        items.append(Item(stem, files[0], txt, times if times.is_file() else None))
     return items, notes
 
 
@@ -886,7 +899,45 @@ def move_files_to_done(files: list[Path], inbox: Path) -> list[Path]:
 
 
 def move_to_done(item: Item, inbox: Path) -> list[Path]:
-    return move_files_to_done([item.audio, item.text], inbox)
+    return move_files_to_done([item.audio, item.text] + ([item.times] if item.times else []), inbox)
+
+
+def exact_alignment(
+    item: "Item", texts: list[str], duration: float
+) -> tuple[list[dict[str, Any]] | None, str]:
+    """Đọc <id>.times.json. Trả về (aligned, thông báo); aligned = None nếu không dùng được."""
+    if not item.times:
+        return None, ""
+    try:
+        data = json.loads(item.times.read_text(encoding="utf-8"))
+        spans = data["sentences"]
+        total = float(data.get("total") or 0)
+        if len(spans) != len(texts):
+            return None, (
+                f"CẢNH BÁO: {item.times.name} có {len(spans)} mốc nhưng bài có {len(texts)} câu: "
+                "không dùng file mốc, chuyển sang cách căn khác."
+            )
+        scale = 1.0
+        if total > 0:
+            if abs(duration - total) > max(0.5, 0.02 * total):
+                return None, (
+                    f"CẢNH BÁO: audio dài {duration:.2f}s nhưng file mốc tính {total:.2f}s (lệch quá 2%): "
+                    "không dùng file mốc."
+                )
+            scale = duration / total  # hiệu chỉnh nhỏ do bộ mã hóa mp3
+        out: list[dict[str, Any]] = []
+        for text, span in zip(texts, spans):
+            start = max(0.0, round(float(span["start"]) * scale, 2))
+            end = min(duration, round(float(span["end"]) * scale + TAIL_PAD, 2))
+            if end <= start:
+                return None, "CẢNH BÁO: file mốc có câu dài 0 giây: không dùng file mốc."
+            out.append({"text": text, "start": start, "end": end})
+        for prev, nxt in zip(out, out[1:]):  # tránh chồng nhau do TAIL_PAD
+            if prev["end"] > nxt["start"]:
+                prev["end"] = nxt["start"]
+        return out, f"Dùng mốc thời gian chính xác từ {item.times.name} ({len(out)} câu), không cần Whisper."
+    except (OSError, ValueError, KeyError, TypeError) as e:
+        return None, f"CẢNH BÁO: không đọc được {item.times.name} ({e}): chuyển sang cách căn khác."
 
 
 def whisper_alignment(
@@ -978,7 +1029,12 @@ def process_item(item: Item, ctx: Context) -> Result:
 
         aligned = align_sentences(texts, duration, silences)
         low_confidence: list[str] = []
-        if ctx.whisper_model:
+        exact, exact_note = exact_alignment(item, texts, duration)
+        if exact_note:
+            say(exact_note)
+        if exact:
+            aligned = exact
+        elif ctx.whisper_model:
             aligned, low_confidence = whisper_alignment(ctx, analysis_src, texts, duration, aligned)
         lesson = build_lesson(lesson_id, meta, duration, aligned, int(time.time() * 1000))
         vi, vi_note = parse_vi_lines(sections.get("VI", []), len(texts))
