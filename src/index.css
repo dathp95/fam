@@ -248,7 +248,7 @@ body:has(.album-detail) { overscroll-behavior-x: none; }
 
 /* Menu tab: the folder list */
 .stack.tight { gap: 6px; }
-.card.folder { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; cursor: pointer; font: inherit; color: var(--ink); }
+.card.folder { display: flex; align-items: center; gap: 10px; width: 100%; font: inherit; color: var(--ink); }
 .card.folder .folder-name { flex: 1; font-weight: 700; font-size: 18px; }
 .card.folder svg { flex: 0 0 auto; color: var(--muted); }
 .card.folder-lock { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
@@ -406,7 +406,12 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .wrap:has(.listen) { padding-bottom: 0; }
 .listen-seekrow.many { --side: 52px; } /* one mode button now: the bar is as wide for a list as for a single lesson */
 
-/* Favourites: the star beside a folder / a lesson */
-.folder-wrap { display: flex; align-items: stretch; gap: 8px; }
-.folder-wrap .card.folder { flex: 1; min-width: 0; }
-.btn.icon.fav[aria-pressed="true"] { border-color: var(--xp); }
+/* Favourites: a small star before the name of a folder / a lesson */
+.fav-mini { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; padding: 0; border: 0; background: none; color: var(--muted); cursor: pointer; border-radius: 6px; }
+.fav-mini[aria-pressed="true"] { color: var(--xp); }
+.title-row { display: flex; align-items: flex-start; gap: 6px; }
+.title-row .fav-mini { height: 18px; }
+.title-row h3 { flex: 1; min-width: 0; }
+.card.folder .folder-btn { flex: 1; min-width: 0; display: flex; align-items: center; gap: 12px; padding: 0; border: 0; background: none; text-align: left; cursor: pointer; font: inherit; color: var(--ink); }
+.card.folder .folder-btn svg { flex: 0 0 auto; color: var(--muted); }
+.card.folder .fav-mini svg { color: inherit; }

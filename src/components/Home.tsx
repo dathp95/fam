@@ -413,9 +413,18 @@ export function Home({
                 const closed = isFolderClosed(f.name)
                 return (
                   <div className="stack tight" key={f.name}>
-                    <div className="folder-wrap">
+                    <div className="card folder">
                     <button
-                      className="card folder"
+                      className="fav-mini"
+                      aria-pressed={favorites.folders.includes(f.name)}
+                      aria-label={`${favorites.folders.includes(f.name) ? 'Bỏ yêu thích' : 'Yêu thích'}: ${f.name}`}
+                      title={favorites.folders.includes(f.name) ? 'Bỏ yêu thích' : 'Yêu thích (lên đầu danh sách)'}
+                      onClick={() => changeFavorites(toggleFolder(favorites, f.name))}
+                    >
+                      <FavoriteIcon size={18} filled={favorites.folders.includes(f.name)} />
+                    </button>
+                    <button
+                      className="folder-btn"
                       aria-label={`${f.name}, ${f.count} bài${f.locked ? (closed ? ', có mật khẩu' : ', đã mở khóa') : ''}`}
                       aria-expanded={closed ? asking === f.name : undefined}
                       onClick={() => pickFolder(f.name)}
@@ -423,15 +432,6 @@ export function Home({
                       <span className="folder-name">{f.name}</span>
                       <span className="muted">{f.count} bài</span>
                       {f.locked && (closed ? <LockIcon /> : <UnlockIcon />)}
-                    </button>
-                    <button
-                      className="btn icon fav"
-                      aria-pressed={favorites.folders.includes(f.name)}
-                      aria-label={`${favorites.folders.includes(f.name) ? 'Bỏ yêu thích' : 'Yêu thích'}: ${f.name}`}
-                      title={favorites.folders.includes(f.name) ? 'Bỏ yêu thích' : 'Yêu thích (lên đầu danh sách)'}
-                      onClick={() => changeFavorites(toggleFolder(favorites, f.name))}
-                    >
-                      <FavoriteIcon filled={favorites.folders.includes(f.name)} />
                     </button>
                     </div>
                     {asking === f.name && closed && (
@@ -564,7 +564,20 @@ function ListenCard({
     <>
     <div className={`card lesson${heard ? ' done' : ''}`}>
       <div>
-        <h3>{l.title}</h3>
+        <div className="title-row">
+          {onFavorite && (
+            <button
+              className="fav-mini"
+              aria-pressed={favorite}
+              aria-label={`${favorite ? 'Bỏ yêu thích' : 'Yêu thích'}: ${l.title}`}
+              title={favorite ? 'Bỏ yêu thích' : 'Yêu thích (lên đầu danh sách)'}
+              onClick={onFavorite}
+            >
+              <FavoriteIcon size={16} filled={favorite} />
+            </button>
+          )}
+          <h3>{l.title}</h3>
+        </div>
         <span className="muted">
           {l.sentences.length} câu · {formatDuration(l.duration)}{' '}
         </span>
@@ -597,17 +610,6 @@ function ListenCard({
         {onDelete && (
           <button className="btn" onClick={onDelete}>
             Xóa
-          </button>
-        )}
-        {onFavorite && (
-          <button
-            className="btn icon fav"
-            aria-pressed={favorite}
-            aria-label={`${favorite ? 'Bỏ yêu thích' : 'Yêu thích'}: ${l.title}`}
-            title={favorite ? 'Bỏ yêu thích' : 'Yêu thích (lên đầu danh sách)'}
-            onClick={onFavorite}
-          >
-            <FavoriteIcon filled={favorite} />
           </button>
         )}
         {vocab.length > 0 && onVocab && (
