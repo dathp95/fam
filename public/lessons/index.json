@@ -10364,6 +10364,1914 @@
           "example": "The waiter brings us the bill"
         }
       ]
+    },
+    {
+      "id": "a2-12-school-subjects",
+      "kind": "static",
+      "title": "Lesson A2-12 : School Subjects",
+      "langId": "en",
+      "createdAt": 1796018581537,
+      "audioUrl": "lessons/voa/a2-12-school-subjects.mp3",
+      "duration": 204.984,
+      "sentences": [
+        {
+          "id": "a2-12-school-subjects-1",
+          "text": "Education is an important part of our lives, and it helps us learn.",
+          "start": 0.0,
+          "end": 4.66,
+          "subs": {
+            "vi": "Giáo dục là một phần quan trọng trong cuộc sống của chúng ta, và nó giúp chúng ta học hỏi."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-2",
+          "text": "It also helps us develop our skills and learn new things.",
+          "start": 5.45,
+          "end": 9.56,
+          "subs": {
+            "vi": "Nó cũng giúp chúng ta phát triển kỹ năng và học những điều mới."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-3",
+          "text": "Schools are places where we go to learn, such as elementary schools, high schools, and universities.",
+          "start": 10.34,
+          "end": 16.61,
+          "subs": {
+            "vi": "Trường học là nơi chúng ta đến để học, chẳng hạn như trường tiểu học, trung học và đại học."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-4",
+          "text": "Subjects are areas of study that students learn about in school.",
+          "start": 17.4,
+          "end": 21.89,
+          "subs": {
+            "vi": "Môn học là những lĩnh vực học tập mà học sinh học ở trường."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-5",
+          "text": "Students can choose from many subjects, depending on their interests and abilities.",
+          "start": 22.68,
+          "end": 28.21,
+          "subs": {
+            "vi": "Học sinh có thể chọn nhiều môn học, tùy theo sở thích và khả năng của mình."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-6",
+          "text": "Mathematics is a subject where students learn about numbers, shapes, and patterns.",
+          "start": 28.99,
+          "end": 34.42,
+          "subs": {
+            "vi": "Toán học là môn học mà học sinh học về các con số, hình dạng và quy luật."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-7",
+          "text": "Students learn to solve problems, make calculations, and understand different math ideas.",
+          "start": 35.21,
+          "end": 41.31,
+          "subs": {
+            "vi": "Học sinh học cách giải quyết vấn đề, làm phép tính và hiểu các ý tưởng toán học khác nhau."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-8",
+          "text": "They also learn how these ideas connect with each other.",
+          "start": 42.1,
+          "end": 45.82,
+          "subs": {
+            "vi": "Các em cũng học cách những ý tưởng này liên kết với nhau."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-9",
+          "text": "Science covers a wide range of topics, including biology, chemistry, and physics.",
+          "start": 46.61,
+          "end": 52.59,
+          "subs": {
+            "vi": "Khoa học bao gồm nhiều chủ đề, trong đó có sinh học, hóa học và vật lý."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-10",
+          "text": "Students learn about the natural world and how things work.",
+          "start": 53.38,
+          "end": 57.49,
+          "subs": {
+            "vi": "Học sinh học về thế giới tự nhiên và cách mọi thứ vận hành."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-11",
+          "text": "History teaches students about the past, including important events, people, and civilizations.",
+          "start": 58.27,
+          "end": 64.76,
+          "subs": {
+            "vi": "Lịch sử dạy học sinh về quá khứ, bao gồm các sự kiện quan trọng, con người và các nền văn minh."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-12",
+          "text": "Students learn to analyze historical sources and understand how history shaped today's world.",
+          "start": 65.54,
+          "end": 71.5,
+          "subs": {
+            "vi": "Học sinh học cách phân tích các nguồn sử liệu và hiểu lịch sử đã định hình thế giới ngày nay như thế nào."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-13",
+          "text": "Geography studies the Earth and its features, such as mountains, rivers, and deserts.",
+          "start": 72.29,
+          "end": 77.96,
+          "subs": {
+            "vi": "Địa lý nghiên cứu Trái Đất và các đặc điểm của nó, chẳng hạn như núi, sông và sa mạc."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-14",
+          "text": "Students also learn about different countries, cultures, and how people relate to their environments.",
+          "start": 78.74,
+          "end": 84.87,
+          "subs": {
+            "vi": "Học sinh cũng học về các quốc gia, nền văn hóa khác nhau và cách con người gắn bó với môi trường của họ."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-15",
+          "text": "In Physical Education classes, students learn why physical fitness is important.",
+          "start": 85.66,
+          "end": 91.23,
+          "subs": {
+            "vi": "Trong các lớp Thể dục, học sinh học về tầm quan trọng của thể lực."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-16",
+          "text": "They play sports and do activities to improve their health and well-being.",
+          "start": 92.02,
+          "end": 96.46,
+          "subs": {
+            "vi": "Các em chơi thể thao và tham gia hoạt động để cải thiện sức khỏe và trạng thái tốt."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-17",
+          "text": "Music classes teach students how to play instruments and read sheet music.",
+          "start": 97.25,
+          "end": 102.17,
+          "subs": {
+            "vi": "Các lớp Âm nhạc dạy học sinh chơi nhạc cụ và đọc bản nhạc."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-18",
+          "text": "Students also learn the elements of music, such as rhythm, melody, and harmony.",
+          "start": 102.96,
+          "end": 108.68,
+          "subs": {
+            "vi": "Học sinh cũng học các yếu tố của âm nhạc, chẳng hạn như nhịp điệu, giai điệu và hòa âm."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-19",
+          "text": "Learning a foreign language, such as French, Spanish, or German, helps students communicate.",
+          "start": 109.46,
+          "end": 115.49,
+          "subs": {
+            "vi": "Học ngoại ngữ, chẳng hạn như tiếng Pháp, tiếng Tây Ban Nha hoặc tiếng Đức, giúp học sinh giao tiếp."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-20",
+          "text": "It helps them talk with people from other countries and cultures.",
+          "start": 116.28,
+          "end": 120.58,
+          "subs": {
+            "vi": "Môn này giúp các em nói chuyện với người từ các quốc gia và nền văn hóa khác."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-21",
+          "text": "Teachers play an important role in education, and they have many jobs.",
+          "start": 121.37,
+          "end": 126.1,
+          "subs": {
+            "vi": "Giáo viên đóng vai trò quan trọng trong giáo dục, và họ có nhiều công việc."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-22",
+          "text": "They plan lessons, teach classes, and help students understand new ideas.",
+          "start": 126.89,
+          "end": 132.03,
+          "subs": {
+            "vi": "Họ lên kế hoạch bài học, dạy lớp và giúp học sinh hiểu những ý tưởng mới."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-23",
+          "text": "Teachers often specialize in one subject, such as math or English.",
+          "start": 132.82,
+          "end": 137.62,
+          "subs": {
+            "vi": "Giáo viên thường chuyên về một môn, chẳng hạn như toán hoặc tiếng Anh."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-24",
+          "text": "They also grade students' work and give feedback to improve their skills and knowledge.",
+          "start": 138.41,
+          "end": 143.33,
+          "subs": {
+            "vi": "Họ cũng chấm bài của học sinh và đưa ra phản hồi để cải thiện kỹ năng và kiến thức của các em."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-25",
+          "text": "Student life is the time when students go to school and attend classes.",
+          "start": 144.12,
+          "end": 148.9,
+          "subs": {
+            "vi": "Đời sống học sinh là khoảng thời gian học sinh đến trường và tham dự các lớp học."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-26",
+          "text": "Students also take part in various activities, such as homework, exams, and projects.",
+          "start": 149.69,
+          "end": 155.79,
+          "subs": {
+            "vi": "Học sinh cũng tham gia nhiều hoạt động, chẳng hạn như bài tập về nhà, kỳ thi và dự án."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-27",
+          "text": "Homework is when students do tasks at home to practice what they learned in school.",
+          "start": 156.58,
+          "end": 161.65,
+          "subs": {
+            "vi": "Bài tập về nhà là khi học sinh làm bài ở nhà để luyện tập những gì đã học ở trường."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-28",
+          "text": "This can help with remembering the subject and getting ready for tests.",
+          "start": 162.43,
+          "end": 167.05,
+          "subs": {
+            "vi": "Việc này có thể giúp ích cho việc ghi nhớ môn học và chuẩn bị sẵn sàng cho các bài kiểm tra."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-29",
+          "text": "Exams are tests that students take to show they know a subject well.",
+          "start": 167.83,
+          "end": 172.49,
+          "subs": {
+            "vi": "Kỳ thi là các bài kiểm tra mà học sinh làm để cho thấy mình nắm vững một môn học."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-30",
+          "text": "They usually happen at the end of a school term or year, and teachers give grades.",
+          "start": 173.28,
+          "end": 178.37,
+          "subs": {
+            "vi": "Kỳ thi thường diễn ra vào cuối học kỳ hoặc cuối năm học, và giáo viên cho điểm."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-31",
+          "text": "Projects let students show that they understand a topic well.",
+          "start": 179.16,
+          "end": 183.46,
+          "subs": {
+            "vi": "Dự án giúp học sinh cho thấy mình hiểu rõ một chủ đề."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-32",
+          "text": "They can work alone or with others, and research, write, or make something for the subject.",
+          "start": 184.25,
+          "end": 189.85,
+          "subs": {
+            "vi": "Các em có thể làm một mình hoặc cùng người khác, và tìm hiểu, viết hoặc làm một sản phẩm cho môn học."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-33",
+          "text": "Schools teach many subjects that students like, and teachers are important in helping students learn.",
+          "start": 190.63,
+          "end": 196.78,
+          "subs": {
+            "vi": "Trường học dạy nhiều môn học mà học sinh yêu thích, và giáo viên rất quan trọng trong việc giúp học sinh học tập."
+          }
+        },
+        {
+          "id": "a2-12-school-subjects-34",
+          "text": "Student life has activities such as homework, exams, and projects to prepare students for the future.",
+          "start": 197.57,
+          "end": 204.2,
+          "subs": {
+            "vi": "Đời sống học sinh có các hoạt động như bài tập về nhà, kỳ thi và dự án để chuẩn bị cho học sinh bước vào tương lai."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "A2",
+      "vocab": [
+        {
+          "word": "develop",
+          "meaning": "phát triển",
+          "ipa": "/dɪˈveləp/",
+          "example": "helps us develop our skills"
+        },
+        {
+          "word": "skill",
+          "meaning": "kỹ năng",
+          "ipa": "/skɪl/",
+          "example": "improve their skills and knowledge"
+        },
+        {
+          "word": "elementary",
+          "meaning": "tiểu học, cơ bản",
+          "ipa": "/ˌelɪˈmentri/",
+          "example": "such as elementary schools, high schools"
+        },
+        {
+          "word": "ability",
+          "meaning": "khả năng",
+          "ipa": "/əˈbɪləti/",
+          "example": "on their interests and abilities"
+        },
+        {
+          "word": "solve",
+          "meaning": "giải quyết",
+          "ipa": "/sɒlv/",
+          "example": "learn to solve problems, make calculations"
+        },
+        {
+          "word": "calculation",
+          "meaning": "phép tính",
+          "ipa": "/ˌkælkjuˈleɪʃn/",
+          "example": "problems, make calculations, and understand"
+        },
+        {
+          "word": "pattern",
+          "meaning": "quy luật, mẫu",
+          "ipa": "/ˈpætn/",
+          "example": "numbers, shapes, and patterns"
+        },
+        {
+          "word": "natural",
+          "meaning": "tự nhiên",
+          "ipa": "/ˈnætʃrəl/",
+          "example": "learn about the natural world"
+        },
+        {
+          "word": "civilization",
+          "meaning": "nền văn minh",
+          "ipa": "/ˌsɪvəlaɪˈzeɪʃn/",
+          "example": "important events, people, and civilizations"
+        },
+        {
+          "word": "feature",
+          "meaning": "đặc điểm",
+          "ipa": "/ˈfiːtʃə/",
+          "example": "the Earth and its features"
+        },
+        {
+          "word": "environment",
+          "meaning": "môi trường",
+          "ipa": "/ɪnˈvaɪrənmənt/",
+          "example": "people relate to their environments"
+        },
+        {
+          "word": "fitness",
+          "meaning": "thể lực",
+          "ipa": "/ˈfɪtnəs/",
+          "example": "why physical fitness is important"
+        },
+        {
+          "word": "improve",
+          "meaning": "cải thiện",
+          "ipa": "/ɪmˈpruːv/",
+          "example": "activities to improve their health"
+        },
+        {
+          "word": "rhythm",
+          "meaning": "nhịp điệu",
+          "ipa": "/ˈrɪðəm/",
+          "example": "such as rhythm, melody, and harmony"
+        },
+        {
+          "word": "communicate",
+          "meaning": "giao tiếp",
+          "ipa": "/kəˈmjuːnɪkeɪt/",
+          "example": "or German, helps students communicate"
+        },
+        {
+          "word": "specialize",
+          "meaning": "chuyên về",
+          "ipa": "/ˈspeʃəlaɪz/",
+          "example": "Teachers often specialize in one subject"
+        },
+        {
+          "word": "feedback",
+          "meaning": "phản hồi",
+          "ipa": "/ˈfiːdbæk/",
+          "example": "and give feedback to improve"
+        },
+        {
+          "word": "attend",
+          "meaning": "tham dự",
+          "ipa": "/əˈtend/",
+          "example": "go to school and attend classes"
+        },
+        {
+          "word": "various",
+          "meaning": "nhiều loại khác nhau",
+          "ipa": "/ˈveəriəs/",
+          "example": "take part in various activities"
+        },
+        {
+          "word": "practice",
+          "meaning": "luyện tập",
+          "ipa": "/ˈpræktɪs/",
+          "example": "tasks at home to practice what"
+        },
+        {
+          "word": "research",
+          "meaning": "nghiên cứu, tìm hiểu",
+          "ipa": "/rɪˈsɜːtʃ/",
+          "example": "and research, write, or make"
+        },
+        {
+          "word": "prepare",
+          "meaning": "chuẩn bị",
+          "ipa": "/prɪˈpeə/",
+          "example": "to prepare students for the future"
+        },
+        {
+          "word": "term",
+          "meaning": "học kỳ",
+          "ipa": "/tɜːm/",
+          "example": "of a school term or year"
+        },
+        {
+          "word": "such as",
+          "meaning": "chẳng hạn như",
+          "ipa": "/ˈsʌtʃ əz/",
+          "example": "its features, such as mountains"
+        },
+        {
+          "word": "help with",
+          "meaning": "giúp ích cho",
+          "ipa": "/help wɪð/",
+          "example": "can help with remembering the subject"
+        },
+        {
+          "word": "depending on",
+          "meaning": "tùy thuộc vào",
+          "ipa": "/dɪˈpendɪŋ ɒn/",
+          "example": "depending on their interests and abilities"
+        },
+        {
+          "word": "a wide range of",
+          "meaning": "nhiều loại, đa dạng",
+          "ipa": "/ə waɪd reɪndʒ əv/",
+          "example": "covers a wide range of topics"
+        },
+        {
+          "word": "play an important role",
+          "meaning": "đóng vai trò quan trọng",
+          "ipa": "/pleɪ ən ɪmˈpɔːtnt rəʊl/",
+          "example": "Teachers play an important role in"
+        },
+        {
+          "word": "take part in",
+          "meaning": "tham gia",
+          "ipa": "/teɪk pɑːt ɪn/",
+          "example": "also take part in various"
+        },
+        {
+          "word": "get ready for",
+          "meaning": "chuẩn bị sẵn sàng cho",
+          "ipa": "/ɡet ˈredi fɔː/",
+          "example": "and getting ready for tests"
+        },
+        {
+          "word": "at the end of",
+          "meaning": "vào cuối",
+          "ipa": "/æt ði end əv/",
+          "example": "happen at the end of a"
+        },
+        {
+          "word": "alone or with others",
+          "meaning": "một mình hoặc cùng người khác",
+          "ipa": "/əˈləʊn ɔː wɪð ˈʌðəz/",
+          "example": "work alone or with others"
+        },
+        {
+          "word": "go to school",
+          "meaning": "đi học",
+          "ipa": "/ɡəʊ tə skuːl/",
+          "example": "when students go to school and attend"
+        },
+        {
+          "word": "subject",
+          "meaning": "môn học",
+          "ipa": "/ˈsʌbdʒɪkt/",
+          "example": "Subjects are areas of study"
+        },
+        {
+          "word": "mathematics",
+          "meaning": "toán học",
+          "ipa": "/ˌmæθəˈmætɪks/",
+          "example": "Mathematics is a subject where students"
+        },
+        {
+          "word": "biology",
+          "meaning": "sinh học",
+          "ipa": "/baɪˈɒlədʒi/",
+          "example": "including biology, chemistry, and physics"
+        },
+        {
+          "word": "chemistry",
+          "meaning": "hóa học",
+          "ipa": "/ˈkemɪstri/",
+          "example": "including biology, chemistry, and"
+        },
+        {
+          "word": "physics",
+          "meaning": "vật lý",
+          "ipa": "/ˈfɪzɪks/",
+          "example": "biology, chemistry, and physics"
+        },
+        {
+          "word": "geography",
+          "meaning": "địa lý",
+          "ipa": "/dʒiˈɒɡrəfi/",
+          "example": "Geography studies the Earth and its"
+        },
+        {
+          "word": "physical education",
+          "meaning": "thể dục",
+          "ipa": "/ˈfɪzɪkl ˌedʒuˈkeɪʃn/",
+          "example": "In Physical Education classes, students learn"
+        },
+        {
+          "word": "exam",
+          "meaning": "kỳ thi",
+          "ipa": "/ɪɡˈzæm/",
+          "example": "Exams are tests that students take"
+        },
+        {
+          "word": "project",
+          "meaning": "dự án",
+          "ipa": "/ˈprɒdʒekt/",
+          "example": "Projects let students show that they"
+        },
+        {
+          "word": "grade",
+          "meaning": "điểm số, chấm điểm",
+          "ipa": "/ɡreɪd/",
+          "example": "or year, and teachers give grades"
+        }
+      ]
+    },
+    {
+      "id": "a2-13-a-day-at-the-office",
+      "kind": "static",
+      "title": "Lesson A2-13 : A Day at the Office",
+      "langId": "en",
+      "createdAt": 1796018667631,
+      "audioUrl": "lessons/voa/a2-13-a-day-at-the-office.mp3",
+      "duration": 223.416,
+      "sentences": [
+        {
+          "id": "a2-13-a-day-at-the-office-1",
+          "text": "A day at the office is always an exciting and busy experience.",
+          "start": 0.0,
+          "end": 4.42,
+          "subs": {
+            "vi": "Một ngày ở văn phòng luôn là một trải nghiệm thú vị và bận rộn."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-2",
+          "text": "I work in a big building, and my office is on the tenth floor.",
+          "start": 5.21,
+          "end": 9.51,
+          "subs": {
+            "vi": "Tôi làm việc trong một tòa nhà lớn, và văn phòng của tôi ở tầng mười."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-3",
+          "text": "Every morning, I use the elevator to reach my floor.",
+          "start": 10.3,
+          "end": 14.53,
+          "subs": {
+            "vi": "Mỗi sáng, tôi dùng thang máy để lên tầng của mình."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-4",
+          "text": "I greet my colleagues with a friendly hello and a smile when I arrive.",
+          "start": 15.31,
+          "end": 19.85,
+          "subs": {
+            "vi": "Tôi chào đồng nghiệp bằng một lời \"xin chào\" thân thiện và một nụ cười khi tôi đến."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-5",
+          "text": "My desk is my personal workspace, where I keep my computer and phone.",
+          "start": 20.64,
+          "end": 25.57,
+          "subs": {
+            "vi": "Bàn làm việc là không gian cá nhân của tôi, nơi tôi để máy tính và điện thoại."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-6",
+          "text": "I also keep office supplies there, such as pens, pencils, notepads, and files.",
+          "start": 26.35,
+          "end": 32.07,
+          "subs": {
+            "vi": "Tôi cũng để ở đó các đồ dùng văn phòng, chẳng hạn như bút mực, bút chì, sổ ghi chú và hồ sơ."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-7",
+          "text": "I have a comfortable chair that supports my back while I work.",
+          "start": 32.86,
+          "end": 36.99,
+          "subs": {
+            "vi": "Tôi có một chiếc ghế thoải mái đỡ lưng cho tôi khi làm việc."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-8",
+          "text": "I start my day by checking my email on the computer.",
+          "start": 37.78,
+          "end": 41.79,
+          "subs": {
+            "vi": "Tôi bắt đầu ngày làm việc bằng cách kiểm tra email trên máy tính."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-9",
+          "text": "Email is a quick and efficient way to communicate with my colleagues.",
+          "start": 42.58,
+          "end": 47.02,
+          "subs": {
+            "vi": "Email là cách nhanh chóng và hiệu quả để liên lạc với đồng nghiệp."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-10",
+          "text": "I can write to people in the office and at other locations.",
+          "start": 47.81,
+          "end": 51.97,
+          "subs": {
+            "vi": "Tôi có thể viết cho mọi người trong văn phòng và ở các địa điểm khác."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-11",
+          "text": "Sometimes, I receive messages from my boss with new tasks or updates about ongoing projects.",
+          "start": 52.75,
+          "end": 58.81,
+          "subs": {
+            "vi": "Đôi khi, tôi nhận được tin nhắn từ sếp với nhiệm vụ mới hoặc cập nhật về các dự án đang thực hiện."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-12",
+          "text": "One of the essential office supplies I use daily is a stapler.",
+          "start": 59.59,
+          "end": 64.04,
+          "subs": {
+            "vi": "Một trong những đồ dùng văn phòng thiết yếu tôi dùng hằng ngày là cái dập ghim."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-13",
+          "text": "It helps me keep my documents organized by attaching them together.",
+          "start": 64.82,
+          "end": 69.61,
+          "subs": {
+            "vi": "Nó giúp tôi giữ tài liệu ngăn nắp bằng cách ghim chúng lại với nhau."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-14",
+          "text": "I use a paperclip to hold a few papers together for a short time.",
+          "start": 70.39,
+          "end": 75.05,
+          "subs": {
+            "vi": "Tôi dùng kẹp giấy để giữ vài tờ giấy lại với nhau trong một thời gian ngắn."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-15",
+          "text": "I also have a highlighter on my desk to mark important information in documents or notes.",
+          "start": 75.84,
+          "end": 81.37,
+          "subs": {
+            "vi": "Tôi cũng có một cây bút dạ quang trên bàn để đánh dấu thông tin quan trọng trong tài liệu hoặc ghi chú."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-16",
+          "text": "These brightly colored markers help me find the critical parts of a text quickly.",
+          "start": 82.15,
+          "end": 87.41,
+          "subs": {
+            "vi": "Những cây bút màu sáng này giúp tôi tìm nhanh các phần quan trọng của văn bản."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-17",
+          "text": "Throughout the day, I often have meetings with my colleagues.",
+          "start": 88.2,
+          "end": 92.31,
+          "subs": {
+            "vi": "Suốt cả ngày, tôi thường có các cuộc họp với đồng nghiệp."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-18",
+          "text": "Meetings let us discuss projects, share ideas, and make decisions as a team.",
+          "start": 93.1,
+          "end": 98.33,
+          "subs": {
+            "vi": "Các cuộc họp giúp chúng tôi thảo luận dự án, chia sẻ ý tưởng và đưa ra quyết định như một nhóm."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-19",
+          "text": "During a meeting, we sit around a big table, and sometimes we use a whiteboard.",
+          "start": 99.12,
+          "end": 104.24,
+          "subs": {
+            "vi": "Trong cuộc họp, chúng tôi ngồi quanh một chiếc bàn lớn, và đôi khi dùng bảng trắng."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-20",
+          "text": "We write down our thoughts and plans on the whiteboard.",
+          "start": 105.02,
+          "end": 108.58,
+          "subs": {
+            "vi": "Chúng tôi viết ra suy nghĩ và kế hoạch của mình lên bảng trắng."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-21",
+          "text": "We also use a projector to show presentations on a screen.",
+          "start": 109.37,
+          "end": 113.74,
+          "subs": {
+            "vi": "Chúng tôi cũng dùng máy chiếu để trình chiếu bài thuyết trình lên màn hình."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-22",
+          "text": "This helps everyone understand the topic better and discuss the issues more easily.",
+          "start": 114.53,
+          "end": 119.77,
+          "subs": {
+            "vi": "Điều này giúp mọi người hiểu chủ đề tốt hơn và thảo luận các vấn đề dễ dàng hơn."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-23",
+          "text": "One of my main tasks is creating reports and presentations.",
+          "start": 120.55,
+          "end": 124.97,
+          "subs": {
+            "vi": "Một trong những nhiệm vụ chính của tôi là tạo báo cáo và bài thuyết trình."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-24",
+          "text": "I use spreadsheet software to organize data and create graphs, charts, and tables.",
+          "start": 125.76,
+          "end": 131.48,
+          "subs": {
+            "vi": "Tôi dùng phần mềm bảng tính để sắp xếp dữ liệu và tạo đồ thị, biểu đồ và bảng."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-25",
+          "text": "These visual aids help me communicate information effectively during meetings.",
+          "start": 132.26,
+          "end": 137.41,
+          "subs": {
+            "vi": "Những công cụ trực quan này giúp tôi truyền đạt thông tin hiệu quả trong các cuộc họp."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-26",
+          "text": "During the day, I take short breaks to stretch my legs and rest my eyes.",
+          "start": 138.19,
+          "end": 143.09,
+          "subs": {
+            "vi": "Trong ngày, tôi nghỉ giải lao ngắn để duỗi chân và cho mắt nghỉ khỏi màn hình máy tính."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-27",
+          "text": "In the office, we have a break room where we can relax and enjoy our lunch.",
+          "start": 143.88,
+          "end": 148.61,
+          "subs": {
+            "vi": "Ở văn phòng, chúng tôi có phòng nghỉ nơi có thể thư giãn và ăn trưa."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-28",
+          "text": "It is a comfortable space with a refrigerator, a microwave, and a coffee machine.",
+          "start": 149.4,
+          "end": 154.88,
+          "subs": {
+            "vi": "Đó là một không gian thoải mái với tủ lạnh, lò vi sóng và máy pha cà phê."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-29",
+          "text": "I like to bring my lunch from home and use the microwave to heat it up.",
+          "start": 155.66,
+          "end": 160.06,
+          "subs": {
+            "vi": "Tôi thích mang cơm trưa từ nhà đi và dùng lò vi sóng để hâm nóng."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-30",
+          "text": "During lunchtime, I chat with my colleagues and have a good time.",
+          "start": 160.85,
+          "end": 165.13,
+          "subs": {
+            "vi": "Trong giờ ăn trưa, tôi trò chuyện với đồng nghiệp và có thời gian vui vẻ."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-31",
+          "text": "We talk about our work and share interesting stories with each other.",
+          "start": 165.91,
+          "end": 170.24,
+          "subs": {
+            "vi": "Chúng tôi nói về công việc và chia sẻ những câu chuyện thú vị với nhau."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-32",
+          "text": "This break is essential because it helps us recharge and get ready for the afternoon.",
+          "start": 171.02,
+          "end": 176.19,
+          "subs": {
+            "vi": "Giờ nghỉ này rất cần thiết vì nó giúp chúng tôi nạp lại năng lượng và sẵn sàng cho buổi chiều."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-33",
+          "text": "I often make phone calls to communicate with clients, suppliers, and other colleagues.",
+          "start": 176.98,
+          "end": 182.62,
+          "subs": {
+            "vi": "Tôi thường gọi điện thoại để liên lạc với khách hàng, nhà cung cấp và các đồng nghiệp khác."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-34",
+          "text": "During a call, I try to speak clearly and politely, so the other person understands.",
+          "start": 183.41,
+          "end": 189.05,
+          "subs": {
+            "vi": "Khi gọi điện, tôi cố nói rõ ràng và lịch sự, để người kia hiểu mình."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-35",
+          "text": "I also take notes during the call to remember important information.",
+          "start": 189.84,
+          "end": 194.43,
+          "subs": {
+            "vi": "Tôi cũng ghi chú trong cuộc gọi để nhớ thông tin quan trọng."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-36",
+          "text": "Sometimes, I need to make photocopies of documents, and I also use a scanner.",
+          "start": 195.22,
+          "end": 200.57,
+          "subs": {
+            "vi": "Đôi khi, tôi cần photo tài liệu, và tôi cũng dùng máy quét."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-37",
+          "text": "This way, I can send documents by email or store them electronically.",
+          "start": 201.36,
+          "end": 206.33,
+          "subs": {
+            "vi": "Nhờ vậy, tôi có thể gửi tài liệu qua email hoặc lưu chúng dưới dạng điện tử."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-38",
+          "text": "At the end of the day, I make sure my workspace is clean and organized.",
+          "start": 207.12,
+          "end": 211.81,
+          "subs": {
+            "vi": "Vào cuối ngày, tôi đảm bảo không gian làm việc sạch sẽ và ngăn nắp."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-39",
+          "text": "I put away my supplies, file my documents, and shut down my computer.",
+          "start": 212.59,
+          "end": 217.66,
+          "subs": {
+            "vi": "Tôi cất đồ dùng đi, sắp xếp tài liệu và tắt máy tính."
+          }
+        },
+        {
+          "id": "a2-13-a-day-at-the-office-40",
+          "text": "I say goodbye to my colleagues, wishing them a great weekend.",
+          "start": 218.45,
+          "end": 222.63,
+          "subs": {
+            "vi": "Tôi chào tạm biệt đồng nghiệp và chúc họ một cuối tuần tuyệt vời."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "A2",
+      "vocab": [
+        {
+          "word": "exciting",
+          "meaning": "thú vị, hào hứng",
+          "ipa": "/ɪkˈsaɪtɪŋ/",
+          "example": "always an exciting and busy"
+        },
+        {
+          "word": "floor",
+          "meaning": "tầng",
+          "ipa": "/flɔː/",
+          "example": "office is on the tenth floor"
+        },
+        {
+          "word": "reach",
+          "meaning": "đến, tới",
+          "ipa": "/riːtʃ/",
+          "example": "the elevator to reach my floor"
+        },
+        {
+          "word": "greet",
+          "meaning": "chào hỏi",
+          "ipa": "/ɡriːt/",
+          "example": "I greet my colleagues with"
+        },
+        {
+          "word": "colleague",
+          "meaning": "đồng nghiệp",
+          "ipa": "/ˈkɒliːɡ/",
+          "example": "greet my colleagues with a friendly"
+        },
+        {
+          "word": "personal",
+          "meaning": "cá nhân",
+          "ipa": "/ˈpɜːsənl/",
+          "example": "my personal workspace, where I keep"
+        },
+        {
+          "word": "comfortable",
+          "meaning": "thoải mái",
+          "ipa": "/ˈkʌmftəbl/",
+          "example": "a comfortable chair that supports"
+        },
+        {
+          "word": "support",
+          "meaning": "nâng đỡ, hỗ trợ",
+          "ipa": "/səˈpɔːt/",
+          "example": "chair that supports my back"
+        },
+        {
+          "word": "efficient",
+          "meaning": "hiệu quả",
+          "ipa": "/ɪˈfɪʃnt/",
+          "example": "quick and efficient way to communicate"
+        },
+        {
+          "word": "receive",
+          "meaning": "nhận",
+          "ipa": "/rɪˈsiːv/",
+          "example": "I receive messages from my boss"
+        },
+        {
+          "word": "task",
+          "meaning": "nhiệm vụ, công việc",
+          "ipa": "/tɑːsk/",
+          "example": "boss with new tasks or updates"
+        },
+        {
+          "word": "ongoing",
+          "meaning": "đang diễn ra",
+          "ipa": "/ˈɒnɡəʊɪŋ/",
+          "example": "or updates about ongoing projects"
+        },
+        {
+          "word": "essential",
+          "meaning": "thiết yếu",
+          "ipa": "/ɪˈsenʃl/",
+          "example": "One of the essential office supplies"
+        },
+        {
+          "word": "attach",
+          "meaning": "ghim, gắn vào",
+          "ipa": "/əˈtætʃ/",
+          "example": "organized by attaching them together"
+        },
+        {
+          "word": "mark",
+          "meaning": "đánh dấu",
+          "ipa": "/mɑːk/",
+          "example": "desk to mark important information"
+        },
+        {
+          "word": "critical",
+          "meaning": "then chốt, quan trọng",
+          "ipa": "/ˈkrɪtɪkl/",
+          "example": "find the critical parts of"
+        },
+        {
+          "word": "discuss",
+          "meaning": "thảo luận",
+          "ipa": "/dɪˈskʌs/",
+          "example": "let us discuss projects, share ideas"
+        },
+        {
+          "word": "decision",
+          "meaning": "quyết định",
+          "ipa": "/dɪˈsɪʒn/",
+          "example": "share ideas, and make decisions as"
+        },
+        {
+          "word": "organize",
+          "meaning": "sắp xếp, tổ chức",
+          "ipa": "/ˈɔːɡənaɪz/",
+          "example": "use spreadsheet software to organize data"
+        },
+        {
+          "word": "effectively",
+          "meaning": "một cách hiệu quả",
+          "ipa": "/ɪˈfektɪvli/",
+          "example": "communicate information effectively during meetings"
+        },
+        {
+          "word": "stretch",
+          "meaning": "duỗi, vươn",
+          "ipa": "/stretʃ/",
+          "example": "short breaks to stretch my legs"
+        },
+        {
+          "word": "recharge",
+          "meaning": "nạp lại năng lượng",
+          "ipa": "/ˌriːˈtʃɑːdʒ/",
+          "example": "helps us recharge and get ready"
+        },
+        {
+          "word": "politely",
+          "meaning": "một cách lịch sự",
+          "ipa": "/pəˈlaɪtli/",
+          "example": "speak clearly and politely, so"
+        },
+        {
+          "word": "store",
+          "meaning": "lưu trữ",
+          "ipa": "/stɔː/",
+          "example": "by email or store them electronically"
+        },
+        {
+          "word": "such as",
+          "meaning": "chẳng hạn như",
+          "ipa": "/ˈsʌtʃ əz/",
+          "example": "supplies there, such as pens, pencils"
+        },
+        {
+          "word": "get ready for",
+          "meaning": "chuẩn bị sẵn sàng cho",
+          "ipa": "/ɡet ˈredi fɔː/",
+          "example": "and get ready for the afternoon"
+        },
+        {
+          "word": "at the end of",
+          "meaning": "vào cuối",
+          "ipa": "/æt ði end əv/",
+          "example": "At the end of the day"
+        },
+        {
+          "word": "throughout the day",
+          "meaning": "suốt cả ngày",
+          "ipa": "/θruːˈaʊt ðə deɪ/",
+          "example": "Throughout the day, I often have"
+        },
+        {
+          "word": "put away",
+          "meaning": "cất đi",
+          "ipa": "/pʊt əˈweɪ/",
+          "example": "I put away my supplies, file"
+        },
+        {
+          "word": "shut down",
+          "meaning": "tắt (máy tính)",
+          "ipa": "/ʃʌt daʊn/",
+          "example": "and shut down my computer"
+        },
+        {
+          "word": "heat up",
+          "meaning": "hâm nóng",
+          "ipa": "/hiːt ʌp/",
+          "example": "microwave to heat it up"
+        },
+        {
+          "word": "take notes",
+          "meaning": "ghi chép",
+          "ipa": "/teɪk nəʊts/",
+          "example": "also take notes during the call"
+        },
+        {
+          "word": "make sure",
+          "meaning": "đảm bảo, chắc chắn",
+          "ipa": "/meɪk ʃɔː/",
+          "example": "I make sure my workspace is"
+        },
+        {
+          "word": "make phone calls",
+          "meaning": "gọi điện thoại",
+          "ipa": "/meɪk fəʊn kɔːlz/",
+          "example": "often make phone calls to communicate"
+        },
+        {
+          "word": "stapler",
+          "meaning": "cái dập ghim",
+          "ipa": "/ˈsteɪplə/",
+          "example": "I use daily is a stapler"
+        },
+        {
+          "word": "paperclip",
+          "meaning": "kẹp giấy",
+          "ipa": "/ˈpeɪpəklɪp/",
+          "example": "I use a paperclip to hold"
+        },
+        {
+          "word": "highlighter",
+          "meaning": "bút dạ quang",
+          "ipa": "/ˈhaɪlaɪtə/",
+          "example": "have a highlighter on my desk"
+        },
+        {
+          "word": "whiteboard",
+          "meaning": "bảng trắng",
+          "ipa": "/ˈwaɪtbɔːd/",
+          "example": "sometimes we use a whiteboard"
+        },
+        {
+          "word": "projector",
+          "meaning": "máy chiếu",
+          "ipa": "/prəˈdʒektə/",
+          "example": "also use a projector to show"
+        },
+        {
+          "word": "spreadsheet",
+          "meaning": "bảng tính",
+          "ipa": "/ˈspredʃiːt/",
+          "example": "I use spreadsheet software to organize"
+        },
+        {
+          "word": "break room",
+          "meaning": "phòng nghỉ",
+          "ipa": "/ˈbreɪk ruːm/",
+          "example": "we have a break room where"
+        },
+        {
+          "word": "refrigerator",
+          "meaning": "tủ lạnh",
+          "ipa": "/rɪˈfrɪdʒəreɪtə/",
+          "example": "a refrigerator, a microwave, and"
+        },
+        {
+          "word": "microwave",
+          "meaning": "lò vi sóng",
+          "ipa": "/ˈmaɪkrəweɪv/",
+          "example": "the microwave to heat it up"
+        },
+        {
+          "word": "scanner",
+          "meaning": "máy quét",
+          "ipa": "/ˈskænə/",
+          "example": "and I also use a scanner"
+        },
+        {
+          "word": "photocopy",
+          "meaning": "bản photo, photo tài liệu",
+          "ipa": "/ˈfəʊtəʊkɒpi/",
+          "example": "to make photocopies of documents"
+        }
+      ]
+    },
+    {
+      "id": "a2-14-summer-vacation",
+      "kind": "static",
+      "title": "Lesson A2-14 : Summer Vacation",
+      "langId": "en",
+      "createdAt": 1796018848199,
+      "audioUrl": "lessons/voa/a2-14-summer-vacation.mp3",
+      "duration": 262.944,
+      "sentences": [
+        {
+          "id": "a2-14-summer-vacation-1",
+          "text": "Summer vacation is a wonderful time to relax and enjoy the sun.",
+          "start": 0.0,
+          "end": 4.95,
+          "subs": {
+            "vi": "Kỳ nghỉ hè là khoảng thời gian tuyệt vời để thư giãn và tận hưởng ánh nắng."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-2",
+          "text": "It is also a good time to take part in various activities.",
+          "start": 5.74,
+          "end": 10.06,
+          "subs": {
+            "vi": "Đây cũng là thời điểm tốt để tham gia nhiều hoạt động khác nhau."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-3",
+          "text": "This special season is perfect for traveling to new places and creating unforgettable memories.",
+          "start": 10.85,
+          "end": 17.17,
+          "subs": {
+            "vi": "Mùa đặc biệt này rất phù hợp để đi du lịch đến những nơi mới và tạo nên những kỷ niệm khó quên."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-4",
+          "text": "Today, we talk about types of accommodation, vacation activities, and sightseeing.",
+          "start": 17.95,
+          "end": 24.01,
+          "subs": {
+            "vi": "Hôm nay, chúng ta nói về các loại chỗ ở, hoạt động trong kỳ nghỉ hè và tham quan."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-5",
+          "text": "During the summer, people often plan trips to many different destinations.",
+          "start": 24.79,
+          "end": 29.96,
+          "subs": {
+            "vi": "Vào mùa hè, mọi người thường lên kế hoạch cho các chuyến đi đến nhiều điểm đến khác nhau."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-6",
+          "text": "The first step to get ready for a vacation is deciding where to stay.",
+          "start": 30.74,
+          "end": 35.5,
+          "subs": {
+            "vi": "Bước đầu tiên để chuẩn bị cho kỳ nghỉ là quyết định ở đâu."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-7",
+          "text": "There are many options, such as hotels, hostels, holiday apartments, and camping sites.",
+          "start": 36.29,
+          "end": 42.97,
+          "subs": {
+            "vi": "Có nhiều lựa chọn, chẳng hạn như khách sạn, hostel, căn hộ nghỉ dưỡng và khu cắm trại."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-8",
+          "text": "Hotels are the most common type of accommodation, with a comfortable stay and various services.",
+          "start": 43.75,
+          "end": 50.17,
+          "subs": {
+            "vi": "Khách sạn là loại chỗ ở phổ biến nhất, với chỗ nghỉ thoải mái và nhiều dịch vụ khác nhau."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-9",
+          "text": "These services include housekeeping, room service, and sometimes a swimming pool.",
+          "start": 50.95,
+          "end": 56.48,
+          "subs": {
+            "vi": "Các dịch vụ này gồm dọn phòng, dịch vụ phòng và đôi khi có hồ bơi."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-10",
+          "text": "Hostels are a budget-friendly option, where guests share rooms and have access to a shared kitchen.",
+          "start": 57.26,
+          "end": 63.61,
+          "subs": {
+            "vi": "Hostel là lựa chọn tiết kiệm, nơi khách ở chung phòng và được dùng chung bếp."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-11",
+          "text": "Holiday apartments feel like a home, with a kitchen and a living area.",
+          "start": 64.39,
+          "end": 69.27,
+          "subs": {
+            "vi": "Căn hộ nghỉ dưỡng mang cảm giác như ở nhà, với bếp và khu vực sinh hoạt."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-12",
+          "text": "They are ideal for families or groups of friends on vacation.",
+          "start": 70.06,
+          "end": 74.33,
+          "subs": {
+            "vi": "Chúng lý tưởng cho gia đình hoặc nhóm bạn đi nghỉ."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-13",
+          "text": "Camping sites are perfect for nature lovers who want to spend nights under the stars.",
+          "start": 75.12,
+          "end": 80.5,
+          "subs": {
+            "vi": "Khu cắm trại rất phù hợp với người yêu thiên nhiên muốn ngủ đêm dưới bầu trời sao."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-14",
+          "text": "After you choose your accommodation, it is time to think about activities.",
+          "start": 81.29,
+          "end": 86.12,
+          "subs": {
+            "vi": "Sau khi chọn chỗ ở, đã đến lúc nghĩ về các hoạt động."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-15",
+          "text": "You can do a wide range of activities, including swimming, hiking, biking, and sightseeing.",
+          "start": 86.9,
+          "end": 93.34,
+          "subs": {
+            "vi": "Bạn có thể làm rất nhiều hoạt động, gồm bơi lội, đi bộ đường dài, đạp xe và tham quan."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-16",
+          "text": "Swimming and sunbathing are popular beach activities for enjoying the warm summer weather.",
+          "start": 94.13,
+          "end": 99.65,
+          "subs": {
+            "vi": "Bơi lội và tắm nắng là các hoạt động phổ biến ở bãi biển để tận hưởng thời tiết mùa hè ấm áp."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-17",
+          "text": "The beach is also a great place to play volleyball, build sandcastles, and collect seashells.",
+          "start": 100.44,
+          "end": 106.93,
+          "subs": {
+            "vi": "Bãi biển cũng là nơi tuyệt vời để chơi bóng chuyền, xây lâu đài cát và nhặt vỏ sò."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-18",
+          "text": "Many people take advantage of the sunny days to work on their tan.",
+          "start": 107.71,
+          "end": 112.18,
+          "subs": {
+            "vi": "Nhiều người tận dụng những ngày nắng để có làn da rám nắng."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-19",
+          "text": "Others like to read a good book under a beach umbrella.",
+          "start": 112.97,
+          "end": 116.57,
+          "subs": {
+            "vi": "Những người khác thích đọc một cuốn sách hay dưới chiếc dù ở bãi biển."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-20",
+          "text": "For people who prefer to stay active, hiking and biking are excellent outdoor activities.",
+          "start": 117.36,
+          "end": 123.37,
+          "subs": {
+            "vi": "Với những người thích vận động, đi bộ đường dài và đạp xe là các hoạt động ngoài trời tuyệt vời."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-21",
+          "text": "Exploring scenic trails in the mountains or forests lets you enjoy nature and get some exercise.",
+          "start": 124.15,
+          "end": 130.54,
+          "subs": {
+            "vi": "Khám phá những con đường mòn đẹp trên núi hoặc trong rừng giúp bạn tận hưởng thiên nhiên và tập thể dục."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-22",
+          "text": "Biking is another way to explore the surroundings, because you can cover more ground than walking.",
+          "start": 131.33,
+          "end": 137.45,
+          "subs": {
+            "vi": "Đạp xe là một cách khác để khám phá vùng xung quanh, vì bạn đi được xa hơn so với đi bộ."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-23",
+          "text": "Sightseeing is an essential part of any summer vacation, and it involves visiting famous landmarks.",
+          "start": 138.24,
+          "end": 144.85,
+          "subs": {
+            "vi": "Tham quan là một phần thiết yếu của mọi kỳ nghỉ hè, và nó gồm việc đến thăm các địa danh nổi tiếng."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-24",
+          "text": "The trip also involves visiting historical sites and cultural attractions.",
+          "start": 145.63,
+          "end": 150.87,
+          "subs": {
+            "vi": "Chuyến đi cũng gồm việc thăm các di tích lịch sử và điểm tham quan văn hóa."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-25",
+          "text": "Popular sightseeing destinations include old ruins, castles, museums, and art galleries.",
+          "start": 151.66,
+          "end": 158.57,
+          "subs": {
+            "vi": "Các điểm tham quan phổ biến gồm tàn tích cổ, lâu đài, bảo tàng và phòng tranh."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-26",
+          "text": "Tourists often take pictures of these places to remember their trip.",
+          "start": 159.36,
+          "end": 163.93,
+          "subs": {
+            "vi": "Du khách thường chụp ảnh những nơi này để nhớ về chuyến đi."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-27",
+          "text": "They also like to share their experiences with friends and family.",
+          "start": 164.71,
+          "end": 169.01,
+          "subs": {
+            "vi": "Họ cũng thích chia sẻ trải nghiệm của mình với bạn bè và gia đình."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-28",
+          "text": "While on vacation, it is important to try local food.",
+          "start": 169.8,
+          "end": 173.93,
+          "subs": {
+            "vi": "Khi đi nghỉ, điều quan trọng là thử món ăn địa phương."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-29",
+          "text": "It is also important to experience the culture of the place you are visiting.",
+          "start": 174.72,
+          "end": 179.41,
+          "subs": {
+            "vi": "Việc trải nghiệm văn hóa của nơi bạn đến thăm cũng rất quan trọng."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-30",
+          "text": "Many cities have traditional markets where you can buy fresh produce and try local delicacies.",
+          "start": 180.19,
+          "end": 186.29,
+          "subs": {
+            "vi": "Nhiều thành phố có chợ truyền thống, nơi bạn có thể mua nông sản tươi và thử các món đặc sản địa phương."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-31",
+          "text": "In addition, attending cultural events, such as concerts and festivals, can improve your trip.",
+          "start": 187.08,
+          "end": 193.52,
+          "subs": {
+            "vi": "Ngoài ra, tham dự các sự kiện văn hóa, chẳng hạn như hòa nhạc và lễ hội, có thể làm chuyến đi của bạn thú vị hơn."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-32",
+          "text": "When planning a summer vacation, transportation is another critical factor to consider.",
+          "start": 194.3,
+          "end": 200.19,
+          "subs": {
+            "vi": "Khi lên kế hoạch cho kỳ nghỉ hè, phương tiện di chuyển là một yếu tố quan trọng khác cần cân nhắc."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-33",
+          "text": "There are several ways to travel, such as by car, bus, train, or airplane.",
+          "start": 200.98,
+          "end": 206.96,
+          "subs": {
+            "vi": "Có nhiều cách để đi lại, chẳng hạn như bằng ô tô, xe buýt, tàu hỏa hoặc máy bay."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-34",
+          "text": "Driving a car allows you to set your own schedule.",
+          "start": 207.74,
+          "end": 211.4,
+          "subs": {
+            "vi": "Tự lái ô tô cho phép bạn tự đặt lịch trình của mình."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-35",
+          "text": "You can also stop at any interesting places you find along the way.",
+          "start": 212.18,
+          "end": 216.65,
+          "subs": {
+            "vi": "Bạn cũng có thể dừng ở bất kỳ nơi thú vị nào bạn thấy trên đường đi."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-36",
+          "text": "Bus trips are usually more affordable and a good option for people on a budget.",
+          "start": 217.44,
+          "end": 222.51,
+          "subs": {
+            "vi": "Chuyến đi bằng xe buýt thường rẻ hơn và là lựa chọn tốt cho người có ngân sách hạn chế."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-37",
+          "text": "Trains offer a comfortable way to travel, often passing through beautiful nature.",
+          "start": 223.3,
+          "end": 228.58,
+          "subs": {
+            "vi": "Tàu hỏa mang lại cách đi thoải mái, thường chạy qua những khung cảnh thiên nhiên đẹp."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-38",
+          "text": "Airplanes are the fastest way to reach far destinations, but they can be more expensive.",
+          "start": 229.37,
+          "end": 235.37,
+          "subs": {
+            "vi": "Máy bay là cách nhanh nhất để đến những nơi xa, nhưng có thể đắt hơn các lựa chọn khác."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-39",
+          "text": "During your vacation, it is important to stay safe and take care of yourself.",
+          "start": 236.16,
+          "end": 241.33,
+          "subs": {
+            "vi": "Trong kỳ nghỉ, điều quan trọng là giữ an toàn và chăm sóc bản thân."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-40",
+          "text": "Protect your skin from the sun with sunscreen, a hat, sunglasses, and light clothing.",
+          "start": 242.11,
+          "end": 248.12,
+          "subs": {
+            "vi": "Hãy bảo vệ làn da khỏi nắng bằng kem chống nắng, mũ, kính râm và quần áo nhẹ."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-41",
+          "text": "Stay hydrated by drinking plenty of water, especially on hot days.",
+          "start": 248.9,
+          "end": 254.05,
+          "subs": {
+            "vi": "Hãy uống đủ nước, nhất là vào những ngày nóng."
+          }
+        },
+        {
+          "id": "a2-14-summer-vacation-42",
+          "text": "Summer vacation is an excellent chance to relax, explore new places, and enjoy many activities.",
+          "start": 254.83,
+          "end": 262.16,
+          "subs": {
+            "vi": "Kỳ nghỉ hè là cơ hội tuyệt vời để thư giãn, khám phá nơi mới và tận hưởng nhiều hoạt động."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "A2",
+      "vocab": [
+        {
+          "word": "wonderful",
+          "meaning": "tuyệt vời",
+          "ipa": "/ˈwʌndəfl/",
+          "example": "Summer vacation is a wonderful time"
+        },
+        {
+          "word": "unforgettable",
+          "meaning": "khó quên",
+          "ipa": "/ˌʌnfəˈɡetəbl/",
+          "example": "new places and creating unforgettable memories"
+        },
+        {
+          "word": "destination",
+          "meaning": "điểm đến",
+          "ipa": "/ˌdestɪˈneɪʃn/",
+          "example": "trips to many different destinations"
+        },
+        {
+          "word": "option",
+          "meaning": "lựa chọn",
+          "ipa": "/ˈɒpʃn/",
+          "example": "There are many options, such as"
+        },
+        {
+          "word": "common",
+          "meaning": "phổ biến",
+          "ipa": "/ˈkɒmən/",
+          "example": "the most common type of accommodation"
+        },
+        {
+          "word": "accommodation",
+          "meaning": "chỗ ở",
+          "ipa": "/əˌkɒməˈdeɪʃn/",
+          "example": "choose your accommodation, it is time"
+        },
+        {
+          "word": "service",
+          "meaning": "dịch vụ",
+          "ipa": "/ˈsɜːvɪs/",
+          "example": "comfortable stay and various services"
+        },
+        {
+          "word": "budget-friendly",
+          "meaning": "tiết kiệm, giá rẻ",
+          "ipa": "/ˌbʌdʒɪt ˈfrendli/",
+          "example": "a budget-friendly option, where guests share"
+        },
+        {
+          "word": "access",
+          "meaning": "quyền sử dụng, lối vào",
+          "ipa": "/ˈækses/",
+          "example": "have access to a shared kitchen"
+        },
+        {
+          "word": "ideal",
+          "meaning": "lý tưởng",
+          "ipa": "/aɪˈdɪəl/",
+          "example": "They are ideal for families or"
+        },
+        {
+          "word": "sunbathing",
+          "meaning": "tắm nắng",
+          "ipa": "/ˈsʌnbeɪðɪŋ/",
+          "example": "Swimming and sunbathing are popular"
+        },
+        {
+          "word": "scenic",
+          "meaning": "có cảnh đẹp",
+          "ipa": "/ˈsiːnɪk/",
+          "example": "Exploring scenic trails in the"
+        },
+        {
+          "word": "surroundings",
+          "meaning": "vùng xung quanh",
+          "ipa": "/səˈraʊndɪŋz/",
+          "example": "explore the surroundings, because you"
+        },
+        {
+          "word": "landmark",
+          "meaning": "địa danh",
+          "ipa": "/ˈlændmɑːk/",
+          "example": "involves visiting famous landmarks"
+        },
+        {
+          "word": "historical",
+          "meaning": "thuộc lịch sử",
+          "ipa": "/hɪˈstɒrɪkl/",
+          "example": "visiting historical sites and cultural"
+        },
+        {
+          "word": "attraction",
+          "meaning": "điểm tham quan",
+          "ipa": "/əˈtrækʃn/",
+          "example": "historical sites and cultural attractions"
+        },
+        {
+          "word": "experience",
+          "meaning": "trải nghiệm",
+          "ipa": "/ɪkˈspɪəriəns/",
+          "example": "share their experiences with friends and"
+        },
+        {
+          "word": "traditional",
+          "meaning": "truyền thống",
+          "ipa": "/trəˈdɪʃənl/",
+          "example": "have traditional markets where you"
+        },
+        {
+          "word": "produce",
+          "meaning": "nông sản",
+          "ipa": "/ˈprɒdjuːs/",
+          "example": "buy fresh produce and try local"
+        },
+        {
+          "word": "delicacy",
+          "meaning": "món đặc sản",
+          "ipa": "/ˈdelɪkəsi/",
+          "example": "produce and try local delicacies"
+        },
+        {
+          "word": "critical",
+          "meaning": "then chốt, quan trọng",
+          "ipa": "/ˈkrɪtɪkl/",
+          "example": "another critical factor to consider"
+        },
+        {
+          "word": "affordable",
+          "meaning": "giá phải chăng",
+          "ipa": "/əˈfɔːdəbl/",
+          "example": "usually more affordable and a good"
+        },
+        {
+          "word": "expensive",
+          "meaning": "đắt",
+          "ipa": "/ɪkˈspensɪv/",
+          "example": "they can be more expensive"
+        },
+        {
+          "word": "protect",
+          "meaning": "bảo vệ",
+          "ipa": "/prəˈtekt/",
+          "example": "Protect your skin from the sun"
+        },
+        {
+          "word": "hydrated",
+          "meaning": "đủ nước",
+          "ipa": "/ˈhaɪdreɪtɪd/",
+          "example": "Stay hydrated by drinking plenty of water"
+        },
+        {
+          "word": "such as",
+          "meaning": "chẳng hạn như",
+          "ipa": "/ˈsʌtʃ əz/",
+          "example": "There are many options, such as hotels"
+        },
+        {
+          "word": "take part in",
+          "meaning": "tham gia",
+          "ipa": "/teɪk pɑːt ɪn/",
+          "example": "time to take part in various"
+        },
+        {
+          "word": "a wide range of",
+          "meaning": "nhiều loại, đa dạng",
+          "ipa": "/ə waɪd reɪndʒ əv/",
+          "example": "do a wide range of activities"
+        },
+        {
+          "word": "get ready for",
+          "meaning": "chuẩn bị sẵn sàng cho",
+          "ipa": "/ɡet ˈredi fɔː/",
+          "example": "to get ready for a vacation"
+        },
+        {
+          "word": "take advantage of",
+          "meaning": "tận dụng",
+          "ipa": "/teɪk ədˈvɑːntɪdʒ əv/",
+          "example": "take advantage of the sunny days"
+        },
+        {
+          "word": "stay active",
+          "meaning": "giữ vận động",
+          "ipa": "/steɪ ˈæktɪv/",
+          "example": "prefer to stay active, hiking"
+        },
+        {
+          "word": "along the way",
+          "meaning": "trên đường đi",
+          "ipa": "/əˈlɒŋ ðə weɪ/",
+          "example": "you find along the way"
+        },
+        {
+          "word": "on a budget",
+          "meaning": "với ngân sách hạn chế",
+          "ipa": "/ɒn ə ˈbʌdʒɪt/",
+          "example": "for people on a budget"
+        },
+        {
+          "word": "take care of",
+          "meaning": "chăm sóc",
+          "ipa": "/teɪk keə əv/",
+          "example": "and take care of yourself"
+        },
+        {
+          "word": "in addition",
+          "meaning": "ngoài ra",
+          "ipa": "/ɪn əˈdɪʃn/",
+          "example": "In addition, attending cultural events, such"
+        },
+        {
+          "word": "hostel",
+          "meaning": "nhà nghỉ giá rẻ (hostel)",
+          "ipa": "/ˈhɒstl/",
+          "example": "Hostels are a budget-friendly option"
+        },
+        {
+          "word": "holiday apartment",
+          "meaning": "căn hộ nghỉ dưỡng",
+          "ipa": "/ˈhɒlədeɪ əˈpɑːtmənt/",
+          "example": "Holiday apartments feel like a home"
+        },
+        {
+          "word": "camping site",
+          "meaning": "khu cắm trại",
+          "ipa": "/ˈkæmpɪŋ saɪt/",
+          "example": "Camping sites are perfect for nature"
+        },
+        {
+          "word": "housekeeping",
+          "meaning": "dịch vụ dọn phòng",
+          "ipa": "/ˈhaʊskiːpɪŋ/",
+          "example": "include housekeeping, room service, and sometimes"
+        },
+        {
+          "word": "room service",
+          "meaning": "dịch vụ phòng",
+          "ipa": "/ruːm ˈsɜːvɪs/",
+          "example": "housekeeping, room service, and sometimes a"
+        },
+        {
+          "word": "sightseeing",
+          "meaning": "tham quan",
+          "ipa": "/ˈsaɪtsiːɪŋ/",
+          "example": "Sightseeing is an essential part of"
+        },
+        {
+          "word": "hiking",
+          "meaning": "đi bộ đường dài",
+          "ipa": "/ˈhaɪkɪŋ/",
+          "example": "hiking and biking are excellent outdoor"
+        },
+        {
+          "word": "trail",
+          "meaning": "đường mòn",
+          "ipa": "/treɪl/",
+          "example": "scenic trails in the mountains or forests"
+        },
+        {
+          "word": "sunscreen",
+          "meaning": "kem chống nắng",
+          "ipa": "/ˈsʌnskriːn/",
+          "example": "with sunscreen, a hat, sunglasses"
+        },
+        {
+          "word": "tourist",
+          "meaning": "du khách",
+          "ipa": "/ˈtʊərɪst/",
+          "example": "Tourists often take pictures of these"
+        },
+        {
+          "word": "sandcastle",
+          "meaning": "lâu đài cát",
+          "ipa": "/ˈsændkɑːsl/",
+          "example": "build sandcastles, and collect seashells"
+        }
+      ]
     }
   ],
   "folders": [
