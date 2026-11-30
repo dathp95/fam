@@ -619,22 +619,21 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             onChange={() => {}}
           />
           <div className="seek-side end shadow-side">
-            {shadow && (
-              <button
-                className="speed-btn"
-                data-menu="shadow"
-                aria-haspopup="listbox"
-                aria-expanded={shadowOpen}
-                aria-label={`Thời gian nói theo: ${formatRate(prefs.shadowFactor)} độ dài câu`}
-                title="Thời gian nói theo (gấp mấy lần độ dài câu)"
-                onClick={() => {
-                  setSpeedOpen(false)
-                  setShadowOpen((o) => !o)
-                }}
-              >
-                {formatRate(prefs.shadowFactor)}
-              </button>
-            )}
+            <button
+              className="speed-btn"
+              data-menu="shadow"
+              aria-haspopup="listbox"
+              aria-expanded={shadow && shadowOpen}
+              disabled={!shadow}
+              aria-label={`Thời gian nói theo: ${formatRate(prefs.shadowFactor)} độ dài câu`}
+              title="Thời gian nói theo (gấp mấy lần độ dài câu)"
+              onClick={() => {
+                setSpeedOpen(false)
+                setShadowOpen((o) => !o)
+              }}
+            >
+              {formatRate(prefs.shadowFactor)}
+            </button>
             <ControlButton
               small
               label="Shadow: nghe rồi nói theo"

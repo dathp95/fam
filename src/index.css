@@ -310,6 +310,7 @@ body:has(.album-detail) { overscroll-behavior-x: none; }
 .listen-seekrow { display: flex; align-items: center; gap: 10px; }
 .speed-btn { flex: none; min-width: 46px; padding: 4px 8px; border: 1.5px solid var(--accent); border-radius: 8px; background: transparent; color: var(--accent); font: inherit; font-weight: 700; font-size: 14px; cursor: pointer; }
 .speed-btn[aria-expanded='true'] { background: var(--ok-bg); }
+.speed-btn:disabled { opacity: 0.4; cursor: default; }
 .listen-seekrow .seek { flex: 1; min-width: 0; width: auto; }
 .speed-menu { left: 0; transform: none; width: min(180px, 60%); }
 .speed-menu button { text-align: center; font-weight: 600; }
