@@ -364,7 +364,7 @@ class MetaTests(unittest.TestCase):
                 pl.resolve_meta("x", header, self.LEVELS)
 
     def test_levels_come_from_types_ts(self):
-        self.assertEqual(pl.load_levels(ROOT), ("A1", "A2"))
+        self.assertEqual(pl.load_levels(ROOT), ("A1", "A2", "B1", "B2", "C1", "C2"))
 
     def test_levels_fall_back_when_types_ts_is_missing(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -443,7 +443,7 @@ class ValidateLessonTests(unittest.TestCase):
         self.assertTrue(self.errors(kind="media"))
 
     def test_level_must_be_known(self):
-        self.assertTrue(self.errors(level="C1"))
+        self.assertTrue(self.errors(level="D1"))
         self.assertEqual(pl.validate_lesson(good_lesson(level="B1"), ("A1", "B1")), [])
 
     def test_duration_must_be_a_positive_finite_number(self):
@@ -1193,7 +1193,7 @@ class ImportJsonTests(AudioFixture):
     def test_an_invalid_lesson_is_rejected_in_vietnamese_and_nothing_is_written(self):
         self.raw("voa-l90-a")
         before = self.catalog_path.read_bytes()
-        code, result, _ = self.run_import(self.write_json(exported(level="C2")))
+        code, result, _ = self.run_import(self.write_json(exported(level="D1")))
         self.assertEqual(code, 1)
         self.assertFalse(result["ok"])
         self.assertIn("Bài không hợp lệ", result["error"])

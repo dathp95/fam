@@ -92,7 +92,7 @@ describe('buildStaticLesson', () => {
   it('reports Vietnamese errors for missing or invalid fields', () => {
     expect(errorOf({ title: ' ' })).toContain('tên bài')
     expect(errorOf({ level: '' })).toContain('trình độ')
-    expect(errorOf({ level: 'B2' })).toContain('trình độ')
+    expect(errorOf({ level: 'D1' })).toContain('trình độ')
   })
 
   it('asks the user to rename the file when no id can be derived', () => {

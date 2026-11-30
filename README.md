@@ -75,7 +75,7 @@ Kiểm thử script: `npm run test:py` (hoặc `python -m unittest discover -s t
 
 ## Bài có sẵn và xuất bài (admin)
 
-Trên Home, bài có sẵn được nhóm theo trình độ (A1, A2), rồi `order` (tăng dần; thiếu `order` thì xuống cuối). `seriesId` không còn (khóa cũ trong JSON bị bỏ qua) và Home không hiện dòng nguồn của bài; dữ liệu `source` vẫn nằm trong JSON.
+Trên Home, bài có sẵn được nhóm theo trình độ (A1, A2, B1, B2, C1, C2), rồi `order` (tăng dần; thiếu `order` thì xuống cuối). `seriesId` không còn (khóa cũ trong JSON bị bỏ qua) và Home không hiện dòng nguồn của bài; dữ liệu `source` vẫn nằm trong JSON.
 
 Để tạo bài bằng giao diện, mở app với `?admin`, tải file và dán chữ, rồi ở màn "Xem lại các câu" chọn "Trình độ" trong khối "Phân loại" (không còn chủ đề) và bấm "Xuất bài (JSON)". Mã bài là tên file audio (chữ thường, gạch ngang), `audioUrl` là `lessons/voa/<id>.mp3`, `order` tự lấy số kế tiếp trong cùng trình độ, nguồn lấy mặc định ở `DEFAULT_LESSON_SOURCE` (`src/lib/sources.ts`). Đặt audio vào `public/<audioUrl>` và dán JSON vào mảng `lessons` của `public/lessons/index.json`. Khi chạy `npm run dev` còn có nút "Đưa vào danh mục" làm tất cả các bước đặt audio và thêm vào `index.json` tự động (xem mục ngay dưới).
 

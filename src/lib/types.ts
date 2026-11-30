@@ -38,8 +38,8 @@ export interface MediaLesson extends LessonBase {
   vocab?: VocabItem[]
 }
 
-export type Level = 'A1' | 'A2'
-export const LEVELS: readonly Level[] = ['A1', 'A2']
+export type Level = 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2'
+export const LEVELS: readonly Level[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']
 
 export interface SourceInfo {
   name: string

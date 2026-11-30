@@ -340,7 +340,7 @@ export function Review({ draft, onSave, onCancel, catalogLessons, catalogFolders
                   list="folder-names"
                   value={folder}
                   onChange={(e) => setFolder(e.target.value)}
-                  placeholder="Để trống = thư mục của trình độ (A1, A2…)"
+                  placeholder="Để trống = thư mục của trình độ (A1 đến C2)"
                   maxLength={30}
                 />
                 <datalist id="folder-names">

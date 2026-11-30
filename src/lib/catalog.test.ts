@@ -63,7 +63,7 @@ describe('parseLessonsFile', () => {
     const r = parseLessonsFile(
       catalog([
         lesson({ duration: '10' }),
-        lesson({ level: 'C2' }),
+        lesson({ level: 'D1' }),
         lesson({ order: 0 }),
         lesson({ order: 1.5 }),
         lesson({ sentences: 'nope' }),

@@ -73,7 +73,7 @@ SNAP_RADIUS = 2.0  # giây: mốc câu chỉ "hít" vào quãng im lặng trong 
 
 SAMPLE_RATE = 16000  # tần số lấy mẫu khi giải mã để phân tích
 AUDIO_EXTS = (".mp3", ".m4a", ".wav")
-DEFAULT_LEVELS = ("A1", "A2")  # dự phòng nếu không đọc được LEVELS từ src/lib/types.ts
+DEFAULT_LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2")  # dự phòng nếu không đọc được LEVELS từ src/lib/types.ts
 HEADER_KEYS = ("title", "url", "level", "order", "source", "folder")
 IGNORED_HEADER_KEYS = ("topic",)  # khóa cũ: vẫn đọc được file .txt cũ nhưng bỏ qua
 
