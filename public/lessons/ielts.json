@@ -947,6 +947,2853 @@
           "example": "How much does a full-day visit cost"
         }
       ]
+    },
+    {
+      "id": "cam-19-test-1-part-2-twinning-association-and-farley-house",
+      "kind": "static",
+      "title": "CAM 19 - Test 1 - Part 2: Twinning Association and Farley House",
+      "langId": "en",
+      "createdAt": 1796117311312,
+      "audioUrl": "lessons/voa/cam-19-test-1-part-2-twinning-association-and-farley-house.mp3",
+      "duration": 294.540522,
+      "sentences": [
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-1",
+          "text": "It's great to see so many members of the Twinning Association here tonight.",
+          "start": 0.0,
+          "end": 6.04,
+          "subs": {
+            "vi": "Thật vui khi thấy nhiều thành viên của Hội Kết nghĩa có mặt ở đây tối nay."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-2",
+          "text": "Since the twinning link between our two towns, Stanthorpe here in England and Malatte in France, was established,",
+          "start": 6.38,
+          "end": 15.44,
+          "subs": {
+            "vi": "Kể từ khi mối liên kết kết nghĩa giữa hai thị trấn của chúng ta, Stanthorpe bên Anh và Malatte bên Pháp, được thiết lập,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-3",
+          "text": "the relationship between the towns has gone from strength to strength.",
+          "start": 15.7,
+          "end": 20.72,
+          "subs": {
+            "vi": "mối quan hệ giữa hai thị trấn ngày càng phát triển mạnh mẽ."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-4",
+          "text": "Last month, 25 members of the association from Stanthorpe spent a weekend in Malatte.",
+          "start": 20.92,
+          "end": 27.98,
+          "subs": {
+            "vi": "Tháng trước, hai mươi lăm thành viên của hội từ Stanthorpe đã dành một cuối tuần ở Malatte."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-5",
+          "text": "Our hosts had arranged a great programme.",
+          "start": 28.58,
+          "end": 32.22,
+          "subs": {
+            "vi": "Chủ nhà đã sắp xếp một chương trình tuyệt vời."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-6",
+          "text": "We learned how cheese is produced in the region",
+          "start": 32.32,
+          "end": 35.89,
+          "subs": {
+            "vi": "Chúng tôi được tìm hiểu cách làm phô mai ở vùng này"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-7",
+          "text": "and had the chance to taste the products.",
+          "start": 35.89,
+          "end": 38.66,
+          "subs": {
+            "vi": "và có cơ hội nếm thử các sản phẩm."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-8",
+          "text": "The theme park trip had to be cancelled,",
+          "start": 38.84,
+          "end": 42.15,
+          "subs": {
+            "vi": "Chuyến đi công viên giải trí đã phải hủy,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-9",
+          "text": "but we all had a great time on the final boat trip down the river,",
+          "start": 42.15,
+          "end": 47.14,
+          "subs": {
+            "vi": "nhưng tất cả chúng tôi đều rất vui trong chuyến đi thuyền cuối cùng xuôi dòng sông,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-10",
+          "text": "that was the real highlight.",
+          "start": 47.14,
+          "end": 49.4,
+          "subs": {
+            "vi": "đó mới thật sự là điểm nhấn."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-11",
+          "text": "This is a special year for the Association",
+          "start": 49.74,
+          "end": 52.98,
+          "subs": {
+            "vi": "Đây là một năm đặc biệt đối với Hội"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-12",
+          "text": "because it's 25 years since we were founded.",
+          "start": 52.98,
+          "end": 57.4,
+          "subs": {
+            "vi": "vì đã hai mươi lăm năm kể từ ngày chúng ta được thành lập."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-13",
+          "text": "In Malatte, they're planning to mark this by building a footbridge in the municipal park.",
+          "start": 57.6,
+          "end": 64.22,
+          "subs": {
+            "vi": "Ở Malatte, họ đang dự định kỷ niệm điều này bằng cách xây một cây cầu đi bộ trong công viên thành phố."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-14",
+          "text": "We've been discussing what to do here",
+          "start": 64.48,
+          "end": 67.38,
+          "subs": {
+            "vi": "Chúng ta đã thảo luận xem nên làm gì ở đây"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-15",
+          "text": "and we've decided to plant a poplar tree in the museum gardens.",
+          "start": 67.38,
+          "end": 72.54,
+          "subs": {
+            "vi": "và quyết định trồng một cây dương trong khu vườn của bảo tàng."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-16",
+          "text": "We considered buying a garden seat to put there,",
+          "start": 72.7,
+          "end": 76.43,
+          "subs": {
+            "vi": "Chúng ta từng cân nhắc mua một chiếc ghế vườn để đặt ở đó,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-17",
+          "text": "but the authorities weren't happy with that idea.",
+          "start": 76.43,
+          "end": 79.68,
+          "subs": {
+            "vi": "nhưng chính quyền không hài lòng với ý tưởng đó."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-18",
+          "text": "In terms of fundraising to support our activities,",
+          "start": 80.04,
+          "end": 84.44,
+          "subs": {
+            "vi": "Về mặt gây quỹ để hỗ trợ các hoạt động,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-19",
+          "text": "we've done very well.",
+          "start": 84.44,
+          "end": 86.52,
+          "subs": {
+            "vi": "chúng ta đã làm rất tốt."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-20",
+          "text": "Our pancake evening was well attended and made record profits.",
+          "start": 86.68,
+          "end": 92.2,
+          "subs": {
+            "vi": "Buổi tối bánh kếp có rất đông người tham dự và đạt lợi nhuận kỷ lục."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-21",
+          "text": "And everyone enjoyed the demonstration of French cookery,",
+          "start": 92.5,
+          "end": 96.61,
+          "subs": {
+            "vi": "Và mọi người đều thích buổi trình diễn nấu ăn kiểu Pháp,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-22",
+          "text": "which was nearly as successful.",
+          "start": 96.61,
+          "end": 99.04,
+          "subs": {
+            "vi": "buổi này gần như thành công không kém."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-23",
+          "text": "Numbers for our film show were limited because of the venue",
+          "start": 99.74,
+          "end": 104.15,
+          "subs": {
+            "vi": "Số người xem buổi chiếu phim bị hạn chế vì địa điểm,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-24",
+          "text": "so we're looking for somewhere bigger next year.",
+          "start": 104.15,
+          "end": 107.74,
+          "subs": {
+            "vi": "nên chúng ta đang tìm một nơi rộng hơn cho năm sau."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-25",
+          "text": "We're looking forward to welcoming our French visitors here next week,",
+          "start": 108.36,
+          "end": 113.34,
+          "subs": {
+            "vi": "Chúng ta đang mong chờ đón các vị khách Pháp tại đây vào tuần tới,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-26",
+          "text": "and I know that many of you here will be hosting individuals or families.",
+          "start": 113.36,
+          "end": 118.7,
+          "subs": {
+            "vi": "và tôi biết nhiều bạn ở đây sẽ đón tiếp từng người hoặc cả gia đình."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-27",
+          "text": "The coach from France will arrive at 5 pm on Friday.",
+          "start": 119.22,
+          "end": 124.42,
+          "subs": {
+            "vi": "Xe khách từ Pháp sẽ đến lúc năm giờ chiều thứ Sáu."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-28",
+          "text": "Don't try to do too much that first evening as they'll be tired,",
+          "start": 124.88,
+          "end": 129.9,
+          "subs": {
+            "vi": "Đừng cố làm quá nhiều vào buổi tối đầu tiên đó vì họ sẽ mệt,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-29",
+          "text": "so have dinner in the house or garden rather than eating out.",
+          "start": 130.22,
+          "end": 134.96,
+          "subs": {
+            "vi": "nên hãy ăn tối ở nhà hoặc trong vườn thay vì đi ăn ngoài."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-30",
+          "text": "The weather looks as if it'll be okay",
+          "start": 135.16,
+          "end": 138.01,
+          "subs": {
+            "vi": "Thời tiết có vẻ sẽ ổn"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-31",
+          "text": "so you might like to plan a barbecue.",
+          "start": 138.01,
+          "end": 141.02,
+          "subs": {
+            "vi": "nên bạn có thể muốn lên kế hoạch cho một bữa tiệc nướng."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-32",
+          "text": "Then the next morning's market day in town,",
+          "start": 141.46,
+          "end": 145.66,
+          "subs": {
+            "vi": "Sáng hôm sau là ngày chợ trong thị trấn,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-33",
+          "text": "and that's always a good place to stroll round.",
+          "start": 145.66,
+          "end": 148.94,
+          "subs": {
+            "vi": "và đó luôn là nơi tốt để đi dạo."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-34",
+          "text": "On Saturday evening, we'll all meet up at the football club,",
+          "start": 149.58,
+          "end": 154.09,
+          "subs": {
+            "vi": "Vào tối thứ Bảy, tất cả chúng ta sẽ gặp nhau tại câu lạc bộ bóng đá,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-35",
+          "text": "where once again we'll have Toby Sharp and his band",
+          "start": 154.09,
+          "end": 157.84,
+          "subs": {
+            "vi": "nơi một lần nữa chúng ta sẽ có Toby Sharp và ban nhạc của anh ấy"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-36",
+          "text": "performing English and Scottish country songs.",
+          "start": 157.84,
+          "end": 161.52,
+          "subs": {
+            "vi": "biểu diễn các bài hát đồng quê của Anh và Scotland."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-37",
+          "text": "Toby will already be well known to many of you",
+          "start": 161.94,
+          "end": 165.48,
+          "subs": {
+            "vi": "Nhiều bạn chắc đã biết rõ Toby"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-38",
+          "text": "as last year he organised our special quiz night and presented the prizes.",
+          "start": 165.48,
+          "end": 171.54,
+          "subs": {
+            "vi": "vì năm ngoái anh ấy đã tổ chức đêm đố vui đặc biệt của chúng ta và trao giải thưởng."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-39",
+          "text": "Now on Sunday, we'll be taking our visitors to Farley House.",
+          "start": 172.42,
+          "end": 177.98,
+          "subs": {
+            "vi": "Còn vào Chủ nhật, chúng ta sẽ đưa khách đến Farley House."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-40",
+          "text": "You may not all be familiar with it, so here's a map to help you.",
+          "start": 178.26,
+          "end": 183.04,
+          "subs": {
+            "vi": "Có thể không phải ai cũng quen nơi này, nên đây là bản đồ để giúp các bạn."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-41",
+          "text": "You can see the car park at the bottom of the map.",
+          "start": 183.12,
+          "end": 186.78,
+          "subs": {
+            "vi": "Bạn có thể thấy bãi đỗ xe ở phía dưới bản đồ."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-42",
+          "text": "There's an excellent farm shop in the grounds where our visitors can buy local produce,",
+          "start": 186.88,
+          "end": 193.04,
+          "subs": {
+            "vi": "Trong khuôn viên có một cửa hàng nông sản rất tuyệt, nơi khách có thể mua đặc sản địa phương,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-43",
+          "text": "it's in the old stables, which is the first building you come to.",
+          "start": 193.04,
+          "end": 198.06,
+          "subs": {
+            "vi": "nó nằm trong khu chuồng ngựa cũ, là tòa nhà đầu tiên bạn đến."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-44",
+          "text": "They're built round a courtyard, and the shop's in the far corner on the left.",
+          "start": 198.22,
+          "end": 204.34,
+          "subs": {
+            "vi": "Các tòa nhà được xây quanh một sân trong, và cửa hàng nằm ở góc xa phía bên trái."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-45",
+          "text": "There's also a small café on the right as you go in.",
+          "start": 204.44,
+          "end": 208.8,
+          "subs": {
+            "vi": "Cũng có một quán cà phê nhỏ ở bên phải khi bạn đi vào."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-46",
+          "text": "I know that one or two of our visitors may not be all that mobile.",
+          "start": 209.18,
+          "end": 214.84,
+          "subs": {
+            "vi": "Tôi biết một hai vị khách của chúng ta có thể đi lại không thuận tiện lắm."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-47",
+          "text": "The main entrance to the house has a lot of steps",
+          "start": 215.22,
+          "end": 218.75,
+          "subs": {
+            "vi": "Lối vào chính của ngôi nhà có rất nhiều bậc thang"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-48",
+          "text": "so you might want to use the disabled entry.",
+          "start": 218.75,
+          "end": 222.56,
+          "subs": {
+            "vi": "nên bạn có thể muốn dùng lối vào dành cho người khuyết tật."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-49",
+          "text": "This is on the far side of the house from the car park.",
+          "start": 222.66,
+          "end": 226.76,
+          "subs": {
+            "vi": "Lối này ở phía xa của ngôi nhà so với bãi đỗ xe."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-50",
+          "text": "Children will probably be most interested in the adventure playground.",
+          "start": 227.36,
+          "end": 232.28,
+          "subs": {
+            "vi": "Trẻ em có lẽ sẽ hứng thú nhất với sân chơi mạo hiểm."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-51",
+          "text": "That's at the northern end of the larger lake,",
+          "start": 232.56,
+          "end": 236.41,
+          "subs": {
+            "vi": "Nó ở đầu phía bắc của hồ lớn hơn,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-52",
+          "text": "in a bend on the path that leads to the lake.",
+          "start": 236.41,
+          "end": 239.68,
+          "subs": {
+            "vi": "ở một khúc quanh trên con đường dẫn đến hồ."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-53",
+          "text": "There's lots for children to do there.",
+          "start": 239.72,
+          "end": 242.7,
+          "subs": {
+            "vi": "Ở đó có rất nhiều thứ cho trẻ em làm."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-54",
+          "text": "There are a number of lovely gardens near the house.",
+          "start": 243.12,
+          "end": 247.16,
+          "subs": {
+            "vi": "Có một số khu vườn xinh đẹp gần ngôi nhà."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-55",
+          "text": "The kitchen gardens are rectangular and surrounded by a wall.",
+          "start": 247.3,
+          "end": 252.22,
+          "subs": {
+            "vi": "Các vườn rau hình chữ nhật và được bao quanh bởi một bức tường."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-56",
+          "text": "They're to the north-east of the house, quite near the smaller lake.",
+          "start": 252.68,
+          "end": 256.78,
+          "subs": {
+            "vi": "Chúng nằm ở phía đông bắc của ngôi nhà, khá gần hồ nhỏ hơn."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-57",
+          "text": "They're still in use and have a great collection of fruit and vegetables.",
+          "start": 256.78,
+          "end": 262.34,
+          "subs": {
+            "vi": "Chúng vẫn đang được sử dụng và có bộ sưu tập trái cây và rau củ tuyệt vời."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-58",
+          "text": "The Temple of the Four Winds is a bit more of a walk,",
+          "start": 262.92,
+          "end": 267.48,
+          "subs": {
+            "vi": "Đền Tứ Phong thì phải đi bộ xa hơn một chút,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-59",
+          "text": "but it's worth it.",
+          "start": 267.48,
+          "end": 269.18,
+          "subs": {
+            "vi": "nhưng rất đáng."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-60",
+          "text": "Take the path from the car park",
+          "start": 269.2,
+          "end": 271.64,
+          "subs": {
+            "vi": "Hãy đi theo con đường từ bãi đỗ xe"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-61",
+          "text": "and go past the western sides of the stables and the house.",
+          "start": 271.64,
+          "end": 276.4,
+          "subs": {
+            "vi": "và đi qua phía tây của khu chuồng ngựa và ngôi nhà."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-62",
+          "text": "Then when the path forks, take the right-hand path.",
+          "start": 276.6,
+          "end": 281.56,
+          "subs": {
+            "vi": "Rồi khi đường rẽ nhánh, hãy đi đường bên phải."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-63",
+          "text": "Go up there with the woods on your left and the temple is right at the end.",
+          "start": 281.72,
+          "end": 287.28,
+          "subs": {
+            "vi": "Đi lên đó với khu rừng ở bên trái bạn và ngôi đền nằm ngay cuối đường."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-64",
+          "text": "There are great views over the whole area.",
+          "start": 287.34,
+          "end": 291.0,
+          "subs": {
+            "vi": "Từ đây có tầm nhìn tuyệt đẹp ra toàn khu vực."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Dailydictation",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "IELTS",
+      "vocab": [
+        {
+          "word": "twinning",
+          "meaning": "sự kết nghĩa (giữa hai thị trấn)",
+          "ipa": "/ˈtwɪnɪŋ/",
+          "example": "The twinning link grew stronger each year."
+        },
+        {
+          "word": "establish",
+          "meaning": "thành lập, thiết lập",
+          "ipa": "/ɪˈstæblɪʃ/",
+          "example": "They established the twinning link long ago."
+        },
+        {
+          "word": "host",
+          "meaning": "chủ nhà, người đón tiếp",
+          "ipa": "/həʊst/",
+          "example": "Our hosts had arranged a great programme."
+        },
+        {
+          "word": "programme",
+          "meaning": "chương trình",
+          "ipa": "/ˈprəʊɡræm/",
+          "example": "The hosts arranged a great programme."
+        },
+        {
+          "word": "highlight",
+          "meaning": "điểm nổi bật",
+          "ipa": "/ˈhaɪlaɪt/",
+          "example": "The boat trip was the real highlight."
+        },
+        {
+          "word": "cancel",
+          "meaning": "hủy",
+          "ipa": "/ˈkænsl/",
+          "example": "The theme park trip had to be cancelled."
+        },
+        {
+          "word": "footbridge",
+          "meaning": "cầu đi bộ",
+          "ipa": "/ˈfʊtbrɪdʒ/",
+          "example": "They plan to build a footbridge."
+        },
+        {
+          "word": "poplar",
+          "meaning": "cây dương",
+          "ipa": "/ˈpɒplə/",
+          "example": "We decided to plant a poplar tree."
+        },
+        {
+          "word": "authorities",
+          "meaning": "chính quyền",
+          "ipa": "/ɔːˈθɒrətiz/",
+          "example": "The authorities weren't happy with that idea."
+        },
+        {
+          "word": "fundraising",
+          "meaning": "gây quỹ",
+          "ipa": "/ˈfʌndreɪzɪŋ/",
+          "example": "Our fundraising has gone very well."
+        },
+        {
+          "word": "mark",
+          "meaning": "kỷ niệm, đánh dấu",
+          "ipa": "/mɑːk/",
+          "example": "They want to mark this with a footbridge."
+        },
+        {
+          "word": "demonstration",
+          "meaning": "buổi trình diễn",
+          "ipa": "/ˌdemənˈstreɪʃn/",
+          "example": "Everyone enjoyed the demonstration of French cookery."
+        },
+        {
+          "word": "cookery",
+          "meaning": "nghệ thuật nấu ăn",
+          "ipa": "/ˈkʊkəri/",
+          "example": "French cookery was nearly as successful."
+        },
+        {
+          "word": "venue",
+          "meaning": "địa điểm tổ chức",
+          "ipa": "/ˈvenjuː/",
+          "example": "The venue limited numbers for our film show."
+        },
+        {
+          "word": "individual",
+          "meaning": "cá nhân",
+          "ipa": "/ˌɪndɪˈvɪdʒuəl/",
+          "example": "Many of you will be hosting individuals."
+        },
+        {
+          "word": "coach",
+          "meaning": "xe khách",
+          "ipa": "/kəʊtʃ/",
+          "example": "The coach will arrive at five pm."
+        },
+        {
+          "word": "stroll",
+          "meaning": "đi dạo",
+          "ipa": "/strəʊl/",
+          "example": "The market is a good place to stroll."
+        },
+        {
+          "word": "barbecue",
+          "meaning": "tiệc nướng",
+          "ipa": "/ˈbɑːbɪkjuː/",
+          "example": "You might like to plan a barbecue."
+        },
+        {
+          "word": "grounds",
+          "meaning": "khuôn viên",
+          "ipa": "/ɡraʊndz/",
+          "example": "There's a farm shop in the grounds."
+        },
+        {
+          "word": "produce",
+          "meaning": "nông sản",
+          "ipa": "/ˈprɒdjuːs/",
+          "example": "Visitors can buy local produce at the shop."
+        },
+        {
+          "word": "stables",
+          "meaning": "chuồng ngựa",
+          "ipa": "/ˈsteɪblz/",
+          "example": "The shop is in the old stables."
+        },
+        {
+          "word": "courtyard",
+          "meaning": "sân trong",
+          "ipa": "/ˈkɔːtjɑːd/",
+          "example": "The stables are built round a courtyard."
+        },
+        {
+          "word": "mobile",
+          "meaning": "đi lại được",
+          "ipa": "/ˈməʊbaɪl/",
+          "example": "One or two visitors may not be mobile."
+        },
+        {
+          "word": "entrance",
+          "meaning": "lối vào",
+          "ipa": "/ˈentrəns/",
+          "example": "The main entrance has a lot of steps."
+        },
+        {
+          "word": "bend",
+          "meaning": "khúc quanh",
+          "ipa": "/bend/",
+          "example": "The playground is in a bend."
+        },
+        {
+          "word": "rectangular",
+          "meaning": "hình chữ nhật",
+          "ipa": "/rekˈtæŋɡjələ/",
+          "example": "They are rectangular and surrounded by a wall."
+        },
+        {
+          "word": "surrounded",
+          "meaning": "được bao quanh",
+          "ipa": "/səˈraʊndɪd/",
+          "example": "The gardens are surrounded by a wall."
+        },
+        {
+          "word": "fork",
+          "meaning": "rẽ nhánh",
+          "ipa": "/fɔːk/",
+          "example": "Take the right when the path forks."
+        },
+        {
+          "word": "temple",
+          "meaning": "ngôi đền",
+          "ipa": "/ˈtempl/",
+          "example": "The temple is right at the end."
+        },
+        {
+          "word": "look forward to",
+          "meaning": "mong chờ",
+          "ipa": "/lʊk ˈfɔːwəd tuː/",
+          "example": "We're looking forward to welcoming our French visitors."
+        },
+        {
+          "word": "because of",
+          "meaning": "vì, do",
+          "ipa": "/bɪˈkɒz əv/",
+          "example": "Numbers were limited because of the venue."
+        },
+        {
+          "word": "go from strength to strength",
+          "meaning": "ngày càng phát triển mạnh",
+          "ipa": "/ɡəʊ frəm streŋθ tə streŋθ/",
+          "example": "The relationship has gone from strength to strength."
+        },
+        {
+          "word": "have the chance to",
+          "meaning": "có cơ hội để",
+          "ipa": "/hæv ðə tʃɑːns tuː/",
+          "example": "We had the chance to taste cheese."
+        },
+        {
+          "word": "in terms of",
+          "meaning": "xét về mặt",
+          "ipa": "/ɪn tɜːmz əv/",
+          "example": "In terms of fundraising, we've done very well."
+        },
+        {
+          "word": "be familiar with",
+          "meaning": "quen thuộc với",
+          "ipa": "/bi fəˈmɪliə wɪð/",
+          "example": "You may not all be familiar with it."
+        },
+        {
+          "word": "meet up",
+          "meaning": "gặp nhau",
+          "ipa": "/miːt ʌp/",
+          "example": "We'll all meet up at the football club."
+        },
+        {
+          "word": "look as if",
+          "meaning": "trông có vẻ như",
+          "ipa": "/lʊk əz ɪf/",
+          "example": "The weather looks as if it'll be okay."
+        },
+        {
+          "word": "be well known to",
+          "meaning": "nổi tiếng với, quen thuộc với",
+          "ipa": "/bi wel nəʊn tuː/",
+          "example": "Toby will be well known to many."
+        },
+        {
+          "word": "rather than",
+          "meaning": "thay vì",
+          "ipa": "/ˈrɑːðə ðæn/",
+          "example": "Have dinner in the house rather than out."
+        },
+        {
+          "word": "be worth it",
+          "meaning": "đáng giá",
+          "ipa": "/bi wɜːθ ɪt/",
+          "example": "It's a walk, but it's worth it."
+        },
+        {
+          "word": "on the far side of",
+          "meaning": "ở phía xa của",
+          "ipa": "/ɒn ðə fɑː saɪd əv/",
+          "example": "This is on the far side."
+        },
+        {
+          "word": "twinning link",
+          "meaning": "mối liên kết kết nghĩa",
+          "ipa": "/ˈtwɪnɪŋ lɪŋk/",
+          "example": "The twinning link between our two towns."
+        },
+        {
+          "word": "municipal park",
+          "meaning": "công viên thành phố",
+          "ipa": "/mjuːˈnɪsɪpl pɑːk/",
+          "example": "They plan a footbridge in the municipal park."
+        },
+        {
+          "word": "record profits",
+          "meaning": "lợi nhuận kỷ lục",
+          "ipa": "/ˈrekɔːd ˈprɒfɪts/",
+          "example": "The pancake evening made record profits."
+        },
+        {
+          "word": "pancake evening",
+          "meaning": "buổi tối bánh kếp",
+          "ipa": "/ˈpænkeɪk ˈiːvnɪŋ/",
+          "example": "Our pancake evening was well attended."
+        },
+        {
+          "word": "film show",
+          "meaning": "buổi chiếu phim",
+          "ipa": "/fɪlm ʃəʊ/",
+          "example": "Numbers for our film show were limited."
+        },
+        {
+          "word": "market day",
+          "meaning": "ngày họp chợ",
+          "ipa": "/ˈmɑːkɪt deɪ/",
+          "example": "The next morning is market day in town."
+        },
+        {
+          "word": "car park",
+          "meaning": "bãi đỗ xe",
+          "ipa": "/kɑː pɑːk/",
+          "example": "The car park is at the bottom."
+        },
+        {
+          "word": "farm shop",
+          "meaning": "cửa hàng nông sản",
+          "ipa": "/fɑːm ʃɒp/",
+          "example": "There's an excellent farm shop in the grounds."
+        },
+        {
+          "word": "disabled entry",
+          "meaning": "lối vào cho người khuyết tật",
+          "ipa": "/dɪsˈeɪbld ˈentri/",
+          "example": "You might want to use the disabled entry."
+        },
+        {
+          "word": "adventure playground",
+          "meaning": "sân chơi mạo hiểm",
+          "ipa": "/ədˈventʃə ˈpleɪɡraʊnd/",
+          "example": "Children might like the adventure playground."
+        },
+        {
+          "word": "kitchen gardens",
+          "meaning": "vườn rau",
+          "ipa": "/ˈkɪtʃɪn ˈɡɑːdnz/",
+          "example": "The kitchen gardens are still in use."
+        },
+        {
+          "word": "quiz night",
+          "meaning": "đêm đố vui",
+          "ipa": "/kwɪz naɪt/",
+          "example": "Toby organised our special quiz night last year."
+        },
+        {
+          "word": "country songs",
+          "meaning": "các bài hát đồng quê",
+          "ipa": "/ˈkʌntri sɒŋz/",
+          "example": "The band performs English and Scottish country songs."
+        }
+      ]
+    },
+    {
+      "id": "cam-19-test-1-part-3-food-projects-and-food-trends",
+      "kind": "static",
+      "title": "CAM 19 - Test 1 - Part 3: Food Projects and Food Trends",
+      "langId": "en",
+      "createdAt": 1796117495056,
+      "audioUrl": "lessons/voa/cam-19-test-1-part-3-food-projects-and-food-trends.mp3",
+      "duration": 294.93619,
+      "sentences": [
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-1",
+          "text": "I haven't seen you for a bit, Marie.",
+          "start": 0.0,
+          "end": 2.86,
+          "subs": {
+            "vi": "Lâu rồi mình không gặp bạn, Marie."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-2",
+          "text": "No. I've been busy with my project.",
+          "start": 3.04,
+          "end": 6.08,
+          "subs": {
+            "vi": "Ừ. Mình bận với dự án của mình."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-3",
+          "text": "You're making a vegan alternative to eggs, aren't you?",
+          "start": 6.18,
+          "end": 10.06,
+          "subs": {
+            "vi": "Bạn đang làm một món thay thế trứng thuần chay, đúng không?"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-4",
+          "text": "Something that doesn't use animal products?",
+          "start": 10.06,
+          "end": 12.68,
+          "subs": {
+            "vi": "Thứ không dùng sản phẩm từ động vật ấy?"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-5",
+          "text": "Yes. I'm using chickpeas.",
+          "start": 12.72,
+          "end": 15.6,
+          "subs": {
+            "vi": "Đúng vậy. Mình đang dùng đậu gà."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-6",
+          "text": "I had two main aims when I first started looking for an alternative to eggs,",
+          "start": 15.72,
+          "end": 20.9,
+          "subs": {
+            "vi": "Lúc mới bắt đầu tìm món thay trứng, mình có hai mục tiêu chính,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-7",
+          "text": "but actually I've found chickpeas have got more advantages.",
+          "start": 20.9,
+          "end": 25.06,
+          "subs": {
+            "vi": "nhưng thật ra mình thấy đậu gà có nhiều ưu điểm hơn."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-8",
+          "text": "But how about your project on reusing waste food?",
+          "start": 25.36,
+          "end": 31.14,
+          "subs": {
+            "vi": "Còn dự án tái sử dụng thức ăn thừa của bạn thì sao?"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-9",
+          "text": "You were looking at bread, weren't you?",
+          "start": 31.22,
+          "end": 33.9,
+          "subs": {
+            "vi": "Bạn đã nghiên cứu về bánh mì, đúng không?"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-10",
+          "text": "Yes. It's been hard work, but I've enjoyed it.",
+          "start": 33.9,
+          "end": 37.88,
+          "subs": {
+            "vi": "Ừ. Vất vả lắm, nhưng mình thích."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-11",
+          "text": "The basic process was quite straightforward:",
+          "start": 37.88,
+          "end": 40.74,
+          "subs": {
+            "vi": "Quy trình cơ bản khá đơn giản:"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-12",
+          "text": "breaking the stale bread down to a paste then reforming it.",
+          "start": 40.88,
+          "end": 46.04,
+          "subs": {
+            "vi": "nghiền bánh mì cũ thành bột nhão rồi tạo hình lại."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-13",
+          "text": "But you were using 3-D printing, weren't you, to make the paste into biscuits?",
+          "start": 46.08,
+          "end": 50.82,
+          "subs": {
+            "vi": "Nhưng bạn đã dùng in 3D để biến bột nhão thành bánh quy, đúng không?"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-14",
+          "text": "Yeah, I'd used that before,",
+          "start": 50.82,
+          "end": 53.52,
+          "subs": {
+            "vi": "Ừ, mình từng dùng cách đó rồi,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-15",
+          "text": "but in this project, I had time to play around with different patterns for the biscuits",
+          "start": 53.52,
+          "end": 59.06,
+          "subs": {
+            "vi": "nhưng trong dự án này mình có thời gian thử nhiều họa tiết khác nhau cho bánh quy"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-16",
+          "text": "and finding how I could add fruit and vegetables to make them a more appetising colour,",
+          "start": 59.14,
+          "end": 65.22,
+          "subs": {
+            "vi": "và tìm cách thêm trái cây và rau củ để chúng có màu hấp dẫn hơn,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-17",
+          "text": "and I was really pleased with what I managed to produce.",
+          "start": 65.32,
+          "end": 68.94,
+          "subs": {
+            "vi": "và mình rất hài lòng với những gì làm ra được."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-18",
+          "text": "It must've been a great feeling to make something appetising out of bits of old bread that would've been thrown away otherwise.",
+          "start": 69.0,
+          "end": 77.5,
+          "subs": {
+            "vi": "Chắc cảm giác tuyệt lắm khi làm ra món hấp dẫn từ những mẩu bánh mì cũ vốn sẽ bị vứt đi."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-19",
+          "text": "It was.",
+          "start": 77.5,
+          "end": 78.53,
+          "subs": {
+            "vi": "Đúng vậy."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-20",
+          "text": "And I'm hoping that some of the restaurants in town will be interested in the biscuits.",
+          "start": 78.53,
+          "end": 84.16,
+          "subs": {
+            "vi": "Và mình hy vọng một số nhà hàng trong thị trấn sẽ quan tâm đến những chiếc bánh quy này."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-21",
+          "text": "I'm going to send them some samples.",
+          "start": 84.2,
+          "end": 86.54,
+          "subs": {
+            "vi": "Mình sẽ gửi cho họ vài mẫu."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-22",
+          "text": "I came across something on the internet yesterday that might interest you.",
+          "start": 87.06,
+          "end": 91.88,
+          "subs": {
+            "vi": "Hôm qua mình tình cờ thấy một thứ trên mạng có thể khiến bạn quan tâm."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-23",
+          "text": "It was a company that's developed touch-sensitive sensors for food labels.",
+          "start": 91.88,
+          "end": 97.3,
+          "subs": {
+            "vi": "Đó là một công ty đã phát triển cảm biến cảm ứng cho nhãn thực phẩm."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-24",
+          "text": "It's a special sort of label on the food package.",
+          "start": 97.98,
+          "end": 101.94,
+          "subs": {
+            "vi": "Đó là một loại nhãn đặc biệt trên bao bì thực phẩm."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-25",
+          "text": "When the label's smooth, the food is fresh",
+          "start": 101.94,
+          "end": 105.79,
+          "subs": {
+            "vi": "Khi nhãn mịn thì thực phẩm còn tươi,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-26",
+          "text": "and then when you can feel bumps on the label,",
+          "start": 105.79,
+          "end": 108.92,
+          "subs": {
+            "vi": "và khi bạn sờ thấy những chỗ nổi gồ trên nhãn,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-27",
+          "text": "that means the food's gone bad.",
+          "start": 108.92,
+          "end": 111.52,
+          "subs": {
+            "vi": "điều đó nghĩa là thực phẩm đã hỏng."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-28",
+          "text": "It started off as a project to help visually impaired people know whether food was fit to eat or not.",
+          "start": 111.74,
+          "end": 118.49,
+          "subs": {
+            "vi": "Nó bắt đầu như một dự án giúp người khiếm thị biết thực phẩm có ăn được hay không."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-29",
+          "text": "Interesting.",
+          "start": 118.49,
+          "end": 119.38,
+          "subs": {
+            "vi": "Thú vị đấy."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-30",
+          "text": "So just solid food?",
+          "start": 120.04,
+          "end": 122.21,
+          "subs": {
+            "vi": "Vậy chỉ áp dụng cho thực phẩm rắn thôi à?"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-31",
+          "text": "No, things like milk and juice as well.",
+          "start": 122.21,
+          "end": 125.82,
+          "subs": {
+            "vi": "Không, cả những thứ như sữa và nước ép nữa."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-32",
+          "text": "But actually, I thought it might be really good for drug storage in hospitals and pharmacies.",
+          "start": 125.82,
+          "end": 132.86,
+          "subs": {
+            "vi": "Nhưng thật ra mình nghĩ nó có thể rất hữu ích cho việc bảo quản thuốc ở bệnh viện và hiệu thuốc."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-33",
+          "text": "Right.",
+          "start": 133.08,
+          "end": 133.68,
+          "subs": {
+            "vi": "Ra vậy."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-34",
+          "text": "And coming back to food,",
+          "start": 134.1,
+          "end": 136.03,
+          "subs": {
+            "vi": "Còn quay lại chuyện thực phẩm,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-35",
+          "text": "maybe it'd be possible to use it for other things besides freshness.",
+          "start": 136.03,
+          "end": 140.76,
+          "subs": {
+            "vi": "có lẽ có thể dùng nó cho những việc khác ngoài độ tươi."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-36",
+          "text": "Like how many kilograms a joint of meat is, for example.",
+          "start": 140.76,
+          "end": 144.93,
+          "subs": {
+            "vi": "Ví dụ như một miếng thịt nặng bao nhiêu ki-lô-gam."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-37",
+          "text": "Yes, there's all sorts of possibilities.",
+          "start": 144.93,
+          "end": 148.22,
+          "subs": {
+            "vi": "Đúng, có đủ loại khả năng."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-38",
+          "text": "I was reading an article about food trends",
+          "start": 148.9,
+          "end": 152.48,
+          "subs": {
+            "vi": "Mình đang đọc một bài báo về xu hướng ẩm thực"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-39",
+          "text": "predicting how eating habits might change in the next few years.",
+          "start": 152.48,
+          "end": 156.72,
+          "subs": {
+            "vi": "dự đoán thói quen ăn uống có thể thay đổi thế nào trong vài năm tới."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-40",
+          "text": "Oh things like more focus on local products?",
+          "start": 156.88,
+          "end": 161.1,
+          "subs": {
+            "vi": "Ồ... những thứ như chú trọng hơn vào sản phẩm địa phương à?"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-41",
+          "text": "That seems so obvious, but the shops are still full of imported foods.",
+          "start": 161.2,
+          "end": 166.4,
+          "subs": {
+            "vi": "Điều đó có vẻ quá hiển nhiên, vậy mà các cửa hàng vẫn đầy thực phẩm nhập khẩu."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-42",
+          "text": "Yes, they need to be more proactive to address that.",
+          "start": 166.4,
+          "end": 169.84,
+          "subs": {
+            "vi": "Ừ, họ cần chủ động hơn để giải quyết chuyện đó."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-43",
+          "text": "And somehow motivate consumers to change, yes.",
+          "start": 169.84,
+          "end": 173.86,
+          "subs": {
+            "vi": "Và bằng cách nào đó thúc đẩy người tiêu dùng thay đổi, đúng vậy."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-44",
+          "text": "One thing everyone's aware of is the need for a reduction in unnecessary packaging",
+          "start": 173.9,
+          "end": 179.38,
+          "subs": {
+            "vi": "Có một điều ai cũng biết là cần giảm bao bì không cần thiết,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-45",
+          "text": "but just about everything you buy in supermarkets is still covered in plastic.",
+          "start": 179.38,
+          "end": 185.5,
+          "subs": {
+            "vi": "nhưng hầu như mọi thứ bạn mua ở siêu thị vẫn được bọc nhựa."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-46",
+          "text": "The government needs to do something about it.",
+          "start": 185.78,
+          "end": 188.96,
+          "subs": {
+            "vi": "Chính phủ cần làm gì đó về chuyện này."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-47",
+          "text": "Absolutely. It's got to change.",
+          "start": 189.32,
+          "end": 191.92,
+          "subs": {
+            "vi": "Chắc chắn rồi. Phải thay đổi thôi."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-48",
+          "text": "Do you think there'll be more interest in gluten- and lactose-free food?",
+          "start": 192.24,
+          "end": 198.0,
+          "subs": {
+            "vi": "Bạn nghĩ sẽ có thêm sự quan tâm đến thực phẩm không gluten và không lactose không?"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-49",
+          "text": "For people with allergies or food intolerances?",
+          "start": 198.0,
+          "end": 201.58,
+          "subs": {
+            "vi": "Cho những người bị dị ứng hoặc không dung nạp thực phẩm à?"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-50",
+          "text": "I don't know.",
+          "start": 202.04,
+          "end": 203.52,
+          "subs": {
+            "vi": "Mình không biết."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-51",
+          "text": "Lots of people I know have been buying that type of food for years now.",
+          "start": 203.76,
+          "end": 208.28,
+          "subs": {
+            "vi": "Rất nhiều người mình quen đã mua loại thực phẩm đó suốt nhiều năm nay."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-52",
+          "text": "Yes, even if they haven't been diagnosed with an allergy.",
+          "start": 208.28,
+          "end": 212.04,
+          "subs": {
+            "vi": "Ừ, kể cả khi họ chưa được chẩn đoán dị ứng."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-53",
+          "text": "That's right.",
+          "start": 212.04,
+          "end": 213.0,
+          "subs": {
+            "vi": "Đúng vậy."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-54",
+          "text": "One thing I've noticed is the number of branded products related to celebrity chefs.",
+          "start": 213.42,
+          "end": 220.18,
+          "subs": {
+            "vi": "Một điều mình để ý là số lượng sản phẩm mang thương hiệu gắn với đầu bếp nổi tiếng."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-55",
+          "text": "People watch them cooking on TV",
+          "start": 220.48,
+          "end": 222.52,
+          "subs": {
+            "vi": "Mọi người xem họ nấu ăn trên TV"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-56",
+          "text": "and then buy things like spice mixes or frozen foods with the chef's name on.",
+          "start": 222.52,
+          "end": 228.97,
+          "subs": {
+            "vi": "rồi mua những thứ như gia vị trộn hoặc đồ đông lạnh có tên đầu bếp trên đó..."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-57",
+          "text": "I bought something like that once, but I won't again.",
+          "start": 228.97,
+          "end": 232.7,
+          "subs": {
+            "vi": "Mình từng mua một thứ như vậy, nhưng sẽ không mua nữa."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-58",
+          "text": "Yeah I bought a ready-made spice mix for chicken",
+          "start": 232.7,
+          "end": 236.93,
+          "subs": {
+            "vi": "Ừ, mình đã mua một gói gia vị trộn sẵn cho món gà"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-59",
+          "text": "which was supposed to be used by a chef I'd seen on television,",
+          "start": 236.93,
+          "end": 240.71,
+          "subs": {
+            "vi": "được cho là do một đầu bếp mình từng xem trên tivi dùng,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-60",
+          "text": "and it didn't actually taste of anything.",
+          "start": 240.71,
+          "end": 244.04,
+          "subs": {
+            "vi": "mà thực ra nó chẳng có vị gì cả."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-61",
+          "text": "Did the article mention 'ghost kitchens' used to produce takeaway food?",
+          "start": 245.18,
+          "end": 250.63,
+          "subs": {
+            "vi": "Bài báo có nhắc đến \"bếp ma\" dùng để làm đồ ăn mang đi không?"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-62",
+          "text": "No. What are they?",
+          "start": 250.63,
+          "end": 252.43,
+          "subs": {
+            "vi": "Không. Đó là gì vậy?"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-63",
+          "text": "Well, they might have the name of a restaurant,",
+          "start": 252.43,
+          "end": 255.17,
+          "subs": {
+            "vi": "À, chúng có thể mang tên một nhà hàng,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-64",
+          "text": "but actually they're a cooking facility just for delivery meals.",
+          "start": 255.17,
+          "end": 260.1,
+          "subs": {
+            "vi": "nhưng thật ra chỉ là cơ sở nấu ăn chuyên làm các bữa giao tận nơi."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-65",
+          "text": "The public don't ever go there.",
+          "start": 260.12,
+          "end": 262.44,
+          "subs": {
+            "vi": "Công chúng không bao giờ đến đó."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-66",
+          "text": "But people aren't aware of that.",
+          "start": 262.48,
+          "end": 264.9,
+          "subs": {
+            "vi": "Nhưng mọi người không biết điều đó."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-67",
+          "text": "It's all kept very quiet.",
+          "start": 264.9,
+          "end": 266.8,
+          "subs": {
+            "vi": "Tất cả đều được giữ rất kín."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-68",
+          "text": "So people don't realise the food's not actually from the restaurant?",
+          "start": 266.8,
+          "end": 271.24,
+          "subs": {
+            "vi": "Vậy mọi người không nhận ra đồ ăn thật ra không đến từ nhà hàng à?"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-69",
+          "text": "Right.",
+          "start": 271.4,
+          "end": 272.3,
+          "subs": {
+            "vi": "Đúng vậy."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-70",
+          "text": "Did you know more and more people are using all sorts of different mushrooms now,",
+          "start": 272.94,
+          "end": 278.88,
+          "subs": {
+            "vi": "Bạn có biết ngày càng nhiều người dùng đủ loại nấm khác nhau"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-71",
+          "text": "to treat different health concerns?",
+          "start": 278.88,
+          "end": 281.2,
+          "subs": {
+            "vi": "để chữa các vấn đề sức khỏe khác nhau không?"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-72",
+          "text": "Things like heart problems?",
+          "start": 281.4,
+          "end": 283.7,
+          "subs": {
+            "vi": "Những thứ như bệnh tim à?"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-73",
+          "text": "Hmm. They might be taking a big risk there.",
+          "start": 284.76,
+          "end": 287.68,
+          "subs": {
+            "vi": "Ừm. Họ có thể đang chịu rủi ro lớn đấy."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-74",
+          "text": "Yes, it's hard to know which varieties are safe to eat.",
+          "start": 287.68,
+          "end": 291.84,
+          "subs": {
+            "vi": "Ừ, thật khó biết loại nào ăn được an toàn."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-3-food-projects-and-food-trends-75",
+          "text": "Anyway.",
+          "start": 292.42,
+          "end": 293.26,
+          "subs": {
+            "vi": "Dù sao thì..."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Dailydictation",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "IELTS",
+      "vocab": [
+        {
+          "word": "aim",
+          "meaning": "mục tiêu",
+          "ipa": "/eɪm/",
+          "example": "I had two main aims at first."
+        },
+        {
+          "word": "alternative",
+          "meaning": "lựa chọn thay thế",
+          "ipa": "/ɔːlˈtɜːnətɪv/",
+          "example": "I'm making a vegan alternative to eggs."
+        },
+        {
+          "word": "stale",
+          "meaning": "cũ, ôi, không còn tươi",
+          "ipa": "/steɪl/",
+          "example": "Breaking the stale bread down to a paste."
+        },
+        {
+          "word": "paste",
+          "meaning": "bột nhão",
+          "ipa": "/peɪst/",
+          "example": "I could make the paste into biscuits."
+        },
+        {
+          "word": "reform",
+          "meaning": "tạo hình lại",
+          "ipa": "/rɪˈfɔːm/",
+          "example": "Breaking the bread down then reforming it."
+        },
+        {
+          "word": "appetising",
+          "meaning": "hấp dẫn, ngon mắt",
+          "ipa": "/ˈæpɪtaɪzɪŋ/",
+          "example": "Make something appetising out of old bread."
+        },
+        {
+          "word": "sample",
+          "meaning": "mẫu thử",
+          "ipa": "/ˈsɑːmpl/",
+          "example": "I'm going to send them some samples."
+        },
+        {
+          "word": "sensor",
+          "meaning": "cảm biến",
+          "ipa": "/ˈsensə/",
+          "example": "The company developed touch-sensitive sensors for food labels."
+        },
+        {
+          "word": "smooth",
+          "meaning": "mịn, nhẵn",
+          "ipa": "/smuːð/",
+          "example": "When the label's smooth, the food's fresh."
+        },
+        {
+          "word": "bump",
+          "meaning": "chỗ nổi gồ",
+          "ipa": "/bʌmp/",
+          "example": "You can feel bumps on the label."
+        },
+        {
+          "word": "impaired",
+          "meaning": "bị suy giảm (thị lực)",
+          "ipa": "/ɪmˈpeəd/",
+          "example": "It helps visually impaired people know."
+        },
+        {
+          "word": "fresh",
+          "meaning": "tươi",
+          "ipa": "/freʃ/",
+          "example": "Is the food still fresh or gone bad?"
+        },
+        {
+          "word": "pharmacy",
+          "meaning": "hiệu thuốc",
+          "ipa": "/ˈfɑːməsi/",
+          "example": "It might be good for hospitals and pharmacies."
+        },
+        {
+          "word": "joint",
+          "meaning": "miếng thịt lớn (để quay)",
+          "ipa": "/dʒɔɪnt/",
+          "example": "How many kilograms is a joint of meat?"
+        },
+        {
+          "word": "predict",
+          "meaning": "dự đoán",
+          "ipa": "/prɪˈdɪkt/",
+          "example": "The article predicts how eating habits might change."
+        },
+        {
+          "word": "obvious",
+          "meaning": "hiển nhiên",
+          "ipa": "/ˈɒbviəs/",
+          "example": "That seems so obvious, but they're not aware."
+        },
+        {
+          "word": "imported",
+          "meaning": "nhập khẩu",
+          "ipa": "/ɪmˈpɔːtɪd/",
+          "example": "The shops are still full of imported foods."
+        },
+        {
+          "word": "proactive",
+          "meaning": "chủ động",
+          "ipa": "/prəʊˈæktɪv/",
+          "example": "They need to be more proactive."
+        },
+        {
+          "word": "motivate",
+          "meaning": "thúc đẩy, tạo động lực",
+          "ipa": "/ˈməʊtɪveɪt/",
+          "example": "Somehow motivate consumers to change, yes."
+        },
+        {
+          "word": "consumer",
+          "meaning": "người tiêu dùng",
+          "ipa": "/kənˈsjuːmə/",
+          "example": "We need to motivate consumers to change."
+        },
+        {
+          "word": "packaging",
+          "meaning": "bao bì",
+          "ipa": "/ˈpækɪdʒɪŋ/",
+          "example": "We need a reduction in unnecessary packaging."
+        },
+        {
+          "word": "reduction",
+          "meaning": "sự giảm bớt",
+          "ipa": "/rɪˈdʌkʃn/",
+          "example": "There's a need for a reduction in packaging."
+        },
+        {
+          "word": "intolerance",
+          "meaning": "chứng không dung nạp",
+          "ipa": "/ɪnˈtɒlərəns/",
+          "example": "Some people have allergies or food intolerances."
+        },
+        {
+          "word": "diagnose",
+          "meaning": "chẩn đoán",
+          "ipa": "/ˈdaɪəɡnəʊz/",
+          "example": "They haven't been diagnosed with an allergy."
+        },
+        {
+          "word": "branded",
+          "meaning": "có thương hiệu",
+          "ipa": "/ˈbrændɪd/",
+          "example": "I've noticed the number of branded products."
+        },
+        {
+          "word": "celebrity",
+          "meaning": "người nổi tiếng",
+          "ipa": "/səˈlebrəti/",
+          "example": "Many branded products relate to celebrity chefs."
+        },
+        {
+          "word": "spice",
+          "meaning": "gia vị",
+          "ipa": "/spaɪs/",
+          "example": "I bought a ready-made spice mix for chicken."
+        },
+        {
+          "word": "supposed",
+          "meaning": "được cho là",
+          "ipa": "/səˈpəʊzd/",
+          "example": "It was supposed to taste of something."
+        },
+        {
+          "word": "facility",
+          "meaning": "cơ sở vật chất",
+          "ipa": "/fəˈsɪləti/",
+          "example": "They're a cooking facility just for delivery meals."
+        },
+        {
+          "word": "delivery",
+          "meaning": "giao hàng",
+          "ipa": "/dɪˈlɪvəri/",
+          "example": "It's just a kitchen for delivery meals."
+        },
+        {
+          "word": "mushroom",
+          "meaning": "nấm",
+          "ipa": "/ˈmʌʃruːm/",
+          "example": "More people are using different mushrooms now."
+        },
+        {
+          "word": "focus on",
+          "meaning": "tập trung vào",
+          "ipa": "/ˈfəʊkəs ɒn/",
+          "example": "People talk about more focus on local products."
+        },
+        {
+          "word": "a type of",
+          "meaning": "một loại",
+          "ipa": "/ə taɪp əv/",
+          "example": "Lots of people buy that type of food."
+        },
+        {
+          "word": "play around with",
+          "meaning": "thử nghiệm, nghịch với",
+          "ipa": "/pleɪ əˈraʊnd wɪð/",
+          "example": "I had time to play around with patterns."
+        },
+        {
+          "word": "come across",
+          "meaning": "tình cờ thấy",
+          "ipa": "/kʌm əˈkrɒs/",
+          "example": "I came across something on the internet yesterday."
+        },
+        {
+          "word": "start off as",
+          "meaning": "khởi đầu là",
+          "ipa": "/stɑːt ɒf æz/",
+          "example": "It started off as a project."
+        },
+        {
+          "word": "go bad",
+          "meaning": "bị hỏng, ôi thiu",
+          "ipa": "/ɡəʊ bæd/",
+          "example": "When you feel bumps, the food's gone bad."
+        },
+        {
+          "word": "be fit to eat",
+          "meaning": "ăn được, đủ an toàn để ăn",
+          "ipa": "/bi fɪt tuː iːt/",
+          "example": "Know whether food was fit to eat."
+        },
+        {
+          "word": "all sorts of",
+          "meaning": "đủ loại",
+          "ipa": "/ɔːl sɔːts əv/",
+          "example": "There's all sorts of possibilities, yes."
+        },
+        {
+          "word": "be aware of",
+          "meaning": "nhận thức được",
+          "ipa": "/bi əˈweər əv/",
+          "example": "Everyone's aware of the need for less packaging."
+        },
+        {
+          "word": "be full of",
+          "meaning": "đầy, chứa nhiều",
+          "ipa": "/bi fʊl əv/",
+          "example": "The shops are still full of imported foods."
+        },
+        {
+          "word": "more and more",
+          "meaning": "ngày càng nhiều",
+          "ipa": "/mɔːr ənd mɔː/",
+          "example": "More and more people are using different mushrooms."
+        },
+        {
+          "word": "be supposed to",
+          "meaning": "được cho là, lẽ ra phải",
+          "ipa": "/bi səˈpəʊzd tuː/",
+          "example": "It was supposed to be used by chefs."
+        },
+        {
+          "word": "take a risk",
+          "meaning": "chấp nhận rủi ro",
+          "ipa": "/teɪk ə rɪsk/",
+          "example": "They might be taking a big risk."
+        },
+        {
+          "word": "vegan alternative",
+          "meaning": "món thay thế thuần chay",
+          "ipa": "/ˈviːɡən ɔːlˈtɜːnətɪv/",
+          "example": "I'm making a vegan alternative to eggs."
+        },
+        {
+          "word": "animal products",
+          "meaning": "sản phẩm từ động vật",
+          "ipa": "/ˈænɪml ˈprɒdʌkts/",
+          "example": "Something that doesn't use animal products."
+        },
+        {
+          "word": "chickpeas",
+          "meaning": "đậu gà",
+          "ipa": "/ˈtʃɪkpiːz/",
+          "example": "I've found chickpeas have more advantages."
+        },
+        {
+          "word": "3-D printing",
+          "meaning": "in 3D",
+          "ipa": "/θriː diː ˈprɪntɪŋ/",
+          "example": "You were using 3-D printing to make biscuits."
+        },
+        {
+          "word": "waste food",
+          "meaning": "thức ăn thừa, lãng phí",
+          "ipa": "/weɪst fuːd/",
+          "example": "How about your project on reusing waste food?"
+        },
+        {
+          "word": "stale bread",
+          "meaning": "bánh mì cũ",
+          "ipa": "/steɪl bred/",
+          "example": "The basic process uses stale bread."
+        },
+        {
+          "word": "touch-sensitive sensors",
+          "meaning": "cảm biến cảm ứng",
+          "ipa": "/tʌtʃ ˈsensətɪv ˈsensəz/",
+          "example": "A company developed touch-sensitive sensors for food labels."
+        },
+        {
+          "word": "food label",
+          "meaning": "nhãn thực phẩm",
+          "ipa": "/fuːd ˈleɪbl/",
+          "example": "It's a special sort of food label."
+        },
+        {
+          "word": "drug storage",
+          "meaning": "bảo quản thuốc",
+          "ipa": "/drʌɡ ˈstɔːrɪdʒ/",
+          "example": "It might be good for drug storage."
+        },
+        {
+          "word": "local products",
+          "meaning": "sản phẩm địa phương",
+          "ipa": "/ˈləʊkl ˈprɒdʌkts/",
+          "example": "More focus on local products might happen."
+        },
+        {
+          "word": "gluten-free",
+          "meaning": "không chứa gluten",
+          "ipa": "/ˈɡluːtn friː/",
+          "example": "Will there be more interest in gluten-free food?"
+        },
+        {
+          "word": "lactose-free",
+          "meaning": "không chứa lactose",
+          "ipa": "/ˈlæktəʊs friː/",
+          "example": "Lots of people buy lactose-free food now."
+        },
+        {
+          "word": "frozen foods",
+          "meaning": "thực phẩm đông lạnh",
+          "ipa": "/ˈfrəʊzn fuːdz/",
+          "example": "People buy spice mixes or frozen foods."
+        },
+        {
+          "word": "ghost kitchens",
+          "meaning": "bếp ma (bếp chỉ làm đồ giao)",
+          "ipa": "/ɡəʊst ˈkɪtʃɪnz/",
+          "example": "Did the article mention ghost kitchens for takeaway?"
+        }
+      ]
+    },
+    {
+      "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site",
+      "kind": "static",
+      "title": "CAM 19 - Test 1 - Part 4: The Ceide Fields Neolithic Site",
+      "langId": "en",
+      "createdAt": 1796117615149,
+      "audioUrl": "lessons/voa/cam-19-test-1-part-4-the-ceide-fields-neolithic-site.mp3",
+      "duration": 277.371338,
+      "sentences": [
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-1",
+          "text": "For my presentation today, I'm going to talk about the Ceide Fields in the northwest of Ireland,",
+          "start": 0.0,
+          "end": 8.22,
+          "subs": {
+            "vi": "Trong bài thuyết trình hôm nay, tôi sẽ nói về Ceide Fields ở tây bắc Ireland,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-2",
+          "text": "one of the largest Neolithic sites in the world.",
+          "start": 8.44,
+          "end": 12.32,
+          "subs": {
+            "vi": "một trong những di chỉ thời đồ đá mới lớn nhất thế giới."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-3",
+          "text": "I recently visited this site",
+          "start": 12.58,
+          "end": 14.76,
+          "subs": {
+            "vi": "Gần đây tôi đã đến thăm di chỉ này"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-4",
+          "text": "and observed the work that is currently being done by a team of archaeologists there.",
+          "start": 14.76,
+          "end": 19.68,
+          "subs": {
+            "vi": "và quan sát công việc hiện đang được một nhóm nhà khảo cổ thực hiện ở đó."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-5",
+          "text": "The site was first discovered in the 1930s",
+          "start": 19.86,
+          "end": 23.36,
+          "subs": {
+            "vi": "Di chỉ lần đầu được phát hiện vào những năm 1930"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-6",
+          "text": "by a local teacher, Patrick Caulfield.",
+          "start": 23.36,
+          "end": 26.32,
+          "subs": {
+            "vi": "bởi một giáo viên địa phương, Patrick Caulfield."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-7",
+          "text": "He noticed that when local people were digging in the bog,",
+          "start": 26.38,
+          "end": 30.42,
+          "subs": {
+            "vi": "Ông nhận thấy khi người dân địa phương đào trong đầm lầy than bùn,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-8",
+          "text": "they were constantly hitting against what seemed to be rows of stones.",
+          "start": 30.7,
+          "end": 34.98,
+          "subs": {
+            "vi": "họ liên tục đụng phải những thứ trông như những hàng đá."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-9",
+          "text": "He realised that these must be walls",
+          "start": 35.42,
+          "end": 38.9,
+          "subs": {
+            "vi": "Ông nhận ra đó hẳn là những bức tường"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-10",
+          "text": "and that they must be thousands of years old for them to predate the bog which subsequently grew over them.",
+          "start": 38.9,
+          "end": 45.22,
+          "subs": {
+            "vi": "và chúng phải có tuổi hàng nghìn năm để có trước lớp đầm lầy sau này mọc phủ lên."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-11",
+          "text": "He wrote to the National Museum in Dublin to ask them to investigate,",
+          "start": 45.58,
+          "end": 50.68,
+          "subs": {
+            "vi": "Ông đã viết thư cho Bảo tàng Quốc gia ở Dublin đề nghị điều tra,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-12",
+          "text": "but no one took him seriously.",
+          "start": 50.68,
+          "end": 52.34,
+          "subs": {
+            "vi": "nhưng không ai xem trọng ông."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-13",
+          "text": "It wasn't until 40 years later,",
+          "start": 52.64,
+          "end": 55.0,
+          "subs": {
+            "vi": "Mãi bốn mươi năm sau,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-14",
+          "text": "when Patrick Caulfield's son Seamus, who had become an archaeologist by then, began to explore further.",
+          "start": 55.0,
+          "end": 62.88,
+          "subs": {
+            "vi": "khi con trai của Patrick Caulfield là Seamus, lúc đó đã trở thành nhà khảo cổ, bắt đầu khám phá thêm."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-15",
+          "text": "He inserted iron probes into the bog to map the formation of the stones,",
+          "start": 63.04,
+          "end": 69.16,
+          "subs": {
+            "vi": "Anh cắm những que dò sắt vào đầm lầy để lập bản đồ cấu trúc các hòn đá,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-16",
+          "text": "a traditional method which local people had always used for finding fuel buried in the bog for thousands of years.",
+          "start": 69.24,
+          "end": 76.26,
+          "subs": {
+            "vi": "một phương pháp truyền thống mà người dân địa phương đã dùng từ lâu để tìm nhiên liệu chôn trong đầm lầy suốt hàng nghìn năm."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-17",
+          "text": "Carbon dating later proved that the site was over 5,000 years old",
+          "start": 76.88,
+          "end": 82.62,
+          "subs": {
+            "vi": "Sau này phương pháp định tuổi bằng carbon đã chứng minh di chỉ có tuổi hơn năm nghìn năm"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-18",
+          "text": "and was the largest Neolithic site in Ireland.",
+          "start": 82.62,
+          "end": 86.34,
+          "subs": {
+            "vi": "và là di chỉ thời đồ đá mới lớn nhất ở Ireland."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-19",
+          "text": "Thanks to the bog which covers the area,",
+          "start": 87.08,
+          "end": 89.92,
+          "subs": {
+            "vi": "Nhờ đầm lầy phủ lên khu vực này,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-20",
+          "text": "the remains of the settlement at Ceide Fields, which is over 5,000 years old,",
+          "start": 90.04,
+          "end": 95.54,
+          "subs": {
+            "vi": "tàn tích của khu định cư ở Ceide Fields, vốn hơn năm nghìn năm tuổi,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-21",
+          "text": "are extremely well-preserved.",
+          "start": 95.54,
+          "end": 97.92,
+          "subs": {
+            "vi": "được bảo quản cực kỳ tốt."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-22",
+          "text": "A bog is 90% water;",
+          "start": 98.4,
+          "end": 101.13,
+          "subs": {
+            "vi": "Đầm lầy có chín mươi phần trăm là nước;"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-23",
+          "text": "its soil is so saturated that when the grasses and heathers that grow on its surface die,",
+          "start": 101.13,
+          "end": 107.64,
+          "subs": {
+            "vi": "đất ở đó bão hòa đến mức khi cỏ và cây thạch nam mọc trên bề mặt chết đi,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-24",
+          "text": "they don't fully decay but accumulate in layers.",
+          "start": 107.8,
+          "end": 111.78,
+          "subs": {
+            "vi": "chúng không phân hủy hoàn toàn mà tích tụ thành từng lớp."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-25",
+          "text": "Objects remain so well preserved in these conditions",
+          "start": 112.32,
+          "end": 115.06,
+          "subs": {
+            "vi": "Các vật thể được bảo quản tốt như vậy trong điều kiện này"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-26",
+          "text": "because of the acidity of the peat and the deficiency of oxygen.",
+          "start": 115.06,
+          "end": 119.42,
+          "subs": {
+            "vi": "là nhờ độ axit của than bùn và sự thiếu oxy."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-27",
+          "text": "At least 175 days of rain a year are required for this to happen;",
+          "start": 119.82,
+          "end": 125.9,
+          "subs": {
+            "vi": "Cần ít nhất một trăm bảy mươi lăm ngày mưa mỗi năm để điều này xảy ra;"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-28",
+          "text": "this part of Ireland gets an average of 225 days.",
+          "start": 125.94,
+          "end": 131.14,
+          "subs": {
+            "vi": "vùng này của Ireland trung bình có hai trăm hai mươi lăm ngày mưa."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-29",
+          "text": "The Neolithic farmers at Ceide would have enjoyed several centuries of relative peace and stability.",
+          "start": 131.3,
+          "end": 138.02,
+          "subs": {
+            "vi": "Những nông dân thời đồ đá mới ở Ceide hẳn đã có vài thế kỷ tương đối yên bình và ổn định."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-30",
+          "text": "Neolithic farmers generally lived in larger communities than their predecessors,",
+          "start": 138.62,
+          "end": 143.05,
+          "subs": {
+            "vi": "Nông dân thời đồ đá mới nhìn chung sống trong các cộng đồng lớn hơn tổ tiên của họ,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-31",
+          "text": "with a number of houses built around a community building.",
+          "start": 143.05,
+          "end": 146.98,
+          "subs": {
+            "vi": "với một số ngôi nhà xây quanh một tòa nhà cộng đồng."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-32",
+          "text": "As they lived in permanent settlements,",
+          "start": 147.48,
+          "end": 150.12,
+          "subs": {
+            "vi": "Vì sống trong các khu định cư lâu dài,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-33",
+          "text": "Neolithic farmers were able to build bigger houses.",
+          "start": 150.34,
+          "end": 153.64,
+          "subs": {
+            "vi": "nông dân thời đồ đá mới có thể xây những ngôi nhà lớn hơn."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-34",
+          "text": "These weren't round as people often assume,",
+          "start": 154.06,
+          "end": 156.75,
+          "subs": {
+            "vi": "Những ngôi nhà này không tròn như người ta thường nghĩ,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-35",
+          "text": "but rectangular with a small hole in the roof that allowed smoke to escape.",
+          "start": 156.75,
+          "end": 162.64,
+          "subs": {
+            "vi": "mà hình chữ nhật với một lỗ nhỏ trên mái để khói thoát ra."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-36",
+          "text": "This is one of many innovations",
+          "start": 163.26,
+          "end": 165.68,
+          "subs": {
+            "vi": "Đây là một trong nhiều đổi mới"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-37",
+          "text": "and indicates that the Neolithic farmers were the first people to cook indoors.",
+          "start": 165.72,
+          "end": 170.86,
+          "subs": {
+            "vi": "và cho thấy nông dân thời đồ đá mới là những người đầu tiên nấu ăn trong nhà."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-38",
+          "text": "Another new technology that Neolithic settlers brought to Ireland was pottery.",
+          "start": 171.78,
+          "end": 176.5,
+          "subs": {
+            "vi": "Một công nghệ mới khác mà những người định cư thời đồ đá mới mang đến Ireland là đồ gốm."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-39",
+          "text": "Fragments of Neolithic pots have been found in Ceide and elsewhere in Ireland.",
+          "start": 177.26,
+          "end": 182.26,
+          "subs": {
+            "vi": "Các mảnh vỡ của đồ gốm thời đồ đá mới đã được tìm thấy ở Ceide và nhiều nơi khác ở Ireland."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-40",
+          "text": "The pots were used for many things;",
+          "start": 182.48,
+          "end": 184.81,
+          "subs": {
+            "vi": "Những chiếc bình được dùng vào nhiều việc;"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-41",
+          "text": "as well as for storing food,",
+          "start": 184.81,
+          "end": 187.12,
+          "subs": {
+            "vi": "ngoài việc đựng thức ăn,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-42",
+          "text": "pots were filled with a small amount of fat",
+          "start": 187.22,
+          "end": 190.2,
+          "subs": {
+            "vi": "người ta đổ vào bình một lượng nhỏ mỡ"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-43",
+          "text": "and when this was set alight, they served as lamps.",
+          "start": 190.22,
+          "end": 193.62,
+          "subs": {
+            "vi": "và khi châm lửa, chúng trở thành đèn."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-44",
+          "text": "It's thought that the Ceide Fields were mainly used as paddocks for animals to graze in.",
+          "start": 194.38,
+          "end": 201.16,
+          "subs": {
+            "vi": "Người ta cho rằng Ceide Fields chủ yếu được dùng làm bãi quây cho gia súc gặm cỏ."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-45",
+          "text": "Evidence from the Ceide Fields suggests that each plot of land was of a suitable size to sustain an extended family.",
+          "start": 201.42,
+          "end": 208.78,
+          "subs": {
+            "vi": "Bằng chứng từ Ceide Fields cho thấy mỗi thửa đất có kích thước đủ để nuôi một đại gia đình."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-46",
+          "text": "They may have used a system of rotational grazing",
+          "start": 209.3,
+          "end": 212.46,
+          "subs": {
+            "vi": "Họ có thể đã dùng hệ thống chăn thả luân phiên"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-47",
+          "text": "in order to prevent over-grazing",
+          "start": 212.46,
+          "end": 214.08,
+          "subs": {
+            "vi": "để tránh chăn thả quá mức"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-48",
+          "text": "and to allow for plant recovery and regrowth.",
+          "start": 214.52,
+          "end": 218.42,
+          "subs": {
+            "vi": "và để cây có thời gian hồi phục và mọc lại."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-49",
+          "text": "This must've been a year-round activity",
+          "start": 218.98,
+          "end": 221.27,
+          "subs": {
+            "vi": "Đây hẳn là hoạt động quanh năm"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-50",
+          "text": "as no structures have been found which would have been used to shelter animals in the winter.",
+          "start": 221.27,
+          "end": 226.02,
+          "subs": {
+            "vi": "vì chưa tìm thấy công trình nào dùng để che chắn gia súc vào mùa đông."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-51",
+          "text": "However, archaeologists believe that this way of life at Ceide ceased abruptly.",
+          "start": 226.58,
+          "end": 233.34,
+          "subs": {
+            "vi": "Tuy nhiên, các nhà khảo cổ tin rằng lối sống này ở Ceide đã chấm dứt đột ngột."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-52",
+          "text": "Why was this?",
+          "start": 233.82,
+          "end": 235.38,
+          "subs": {
+            "vi": "Vì sao vậy?"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-53",
+          "text": "Well, several factors may have contributed to the changing circumstances.",
+          "start": 235.58,
+          "end": 239.98,
+          "subs": {
+            "vi": "Chà, có thể nhiều yếu tố đã góp phần làm hoàn cảnh thay đổi."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-54",
+          "text": "The soil would have become less productive and led to the abandonment of farming.",
+          "start": 239.98,
+          "end": 245.26,
+          "subs": {
+            "vi": "Đất hẳn đã kém màu mỡ dần và dẫn đến việc bỏ canh tác."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-55",
+          "text": "The crop rotation system was partly responsible for this",
+          "start": 245.42,
+          "end": 249.6,
+          "subs": {
+            "vi": "Hệ thống luân canh phần nào là nguyên nhân"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-56",
+          "text": "as it would have been very intensive and was not sustainable.",
+          "start": 249.6,
+          "end": 253.14,
+          "subs": {
+            "vi": "vì nó hẳn rất tốn đất và không bền vững."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-57",
+          "text": "But there were also climatic pressures too.",
+          "start": 253.26,
+          "end": 256.41,
+          "subs": {
+            "vi": "Nhưng cũng có những áp lực về khí hậu."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-58",
+          "text": "The farmers at Ceide would have enjoyed a relatively dry period,",
+          "start": 256.41,
+          "end": 260.49,
+          "subs": {
+            "vi": "Nông dân ở Ceide hẳn đã có một giai đoạn tương đối khô ráo,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-59",
+          "text": "but this began to change",
+          "start": 260.49,
+          "end": 262.44,
+          "subs": {
+            "vi": "nhưng điều này bắt đầu thay đổi"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-60",
+          "text": "and the conditions became wetter as there was a lot more rain.",
+          "start": 262.44,
+          "end": 266.62,
+          "subs": {
+            "vi": "và điều kiện trở nên ẩm ướt hơn vì mưa nhiều hơn hẳn."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-61",
+          "text": "It was these conditions that encouraged the bog to form over the area which survives today.",
+          "start": 266.84,
+          "end": 273.16,
+          "subs": {
+            "vi": "Chính những điều kiện này đã khiến đầm lầy hình thành phủ lên khu vực, và còn tồn tại đến ngày nay."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-4-the-ceide-fields-neolithic-site-62",
+          "text": "So now I'd like to show you.",
+          "start": 273.16,
+          "end": 277.37,
+          "subs": {
+            "vi": "Giờ tôi muốn cho các bạn xem..."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Dailydictation",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "IELTS",
+      "vocab": [
+        {
+          "word": "archaeologist",
+          "meaning": "nhà khảo cổ học",
+          "ipa": "/ˌɑːkiˈɒlədʒɪst/",
+          "example": "He became an archaeologist by then."
+        },
+        {
+          "word": "predate",
+          "meaning": "có trước, xuất hiện trước",
+          "ipa": "/ˌpriːˈdeɪt/",
+          "example": "The walls must predate the bog."
+        },
+        {
+          "word": "subsequently",
+          "meaning": "sau đó, về sau",
+          "ipa": "/ˈsʌbsɪkwəntli/",
+          "example": "The bog subsequently grew over the walls."
+        },
+        {
+          "word": "probe",
+          "meaning": "que dò",
+          "ipa": "/prəʊb/",
+          "example": "He inserted iron probes into the bog."
+        },
+        {
+          "word": "fuel",
+          "meaning": "nhiên liệu",
+          "ipa": "/ˈfjuːəl/",
+          "example": "People found fuel buried in the bog."
+        },
+        {
+          "word": "settlement",
+          "meaning": "khu định cư",
+          "ipa": "/ˈsetlmənt/",
+          "example": "The remains of the settlement are well-preserved."
+        },
+        {
+          "word": "preserved",
+          "meaning": "được bảo quản",
+          "ipa": "/prɪˈzɜːvd/",
+          "example": "Objects remain so well preserved in these conditions."
+        },
+        {
+          "word": "saturated",
+          "meaning": "bão hòa nước",
+          "ipa": "/ˈsætʃəreɪtɪd/",
+          "example": "The soil is so saturated with water."
+        },
+        {
+          "word": "heather",
+          "meaning": "cây thạch nam",
+          "ipa": "/ˈheðə/",
+          "example": "Grasses and heathers grow on its surface."
+        },
+        {
+          "word": "decay",
+          "meaning": "phân hủy",
+          "ipa": "/dɪˈkeɪ/",
+          "example": "They don't fully decay but accumulate."
+        },
+        {
+          "word": "accumulate",
+          "meaning": "tích tụ",
+          "ipa": "/əˈkjuːmjəleɪt/",
+          "example": "They don't decay but accumulate in layers."
+        },
+        {
+          "word": "acidity",
+          "meaning": "độ axit",
+          "ipa": "/əˈsɪdəti/",
+          "example": "Objects are preserved because of the acidity."
+        },
+        {
+          "word": "peat",
+          "meaning": "than bùn",
+          "ipa": "/piːt/",
+          "example": "The acidity of the peat preserves objects."
+        },
+        {
+          "word": "deficiency",
+          "meaning": "sự thiếu hụt",
+          "ipa": "/dɪˈfɪʃnsi/",
+          "example": "There's a deficiency of oxygen in the bog."
+        },
+        {
+          "word": "predecessor",
+          "meaning": "người đi trước, tiền nhân",
+          "ipa": "/ˈpriːdəsesə/",
+          "example": "Farmers lived in larger communities than their predecessors."
+        },
+        {
+          "word": "permanent",
+          "meaning": "lâu dài, cố định",
+          "ipa": "/ˈpɜːmənənt/",
+          "example": "Farmers who lived in permanent settlements built bigger houses."
+        },
+        {
+          "word": "innovation",
+          "meaning": "sự đổi mới, phát kiến",
+          "ipa": "/ˌɪnəˈveɪʃn/",
+          "example": "This is one of many innovations."
+        },
+        {
+          "word": "pottery",
+          "meaning": "đồ gốm",
+          "ipa": "/ˈpɒtəri/",
+          "example": "Neolithic settlers brought pottery to Ireland."
+        },
+        {
+          "word": "fragment",
+          "meaning": "mảnh vỡ",
+          "ipa": "/ˈfræɡmənt/",
+          "example": "Fragments of Neolithic pots have been found."
+        },
+        {
+          "word": "paddock",
+          "meaning": "bãi quây gia súc",
+          "ipa": "/ˈpædək/",
+          "example": "The fields were paddocks for animals to graze."
+        },
+        {
+          "word": "graze",
+          "meaning": "gặm cỏ",
+          "ipa": "/ɡreɪz/",
+          "example": "Paddocks were used for animals to graze in."
+        },
+        {
+          "word": "sustain",
+          "meaning": "nuôi sống, duy trì",
+          "ipa": "/səˈsteɪn/",
+          "example": "Each plot could sustain an extended family."
+        },
+        {
+          "word": "abruptly",
+          "meaning": "đột ngột",
+          "ipa": "/əˈbrʌptli/",
+          "example": "This way of life ceased abruptly."
+        },
+        {
+          "word": "abandonment",
+          "meaning": "sự bỏ hoang, từ bỏ",
+          "ipa": "/əˈbændənmənt/",
+          "example": "Poor soil led to the abandonment of farming."
+        },
+        {
+          "word": "intensive",
+          "meaning": "cường độ cao, thâm canh",
+          "ipa": "/ɪnˈtensɪv/",
+          "example": "The system would have been very intensive."
+        },
+        {
+          "word": "sustainable",
+          "meaning": "bền vững",
+          "ipa": "/səˈsteɪnəbl/",
+          "example": "It was intensive and was not sustainable."
+        },
+        {
+          "word": "climatic",
+          "meaning": "thuộc khí hậu",
+          "ipa": "/klaɪˈmætɪk/",
+          "example": "But there were also climatic pressures too."
+        },
+        {
+          "word": "regrowth",
+          "meaning": "sự mọc lại",
+          "ipa": "/ˌriːˈɡrəʊθ/",
+          "example": "They allowed for plant recovery and regrowth."
+        },
+        {
+          "word": "because of",
+          "meaning": "vì, do",
+          "ipa": "/bɪˈkɒz əv/",
+          "example": "Objects survive because of the acidity of peat."
+        },
+        {
+          "word": "begin to",
+          "meaning": "bắt đầu (làm gì)",
+          "ipa": "/bɪˈɡɪn tuː/",
+          "example": "Conditions began to change and became wetter."
+        },
+        {
+          "word": "thanks to",
+          "meaning": "nhờ có",
+          "ipa": "/θæŋks tuː/",
+          "example": "Thanks to the bog, the remains are well-preserved."
+        },
+        {
+          "word": "as well as",
+          "meaning": "cũng như, ngoài ra",
+          "ipa": "/əz wel əz/",
+          "example": "As well as storing food, pots were lamps."
+        },
+        {
+          "word": "a number of",
+          "meaning": "một số",
+          "ipa": "/ə ˈnʌmbər əv/",
+          "example": "A number of houses were built around it."
+        },
+        {
+          "word": "be responsible for",
+          "meaning": "là nguyên nhân của",
+          "ipa": "/bi rɪˈspɒnsəbl fɔː/",
+          "example": "The crop rotation was partly responsible for this."
+        },
+        {
+          "word": "in order to",
+          "meaning": "để (mục đích)",
+          "ipa": "/ɪn ˈɔːdə tuː/",
+          "example": "They used rotational grazing in order to prevent over-grazing."
+        },
+        {
+          "word": "allow for",
+          "meaning": "cho phép, tính đến",
+          "ipa": "/əˈlaʊ fɔː/",
+          "example": "Systems allowed for plant recovery and regrowth."
+        },
+        {
+          "word": "contribute to",
+          "meaning": "góp phần vào",
+          "ipa": "/kənˈtrɪbjuːt tuː/",
+          "example": "Several factors may have contributed to the change."
+        },
+        {
+          "word": "be used as",
+          "meaning": "được dùng làm",
+          "ipa": "/bi juːzd əz/",
+          "example": "The Ceide Fields were mainly used as paddocks."
+        },
+        {
+          "word": "bring to",
+          "meaning": "mang đến",
+          "ipa": "/brɪŋ tuː/",
+          "example": "Another new technology settlers brought to Ireland."
+        },
+        {
+          "word": "Neolithic site",
+          "meaning": "di chỉ thời đồ đá mới",
+          "ipa": "/ˌniːəˈlɪθɪk saɪt/",
+          "example": "It is one of the largest Neolithic sites."
+        },
+        {
+          "word": "carbon dating",
+          "meaning": "định tuổi bằng carbon",
+          "ipa": "/ˈkɑːbən ˈdeɪtɪŋ/",
+          "example": "Carbon dating later proved the site was old."
+        },
+        {
+          "word": "iron probes",
+          "meaning": "que dò bằng sắt",
+          "ipa": "/ˈaɪən prəʊbz/",
+          "example": "He inserted iron probes to map the stones."
+        },
+        {
+          "word": "the bog",
+          "meaning": "đầm lầy than bùn",
+          "ipa": "/ðə bɒɡ/",
+          "example": "Soil in a bog is so saturated."
+        },
+        {
+          "word": "community building",
+          "meaning": "tòa nhà cộng đồng",
+          "ipa": "/kəˈmjuːnəti ˈbɪldɪŋ/",
+          "example": "Houses were built around a community building."
+        },
+        {
+          "word": "Neolithic farmers",
+          "meaning": "nông dân thời đồ đá mới",
+          "ipa": "/ˌniːəˈlɪθɪk ˈfɑːməz/",
+          "example": "Neolithic farmers lived in larger communities."
+        },
+        {
+          "word": "rotational grazing",
+          "meaning": "chăn thả luân phiên",
+          "ipa": "/rəʊˈteɪʃənl ˈɡreɪzɪŋ/",
+          "example": "They may have used rotational grazing."
+        },
+        {
+          "word": "over-grazing",
+          "meaning": "chăn thả quá mức",
+          "ipa": "/ˌəʊvə ˈɡreɪzɪŋ/",
+          "example": "Rotation helped prevent over-grazing in the fields."
+        },
+        {
+          "word": "plant recovery",
+          "meaning": "sự hồi phục của cây",
+          "ipa": "/plɑːnt rɪˈkʌvəri/",
+          "example": "They wanted to allow for plant recovery."
+        },
+        {
+          "word": "crop rotation",
+          "meaning": "luân canh cây trồng",
+          "ipa": "/krɒp rəʊˈteɪʃn/",
+          "example": "The crop rotation system was not sustainable."
+        },
+        {
+          "word": "extended family",
+          "meaning": "đại gia đình",
+          "ipa": "/ɪkˈstendɪd ˈfæməli/",
+          "example": "Each plot was suitable for an extended family."
+        },
+        {
+          "word": "year-round activity",
+          "meaning": "hoạt động quanh năm",
+          "ipa": "/jɪə raʊnd ækˈtɪvəti/",
+          "example": "This must have been a year-round activity."
+        }
+      ]
     }
   ]
 }
