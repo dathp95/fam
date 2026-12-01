@@ -16,6 +16,14 @@
     {
       "name": "Study",
       "file": "study.json"
+    },
+    {
+      "name": "Podcast",
+      "file": "podcast.json"
+    },
+    {
+      "name": "IELTS",
+      "file": "ielts.json"
     }
   ]
 }

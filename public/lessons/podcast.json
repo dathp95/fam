@@ -1,0 +1,715 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "p1-palau-deep-seawater-farming",
+      "kind": "static",
+      "title": "Lesson P1 : Palau Deep Seawater Farming",
+      "langId": "en",
+      "createdAt": 1796093539079,
+      "audioUrl": "lessons/voa/p1-palau-deep-seawater-farming.mp3",
+      "duration": 235.968,
+      "sentences": [
+        {
+          "id": "p1-palau-deep-seawater-farming-1",
+          "text": "Today, I want to share a small experiment with a very big idea.",
+          "start": 0.0,
+          "end": 4.83,
+          "subs": {
+            "vi": "Hôm nay mình kể về một thí nghiệm nhỏ nhưng có ý tưởng rất lớn."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-2",
+          "text": "Japan and the island nation of Palau are testing vegetables grown with deep seawater.",
+          "start": 5.62,
+          "end": 11.02,
+          "subs": {
+            "vi": "Nhật Bản cùng quốc đảo Palau đang thử trồng rau bằng nước biển sâu."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-3",
+          "text": "Palau is a small island in the Pacific Ocean.",
+          "start": 11.81,
+          "end": 15.41,
+          "subs": {
+            "vi": "Palau là đảo nhỏ ở Thái Bình Dương."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-4",
+          "text": "The island covers about four hundred eighty-eight square kilometers.",
+          "start": 16.2,
+          "end": 20.65,
+          "subs": {
+            "vi": "Đảo rộng khoảng bốn trăm tám mươi tám ki-lô-mét vuông."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-5",
+          "text": "Only about seventeen thousand people live there.",
+          "start": 21.43,
+          "end": 25.13,
+          "subs": {
+            "vi": "Dân số của đảo chỉ khoảng mười bảy nghìn người."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-6",
+          "text": "They have to import almost all of their fuel and food.",
+          "start": 25.92,
+          "end": 29.86,
+          "subs": {
+            "vi": "Họ phải nhập gần hết nhiên liệu và thực phẩm."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-7",
+          "text": "Because of this, electricity is very expensive, and meals are not well balanced.",
+          "start": 30.65,
+          "end": 36.17,
+          "subs": {
+            "vi": "Vì thế điện rất đắt, còn bữa ăn thì thiếu cân đối."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-8",
+          "text": "There is very little farmland, and the market is small too.",
+          "start": 36.96,
+          "end": 41.26,
+          "subs": {
+            "vi": "Đất để trồng trọt rất ít, và thị trường cũng nhỏ."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-9",
+          "text": "Lesson one: take advantage of one resource in many ways.",
+          "start": 42.05,
+          "end": 46.4,
+          "subs": {
+            "vi": "Bài học thứ nhất: một nguồn tài nguyên, nhiều cách dùng."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-10",
+          "text": "This model is based on Kumejima, an island in Japan.",
+          "start": 47.18,
+          "end": 51.53,
+          "subs": {
+            "vi": "Mô hình này dựa trên đảo Kumejima của Nhật Bản."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-11",
+          "text": "People pump up very cold deep seawater to the shore.",
+          "start": 52.32,
+          "end": 56.31,
+          "subs": {
+            "vi": "Người ta bơm nước biển tầng sâu, vốn rất lạnh, lên bờ."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-12",
+          "text": "The water is used for cooling, growing vegetables in water, raising seafood, and removing salt.",
+          "start": 57.1,
+          "end": 63.53,
+          "subs": {
+            "vi": "Nước đó dùng để làm mát, trồng rau thủy canh, nuôi thủy sản và khử mặn."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-13",
+          "text": "It is not only used to make power, but also serves a wide range of other uses.",
+          "start": 64.32,
+          "end": 69.7,
+          "subs": {
+            "vi": "Nó không chỉ dùng để phát điện, mà còn phục vụ nhiều việc khác."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-14",
+          "text": "They do not ask how to make one project earn its own profit.",
+          "start": 70.49,
+          "end": 74.65,
+          "subs": {
+            "vi": "Họ không hỏi làm sao để một dự án tự sinh lời."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-15",
+          "text": "They ask what else the same resource can do.",
+          "start": 75.43,
+          "end": 78.7,
+          "subs": {
+            "vi": "Họ hỏi cùng một nguồn lực còn phục vụ được thêm việc gì."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-16",
+          "text": "Lesson two: solve the problem of that exact place.",
+          "start": 79.49,
+          "end": 83.5,
+          "subs": {
+            "vi": "Bài học thứ hai: giải bài toán của chính nơi đó."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-17",
+          "text": "Palau is hot all year, so it is hard for vegetables to grow.",
+          "start": 84.29,
+          "end": 88.88,
+          "subs": {
+            "vi": "Khí hậu Palau nóng quanh năm, nên rau rất khó mọc."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-18",
+          "text": "A company called HydroCrops uses deep seawater to cool the nutrient solution.",
+          "start": 89.66,
+          "end": 95.05,
+          "subs": {
+            "vi": "Doanh nghiệp HydroCrops dùng nước biển sâu để làm mát dung dịch dinh dưỡng."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-19",
+          "text": "They keep this solution at about twenty degrees.",
+          "start": 95.83,
+          "end": 99.49,
+          "subs": {
+            "vi": "Họ giữ dung dịch này ở khoảng hai mươi độ."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-20",
+          "text": "Leafy vegetables such as mizuna can be harvested after about three weeks.",
+          "start": 100.27,
+          "end": 105.32,
+          "subs": {
+            "vi": "Rau ăn lá như cải mizuna thu hoạch sau chừng ba tuần."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-21",
+          "text": "Japan did not bring one whole model to Palau.",
+          "start": 106.1,
+          "end": 109.9,
+          "subs": {
+            "vi": "Nhật Bản không mang nguyên một mô hình sang Palau."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-22",
+          "text": "They chose technology that fits small land and a small scale.",
+          "start": 110.69,
+          "end": 115.01,
+          "subs": {
+            "vi": "Họ chọn công nghệ hợp với đất ít và quy mô nhỏ."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-23",
+          "text": "Lesson three: start very small.",
+          "start": 115.8,
+          "end": 119.09,
+          "subs": {
+            "vi": "Bài học thứ ba: bắt đầu thật nhỏ."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-24",
+          "text": "They built only one small test greenhouse, five meters by eight meters.",
+          "start": 119.88,
+          "end": 124.76,
+          "subs": {
+            "vi": "Họ chỉ xây một nhà màng thử nghiệm, rộng năm mét nhân tám mét."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-25",
+          "text": "This greenhouse has already been harvested more than ten times.",
+          "start": 125.54,
+          "end": 129.87,
+          "subs": {
+            "vi": "Nhà màng này đã thu hoạch hơn mười đợt."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-26",
+          "text": "The vegetables are sold as a trial every week.",
+          "start": 130.66,
+          "end": 134.38,
+          "subs": {
+            "vi": "Rau được bán thử mỗi tuần."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-27",
+          "text": "The price is about twice as high as in Japan, but people still like them.",
+          "start": 135.17,
+          "end": 139.97,
+          "subs": {
+            "vi": "Giá cao gấp khoảng hai lần ở Nhật, nhưng vẫn được ưa chuộng."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-28",
+          "text": "Some restaurants and hotels have already got in touch to place orders.",
+          "start": 140.76,
+          "end": 145.4,
+          "subs": {
+            "vi": "Một số nhà hàng và khách sạn đã liên hệ để đặt mua."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-29",
+          "text": "They test with real customers before making a big investment.",
+          "start": 146.18,
+          "end": 150.53,
+          "subs": {
+            "vi": "Họ thử với khách thật trước khi đầu tư lớn."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-30",
+          "text": "Lesson four: give the work to the right people.",
+          "start": 151.32,
+          "end": 154.95,
+          "subs": {
+            "vi": "Bài học thứ tư: chia việc cho đúng người."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-31",
+          "text": "The public sector takes the lead in getting deep seawater.",
+          "start": 155.74,
+          "end": 159.87,
+          "subs": {
+            "vi": "Khu vực công đứng ra khai thác nước biển sâu."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-32",
+          "text": "Private companies develop the businesses that use this water.",
+          "start": 160.66,
+          "end": 164.96,
+          "subs": {
+            "vi": "Doanh nghiệp tư nhân phát triển các ngành dùng nguồn nước đó."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-33",
+          "text": "The government carries the heavy infrastructure, and companies focus on making products.",
+          "start": 165.74,
+          "end": 171.37,
+          "subs": {
+            "vi": "Chính phủ gánh phần hạ tầng nặng, doanh nghiệp tập trung làm sản phẩm."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-34",
+          "text": "A critical point of view.",
+          "start": 172.15,
+          "end": 174.7,
+          "subs": {
+            "vi": "Một góc nhìn phản biện."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-35",
+          "text": "This is still a test stage, and the article does not give the amount of money invested.",
+          "start": 175.49,
+          "end": 181.06,
+          "subs": {
+            "vi": "Đây vẫn là giai đoạn thử nghiệm, và bài viết không nêu số vốn đầu tư."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-36",
+          "text": "People in Palau do not eat many vegetables, and the market is very small.",
+          "start": 181.85,
+          "end": 187.01,
+          "subs": {
+            "vi": "Người dân Palau có thói quen ăn rau thấp, và thị trường rất nhỏ."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-37",
+          "text": "So this model only fits small greenhouses.",
+          "start": 187.8,
+          "end": 191.38,
+          "subs": {
+            "vi": "Vì vậy mô hình này chỉ hợp với nhà màng nhỏ."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-38",
+          "text": "The open question is whether vegetables at twice the price can become a habit for local people.",
+          "start": 192.17,
+          "end": 197.98,
+          "subs": {
+            "vi": "Câu hỏi chưa có đáp án: rau giá gấp đôi có thành thói quen của người dân không?"
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-39",
+          "text": "Or can they only feed a small group of customers?",
+          "start": 198.77,
+          "end": 202.52,
+          "subs": {
+            "vi": "Hay nó chỉ nuôi được một nhóm khách nhỏ?"
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-40",
+          "text": "The plan for selling this commercially is set for the year two thousand twenty-eight.",
+          "start": 203.62,
+          "end": 208.69,
+          "subs": {
+            "vi": "Kế hoạch thương mại hóa được đặt ra cho năm hai nghìn không trăm hai mươi tám."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-41",
+          "text": "That date is still far away.",
+          "start": 209.47,
+          "end": 212.33,
+          "subs": {
+            "vi": "Mốc đó còn khá xa."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-42",
+          "text": "What is worth taking away.",
+          "start": 213.12,
+          "end": 215.81,
+          "subs": {
+            "vi": "Điều đáng mang theo."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-43",
+          "text": "A good idea comes from looking at one resource from many angles.",
+          "start": 216.6,
+          "end": 221.07,
+          "subs": {
+            "vi": "Ý tưởng hay đến từ việc nhìn một nguồn lực bằng nhiều góc."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-44",
+          "text": "We should also test on a small scale to learn fast.",
+          "start": 221.86,
+          "end": 225.73,
+          "subs": {
+            "vi": "Ta cũng nên thử thật nhỏ để học nhanh."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-45",
+          "text": "But a model is only reliable when people really choose it.",
+          "start": 226.51,
+          "end": 230.65,
+          "subs": {
+            "vi": "Nhưng một mô hình chỉ đáng tin khi người dùng thật sự chọn nó."
+          }
+        },
+        {
+          "id": "p1-palau-deep-seawater-farming-46",
+          "text": "A beautiful technology alone is not enough.",
+          "start": 231.43,
+          "end": 235.18,
+          "subs": {
+            "vi": "Chỉ vì công nghệ đẹp thì chưa đủ."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Podcast",
+      "vocab": [
+        {
+          "word": "experiment",
+          "meaning": "thí nghiệm",
+          "ipa": "/ɪkˈsperɪmənt/",
+          "example": "I want to share a small experiment"
+        },
+        {
+          "word": "import",
+          "meaning": "nhập khẩu",
+          "ipa": "/ɪmˈpɔːt/",
+          "example": "They import almost all of their fuel"
+        },
+        {
+          "word": "fuel",
+          "meaning": "nhiên liệu",
+          "ipa": "/ˈfjuːəl/",
+          "example": "They import fuel and food every week"
+        },
+        {
+          "word": "expensive",
+          "meaning": "đắt",
+          "ipa": "/ɪkˈspensɪv/",
+          "example": "The island has very expensive electricity"
+        },
+        {
+          "word": "balanced",
+          "meaning": "cân đối",
+          "ipa": "/ˈbælənst/",
+          "example": "They keep their meals well balanced"
+        },
+        {
+          "word": "farmland",
+          "meaning": "đất nông nghiệp",
+          "ipa": "/ˈfɑːmlænd/",
+          "example": "Palau has very little farmland for vegetables"
+        },
+        {
+          "word": "resource",
+          "meaning": "tài nguyên, nguồn lực",
+          "ipa": "/rɪˈzɔːs/",
+          "example": "The same resource serves many other uses"
+        },
+        {
+          "word": "cooling",
+          "meaning": "làm mát",
+          "ipa": "/ˈkuːlɪŋ/",
+          "example": "The company uses deep seawater for cooling"
+        },
+        {
+          "word": "seafood",
+          "meaning": "hải sản",
+          "ipa": "/ˈsiːfuːd/",
+          "example": "People in Palau like seafood too"
+        },
+        {
+          "word": "profit",
+          "meaning": "lợi nhuận",
+          "ipa": "/ˈprɒfɪt/",
+          "example": "One project can earn its own profit"
+        },
+        {
+          "word": "harvest",
+          "meaning": "thu hoạch",
+          "ipa": "/ˈhɑːvɪst/",
+          "example": "People harvested vegetables after about three weeks"
+        },
+        {
+          "word": "leafy",
+          "meaning": "ăn lá, nhiều lá",
+          "ipa": "/ˈliːfi/",
+          "example": "People eat leafy vegetables every week"
+        },
+        {
+          "word": "scale",
+          "meaning": "quy mô",
+          "ipa": "/skeɪl/",
+          "example": "They test technology on a small scale"
+        },
+        {
+          "word": "model",
+          "meaning": "mô hình",
+          "ipa": "/ˈmɒdl/",
+          "example": "Japan did not bring one whole model"
+        },
+        {
+          "word": "trial",
+          "meaning": "bán thử, thử nghiệm",
+          "ipa": "/ˈtraɪəl/",
+          "example": "They sold vegetables as a trial every week"
+        },
+        {
+          "word": "customer",
+          "meaning": "khách hàng",
+          "ipa": "/ˈkʌstəmə/",
+          "example": "They test products with real customers"
+        },
+        {
+          "word": "investment",
+          "meaning": "đầu tư",
+          "ipa": "/ɪnˈvestmənt/",
+          "example": "Companies make a big investment in Palau"
+        },
+        {
+          "word": "reliable",
+          "meaning": "đáng tin cậy",
+          "ipa": "/rɪˈlaɪəbl/",
+          "example": "People choose a reliable model in Japan"
+        },
+        {
+          "word": "habit",
+          "meaning": "thói quen",
+          "ipa": "/ˈhæbɪt/",
+          "example": "Vegetables can become a habit for local people"
+        },
+        {
+          "word": "commercially",
+          "meaning": "về mặt thương mại",
+          "ipa": "/kəˈmɜːʃəli/",
+          "example": "The company is selling vegetables commercially"
+        },
+        {
+          "word": "angle",
+          "meaning": "góc nhìn",
+          "ipa": "/ˈæŋɡl/",
+          "example": "We should test one resource from many angles"
+        },
+        {
+          "word": "critical",
+          "meaning": "phản biện",
+          "ipa": "/ˈkrɪtɪkl/",
+          "example": "We take a critical point of view"
+        },
+        {
+          "word": "technology",
+          "meaning": "công nghệ",
+          "ipa": "/tekˈnɒlədʒi/",
+          "example": "Japan chose technology that fits small land"
+        },
+        {
+          "word": "government",
+          "meaning": "chính phủ",
+          "ipa": "/ˈɡʌvənmənt/",
+          "example": "The government carries the heavy infrastructure"
+        },
+        {
+          "word": "carry",
+          "meaning": "gánh vác, đảm nhận",
+          "ipa": "/ˈkæri/",
+          "example": "The public sector carries the heavy infrastructure"
+        },
+        {
+          "word": "such as",
+          "meaning": "chẳng hạn như",
+          "ipa": "/ˈsʌtʃ əz/",
+          "example": "Companies grow leafy vegetables such as mizuna"
+        },
+        {
+          "word": "a wide range of",
+          "meaning": "nhiều loại, đa dạng",
+          "ipa": "/ə waɪd reɪndʒ əv/",
+          "example": "It serves a wide range of other uses"
+        },
+        {
+          "word": "take advantage of",
+          "meaning": "tận dụng",
+          "ipa": "/teɪk ədˈvɑːntɪdʒ əv/",
+          "example": "They take advantage of one resource"
+        },
+        {
+          "word": "be based on",
+          "meaning": "dựa trên",
+          "ipa": "/bi beɪst ɒn/",
+          "example": "This model is based on Kumejima"
+        },
+        {
+          "word": "pump up",
+          "meaning": "bơm lên",
+          "ipa": "/pʌmp ʌp/",
+          "example": "People pump up very cold deep seawater"
+        },
+        {
+          "word": "not only ... but also",
+          "meaning": "không chỉ ... mà còn",
+          "ipa": "/nɒt ˈəʊnli bʌt ˈɔːlsəʊ/",
+          "example": "It is not only used to make power"
+        },
+        {
+          "word": "twice as high as",
+          "meaning": "cao gấp đôi",
+          "ipa": "/twaɪs əz haɪ əz/",
+          "example": "The price is twice as high as before"
+        },
+        {
+          "word": "get in touch",
+          "meaning": "liên hệ",
+          "ipa": "/ɡet ɪn tʌtʃ/",
+          "example": "Some restaurants got in touch to place orders"
+        },
+        {
+          "word": "focus on",
+          "meaning": "tập trung vào",
+          "ipa": "/ˈfəʊkəs ɒn/",
+          "example": "Private companies focus on making products"
+        },
+        {
+          "word": "take the lead in",
+          "meaning": "dẫn đầu, đứng ra làm",
+          "ipa": "/teɪk ðə liːd ɪn/",
+          "example": "The government takes the lead in this"
+        },
+        {
+          "word": "deep seawater",
+          "meaning": "nước biển sâu",
+          "ipa": "/diːp ˈsiːwɔːtə/",
+          "example": "They test vegetables grown with deep seawater"
+        },
+        {
+          "word": "nutrient solution",
+          "meaning": "dung dịch dinh dưỡng",
+          "ipa": "/ˈnjuːtriənt səˈluːʃn/",
+          "example": "They keep the nutrient solution at twenty degrees"
+        },
+        {
+          "word": "hydroponics",
+          "meaning": "thủy canh",
+          "ipa": "/ˌhaɪdrəˈpɒnɪks/",
+          "example": "People grow vegetables in water all year"
+        },
+        {
+          "word": "test greenhouse",
+          "meaning": "nhà màng thử nghiệm",
+          "ipa": "/test ˈɡriːnhaʊs/",
+          "example": "They built only one small test greenhouse"
+        },
+        {
+          "word": "mizuna",
+          "meaning": "cải mizuna (rau Nhật)",
+          "ipa": "/mɪˈzuːnə/",
+          "example": "They grow mizuna in a small greenhouse"
+        },
+        {
+          "word": "public sector",
+          "meaning": "khu vực công",
+          "ipa": "/ˈpʌblɪk ˈsektə/",
+          "example": "The public sector takes the lead"
+        },
+        {
+          "word": "private company",
+          "meaning": "doanh nghiệp tư nhân",
+          "ipa": "/ˈpraɪvət ˈkʌmpəni/",
+          "example": "Private companies develop businesses that use this water"
+        },
+        {
+          "word": "infrastructure",
+          "meaning": "hạ tầng",
+          "ipa": "/ˈɪnfrəstrʌktʃə/",
+          "example": "Companies did not make the heavy infrastructure"
+        },
+        {
+          "word": "island nation",
+          "meaning": "quốc đảo",
+          "ipa": "/ˈaɪlənd ˈneɪʃn/",
+          "example": "Japan and the island nation test vegetables"
+        },
+        {
+          "word": "square kilometer",
+          "meaning": "ki-lô-mét vuông",
+          "ipa": "/skweə ˈkɪləmiːtə/",
+          "example": "The island covers four hundred eighty-eight square kilometers"
+        },
+        {
+          "word": "Pacific Ocean",
+          "meaning": "Thái Bình Dương",
+          "ipa": "/pəˈsɪfɪk ˈəʊʃn/",
+          "example": "This small island is in the Pacific Ocean"
+        }
+      ]
+    }
+  ]
+}

@@ -9730,6 +9730,1647 @@
           "example": "build sandcastles, and collect seashells"
         }
       ]
+    },
+    {
+      "id": "a2-15-coffee-history-use",
+      "kind": "static",
+      "title": "Lesson A2-15 : Coffee - History - Use",
+      "langId": "en",
+      "createdAt": 1796094899504,
+      "audioUrl": "lessons/voa/a2-15-coffee-history-use.mp3",
+      "duration": 169.2,
+      "sentences": [
+        {
+          "id": "a2-15-coffee-history-use-1",
+          "text": "Coffee is a drink that people love all over the world.",
+          "start": 0.0,
+          "end": 3.94,
+          "subs": {
+            "vi": "Cà phê là thức uống được mọi người yêu thích trên khắp thế giới."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-2",
+          "text": "It has a long history, and people drink it in many different ways.",
+          "start": 4.73,
+          "end": 9.51,
+          "subs": {
+            "vi": "Nó có lịch sử lâu đời, và mọi người uống nó theo nhiều cách khác nhau."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-3",
+          "text": "In this lesson, we learn about the history of coffee and how different countries enjoy it.",
+          "start": 10.3,
+          "end": 16.06,
+          "subs": {
+            "vi": "Trong bài này, chúng ta tìm hiểu lịch sử của cà phê và cách các quốc gia thưởng thức nó."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-4",
+          "text": "Coffee was first found in Ethiopia, a country in Africa.",
+          "start": 16.85,
+          "end": 21.58,
+          "subs": {
+            "vi": "Cà phê lần đầu được tìm thấy ở Ethiopia, một quốc gia ở châu Phi."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-5",
+          "text": "A story says that a man named Kaldi watched his goats eat coffee berries.",
+          "start": 22.37,
+          "end": 27.44,
+          "subs": {
+            "vi": "Một câu chuyện kể rằng một người đàn ông tên Kaldi thấy dê của mình ăn quả cà phê."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-6",
+          "text": "The goats became very energetic, so Kaldi tried the berries and felt more awake.",
+          "start": 28.22,
+          "end": 34.01,
+          "subs": {
+            "vi": "Những con dê trở nên rất tràn đầy năng lượng, nên Kaldi cũng thử quả đó và thấy tỉnh táo hơn."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-7",
+          "text": "People heard about this and began to boil the berries to make a drink.",
+          "start": 34.8,
+          "end": 39.39,
+          "subs": {
+            "vi": "Mọi người nghe chuyện này và bắt đầu đun sôi quả để làm thành đồ uống."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-8",
+          "text": "This was the start of coffee, and later traders took it to other places.",
+          "start": 40.18,
+          "end": 45.27,
+          "subs": {
+            "vi": "Đó là khởi đầu của cà phê, và sau đó các thương nhân mang nó đến những nơi khác."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-9",
+          "text": "In the fifteenth century, it reached Yemen, a country in the Middle East.",
+          "start": 46.06,
+          "end": 51.05,
+          "subs": {
+            "vi": "Vào thế kỷ mười lăm, cà phê đến Yemen, một quốc gia ở Trung Đông."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-10",
+          "text": "People there enjoyed the drink and started to grow coffee on farms.",
+          "start": 51.84,
+          "end": 56.36,
+          "subs": {
+            "vi": "Người dân ở đó thích thức uống này và bắt đầu trồng cà phê ở các trang trại."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-11",
+          "text": "From Yemen, coffee went to Europe and then to the rest of the world.",
+          "start": 57.14,
+          "end": 61.73,
+          "subs": {
+            "vi": "Từ Yemen, cà phê đến châu Âu rồi đến phần còn lại của thế giới."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-12",
+          "text": "Now coffee is grown in many places around the world.",
+          "start": 62.52,
+          "end": 66.53,
+          "subs": {
+            "vi": "Ngày nay, cà phê được trồng ở nhiều nơi trên thế giới."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-13",
+          "text": "Brazil, Vietnam, and Colombia are some of the biggest coffee-making countries.",
+          "start": 67.32,
+          "end": 73.01,
+          "subs": {
+            "vi": "Brazil, Việt Nam và Colombia là một trong những nước sản xuất cà phê lớn nhất."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-14",
+          "text": "The coffee plant grows best in hot, sunny places near the equator.",
+          "start": 73.8,
+          "end": 78.87,
+          "subs": {
+            "vi": "Cây cà phê phát triển tốt nhất ở nơi nóng, nhiều nắng gần xích đạo."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-15",
+          "text": "People pick the coffee berries, dry them, and then roast them.",
+          "start": 79.66,
+          "end": 84.03,
+          "subs": {
+            "vi": "Người ta hái quả cà phê, phơi khô rồi rang chúng."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-16",
+          "text": "This makes the coffee beans that we buy in the store.",
+          "start": 84.82,
+          "end": 88.49,
+          "subs": {
+            "vi": "Việc này tạo ra hạt cà phê mà chúng ta mua ở cửa hàng."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-17",
+          "text": "People in different countries have their own ways of drinking coffee.",
+          "start": 89.28,
+          "end": 93.73,
+          "subs": {
+            "vi": "Người dân ở các nước khác nhau có cách uống cà phê riêng."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-18",
+          "text": "In Italy, people like to drink espresso, a small but strong cup of coffee.",
+          "start": 94.51,
+          "end": 100.09,
+          "subs": {
+            "vi": "Ở Ý, mọi người thích uống espresso, một tách cà phê nhỏ nhưng đậm."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-19",
+          "text": "In Vietnam, they make their coffee with sweet condensed milk.",
+          "start": 100.87,
+          "end": 105.32,
+          "subs": {
+            "vi": "Ở Việt Nam, họ pha cà phê với sữa đặc có đường."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-20",
+          "text": "In Turkey, coffee is made in a special pot and served very strong.",
+          "start": 106.1,
+          "end": 111.08,
+          "subs": {
+            "vi": "Ở Thổ Nhĩ Kỳ, cà phê được nấu trong một chiếc bình đặc biệt và dùng rất đậm."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-21",
+          "text": "In the United States, people drink a wide range of coffee types.",
+          "start": 111.86,
+          "end": 116.72,
+          "subs": {
+            "vi": "Ở Hoa Kỳ, mọi người uống rất nhiều loại cà phê khác nhau."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-22",
+          "text": "One popular type is drip coffee, a large cup made with a coffee maker.",
+          "start": 117.5,
+          "end": 122.79,
+          "subs": {
+            "vi": "Một loại phổ biến là cà phê lọc nhỏ giọt, một tách lớn pha bằng máy pha cà phê."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-23",
+          "text": "In addition, people often add milk and sugar to their coffee.",
+          "start": 123.58,
+          "end": 128.12,
+          "subs": {
+            "vi": "Ngoài ra, mọi người thường cho sữa và đường vào cà phê."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-24",
+          "text": "In the last few years, cold brew coffee has become very popular.",
+          "start": 128.9,
+          "end": 134.05,
+          "subs": {
+            "vi": "Trong vài năm gần đây, cà phê ủ lạnh đã trở nên rất phổ biến."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-25",
+          "text": "It is made with cold water over many hours and served cold, often with ice.",
+          "start": 134.83,
+          "end": 140.55,
+          "subs": {
+            "vi": "Nó được pha bằng nước lạnh trong nhiều giờ và uống lạnh, thường với đá."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-26",
+          "text": "Coffee is a drink that brings people together all over the world.",
+          "start": 141.34,
+          "end": 145.78,
+          "subs": {
+            "vi": "Cà phê là thức uống gắn kết mọi người trên khắp thế giới."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-27",
+          "text": "It started in Ethiopia, and today people enjoy it in many different ways.",
+          "start": 146.57,
+          "end": 152.17,
+          "subs": {
+            "vi": "Nó bắt đầu từ Ethiopia, và ngày nay mọi người thưởng thức nó theo nhiều cách khác nhau."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-28",
+          "text": "Coffee has a special place in many cultures around the world.",
+          "start": 152.95,
+          "end": 157.28,
+          "subs": {
+            "vi": "Cà phê có một vị trí đặc biệt trong nhiều nền văn hóa trên thế giới."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-29",
+          "text": "You can like coffee strong or sweet, black or with milk.",
+          "start": 158.06,
+          "end": 162.56,
+          "subs": {
+            "vi": "Bạn có thể thích cà phê đậm hoặc ngọt, đen hoặc có sữa."
+          }
+        },
+        {
+          "id": "a2-15-coffee-history-use-30",
+          "text": "No matter how you like it, coffee is a wonderful drink to start the day.",
+          "start": 163.34,
+          "end": 168.41,
+          "subs": {
+            "vi": "Dù bạn thích uống thế nào, cà phê vẫn là thức uống tuyệt vời để bắt đầu ngày mới."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "A2",
+      "vocab": [
+        {
+          "word": "history",
+          "meaning": "lịch sử",
+          "ipa": "/ˈhɪstri/",
+          "example": "Coffee has a long history in many cultures"
+        },
+        {
+          "word": "goat",
+          "meaning": "con dê",
+          "ipa": "/ɡəʊt/",
+          "example": "Kaldi watched his goats eat coffee berries"
+        },
+        {
+          "word": "energetic",
+          "meaning": "tràn đầy năng lượng",
+          "ipa": "/ˌenəˈdʒetɪk/",
+          "example": "Kaldi watched his goats become very energetic"
+        },
+        {
+          "word": "awake",
+          "meaning": "tỉnh táo",
+          "ipa": "/əˈweɪk/",
+          "example": "Kaldi tried the berries and felt more awake"
+        },
+        {
+          "word": "boil",
+          "meaning": "đun sôi",
+          "ipa": "/bɔɪl/",
+          "example": "People boil the berries to make a drink"
+        },
+        {
+          "word": "trader",
+          "meaning": "thương nhân",
+          "ipa": "/ˈtreɪdə/",
+          "example": "Later traders took coffee to other places"
+        },
+        {
+          "word": "century",
+          "meaning": "thế kỷ",
+          "ipa": "/ˈsentʃəri/",
+          "example": "Coffee reached Yemen in the fifteenth century"
+        },
+        {
+          "word": "reach",
+          "meaning": "đến, tới",
+          "ipa": "/riːtʃ/",
+          "example": "Later traders reached Yemen with coffee"
+        },
+        {
+          "word": "farm",
+          "meaning": "trang trại",
+          "ipa": "/fɑːm/",
+          "example": "People there started to grow coffee on farms"
+        },
+        {
+          "word": "plant",
+          "meaning": "cây",
+          "ipa": "/plɑːnt/",
+          "example": "The coffee plant grows best near the equator"
+        },
+        {
+          "word": "equator",
+          "meaning": "đường xích đạo",
+          "ipa": "/ɪˈkweɪtə/",
+          "example": "Many farms grow coffee near the equator"
+        },
+        {
+          "word": "pick",
+          "meaning": "hái",
+          "ipa": "/pɪk/",
+          "example": "People pick the coffee berries first"
+        },
+        {
+          "word": "roast",
+          "meaning": "rang",
+          "ipa": "/rəʊst/",
+          "example": "People pick, dry, and then roast the berries"
+        },
+        {
+          "word": "bean",
+          "meaning": "hạt (cà phê)",
+          "ipa": "/biːn/",
+          "example": "We buy the coffee beans in the store"
+        },
+        {
+          "word": "strong",
+          "meaning": "đậm, mạnh",
+          "ipa": "/strɒŋ/",
+          "example": "People in Turkey drink coffee very strong"
+        },
+        {
+          "word": "special",
+          "meaning": "đặc biệt",
+          "ipa": "/ˈspeʃl/",
+          "example": "Coffee has a special place in many cultures"
+        },
+        {
+          "word": "serve",
+          "meaning": "phục vụ, dùng (đồ uống)",
+          "ipa": "/sɜːv/",
+          "example": "Coffee is served cold, often with ice"
+        },
+        {
+          "word": "popular",
+          "meaning": "phổ biến",
+          "ipa": "/ˈpɒpjələ/",
+          "example": "Cold brew coffee has become very popular"
+        },
+        {
+          "word": "add",
+          "meaning": "thêm vào",
+          "ipa": "/æd/",
+          "example": "People often add milk and sugar to coffee"
+        },
+        {
+          "word": "culture",
+          "meaning": "văn hóa",
+          "ipa": "/ˈkʌltʃə/",
+          "example": "Many cultures enjoy coffee in different ways"
+        },
+        {
+          "word": "wonderful",
+          "meaning": "tuyệt vời",
+          "ipa": "/ˈwʌndəfl/",
+          "example": "Coffee is a wonderful drink for many people"
+        },
+        {
+          "word": "pot",
+          "meaning": "cái bình, nồi",
+          "ipa": "/pɒt/",
+          "example": "People in Turkey make coffee in a pot"
+        },
+        {
+          "word": "a wide range of",
+          "meaning": "nhiều loại, đa dạng",
+          "ipa": "/ə waɪd reɪndʒ əv/",
+          "example": "People drink a wide range of coffee types"
+        },
+        {
+          "word": "in addition",
+          "meaning": "ngoài ra",
+          "ipa": "/ɪn əˈdɪʃn/",
+          "example": "In addition, people often add milk and sugar"
+        },
+        {
+          "word": "all over the world",
+          "meaning": "trên khắp thế giới",
+          "ipa": "/ɔːl ˈəʊvə ðə wɜːld/",
+          "example": "Many people love coffee all over the world"
+        },
+        {
+          "word": "begin to",
+          "meaning": "bắt đầu (làm gì)",
+          "ipa": "/bɪˈɡɪn tuː/",
+          "example": "People began to boil the berries"
+        },
+        {
+          "word": "the rest of the world",
+          "meaning": "phần còn lại của thế giới",
+          "ipa": "/ðə rest əv ðə wɜːld/",
+          "example": "Coffee went to the rest of the world"
+        },
+        {
+          "word": "some of the biggest",
+          "meaning": "một trong những ... lớn nhất",
+          "ipa": "/sʌm əv ðə ˈbɪɡɪst/",
+          "example": "Brazil and Vietnam are some of the biggest"
+        },
+        {
+          "word": "their own ways of",
+          "meaning": "cách riêng của họ để",
+          "ipa": "/ðeər əʊn weɪz əv/",
+          "example": "People have their own ways of drinking coffee"
+        },
+        {
+          "word": "no matter how",
+          "meaning": "dù cho thế nào",
+          "ipa": "/nəʊ ˈmætə haʊ/",
+          "example": "No matter how you like coffee, enjoy it"
+        },
+        {
+          "word": "start the day",
+          "meaning": "bắt đầu ngày mới",
+          "ipa": "/stɑːt ðə deɪ/",
+          "example": "Many people start the day with coffee"
+        },
+        {
+          "word": "espresso",
+          "meaning": "cà phê espresso",
+          "ipa": "/eˈspresəʊ/",
+          "example": "People in Italy like to drink espresso"
+        },
+        {
+          "word": "drip coffee",
+          "meaning": "cà phê lọc nhỏ giọt",
+          "ipa": "/drɪp ˈkɒfi/",
+          "example": "People in the United States drink drip coffee"
+        },
+        {
+          "word": "cold brew",
+          "meaning": "cà phê ủ lạnh",
+          "ipa": "/kəʊld bruː/",
+          "example": "Cold brew is made with cold water"
+        },
+        {
+          "word": "condensed milk",
+          "meaning": "sữa đặc",
+          "ipa": "/kənˈdenst mɪlk/",
+          "example": "They make their coffee with sweet condensed milk"
+        },
+        {
+          "word": "coffee maker",
+          "meaning": "máy pha cà phê",
+          "ipa": "/ˈkɒfi ˈmeɪkə/",
+          "example": "People make drip coffee with a coffee maker"
+        },
+        {
+          "word": "coffee berry",
+          "meaning": "quả cà phê",
+          "ipa": "/ˈkɒfi ˈberi/",
+          "example": "Kaldi tried the coffee berries too"
+        },
+        {
+          "word": "coffee bean",
+          "meaning": "hạt cà phê",
+          "ipa": "/ˈkɒfi biːn/",
+          "example": "People then roast the coffee beans"
+        },
+        {
+          "word": "coffee plant",
+          "meaning": "cây cà phê",
+          "ipa": "/ˈkɒfi plɑːnt/",
+          "example": "The coffee plant grows in hot places"
+        },
+        {
+          "word": "Middle East",
+          "meaning": "Trung Đông",
+          "ipa": "/ˌmɪdl ˈiːst/",
+          "example": "Coffee reached Yemen in the Middle East"
+        },
+        {
+          "word": "coffee farm",
+          "meaning": "trang trại cà phê",
+          "ipa": "/ˈkɒfi fɑːm/",
+          "example": "People started coffee farms in Yemen"
+        }
+      ]
+    },
+    {
+      "id": "a2-16-chocolate",
+      "kind": "static",
+      "title": "Lesson A2-16 : Chocolate",
+      "langId": "en",
+      "createdAt": 1796095418275,
+      "audioUrl": "lessons/voa/a2-16-chocolate.mp3",
+      "duration": 167.784,
+      "sentences": [
+        {
+          "id": "a2-16-chocolate-1",
+          "text": "Chocolate is a delicious dessert that many people love all over the world.",
+          "start": 0.0,
+          "end": 4.78,
+          "subs": {
+            "vi": "Sô cô la là món tráng miệng ngon mà nhiều người trên khắp thế giới yêu thích."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-2",
+          "text": "Have you ever wondered where chocolate comes from and how it began?",
+          "start": 5.57,
+          "end": 9.65,
+          "subs": {
+            "vi": "Bạn có bao giờ tự hỏi sô cô la đến từ đâu và bắt đầu như thế nào chưa?"
+          }
+        },
+        {
+          "id": "a2-16-chocolate-3",
+          "text": "In this lesson, we learn how it became the sweet treat we love today.",
+          "start": 10.75,
+          "end": 15.34,
+          "subs": {
+            "vi": "Trong bài này, chúng ta tìm hiểu nó đã trở thành món ngọt mà ta yêu thích ngày nay như thế nào."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-4",
+          "text": "Chocolate starts with a plant that is called the cacao tree.",
+          "start": 16.13,
+          "end": 20.07,
+          "subs": {
+            "vi": "Sô cô la bắt đầu từ một loại cây gọi là cây ca cao."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-5",
+          "text": "This tree grows in hot, rainy places near the equator.",
+          "start": 20.86,
+          "end": 25.18,
+          "subs": {
+            "vi": "Cây này mọc ở những nơi nóng và mưa nhiều gần xích đạo."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-6",
+          "text": "The cacao tree makes large pods, and inside the pods are cacao beans.",
+          "start": 25.97,
+          "end": 30.99,
+          "subs": {
+            "vi": "Cây ca cao tạo ra những quả lớn, và bên trong quả là hạt ca cao."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-7",
+          "text": "The story of chocolate begins with the ancient people of Central and South America.",
+          "start": 31.78,
+          "end": 37.09,
+          "subs": {
+            "vi": "Câu chuyện của sô cô la bắt đầu với những người cổ đại ở Trung và Nam Mỹ."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-8",
+          "text": "The Mayans and Aztecs, two groups from long ago, were the first to use cacao beans.",
+          "start": 37.87,
+          "end": 43.88,
+          "subs": {
+            "vi": "Người Maya và Aztec, hai nhóm người từ rất lâu trước, là những người đầu tiên dùng hạt ca cao."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-9",
+          "text": "They would grind the beans and mix them with water and chili peppers.",
+          "start": 44.66,
+          "end": 48.94,
+          "subs": {
+            "vi": "Họ nghiền hạt và trộn với nước và ớt."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-10",
+          "text": "They also added spices to make a bitter drink.",
+          "start": 49.73,
+          "end": 53.21,
+          "subs": {
+            "vi": "Họ còn thêm gia vị để làm thành một thức uống đắng."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-11",
+          "text": "In the fifteen hundreds, explorers from Spain came to Central and South America.",
+          "start": 54.0,
+          "end": 59.38,
+          "subs": {
+            "vi": "Vào những năm một nghìn năm trăm, các nhà thám hiểm từ Tây Ban Nha đến Trung và Nam Mỹ."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-12",
+          "text": "They learned about cacao from the local people and took the beans back to Spain.",
+          "start": 60.17,
+          "end": 65.05,
+          "subs": {
+            "vi": "Họ học về ca cao từ người dân bản địa và mang hạt về Tây Ban Nha."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-13",
+          "text": "People in Spain began to make the drink, but they added sugar to make it sweet.",
+          "start": 65.83,
+          "end": 70.93,
+          "subs": {
+            "vi": "Người dân Tây Ban Nha bắt đầu làm thức uống này, nhưng họ thêm đường để làm nó ngọt."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-14",
+          "text": "Today, chocolate is made in factories, but the process is similar to the old ways.",
+          "start": 71.71,
+          "end": 77.48,
+          "subs": {
+            "vi": "Ngày nay, sô cô la được làm trong nhà máy, nhưng quy trình giống với cách làm xưa."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-15",
+          "text": "The cacao beans are roasted, ground, and mixed with sugar and other ingredients.",
+          "start": 78.26,
+          "end": 83.93,
+          "subs": {
+            "vi": "Hạt ca cao được rang, nghiền và trộn với đường cùng các nguyên liệu khác."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-16",
+          "text": "Then the chocolate is shaped into bars, pieces, or other forms.",
+          "start": 84.72,
+          "end": 89.45,
+          "subs": {
+            "vi": "Sau đó sô cô la được tạo hình thành thanh, miếng hoặc các dạng khác."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-17",
+          "text": "In the United States, people love to eat chocolate in many forms.",
+          "start": 90.24,
+          "end": 94.78,
+          "subs": {
+            "vi": "Ở Hoa Kỳ, mọi người thích ăn sô cô la ở nhiều dạng."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-18",
+          "text": "Chocolate bars are very popular, with types such as milk, dark, and white chocolate.",
+          "start": 95.57,
+          "end": 101.43,
+          "subs": {
+            "vi": "Sô cô la thanh rất phổ biến, với các loại như sô cô la sữa, đen và trắng."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-19",
+          "text": "People also like to eat chocolate cookies, brownies, and cakes.",
+          "start": 102.22,
+          "end": 107.05,
+          "subs": {
+            "vi": "Mọi người cũng thích ăn bánh quy, bánh brownie và bánh ngọt sô cô la."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-20",
+          "text": "People in Mexico enjoy a drink called Mexican hot chocolate.",
+          "start": 107.83,
+          "end": 112.28,
+          "subs": {
+            "vi": "Người dân Mexico thưởng thức một thức uống gọi là sô cô la nóng kiểu Mexico."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-21",
+          "text": "It is a thick, frothy drink made with chocolate and spices like cinnamon.",
+          "start": 113.06,
+          "end": 118.01,
+          "subs": {
+            "vi": "Đó là thức uống đặc, nhiều bọt, làm từ sô cô la và các gia vị như quế."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-22",
+          "text": "It is often enjoyed together with a sweet bread.",
+          "start": 118.8,
+          "end": 122.12,
+          "subs": {
+            "vi": "Nó thường được thưởng thức cùng một loại bánh mì ngọt."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-23",
+          "text": "In Japan, people enjoy a unique type of chocolate called matcha chocolate.",
+          "start": 122.9,
+          "end": 128.05,
+          "subs": {
+            "vi": "Ở Nhật Bản, người ta thưởng thức một loại sô cô la độc đáo gọi là sô cô la matcha."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-24",
+          "text": "Matcha chocolate is a mix of white chocolate and matcha, a green tea powder.",
+          "start": 128.83,
+          "end": 133.83,
+          "subs": {
+            "vi": "Sô cô la matcha là sự pha trộn giữa sô cô la trắng và matcha, một loại bột trà xanh."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-25",
+          "text": "It has a sweet and slightly bitter taste.",
+          "start": 134.62,
+          "end": 137.72,
+          "subs": {
+            "vi": "Nó có vị ngọt và hơi đắng."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-26",
+          "text": "The history of chocolate is a journey from ancient rainforests in Central and South America.",
+          "start": 138.5,
+          "end": 144.44,
+          "subs": {
+            "vi": "Lịch sử sô cô la là một hành trình từ những khu rừng mưa cổ xưa ở Trung và Nam Mỹ."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-27",
+          "text": "It goes to the modern candy shops and kitchens of today.",
+          "start": 145.22,
+          "end": 149.14,
+          "subs": {
+            "vi": "Hành trình đó đến những tiệm kẹo và nhà bếp hiện đại ngày nay."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-28",
+          "text": "Over the centuries, people have found new and delicious ways to enjoy cacao.",
+          "start": 149.93,
+          "end": 155.31,
+          "subs": {
+            "vi": "Qua nhiều thế kỷ, con người đã tìm ra những cách mới và ngon để thưởng thức ca cao."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-29",
+          "text": "Today, we enjoy a fine chocolate bar, a warm cup of cocoa, or chocolate cake.",
+          "start": 156.1,
+          "end": 161.98,
+          "subs": {
+            "vi": "Ngày nay, ta thưởng thức một thanh sô cô la ngon, một tách ca cao ấm, hay một chiếc bánh sô cô la."
+          }
+        },
+        {
+          "id": "a2-16-chocolate-30",
+          "text": "In each case, we are a part of the sweet history of chocolate.",
+          "start": 162.77,
+          "end": 167.0,
+          "subs": {
+            "vi": "Trong mọi trường hợp, chúng ta đều là một phần của lịch sử ngọt ngào của sô cô la."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "A2",
+      "vocab": [
+        {
+          "word": "delicious",
+          "meaning": "ngon",
+          "ipa": "/dɪˈlɪʃəs/",
+          "example": "Many people love a delicious dessert"
+        },
+        {
+          "word": "dessert",
+          "meaning": "món tráng miệng",
+          "ipa": "/dɪˈzɜːt/",
+          "example": "Chocolate is a dessert that many people love"
+        },
+        {
+          "word": "wonder",
+          "meaning": "tự hỏi",
+          "ipa": "/ˈwʌndə/",
+          "example": "You wondered where chocolate comes from"
+        },
+        {
+          "word": "plant",
+          "meaning": "cây, thực vật",
+          "ipa": "/plɑːnt/",
+          "example": "A plant called the cacao tree makes pods"
+        },
+        {
+          "word": "pod",
+          "meaning": "quả, vỏ quả",
+          "ipa": "/pɒd/",
+          "example": "The cacao tree makes large pods"
+        },
+        {
+          "word": "cocoa",
+          "meaning": "ca cao (bột, đồ uống)",
+          "ipa": "/ˈkəʊkəʊ/",
+          "example": "People enjoy a warm cup of cocoa"
+        },
+        {
+          "word": "ancient",
+          "meaning": "cổ xưa",
+          "ipa": "/ˈeɪnʃənt/",
+          "example": "The story begins with the ancient people"
+        },
+        {
+          "word": "grind",
+          "meaning": "nghiền",
+          "ipa": "/ɡraɪnd/",
+          "example": "They would grind the beans and mix them"
+        },
+        {
+          "word": "mix",
+          "meaning": "trộn",
+          "ipa": "/mɪks/",
+          "example": "The Aztecs would mix the beans with water"
+        },
+        {
+          "word": "chili",
+          "meaning": "ớt",
+          "ipa": "/ˈtʃɪli/",
+          "example": "They would mix them with chili peppers"
+        },
+        {
+          "word": "bitter",
+          "meaning": "đắng",
+          "ipa": "/ˈbɪtə/",
+          "example": "They added spices to make a bitter drink"
+        },
+        {
+          "word": "explorer",
+          "meaning": "nhà thám hiểm",
+          "ipa": "/ɪkˈsplɔːrə/",
+          "example": "Explorers from Spain came to South America"
+        },
+        {
+          "word": "local",
+          "meaning": "địa phương, bản địa",
+          "ipa": "/ˈləʊkl/",
+          "example": "They learned about cacao from the local people"
+        },
+        {
+          "word": "sugar",
+          "meaning": "đường",
+          "ipa": "/ˈʃʊɡə/",
+          "example": "They added sugar to make it sweet"
+        },
+        {
+          "word": "factory",
+          "meaning": "nhà máy",
+          "ipa": "/ˈfæktəri/",
+          "example": "People make chocolate in factories today"
+        },
+        {
+          "word": "process",
+          "meaning": "quy trình",
+          "ipa": "/ˈprəʊses/",
+          "example": "The process is similar to the old ways"
+        },
+        {
+          "word": "ingredient",
+          "meaning": "nguyên liệu",
+          "ipa": "/ɪnˈɡriːdiənt/",
+          "example": "They mix cacao beans with other ingredients"
+        },
+        {
+          "word": "shape",
+          "meaning": "tạo hình",
+          "ipa": "/ʃeɪp/",
+          "example": "Then the chocolate is shaped into bars"
+        },
+        {
+          "word": "thick",
+          "meaning": "đặc, dày",
+          "ipa": "/θɪk/",
+          "example": "People enjoy a thick drink with spices"
+        },
+        {
+          "word": "unique",
+          "meaning": "độc đáo",
+          "ipa": "/juːˈniːk/",
+          "example": "People enjoy a unique type of chocolate"
+        },
+        {
+          "word": "slightly",
+          "meaning": "hơi, một chút",
+          "ipa": "/ˈslaɪtli/",
+          "example": "It has a slightly bitter taste"
+        },
+        {
+          "word": "journey",
+          "meaning": "hành trình",
+          "ipa": "/ˈdʒɜːni/",
+          "example": "The history of chocolate is a journey"
+        },
+        {
+          "word": "all over the world",
+          "meaning": "trên khắp thế giới",
+          "ipa": "/ɔːl ˈəʊvə ðə wɜːld/",
+          "example": "Many people love chocolate all over the world"
+        },
+        {
+          "word": "such as",
+          "meaning": "chẳng hạn như",
+          "ipa": "/ˈsʌtʃ əz/",
+          "example": "People like types such as milk chocolate"
+        },
+        {
+          "word": "begin to",
+          "meaning": "bắt đầu (làm gì)",
+          "ipa": "/bɪˈɡɪn tuː/",
+          "example": "People in Spain began to make the drink"
+        },
+        {
+          "word": "come from",
+          "meaning": "đến từ",
+          "ipa": "/kʌm frɒm/",
+          "example": "Chocolate comes from the cacao tree"
+        },
+        {
+          "word": "the first to",
+          "meaning": "người đầu tiên (làm gì)",
+          "ipa": "/ðə fɜːst tuː/",
+          "example": "The Aztecs were the first to use cacao"
+        },
+        {
+          "word": "a type of",
+          "meaning": "một loại",
+          "ipa": "/ə taɪp əv/",
+          "example": "Matcha is a type of green tea"
+        },
+        {
+          "word": "a mix of",
+          "meaning": "sự pha trộn của",
+          "ipa": "/ə mɪks əv/",
+          "example": "Matcha chocolate is a mix of white chocolate"
+        },
+        {
+          "word": "be made with",
+          "meaning": "được làm từ, được làm với",
+          "ipa": "/bi meɪd wɪð/",
+          "example": "The drink is made with chocolate and spices"
+        },
+        {
+          "word": "over the centuries",
+          "meaning": "qua nhiều thế kỷ",
+          "ipa": "/ˈəʊvə ðə ˈsentʃəriz/",
+          "example": "Over the centuries, people have found delicious ways"
+        },
+        {
+          "word": "cacao tree",
+          "meaning": "cây ca cao",
+          "ipa": "/kəˈkaʊ triː/",
+          "example": "The cacao tree grows in hot, rainy places"
+        },
+        {
+          "word": "cacao bean",
+          "meaning": "hạt ca cao",
+          "ipa": "/kəˈkaʊ biːn/",
+          "example": "They would grind the cacao beans"
+        },
+        {
+          "word": "matcha",
+          "meaning": "bột trà xanh matcha",
+          "ipa": "/ˈmætʃə/",
+          "example": "People in Japan enjoy matcha chocolate"
+        },
+        {
+          "word": "Mexican hot chocolate",
+          "meaning": "sô cô la nóng kiểu Mexico",
+          "ipa": "/ˈmeksɪkən hɒt ˈtʃɒklət/",
+          "example": "People in Mexico enjoy Mexican hot chocolate"
+        },
+        {
+          "word": "milk chocolate",
+          "meaning": "sô cô la sữa",
+          "ipa": "/mɪlk ˈtʃɒklət/",
+          "example": "People like milk chocolate and dark chocolate"
+        },
+        {
+          "word": "dark chocolate",
+          "meaning": "sô cô la đen",
+          "ipa": "/dɑːk ˈtʃɒklət/",
+          "example": "People also like to eat dark chocolate"
+        },
+        {
+          "word": "white chocolate",
+          "meaning": "sô cô la trắng",
+          "ipa": "/waɪt ˈtʃɒklət/",
+          "example": "Matcha chocolate has white chocolate and matcha"
+        },
+        {
+          "word": "cinnamon",
+          "meaning": "quế",
+          "ipa": "/ˈsɪnəmən/",
+          "example": "People make a drink with spices like cinnamon"
+        },
+        {
+          "word": "brownie",
+          "meaning": "bánh brownie",
+          "ipa": "/ˈbraʊni/",
+          "example": "People also like to eat chocolate brownies"
+        },
+        {
+          "word": "rainforest",
+          "meaning": "rừng mưa nhiệt đới",
+          "ipa": "/ˈreɪnfɒrɪst/",
+          "example": "The journey begins in the ancient rainforests"
+        }
+      ]
+    },
+    {
+      "id": "a2-17-freetime",
+      "kind": "static",
+      "title": "Lesson A2-17 : Freetime",
+      "langId": "en",
+      "createdAt": 1796095785767,
+      "audioUrl": "lessons/voa/a2-17-freetime.mp3",
+      "duration": 181.728,
+      "sentences": [
+        {
+          "id": "a2-17-freetime-1",
+          "text": "Free time is special, because it is the time when we do what we like.",
+          "start": 0.0,
+          "end": 5.05,
+          "subs": {
+            "vi": "Thời gian rảnh rất đặc biệt, vì đó là lúc chúng ta làm điều mình thích."
+          }
+        },
+        {
+          "id": "a2-17-freetime-2",
+          "text": "It is different for everyone, but we all love it.",
+          "start": 5.83,
+          "end": 9.61,
+          "subs": {
+            "vi": "Nó khác nhau với mỗi người, nhưng ai cũng yêu thích nó."
+          }
+        },
+        {
+          "id": "a2-17-freetime-3",
+          "text": "There are many ways to spend free time, such as playing sport or going to the park.",
+          "start": 10.39,
+          "end": 16.21,
+          "subs": {
+            "vi": "Có nhiều cách để dành thời gian rảnh, chẳng hạn như chơi thể thao hoặc đi công viên."
+          }
+        },
+        {
+          "id": "a2-17-freetime-4",
+          "text": "In this lesson, we talk about some of these ways to enjoy free time.",
+          "start": 16.99,
+          "end": 22.06,
+          "subs": {
+            "vi": "Trong bài này, chúng ta nói về một số cách để tận hưởng thời gian rảnh."
+          }
+        },
+        {
+          "id": "a2-17-freetime-5",
+          "text": "Some people take part in outdoor activities, like camping in the countryside.",
+          "start": 22.85,
+          "end": 28.33,
+          "subs": {
+            "vi": "Một số người tham gia các hoạt động ngoài trời, như cắm trại ở vùng quê."
+          }
+        },
+        {
+          "id": "a2-17-freetime-6",
+          "text": "They might also go for a bike ride on a sunny day.",
+          "start": 29.11,
+          "end": 33.2,
+          "subs": {
+            "vi": "Họ cũng có thể đạp xe vào một ngày nắng."
+          }
+        },
+        {
+          "id": "a2-17-freetime-7",
+          "text": "These activities help them to relax and enjoy nature.",
+          "start": 33.98,
+          "end": 38.26,
+          "subs": {
+            "vi": "Những hoạt động này giúp họ thư giãn và tận hưởng thiên nhiên."
+          }
+        },
+        {
+          "id": "a2-17-freetime-8",
+          "text": "Some people also like to go for a walk in the morning or evening.",
+          "start": 39.05,
+          "end": 43.83,
+          "subs": {
+            "vi": "Một số người cũng thích đi dạo vào buổi sáng hoặc buổi tối."
+          }
+        },
+        {
+          "id": "a2-17-freetime-9",
+          "text": "It can be a great way to start the day or end it.",
+          "start": 44.62,
+          "end": 48.58,
+          "subs": {
+            "vi": "Đó có thể là một cách tuyệt vời để bắt đầu một ngày hoặc kết thúc nó."
+          }
+        },
+        {
+          "id": "a2-17-freetime-10",
+          "text": "A visit to the beach can also be a lot of fun.",
+          "start": 49.37,
+          "end": 53.07,
+          "subs": {
+            "vi": "Một chuyến đi biển cũng có thể rất vui."
+          }
+        },
+        {
+          "id": "a2-17-freetime-11",
+          "text": "You can swim, build sand castles, or just enjoy the sun.",
+          "start": 53.86,
+          "end": 58.73,
+          "subs": {
+            "vi": "Bạn có thể bơi, xây lâu đài cát hoặc chỉ tận hưởng ánh nắng."
+          }
+        },
+        {
+          "id": "a2-17-freetime-12",
+          "text": "Many people also like to spend time with others in their free time.",
+          "start": 59.52,
+          "end": 64.49,
+          "subs": {
+            "vi": "Nhiều người cũng thích dành thời gian với người khác trong lúc rảnh."
+          }
+        },
+        {
+          "id": "a2-17-freetime-13",
+          "text": "They might go out for a drink with friends or go to a party.",
+          "start": 65.28,
+          "end": 69.77,
+          "subs": {
+            "vi": "Họ có thể đi uống nước với bạn bè hoặc đi dự tiệc."
+          }
+        },
+        {
+          "id": "a2-17-freetime-14",
+          "text": "It is a good way to meet new people and have fun.",
+          "start": 70.56,
+          "end": 74.36,
+          "subs": {
+            "vi": "Đó là một cách hay để gặp gỡ người mới và vui chơi."
+          }
+        },
+        {
+          "id": "a2-17-freetime-15",
+          "text": "Other social activities are going to the cinema to watch a movie or going shopping together.",
+          "start": 75.14,
+          "end": 81.17,
+          "subs": {
+            "vi": "Các hoạt động giao lưu khác là đi xem phim ở rạp hoặc cùng đi mua sắm."
+          }
+        },
+        {
+          "id": "a2-17-freetime-16",
+          "text": "Some people also like to visit their friends in their homes.",
+          "start": 81.96,
+          "end": 86.33,
+          "subs": {
+            "vi": "Một số người cũng thích đến thăm bạn bè tại nhà của họ."
+          }
+        },
+        {
+          "id": "a2-17-freetime-17",
+          "text": "Sports and games are a big part of free time for many people.",
+          "start": 87.12,
+          "end": 91.81,
+          "subs": {
+            "vi": "Thể thao và trò chơi là một phần lớn của thời gian rảnh với nhiều người."
+          }
+        },
+        {
+          "id": "a2-17-freetime-18",
+          "text": "Some people love to play sport, such as football or tennis.",
+          "start": 92.59,
+          "end": 97.47,
+          "subs": {
+            "vi": "Một số người thích chơi thể thao, chẳng hạn như bóng đá hoặc quần vợt."
+          }
+        },
+        {
+          "id": "a2-17-freetime-19",
+          "text": "It is a good way to stay healthy and have fun.",
+          "start": 98.26,
+          "end": 101.96,
+          "subs": {
+            "vi": "Đó là một cách hay để giữ sức khỏe và vui chơi."
+          }
+        },
+        {
+          "id": "a2-17-freetime-20",
+          "text": "Other people might enjoy playing computer games in their free time.",
+          "start": 102.74,
+          "end": 107.38,
+          "subs": {
+            "vi": "Những người khác có thể thích chơi trò chơi điện tử trong thời gian rảnh."
+          }
+        },
+        {
+          "id": "a2-17-freetime-21",
+          "text": "This can be a fun way to relax and enjoy your free time.",
+          "start": 108.17,
+          "end": 112.64,
+          "subs": {
+            "vi": "Đây có thể là một cách vui để thư giãn và tận hưởng thời gian rảnh của bạn."
+          }
+        },
+        {
+          "id": "a2-17-freetime-22",
+          "text": "You can also watch a sporting match, and it is exciting to cheer for your favourite team.",
+          "start": 113.42,
+          "end": 119.48,
+          "subs": {
+            "vi": "Bạn cũng có thể xem một trận đấu thể thao, và thật hào hứng khi cổ vũ đội yêu thích của mình."
+          }
+        },
+        {
+          "id": "a2-17-freetime-23",
+          "text": "Hobbies are fun things we do in our free time.",
+          "start": 120.26,
+          "end": 124.13,
+          "subs": {
+            "vi": "Sở thích là những điều vui mà chúng ta làm lúc rảnh."
+          }
+        },
+        {
+          "id": "a2-17-freetime-24",
+          "text": "Some people like painting or growing plants in a garden.",
+          "start": 124.92,
+          "end": 129.13,
+          "subs": {
+            "vi": "Một số người thích vẽ tranh hoặc trồng cây trong vườn."
+          }
+        },
+        {
+          "id": "a2-17-freetime-25",
+          "text": "Some people enjoy learning new words in a different language.",
+          "start": 129.91,
+          "end": 134.43,
+          "subs": {
+            "vi": "Một số người thích học từ mới trong một ngôn ngữ khác."
+          }
+        },
+        {
+          "id": "a2-17-freetime-26",
+          "text": "Hobbies can make us feel good and help us learn new things.",
+          "start": 135.22,
+          "end": 139.64,
+          "subs": {
+            "vi": "Sở thích có thể khiến chúng ta thấy vui và giúp chúng ta học điều mới."
+          }
+        },
+        {
+          "id": "a2-17-freetime-27",
+          "text": "Some people prefer relaxing activities, such as listening to music or watching TV.",
+          "start": 140.42,
+          "end": 146.67,
+          "subs": {
+            "vi": "Một số người thích các hoạt động thư giãn, chẳng hạn như nghe nhạc hoặc xem TV."
+          }
+        },
+        {
+          "id": "a2-17-freetime-28",
+          "text": "These activities can be a good way to relax after a long day.",
+          "start": 147.46,
+          "end": 152.19,
+          "subs": {
+            "vi": "Những hoạt động này có thể là cách hay để thư giãn sau một ngày dài."
+          }
+        },
+        {
+          "id": "a2-17-freetime-29",
+          "text": "Some people might also go to the park and read a book.",
+          "start": 152.98,
+          "end": 157.21,
+          "subs": {
+            "vi": "Một số người cũng có thể đến công viên và đọc sách."
+          }
+        },
+        {
+          "id": "a2-17-freetime-30",
+          "text": "It is a quiet and peaceful way to spend your free time.",
+          "start": 157.99,
+          "end": 162.15,
+          "subs": {
+            "vi": "Đó là một cách yên tĩnh và bình yên để dành thời gian rảnh."
+          }
+        },
+        {
+          "id": "a2-17-freetime-31",
+          "text": "Whether you like camping, sport, or watching TV, the important thing is to enjoy yourself.",
+          "start": 162.94,
+          "end": 169.69,
+          "subs": {
+            "vi": "Dù bạn thích cắm trại, chơi thể thao hay xem TV, điều quan trọng là bạn tận hưởng và vui vẻ."
+          }
+        },
+        {
+          "id": "a2-17-freetime-32",
+          "text": "Make sure you spend your free time in a way that makes you happy.",
+          "start": 170.47,
+          "end": 174.97,
+          "subs": {
+            "vi": "Hãy đảm bảo bạn dùng thời gian rảnh theo cách khiến bạn hạnh phúc."
+          }
+        },
+        {
+          "id": "a2-17-freetime-33",
+          "text": "Remember, it is not what you do, but how much you enjoy it that matters.",
+          "start": 175.75,
+          "end": 180.94,
+          "subs": {
+            "vi": "Hãy nhớ, quan trọng không phải bạn làm gì, mà là bạn thích nó đến mức nào."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "A2",
+      "vocab": [
+        {
+          "word": "special",
+          "meaning": "đặc biệt",
+          "ipa": "/ˈspeʃl/",
+          "example": "We all love special free time"
+        },
+        {
+          "word": "outdoor",
+          "meaning": "ngoài trời",
+          "ipa": "/ˈaʊtdɔː/",
+          "example": "People enjoy outdoor activities in free time"
+        },
+        {
+          "word": "countryside",
+          "meaning": "vùng quê",
+          "ipa": "/ˈkʌntrisaɪd/",
+          "example": "People go camping in the countryside"
+        },
+        {
+          "word": "relax",
+          "meaning": "thư giãn",
+          "ipa": "/rɪˈlæks/",
+          "example": "These activities help them to relax"
+        },
+        {
+          "word": "nature",
+          "meaning": "thiên nhiên",
+          "ipa": "/ˈneɪtʃə/",
+          "example": "They enjoy nature on a sunny day"
+        },
+        {
+          "word": "sunny",
+          "meaning": "có nắng",
+          "ipa": "/ˈsʌni/",
+          "example": "We enjoy the sun on a sunny day"
+        },
+        {
+          "word": "social",
+          "meaning": "giao lưu, xã hội",
+          "ipa": "/ˈsəʊʃl/",
+          "example": "Other social activities are going to the cinema"
+        },
+        {
+          "word": "cinema",
+          "meaning": "rạp chiếu phim",
+          "ipa": "/ˈsɪnəmə/",
+          "example": "We go to the cinema together"
+        },
+        {
+          "word": "healthy",
+          "meaning": "khỏe mạnh",
+          "ipa": "/ˈhelθi/",
+          "example": "Playing sport can help us stay healthy"
+        },
+        {
+          "word": "match",
+          "meaning": "trận đấu",
+          "ipa": "/mætʃ/",
+          "example": "Many people watch a match in person"
+        },
+        {
+          "word": "exciting",
+          "meaning": "thú vị, hào hứng",
+          "ipa": "/ɪkˈsaɪtɪŋ/",
+          "example": "A sporting match can be very exciting"
+        },
+        {
+          "word": "cheer",
+          "meaning": "cổ vũ",
+          "ipa": "/tʃɪə/",
+          "example": "It is exciting to cheer for the team"
+        },
+        {
+          "word": "favourite",
+          "meaning": "yêu thích",
+          "ipa": "/ˈfeɪvərɪt/",
+          "example": "You can cheer for your favourite team"
+        },
+        {
+          "word": "hobby",
+          "meaning": "sở thích",
+          "ipa": "/ˈhɒbi/",
+          "example": "Hobbies help us learn new things"
+        },
+        {
+          "word": "painting",
+          "meaning": "vẽ tranh",
+          "ipa": "/ˈpeɪntɪŋ/",
+          "example": "Some people like painting in a garden"
+        },
+        {
+          "word": "garden",
+          "meaning": "vườn",
+          "ipa": "/ˈɡɑːdn/",
+          "example": "Some people like growing plants in a garden"
+        },
+        {
+          "word": "prefer",
+          "meaning": "thích hơn",
+          "ipa": "/prɪˈfɜː/",
+          "example": "Some people prefer relaxing activities, like music"
+        },
+        {
+          "word": "language",
+          "meaning": "ngôn ngữ",
+          "ipa": "/ˈlæŋɡwɪdʒ/",
+          "example": "Some people enjoy learning a different language"
+        },
+        {
+          "word": "quiet",
+          "meaning": "yên tĩnh",
+          "ipa": "/ˈkwaɪət/",
+          "example": "They enjoy a quiet and peaceful day"
+        },
+        {
+          "word": "peaceful",
+          "meaning": "bình yên",
+          "ipa": "/ˈpiːsfl/",
+          "example": "They spend a peaceful day in the park"
+        },
+        {
+          "word": "matter",
+          "meaning": "quan trọng, có ý nghĩa",
+          "ipa": "/ˈmætə/",
+          "example": "How much you enjoy it matters"
+        },
+        {
+          "word": "visit",
+          "meaning": "thăm",
+          "ipa": "/ˈvɪzɪt/",
+          "example": "Some people visit friends in their homes"
+        },
+        {
+          "word": "party",
+          "meaning": "bữa tiệc",
+          "ipa": "/ˈpɑːti/",
+          "example": "They might go to a party with friends"
+        },
+        {
+          "word": "such as",
+          "meaning": "chẳng hạn như",
+          "ipa": "/ˈsʌtʃ əz/",
+          "example": "People play sport, such as football or tennis"
+        },
+        {
+          "word": "make sure",
+          "meaning": "đảm bảo, chắc chắn",
+          "ipa": "/meɪk ʃɔː/",
+          "example": "Make sure you enjoy your free time"
+        },
+        {
+          "word": "start the day",
+          "meaning": "bắt đầu ngày mới",
+          "ipa": "/stɑːt ðə deɪ/",
+          "example": "A walk can start the day"
+        },
+        {
+          "word": "take part in",
+          "meaning": "tham gia",
+          "ipa": "/teɪk pɑːt ɪn/",
+          "example": "Some people take part in outdoor activities"
+        },
+        {
+          "word": "free time",
+          "meaning": "thời gian rảnh",
+          "ipa": "/friː taɪm/",
+          "example": "We all love our free time"
+        },
+        {
+          "word": "go for a walk",
+          "meaning": "đi dạo",
+          "ipa": "/ɡəʊ fər ə wɔːk/",
+          "example": "People like to go for a walk"
+        },
+        {
+          "word": "a lot of fun",
+          "meaning": "rất vui",
+          "ipa": "/ə lɒt əv fʌn/",
+          "example": "The beach can be a lot of fun"
+        },
+        {
+          "word": "a good way to",
+          "meaning": "một cách hay để",
+          "ipa": "/ə ɡʊd weɪ tuː/",
+          "example": "It is a good way to meet people"
+        },
+        {
+          "word": "spend time with",
+          "meaning": "dành thời gian với",
+          "ipa": "/spend taɪm wɪð/",
+          "example": "Many people like to spend time with others"
+        },
+        {
+          "word": "outdoor activity",
+          "meaning": "hoạt động ngoài trời",
+          "ipa": "/ˈaʊtdɔːr ækˈtɪvəti/",
+          "example": "Outdoor activities help people relax and enjoy nature"
+        },
+        {
+          "word": "social activity",
+          "meaning": "hoạt động giao lưu",
+          "ipa": "/ˈsəʊʃl ækˈtɪvəti/",
+          "example": "Social activities help people meet new people"
+        },
+        {
+          "word": "camping",
+          "meaning": "cắm trại",
+          "ipa": "/ˈkæmpɪŋ/",
+          "example": "They might go camping in the countryside"
+        },
+        {
+          "word": "bike ride",
+          "meaning": "chuyến đạp xe",
+          "ipa": "/baɪk raɪd/",
+          "example": "They might go for a bike ride"
+        },
+        {
+          "word": "sand castle",
+          "meaning": "lâu đài cát",
+          "ipa": "/sænd ˈkɑːsl/",
+          "example": "You can build sand castles on the beach"
+        },
+        {
+          "word": "sporting match",
+          "meaning": "trận đấu thể thao",
+          "ipa": "/ˈspɔːtɪŋ mætʃ/",
+          "example": "You can watch a sporting match on TV"
+        },
+        {
+          "word": "computer game",
+          "meaning": "trò chơi điện tử",
+          "ipa": "/kəmˈpjuːtə ɡeɪm/",
+          "example": "Other people might enjoy playing computer games"
+        },
+        {
+          "word": "favourite team",
+          "meaning": "đội yêu thích",
+          "ipa": "/ˈfeɪvərɪt tiːm/",
+          "example": "People watch their favourite team on TV"
+        },
+        {
+          "word": "football",
+          "meaning": "bóng đá",
+          "ipa": "/ˈfʊtbɔːl/",
+          "example": "Some people love to play football"
+        },
+        {
+          "word": "tennis",
+          "meaning": "quần vợt",
+          "ipa": "/ˈtenɪs/",
+          "example": "Some people love to play tennis"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,952 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park",
+      "kind": "static",
+      "title": "CAM 19 - Test 1 - Part 1: School Visits to a Nature Park",
+      "langId": "en",
+      "createdAt": 1796097068661,
+      "audioUrl": "lessons/voa/cam-19-test-1-part-1-school-visits-to-a-nature-park.mp3",
+      "duration": 249.350408,
+      "sentences": [
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-1",
+          "text": "Okay. What would you like to know?",
+          "start": 0.0,
+          "end": 3.52,
+          "subs": {
+            "vi": "Được rồi. Bạn muốn biết điều gì?"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-2",
+          "text": "Well, I'm new to this area,",
+          "start": 3.94,
+          "end": 6.72,
+          "subs": {
+            "vi": "À, tôi mới làm quen với khu vực này,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-3",
+          "text": "so perhaps you could tell me something about the park first, please.",
+          "start": 6.94,
+          "end": 11.04,
+          "subs": {
+            "vi": "nên có lẽ bạn có thể cho tôi biết đôi điều về công viên trước, được không?"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-4",
+          "text": "Of course.",
+          "start": 11.06,
+          "end": 12.1,
+          "subs": {
+            "vi": "Tất nhiên rồi."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-5",
+          "text": "Altogether the park covers 170 acres,",
+          "start": 13.38,
+          "end": 16.66,
+          "subs": {
+            "vi": "Tổng cộng công viên rộng 170 mẫu Anh,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-6",
+          "text": "that's 69 hectares.",
+          "start": 16.78,
+          "end": 19.2,
+          "subs": {
+            "vi": "tức là 69 héc-ta."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-7",
+          "text": "There are three main types of habitat:",
+          "start": 19.76,
+          "end": 22.5,
+          "subs": {
+            "vi": "Có ba loại môi trường sống chính:"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-8",
+          "text": "wetland, grassland and woodland.",
+          "start": 22.7,
+          "end": 25.4,
+          "subs": {
+            "vi": "đất ngập nước, đồng cỏ và rừng cây."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-9",
+          "text": "The woods are well established and varied,",
+          "start": 25.4,
+          "end": 29.09,
+          "subs": {
+            "vi": "Các khu rừng đã hình thành lâu đời và đa dạng,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-10",
+          "text": "with an oak plantation, and other areas of mixed species.",
+          "start": 29.09,
+          "end": 33.5,
+          "subs": {
+            "vi": "với một khu rừng sồi trồng, và các khu vực khác có nhiều loài cây hỗn hợp."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-11",
+          "text": "Right.",
+          "start": 33.64,
+          "end": 34.46,
+          "subs": {
+            "vi": "Vâng."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-12",
+          "text": "The wetland is quite varied, too.",
+          "start": 34.62,
+          "end": 37.22,
+          "subs": {
+            "vi": "Vùng đất ngập nước cũng khá đa dạng."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-13",
+          "text": "The original farmland was dug up around 40 years ago to extract gravel.",
+          "start": 37.36,
+          "end": 43.18,
+          "subs": {
+            "vi": "Đất nông nghiệp ban đầu đã bị đào lên khoảng 40 năm trước để khai thác sỏi."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-14",
+          "text": "Once this work was completed,",
+          "start": 43.58,
+          "end": 45.84,
+          "subs": {
+            "vi": "Khi công việc này hoàn thành,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-15",
+          "text": "the gravel pits filled with water, forming the two large lakes.",
+          "start": 45.86,
+          "end": 50.24,
+          "subs": {
+            "vi": "các hố sỏi chứa đầy nước, tạo thành hai hồ lớn."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-16",
+          "text": "There are also several smaller ones, ponds and a stream that flows through the park.",
+          "start": 50.24,
+          "end": 57.74,
+          "subs": {
+            "vi": "Ngoài ra còn có vài hồ nhỏ hơn, các ao và một con suối chảy qua công viên."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-17",
+          "text": "Okay, so I suppose with these different habitats there's quite a variety of wildlife.",
+          "start": 58.26,
+          "end": 65.2,
+          "subs": {
+            "vi": "Vậy tôi đoán với các môi trường sống khác nhau như vậy thì động vật hoang dã khá phong phú."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-18",
+          "text": "There certainly is.",
+          "start": 65.2,
+          "end": 66.95,
+          "subs": {
+            "vi": "Chắc chắn là vậy."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-19",
+          "text": "A lot of different species of birds and insects,",
+          "start": 66.95,
+          "end": 70.96,
+          "subs": {
+            "vi": "Có rất nhiều loài chim và côn trùng khác nhau,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-20",
+          "text": "and also animals like deer and rabbits.",
+          "start": 70.96,
+          "end": 74.5,
+          "subs": {
+            "vi": "và cả các loài động vật như hươu và thỏ."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-21",
+          "text": "And I understand you organise educational visits for school parties.",
+          "start": 74.52,
+          "end": 79.4,
+          "subs": {
+            "vi": "Và tôi hiểu là bạn tổ chức các chuyến tham quan mang tính giáo dục cho đoàn học sinh."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-22",
+          "text": "That's right.",
+          "start": 79.4,
+          "end": 80.98,
+          "subs": {
+            "vi": "Đúng vậy."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-23",
+          "text": "We can organise a wide range of activities and adapt them to suit all ages.",
+          "start": 81.3,
+          "end": 87.28,
+          "subs": {
+            "vi": "Chúng tôi có thể tổ chức nhiều hoạt động và điều chỉnh để phù hợp mọi lứa tuổi."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-24",
+          "text": "Can you give me some examples of the activities?",
+          "start": 87.36,
+          "end": 90.58,
+          "subs": {
+            "vi": "Bạn có thể cho tôi vài ví dụ về các hoạt động không?"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-25",
+          "text": "Well, one focus is on science,",
+          "start": 90.84,
+          "end": 93.94,
+          "subs": {
+            "vi": "À, một trọng tâm là khoa học,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-26",
+          "text": "where we help children to discover and study plants, trees and insects.",
+          "start": 93.94,
+          "end": 99.24,
+          "subs": {
+            "vi": "nơi chúng tôi giúp trẻ khám phá và tìm hiểu cây cối, cây gỗ và côn trùng."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-27",
+          "text": "They also collect and analyse data about the things they see.",
+          "start": 99.64,
+          "end": 104.5,
+          "subs": {
+            "vi": "Các em cũng thu thập và phân tích dữ liệu về những thứ mình thấy."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-28",
+          "text": "Another focus is on geography.",
+          "start": 104.5,
+          "end": 107.92,
+          "subs": {
+            "vi": "Một trọng tâm khác là địa lý."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-29",
+          "text": "The park is a great environment to learn and practise reading a map",
+          "start": 108.3,
+          "end": 113.24,
+          "subs": {
+            "vi": "Công viên là môi trường tuyệt vời để học và luyện tập đọc bản đồ"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-30",
+          "text": "and using a compass to navigate around the park.",
+          "start": 113.24,
+          "end": 117.28,
+          "subs": {
+            "vi": "và dùng la bàn để đi lại quanh công viên."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-31",
+          "text": "Do you do anything connected with history?",
+          "start": 117.88,
+          "end": 120.96,
+          "subs": {
+            "vi": "Bạn có làm điều gì liên quan đến lịch sử không?"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-32",
+          "text": "Yes, we do.",
+          "start": 121.2,
+          "end": 122.64,
+          "subs": {
+            "vi": "Có, chúng tôi có."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-33",
+          "text": "For instance, the children can explore how the use of the land has changed over time.",
+          "start": 122.74,
+          "end": 129.18,
+          "subs": {
+            "vi": "Chẳng hạn, trẻ có thể tìm hiểu việc sử dụng đất đã thay đổi như thế nào theo thời gian."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-34",
+          "text": "Then there's leisure and tourism.",
+          "start": 129.32,
+          "end": 131.3,
+          "subs": {
+            "vi": "Rồi còn có giải trí và du lịch."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-35",
+          "text": "That focuses on your visitors, I would imagine.",
+          "start": 131.3,
+          "end": 135.52,
+          "subs": {
+            "vi": "Tôi đoán phần đó tập trung vào du khách của bạn."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-36",
+          "text": "Yes, mostly.",
+          "start": 135.52,
+          "end": 137.0,
+          "subs": {
+            "vi": "Vâng, chủ yếu là vậy."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-37",
+          "text": "The children find out about them,",
+          "start": 137.0,
+          "end": 139.68,
+          "subs": {
+            "vi": "Các em tìm hiểu về họ,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-38",
+          "text": "their requirements, the problems they may cause and how we manage these.",
+          "start": 139.68,
+          "end": 144.78,
+          "subs": {
+            "vi": "nhu cầu của họ, các vấn đề họ có thể gây ra và cách chúng tôi xử lý những điều đó."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-39",
+          "text": "And another subject we cover is music:",
+          "start": 144.78,
+          "end": 148.74,
+          "subs": {
+            "vi": "Và một môn khác chúng tôi dạy là âm nhạc:"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-40",
+          "text": "here the children experiment with natural materials to create sounds",
+          "start": 148.74,
+          "end": 154.48,
+          "subs": {
+            "vi": "ở đây các em thử nghiệm với vật liệu tự nhiên để tạo ra âm thanh"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-41",
+          "text": "and explore rhythm and tempo.",
+          "start": 154.48,
+          "end": 156.92,
+          "subs": {
+            "vi": "và khám phá nhịp điệu và nhịp độ."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-42",
+          "text": "That must be fun!",
+          "start": 156.92,
+          "end": 158.7,
+          "subs": {
+            "vi": "Chắc là vui lắm!"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-43",
+          "text": "Most children really enjoy it.",
+          "start": 158.84,
+          "end": 161.12,
+          "subs": {
+            "vi": "Hầu hết trẻ rất thích."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-44",
+          "text": "And of course, all the activities are educational, too.",
+          "start": 161.12,
+          "end": 167.0,
+          "subs": {
+            "vi": "Và tất nhiên, mọi hoạt động cũng đều mang tính giáo dục."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-45",
+          "text": "Learning outside the classroom encourages children to be creative,",
+          "start": 167.34,
+          "end": 172.1,
+          "subs": {
+            "vi": "Học bên ngoài lớp học khuyến khích trẻ sáng tạo,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-46",
+          "text": "and to explore and discover for themselves.",
+          "start": 172.1,
+          "end": 175.64,
+          "subs": {
+            "vi": "và tự khám phá, tự tìm hiểu."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-47",
+          "text": "I would imagine they get a sense of freedom that might not be a normal part of their lives.",
+          "start": 175.78,
+          "end": 182.14,
+          "subs": {
+            "vi": "Tôi đoán các em có cảm giác tự do mà có thể không phải là một phần bình thường trong cuộc sống của các em."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-48",
+          "text": "That's right.",
+          "start": 182.14,
+          "end": 182.86,
+          "subs": {
+            "vi": "Đúng vậy."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-49",
+          "text": "And very often the children discover that they can do things they didn't know they could do,",
+          "start": 182.86,
+          "end": 189.02,
+          "subs": {
+            "vi": "Và rất thường các em phát hiện mình làm được những việc mà trước đó không biết mình làm được,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-50",
+          "text": "and they develop new skills.",
+          "start": 189.02,
+          "end": 191.52,
+          "subs": {
+            "vi": "và các em phát triển kỹ năng mới."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-51",
+          "text": "This gives them greater self-confidence.",
+          "start": 192.02,
+          "end": 194.64,
+          "subs": {
+            "vi": "Điều này mang lại cho các em sự tự tin lớn hơn."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-52",
+          "text": "It sounds great.",
+          "start": 194.9,
+          "end": 196.42,
+          "subs": {
+            "vi": "Nghe tuyệt quá."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-53",
+          "text": "So, what about the practical side of it?",
+          "start": 196.98,
+          "end": 200.85,
+          "subs": {
+            "vi": "Vậy còn phần thực tế thì sao?"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-54",
+          "text": "How much does it cost for a full-day visit?",
+          "start": 200.85,
+          "end": 204.26,
+          "subs": {
+            "vi": "Một chuyến thăm cả ngày tốn bao nhiêu?"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-55",
+          "text": "We would expect to bring between 30 and 40 children.",
+          "start": 204.42,
+          "end": 208.88,
+          "subs": {
+            "vi": "Chúng tôi dự kiến đưa từ 30 đến 40 trẻ."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-56",
+          "text": "If there are over 30,",
+          "start": 208.88,
+          "end": 211.08,
+          "subs": {
+            "vi": "Nếu có hơn 30 trẻ,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-57",
+          "text": "it costs £4.95 for each child who attends on the day.",
+          "start": 211.42,
+          "end": 217.5,
+          "subs": {
+            "vi": "chi phí là 4,95 bảng cho mỗi trẻ tham dự trong ngày."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-58",
+          "text": "We invoice you afterwards,",
+          "start": 217.74,
+          "end": 219.82,
+          "subs": {
+            "vi": "Chúng tôi gửi hóa đơn sau đó,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-59",
+          "text": "so you don't pay for children who can't come because of sickness, for example.",
+          "start": 219.82,
+          "end": 224.88,
+          "subs": {
+            "vi": "nên bạn không phải trả tiền cho những trẻ không đến được vì bị bệnh, chẳng hạn."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-60",
+          "text": "There's no charge for leaders and other adults - as many as you want to bring.",
+          "start": 225.22,
+          "end": 230.92,
+          "subs": {
+            "vi": "Không tính phí cho người dẫn đoàn và người lớn khác - bao nhiêu người cũng được."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-61",
+          "text": "That sounds very fair.",
+          "start": 230.92,
+          "end": 233.26,
+          "subs": {
+            "vi": "Nghe rất hợp lý."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-62",
+          "text": "Well, thanks for all the information.",
+          "start": 233.7,
+          "end": 236.36,
+          "subs": {
+            "vi": "Vâng, cảm ơn bạn vì mọi thông tin."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-63",
+          "text": "I'll need to discuss it with my colleagues,",
+          "start": 236.5,
+          "end": 238.82,
+          "subs": {
+            "vi": "Tôi cần bàn với các đồng nghiệp,"
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-64",
+          "text": "and I hope to get back to you soon to make a booking.",
+          "start": 238.82,
+          "end": 242.83,
+          "subs": {
+            "vi": "và tôi hy vọng sẽ sớm liên lạc lại với bạn để đặt chỗ."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-65",
+          "text": "We'll look forward to hearing from you.",
+          "start": 242.83,
+          "end": 245.32,
+          "subs": {
+            "vi": "Chúng tôi mong nhận được tin từ bạn."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-66",
+          "text": "Goodbye.",
+          "start": 245.36,
+          "end": 246.22,
+          "subs": {
+            "vi": "Tạm biệt."
+          }
+        },
+        {
+          "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-67",
+          "text": "Goodbye, and thank you.",
+          "start": 246.3,
+          "end": 248.6,
+          "subs": {
+            "vi": "Tạm biệt, và cảm ơn bạn."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Dailydictation",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "IELTS",
+      "vocab": [
+        {
+          "word": "altogether",
+          "meaning": "tổng cộng",
+          "ipa": "/ˌɔːltəˈɡeðə/",
+          "example": "Altogether the park covers 170 acres"
+        },
+        {
+          "word": "established",
+          "meaning": "lâu đời, ổn định",
+          "ipa": "/ɪˈstæblɪʃt/",
+          "example": "The woods are well established and varied"
+        },
+        {
+          "word": "varied",
+          "meaning": "đa dạng",
+          "ipa": "/ˈveərid/",
+          "example": "The wetland is quite varied, too"
+        },
+        {
+          "word": "extract",
+          "meaning": "khai thác, lấy ra",
+          "ipa": "/ɪkˈstrækt/",
+          "example": "They dug up the farmland to extract gravel"
+        },
+        {
+          "word": "species",
+          "meaning": "loài",
+          "ipa": "/ˈspiːʃiːz/",
+          "example": "The park has many species of birds"
+        },
+        {
+          "word": "wildlife",
+          "meaning": "động vật hoang dã",
+          "ipa": "/ˈwaɪldlaɪf/",
+          "example": "The park has a variety of wildlife"
+        },
+        {
+          "word": "organise",
+          "meaning": "tổ chức",
+          "ipa": "/ˈɔːɡənaɪz/",
+          "example": "We organise educational visits for school parties"
+        },
+        {
+          "word": "educational",
+          "meaning": "mang tính giáo dục",
+          "ipa": "/ˌedʒuˈkeɪʃənl/",
+          "example": "All the activities are educational, too"
+        },
+        {
+          "word": "adapt",
+          "meaning": "điều chỉnh",
+          "ipa": "/əˈdæpt/",
+          "example": "We adapt the activities for children"
+        },
+        {
+          "word": "classroom",
+          "meaning": "lớp học",
+          "ipa": "/ˈklɑːsruːm/",
+          "example": "Children learn outside the classroom too"
+        },
+        {
+          "word": "discover",
+          "meaning": "khám phá",
+          "ipa": "/dɪˈskʌvə/",
+          "example": "The children discover that they can do things"
+        },
+        {
+          "word": "analyse",
+          "meaning": "phân tích",
+          "ipa": "/ˈænəlaɪz/",
+          "example": "They collect and analyse data about things"
+        },
+        {
+          "word": "practise",
+          "meaning": "luyện tập",
+          "ipa": "/ˈpræktɪs/",
+          "example": "Children learn and practise reading a map"
+        },
+        {
+          "word": "navigate",
+          "meaning": "định hướng, đi lại",
+          "ipa": "/ˈnævɪɡeɪt/",
+          "example": "They use a compass to navigate the park"
+        },
+        {
+          "word": "requirement",
+          "meaning": "yêu cầu, nhu cầu",
+          "ipa": "/rɪˈkwaɪəmənt/",
+          "example": "The children find out about their requirements"
+        },
+        {
+          "word": "manage",
+          "meaning": "quản lý, xử lý",
+          "ipa": "/ˈmænɪdʒ/",
+          "example": "We manage the problems visitors may cause"
+        },
+        {
+          "word": "experiment",
+          "meaning": "thử nghiệm",
+          "ipa": "/ɪkˈsperɪment/",
+          "example": "The children experiment with natural materials"
+        },
+        {
+          "word": "rhythm",
+          "meaning": "nhịp điệu",
+          "ipa": "/ˈrɪðəm/",
+          "example": "The children explore rhythm and tempo"
+        },
+        {
+          "word": "creative",
+          "meaning": "sáng tạo",
+          "ipa": "/kriˈeɪtɪv/",
+          "example": "Learning encourages children to be creative"
+        },
+        {
+          "word": "freedom",
+          "meaning": "sự tự do",
+          "ipa": "/ˈfriːdəm/",
+          "example": "Children enjoy freedom outside the classroom"
+        },
+        {
+          "word": "develop",
+          "meaning": "phát triển",
+          "ipa": "/dɪˈveləp/",
+          "example": "The children often develop new skills"
+        },
+        {
+          "word": "self-confidence",
+          "meaning": "sự tự tin",
+          "ipa": "/ˌself ˈkɒnfɪdəns/",
+          "example": "This gives the children greater self-confidence"
+        },
+        {
+          "word": "practical",
+          "meaning": "thực tế",
+          "ipa": "/ˈpræktɪkl/",
+          "example": "What about the practical side of it"
+        },
+        {
+          "word": "invoice",
+          "meaning": "gửi hóa đơn",
+          "ipa": "/ˈɪnvɔɪs/",
+          "example": "We invoice you afterwards, so you don't pay"
+        },
+        {
+          "word": "charge",
+          "meaning": "phí",
+          "ipa": "/tʃɑːdʒ/",
+          "example": "There is no charge for leaders"
+        },
+        {
+          "word": "attend",
+          "meaning": "tham dự",
+          "ipa": "/əˈtend/",
+          "example": "Each child attends on the day"
+        },
+        {
+          "word": "sickness",
+          "meaning": "bệnh tật",
+          "ipa": "/ˈsɪknəs/",
+          "example": "Sickness can cause problems for children"
+        },
+        {
+          "word": "fair",
+          "meaning": "hợp lý, công bằng",
+          "ipa": "/feə/",
+          "example": "The cost sounds very fair to me"
+        },
+        {
+          "word": "colleague",
+          "meaning": "đồng nghiệp",
+          "ipa": "/ˈkɒliːɡ/",
+          "example": "I need to discuss it with my colleagues"
+        },
+        {
+          "word": "a wide range of",
+          "meaning": "nhiều loại, đa dạng",
+          "ipa": "/ə waɪd reɪndʒ əv/",
+          "example": "We can organise a wide range of activities"
+        },
+        {
+          "word": "a variety of",
+          "meaning": "nhiều loại, đa dạng",
+          "ipa": "/ə vəˈraɪəti əv/",
+          "example": "There is quite a variety of wildlife"
+        },
+        {
+          "word": "find out about",
+          "meaning": "tìm hiểu về",
+          "ipa": "/faɪnd aʊt əˈbaʊt/",
+          "example": "The children find out about their visitors"
+        },
+        {
+          "word": "for instance",
+          "meaning": "chẳng hạn",
+          "ipa": "/fər ˈɪnstəns/",
+          "example": "For instance, the children can explore the land"
+        },
+        {
+          "word": "over time",
+          "meaning": "theo thời gian",
+          "ipa": "/ˈəʊvə taɪm/",
+          "example": "The land has changed over time"
+        },
+        {
+          "word": "suit all ages",
+          "meaning": "phù hợp mọi lứa tuổi",
+          "ipa": "/suːt ɔːl ˈeɪdʒɪz/",
+          "example": "We adapt them to suit all ages"
+        },
+        {
+          "word": "a sense of",
+          "meaning": "cảm giác về",
+          "ipa": "/ə sens əv/",
+          "example": "They get a sense of freedom"
+        },
+        {
+          "word": "because of",
+          "meaning": "vì, do",
+          "ipa": "/bɪˈkɒz əv/",
+          "example": "Children can't come because of sickness"
+        },
+        {
+          "word": "as many as",
+          "meaning": "nhiều ... như",
+          "ipa": "/æz ˈmeni æz/",
+          "example": "Bring as many adults as you want"
+        },
+        {
+          "word": "look forward to",
+          "meaning": "mong chờ",
+          "ipa": "/lʊk ˈfɔːwəd tuː/",
+          "example": "We'll look forward to hearing from you"
+        },
+        {
+          "word": "get back to",
+          "meaning": "liên lạc lại với",
+          "ipa": "/ɡet bæk tuː/",
+          "example": "I hope to get back to you soon"
+        },
+        {
+          "word": "make a booking",
+          "meaning": "đặt chỗ",
+          "ipa": "/meɪk ə ˈbʊkɪŋ/",
+          "example": "I hope to make a booking soon"
+        },
+        {
+          "word": "acre",
+          "meaning": "mẫu Anh",
+          "ipa": "/ˈeɪkə/",
+          "example": "The park covers 170 acres of land"
+        },
+        {
+          "word": "hectare",
+          "meaning": "héc-ta",
+          "ipa": "/ˈhekteə/",
+          "example": "The park is about 69 hectares"
+        },
+        {
+          "word": "habitat",
+          "meaning": "môi trường sống",
+          "ipa": "/ˈhæbɪtæt/",
+          "example": "There are three main types of habitat"
+        },
+        {
+          "word": "wetland",
+          "meaning": "đất ngập nước",
+          "ipa": "/ˈwetlænd/",
+          "example": "The wetland has ponds and a stream"
+        },
+        {
+          "word": "grassland",
+          "meaning": "đồng cỏ",
+          "ipa": "/ˈɡrɑːslænd/",
+          "example": "The park has grassland and woodland"
+        },
+        {
+          "word": "woodland",
+          "meaning": "rừng cây",
+          "ipa": "/ˈwʊdlənd/",
+          "example": "Woodland is one of the main habitats"
+        },
+        {
+          "word": "plantation",
+          "meaning": "rừng trồng",
+          "ipa": "/plænˈteɪʃn/",
+          "example": "The park has an oak plantation"
+        },
+        {
+          "word": "gravel pit",
+          "meaning": "hố khai thác sỏi",
+          "ipa": "/ˈɡrævl pɪt/",
+          "example": "The gravel pits filled with water"
+        },
+        {
+          "word": "compass",
+          "meaning": "la bàn",
+          "ipa": "/ˈkʌmpəs/",
+          "example": "Children learn using a compass in the park"
+        },
+        {
+          "word": "tempo",
+          "meaning": "nhịp độ",
+          "ipa": "/ˈtempəʊ/",
+          "example": "They explore tempo with natural materials"
+        },
+        {
+          "word": "school party",
+          "meaning": "đoàn học sinh",
+          "ipa": "/skuːl ˈpɑːti/",
+          "example": "We organise visits for school parties"
+        },
+        {
+          "word": "leisure and tourism",
+          "meaning": "giải trí và du lịch",
+          "ipa": "/ˈleʒər ənd ˈtʊərɪzəm/",
+          "example": "Then there is leisure and tourism, too"
+        },
+        {
+          "word": "full-day visit",
+          "meaning": "chuyến thăm cả ngày",
+          "ipa": "/fʊl deɪ ˈvɪzɪt/",
+          "example": "How much does a full-day visit cost"
+        }
+      ]
+    }
+  ]
+}
