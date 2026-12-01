@@ -73,9 +73,10 @@ const defOf = (defs: readonly FolderDef[], name: string) => defs.find((d) => sam
 
 /**
  * The folders to list: the levels first (A1, A2 ...), then the others in the order of the catalog's
- * folder list, then any other folder in order of first use. Folders with no lessons are left out.
+ * folder list, then any other folder in order of first use. Folders with no lessons are left out,
+ * unless `includeEmpty` (the admin sees the folders he created before putting lessons in them).
  */
-export function listFolders(lessons: readonly StaticLesson[], defs: readonly FolderDef[]): FolderInfo[] {
+export function listFolders(lessons: readonly StaticLesson[], defs: readonly FolderDef[], includeEmpty = false): FolderInfo[] {
   const names: string[] = []
   const add = (n: string) => {
     if (!names.some((x) => same(x, n))) names.push(n)
@@ -88,7 +89,7 @@ export function listFolders(lessons: readonly StaticLesson[], defs: readonly Fol
       const inside = lessons.filter((l) => same(folderOf(l), name))
       return { name: defOf(defs, name)?.name ?? (inside[0] ? folderOf(inside[0]) : name), count: inside.length, locked: defOf(defs, name)?.lock !== undefined }
     })
-    .filter((f) => f.count > 0)
+    .filter((f) => includeEmpty || f.count > 0)
 }
 
 /** Lessons of one folder (compared ignoring case), in the given order. */

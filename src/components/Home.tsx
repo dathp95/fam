@@ -46,6 +46,8 @@ interface Props {
   onDeleteStatic?: (lesson: StaticLesson) => void
   onDelete: (lesson: MediaLesson) => void
   onNew: () => void
+  /** Admin only: create a folder (optional password) in the catalog. Resolves to an error message, or null when done. */
+  onCreateFolder?: (name: string, password: string) => Promise<string | null>
   /** Completed pictures (the album), oldest first. */
   album: Picture[]
   tab: HomeTab
@@ -76,6 +78,7 @@ export function Home({
   onDeleteStatic,
   onDelete,
   onNew,
+  onCreateFolder,
   album,
   tab: requestedTab,
   onTab,
@@ -91,6 +94,9 @@ export function Home({
   }
   const [unlocked, setUnlocked] = useState<Set<string>>(loadUnlocked)
   const [asking, setAsking] = useState<string | null>(null)
+  const [newFolder, setNewFolder] = useState('')
+  const [newFolderPassword, setNewFolderPassword] = useState('')
+  const [newFolderError, setNewFolderError] = useState('')
   const [password, setPassword] = useState('')
   const [passwordError, setPasswordError] = useState(false)
   // Listening: pick several lessons to play as a list.
@@ -116,6 +122,17 @@ export function Home({
     setFolderFilter(null)
     setAsking(null)
     onTab('menu')
+  }
+
+  async function createFolder(e: FormEvent) {
+    e.preventDefault()
+    if (!onCreateFolder) return
+    const error = await onCreateFolder(newFolder, newFolderPassword)
+    setNewFolderError(error ?? '')
+    if (!error) {
+      setNewFolder('')
+      setNewFolderPassword('')
+    }
   }
 
   function pickFolder(name: string) {
@@ -160,7 +177,7 @@ export function Home({
   const defs = catalog?.folders ?? []
   // The admin (dev + ?admin) sees every folder, so a password can be changed or removed from a lesson of it.
   const isFolderClosed = (name: string) => onEditStatic === undefined && isClosed(defs, unlocked, name)
-  const folders = catalog ? favoritesFirst(listFolders(catalog.lessons, defs), (f) => favorites.folders.includes(f.name)) : []
+  const folders = catalog ? favoritesFirst(listFolders(catalog.lessons, defs, onEditStatic !== undefined), (f) => favorites.folders.includes(f.name)) : []
   // A filter whose folder is gone (catalog changed) or closed shows everything.
   const activeFolder =
     !dictation && folderFilter !== null && folders.some((f) => f.name === folderFilter) && !isFolderClosed(folderFilter) ? folderFilter : null
@@ -169,7 +186,7 @@ export function Home({
     : dictation
       ? groupStaticLessons(catalog.lessons).map((g) => ({ name: g.level, lessons: g.lessons }))
       : folders
-          .filter((f) => !isFolderClosed(f.name) && (activeFolder === null || f.name === activeFolder))
+          .filter((f) => f.count > 0 && !isFolderClosed(f.name) && (activeFolder === null || f.name === activeFolder))
           .map((f) => ({
             name: f.name,
             lessons: favoritesFirst(groupStaticLessons(lessonsInFolder(catalog.lessons, f.name)).flatMap((g) => g.lessons), (l) => favorites.lessons.includes(l.id)),
@@ -408,6 +425,35 @@ export function Home({
           <>
             {catalog === null && <p className="status">Đang tải…</p>}
             {catalog && folders.length === 0 && <p className="muted">Chưa có thư mục nào.</p>}
+            {onCreateFolder && (
+              <form className="card folder-lock" onSubmit={(e) => void createFolder(e)}>
+                <input
+                  type="text"
+                  value={newFolder}
+                  maxLength={30}
+                  autoComplete="off"
+                  onChange={(e) => setNewFolder(e.target.value)}
+                  aria-label="Tên thư mục mới"
+                  placeholder="Tên thư mục mới"
+                />
+                <input
+                  type="text"
+                  value={newFolderPassword}
+                  autoComplete="off"
+                  onChange={(e) => setNewFolderPassword(e.target.value)}
+                  aria-label="Mật khẩu thư mục (tùy chọn)"
+                  placeholder="Mật khẩu (tùy chọn)"
+                />
+                <button className="btn primary icon" type="submit" disabled={!newFolder.trim()} aria-label="Tạo thư mục" title="Tạo thư mục">
+                  <CheckIcon />
+                </button>
+                {newFolderError && (
+                  <p className="err" role="alert">
+                    {newFolderError}
+                  </p>
+                )}
+              </form>
+            )}
             <div className="stack">
               {folders.map((f) => {
                 const closed = isFolderClosed(f.name)

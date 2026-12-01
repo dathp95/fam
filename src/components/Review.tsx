@@ -136,7 +136,7 @@ export function Review({ draft, onSave, onCancel, catalogLessons, catalogFolders
   // Dev server only: `import.meta.env.DEV` is false in production builds, so this (and the whole
   // bridge client) is removed from the public bundle.
   const showPublish = import.meta.env.DEV && hasAdminParam(window.location.search)
-  const folderSuggestions = showPublish ? listFolders(catalogLessons, catalogFolders).map((f) => f.name) : []
+  const folderSuggestions = showPublish ? listFolders(catalogLessons, catalogFolders, true).map((f) => f.name) : []
   const folderLocked = showPublish && catalogFolders.some((d) => d.lock !== undefined && d.name.toLowerCase() === folder.trim().toLowerCase())
 
   async function publishToCatalog(force: boolean) {

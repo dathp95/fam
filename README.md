@@ -142,3 +142,5 @@ Màn "Giới thiệu và nguồn" có thẻ "Sao lưu tiến độ": "Xuất ti�
 - `public/pictures/index.json`: danh mục tranh (`{ version, pictures }`), do `npm run ingest:pictures -- --merge` ghi; `public/pictures/*.webp`: ảnh tranh.
 
 **Yêu thích và quay lại:** ngôi sao ở mỗi thư mục (tab Menu) và mỗi thẻ bài nghe đưa mục đó lên đầu danh sách (lưu trên máy này, `fam.favorites`). Mở một thư mục rồi vào Từ vựng hay bài nghe, nút quay lại về danh sách của thư mục đó; chip tên thư mục (mũi tên) quay lại Menu.
+
+**Admin tạo thư mục:** ở `?admin` (`npm run dev`), tab Menu có form tạo thư mục (tên, tối đa 30 ký tự, và mật khẩu tùy chọn) ghi vào mục `folders` của `public/lessons/index.json`. Thư mục rỗng chỉ admin thấy (0 bài) và hiện trong gợi ý ô "Thư mục" ở màn Review; người học chỉ thấy khi nó có bài. Đổi hay bỏ mật khẩu thì dùng ô "Mật khẩu thư mục" ở màn Review của một bài trong thư mục đó.

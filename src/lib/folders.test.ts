@@ -82,6 +82,13 @@ describe('folders of lessons', () => {
     expect(lessonsInFolder(lessons, 'A1').map((l) => l.id)).toEqual(['a', 'e'])
   })
 
+  it('lists an empty folder only when asked (admin)', () => {
+    expect(listFolders([lesson('a', 'A1')], [{ name: 'Empty' }], true)).toEqual([
+      { name: 'A1', count: 1, locked: false },
+      { name: 'Empty', count: 0, locked: false },
+    ])
+  })
+
   it('hides the lessons of a locked folder until it is unlocked', () => {
     expect(isClosed(defs, new Set(), 'Lubi')).toBe(true)
     expect(isClosed(defs, new Set(['lubi']), 'Lubi')).toBe(false)

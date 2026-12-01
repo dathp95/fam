@@ -13,7 +13,8 @@ import { Streak } from './components/Streak.tsx'
 import { SiteFooter } from './components/SiteFooter.tsx'
 import { TopBar } from './components/TopBar.tsx'
 import { useTheme } from './hooks/useTheme.ts'
-import { deleteCatalogLesson } from './lib/adminPublish.ts'
+import { deleteCatalogLesson, setFolderPassword } from './lib/adminPublish.ts'
+import { cleanFolderName } from './lib/folders.ts'
 import { assetUrl, loadCatalog, type LoadedCatalog } from './lib/catalog.ts'
 import { buildCelebration, type Celebration } from './lib/celebrate.ts'
 import { dictationXp, forgetDictation, loadDictations, recordDictation, resumeDictation, saveDictations, type Dictations } from './lib/dictate.ts'
@@ -238,6 +239,16 @@ File audio được chuyển vào inbox/lessons/done/, index.json được sao l
     setCatalog(c)
   }
 
+  /** Admin only: add a folder (and its password, when given) to index.json, then reload the catalog. Returns an error message or null. */
+  async function createFolder(name: string, password: string): Promise<string | null> {
+    const clean = cleanFolderName(name)
+    if (!clean) return 'Tên thư mục phải từ 1 đến 30 ký tự.'
+    const r = await setFolderPassword(clean, password === '' ? null : password)
+    if (!r.ok) return r.error
+    setCatalog(await loadCatalog())
+    return null
+  }
+
   async function remove(lesson: MediaLesson) {
     if (!window.confirm(`Xóa bài "${lesson.title}"?`)) return
     try {
@@ -367,6 +378,7 @@ File audio được chuyển vào inbox/lessons/done/, index.json được sao l
           onEdit={edit}
           onEditStatic={import.meta.env.DEV && hasAdminParam(window.location.search) ? editStatic : undefined}
           onDeleteStatic={import.meta.env.DEV && hasAdminParam(window.location.search) ? deleteStatic : undefined}
+          onCreateFolder={import.meta.env.DEV && hasAdminParam(window.location.search) ? createFolder : undefined}
           onDelete={remove}
           onNew={() => setView({ name: 'new' })}
           album={albumPictures(progress, catalog?.pictures ?? [])}

@@ -252,7 +252,7 @@ body:has(.album-detail) { overscroll-behavior-x: none; }
 .card.folder .folder-name { flex: 1; font-weight: 700; font-size: 18px; }
 .card.folder svg { flex: 0 0 auto; color: var(--muted); }
 .card.folder-lock { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
-.card.folder-lock input { flex: 1; min-width: 0; }
+.card.folder-lock input { flex: 1 1 150px; min-width: 0; }
 .card.folder-lock .err { flex-basis: 100%; margin: 0; }
 .tabs button[aria-selected='true'] { color: var(--ink); border-bottom-color: var(--accent); }
 
