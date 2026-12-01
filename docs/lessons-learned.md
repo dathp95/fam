@@ -29,3 +29,7 @@ Ghi ngắn, mới nhất ở trên cùng. Mỗi mục: chuyện gì xảy ra, v�
 ## Nhãn thay thế chỉ hiện khi không còn gì khác để hiện
 
 Ở danh sách câu của màn nghe, nhãn "Câu n" thay cho chữ khi nút EN tắt. Nhưng khi chỉ bật một phụ đề (ví dụ VN) thì nhãn vẫn hiện thêm phía trên bản dịch, thừa. Quy tắc: **một nhãn thay thế (placeholder) chỉ hiện khi không có nội dung thật nào của hàng đó được hiện.** Với mỗi hàng, nội dung là chữ tiếng Anh, hoặc phụ đề của ngôn ngữ đang chọn; "Câu n" chỉ hiện khi cả hai đều ẩn (hoặc câu đó không có phụ đề cho ngôn ngôn ngữ đang chọn). Khi thêm một công tắc hiển thị mới, kiểm lại mọi tổ hợp bật/tắt: EN, phụ đề, cả hai, không cái nào, và nút mắt từng câu.
+
+## Tìm kiếm: so khớp cả cụm, đừng so khớp từng từ rời
+
+Ô tìm bài ban đầu tách chữ gõ thành từng từ và bắt mỗi từ xuất hiện ở đâu đó trong tên bài. Gõ "part 1" ra cả "Test 1 - Part 2": từ "part" khớp, và từ "1" khớp vì tên có "Test 1". Người dùng phải gõ "Part 1:" (có dấu hai chấm) mới ra đúng. Quy tắc: **với các tên có số hoặc từ ngắn lặp lại, so khớp cả cụm đúng thứ tự trong cùng một chuỗi, không phải "mỗi từ ở đâu đó".** Chuẩn hóa cả hai phía (bỏ dấu, hoa thường) và coi mọi dấu câu (" - ", ":", "'") là một khoảng trắng, để "test 2 part 1" khớp "Test 2 - Part 1:" mà "part 1" không khớp "Part 2". Khi thử, dùng dữ liệu thật (tên dạng "CAM 19 - Test 1 - Part 1: ..."), không chỉ tên ví dụ như "Food and Meals", vì lỗi chỉ lộ ra khi cùng một chữ số xuất hiện ở hai chỗ.
