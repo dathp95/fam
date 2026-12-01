@@ -67,13 +67,15 @@ describe('folders of lessons', () => {
     expect(folderOf(lesson('c', 'A1', 'Redo'))).toBe('Redo')
   })
 
-  it('lists levels first, then the other folders, with counts and lock', () => {
+  it('lists the folders of the catalog list first (that is the order the admin sets), then the levels, then the rest', () => {
     expect(listFolders(lessons, defs)).toEqual([
+      { name: 'Lubi', count: 1, locked: true, hidden: false },
       { name: 'A1', count: 2, locked: false, hidden: false },
       { name: 'A2', count: 1, locked: false, hidden: false },
-      { name: 'Lubi', count: 1, locked: true, hidden: false },
       { name: 'Redo', count: 1, locked: false, hidden: false },
     ])
+    const ordered: FolderDef[] = [{ name: 'Redo' }, { name: 'A2' }, { name: 'A1' }, { name: 'Lubi' }]
+    expect(listFolders(lessons, ordered).map((f) => f.name)).toEqual(['Redo', 'A2', 'A1', 'Lubi'])
   })
 
   it('leaves out folders with no lessons and matches names ignoring case', () => {
@@ -84,8 +86,8 @@ describe('folders of lessons', () => {
 
   it('lists an empty folder only when asked (admin)', () => {
     expect(listFolders([lesson('a', 'A1')], [{ name: 'Empty' }], true)).toEqual([
-      { name: 'A1', count: 1, locked: false, hidden: false },
       { name: 'Empty', count: 0, locked: false, hidden: false },
+      { name: 'A1', count: 1, locked: false, hidden: false },
     ])
   })
 

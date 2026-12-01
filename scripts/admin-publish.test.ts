@@ -169,6 +169,11 @@ describe('parseFolderBody', () => {
     expect(parseFolderBody(json, '{"name":"Lubi","password":null,"hidden":false}')).toEqual({ ok: true, name: 'Lubi', password: null, hidden: false })
     expect(parseFolderBody(json, '{"name":"Lubi","hidden":"yes"}')).toMatchObject({ ok: false, status: 400 })
   })
+  it('accepts swap_with alone and passes it on as swap_with', () => {
+    expect(parseFolderBody(json, '{"name":"A","swap_with":" B "}')).toEqual({ ok: true, name: 'A', swapWith: 'B' })
+    expect(parseFolderBody(json, '{"name":"A","swap_with":""}')).toMatchObject({ ok: false, status: 400 })
+    expect(parseFolderBody(json, '{"name":"A","swap_with":3}')).toMatchObject({ ok: false, status: 400 })
+  })
   it('rejects bad content type, name and password', () => {
     expect(parseFolderBody('text/plain', '{}')).toMatchObject({ ok: false, status: 415 })
     expect(parseFolderBody(json, '{bad')).toMatchObject({ ok: false, status: 400 })

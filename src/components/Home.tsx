@@ -13,7 +13,7 @@ import type { Lesson, MediaLesson, Picture, StaticLesson } from '../lib/types.ts
 import { matchesQuery } from '../lib/search.ts'
 import { favoritesFirst, loadFavorites, saveFavorites, toggleFolder, toggleLesson, type Favorites } from '../lib/favorites.ts'
 import { Album } from './Album.tsx'
-import { BackIcon, BookIcon, FavoriteIcon, SearchIcon, VisibilityIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PausedIcon, PencilIcon, PlayIcon, UnlockIcon } from './icons.tsx'
+import { BackIcon, BookIcon, ChevronIcon, FavoriteIcon, SearchIcon, VisibilityIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PausedIcon, PencilIcon, PlayIcon, UnlockIcon } from './icons.tsx'
 import { PictureCard } from './PictureCard.tsx'
 
 interface Props {
@@ -53,6 +53,8 @@ interface Props {
   onSetFolderPassword?: (name: string, password: string | null) => Promise<string | null>
   /** Admin only: hide (true) or show (false) a folder on the website. Resolves to an error message, or null when done. */
   onSetFolderHidden?: (name: string, hidden: boolean) => Promise<string | null>
+  /** Admin only: swap the places of two folders in the list. Resolves to an error message, or null when done. */
+  onSwapFolders?: (name: string, other: string) => Promise<string | null>
   /** Completed pictures (the album), oldest first. */
   album: Picture[]
   tab: HomeTab
@@ -86,6 +88,7 @@ export function Home({
   onCreateFolder,
   onSetFolderPassword,
   onSetFolderHidden,
+  onSwapFolders,
   album,
   tab: requestedTab,
   onTab,
@@ -202,7 +205,9 @@ export function Home({
   const defs = catalog?.folders ?? []
   // The admin (dev + ?admin=khóa) sees every folder, so a password can be changed or removed from a lesson of it.
   const isFolderClosed = (name: string) => onEditStatic === undefined && isClosed(defs, unlocked, name)
-  const folders = catalog ? favoritesFirst(listFolders(catalog.lessons, defs, onEditStatic !== undefined), (f) => favorites.folders.includes(f.name)) : []
+  // The admin sees (and orders) the folders in the catalog's own order; learners get their favourites first.
+  const allFolders = catalog ? listFolders(catalog.lessons, defs, onEditStatic !== undefined) : []
+  const folders = onEditStatic !== undefined ? allFolders : favoritesFirst(allFolders, (f) => favorites.folders.includes(f.name))
   // A filter whose folder is gone (catalog changed) or closed shows everything.
   const activeFolder =
     !dictation && folderFilter !== null && folders.some((f) => f.name === folderFilter) && !isFolderClosed(folderFilter) ? folderFilter : null
@@ -507,11 +512,33 @@ export function Home({
               </form>
             )}
             <div className="stack">
-              {folders.map((f) => {
+              {folders.map((f, index) => {
                 const closed = isFolderClosed(f.name)
                 return (
                   <div className="stack tight" key={f.name}>
                     <div className={`card folder${f.hidden ? ' is-hidden' : ''}`}>
+                    {onSwapFolders && (
+                      <span className="folder-move">
+                        <button
+                          className="fav-mini"
+                          disabled={index === 0}
+                          aria-label={`Đưa thư mục ${f.name} lên trên`}
+                          title="Lên trên"
+                          onClick={() => void onSwapFolders(f.name, folders[index - 1].name).then((error) => setNewFolderError(error ?? ''))}
+                        >
+                          <ChevronIcon size={16} />
+                        </button>
+                        <button
+                          className="fav-mini"
+                          disabled={index === folders.length - 1}
+                          aria-label={`Đưa thư mục ${f.name} xuống dưới`}
+                          title="Xuống dưới"
+                          onClick={() => void onSwapFolders(f.name, folders[index + 1].name).then((error) => setNewFolderError(error ?? ''))}
+                        >
+                          <ChevronIcon size={16} down />
+                        </button>
+                      </span>
+                    )}
                     <button
                       className="fav-mini"
                       aria-pressed={favorites.folders.includes(f.name)}

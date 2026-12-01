@@ -1410,6 +1410,22 @@ class SetFolderTests(AudioFixture):
         lines = buf.getvalue().strip().splitlines()
         return code, json.loads(lines[-1])
 
+    def test_swap_with_changes_the_order_and_keeps_locks_and_lessons(self):
+        self.run_set({"name": "Lubi", "password": "x"})
+        self.run_set({"name": "Redo", "hidden": True})
+        before = self.catalog()["lessons"]
+        names = lambda: [f["name"] for f in self.catalog()["folders"]]
+        first = names()
+        code, result = self.run_set({"name": first[0], "swap_with": first[-1]})
+        self.assertEqual((code, result["ok"], result["action"]), (0, True, "moved"))
+        self.assertEqual(names(), [first[-1], *first[1:-1], first[0]])
+        self.assertEqual(self.catalog()["lessons"], before)
+        folders = {f["name"]: f for f in self.catalog()["folders"]}
+        self.assertIn("lock", folders["Lubi"])
+        self.assertTrue(folders["Redo"]["hidden"])
+        code, result = self.run_set({"name": "Lubi", "swap_with": "Nope"})
+        self.assertEqual((code, result["ok"]), (1, False))
+
     def test_hidden_flag_is_kept_apart_from_the_password(self):
         self.run_set({"name": "Lubi", "password": "x"})
         code, result = self.run_set({"name": "Lubi", "hidden": True})

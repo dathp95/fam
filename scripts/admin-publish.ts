@@ -106,7 +106,7 @@ export function parseDeleteBody(contentType: string | undefined, raw: string): D
 }
 
 export type FolderBody =
-  | { ok: true; name: string; password?: string | null; hidden?: boolean }
+  | { ok: true; name: string; password?: string | null; hidden?: boolean; swapWith?: string }
   | { ok: false; status: number; error: string }
 
 /** Validate {name, password?, hidden?}: a folder name (1..30 characters), a password string (or null to remove it) and/or `hidden`. */
@@ -125,8 +125,11 @@ export function parseFolderBody(contentType: string | undefined, raw: string): F
   if (name.length < 1 || name.length > 30) return { ok: false, status: 400, error: 'Tên thư mục phải từ 1 đến 30 ký tự.' }
   const hasPassword = 'password' in rec
   const hasHidden = 'hidden' in rec
-  if (!hasPassword && !hasHidden) return { ok: false, status: 400, error: 'Cần "password" (mật khẩu hoặc null) hoặc "hidden" (true/false).' }
-  const out: { ok: true; name: string; password?: string | null; hidden?: boolean } = { ok: true, name }
+  const hasSwap = 'swap_with' in rec
+  if (!hasPassword && !hasHidden && !hasSwap) {
+    return { ok: false, status: 400, error: 'Cần "password" (mật khẩu hoặc null), "hidden" (true/false) hoặc "swap_with" (tên thư mục).' }
+  }
+  const out: { ok: true; name: string; password?: string | null; hidden?: boolean; swapWith?: string } = { ok: true, name }
   if (hasPassword) {
     const password = rec.password
     if (password !== null && !(typeof password === 'string' && password.length > 0 && password.length <= 200)) {
@@ -137,6 +140,11 @@ export function parseFolderBody(contentType: string | undefined, raw: string): F
   if (hasHidden) {
     if (typeof rec.hidden !== 'boolean') return { ok: false, status: 400, error: '"hidden" phải là true hoặc false.' }
     out.hidden = rec.hidden
+  }
+  if (hasSwap) {
+    const other = typeof rec.swap_with === 'string' ? rec.swap_with.trim() : ''
+    if (other.length < 1 || other.length > 30) return { ok: false, status: 400, error: '"swap_with" phải là tên một thư mục (1 đến 30 ký tự).' }
+    out.swapWith = other
   }
   return out
 }
@@ -320,7 +328,7 @@ export function adminPublish(): Plugin {
         if (isFolder) {
           const parsed = parseFolderBody(req.headers['content-type'], body.text)
           if (!parsed.ok) return send(res, parsed.status, { ok: false, error: parsed.error })
-          input = JSON.stringify({ name: parsed.name, password: parsed.password, hidden: parsed.hidden })
+          input = JSON.stringify({ name: parsed.name, password: parsed.password, hidden: parsed.hidden, swap_with: parsed.swapWith })
           makeArgs = folderArgs
         } else if (isDelete) {
           const parsed = parseDeleteBody(req.headers['content-type'], body.text)

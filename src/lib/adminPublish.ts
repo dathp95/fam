@@ -101,7 +101,7 @@ export async function uploadLessonAudio(
 export type FolderResult = { ok: true; locked: boolean } | { ok: false; error: string }
 
 async function postFolder(
-  body: { name: string; password?: string | null; hidden?: boolean },
+  body: { name: string; password?: string | null; hidden?: boolean; swap_with?: string },
   failure: string,
   fetchFn: typeof fetch,
   base: string,
@@ -117,6 +117,10 @@ async function postFolder(
     return { ok: false, error: 'Không gọi được máy chủ dev. Hãy chạy bằng npm run dev (không phải bản build).' }
   }
 }
+
+/** Swap the places of two folders in the list (the order of index.json is the order of the app). Never throws. */
+export const swapFolders = (name: string, other: string, fetchFn: typeof fetch = fetch, base: string = import.meta.env.BASE_URL): Promise<FolderResult> =>
+  postFolder({ name, swap_with: other }, 'Không đổi được chỗ của thư mục', fetchFn, base)
 
 /** Hide (true) or show (false) a folder on the website; the password is left as it is. Never throws. */
 export const setFolderHidden = (name: string, hidden: boolean, fetchFn: typeof fetch = fetch, base: string = import.meta.env.BASE_URL): Promise<FolderResult> =>

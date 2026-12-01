@@ -13,7 +13,7 @@ import { Streak } from './components/Streak.tsx'
 import { SiteFooter } from './components/SiteFooter.tsx'
 import { TopBar } from './components/TopBar.tsx'
 import { useTheme } from './hooks/useTheme.ts'
-import { deleteCatalogLesson, setFolderHidden, setFolderPassword } from './lib/adminPublish.ts'
+import { deleteCatalogLesson, setFolderHidden, setFolderPassword, swapFolders } from './lib/adminPublish.ts'
 import { cleanFolderName } from './lib/folders.ts'
 import { assetUrl, loadCatalog, type LoadedCatalog } from './lib/catalog.ts'
 import { buildCelebration, type Celebration } from './lib/celebrate.ts'
@@ -249,6 +249,14 @@ File audio được chuyển vào inbox/lessons/done/, file của thư mục đ�
     return null
   }
 
+  /** Admin only: swap the places of two folders, then reload the catalog. Returns an error message or null. */
+  async function swapFolderPlaces(name: string, other: string): Promise<string | null> {
+    const r = await swapFolders(name, other)
+    if (!r.ok) return r.error
+    setCatalog(await loadCatalog())
+    return null
+  }
+
   /** Admin only: hide or show a folder on the website, then reload the catalog. Returns an error message or null. */
   async function changeFolderHidden(name: string, hidden: boolean): Promise<string | null> {
     const r = await setFolderHidden(name, hidden)
@@ -397,6 +405,7 @@ File audio được chuyển vào inbox/lessons/done/, file của thư mục đ�
           onCreateFolder={import.meta.env.DEV && hasAdminParam(window.location.search) ? createFolder : undefined}
           onSetFolderPassword={import.meta.env.DEV && hasAdminParam(window.location.search) ? changeFolderPassword : undefined}
           onSetFolderHidden={import.meta.env.DEV && hasAdminParam(window.location.search) ? changeFolderHidden : undefined}
+          onSwapFolders={import.meta.env.DEV && hasAdminParam(window.location.search) ? swapFolderPlaces : undefined}
           onDelete={remove}
           onNew={() => setView({ name: 'new' })}
           album={albumPictures(progress, catalog?.pictures ?? [])}

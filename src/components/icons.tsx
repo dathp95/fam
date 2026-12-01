@@ -174,3 +174,10 @@ export const VisibilityIcon = ({ size, off = false }: IconProps & { off?: boolea
     {off && <path d="M4 4l16 16" />}
   </LineIcon>
 )
+
+/** Chevron up / down (move an item in a list). */
+export const ChevronIcon = ({ size, down = false }: IconProps & { down?: boolean }) => (
+  <LineIcon size={size}>
+    <path d={down ? 'm6 9 6 6 6-6' : 'm6 15 6-6 6 6'} />
+  </LineIcon>
+)

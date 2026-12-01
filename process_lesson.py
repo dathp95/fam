@@ -1453,7 +1453,11 @@ def set_folder(payload: Any, ctx: Context) -> dict[str, Any]:
     name = clean_folder_name(payload.get("name"))
     if name is None:
         raise LessonError(f"Tên thư mục phải từ 1 đến {MAX_FOLDER_NAME} ký tự.")
-    change_lock = "password" in payload or "hidden" not in payload  # chỉ {"hidden": ...} thì không đụng tới mật khẩu
+    swap_with = payload.get("swap_with")
+    if "swap_with" in payload and clean_folder_name(swap_with) is None:
+        raise LessonError('"swap_with" phải là tên một thư mục.')
+    # chỉ {"hidden": ...} hoặc {"swap_with": ...} thì không đụng tới mật khẩu
+    change_lock = "password" in payload or not ("hidden" in payload or "swap_with" in payload)
     password = payload.get("password")
     if change_lock and password is not None and not (isinstance(password, str) and password):
         raise LessonError("Mật khẩu phải là chuỗi không rỗng (hoặc null để bỏ mật khẩu).")
@@ -1482,6 +1486,18 @@ def set_folder(payload: Any, ctx: Context) -> dict[str, Any]:
         else:
             entry.pop("hidden", None)
         action = "hidden" if hidden else "shown"
+    if "swap_with" in payload:
+        # Đổi chỗ hai thư mục trong danh sách: thứ tự của "folders" là thứ tự hiện trong app.
+        for lesson in catalog["lessons"]:
+            if isinstance(lesson, dict) and folder_of(lesson) and not any(f.get("name", "").casefold() == folder_of(lesson).casefold() for f in folders):
+                folders.append({"name": folder_of(lesson)})
+        other = clean_folder_name(swap_with)
+        i = next(n for n, f in enumerate(folders) if f is entry)
+        j = next((n for n, f in enumerate(folders) if f.get("name", "").casefold() == (other or "").casefold()), None)
+        if j is None:
+            raise LessonError(f"Không thấy thư mục {other}.")
+        folders[i], folders[j] = folders[j], folders[i]
+        action = "moved"
     locked = "lock" in entry
     if ctx.dry_run:
         ctx.out(f"[CHẠY THỬ] Thư mục {entry['name']}: {action} (chưa ghi gì).")

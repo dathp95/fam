@@ -77,8 +77,8 @@ export interface FolderInfo {
 const defOf = (defs: readonly FolderDef[], name: string) => defs.find((d) => same(d.name, name))
 
 /**
- * The folders to list: the levels first (A1, A2 ...), then the others in the order of the catalog's
- * folder list, then any other folder in order of first use. Folders with no lessons are left out,
+ * The folders to list: in the order of the catalog's folder list (the admin can move them), then the
+ * levels (A1, A2 ...) it does not name, then any other folder in order of first use. Folders with no lessons are left out,
  * unless `admin`, which also lists the empty folders (made before any lesson is put in them) and the hidden
  * ones; learners never get a hidden folder.
  */
@@ -87,8 +87,8 @@ export function listFolders(lessons: readonly StaticLesson[], defs: readonly Fol
   const add = (n: string) => {
     if (!names.some((x) => same(x, n))) names.push(n)
   }
-  for (const level of LEVELS) if (lessons.some((l) => same(folderOf(l), level))) add(level)
   for (const d of defs) add(d.name)
+  for (const level of LEVELS) if (lessons.some((l) => same(folderOf(l), level))) add(level)
   for (const l of lessons) add(folderOf(l))
   return names
     .map((name) => {
