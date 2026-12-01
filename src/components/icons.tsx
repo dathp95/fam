@@ -157,3 +157,11 @@ export const FavoriteIcon = ({ size, filled = false }: IconProps & { filled?: bo
     />
   </LineIcon>
 )
+
+/** Magnifier (search box). */
+export const SearchIcon = ({ size }: IconProps) => (
+  <LineIcon size={size}>
+    <circle cx="11" cy="11" r="7" />
+    <path d="m20 20-3.5-3.5" />
+  </LineIcon>
+)

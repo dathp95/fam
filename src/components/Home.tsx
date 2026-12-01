@@ -10,9 +10,10 @@ import { resumeDictation } from '../lib/dictate.ts'
 import { PASS_SCORE, type LessonDone, type ListenInfo, type Progress } from '../lib/progress.ts'
 import { LESSON_SOURCES, type LessonSourceId } from '../lib/sources.ts'
 import type { Lesson, MediaLesson, Picture, StaticLesson } from '../lib/types.ts'
+import { matchesQuery } from '../lib/search.ts'
 import { favoritesFirst, loadFavorites, saveFavorites, toggleFolder, toggleLesson, type Favorites } from '../lib/favorites.ts'
 import { Album } from './Album.tsx'
-import { BackIcon, BookIcon, FavoriteIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PausedIcon, PencilIcon, PlayIcon, UnlockIcon } from './icons.tsx'
+import { BackIcon, BookIcon, FavoriteIcon, SearchIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PausedIcon, PencilIcon, PlayIcon, UnlockIcon } from './icons.tsx'
 import { PictureCard } from './PictureCard.tsx'
 
 interface Props {
@@ -97,6 +98,9 @@ export function Home({
   }
   const [unlocked, setUnlocked] = useState<Set<string>>(loadUnlocked)
   const [asking, setAsking] = useState<string | null>(null)
+  // Typing-to-find: lessons in the listening list, folders in the Menu tab.
+  const [query, setQuery] = useState('')
+  const [folderQuery, setFolderQuery] = useState('')
   const [newFolder, setNewFolder] = useState('')
   const [newFolderPassword, setNewFolderPassword] = useState('')
   const [newFolderError, setNewFolderError] = useState('')
@@ -209,7 +213,11 @@ export function Home({
             name: f.name,
             lessons: favoritesFirst(groupStaticLessons(lessonsInFolder(catalog.lessons, f.name)).flatMap((g) => g.lessons), (l) => favorites.lessons.includes(l.id)),
           }))
-  const levels = groups
+  // The search keeps the lessons whose title (or folder name) has every word typed.
+  const levels = dictation
+    ? groups
+    : groups.map((g) => ({ ...g, lessons: g.lessons.filter((l) => matchesQuery(query, l.title, g.name)) })).filter((g) => g.lessons.length > 0)
+  const shownMine = dictation ? userLessons : userLessons.filter((l) => matchesQuery(query, l.title))
   const isDone = (id: string) => Object.hasOwn(progress.lessonsDone, id)
   const listenInfo = (id: string) => (Object.hasOwn(progress.listens, id) ? progress.listens[id] : undefined)
   const rowFor = (l: StaticLesson) =>
@@ -269,7 +277,9 @@ export function Home({
     <div className="stack" id={CATALOG_SECTION_ID}>
       {catalog === null && <p className="status">Đang tải bài có sẵn…</p>}
       {catalog?.error && <p className="muted">{catalog.error}</p>}
-      {catalog && !catalog.error && levels.length === 0 && <p className="muted">Chưa có bài có sẵn.</p>}
+      {catalog && !catalog.error && levels.length === 0 && (
+        <p className="muted">{query.trim() ? `Không tìm thấy bài nào với "${query.trim()}".` : 'Chưa có bài có sẵn.'}</p>
+      )}
       {levels.map((g) => (
         <div className="stack" key={g.name}>
           {levels.length > 1 && !activeFolder && <h3 className="group-title">{g.name}</h3>}
@@ -286,7 +296,7 @@ export function Home({
       {!loading && userLessons.length === 0 && (
         <p className="muted">Chưa có bài nào. Chọn "Tải file của bạn" ở trên để tạo bài.</p>
       )}
-      {userLessons.map((l) =>
+      {shownMine.map((l) =>
         dictation ? (
           <div className="card lesson" key={l.id}>
             <div>
@@ -328,7 +338,7 @@ export function Home({
   )
 
   // Every lesson that can be listened to, in the order the lists show them.
-  const listenable: (StaticLesson | MediaLesson)[] = [...(dictation ? orderedLessons(catalog?.lessons ?? []) : groups.flatMap((g) => g.lessons)), ...userLessons]
+  const listenable: (StaticLesson | MediaLesson)[] = [...(dictation ? orderedLessons(catalog?.lessons ?? []) : levels.flatMap((g) => g.lessons)), ...shownMine]
   const chosen = listenable.filter((l) => selected.has(l.id))
   const allChosen = listenable.length > 0 && chosen.length === listenable.length
 
@@ -410,6 +420,9 @@ export function Home({
 
         {(tab === 'lessons' || tab === 'listen') && (
           <>
+            {tab === 'listen' && !dictation && catalog && catalog.lessons.length > 3 && (
+              <SearchBox value={query} onChange={setQuery} label="Tìm bài" placeholder="Tìm bài…" />
+            )}
             {tab === 'listen' && ((!dictation && activeFolder) || listenable.length > 1) && (
               <div className="row">
                 {!dictation && activeFolder && (
@@ -443,6 +456,7 @@ export function Home({
           <>
             {catalog === null && <p className="status">Đang tải…</p>}
             {catalog && folders.length === 0 && <p className="muted">Chưa có thư mục nào.</p>}
+            {folders.length > 3 && <SearchBox value={folderQuery} onChange={setFolderQuery} label="Tìm thư mục" placeholder="Tìm thư mục…" />}
             {onCreateFolder && (
               <form className="card folder-lock" onSubmit={(e) => void createFolder(e)}>
                 <input
@@ -473,7 +487,7 @@ export function Home({
               </form>
             )}
             <div className="stack">
-              {folders.map((f) => {
+              {folders.filter((f) => matchesQuery(folderQuery, f.name)).map((f) => {
                 const closed = isFolderClosed(f.name)
                 return (
                   <div className="stack tight" key={f.name}>
@@ -610,6 +624,21 @@ export function Home({
 }
 
 /** A lesson row of the listening list: title, sentences · length, listened badge, "Nghe". */
+/** A small search field with a magnifier and a clear button. */
+function SearchBox({ value, onChange, label, placeholder }: { value: string; onChange: (v: string) => void; label: string; placeholder: string }) {
+  return (
+    <div className="searchbox">
+      <SearchIcon size={18} />
+      <input type="search" value={value} onChange={(e) => onChange(e.target.value)} aria-label={label} placeholder={placeholder} autoComplete="off" spellCheck={false} />
+      {value !== '' && (
+        <button type="button" className="fav-mini" aria-label="Xóa ô tìm" title="Xóa ô tìm" onClick={() => onChange('')}>
+          <XIcon size={16} />
+        </button>
+      )}
+    </div>
+  )
+}
+
 function ListenCard({
   lesson: l,
   info,
