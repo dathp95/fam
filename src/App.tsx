@@ -213,7 +213,7 @@ export default function App() {
     })
   }
 
-  /** Admin only (dev + ?admin): open a catalog lesson in the Review screen. */
+  /** Admin only (dev + ?admin=khóa): open a catalog lesson in the Review screen. */
   async function editStatic(lesson: StaticLesson) {
     setMessage('')
     try {
@@ -225,7 +225,7 @@ export default function App() {
     }
   }
 
-  /** Admin only (dev + ?admin): remove a catalog lesson (after a confirmation), then reload the catalog. */
+  /** Admin only (dev + ?admin=khóa): remove a catalog lesson (after a confirmation), then reload the catalog. */
   async function deleteStatic(lesson: StaticLesson) {
     if (!window.confirm(`Xóa bài "${lesson.title}" khỏi danh mục?
 File audio được chuyển vào inbox/lessons/done/, file của thư mục được sao lưu thành .bak.`)) return
@@ -244,6 +244,14 @@ File audio được chuyển vào inbox/lessons/done/, file của thư mục đ�
     const clean = cleanFolderName(name)
     if (!clean) return 'Tên thư mục phải từ 1 đến 30 ký tự.'
     const r = await setFolderPassword(clean, password === '' ? null : password)
+    if (!r.ok) return r.error
+    setCatalog(await loadCatalog())
+    return null
+  }
+
+  /** Admin only: set or remove the password of a folder, then reload the catalog. Returns an error message or null. */
+  async function changeFolderPassword(name: string, password: string | null): Promise<string | null> {
+    const r = await setFolderPassword(name, password)
     if (!r.ok) return r.error
     setCatalog(await loadCatalog())
     return null
@@ -379,6 +387,7 @@ File audio được chuyển vào inbox/lessons/done/, file của thư mục đ�
           onEditStatic={import.meta.env.DEV && hasAdminParam(window.location.search) ? editStatic : undefined}
           onDeleteStatic={import.meta.env.DEV && hasAdminParam(window.location.search) ? deleteStatic : undefined}
           onCreateFolder={import.meta.env.DEV && hasAdminParam(window.location.search) ? createFolder : undefined}
+          onSetFolderPassword={import.meta.env.DEV && hasAdminParam(window.location.search) ? changeFolderPassword : undefined}
           onDelete={remove}
           onNew={() => setView({ name: 'new' })}
           album={albumPictures(progress, catalog?.pictures ?? [])}

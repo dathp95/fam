@@ -40,14 +40,16 @@ interface Props {
   /** Open the vocabulary screen of a lesson. */
   onVocab: (lesson: StaticLesson | MediaLesson) => void
   onEdit: (lesson: MediaLesson) => void
-  /** Admin only (dev + ?admin): edit a catalog lesson. Absent for learners. */
+  /** Admin only (dev + ?admin=khóa): edit a catalog lesson. Absent for learners. */
   onEditStatic?: (lesson: StaticLesson) => void
-  /** Admin only (dev + ?admin): remove a catalog lesson. Absent for learners. */
+  /** Admin only (dev + ?admin=khóa): remove a catalog lesson. Absent for learners. */
   onDeleteStatic?: (lesson: StaticLesson) => void
   onDelete: (lesson: MediaLesson) => void
   onNew: () => void
   /** Admin only: create a folder (optional password) in the catalog. Resolves to an error message, or null when done. */
   onCreateFolder?: (name: string, password: string) => Promise<string | null>
+  /** Admin only: set (a string) or remove (null) the password of a folder. Resolves to an error message, or null when done. */
+  onSetFolderPassword?: (name: string, password: string | null) => Promise<string | null>
   /** Completed pictures (the album), oldest first. */
   album: Picture[]
   tab: HomeTab
@@ -79,6 +81,7 @@ export function Home({
   onDelete,
   onNew,
   onCreateFolder,
+  onSetFolderPassword,
   album,
   tab: requestedTab,
   onTab,
@@ -97,6 +100,10 @@ export function Home({
   const [newFolder, setNewFolder] = useState('')
   const [newFolderPassword, setNewFolderPassword] = useState('')
   const [newFolderError, setNewFolderError] = useState('')
+  // Admin: the folder whose password is being changed, the text typed, and the last error.
+  const [lockEdit, setLockEdit] = useState<string | null>(null)
+  const [lockText, setLockText] = useState('')
+  const [lockError, setLockError] = useState('')
   const [password, setPassword] = useState('')
   const [passwordError, setPasswordError] = useState(false)
   // Listening: pick several lessons to play as a list.
@@ -132,6 +139,17 @@ export function Home({
     if (!error) {
       setNewFolder('')
       setNewFolderPassword('')
+    }
+  }
+
+  async function saveLock(e: FormEvent, name: string, password: string | null) {
+    e.preventDefault()
+    if (!onSetFolderPassword) return
+    const error = await onSetFolderPassword(name, password)
+    setLockError(error ?? '')
+    if (!error) {
+      setLockEdit(null)
+      setLockText('')
     }
   }
 
@@ -175,7 +193,7 @@ export function Home({
 
   // Level -> lessons by `order`; a single level has no heading.
   const defs = catalog?.folders ?? []
-  // The admin (dev + ?admin) sees every folder, so a password can be changed or removed from a lesson of it.
+  // The admin (dev + ?admin=khóa) sees every folder, so a password can be changed or removed from a lesson of it.
   const isFolderClosed = (name: string) => onEditStatic === undefined && isClosed(defs, unlocked, name)
   const folders = catalog ? favoritesFirst(listFolders(catalog.lessons, defs, onEditStatic !== undefined), (f) => favorites.folders.includes(f.name)) : []
   // A filter whose folder is gone (catalog changed) or closed shows everything.
@@ -477,9 +495,50 @@ export function Home({
                     >
                       <span className="folder-name">{f.name}</span>
                       <span className="muted">{f.count} bài</span>
-                      {f.locked && (closed ? <LockIcon /> : <UnlockIcon />)}
+                      {f.locked && !onSetFolderPassword && (closed ? <LockIcon /> : <UnlockIcon />)}
                     </button>
+                    {onSetFolderPassword && (
+                      <button
+                        className="fav-mini"
+                        aria-pressed={lockEdit === f.name}
+                        aria-label={`Mật khẩu thư mục ${f.name}${f.locked ? ' (đang có mật khẩu)' : ' (chưa có)'}`}
+                        title={f.locked ? 'Đổi hoặc bỏ mật khẩu' : 'Đặt mật khẩu'}
+                        onClick={() => {
+                          setLockEdit(lockEdit === f.name ? null : f.name)
+                          setLockText('')
+                          setLockError('')
+                        }}
+                      >
+                        {f.locked ? <LockIcon size={18} /> : <UnlockIcon size={18} />}
+                      </button>
+                    )}
                     </div>
+                    {onSetFolderPassword && lockEdit === f.name && (
+                      <form className="card folder-lock" onSubmit={(e) => void saveLock(e, f.name, lockText)}>
+                        <input
+                          type="text"
+                          autoFocus
+                          autoComplete="off"
+                          value={lockText}
+                          onChange={(e) => setLockText(e.target.value)}
+                          aria-label={`Mật khẩu mới của thư mục ${f.name}`}
+                          placeholder={f.locked ? 'Mật khẩu mới (để đổi)' : 'Mật khẩu mới'}
+                        />
+                        <button className="btn primary icon" type="submit" disabled={lockText === ''} aria-label="Lưu mật khẩu" title="Lưu mật khẩu">
+                          <CheckIcon />
+                        </button>
+                        {f.locked && (
+                          <button className="btn icon" type="button" aria-label="Bỏ mật khẩu" title="Bỏ mật khẩu" onClick={(e) => void saveLock(e, f.name, null)}>
+                            <UnlockIcon />
+                          </button>
+                        )}
+                        {lockError && (
+                          <p className="err" role="alert">
+                            {lockError}
+                          </p>
+                        )}
+                      </form>
+                    )}
                     {asking === f.name && closed && (
                       <form className="card folder-lock" onSubmit={(e) => tryUnlock(e, f.name)}>
                         <input

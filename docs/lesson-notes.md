@@ -31,5 +31,5 @@ Ghi ngắn, mới nhất ở trên cùng. Mỗi mục: chuyện gì xảy ra, v�
 
 ## Câu Whisper nghe không ra
 
-- Becky câu 31 và Mikey câu 36 khớp thấp (12% và 50%): câu nói rất nhanh hoặc nối liền câu sau. Mốc những câu này phải nghe lại bằng tai trong `?admin`.
+- Becky câu 31 và Mikey câu 36 khớp thấp (12% và 50%): câu nói rất nhanh hoặc nối liền câu sau. Mốc những câu này phải nghe lại bằng tai trong `?admin=<khóa>`.
 - Whisper đọc "7:00 am" thành "7 a.m.": khác cách đọc số, không phải sai chữ. Không sửa chữ trong `.txt` chỉ vì Whisper nghe khác; nêu rõ câu đó để người nghe quyết định.
