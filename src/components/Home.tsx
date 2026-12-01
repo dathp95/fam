@@ -771,8 +771,7 @@ function ListenCard({
   }
   return (
     <>
-    <div className={`card lesson${heard ? ' done' : ''}`}>
-      <div>
+    <div className={`card lesson stacked${heard ? ' done' : ''}`}>
         <div className="title-row">
           {onFavorite && (
             <button
@@ -787,6 +786,8 @@ function ListenCard({
           )}
           <h3>{l.title}</h3>
         </div>
+      <div className="lesson-foot">
+      <div>
         <span className="muted">
           {l.sentences.length} câu · {formatDuration(l.duration)}{' '}
         </span>
@@ -849,6 +850,7 @@ function ListenCard({
         >
           {info?.position !== undefined ? <PlayIcon /> : <HeadphonesIcon />}
         </button>
+      </div>
       </div>
     </div>
     </>
