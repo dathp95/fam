@@ -58,6 +58,9 @@ const MANUAL_SCROLL_PAUSE_MS = 3000
 
 const reducedMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)').matches ?? false
 
+/** The page is hidden (the screen is off or another app is in front): there is nobody to watch a card or wait for. */
+const inBackground = (): boolean => document.visibilityState === 'hidden'
+
 export function Listen({ queue, index, source, startAt, resolveSource, onFinished, onPosition, onBack, theme, onToggleTheme, celebrating }: Props) {
   const [prefs, setPrefs] = useState<ListenPrefs>(loadListenPrefs)
   // A list starts playing at once; a single lesson waits for the play button (browsers may block autoplay).
@@ -161,7 +164,9 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       if (step.kind === 'stop') return
       // Let the learner enjoy the celebration first; the effect below carries on when it is gone. A listen counted
       // a moment ago has its card on the way even if `celebrating` is not true yet: wait for the next render too.
-      if (celebrating || finished.current) {
+      // With the screen off nobody sees the card, and a page that is not playing is suspended by iOS within seconds:
+      // carry on at once, or the next lesson never starts.
+      if (!inBackground() && (celebrating || finished.current)) {
         pendingStep.current = step
         setRenders((n) => n + 1)
       } else run(step)
@@ -185,7 +190,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       },
     }
     // The celebration just ended while the lesson had already finished: carry on now.
-    if (!celebrating && pendingStep.current) {
+    if ((!celebrating || inBackground()) && pendingStep.current) {
       const step = pendingStep.current
       pendingStep.current = null
       run(step)
@@ -285,6 +290,13 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
 
   // ---- shadow mode: pause after each sentence, then go on with the next one
   function beginWait(i: number) {
+    if (inBackground()) {
+      // The screen is off: a pause would end the audio session and iOS would suspend the page, so the lesson
+      // would never go on. Keep playing; only the last sentence still ends the lesson.
+      if (i + 1 < sentences.length) shadowCur.current = i + 1
+      else finishWait(i)
+      return
+    }
     player.pause()
     const ms = shadowPauseMs(sentences[i], prefs.rate, prefs.shadowFactor)
     setWaiting({ ms, at: Date.now(), idx: i })
@@ -308,6 +320,20 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   useEffect(() => {
     shadowApi.current = { begin: beginWait, finish: finishWait }
   })
+  // The screen goes off during a shadow pause or a waiting step: carry on now (see inBackground).
+  useEffect(() => {
+    const onHide = () => {
+      if (document.visibilityState !== 'hidden') return
+      if (waitTimer.current) shadowApi.current.finish(shadowCur.current)
+      setRenders((n) => n + 1) // runs a step that was waiting for the celebration card
+    }
+    document.addEventListener('visibilitychange', onHide)
+    return () => document.removeEventListener('visibilitychange', onHide)
+  }, [])
+  // The lock screen and the control centre show the right play / pause button.
+  useEffect(() => {
+    if ('mediaSession' in navigator) navigator.mediaSession.playbackState = playing ? 'playing' : 'paused'
+  }, [playing])
   useEffect(() => {
     shadowOn.current = shadow
   }, [shadow])
