@@ -105,8 +105,11 @@ export function Home({
   const [unlocked, setUnlocked] = useState<Set<string>>(loadUnlocked)
   const [asking, setAsking] = useState<string | null>(null)
   // Typing-to-find (tabs Nghe and Gần đây): the magnifier opens the search bar; closing it clears the filter.
-  const [searchOpen, setSearchOpen] = useState(false)
+  // The Nghe tab and the Gần đây tab each have their own bar and their own text.
+  const [listenOpen, setListenOpen] = useState(false)
   const [query, setQuery] = useState('')
+  const [recentOpen, setRecentOpen] = useState(false)
+  const [recentQuery, setRecentQuery] = useState('')
   const [newFolder, setNewFolder] = useState('')
   const [newFolderPassword, setNewFolderPassword] = useState('')
   const [newFolderError, setNewFolderError] = useState('')
@@ -348,23 +351,8 @@ export function Home({
   // Every lesson that can be listened to, in the order the lists show them.
   const listenable: (StaticLesson | MediaLesson)[] = [...(dictation ? orderedLessons(catalog?.lessons ?? []) : levels.flatMap((g) => g.lessons)), ...shownMine]
   const canSearch = !dictation && catalog !== null && catalog.lessons.length > 3
-  const toggleSearch = () => {
-    setSearchOpen(!searchOpen)
-    setQuery('')
-  }
-  const searchButton = (
-    <button
-      className="btn chip icon-chip"
-      aria-pressed={searchOpen}
-      aria-expanded={searchOpen}
-      aria-label={searchOpen ? 'Đóng ô tìm bài' : 'Tìm bài'}
-      title={searchOpen ? 'Đóng ô tìm' : 'Tìm bài'}
-      onClick={toggleSearch}
-    >
-      <SearchIcon />
-    </button>
-  )
-  const searchBar = <SearchBox value={query} onChange={setQuery} label="Tìm bài" placeholder="Tìm bài…" />
+  const listenSearch = searchUi(listenOpen, query, setListenOpen, setQuery)
+  const recentSearch = searchUi(recentOpen, recentQuery, setRecentOpen, setRecentQuery)
   const chosen = listenable.filter((l) => selected.has(l.id))
   const allChosen = listenable.length > 0 && chosen.length === listenable.length
 
@@ -394,7 +382,7 @@ export function Home({
   )
 
   const recent = recentLessons<StaticLesson | MediaLesson>([...openLessons(catalog?.lessons ?? [], defs, unlocked), ...userLessons], progress.listens)
-  const shownRecent = recent.filter((l) => matchesQuery(query, l.title))
+  const shownRecent = recent.filter((l) => matchesQuery(recentQuery, l.title))
 
   return (
     <div className="stack">
@@ -454,7 +442,7 @@ export function Home({
                     <BackIcon size={16} /> {activeFolder}
                   </button>
                 )}
-                {canSearch && searchButton}
+                {canSearch && listenSearch.button}
                 {listenable.length > 1 && (
                   <button
                     className="btn chip icon-chip"
@@ -471,7 +459,7 @@ export function Home({
                 )}
               </div>
             )}
-            {tab === 'listen' && canSearch && searchOpen && searchBar}
+            {tab === 'listen' && canSearch && listenOpen && listenSearch.bar}
             {sourcesSection}
             {catalogList}
             {mineSection}
@@ -646,12 +634,12 @@ export function Home({
           <>
             {canSearch && (
               <div className="row">
-                {searchButton}
+                {recentSearch.button}
               </div>
             )}
-            {canSearch && searchOpen && searchBar}
+            {canSearch && recentOpen && recentSearch.bar}
             {recent.length === 0 && <p className="muted">Bạn chưa nghe bài nào. Chọn một bài ở tab "Nghe" để bắt đầu.</p>}
-            {recent.length > 0 && shownRecent.length === 0 && <p className="muted">{`Không tìm thấy bài nào với "${query.trim()}".`}</p>}
+            {recent.length > 0 && shownRecent.length === 0 && <p className="muted">{`Không tìm thấy bài nào với "${recentQuery.trim()}".`}</p>}
             {shownRecent.map((l) => (
               <ListenCard
                 key={l.id}
@@ -689,6 +677,28 @@ export function Home({
 }
 
 /** A lesson row of the listening list: title, sentences · length, listened badge, "Nghe". */
+/** The magnifier button and the search bar of one tab; closing the bar clears its text. */
+function searchUi(open: boolean, query: string, setOpen: (open: boolean) => void, setQuery: (query: string) => void) {
+  return {
+    button: (
+      <button
+        className="btn chip icon-chip"
+        aria-pressed={open}
+        aria-expanded={open}
+        aria-label={open ? 'Đóng ô tìm bài' : 'Tìm bài'}
+        title={open ? 'Đóng ô tìm' : 'Tìm bài'}
+        onClick={() => {
+          setOpen(!open)
+          setQuery('')
+        }}
+      >
+        <SearchIcon />
+      </button>
+    ),
+    bar: <SearchBox value={query} onChange={setQuery} label="Tìm bài" placeholder="Tìm bài…" />,
+  }
+}
+
 /** A small search field with a magnifier and a clear button. */
 function SearchBox({ value, onChange, label, placeholder }: { value: string; onChange: (v: string) => void; label: string; placeholder: string }) {
   return (
