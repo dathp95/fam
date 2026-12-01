@@ -98,9 +98,9 @@ export function Home({
   }
   const [unlocked, setUnlocked] = useState<Set<string>>(loadUnlocked)
   const [asking, setAsking] = useState<string | null>(null)
-  // Typing-to-find: lessons in the listening list, folders in the Menu tab.
+  // Typing-to-find (tabs Nghe and Gần đây): the magnifier opens the search bar; closing it clears the filter.
+  const [searchOpen, setSearchOpen] = useState(false)
   const [query, setQuery] = useState('')
-  const [folderQuery, setFolderQuery] = useState('')
   const [newFolder, setNewFolder] = useState('')
   const [newFolderPassword, setNewFolderPassword] = useState('')
   const [newFolderError, setNewFolderError] = useState('')
@@ -339,6 +339,24 @@ export function Home({
 
   // Every lesson that can be listened to, in the order the lists show them.
   const listenable: (StaticLesson | MediaLesson)[] = [...(dictation ? orderedLessons(catalog?.lessons ?? []) : levels.flatMap((g) => g.lessons)), ...shownMine]
+  const canSearch = !dictation && catalog !== null && catalog.lessons.length > 3
+  const toggleSearch = () => {
+    setSearchOpen(!searchOpen)
+    setQuery('')
+  }
+  const searchButton = (
+    <button
+      className="btn chip icon-chip"
+      aria-pressed={searchOpen}
+      aria-expanded={searchOpen}
+      aria-label={searchOpen ? 'Đóng ô tìm bài' : 'Tìm bài'}
+      title={searchOpen ? 'Đóng ô tìm' : 'Tìm bài'}
+      onClick={toggleSearch}
+    >
+      <SearchIcon />
+    </button>
+  )
+  const searchBar = <SearchBox value={query} onChange={setQuery} label="Tìm bài" placeholder="Tìm bài…" />
   const chosen = listenable.filter((l) => selected.has(l.id))
   const allChosen = listenable.length > 0 && chosen.length === listenable.length
 
@@ -368,6 +386,7 @@ export function Home({
   )
 
   const recent = recentLessons<StaticLesson | MediaLesson>([...openLessons(catalog?.lessons ?? [], defs, unlocked), ...userLessons], progress.listens)
+  const shownRecent = recent.filter((l) => matchesQuery(query, l.title))
 
   return (
     <div className="stack">
@@ -420,16 +439,14 @@ export function Home({
 
         {(tab === 'lessons' || tab === 'listen') && (
           <>
-            {tab === 'listen' && !dictation && catalog && catalog.lessons.length > 3 && (
-              <SearchBox value={query} onChange={setQuery} label="Tìm bài" placeholder="Tìm bài…" />
-            )}
-            {tab === 'listen' && ((!dictation && activeFolder) || listenable.length > 1) && (
+            {tab === 'listen' && ((!dictation && activeFolder) || listenable.length > 1 || canSearch) && (
               <div className="row">
                 {!dictation && activeFolder && (
                   <button className="btn chip" aria-label={`Thư mục ${activeFolder}, quay lại Menu`} title="Quay lại Menu" onClick={() => closeFolder()}>
                     <BackIcon size={16} /> {activeFolder}
                   </button>
                 )}
+                {canSearch && searchButton}
                 {listenable.length > 1 && (
                   <button
                     className="btn chip icon-chip"
@@ -446,6 +463,7 @@ export function Home({
                 )}
               </div>
             )}
+            {tab === 'listen' && canSearch && searchOpen && searchBar}
             {sourcesSection}
             {catalogList}
             {mineSection}
@@ -456,7 +474,6 @@ export function Home({
           <>
             {catalog === null && <p className="status">Đang tải…</p>}
             {catalog && folders.length === 0 && <p className="muted">Chưa có thư mục nào.</p>}
-            {folders.length > 3 && <SearchBox value={folderQuery} onChange={setFolderQuery} label="Tìm thư mục" placeholder="Tìm thư mục…" />}
             {onCreateFolder && (
               <form className="card folder-lock" onSubmit={(e) => void createFolder(e)}>
                 <input
@@ -487,7 +504,7 @@ export function Home({
               </form>
             )}
             <div className="stack">
-              {folders.filter((f) => matchesQuery(folderQuery, f.name)).map((f) => {
+              {folders.map((f) => {
                 const closed = isFolderClosed(f.name)
                 return (
                   <div className="stack tight" key={f.name}>
@@ -586,8 +603,15 @@ export function Home({
 
         {tab === 'recent' && (
           <>
+            {canSearch && (
+              <div className="row">
+                {searchButton}
+              </div>
+            )}
+            {canSearch && searchOpen && searchBar}
             {recent.length === 0 && <p className="muted">Bạn chưa nghe bài nào. Chọn một bài ở tab "Nghe" để bắt đầu.</p>}
-            {recent.map((l) => (
+            {recent.length > 0 && shownRecent.length === 0 && <p className="muted">{`Không tìm thấy bài nào với "${query.trim()}".`}</p>}
+            {shownRecent.map((l) => (
               <ListenCard
                 key={l.id}
                 lesson={l}
@@ -629,7 +653,7 @@ function SearchBox({ value, onChange, label, placeholder }: { value: string; onC
   return (
     <div className="searchbox">
       <SearchIcon size={18} />
-      <input type="search" value={value} onChange={(e) => onChange(e.target.value)} aria-label={label} placeholder={placeholder} autoComplete="off" spellCheck={false} />
+      <input type="search" autoFocus value={value} onChange={(e) => onChange(e.target.value)} aria-label={label} placeholder={placeholder} autoComplete="off" spellCheck={false} />
       {value !== '' && (
         <button type="button" className="fav-mini" aria-label="Xóa ô tìm" title="Xóa ô tìm" onClick={() => onChange('')}>
           <XIcon size={16} />
