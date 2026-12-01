@@ -396,7 +396,7 @@ class IdTests(unittest.TestCase):
 # ------------------------------------------------------------------------------ lesson building / validation
 class BuildLessonTests(unittest.TestCase):
     def test_key_order_matches_the_existing_lesson_in_index_json(self):
-        existing = json.loads((ROOT / "public" / "lessons" / "index.json").read_text(encoding="utf-8"))["lessons"][0]
+        existing = json.loads((ROOT / "public" / "lessons" / "a1.json").read_text(encoding="utf-8"))["lessons"][0]
         expected = [k for k in existing if k not in ("seriesId", "order")]
         self.assertEqual(list(good_lesson().keys()), expected)
         # "subs" (translated subtitles) is optional and added by hand, so it is not part of the generated order
@@ -601,10 +601,19 @@ class CatalogTests(unittest.TestCase):
         }
         self.path.write_text(pl.dump_catalog(self.catalog), encoding="utf-8")
 
-    def test_the_real_index_json_round_trips_byte_for_byte(self):
+    def test_the_real_catalog_files_round_trip_byte_for_byte(self):
+        for real in sorted((ROOT / "public" / "lessons").glob("*.json")):
+            with self.subTest(file=real.name):
+                text = real.read_text(encoding="utf-8")
+                self.assertEqual(pl.dump_catalog(json.loads(text)), text)
+
+    def test_the_real_catalog_is_split_by_folder_and_writes_back_unchanged(self):
         real = ROOT / "public" / "lessons" / "index.json"
-        text = real.read_text(encoding="utf-8")
-        self.assertEqual(pl.dump_catalog(json.loads(text)), text)
+        catalog = pl.load_catalog(real)
+        index, files = pl.split_catalog(catalog)
+        self.assertEqual(json.loads(real.read_text(encoding="utf-8")), index)
+        for file, content in files.items():
+            self.assertEqual(json.loads((real.parent / file).read_text(encoding="utf-8")), content)
 
     def test_format_is_two_space_utf8_with_a_final_newline(self):
         text = pl.dump_catalog({"a": ["Việt"]})
@@ -705,6 +714,101 @@ class CatalogTests(unittest.TestCase):
 
 
 # ------------------------------------------------------------------------------ inbox + tools
+class SplitCatalogTests(unittest.TestCase):
+    def setUp(self):
+        self._tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self._tmp.cleanup)
+        self.dir = Path(self._tmp.name)
+        self.path = self.dir / "index.json"
+        self.lessons = [
+            {"id": "a", "level": "A1", "title": "A"},
+            {"id": "b", "level": "A2", "folder": "Redo 1", "title": "B"},
+            {"id": "c", "level": "A1", "title": "C"},
+            {"id": "d", "level": "A2", "folder": "redo 1", "title": "D"},
+        ]
+
+    def write(self, **extra):
+        pl.write_catalog(self.path, {"version": 1, "lessons": self.lessons, pl.SPLIT_KEY: True, **extra})
+
+    def test_file_names_follow_the_folder_names(self):
+        self.assertEqual(pl.folder_slug("Redo 1"), "redo-1")
+        self.assertEqual(pl.folder_slug("Đọc & Hiểu"), "doc-hieu")
+        self.assertEqual(pl.folder_slug("index"), "folder")
+        self.assertEqual(pl.folder_slug("???"), "folder")
+
+    def test_lessons_go_to_the_file_of_their_folder_ignoring_case(self):
+        self.write()
+        index = json.loads(self.path.read_text(encoding="utf-8"))
+        self.assertEqual(index, {"version": 1, "folders": [{"name": "A1", "file": "a1.json"}, {"name": "Redo 1", "file": "redo-1.json"}]})
+        a1 = json.loads((self.dir / "a1.json").read_text(encoding="utf-8"))
+        self.assertEqual([x["id"] for x in a1["lessons"]], ["a", "c"])
+        redo = json.loads((self.dir / "redo-1.json").read_text(encoding="utf-8"))
+        self.assertEqual([x["id"] for x in redo["lessons"]], ["b", "d"])
+
+    def test_loading_merges_the_files_and_marks_the_catalog_split(self):
+        self.write()
+        loaded = pl.load_catalog(self.path)
+        self.assertTrue(loaded[pl.SPLIT_KEY])
+        self.assertEqual(sorted(x["id"] for x in loaded["lessons"]), ["a", "b", "c", "d"])
+        self.assertEqual([f["name"] for f in loaded["folders"]], ["A1", "Redo 1"])
+
+    def test_a_new_lesson_stays_in_split_mode_and_lands_in_its_folder(self):
+        self.write()
+        loaded = pl.load_catalog(self.path)
+        new, status = pl.update_catalog(loaded, {"id": "e", "level": "A1", "folder": "Study", "title": "E"}, False)
+        self.assertEqual(status, "added")
+        pl.write_catalog(self.path, new)
+        self.assertEqual([x["id"] for x in json.loads((self.dir / "study.json").read_text(encoding="utf-8"))["lessons"]], ["e"])
+        self.assertEqual(json.loads((self.dir / "a1.json").read_text(encoding="utf-8"))["lessons"][0]["id"], "a")
+
+    def test_an_empty_folder_and_a_lock_live_in_the_index(self):
+        lock = {"salt": "s", "hash": "h" * 64}
+        self.write(folders=[{"name": "Empty"}, {"name": "Redo 1", "lock": lock}])
+        index = json.loads(self.path.read_text(encoding="utf-8"))
+        self.assertIn({"name": "Empty"}, index["folders"])
+        self.assertIn({"name": "Redo 1", "file": "redo-1.json", "lock": lock}, index["folders"])
+        self.assertFalse((self.dir / "empty.json").exists())
+
+    def test_a_folder_that_loses_its_last_lesson_loses_its_file(self):
+        self.write()
+        loaded = pl.load_catalog(self.path)
+        pl.write_catalog(self.path, {**loaded, "lessons": [x for x in loaded["lessons"] if x["id"] not in ("b", "d")]})
+        self.assertFalse((self.dir / "redo-1.json").exists())
+        self.assertTrue((self.dir / "redo-1.json.bak").exists())
+        self.assertEqual([f["name"] for f in json.loads(self.path.read_text(encoding="utf-8"))["folders"]], ["A1", "Redo 1"])
+
+    def test_an_existing_file_name_is_kept_and_two_folders_never_share_one(self):
+        self.write(folders=[{"name": "A1", "file": "mine.json"}])
+        self.assertEqual(json.loads(self.path.read_text(encoding="utf-8"))["folders"][0]["file"], "mine.json")
+        self.lessons.append({"id": "f", "level": "A1", "folder": "Redo-1", "title": "F"})
+        self.write()
+        files = [f["file"] for f in json.loads(self.path.read_text(encoding="utf-8"))["folders"] if "file" in f]
+        self.assertEqual(len(files), len(set(files)))
+
+    def test_a_bad_file_name_in_the_index_is_refused(self):
+        self.path.write_text(json.dumps({"version": 1, "folders": [{"name": "X", "file": "../evil.json"}]}), encoding="utf-8")
+        with self.assertRaises(pl.LessonError):
+            pl.load_catalog(self.path)
+
+    def test_the_old_single_file_form_is_still_read_and_written_as_before(self):
+        self.path.write_text(pl.dump_catalog({"version": 1, "lessons": self.lessons}), encoding="utf-8")
+        loaded = pl.load_catalog(self.path)
+        self.assertNotIn(pl.SPLIT_KEY, loaded)
+        pl.write_catalog(self.path, loaded)
+        self.assertEqual(json.loads(self.path.read_text(encoding="utf-8"))["lessons"], self.lessons)
+        self.assertEqual(sorted(p.name for p in self.dir.iterdir()), ["index.json", "index.json.bak"])
+
+    def test_split_catalog_command_converts_once_and_is_repeatable(self):
+        self.path.write_text(pl.dump_catalog({"version": 1, "lessons": self.lessons}), encoding="utf-8")
+        out: list[str] = []
+        ctx = pl.Context(self.dir, self.path, None, None, out=out.append)
+        self.assertEqual(pl.run_split_catalog(ctx), 0)
+        first = (self.dir / "a1.json").read_text(encoding="utf-8")
+        self.assertEqual(pl.run_split_catalog(ctx), 0)
+        self.assertEqual((self.dir / "a1.json").read_text(encoding="utf-8"), first)
+        self.assertEqual(sorted(x["id"] for x in pl.load_catalog(self.path)["lessons"]), ["a", "b", "c", "d"])
+
+
 class DiscoverTests(unittest.TestCase):
     def setUp(self):
         self._tmp = tempfile.TemporaryDirectory()

@@ -1,0 +1,431 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "s1-how-ev-batteries-work",
+      "kind": "static",
+      "title": "Lesson S1 : How EV Batteries Work",
+      "langId": "en",
+      "createdAt": 1796016718379,
+      "audioUrl": "lessons/voa/s1-how-ev-batteries-work.mp3",
+      "duration": 121.536,
+      "sentences": [
+        {
+          "id": "s1-how-ev-batteries-work-1",
+          "text": "An E V battery is far more than lithium ions moving back and forth.",
+          "subs": {
+            "vi": "Pin xe điện không chỉ là các ion lithium chạy qua lại."
+          },
+          "start": 0,
+          "end": 4.9
+        },
+        {
+          "id": "s1-how-ev-batteries-work-2",
+          "text": "It is a system of cells, electronics, cooling, and software working together.",
+          "subs": {
+            "vi": "Đó là một hệ thống gồm cell, điện tử, làm mát và phần mềm cùng hoạt động."
+          },
+          "start": 5.69,
+          "end": 11.36
+        },
+        {
+          "id": "s1-how-ev-batteries-work-3",
+          "text": "Each cell has an anode, a cathode, an electrolyte, and a separator.",
+          "subs": {
+            "vi": "Mỗi cell có anode, cathode, chất điện phân và màng ngăn."
+          },
+          "start": 12.14,
+          "end": 17.33
+        },
+        {
+          "id": "s1-how-ev-batteries-work-4",
+          "text": "During charging, lithium ions move from the cathode to the anode and are stored there.",
+          "subs": {
+            "vi": "Khi sạc, các ion lithium di chuyển từ cathode sang anode và được lưu trữ ở đó."
+          },
+          "start": 18.12,
+          "end": 23.5
+        },
+        {
+          "id": "s1-how-ev-batteries-work-5",
+          "text": "While driving, the ions return, and the electrons flowing outside the cell give us electricity.",
+          "subs": {
+            "vi": "Khi lái xe, các ion quay lại, và các electron chạy bên ngoài cell tạo ra điện."
+          },
+          "start": 24.29,
+          "end": 30.51
+        },
+        {
+          "id": "s1-how-ev-batteries-work-6",
+          "text": "Cells come in three formats: cylindrical, prismatic, and pouch, each with its own trade-offs.",
+          "subs": {
+            "vi": "Cell có ba dạng: trụ, prismatic và pouch, mỗi dạng có những đánh đổi riêng."
+          },
+          "start": 31.3,
+          "end": 37.57
+        },
+        {
+          "id": "s1-how-ev-batteries-work-7",
+          "text": "A single cell gives about three point seven volts, but cars need much more.",
+          "subs": {
+            "vi": "Một cell đơn chỉ cho khoảng 3,7 volt, nhưng xe cần nhiều hơn nhiều."
+          },
+          "start": 38.35,
+          "end": 43.45
+        },
+        {
+          "id": "s1-how-ev-batteries-work-8",
+          "text": "Connecting cells in series adds voltage, and connecting them in parallel adds capacity.",
+          "subs": {
+            "vi": "Nối cell nối tiếp thì tăng điện áp, nối song song thì tăng dung lượng."
+          },
+          "start": 44.23,
+          "end": 50.07
+        },
+        {
+          "id": "s1-how-ev-batteries-work-9",
+          "text": "A ninety-six S six P layout means five hundred seventy-six cells in total.",
+          "subs": {
+            "vi": "Cấu hình 96S6P nghĩa là tổng cộng có 576 cell."
+          },
+          "start": 50.86,
+          "end": 56.19
+        },
+        {
+          "id": "s1-how-ev-batteries-work-10",
+          "text": "Cell-to-pack designs remove modules to save weight, space, and cost.",
+          "subs": {
+            "vi": "Thiết kế cell-to-pack bỏ module để tiết kiệm trọng lượng, không gian và chi phí."
+          },
+          "start": 56.98,
+          "end": 61.97
+        },
+        {
+          "id": "s1-how-ev-batteries-work-11",
+          "text": "The battery management system, or B M S, watches every cell hundreds of times per second.",
+          "subs": {
+            "vi": "Hệ thống quản lý pin, hay BMS, theo dõi từng cell hàng trăm lần mỗi giây."
+          },
+          "start": 62.76,
+          "end": 68.81
+        },
+        {
+          "id": "s1-how-ev-batteries-work-12",
+          "text": "It measures voltage, current, and temperature to keep the pack away from unsafe conditions.",
+          "subs": {
+            "vi": "Nó đo điện áp, dòng điện và nhiệt độ để giữ pack tránh xa các điều kiện không an toàn."
+          },
+          "start": 69.6,
+          "end": 75.44
+        },
+        {
+          "id": "s1-how-ev-batteries-work-13",
+          "text": "It also estimates state of charge, which works like a fuel gauge for the battery.",
+          "subs": {
+            "vi": "Nó cũng ước tính SOC, hoạt động như đồng hồ xăng của pin."
+          },
+          "start": 76.22,
+          "end": 81.49
+        },
+        {
+          "id": "s1-how-ev-batteries-work-14",
+          "text": "Cell balancing keeps all cells similar, so the weakest cell does not limit capacity.",
+          "subs": {
+            "vi": "Cân bằng cell giữ các cell đồng đều, để cell yếu nhất không giới hạn dung lượng."
+          },
+          "start": 82.27,
+          "end": 88.09
+        },
+        {
+          "id": "s1-how-ev-batteries-work-15",
+          "text": "Liquid cooling is the main method, keeping cells at about twenty-five to thirty-five degrees Celsius.",
+          "subs": {
+            "vi": "Làm mát bằng chất lỏng là phương pháp chính, giữ cell ở khoảng 25 đến 35 độ C."
+          },
+          "start": 88.87,
+          "end": 95.09
+        },
+        {
+          "id": "s1-how-ev-batteries-work-16",
+          "text": "Charging starts with constant current, then constant voltage, so the last ten to twenty percent is slow.",
+          "subs": {
+            "vi": "Sạc bắt đầu bằng dòng không đổi, rồi đến áp không đổi, nên 10 đến 20% cuối rất chậm."
+          },
+          "start": 95.88,
+          "end": 102.44
+        },
+        {
+          "id": "s1-how-ev-batteries-work-17",
+          "text": "Fast charging in the cold and high charge levels can speed up battery ageing.",
+          "subs": {
+            "vi": "Sạc nhanh khi trời lạnh và mức sạc cao có thể làm pin lão hóa nhanh hơn."
+          },
+          "start": 103.22,
+          "end": 108.2
+        },
+        {
+          "id": "s1-how-ev-batteries-work-18",
+          "text": "Cells store energy, the pack sets voltage, and the B M S keeps everything safe.",
+          "subs": {
+            "vi": "Cell lưu trữ năng lượng, pack quyết định điện áp, và BMS giữ mọi thứ an toàn."
+          },
+          "start": 108.98,
+          "end": 114.56
+        },
+        {
+          "id": "s1-how-ev-batteries-work-19",
+          "text": "Understanding these trade-offs helps with buying an E V or choosing a home battery.",
+          "subs": {
+            "vi": "Hiểu các đánh đổi này giúp ích khi mua xe điện hoặc chọn pin lưu trữ cho nhà."
+          },
+          "start": 115.34,
+          "end": 120.75
+        }
+      ],
+      "level": "B1",
+      "source": {
+        "name": "Voice of America",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "public domain"
+      },
+      "order": 1,
+      "folder": "Study",
+      "vocab": [
+        {
+          "word": "system",
+          "meaning": "hệ thống",
+          "ipa": "/ˈsɪstəm/",
+          "example": "a system of cells, electronics"
+        },
+        {
+          "word": "electronics",
+          "meaning": "điện tử",
+          "ipa": "/ɪˌlekˈtrɒnɪks/",
+          "example": "cells, electronics, cooling, and software"
+        },
+        {
+          "word": "software",
+          "meaning": "phần mềm",
+          "ipa": "/ˈsɒftweə/",
+          "example": "and software working together"
+        },
+        {
+          "word": "format",
+          "meaning": "dạng, kiểu",
+          "ipa": "/ˈfɔːmæt/",
+          "example": "Cells come in three formats"
+        },
+        {
+          "word": "trade-off",
+          "meaning": "sự đánh đổi",
+          "ipa": "/ˈtreɪd ɒf/",
+          "example": "each with its own trade-offs"
+        },
+        {
+          "word": "store",
+          "meaning": "lưu trữ",
+          "ipa": "/stɔː/",
+          "example": "and are stored there"
+        },
+        {
+          "word": "return",
+          "meaning": "quay lại",
+          "ipa": "/rɪˈtɜːn/",
+          "example": "While driving, the ions return"
+        },
+        {
+          "word": "electron",
+          "meaning": "electron, hạt mang điện âm",
+          "ipa": "/ɪˈlektrɒn/",
+          "example": "the electrons flowing outside the cell"
+        },
+        {
+          "word": "single",
+          "meaning": "đơn lẻ",
+          "ipa": "/ˈsɪŋɡl/",
+          "example": "A single cell gives about"
+        },
+        {
+          "word": "connect",
+          "meaning": "nối, kết nối",
+          "ipa": "/kəˈnekt/",
+          "example": "Connecting cells in series adds"
+        },
+        {
+          "word": "voltage",
+          "meaning": "điện áp",
+          "ipa": "/ˈvəʊltɪdʒ/",
+          "example": "series adds voltage, and"
+        },
+        {
+          "word": "capacity",
+          "meaning": "dung lượng",
+          "ipa": "/kəˈpæsəti/",
+          "example": "in parallel adds capacity"
+        },
+        {
+          "word": "layout",
+          "meaning": "cách bố trí, cấu hình",
+          "ipa": "/ˈleɪaʊt/",
+          "example": "six P layout means five hundred"
+        },
+        {
+          "word": "remove",
+          "meaning": "loại bỏ",
+          "ipa": "/rɪˈmuːv/",
+          "example": "designs remove modules to save"
+        },
+        {
+          "word": "unsafe",
+          "meaning": "không an toàn",
+          "ipa": "/ʌnˈseɪf/",
+          "example": "away from unsafe conditions"
+        },
+        {
+          "word": "estimate",
+          "meaning": "ước tính",
+          "ipa": "/ˈestɪmeɪt/",
+          "example": "It also estimates state of charge"
+        },
+        {
+          "word": "weakest",
+          "meaning": "yếu nhất",
+          "ipa": "/ˈwiːkɪst/",
+          "example": "the weakest cell does not limit"
+        },
+        {
+          "word": "limit",
+          "meaning": "giới hạn",
+          "ipa": "/ˈlɪmɪt/",
+          "example": "does not limit capacity"
+        },
+        {
+          "word": "slow",
+          "meaning": "chậm",
+          "ipa": "/sləʊ/",
+          "example": "twenty percent is slow"
+        },
+        {
+          "word": "ageing",
+          "meaning": "sự lão hóa",
+          "ipa": "/ˈeɪdʒɪŋ/",
+          "example": "speed up battery ageing"
+        },
+        {
+          "word": "back and forth",
+          "meaning": "qua lại",
+          "ipa": "/bæk ənd fɔːθ/",
+          "example": "ions moving back and forth"
+        },
+        {
+          "word": "in total",
+          "meaning": "tổng cộng",
+          "ipa": "/ɪn ˈtəʊtl/",
+          "example": "five hundred seventy-six cells in total"
+        },
+        {
+          "word": "in series",
+          "meaning": "nối tiếp",
+          "ipa": "/ɪn ˈsɪəriːz/",
+          "example": "Connecting cells in series adds"
+        },
+        {
+          "word": "in parallel",
+          "meaning": "song song",
+          "ipa": "/ɪn ˈpærəlel/",
+          "example": "in parallel adds capacity"
+        },
+        {
+          "word": "keep away from",
+          "meaning": "giữ tránh xa",
+          "ipa": "/kiːp əˈweɪ frəm/",
+          "example": "keep the pack away from"
+        },
+        {
+          "word": "hundreds of times per second",
+          "meaning": "hàng trăm lần mỗi giây",
+          "ipa": "/ˈhʌndrədz əv taɪmz pə ˈsekənd/",
+          "example": "hundreds of times per second"
+        },
+        {
+          "word": "speed up",
+          "meaning": "làm nhanh hơn",
+          "ipa": "/spiːd ʌp/",
+          "example": "can speed up battery ageing"
+        },
+        {
+          "word": "working together",
+          "meaning": "cùng hoạt động",
+          "ipa": "/ˈwɜːkɪŋ təˈɡeðə/",
+          "example": "and software working together"
+        },
+        {
+          "word": "help with",
+          "meaning": "giúp ích cho",
+          "ipa": "/help wɪð/",
+          "example": "helps with buying an E V"
+        },
+        {
+          "word": "cathode",
+          "meaning": "cực dương (catốt)",
+          "ipa": "/ˈkæθəʊd/",
+          "example": "from the cathode to the anode"
+        },
+        {
+          "word": "anode",
+          "meaning": "cực âm (anốt)",
+          "ipa": "/ˈænəʊd/",
+          "example": "the cathode to the anode"
+        },
+        {
+          "word": "electrolyte",
+          "meaning": "chất điện phân",
+          "ipa": "/ɪˈlektrəlaɪt/",
+          "example": "an electrolyte, and a separator"
+        },
+        {
+          "word": "separator",
+          "meaning": "màng ngăn",
+          "ipa": "/ˈsepəreɪtə/",
+          "example": "an electrolyte, and a separator"
+        },
+        {
+          "word": "module",
+          "meaning": "module (nhóm cell)",
+          "ipa": "/ˈmɒdjuːl/",
+          "example": "remove modules to save"
+        },
+        {
+          "word": "cell-to-pack (CTP)",
+          "meaning": "cell-to-pack, bỏ module",
+          "ipa": "/sel tə pæk/",
+          "example": "Cell-to-pack designs remove modules"
+        },
+        {
+          "word": "battery management system (BMS)",
+          "meaning": "hệ thống quản lý pin",
+          "ipa": "/ˈbætəri ˈmænɪdʒmənt ˈsɪstəm/",
+          "example": "The battery management system, or"
+        },
+        {
+          "word": "state of charge (SOC)",
+          "meaning": "trạng thái sạc",
+          "ipa": "/steɪt əv tʃɑːdʒ/",
+          "example": "estimates state of charge, which works"
+        },
+        {
+          "word": "cell balancing",
+          "meaning": "cân bằng cell",
+          "ipa": "/sel ˈbælənsɪŋ/",
+          "example": "Cell balancing keeps all cells similar"
+        },
+        {
+          "word": "liquid cooling",
+          "meaning": "làm mát bằng chất lỏng",
+          "ipa": "/ˈlɪkwɪd ˈkuːlɪŋ/",
+          "example": "Liquid cooling is the main method"
+        }
+      ]
+    }
+  ]
+}

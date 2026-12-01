@@ -129,7 +129,7 @@ export function Review({ draft, onSave, onCancel, catalogLessons, catalogFolders
     if (!result.ok) return setExportError(result.error)
     downloadJson(`${result.value.id}.json`, result.value)
     setExportNote(
-      `Đã tải ${result.value.id}.json. Đặt file audio vào public/${result.value.audioUrl} rồi dán nội dung vào mảng "lessons" trong public/lessons/index.json.`,
+      `Đã tải ${result.value.id}.json. Đặt file audio vào public/${result.value.audioUrl} rồi dán nội dung vào mảng "lessons" của file thư mục tương ứng trong public/lessons/ (ví dụ a2.json).`,
     )
   }
 
@@ -171,7 +171,7 @@ export function Review({ draft, onSave, onCancel, catalogLessons, catalogFolders
     const result = await publishLesson(built.value, force)
     setPublishing(false)
     if (result.ok) {
-      setExportNote(`Đã đưa bài ${result.id} vào danh mục (public/lessons/index.json). Tải lại trang để thấy bài.`)
+      setExportNote(`Đã đưa bài ${result.id} vào danh mục (public/lessons/, file của thư mục bài). Tải lại trang để thấy bài.`)
     } else {
       setExportError(result.error)
       setCanReplace(result.exists)

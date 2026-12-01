@@ -228,7 +228,7 @@ export default function App() {
   /** Admin only (dev + ?admin): remove a catalog lesson (after a confirmation), then reload the catalog. */
   async function deleteStatic(lesson: StaticLesson) {
     if (!window.confirm(`Xóa bài "${lesson.title}" khỏi danh mục?
-File audio được chuyển vào inbox/lessons/done/, index.json được sao lưu thành index.json.bak.`)) return
+File audio được chuyển vào inbox/lessons/done/, file của thư mục được sao lưu thành .bak.`)) return
     setMessage('')
     const r = await deleteCatalogLesson(lesson.id)
     if (!r.ok) {

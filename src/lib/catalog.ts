@@ -1,4 +1,4 @@
-/** Catalogs of built-in lessons (public/lessons/index.json) and pictures (public/pictures/index.json): loading and runtime validation. */
+/** Catalogs of built-in lessons (public/lessons/index.json plus one <folder>.json per folder) and pictures (public/pictures/index.json): loading and runtime validation. */
 
 import { cleanFolderName, parseFolders, type FolderDef } from './folders.ts'
 import { parseVocab } from './vocab.ts'
@@ -283,13 +283,51 @@ async function fetchJson(path: string): Promise<unknown> {
   return res.json()
 }
 
+/** The file of a folder: a plain name next to index.json, never a path. */
+export const FOLDER_FILE = /^[a-z0-9][a-z0-9-]*\.json$/
+
+/**
+ * Load the lessons. index.json is either the old single file (a "lessons" list) or a list of folders
+ * (`folders: [{ name, file?, lock? }]`) whose lessons live in `lessons/<file>`; the files are fetched
+ * in parallel and merged in the order of the folders. A folder file that fails only costs its own lessons
+ * (a warning); a failing index.json rejects.
+ */
+export async function loadLessons(fetchJsonFn: (path: string) => Promise<unknown> = fetchJson): Promise<LessonsFile> {
+  const index = await fetchJsonFn(LESSONS_INDEX)
+  if (!isRecord(index) || Array.isArray(index.lessons)) return parseLessonsFile(index)
+  const folders = parseFolders(index.folders)
+  const files = (Array.isArray(index.folders) ? (index.folders as unknown[]) : [])
+    .map((f) => (isRecord(f) && typeof f.file === 'string' ? f.file : null))
+    .filter((f): f is string => f !== null)
+  const warnings: string[] = []
+  const parts = await Promise.allSettled(files.map((file) => (FOLDER_FILE.test(file) ? fetchJsonFn(`lessons/${file}`) : Promise.reject(new Error('bad file name')))))
+  const lessons: StaticLesson[] = []
+  const ids = new Set<string>()
+  parts.forEach((part, i) => {
+    if (part.status === 'rejected') {
+      warnings.push(`Không đọc được file thư mục ${files[i]}.`)
+      return
+    }
+    const parsed = parseLessonsFile(part.value)
+    warnings.push(...parsed.warnings.map((w) => `${files[i]}: ${w}`))
+    for (const lesson of parsed.lessons) {
+      if (ids.has(lesson.id)) warnings.push(`${files[i]}: bài ${lesson.id} trùng id, đã bỏ qua.`)
+      else {
+        ids.add(lesson.id)
+        lessons.push(lesson)
+      }
+    }
+  })
+  return { lessons, warnings, ...(folders.length > 0 && { folders }) }
+}
+
 /**
  * Fetch and validate both catalog files in parallel. Never throws; one file failing does not hide
  * the other. `error` is set (as before) only when the lessons file could not be loaded, and a
  * pictures failure is added to `warnings`. Both failing sets `error` and keeps the pictures note.
  */
 export async function loadCatalog(): Promise<LoadedCatalog> {
-  const [lessonsRes, picturesRes] = await Promise.allSettled([fetchJson(LESSONS_INDEX), fetchJson(PICTURES_INDEX)])
+  const [lessonsRes, picturesRes] = await Promise.allSettled([loadLessons(), fetchJson(PICTURES_INDEX)])
   const warnings: string[] = []
   let lessons: StaticLesson[] = []
   let folders: FolderDef[] = []
@@ -297,10 +335,9 @@ export async function loadCatalog(): Promise<LoadedCatalog> {
   let error: string | null = null
 
   if (lessonsRes.status === 'fulfilled') {
-    const parsed = parseLessonsFile(lessonsRes.value)
-    lessons = parsed.lessons
-    folders = parsed.folders ?? []
-    warnings.push(...parsed.warnings)
+    lessons = lessonsRes.value.lessons
+    folders = lessonsRes.value.folders ?? []
+    warnings.push(...lessonsRes.value.warnings)
   } else {
     error = LOAD_ERROR
   }

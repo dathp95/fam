@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import { assetUrl, loadCatalog, parseLessonsFile, parseStaticLesson } from './catalog.ts'
+import { assetUrl, loadCatalog, loadLessons, parseLessonsFile, parseStaticLesson } from './catalog.ts'
 
 /** Valid lesson fixture (test data only, not real content). */
 const lesson = (over: Record<string, unknown> = {}) => ({
@@ -304,5 +304,47 @@ describe('vocab of a lesson', () => {
     expect(empty.ok && 'vocab' in empty.value).toBe(false)
     expect(parseStaticLesson(lesson({ vocab: 'x' })).ok).toBe(false)
     expect(parseStaticLesson(lesson({ vocab: [{ word: 'a' }] })).ok).toBe(false)
+  })
+})
+
+describe('loadLessons (folder files)', () => {
+  const a = lesson({ id: 'a1-x', level: 'A1' })
+  const b = lesson({ id: 'redo-x', level: 'A2', folder: 'Redo 1' })
+  const index = {
+    version: 1,
+    folders: [{ name: 'A1', file: 'a1.json' }, { name: 'Redo 1', file: 'redo-1.json', lock: { salt: 's', hash: 'f'.repeat(64) } }, { name: 'Empty' }],
+  }
+  const serve = (files: Record<string, unknown>) => (path: string) =>
+    path in files ? Promise.resolve(files[path]) : Promise.reject(new Error('HTTP 404'))
+
+  it('merges the lessons of the folder files in folder order and keeps the folder list', async () => {
+    const r = await loadLessons(serve({ 'lessons/index.json': index, 'lessons/a1.json': { version: 1, lessons: [a] }, 'lessons/redo-1.json': { version: 1, lessons: [b] } }))
+    expect(r.lessons.map((l) => l.id)).toEqual(['a1-x', 'redo-x'])
+    expect(r.folders?.map((f) => f.name)).toEqual(['A1', 'Redo 1', 'Empty'])
+    expect(r.folders?.[1].lock).toBeDefined()
+    expect(r.warnings).toEqual([])
+  })
+
+  it('a folder file that fails only loses its own lessons', async () => {
+    const r = await loadLessons(serve({ 'lessons/index.json': index, 'lessons/a1.json': { version: 1, lessons: [a] } }))
+    expect(r.lessons.map((l) => l.id)).toEqual(['a1-x'])
+    expect(r.warnings).toEqual(['Không đọc được file thư mục redo-1.json.'])
+  })
+
+  it('refuses a file name that is a path and skips a lesson id seen in two files', async () => {
+    const bad = { version: 1, folders: [{ name: 'X', file: '../secret.json' }, { name: 'A1', file: 'a1.json' }, { name: 'Y', file: 'y.json' }] }
+    const r = await loadLessons(serve({ 'lessons/index.json': bad, 'lessons/a1.json': { version: 1, lessons: [a] }, 'lessons/y.json': { version: 1, lessons: [a] } }))
+    expect(r.lessons.map((l) => l.id)).toEqual(['a1-x'])
+    expect(r.warnings).toHaveLength(2)
+  })
+
+  it('still reads the old single file', async () => {
+    const r = await loadLessons(serve({ 'lessons/index.json': { version: 1, lessons: [a], folders: [{ name: 'Lubi' }] } }))
+    expect(r.lessons).toHaveLength(1)
+    expect(r.folders).toEqual([{ name: 'Lubi' }])
+  })
+
+  it('rejects when index.json itself cannot be loaded', async () => {
+    await expect(loadLessons(serve({}))).rejects.toThrow()
   })
 })

@@ -684,16 +684,61 @@ def format_table(sentences: list[dict[str, Any]], width: int = 72) -> str:
 # --------------------------------------------------------------------------------------------
 # index.json: đọc, cập nhật, ghi an toàn
 # --------------------------------------------------------------------------------------------
-def load_catalog(path: Path) -> dict[str, Any]:
+def _read_json(path: Path) -> Any:
     try:
-        data = json.loads(path.read_text(encoding="utf-8-sig"))
+        return json.loads(path.read_text(encoding="utf-8-sig"))
     except FileNotFoundError:
         raise LessonError(f"Không thấy {path}.") from None
     except json.JSONDecodeError as e:
         raise LessonError(f"{path} không phải JSON hợp lệ: {e}") from None
-    if not isinstance(data, dict) or not isinstance(data.get("lessons"), list):
+
+
+FOLDER_FILE_RE = re.compile(r"^[a-z0-9][a-z0-9-]*\.json$")
+SPLIT_KEY = "_split"  # chỉ nằm trong bộ nhớ: danh mục đang lưu theo thư mục (mỗi thư mục một file)
+
+
+def folder_of(lesson: dict[str, Any]) -> str:
+    """Thư mục của bài: trường "folder", nếu không có thì trình độ (giống folderOf của app)."""
+    folder = clean_folder_name(lesson.get("folder"))
+    if folder is not None:
+        return folder
+    return str(lesson.get("level", ""))
+
+
+def folder_slug(name: str) -> str:
+    """Tên file (không có .json) lấy theo tên thư mục: chữ thường, bỏ dấu, chỉ còn a-z0-9 và dấu gạch ngang."""
+    import unicodedata
+
+    plain = unicodedata.normalize("NFKD", name.replace("đ", "d").replace("Đ", "D"))
+    plain = "".join(c for c in plain if not unicodedata.combining(c))
+    slug = re.sub(r"[^a-z0-9]+", "-", plain.lower()).strip("-")
+    return slug if slug and slug != "index" else "folder"
+
+
+def load_catalog(path: Path) -> dict[str, Any]:
+    """Đọc danh mục. Dạng cũ: một file có mảng "lessons". Dạng chia theo thư mục: index.json chỉ có "folders"
+    (mỗi mục {"name", "file"?, "lock"?}) và bài nằm trong public/lessons/<file>; khi đó trả về cả hai gộp lại
+    (mảng "lessons" ghép theo thứ tự thư mục) kèm SPLIT_KEY để write_catalog ghi lại đúng dạng."""
+    data = _read_json(path)
+    if not isinstance(data, dict):
         raise LessonError(f'{path} thiếu mảng "lessons".')
-    return data
+    if isinstance(data.get("lessons"), list):
+        return data
+    folders = data.get("folders")
+    if not isinstance(folders, list):
+        raise LessonError(f'{path} thiếu mảng "lessons" (hoặc "folders" của danh mục chia theo thư mục).')
+    lessons: list[Any] = []
+    for entry in folders:
+        file = entry.get("file") if isinstance(entry, dict) else None
+        if file is None:
+            continue
+        if not isinstance(file, str) or not FOLDER_FILE_RE.match(file):
+            raise LessonError(f'{path}: tên file thư mục không hợp lệ: {file!r}.')
+        part = _read_json(path.with_name(file))
+        if not isinstance(part, dict) or not isinstance(part.get("lessons"), list):
+            raise LessonError(f'{path.with_name(file)} thiếu mảng "lessons".')
+        lessons.extend(part["lessons"])
+    return {**data, "lessons": lessons, SPLIT_KEY: True}
 
 
 def dump_catalog(catalog: dict[str, Any]) -> str:
@@ -719,20 +764,89 @@ def update_catalog(catalog: dict[str, Any], lesson: dict[str, Any], force: bool)
     return {**catalog, "lessons": lessons}, status
 
 
-def write_catalog(path: Path, catalog: dict[str, Any]) -> None:
-    """Sao lưu index.json.bak, ghi file tạm cùng thư mục rồi os.replace (không bao giờ ghi dở)."""
+def _write_text_atomic(path: Path, text: str) -> None:
+    """Sao lưu <tên>.bak, ghi file tạm cùng thư mục rồi os.replace (không bao giờ ghi dở)."""
     if path.exists():
         shutil.copyfile(path, path.with_name(path.name + ".bak"))
     fd, tmp_name = tempfile.mkstemp(dir=path.parent, prefix=path.name + ".", suffix=".tmp")
     try:
         with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as f:
-            f.write(dump_catalog(catalog))
+            f.write(text)
             f.flush()
             os.fsync(f.fileno())
         os.replace(tmp_name, path)
     except BaseException:
         Path(tmp_name).unlink(missing_ok=True)  # chỉ xóa file tạm do chính script tạo
         raise
+
+
+def split_catalog(catalog: dict[str, Any]) -> tuple[dict[str, Any], dict[str, dict[str, Any]]]:
+    """Chia danh mục theo thư mục. Trả về (index.json mới, {tên file: nội dung file thư mục}).
+
+    Mỗi thư mục có bài được một file `<tên thư mục>.json` (giữ tên file cũ nếu thư mục đã có); thư mục chưa có bài
+    chỉ nằm trong mục "folders" của index.json (có thể kèm mật khẩu "lock"). Thứ tự bài trong mỗi file giữ nguyên.
+    """
+    defs: list[dict[str, Any]] = []
+    for raw in catalog.get("folders") or []:
+        name = clean_folder_name(raw.get("name")) if isinstance(raw, dict) else None
+        if name is not None and not any(d["name"].casefold() == name.casefold() for d in defs):
+            defs.append({**{k: v for k, v in raw.items() if k != "file"}, "name": name})
+    groups: dict[str, list[Any]] = {}
+    for lesson in catalog["lessons"]:
+        key = folder_of(lesson) if isinstance(lesson, dict) else ""
+        groups.setdefault(key.casefold(), []).append(lesson)
+        if not any(d["name"].casefold() == key.casefold() for d in defs):
+            defs.append({"name": key})
+    old_files = {
+        raw["name"].casefold(): raw["file"]
+        for raw in catalog.get("folders") or []
+        if isinstance(raw, dict) and isinstance(raw.get("name"), str) and isinstance(raw.get("file"), str) and FOLDER_FILE_RE.match(raw["file"])
+    }
+    used: set[str] = set()
+    files: dict[str, dict[str, Any]] = {}
+    out_folders: list[dict[str, Any]] = []
+    for d in defs:
+        key = d["name"].casefold()
+        if key not in groups:
+            out_folders.append(d)
+            continue
+        file = old_files.get(key)
+        if file is None or file in used:
+            base = folder_slug(d["name"])
+            file, n = f"{base}.json", 2
+            while file in used:
+                file, n = f"{base}-{n}.json", n + 1
+        used.add(file)
+        files[file] = {"version": catalog.get("version", 1), "lessons": groups[key]}
+        out_folders.append({"name": d["name"], "file": file, **({"lock": d["lock"]} if "lock" in d else {})})
+    index = {k: v for k, v in catalog.items() if k not in ("lessons", "folders", SPLIT_KEY)}
+    index["folders"] = out_folders
+    return index, files
+
+
+def write_catalog(path: Path, catalog: dict[str, Any]) -> None:
+    """Ghi danh mục an toàn (file tạm + os.replace, sao lưu .bak). Dạng cũ: một file index.json; dạng chia theo
+    thư mục: mỗi thư mục một file cạnh index.json (ghi trước), rồi index.json, rồi bỏ file của thư mục không còn bài."""
+    if not catalog.get(SPLIT_KEY):
+        _write_text_atomic(path, dump_catalog(catalog))
+        return
+    index, files = split_catalog(catalog)
+    previous: set[str] = set()
+    if path.exists():
+        try:
+            for raw in _read_json(path).get("folders") or []:
+                if isinstance(raw, dict) and isinstance(raw.get("file"), str) and FOLDER_FILE_RE.match(raw["file"]):
+                    previous.add(raw["file"])
+        except (LessonError, AttributeError):
+            pass
+    for file, content in files.items():
+        _write_text_atomic(path.with_name(file), dump_catalog(content))
+    _write_text_atomic(path, dump_catalog(index))
+    for stale in previous - set(files):
+        old = path.with_name(stale)
+        if old.exists():
+            shutil.copyfile(old, old.with_name(old.name + ".bak"))
+            old.unlink()
 
 
 def catalog_ids(catalog: dict[str, Any]) -> set[str]:
@@ -1364,6 +1478,24 @@ def set_folder(payload: Any, ctx: Context) -> dict[str, Any]:
     return {"name": entry["name"], "locked": password is not None, "action": action}
 
 
+def run_split_catalog(ctx: Context) -> int:
+    """--split-catalog: chuyển index.json dạng một file sang dạng mỗi thư mục một file (chạy một lần; chạy lại vẫn an toàn)."""
+    try:
+        catalog = load_catalog(ctx.catalog_path)
+        index, files = split_catalog(catalog)
+        for file, content in files.items():
+            ctx.out(f"  - {file}: {len(content['lessons'])} bài")
+        if ctx.dry_run:
+            ctx.out("[CHẠY THỬ] Chưa ghi gì.")
+            return 0
+        write_catalog(ctx.catalog_path, {**catalog, SPLIT_KEY: True})
+        ctx.out(f"Đã chia {len(catalog['lessons'])} bài vào {len(files)} file thư mục cạnh {ctx.catalog_path}.")
+        return 0
+    except LessonError as e:
+        ctx.out(f"LỖI: {e}")
+        return 1
+
+
 def run_set_folder(ctx: Context, source: str, stdin_bytes: Any = None) -> int:
     """--set-folder: JSON {"name", "password"} từ file hoặc stdin ("-"); dòng cuối của stdout là JSON kết quả."""
     try:
@@ -1458,6 +1590,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--import-json", metavar="FILE", help='nhận một bài đã xuất từ màn Review ("-" = stdin) và thêm vào index.json')
     parser.add_argument("--delete-lesson", metavar="ID", help="bỏ bài có mã này khỏi index.json (mp3 được chuyển vào inbox/lessons/done/, không xóa hẳn)")
     parser.add_argument("--set-folder", metavar="FILE", help='đặt/bỏ mật khẩu thư mục từ JSON {"name", "password"} ("-" = stdin; password null = bỏ)')
+    parser.add_argument("--split-catalog", action="store_true", help="chuyển danh mục sang dạng mỗi thư mục một file JSON (tên file lấy theo tên thư mục)")
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parent, help=argparse.SUPPRESS)
     parser.add_argument("--catalog", type=Path, help="đường dẫn index.json khác (mặc định: public/lessons/index.json)")
     args = parser.parse_args(argv)
@@ -1485,6 +1618,8 @@ def main(argv: list[str] | None = None) -> int:
         # --import-json: stdout chỉ dành cho dòng JSON kết quả, nhật ký đi vào stderr.
         out=(lambda line: print(line, file=sys.stderr, flush=True)) if importing else print,
     )
+    if args.split_catalog:
+        return run_split_catalog(ctx)
     if setting_folder:
         return run_set_folder(ctx, args.set_folder)
     if deleting:
