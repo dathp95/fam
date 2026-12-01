@@ -17,6 +17,8 @@ export interface FolderLock {
 export interface FolderDef {
   name: string
   lock?: FolderLock
+  /** The admin hid it: learners do not see the folder or its lessons (the files stay public). */
+  hidden?: boolean
 }
 
 export const MAX_FOLDER_NAME = 30
@@ -49,15 +51,16 @@ export function parseFolders(raw: unknown): FolderDef[] {
     const rec = item as Record<string, unknown>
     const name = cleanFolderName(rec.name)
     if (!name || out.some((f) => same(f.name, name))) continue
+    const hidden = rec.hidden === true ? { hidden: true } : {}
     const lock = rec.lock
     if (typeof lock === 'object' && lock !== null) {
       const { salt, hash } = lock as Record<string, unknown>
       if (typeof salt === 'string' && salt && typeof hash === 'string' && /^[0-9a-f]{64}$/.test(hash)) {
-        out.push({ name, lock: { salt, hash } })
+        out.push({ name, lock: { salt, hash }, ...hidden })
         continue
       }
     }
-    out.push({ name })
+    out.push({ name, ...hidden })
   }
   return out
 }
@@ -67,6 +70,8 @@ export interface FolderInfo {
   count: number
   /** Has a password. */
   locked: boolean
+  /** Hidden by the admin (only listed when the admin asks for everything). */
+  hidden: boolean
 }
 
 const defOf = (defs: readonly FolderDef[], name: string) => defs.find((d) => same(d.name, name))
@@ -74,9 +79,10 @@ const defOf = (defs: readonly FolderDef[], name: string) => defs.find((d) => sam
 /**
  * The folders to list: the levels first (A1, A2 ...), then the others in the order of the catalog's
  * folder list, then any other folder in order of first use. Folders with no lessons are left out,
- * unless `includeEmpty` (the admin sees the folders he created before putting lessons in them).
+ * unless `admin`, which also lists the empty folders (made before any lesson is put in them) and the hidden
+ * ones; learners never get a hidden folder.
  */
-export function listFolders(lessons: readonly StaticLesson[], defs: readonly FolderDef[], includeEmpty = false): FolderInfo[] {
+export function listFolders(lessons: readonly StaticLesson[], defs: readonly FolderDef[], admin = false): FolderInfo[] {
   const names: string[] = []
   const add = (n: string) => {
     if (!names.some((x) => same(x, n))) names.push(n)
@@ -87,18 +93,18 @@ export function listFolders(lessons: readonly StaticLesson[], defs: readonly Fol
   return names
     .map((name) => {
       const inside = lessons.filter((l) => same(folderOf(l), name))
-      return { name: defOf(defs, name)?.name ?? (inside[0] ? folderOf(inside[0]) : name), count: inside.length, locked: defOf(defs, name)?.lock !== undefined }
+      return { name: defOf(defs, name)?.name ?? (inside[0] ? folderOf(inside[0]) : name), count: inside.length, locked: defOf(defs, name)?.lock !== undefined, hidden: defOf(defs, name)?.hidden === true }
     })
-    .filter((f) => includeEmpty || f.count > 0)
+    .filter((f) => admin || (f.count > 0 && !f.hidden))
 }
 
 /** Lessons of one folder (compared ignoring case), in the given order. */
 export const lessonsInFolder = <L extends Pick<StaticLesson, 'folder' | 'level'>>(lessons: readonly L[], name: string): L[] =>
   lessons.filter((l) => same(folderOf(l), name))
 
-/** Whether a folder is closed: it has a password and is not unlocked on this device. */
+/** Whether a folder is closed: hidden by the admin, or it has a password and is not unlocked on this device. */
 export const isClosed = (defs: readonly FolderDef[], unlocked: ReadonlySet<string>, name: string): boolean =>
-  defOf(defs, name)?.lock !== undefined && ![...unlocked].some((u) => same(u, name))
+  defOf(defs, name)?.hidden === true || (defOf(defs, name)?.lock !== undefined && ![...unlocked].some((u) => same(u, name)))
 
 /** The lessons the learner may see: those of folders that are not closed. */
 export const openLessons = <L extends Pick<StaticLesson, 'folder' | 'level'>>(

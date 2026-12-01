@@ -164,6 +164,11 @@ describe('parseFolderBody', () => {
     expect(parseFolderBody(json, '{"name":" Lubi ","password":"x"}')).toEqual({ ok: true, name: 'Lubi', password: 'x' })
     expect(parseFolderBody(json, '{"name":"Lubi","password":null}')).toEqual({ ok: true, name: 'Lubi', password: null })
   })
+  it('accepts hidden alone or with a password, and only a boolean', () => {
+    expect(parseFolderBody(json, '{"name":"Lubi","hidden":true}')).toEqual({ ok: true, name: 'Lubi', hidden: true })
+    expect(parseFolderBody(json, '{"name":"Lubi","password":null,"hidden":false}')).toEqual({ ok: true, name: 'Lubi', password: null, hidden: false })
+    expect(parseFolderBody(json, '{"name":"Lubi","hidden":"yes"}')).toMatchObject({ ok: false, status: 400 })
+  })
   it('rejects bad content type, name and password', () => {
     expect(parseFolderBody('text/plain', '{}')).toMatchObject({ ok: false, status: 415 })
     expect(parseFolderBody(json, '{bad')).toMatchObject({ ok: false, status: 400 })

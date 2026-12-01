@@ -422,3 +422,6 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .searchbox:focus-within { border-color: var(--accent); }
 .searchbox input[type="search"] { flex: 1; min-width: 0; border: 0; background: none; padding: 10px 0; font: inherit; color: var(--ink); outline: none; -webkit-appearance: none; appearance: none; }
 .searchbox input[type="search"]::-webkit-search-cancel-button { display: none; }
+
+/* A folder the admin hid from learners */
+.card.folder.is-hidden .folder-btn { opacity: 0.5; }

@@ -13,7 +13,7 @@ import type { Lesson, MediaLesson, Picture, StaticLesson } from '../lib/types.ts
 import { matchesQuery } from '../lib/search.ts'
 import { favoritesFirst, loadFavorites, saveFavorites, toggleFolder, toggleLesson, type Favorites } from '../lib/favorites.ts'
 import { Album } from './Album.tsx'
-import { BackIcon, BookIcon, FavoriteIcon, SearchIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PausedIcon, PencilIcon, PlayIcon, UnlockIcon } from './icons.tsx'
+import { BackIcon, BookIcon, FavoriteIcon, SearchIcon, VisibilityIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PausedIcon, PencilIcon, PlayIcon, UnlockIcon } from './icons.tsx'
 import { PictureCard } from './PictureCard.tsx'
 
 interface Props {
@@ -51,6 +51,8 @@ interface Props {
   onCreateFolder?: (name: string, password: string) => Promise<string | null>
   /** Admin only: set (a string) or remove (null) the password of a folder. Resolves to an error message, or null when done. */
   onSetFolderPassword?: (name: string, password: string | null) => Promise<string | null>
+  /** Admin only: hide (true) or show (false) a folder on the website. Resolves to an error message, or null when done. */
+  onSetFolderHidden?: (name: string, hidden: boolean) => Promise<string | null>
   /** Completed pictures (the album), oldest first. */
   album: Picture[]
   tab: HomeTab
@@ -83,6 +85,7 @@ export function Home({
   onNew,
   onCreateFolder,
   onSetFolderPassword,
+  onSetFolderHidden,
   album,
   tab: requestedTab,
   onTab,
@@ -508,7 +511,7 @@ export function Home({
                 const closed = isFolderClosed(f.name)
                 return (
                   <div className="stack tight" key={f.name}>
-                    <div className="card folder">
+                    <div className={`card folder${f.hidden ? ' is-hidden' : ''}`}>
                     <button
                       className="fav-mini"
                       aria-pressed={favorites.folders.includes(f.name)}
@@ -520,7 +523,7 @@ export function Home({
                     </button>
                     <button
                       className="folder-btn"
-                      aria-label={`${f.name}, ${f.count} bài${f.locked ? (closed ? ', có mật khẩu' : ', đã mở khóa') : ''}`}
+                      aria-label={`${f.name}, ${f.count} bài${f.hidden ? ', đang ẩn với người học' : ''}${f.locked ? (closed ? ', có mật khẩu' : ', đã mở khóa') : ''}`}
                       aria-expanded={closed ? asking === f.name : undefined}
                       onClick={() => pickFolder(f.name)}
                     >
@@ -528,6 +531,17 @@ export function Home({
                       <span className="muted">{f.count} bài</span>
                       {f.locked && !onSetFolderPassword && (closed ? <LockIcon /> : <UnlockIcon />)}
                     </button>
+                    {onSetFolderHidden && (
+                      <button
+                        className="fav-mini"
+                        aria-pressed={f.hidden}
+                        aria-label={`${f.hidden ? 'Hiện' : 'Ẩn'} thư mục ${f.name} trên website`}
+                        title={f.hidden ? 'Đang ẩn với người học. Bấm để hiện' : 'Đang hiện. Bấm để ẩn với người học'}
+                        onClick={() => void onSetFolderHidden(f.name, !f.hidden).then((error) => setNewFolderError(error ?? ''))}
+                      >
+                        <VisibilityIcon size={18} off={f.hidden} />
+                      </button>
+                    )}
                     {onSetFolderPassword && (
                       <button
                         className="fav-mini"

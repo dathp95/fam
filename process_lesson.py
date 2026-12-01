@@ -818,7 +818,7 @@ def split_catalog(catalog: dict[str, Any]) -> tuple[dict[str, Any], dict[str, di
                 file, n = f"{base}-{n}.json", n + 1
         used.add(file)
         files[file] = {"version": catalog.get("version", 1), "lessons": groups[key]}
-        out_folders.append({"name": d["name"], "file": file, **({"lock": d["lock"]} if "lock" in d else {})})
+        out_folders.append({"name": d["name"], "file": file, **{k: d[k] for k in ("lock", "hidden") if k in d}})
     index = {k: v for k, v in catalog.items() if k not in ("lessons", "folders", SPLIT_KEY)}
     index["folders"] = out_folders
     return index, files
@@ -1453,9 +1453,13 @@ def set_folder(payload: Any, ctx: Context) -> dict[str, Any]:
     name = clean_folder_name(payload.get("name"))
     if name is None:
         raise LessonError(f"Tên thư mục phải từ 1 đến {MAX_FOLDER_NAME} ký tự.")
+    change_lock = "password" in payload or "hidden" not in payload  # chỉ {"hidden": ...} thì không đụng tới mật khẩu
     password = payload.get("password")
-    if password is not None and not (isinstance(password, str) and password):
+    if change_lock and password is not None and not (isinstance(password, str) and password):
         raise LessonError("Mật khẩu phải là chuỗi không rỗng (hoặc null để bỏ mật khẩu).")
+    hidden = payload.get("hidden")
+    if "hidden" in payload and not isinstance(hidden, bool):
+        raise LessonError('"hidden" phải là true hoặc false.')
     catalog = load_catalog(ctx.catalog_path)
     raw = catalog.get("folders")
     folders = [dict(f) for f in raw if isinstance(f, dict)] if isinstance(raw, list) else []
@@ -1463,19 +1467,28 @@ def set_folder(payload: Any, ctx: Context) -> dict[str, Any]:
     if entry is None:
         entry = {"name": name}
         folders.append(entry)
-    if password is None:
-        entry.pop("lock", None)
-        action = "unlocked"
-    else:
-        salt = secrets.token_hex(8)
-        entry["lock"] = {"salt": salt, "hash": lock_hash(salt, password)}
-        action = "locked"
+    action = "unchanged"
+    if change_lock:
+        if password is None:
+            entry.pop("lock", None)
+            action = "unlocked"
+        else:
+            salt = secrets.token_hex(8)
+            entry["lock"] = {"salt": salt, "hash": lock_hash(salt, password)}
+            action = "locked"
+    if "hidden" in payload:
+        if hidden:
+            entry["hidden"] = True
+        else:
+            entry.pop("hidden", None)
+        action = "hidden" if hidden else "shown"
+    locked = "lock" in entry
     if ctx.dry_run:
         ctx.out(f"[CHẠY THỬ] Thư mục {entry['name']}: {action} (chưa ghi gì).")
-        return {"name": entry["name"], "locked": password is not None, "action": "dry"}
+        return {"name": entry["name"], "locked": locked, "hidden": bool(entry.get("hidden")), "action": "dry"}
     write_catalog(ctx.catalog_path, {**catalog, "folders": folders})
     ctx.out(f"Đã cập nhật thư mục {entry['name']} trong {ctx.catalog_path} (bản sao lưu: index.json.bak).")
-    return {"name": entry["name"], "locked": password is not None, "action": action}
+    return {"name": entry["name"], "locked": locked, "hidden": bool(entry.get("hidden")), "action": action}
 
 
 def run_split_catalog(ctx: Context) -> int:

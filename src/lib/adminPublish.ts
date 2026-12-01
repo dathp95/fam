@@ -100,6 +100,28 @@ export async function uploadLessonAudio(
 
 export type FolderResult = { ok: true; locked: boolean } | { ok: false; error: string }
 
+async function postFolder(
+  body: { name: string; password?: string | null; hidden?: boolean },
+  failure: string,
+  fetchFn: typeof fetch,
+  base: string,
+): Promise<FolderResult> {
+  const url = `${base.endsWith('/') ? base : base + '/'}__admin/set-folder`
+  try {
+    const res = await fetchFn(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+    const data: unknown = await res.json().catch(() => null)
+    const answer = typeof data === 'object' && data !== null ? (data as { ok?: unknown; locked?: unknown; error?: unknown }) : {}
+    if (res.ok && answer.ok === true) return { ok: true, locked: answer.locked === true }
+    return { ok: false, error: typeof answer.error === 'string' && answer.error ? answer.error : `${failure} (HTTP ${res.status}).` }
+  } catch {
+    return { ok: false, error: 'Không gọi được máy chủ dev. Hãy chạy bằng npm run dev (không phải bản build).' }
+  }
+}
+
+/** Hide (true) or show (false) a folder on the website; the password is left as it is. Never throws. */
+export const setFolderHidden = (name: string, hidden: boolean, fetchFn: typeof fetch = fetch, base: string = import.meta.env.BASE_URL): Promise<FolderResult> =>
+  postFolder({ name, hidden }, 'Không đổi được trạng thái ẩn của thư mục', fetchFn, base)
+
 /** Set (password string) or remove (null) the password of a folder in index.json. Never throws. */
 export async function setFolderPassword(
   name: string,

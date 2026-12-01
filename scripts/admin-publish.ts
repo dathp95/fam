@@ -106,10 +106,10 @@ export function parseDeleteBody(contentType: string | undefined, raw: string): D
 }
 
 export type FolderBody =
-  | { ok: true; name: string; password: string | null }
+  | { ok: true; name: string; password?: string | null; hidden?: boolean }
   | { ok: false; status: number; error: string }
 
-/** Validate {name, password}: a folder name (1..30 characters) and a password string, or null to remove it. */
+/** Validate {name, password?, hidden?}: a folder name (1..30 characters), a password string (or null to remove it) and/or `hidden`. */
 export function parseFolderBody(contentType: string | undefined, raw: string): FolderBody {
   if (!/^application\/json\s*(;|$)/i.test(contentType ?? '')) {
     return { ok: false, status: 415, error: 'Content-Type phải là application/json.' }
@@ -123,11 +123,22 @@ export function parseFolderBody(contentType: string | undefined, raw: string): F
   const rec = typeof data === 'object' && data !== null && !Array.isArray(data) ? (data as Record<string, unknown>) : {}
   const name = typeof rec.name === 'string' ? rec.name.trim() : ''
   if (name.length < 1 || name.length > 30) return { ok: false, status: 400, error: 'Tên thư mục phải từ 1 đến 30 ký tự.' }
-  const password = rec.password
-  if (password !== null && !(typeof password === 'string' && password.length > 0 && password.length <= 200)) {
-    return { ok: false, status: 400, error: 'Mật khẩu phải là chuỗi không rỗng (hoặc null để bỏ mật khẩu).' }
+  const hasPassword = 'password' in rec
+  const hasHidden = 'hidden' in rec
+  if (!hasPassword && !hasHidden) return { ok: false, status: 400, error: 'Cần "password" (mật khẩu hoặc null) hoặc "hidden" (true/false).' }
+  const out: { ok: true; name: string; password?: string | null; hidden?: boolean } = { ok: true, name }
+  if (hasPassword) {
+    const password = rec.password
+    if (password !== null && !(typeof password === 'string' && password.length > 0 && password.length <= 200)) {
+      return { ok: false, status: 400, error: 'Mật khẩu phải là chuỗi không rỗng (hoặc null để bỏ mật khẩu).' }
+    }
+    out.password = password
   }
-  return { ok: true, name, password }
+  if (hasHidden) {
+    if (typeof rec.hidden !== 'boolean') return { ok: false, status: 400, error: '"hidden" phải là true hoặc false.' }
+    out.hidden = rec.hidden
+  }
+  return out
 }
 
 /** The lesson id of an audio upload (`?id=`): same safe form as for deletion, or null. */
@@ -309,7 +320,7 @@ export function adminPublish(): Plugin {
         if (isFolder) {
           const parsed = parseFolderBody(req.headers['content-type'], body.text)
           if (!parsed.ok) return send(res, parsed.status, { ok: false, error: parsed.error })
-          input = JSON.stringify({ name: parsed.name, password: parsed.password })
+          input = JSON.stringify({ name: parsed.name, password: parsed.password, hidden: parsed.hidden })
           makeArgs = folderArgs
         } else if (isDelete) {
           const parsed = parseDeleteBody(req.headers['content-type'], body.text)

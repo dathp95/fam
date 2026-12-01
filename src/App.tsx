@@ -13,7 +13,7 @@ import { Streak } from './components/Streak.tsx'
 import { SiteFooter } from './components/SiteFooter.tsx'
 import { TopBar } from './components/TopBar.tsx'
 import { useTheme } from './hooks/useTheme.ts'
-import { deleteCatalogLesson, setFolderPassword } from './lib/adminPublish.ts'
+import { deleteCatalogLesson, setFolderHidden, setFolderPassword } from './lib/adminPublish.ts'
 import { cleanFolderName } from './lib/folders.ts'
 import { assetUrl, loadCatalog, type LoadedCatalog } from './lib/catalog.ts'
 import { buildCelebration, type Celebration } from './lib/celebrate.ts'
@@ -249,6 +249,14 @@ File audio được chuyển vào inbox/lessons/done/, file của thư mục đ�
     return null
   }
 
+  /** Admin only: hide or show a folder on the website, then reload the catalog. Returns an error message or null. */
+  async function changeFolderHidden(name: string, hidden: boolean): Promise<string | null> {
+    const r = await setFolderHidden(name, hidden)
+    if (!r.ok) return r.error
+    setCatalog(await loadCatalog())
+    return null
+  }
+
   /** Admin only: set or remove the password of a folder, then reload the catalog. Returns an error message or null. */
   async function changeFolderPassword(name: string, password: string | null): Promise<string | null> {
     const r = await setFolderPassword(name, password)
@@ -388,6 +396,7 @@ File audio được chuyển vào inbox/lessons/done/, file của thư mục đ�
           onDeleteStatic={import.meta.env.DEV && hasAdminParam(window.location.search) ? deleteStatic : undefined}
           onCreateFolder={import.meta.env.DEV && hasAdminParam(window.location.search) ? createFolder : undefined}
           onSetFolderPassword={import.meta.env.DEV && hasAdminParam(window.location.search) ? changeFolderPassword : undefined}
+          onSetFolderHidden={import.meta.env.DEV && hasAdminParam(window.location.search) ? changeFolderHidden : undefined}
           onDelete={remove}
           onNew={() => setView({ name: 'new' })}
           album={albumPictures(progress, catalog?.pictures ?? [])}

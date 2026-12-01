@@ -761,6 +761,14 @@ class SplitCatalogTests(unittest.TestCase):
         self.assertEqual([x["id"] for x in json.loads((self.dir / "study.json").read_text(encoding="utf-8"))["lessons"]], ["e"])
         self.assertEqual(json.loads((self.dir / "a1.json").read_text(encoding="utf-8"))["lessons"][0]["id"], "a")
 
+    def test_hidden_survives_a_split_write(self):
+        self.write(folders=[{"name": "Redo 1", "hidden": True}])
+        folders = json.loads(self.path.read_text(encoding="utf-8"))["folders"]
+        self.assertIn({"name": "Redo 1", "file": "redo-1.json", "hidden": True}, folders)
+        loaded = pl.load_catalog(self.path)
+        pl.write_catalog(self.path, loaded)
+        self.assertIn({"name": "Redo 1", "file": "redo-1.json", "hidden": True}, json.loads(self.path.read_text(encoding="utf-8"))["folders"])
+
     def test_an_empty_folder_and_a_lock_live_in_the_index(self):
         lock = {"salt": "s", "hash": "h" * 64}
         self.write(folders=[{"name": "Empty"}, {"name": "Redo 1", "lock": lock}])
@@ -1401,6 +1409,20 @@ class SetFolderTests(AudioFixture):
             code = pl.run_set_folder(self.ctx(**kw), str(p))
         lines = buf.getvalue().strip().splitlines()
         return code, json.loads(lines[-1])
+
+    def test_hidden_flag_is_kept_apart_from_the_password(self):
+        self.run_set({"name": "Lubi", "password": "x"})
+        code, result = self.run_set({"name": "Lubi", "hidden": True})
+        self.assertEqual((code, result["ok"], result["locked"], result["hidden"]), (0, True, True, True))
+        folder = self.catalog()["folders"][0]
+        self.assertTrue(folder["hidden"])
+        self.assertIn("lock", folder)
+        code, result = self.run_set({"name": "Lubi", "password": None})
+        self.assertEqual((result["locked"], result["hidden"]), (False, True))
+        code, result = self.run_set({"name": "Lubi", "hidden": False})
+        self.assertEqual((result["hidden"], "hidden" in self.catalog()["folders"][0]), (False, False))
+        code, result = self.run_set({"name": "Lubi", "hidden": "yes"})
+        self.assertEqual((code, result["ok"]), (1, False))
 
     def test_sets_a_salted_hash_and_keeps_the_lessons(self):
         before = self.catalog()["lessons"]

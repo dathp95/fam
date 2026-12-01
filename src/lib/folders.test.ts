@@ -69,24 +69,34 @@ describe('folders of lessons', () => {
 
   it('lists levels first, then the other folders, with counts and lock', () => {
     expect(listFolders(lessons, defs)).toEqual([
-      { name: 'A1', count: 2, locked: false },
-      { name: 'A2', count: 1, locked: false },
-      { name: 'Lubi', count: 1, locked: true },
-      { name: 'Redo', count: 1, locked: false },
+      { name: 'A1', count: 2, locked: false, hidden: false },
+      { name: 'A2', count: 1, locked: false, hidden: false },
+      { name: 'Lubi', count: 1, locked: true, hidden: false },
+      { name: 'Redo', count: 1, locked: false, hidden: false },
     ])
   })
 
   it('leaves out folders with no lessons and matches names ignoring case', () => {
-    expect(listFolders([lesson('a', 'A1')], [{ name: 'Empty' }])).toEqual([{ name: 'A1', count: 1, locked: false }])
+    expect(listFolders([lesson('a', 'A1')], [{ name: 'Empty' }])).toEqual([{ name: 'A1', count: 1, locked: false, hidden: false }])
     expect(lessonsInFolder(lessons, 'redo').map((l) => l.id)).toEqual(['c'])
     expect(lessonsInFolder(lessons, 'A1').map((l) => l.id)).toEqual(['a', 'e'])
   })
 
   it('lists an empty folder only when asked (admin)', () => {
     expect(listFolders([lesson('a', 'A1')], [{ name: 'Empty' }], true)).toEqual([
-      { name: 'A1', count: 1, locked: false },
-      { name: 'Empty', count: 0, locked: false },
+      { name: 'A1', count: 1, locked: false, hidden: false },
+      { name: 'Empty', count: 0, locked: false, hidden: false },
     ])
+  })
+
+  it('a hidden folder is never listed for learners, nor are its lessons; the admin sees it', () => {
+    const hid: FolderDef[] = [{ name: 'Secret', hidden: true }]
+    const ls = [lesson('a', 'A1'), lesson('s', 'A1', 'Secret')]
+    expect(listFolders(ls, hid).map((f) => f.name)).toEqual(['A1'])
+    expect(listFolders(ls, hid, true).find((f) => f.name === 'Secret')).toEqual({ name: 'Secret', count: 1, locked: false, hidden: true })
+    expect(isClosed(hid, new Set(['Secret']), 'Secret')).toBe(true) // unlocking does not matter
+    expect(openLessons(ls, hid, new Set()).map((l) => l.id)).toEqual(['a'])
+    expect(parseFolders([{ name: 'S', hidden: true }, { name: 'T', hidden: 'yes' }])).toEqual([{ name: 'S', hidden: true }, { name: 'T' }])
   })
 
   it('hides the lessons of a locked folder until it is unlocked', () => {
