@@ -2,10 +2,6 @@
   "version": 1,
   "folders": [
     {
-      "name": "Redo 1",
-      "file": "redo-1.json"
-    },
-    {
       "name": "A1",
       "file": "a1.json"
     },
@@ -14,16 +10,20 @@
       "file": "a2.json"
     },
     {
-      "name": "Study",
-      "file": "study.json"
+      "name": "IELTS",
+      "file": "ielts.json"
     },
     {
       "name": "Podcast",
       "file": "podcast.json"
     },
     {
-      "name": "IELTS",
-      "file": "ielts.json"
+      "name": "Study",
+      "file": "study.json"
+    },
+    {
+      "name": "Redo 1",
+      "file": "redo-1.json"
     }
   ]
 }
