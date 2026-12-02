@@ -18,7 +18,7 @@ export const DICTATION_ENABLED: boolean = false
 export const ADMIN_KEY_HASH = '65e336605f29a340a426c79659a3111ba7952fbc15d464e67ed0b559efbed939'
 
 /** SHA-256 of the editor key: may add and update lessons, but not delete them (the master key does everything). */
-export const EDITOR_KEY_HASH = 'cc0d58ffce38effe1058d233ac95a52686b481fa95a5f87fa1bfdd37ea501599'
+export const EDITOR_KEY_HASH = '5ba1f0eab841b26a49a4972bea6b5e7c301b80112373bfda54a7117e761baab7'
 
 /**
  * True when the query string is `?admin=<the master key>` (the bare "?admin" no longer works).
