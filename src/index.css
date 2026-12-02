@@ -447,5 +447,7 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .ref-btn { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; margin-left: 4px; padding: 0; border: 0; background: none; color: var(--muted); cursor: pointer; border-radius: 6px; vertical-align: middle; }
 .ref-btn:hover { color: var(--accent); }
 .ref-note { margin: 6px 0 0; font-size: 0.85rem; line-height: 1.4; color: var(--muted); white-space: pre-wrap; overflow-wrap: anywhere; }
+.home-tools { position: sticky; top: 0; z-index: 6; padding: 8px 0; background: var(--bg); }
+.tools-on { border-color: var(--accent); color: var(--accent); }
 .resume-bar { height: 5px; margin-top: 8px; max-width: 160px; border-radius: 3px; background: var(--line); overflow: hidden; }
 .resume-bar > i { display: block; height: 100%; border-radius: 3px; background: var(--accent); }
