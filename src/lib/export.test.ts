@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { parseLessonsFile } from './catalog.ts'
 import { audioUrlFor, buildStaticLesson, nextOrder, slugFromPath, typingSlug, type PublishInput } from './export.ts'
-import { DEFAULT_LESSON_SOURCE, REFERENCE_LICENSE, REFERENCE_SOURCE_NAME, referenceLinkOf, referenceUrl } from './sources.ts'
+import { DEFAULT_LESSON_SOURCE, MAX_REFERENCE_NOTE, parseReference, REFERENCE_LICENSE, REFERENCE_NOTE_NAME, REFERENCE_SOURCE_NAME, referenceLinkOf, referenceOf, referenceUrl } from './sources.ts'
 import type { Level, StaticLesson } from './types.ts'
 
 /** Catalog lesson fixture (test data only, not real content). */
@@ -171,11 +171,16 @@ describe('reference source', () => {
     const d = buildStaticLesson(input({ sourceUrl: '   ' }))
     expect(d.ok && d.value.source).toEqual(DEFAULT_LESSON_SOURCE)
   })
-  it('rejects something that is not an http(s) link', () => {
-    for (const bad of ['youtube', 'ftp://x.com/a', 'javascript:alert(1)']) {
+  it('rejects something that starts like a link but is not an http(s) link', () => {
+    for (const bad of ['https://', 'www.x.com']) {
       const r = buildStaticLesson(input({ sourceUrl: bad }))
       expect(r.ok).toBe(false)
     }
+  })
+  it('any other text becomes a text reference, shown as text and never opened as a link', () => {
+    const r = buildStaticLesson(input({ sourceUrl: 'javascript:alert(1)' }))
+    expect(r.ok && r.value.source.name).toBe(REFERENCE_NOTE_NAME)
+    expect(r.ok && referenceOf(r.value.source)).toEqual({ kind: 'note', value: 'javascript:alert(1)' })
   })
   it('referenceUrl and referenceLinkOf', () => {
     expect(referenceUrl('https://a.b/c')).toBe('https://a.b/c')
@@ -204,5 +209,26 @@ describe('vocab', () => {
     expect(r.ok && r.value.vocab).toEqual(v)
     const e = buildStaticLesson(input({ vocab: [] }))
     expect(e.ok && 'vocab' in e.value).toBe(false)
+  })
+})
+
+describe('reference as a link or a text', () => {
+  it('parseReference tells a link from a text', () => {
+    expect(parseReference('  ')).toEqual({ ok: true, value: null })
+    expect(parseReference(' https://a.b/c ')).toEqual({ ok: true, value: { kind: 'link', value: 'https://a.b/c' } })
+    expect(parseReference('Sách Oxford, bài 3')).toEqual({ ok: true, value: { kind: 'note', value: 'Sách Oxford, bài 3' } })
+  })
+  it('something that starts like a link but is not one is refused', () => {
+    expect(parseReference('www.a.b').ok).toBe(false)
+    expect(parseReference('https://').ok).toBe(false)
+    expect(parseReference('x'.repeat(MAX_REFERENCE_NOTE + 1)).ok).toBe(false)
+    expect(parseReference('x'.repeat(MAX_REFERENCE_NOTE)).ok).toBe(true)
+  })
+  it('referenceOf reads both kinds back and ignores plain sources', () => {
+    expect(referenceOf({ name: REFERENCE_SOURCE_NAME, url: 'https://a.b' })).toEqual({ kind: 'link', value: 'https://a.b' })
+    expect(referenceOf({ name: REFERENCE_NOTE_NAME, url: 'Sách X' })).toEqual({ kind: 'note', value: 'Sách X' })
+    expect(referenceOf({ name: REFERENCE_SOURCE_NAME, url: 'javascript:alert(1)' })).toBeNull()
+    expect(referenceOf(DEFAULT_LESSON_SOURCE)).toBeNull()
+    expect(referenceLinkOf({ name: REFERENCE_NOTE_NAME, url: 'Sách X' })).toBe('Sách X')
   })
 })

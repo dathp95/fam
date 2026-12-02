@@ -370,15 +370,15 @@ export function Review({ draft, onSave, onCancel, catalogLessons, catalogFolders
           )}
           {showPublish && (
             <label className="wide">
-              Nguồn tham khảo (link)
+              Nguồn tham khảo (link hoặc chữ)
               <input
-                type="url"
+                type="text"
                 value={sourceUrl}
                 onChange={(e) => setSourceUrl(e.target.value)}
-                placeholder="https://… (để trống = Voice of America)"
+                placeholder="https://… hoặc ghi chú (để trống = Voice of America)"
                 spellCheck={false}
               />
-              <span className="muted">Dán link video hoặc bài gốc nếu bài không phải của Voice of America.</span>
+              <span className="muted">Dán link video/bài gốc (người học bấm vào để mở) hoặc gõ chữ (người học bấm vào để đọc), tối đa 500 ký tự.</span>
             </label>
           )}
           {showPublish && (

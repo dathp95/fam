@@ -2,7 +2,7 @@
 
 import { cleanFolderName } from './folders.ts'
 import { parseStaticLesson, type ParseResult } from './catalog.ts'
-import { DEFAULT_LESSON_SOURCE, REFERENCE_LICENSE, REFERENCE_SOURCE_NAME, referenceUrl } from './sources.ts'
+import { DEFAULT_LESSON_SOURCE, parseReference, sourceOfReference } from './sources.ts'
 import { LEVELS, type StaticLesson, type TimedSentence, type VocabItem } from './types.ts'
 
 export interface PublishInput {
@@ -72,9 +72,8 @@ export function buildStaticLesson(input: PublishInput): ParseResult<StaticLesson
   const folder = folderText ? cleanFolderName(folderText) : null
   if (folderText && !folder) return fail('Tên thư mục phải từ 1 đến 30 ký tự.')
 
-  const link = (input.sourceUrl ?? '').trim()
-  const ref = link ? referenceUrl(link) : null
-  if (link && !ref) return fail('Nguồn tham khảo phải là một đường dẫn http:// hoặc https://.')
+  const ref = parseReference(input.sourceUrl ?? '')
+  if (!ref.ok) return fail(ref.error)
 
   const result = parseStaticLesson({
     id,
@@ -86,7 +85,7 @@ export function buildStaticLesson(input: PublishInput): ParseResult<StaticLesson
     duration: input.duration,
     sentences: input.sentences,
     level,
-    source: ref ? { name: REFERENCE_SOURCE_NAME, url: ref, license: REFERENCE_LICENSE } : DEFAULT_LESSON_SOURCE,
+    source: ref.value ? sourceOfReference(ref.value) : DEFAULT_LESSON_SOURCE,
     order: nextOrder(input.existing, id, level),
     ...(folder && { folder }),
     ...(input.vocab && input.vocab.length > 0 && { vocab: input.vocab }),

@@ -8,12 +8,12 @@ import { bonusLessonId, buildBonusLesson } from '../lib/pictures.ts'
 import type { Dictations } from '../lib/dictate.ts'
 import { resumeDictation } from '../lib/dictate.ts'
 import { PASS_SCORE, type LessonDone, type ListenInfo, type Progress } from '../lib/progress.ts'
-import { LESSON_SOURCES, type LessonSourceId } from '../lib/sources.ts'
+import { LESSON_SOURCES, referenceOf, type LessonSourceId } from '../lib/sources.ts'
 import type { Lesson, MediaLesson, Picture, StaticLesson } from '../lib/types.ts'
 import { matchesQuery } from '../lib/search.ts'
 import { favoritesFirst, loadFavorites, saveFavorites, toggleFolder, toggleLesson, type Favorites } from '../lib/favorites.ts'
 import { Album } from './Album.tsx'
-import { BackIcon, BookIcon, ChevronIcon, FavoriteIcon, SearchIcon, VisibilityIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PencilIcon, PlayIcon, UnlockIcon } from './icons.tsx'
+import { BackIcon, BookIcon, ChevronIcon, FavoriteIcon, InfoIcon, LinkIcon, SearchIcon, VisibilityIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PencilIcon, PlayIcon, UnlockIcon } from './icons.tsx'
 import { PictureCard } from './PictureCard.tsx'
 
 interface Props {
@@ -776,6 +776,8 @@ function ListenCard({
 }) {
   const heard = info !== undefined && info.count > 0
   const vocab = l.vocab ?? []
+  const reference = l.kind === 'static' ? referenceOf(l.source) : null
+  const [noteOpen, setNoteOpen] = useState(false)
   if (selecting) {
     return (
       <label className={`card lesson select${selected ? ' picked' : ''}`}>
@@ -816,6 +818,30 @@ function ListenCard({
         <span className="muted">
           {l.sentences.length} câu · {formatDuration(l.duration)}{' '}
         </span>
+        {reference?.kind === 'link' && (
+          <a
+            className="ref-btn"
+            href={reference.value}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={`Nguồn tham khảo: ${l.title}`}
+            title="Nguồn tham khảo (mở link)"
+          >
+            <LinkIcon size={15} />
+          </a>
+        )}
+        {reference?.kind === 'note' && (
+          <button
+            className="ref-btn"
+            aria-expanded={noteOpen}
+            aria-label={`Nguồn tham khảo: ${l.title}`}
+            title="Nguồn tham khảo"
+            onClick={() => setNoteOpen((o) => !o)}
+          >
+            <InfoIcon size={15} />
+          </button>
+        )}
+        {reference?.kind === 'note' && noteOpen && <p className="ref-note">{reference.value}</p>}
         {mine && <span className="tag">File của bạn</span>}
         {info?.position !== undefined && l.duration > 0 && (
           <div
