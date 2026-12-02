@@ -158,3 +158,5 @@ Màn "Giới thiệu và nguồn" có thẻ "Sao lưu tiến độ": "Xuất ti�
 **Phát khi tắt màn hình:** âm thanh dùng một phần tử audio nên tiếp tục khi khóa máy (có điều khiển trên màn khóa: phát, dừng, tua 5 giây, bài trước, bài sau, kèm trạng thái phát hoặc dừng). Khi trang bị ẩn, app không chờ gì cả: bài kế tiếp hoặc lặp lại chạy ngay mà không chờ thẻ chúc mừng, và chế độ shadow không dừng giữa các câu (chỉ câu cuối vẫn được tính lượt nghe). Mở lại màn hình thì mọi thứ trở lại bình thường.
 
 **Hàng nút của tab Nghe và Gần đây:** chọn nhiều bài | kính lúp | thanh tìm (khi mở). Tab Gần đây cũng chọn nhiều bài để nghe liền, chọn tất cả và nghe danh sách như tab Nghe; hai tab có phần chọn và phần tìm riêng, không ảnh hưởng nhau.
+
+**Báo bản mới:** vì `sw.js` hầu như không đổi giữa các lần deploy, app tự so sánh phiên bản: khi quay lại phía trước, khi có mạng lại và mỗi 30 phút nó tải `index.html` và so file `assets/index-<mã>.js` với bản đang chạy; khác nhau thì hiện thanh "Có bản mới – Tải lại". Trên iPhone, mở lại app từ màn hình chính (hoặc tab Safari) là đủ để thấy thanh này sau vài giây.
