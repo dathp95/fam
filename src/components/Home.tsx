@@ -1,4 +1,5 @@
 import { useState, type FormEvent } from 'react'
+import { useKept } from '../hooks/useKept.ts'
 import type { LoadedCatalog } from '../lib/catalog.ts'
 import { currentLesson, defaultTab, nextSort, orderedLessons, recentLessons, sortByLessonOrder, stepTab, tabsFor, type HomeTab, type SortOrder } from '../lib/homeTabs.ts'
 import { checkPassword, isClosed, listFolders, loadUnlocked, lessonsInFolder, openLessons, saveUnlocked } from '../lib/folders.ts'
@@ -106,22 +107,22 @@ export function Home({
   const [asking, setAsking] = useState<string | null>(null)
   // Typing-to-find (tabs Nghe and Gần đây): the magnifier opens the search bar; closing it clears the filter.
   // The Nghe tab and the Gần đây tab each have their own bar and their own text.
-  const [listenOpen, setListenOpen] = useState(false)
-  const [query, setQuery] = useState('')
-  const [recentOpen, setRecentOpen] = useState(false)
-  const [recentQuery, setRecentQuery] = useState('')
+  const [listenOpen, setListenOpen] = useKept('home.listenOpen', false)
+  const [query, setQuery] = useKept('home.query', '')
+  const [recentOpen, setRecentOpen] = useKept('home.recentOpen', false)
+  const [recentQuery, setRecentQuery] = useKept('home.recentQuery', '')
   // Sorting by the lesson's place in the series (Nghe: null = the list's own order) or listened (Gần đây: newest first until changed).
-  const [listenSort, setListenSort] = useState<SortOrder | null>(null)
-  const [recentSort, setRecentSort] = useState<SortOrder>('newest')
+  const [listenSort, setListenSort] = useKept<SortOrder | null>('home.listenSort', null)
+  const [recentSort, setRecentSort] = useKept<SortOrder>('home.recentSort', 'newest')
   // The gear under the tabs opens sort | search (select is always beside it); each of the two tabs has its own.
-  const [listenTools, setListenTools] = useState(false)
+  const [listenTools, setListenTools] = useKept('home.listenTools', false)
   // Only the lessons marked as favourite (a star in the tools of each tab).
-  const [listenFav, setListenFav] = useState(false)
-  const [recentFav, setRecentFav] = useState(false)
+  const [listenFav, setListenFav] = useKept('home.listenFav', false)
+  const [recentFav, setRecentFav] = useKept('home.recentFav', false)
   // Only the lessons listened to halfway (there is a place to continue from).
-  const [listenHalf, setListenHalf] = useState(false)
-  const [recentHalf, setRecentHalf] = useState(false)
-  const [recentTools, setRecentTools] = useState(false)
+  const [listenHalf, setListenHalf] = useKept('home.listenHalf', false)
+  const [recentHalf, setRecentHalf] = useKept('home.recentHalf', false)
+  const [recentTools, setRecentTools] = useKept('home.recentTools', false)
   const [newFolder, setNewFolder] = useState('')
   const [newFolderPassword, setNewFolderPassword] = useState('')
   const [newFolderError, setNewFolderError] = useState('')

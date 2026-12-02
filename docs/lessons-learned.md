@@ -53,3 +53,9 @@ Website đã deploy xong (Cloudflare báo Ready, tải trang từ máy khác th�
 ## Sau khi ghi vào kho dữ liệu, nạp lại bản trong bộ nhớ
 
 Admin đổi trình độ rồi "Đưa vào danh mục" thành công, nhưng mở lại "Chỉnh sửa" vẫn thấy trình độ cũ: file đã đổi, còn danh mục app đang giữ trong bộ nhớ thì không. Mọi thao tác ghi (đưa bài, xóa, đổi thư mục) phải kết thúc bằng việc nạp lại danh mục; đừng dặn người dùng "tải lại trang". Khi gặp "đã lưu mà màn hình không đổi", so file trên đĩa với state trong bộ nhớ trước khi nghi ngờ phần lưu.
+
+## Trạng thái giao diện phải sống sót khi rời màn hình
+
+Mở thư mục Podcast, bật sắp xếp, vào Từ vựng của một bài rồi quay lại thì sắp xếp biến mất. Nguyên nhân: Home bị gỡ khỏi cây giao diện mỗi khi mở một màn khác, và `useState` bên trong Home mất theo. Thư mục đang mở đã được nâng lên `App` từ trước vì lý do này, nhưng sắp xếp, tìm kiếm, lọc và công cụ thì quên.
+
+Quy tắc: mỗi lần thêm một trạng thái cho một màn hình, hỏi "người dùng đi sang màn khác rồi quay lại thì có muốn giữ không?". Có thì dùng `useKept` (`src/hooks/useKept.ts`, giá trị sống đến khi tải lại trang), không thì để `useState`. Chế độ chọn nhiều bài cố ý không giữ: sau khi bấm nghe cả danh sách, quay lại mà vẫn đang chọn dở thì lạ. Khi kiểm tra một tính năng giao diện, thử cả vòng "làm gì đó, đi sang màn khác, quay lại", không chỉ thao tác trên một màn.
