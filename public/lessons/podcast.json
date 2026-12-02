@@ -710,6 +710,710 @@
           "example": "This small island is in the Pacific Ocean"
         }
       ]
+    },
+    {
+      "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng",
+      "kind": "static",
+      "title": "Lesson P2 : DDN – Hai mươi tám năm chờ một cơn sóng",
+      "langId": "en",
+      "createdAt": 1796186171912,
+      "audioUrl": "lessons/voa/p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng.mp3",
+      "duration": 262.104,
+      "sentences": [
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-1",
+          "text": "Today I will tell you about D D N, a company few people know.",
+          "start": 0.0,
+          "end": 4.76,
+          "subs": {
+            "vi": "Hôm nay mình kể về DDN, một công ty ít người biết."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-2",
+          "text": "But it stands behind many supercomputers and artificial intelligence systems.",
+          "start": 5.54,
+          "end": 10.83,
+          "subs": {
+            "vi": "Nhưng nó đứng sau nhiều siêu máy tính và hệ thống trí tuệ nhân tạo."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-3",
+          "text": "Two friends from the same school, Caltech, started the company in nineteen ninety-eight.",
+          "start": 11.62,
+          "end": 17.33,
+          "subs": {
+            "vi": "Công ty được hai người bạn học cùng trường Caltech lập năm một nghìn chín trăm chín mươi tám."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-4",
+          "text": "Their work is very specialized: storing and moving huge amounts of data.",
+          "start": 18.12,
+          "end": 23.09,
+          "subs": {
+            "vi": "Họ làm một việc rất kén: lưu trữ và truyền dữ liệu khổng lồ."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-5",
+          "text": "They do this work for the leading supercomputers in the world.",
+          "start": 23.88,
+          "end": 28.06,
+          "subs": {
+            "vi": "Họ làm việc này cho các siêu máy tính hàng đầu."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-6",
+          "text": "This market has only a few hundred labs, so the company grew slowly for years.",
+          "start": 28.85,
+          "end": 34.13,
+          "subs": {
+            "vi": "Thị trường này chỉ có vài trăm phòng thí nghiệm, nên suốt nhiều năm công ty lớn lên khá chậm."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-7",
+          "text": "The first lesson is to survive a crisis through careful spending discipline.",
+          "start": 34.92,
+          "end": 39.77,
+          "subs": {
+            "vi": "Bài học thứ nhất: sống sót qua khủng hoảng bằng kỷ luật chi tiêu."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-8",
+          "text": "In two thousand one, the company had just raised almost ten million dollars.",
+          "start": 40.56,
+          "end": 45.65,
+          "subs": {
+            "vi": "Năm hai nghìn không trăm linh một, công ty vừa huy động gần mười triệu đô la."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-9",
+          "text": "Then the September eleventh attacks came, and the economy fell into recession.",
+          "start": 46.44,
+          "end": 51.7,
+          "subs": {
+            "vi": "Rồi xảy ra vụ khủng bố mười một tháng chín và kinh tế suy thoái."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-10",
+          "text": "The money ran low, and investors even wanted to force the company to sell.",
+          "start": 52.49,
+          "end": 57.53,
+          "subs": {
+            "vi": "Tiền cạn dần, các nhà đầu tư còn muốn ép bán công ty."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-11",
+          "text": "The two founders cut staff and paid salaries late to save money.",
+          "start": 58.32,
+          "end": 62.72,
+          "subs": {
+            "vi": "Hai nhà sáng lập cắt giảm nhân sự và trả lương chậm."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-12",
+          "text": "They stretched the company's survival time from one week to six weeks.",
+          "start": 63.5,
+          "end": 68.14,
+          "subs": {
+            "vi": "Họ kéo thời gian sống sót từ một tuần lên sáu tuần."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-13",
+          "text": "The company became profitable again, and the next year its leader bought back shares from investors.",
+          "start": 68.93,
+          "end": 75.13,
+          "subs": {
+            "vi": "Công ty có lãi trở lại, và năm sau người đứng đầu mua lại cổ phần từ các nhà đầu tư."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-14",
+          "text": "After that, the company grew for many years without any outside capital.",
+          "start": 75.91,
+          "end": 81.01,
+          "subs": {
+            "vi": "Từ đó họ tăng trưởng mà không cần vốn bên ngoài suốt nhiều năm."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-15",
+          "text": "The second lesson: do one hard thing well, then wait for the world to need it.",
+          "start": 81.79,
+          "end": 86.6,
+          "subs": {
+            "vi": "Bài học thứ hai: làm giỏi một việc khó, rồi chờ thế giới cần đến nó."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-16",
+          "text": "From two thousand sixteen, Nvidia started building artificial intelligence supercomputers and had a problem.",
+          "start": 87.38,
+          "end": 94.3,
+          "subs": {
+            "vi": "Từ năm hai nghìn không trăm mười sáu, Nvidia bắt đầu xây siêu máy tính trí tuệ nhân tạo và gặp vấn đề."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-17",
+          "text": "The problem was simple: data moved much too slowly through the system.",
+          "start": 95.09,
+          "end": 99.82,
+          "subs": {
+            "vi": "Vấn đề rất rõ: dữ liệu truyền quá chậm."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-18",
+          "text": "D D N was brought in, and the system worked right away.",
+          "start": 100.61,
+          "end": 104.81,
+          "subs": {
+            "vi": "DDN được đưa vào, và hệ thống chạy ngay."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-19",
+          "text": "One graphics chip server costs about five hundred thousand dollars.",
+          "start": 105.6,
+          "end": 110.31,
+          "subs": {
+            "vi": "Một máy chủ chip đồ họa đắt khoảng năm trăm nghìn đô la."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-20",
+          "text": "But it often sat idle for two thirds of the time, waiting for data.",
+          "start": 111.1,
+          "end": 115.76,
+          "subs": {
+            "vi": "Nhưng nhiều khi nó nhàn rỗi tới hai phần ba thời gian vì chờ dữ liệu."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-21",
+          "text": "D D N sold a very clear promise: keep that expensive machine busy.",
+          "start": 116.54,
+          "end": 121.45,
+          "subs": {
+            "vi": "DDN bán một lời hứa rất rõ ràng: làm cho chiếc máy đắt tiền đó luôn có việc để làm."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-22",
+          "text": "Suddenly, their niche market became the bottleneck of the whole industry.",
+          "start": 122.23,
+          "end": 127.04,
+          "subs": {
+            "vi": "Thị trường ngách của họ bỗng trở thành nút thắt của cả ngành."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-23",
+          "text": "The third lesson is to move toward the high-value part of the business.",
+          "start": 127.82,
+          "end": 132.25,
+          "subs": {
+            "vi": "Bài học thứ ba: dịch chuyển sang phần giá trị cao."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-24",
+          "text": "From two thousand twenty-three, customers began buying their own hard drives.",
+          "start": 133.03,
+          "end": 138.13,
+          "subs": {
+            "vi": "Từ năm hai nghìn không trăm hai mươi ba, khách hàng bắt đầu tự mua ổ cứng."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-25",
+          "text": "So D D N sold its own software instead of bundling it with hardware.",
+          "start": 138.91,
+          "end": 143.91,
+          "subs": {
+            "vi": "DDN bán phần mềm riêng thay vì bán kèm phần cứng."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-26",
+          "text": "Gross margin on software is above ninety percent, while hardware is about sixty percent.",
+          "start": 144.7,
+          "end": 150.8,
+          "subs": {
+            "vi": "Biên lợi nhuận gộp của phần mềm trên chín mươi phần trăm, trong khi phần cứng khoảng sáu mươi phần trăm."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-27",
+          "text": "Revenue was about one hundred million dollars in two thousand eight.",
+          "start": 151.58,
+          "end": 156.2,
+          "subs": {
+            "vi": "Doanh thu khoảng một trăm triệu đô la năm hai nghìn không trăm linh tám."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-28",
+          "text": "It rose to about five hundred million in two thousand twenty-five.",
+          "start": 156.98,
+          "end": 161.48,
+          "subs": {
+            "vi": "Doanh thu lên khoảng năm trăm triệu năm hai nghìn không trăm hai mươi lăm."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-29",
+          "text": "It is expected to reach almost one billion in two thousand twenty-six.",
+          "start": 162.26,
+          "end": 167.12,
+          "subs": {
+            "vi": "Và dự kiến gần một tỷ năm hai nghìn không trăm hai mươi sáu."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-30",
+          "text": "The fourth lesson is to accept investment only when you are strongest.",
+          "start": 167.9,
+          "end": 172.59,
+          "subs": {
+            "vi": "Bài học thứ tư: lúc mạnh nhất mới nhận vốn."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-31",
+          "text": "In early two thousand twenty-five, Blackstone invested three hundred million dollars in the company.",
+          "start": 173.38,
+          "end": 179.62,
+          "subs": {
+            "vi": "Đầu năm hai nghìn không trăm hai mươi lăm, quỹ Blackstone đầu tư ba trăm triệu đô la."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-32",
+          "text": "The investment valued the whole company at five billion dollars.",
+          "start": 180.41,
+          "end": 184.76,
+          "subs": {
+            "vi": "Khoản đầu tư định giá công ty năm tỷ đô la."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-33",
+          "text": "They took the money while profitable, so they had an advantage in negotiations.",
+          "start": 185.54,
+          "end": 190.66,
+          "subs": {
+            "vi": "Họ nhận vốn khi đang có lãi, nên có lợi thế đàm phán."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-34",
+          "text": "They also gained access to the fund's customers and data centers.",
+          "start": 191.45,
+          "end": 195.89,
+          "subs": {
+            "vi": "Họ còn được tiếp cận khách hàng cũng như trung tâm dữ liệu của quỹ."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-35",
+          "text": "Now let us look at a critical point of view.",
+          "start": 196.68,
+          "end": 200.07,
+          "subs": {
+            "vi": "Bây giờ hãy xem một góc nhìn phản biện."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-36",
+          "text": "Things are going very well for the company, but the risks are also big.",
+          "start": 200.86,
+          "end": 205.47,
+          "subs": {
+            "vi": "Công ty đang rất thuận gió, nhưng rủi ro cũng lớn."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-37",
+          "text": "It depends on the artificial intelligence investment cycle and the Nvidia ecosystem.",
+          "start": 206.26,
+          "end": 212.05,
+          "subs": {
+            "vi": "Họ phụ thuộc vào chu kỳ đầu tư trí tuệ nhân tạo và hệ sinh thái Nvidia."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-38",
+          "text": "Its revenue is concentrated in a few large customers and governments.",
+          "start": 212.83,
+          "end": 217.69,
+          "subs": {
+            "vi": "Doanh thu tập trung ở một số khách hàng lớn và các chính phủ."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-39",
+          "text": "A rival, Vast Data, is valued at thirty billion dollars.",
+          "start": 218.47,
+          "end": 223.01,
+          "subs": {
+            "vi": "Đối thủ Vast Data được định giá ba mươi tỷ đô la."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-40",
+          "text": "And the data center project in Texas may cost more than sixty billion dollars.",
+          "start": 223.8,
+          "end": 229.01,
+          "subs": {
+            "vi": "Và dự án trung tâm dữ liệu ở Texas có thể tốn hơn sáu mươi tỷ đô la."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-41",
+          "text": "But the funding for that project is still not complete.",
+          "start": 229.8,
+          "end": 233.65,
+          "subs": {
+            "vi": "Nhưng nguồn vốn vẫn chưa hoàn tất."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-42",
+          "text": "Here is a good question: what if demand slows down?",
+          "start": 234.43,
+          "end": 238.3,
+          "subs": {
+            "vi": "Một câu hỏi hay là nếu nhu cầu chững lại thì sao?"
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-43",
+          "text": "How would a company famous for saving money handle such a huge investment?",
+          "start": 239.4,
+          "end": 244.25,
+          "subs": {
+            "vi": "Một công ty vốn nổi tiếng nhờ tiết kiệm sẽ xử lý một khoản đầu tư khổng lồ như vậy ra sao?"
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-44",
+          "text": "Now, here is one last idea worth taking with you.",
+          "start": 245.35,
+          "end": 249.27,
+          "subs": {
+            "vi": "Cuối cùng, đây là điều đáng mang theo."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-45",
+          "text": "Do one hard thing well, and stay strong enough to survive until the world needs it.",
+          "start": 250.06,
+          "end": 255.05,
+          "subs": {
+            "vi": "Hãy làm giỏi một việc khó và giữ cho mình đủ sức sống sót để chờ đến ngày thế giới cần nó."
+          }
+        },
+        {
+          "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng-46",
+          "text": "But when the chance comes, remember that good times need the most care with big decisions.",
+          "start": 255.84,
+          "end": 261.32,
+          "subs": {
+            "vi": "Nhưng khi cơ hội đến, hãy nhớ rằng lúc thuận gió nhất là lúc cần cẩn thận nhất với những quyết định lớn."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "https://forbes.vn/cong-ty-28-tuoi-huong-loi-tu-con-sot-ai",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Podcast",
+      "vocab": [
+        {
+          "word": "leading",
+          "meaning": "hàng đầu",
+          "ipa": "/ˈliːdɪŋ/",
+          "example": "They do this work for leading supercomputers."
+        },
+        {
+          "word": "specialized",
+          "meaning": "chuyên biệt, kén",
+          "ipa": "/ˈspeʃəlaɪzd/",
+          "example": "Their work is very specialized: storing data."
+        },
+        {
+          "word": "crisis",
+          "meaning": "khủng hoảng",
+          "ipa": "/ˈkraɪsɪs/",
+          "example": "Survive a crisis through careful spending."
+        },
+        {
+          "word": "discipline",
+          "meaning": "kỷ luật",
+          "ipa": "/ˈdɪsəplɪn/",
+          "example": "The lesson is careful spending discipline."
+        },
+        {
+          "word": "survive",
+          "meaning": "sống sót",
+          "ipa": "/səˈvaɪv/",
+          "example": "The first lesson is to survive a crisis."
+        },
+        {
+          "word": "raise",
+          "meaning": "huy động (vốn)",
+          "ipa": "/reɪz/",
+          "example": "It had just raised almost ten million."
+        },
+        {
+          "word": "attack",
+          "meaning": "vụ tấn công",
+          "ipa": "/əˈtæk/",
+          "example": "Then the September eleventh attacks came."
+        },
+        {
+          "word": "founder",
+          "meaning": "nhà sáng lập",
+          "ipa": "/ˈfaʊndə/",
+          "example": "The two founders paid salaries late."
+        },
+        {
+          "word": "force",
+          "meaning": "ép buộc",
+          "ipa": "/fɔːs/",
+          "example": "Investors wanted to force the company to sell."
+        },
+        {
+          "word": "profitable",
+          "meaning": "có lãi",
+          "ipa": "/ˈprɒfɪtəbl/",
+          "example": "They took the money while profitable."
+        },
+        {
+          "word": "outside",
+          "meaning": "bên ngoài",
+          "ipa": "/ˌaʊtˈsaɪd/",
+          "example": "It grew for many years without outside capital."
+        },
+        {
+          "word": "expensive",
+          "meaning": "đắt tiền",
+          "ipa": "/ɪkˈspensɪv/",
+          "example": "That expensive machine often sat idle."
+        },
+        {
+          "word": "graphics",
+          "meaning": "đồ họa",
+          "ipa": "/ˈɡræfɪks/",
+          "example": "One graphics chip server costs five hundred thousand."
+        },
+        {
+          "word": "idle",
+          "meaning": "nhàn rỗi",
+          "ipa": "/ˈaɪdl/",
+          "example": "It often sat idle waiting for data."
+        },
+        {
+          "word": "promise",
+          "meaning": "lời hứa",
+          "ipa": "/ˈprɒmɪs/",
+          "example": "D D N sold a very clear promise."
+        },
+        {
+          "word": "customer",
+          "meaning": "khách hàng",
+          "ipa": "/ˈkʌstəmə/",
+          "example": "Customers began buying their own hard drives."
+        },
+        {
+          "word": "expected",
+          "meaning": "được dự kiến",
+          "ipa": "/ɪkˈspektɪd/",
+          "example": "It is expected to reach almost one billion."
+        },
+        {
+          "word": "invest",
+          "meaning": "đầu tư",
+          "ipa": "/ɪnˈvest/",
+          "example": "Blackstone invested three hundred million dollars."
+        },
+        {
+          "word": "advantage",
+          "meaning": "lợi thế",
+          "ipa": "/ədˈvɑːntɪdʒ/",
+          "example": "They had an advantage in negotiations."
+        },
+        {
+          "word": "funding",
+          "meaning": "nguồn vốn",
+          "ipa": "/ˈfʌndɪŋ/",
+          "example": "The funding is still not complete."
+        },
+        {
+          "word": "demand",
+          "meaning": "nhu cầu",
+          "ipa": "/dɪˈmɑːnd/",
+          "example": "A good question: what if demand slows down?"
+        },
+        {
+          "word": "risk",
+          "meaning": "rủi ro",
+          "ipa": "/rɪsk/",
+          "example": "Things are going well, but risks are big."
+        },
+        {
+          "word": "handle",
+          "meaning": "xử lý",
+          "ipa": "/ˈhændl/",
+          "example": "How would they handle such a huge investment?"
+        },
+        {
+          "word": "depend on",
+          "meaning": "phụ thuộc vào",
+          "ipa": "/dɪˈpend ɒn/",
+          "example": "It depends on the investment cycle."
+        },
+        {
+          "word": "keep ... busy",
+          "meaning": "giữ cho luôn bận",
+          "ipa": "/kiːp ˈbɪzi/",
+          "example": "A clear promise: keep that expensive machine busy."
+        },
+        {
+          "word": "instead of",
+          "meaning": "thay vì",
+          "ipa": "/ɪnˈsted əv/",
+          "example": "It sold software instead of bundling it."
+        },
+        {
+          "word": "be famous for",
+          "meaning": "nổi tiếng về",
+          "ipa": "/bi ˈfeɪməs fɔː/",
+          "example": "A company famous for saving money."
+        },
+        {
+          "word": "stand behind",
+          "meaning": "đứng sau",
+          "ipa": "/stænd bɪˈhaɪnd/",
+          "example": "It stands behind many artificial intelligence systems."
+        },
+        {
+          "word": "a few hundred",
+          "meaning": "vài trăm",
+          "ipa": "/ə fjuː ˈhʌndrəd/",
+          "example": "This market has only a few hundred labs."
+        },
+        {
+          "word": "cut staff",
+          "meaning": "cắt giảm nhân sự",
+          "ipa": "/kʌt stɑːf/",
+          "example": "The founders cut staff to save money."
+        },
+        {
+          "word": "buy back",
+          "meaning": "mua lại",
+          "ipa": "/baɪ bæk/",
+          "example": "Its leader bought back shares from investors."
+        },
+        {
+          "word": "move toward",
+          "meaning": "dịch chuyển sang",
+          "ipa": "/muːv təˈwɔːd/",
+          "example": "Move toward the high-value part of the business."
+        },
+        {
+          "word": "gain access to",
+          "meaning": "có được quyền tiếp cận",
+          "ipa": "/ɡeɪn ˈækses tuː/",
+          "example": "They also gained access to the fund's customers."
+        },
+        {
+          "word": "be valued at",
+          "meaning": "được định giá ở mức",
+          "ipa": "/bi ˈvæljuːd æt/",
+          "example": "A rival is valued at thirty billion dollars."
+        },
+        {
+          "word": "be concentrated in",
+          "meaning": "tập trung ở",
+          "ipa": "/bi ˈkɒnsntreɪtɪd ɪn/",
+          "example": "Revenue is concentrated in a few large customers."
+        },
+        {
+          "word": "supercomputer",
+          "meaning": "siêu máy tính",
+          "ipa": "/ˈsuːpəkəmpjuːtə/",
+          "example": "Nvidia started building artificial intelligence supercomputers."
+        },
+        {
+          "word": "recession",
+          "meaning": "suy thoái kinh tế",
+          "ipa": "/rɪˈseʃn/",
+          "example": "Then the economy fell into recession."
+        },
+        {
+          "word": "bottleneck",
+          "meaning": "nút thắt cổ chai",
+          "ipa": "/ˈbɒtlnek/",
+          "example": "It became the bottleneck of the industry."
+        },
+        {
+          "word": "niche market",
+          "meaning": "thị trường ngách",
+          "ipa": "/niːʃ ˈmɑːkɪt/",
+          "example": "Suddenly, their niche market became the bottleneck."
+        },
+        {
+          "word": "gross margin",
+          "meaning": "biên lợi nhuận gộp",
+          "ipa": "/ɡrəʊs ˈmɑːdʒɪn/",
+          "example": "Gross margin on software is above ninety percent."
+        },
+        {
+          "word": "hardware",
+          "meaning": "phần cứng",
+          "ipa": "/ˈhɑːdweə/",
+          "example": "While hardware is about sixty percent."
+        },
+        {
+          "word": "software",
+          "meaning": "phần mềm",
+          "ipa": "/ˈsɒftweə/",
+          "example": "D D N sold its own software."
+        },
+        {
+          "word": "data center",
+          "meaning": "trung tâm dữ liệu",
+          "ipa": "/ˈdeɪtə ˈsentə/",
+          "example": "The data center project in Texas."
+        },
+        {
+          "word": "ecosystem",
+          "meaning": "hệ sinh thái",
+          "ipa": "/ˈiːkəʊsɪstəm/",
+          "example": "It depends on the Nvidia ecosystem."
+        },
+        {
+          "word": "revenue",
+          "meaning": "doanh thu",
+          "ipa": "/ˈrevənjuː/",
+          "example": "Revenue was about one hundred million dollars."
+        }
+      ]
     }
   ]
 }

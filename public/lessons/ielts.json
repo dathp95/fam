@@ -13,613 +13,614 @@
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-1",
           "text": "Okay. What would you like to know?",
-          "start": 0.0,
-          "end": 3.52,
           "subs": {
             "vi": "Được rồi. Bạn muốn biết điều gì?"
-          }
+          },
+          "start": 0,
+          "end": 3.52
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-2",
           "text": "Well, I'm new to this area,",
-          "start": 3.94,
-          "end": 6.72,
           "subs": {
             "vi": "À, tôi mới làm quen với khu vực này,"
-          }
+          },
+          "start": 3.94,
+          "end": 6.72
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-3",
           "text": "so perhaps you could tell me something about the park first, please.",
-          "start": 6.94,
-          "end": 11.04,
           "subs": {
             "vi": "nên có lẽ bạn có thể cho tôi biết đôi điều về công viên trước, được không?"
-          }
+          },
+          "start": 6.94,
+          "end": 11.04
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-4",
           "text": "Of course.",
-          "start": 11.06,
-          "end": 12.1,
           "subs": {
             "vi": "Tất nhiên rồi."
-          }
+          },
+          "start": 11.06,
+          "end": 12.1
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-5",
           "text": "Altogether the park covers 170 acres,",
-          "start": 13.38,
-          "end": 16.66,
           "subs": {
             "vi": "Tổng cộng công viên rộng 170 mẫu Anh,"
-          }
+          },
+          "start": 13.38,
+          "end": 16.66
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-6",
           "text": "that's 69 hectares.",
-          "start": 16.78,
-          "end": 19.2,
           "subs": {
             "vi": "tức là 69 héc-ta."
-          }
+          },
+          "start": 16.78,
+          "end": 19.2
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-7",
           "text": "There are three main types of habitat:",
-          "start": 19.76,
-          "end": 22.5,
           "subs": {
             "vi": "Có ba loại môi trường sống chính:"
-          }
+          },
+          "start": 19.76,
+          "end": 22.5
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-8",
           "text": "wetland, grassland and woodland.",
-          "start": 22.7,
-          "end": 25.4,
           "subs": {
             "vi": "đất ngập nước, đồng cỏ và rừng cây."
-          }
+          },
+          "start": 22.7,
+          "end": 25.4
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-9",
           "text": "The woods are well established and varied,",
-          "start": 25.4,
-          "end": 29.09,
           "subs": {
             "vi": "Các khu rừng đã hình thành lâu đời và đa dạng,"
-          }
+          },
+          "start": 25.4,
+          "end": 29.09
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-10",
           "text": "with an oak plantation, and other areas of mixed species.",
-          "start": 29.09,
-          "end": 33.5,
           "subs": {
             "vi": "với một khu rừng sồi trồng, và các khu vực khác có nhiều loài cây hỗn hợp."
-          }
+          },
+          "start": 29.09,
+          "end": 33.5
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-11",
           "text": "Right.",
-          "start": 33.64,
-          "end": 34.46,
           "subs": {
             "vi": "Vâng."
-          }
+          },
+          "start": 33.64,
+          "end": 34.46
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-12",
           "text": "The wetland is quite varied, too.",
-          "start": 34.62,
-          "end": 37.22,
           "subs": {
             "vi": "Vùng đất ngập nước cũng khá đa dạng."
-          }
+          },
+          "start": 34.62,
+          "end": 37.22
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-13",
           "text": "The original farmland was dug up around 40 years ago to extract gravel.",
-          "start": 37.36,
-          "end": 43.18,
           "subs": {
             "vi": "Đất nông nghiệp ban đầu đã bị đào lên khoảng 40 năm trước để khai thác sỏi."
-          }
+          },
+          "start": 37.36,
+          "end": 43.18
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-14",
           "text": "Once this work was completed,",
-          "start": 43.58,
-          "end": 45.84,
           "subs": {
             "vi": "Khi công việc này hoàn thành,"
-          }
+          },
+          "start": 43.58,
+          "end": 45.84
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-15",
           "text": "the gravel pits filled with water, forming the two large lakes.",
-          "start": 45.86,
-          "end": 50.24,
           "subs": {
             "vi": "các hố sỏi chứa đầy nước, tạo thành hai hồ lớn."
-          }
+          },
+          "start": 45.86,
+          "end": 50.24
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-16",
           "text": "There are also several smaller ones, ponds and a stream that flows through the park.",
-          "start": 50.24,
-          "end": 57.74,
           "subs": {
             "vi": "Ngoài ra còn có vài hồ nhỏ hơn, các ao và một con suối chảy qua công viên."
-          }
+          },
+          "start": 50.24,
+          "end": 57.74
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-17",
           "text": "Okay, so I suppose with these different habitats there's quite a variety of wildlife.",
-          "start": 58.26,
-          "end": 65.2,
           "subs": {
             "vi": "Vậy tôi đoán với các môi trường sống khác nhau như vậy thì động vật hoang dã khá phong phú."
-          }
+          },
+          "start": 58.26,
+          "end": 65.2
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-18",
           "text": "There certainly is.",
-          "start": 65.2,
-          "end": 66.95,
           "subs": {
             "vi": "Chắc chắn là vậy."
-          }
+          },
+          "start": 65.2,
+          "end": 66.95
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-19",
           "text": "A lot of different species of birds and insects,",
-          "start": 66.95,
-          "end": 70.96,
           "subs": {
             "vi": "Có rất nhiều loài chim và côn trùng khác nhau,"
-          }
+          },
+          "start": 66.95,
+          "end": 70.96
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-20",
           "text": "and also animals like deer and rabbits.",
-          "start": 70.96,
-          "end": 74.5,
           "subs": {
             "vi": "và cả các loài động vật như hươu và thỏ."
-          }
+          },
+          "start": 70.96,
+          "end": 74.5
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-21",
           "text": "And I understand you organise educational visits for school parties.",
-          "start": 74.52,
-          "end": 79.4,
           "subs": {
             "vi": "Và tôi hiểu là bạn tổ chức các chuyến tham quan mang tính giáo dục cho đoàn học sinh."
-          }
+          },
+          "start": 74.52,
+          "end": 79.4
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-22",
           "text": "That's right.",
-          "start": 79.4,
-          "end": 80.98,
           "subs": {
             "vi": "Đúng vậy."
-          }
+          },
+          "start": 79.4,
+          "end": 80.98
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-23",
           "text": "We can organise a wide range of activities and adapt them to suit all ages.",
-          "start": 81.3,
-          "end": 87.28,
           "subs": {
             "vi": "Chúng tôi có thể tổ chức nhiều hoạt động và điều chỉnh để phù hợp mọi lứa tuổi."
-          }
+          },
+          "start": 81.3,
+          "end": 87.28
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-24",
           "text": "Can you give me some examples of the activities?",
-          "start": 87.36,
-          "end": 90.58,
           "subs": {
             "vi": "Bạn có thể cho tôi vài ví dụ về các hoạt động không?"
-          }
+          },
+          "start": 87.36,
+          "end": 90.58
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-25",
           "text": "Well, one focus is on science,",
-          "start": 90.84,
-          "end": 93.94,
           "subs": {
             "vi": "À, một trọng tâm là khoa học,"
-          }
+          },
+          "start": 90.84,
+          "end": 93.94
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-26",
           "text": "where we help children to discover and study plants, trees and insects.",
-          "start": 93.94,
-          "end": 99.24,
           "subs": {
             "vi": "nơi chúng tôi giúp trẻ khám phá và tìm hiểu cây cối, cây gỗ và côn trùng."
-          }
+          },
+          "start": 93.94,
+          "end": 99.24
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-27",
           "text": "They also collect and analyse data about the things they see.",
-          "start": 99.64,
-          "end": 104.5,
           "subs": {
             "vi": "Các em cũng thu thập và phân tích dữ liệu về những thứ mình thấy."
-          }
+          },
+          "start": 99.64,
+          "end": 104.5
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-28",
           "text": "Another focus is on geography.",
-          "start": 104.5,
-          "end": 107.92,
           "subs": {
             "vi": "Một trọng tâm khác là địa lý."
-          }
+          },
+          "start": 104.5,
+          "end": 107.92
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-29",
           "text": "The park is a great environment to learn and practise reading a map",
-          "start": 108.3,
-          "end": 113.24,
           "subs": {
             "vi": "Công viên là môi trường tuyệt vời để học và luyện tập đọc bản đồ"
-          }
+          },
+          "start": 108.3,
+          "end": 113.24
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-30",
           "text": "and using a compass to navigate around the park.",
-          "start": 113.24,
-          "end": 117.28,
           "subs": {
             "vi": "và dùng la bàn để đi lại quanh công viên."
-          }
+          },
+          "start": 113.24,
+          "end": 117.28
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-31",
           "text": "Do you do anything connected with history?",
-          "start": 117.88,
-          "end": 120.96,
           "subs": {
             "vi": "Bạn có làm điều gì liên quan đến lịch sử không?"
-          }
+          },
+          "start": 117.88,
+          "end": 120.96
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-32",
           "text": "Yes, we do.",
-          "start": 121.2,
-          "end": 122.64,
           "subs": {
             "vi": "Có, chúng tôi có."
-          }
+          },
+          "start": 121.2,
+          "end": 122.64
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-33",
           "text": "For instance, the children can explore how the use of the land has changed over time.",
-          "start": 122.74,
-          "end": 129.18,
           "subs": {
             "vi": "Chẳng hạn, trẻ có thể tìm hiểu việc sử dụng đất đã thay đổi như thế nào theo thời gian."
-          }
+          },
+          "start": 122.74,
+          "end": 129.18
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-34",
           "text": "Then there's leisure and tourism.",
-          "start": 129.32,
-          "end": 131.3,
           "subs": {
             "vi": "Rồi còn có giải trí và du lịch."
-          }
+          },
+          "start": 129.32,
+          "end": 131.3
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-35",
           "text": "That focuses on your visitors, I would imagine.",
-          "start": 131.3,
-          "end": 135.52,
           "subs": {
             "vi": "Tôi đoán phần đó tập trung vào du khách của bạn."
-          }
+          },
+          "start": 131.3,
+          "end": 135.52
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-36",
           "text": "Yes, mostly.",
-          "start": 135.52,
-          "end": 137.0,
           "subs": {
             "vi": "Vâng, chủ yếu là vậy."
-          }
+          },
+          "start": 135.52,
+          "end": 137
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-37",
           "text": "The children find out about them,",
-          "start": 137.0,
-          "end": 139.68,
           "subs": {
             "vi": "Các em tìm hiểu về họ,"
-          }
+          },
+          "start": 137,
+          "end": 139.68
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-38",
           "text": "their requirements, the problems they may cause and how we manage these.",
-          "start": 139.68,
-          "end": 144.78,
           "subs": {
             "vi": "nhu cầu của họ, các vấn đề họ có thể gây ra và cách chúng tôi xử lý những điều đó."
-          }
+          },
+          "start": 139.68,
+          "end": 144.78
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-39",
           "text": "And another subject we cover is music:",
-          "start": 144.78,
-          "end": 148.74,
           "subs": {
             "vi": "Và một môn khác chúng tôi dạy là âm nhạc:"
-          }
+          },
+          "start": 144.78,
+          "end": 148.74
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-40",
           "text": "here the children experiment with natural materials to create sounds",
-          "start": 148.74,
-          "end": 154.48,
           "subs": {
             "vi": "ở đây các em thử nghiệm với vật liệu tự nhiên để tạo ra âm thanh"
-          }
+          },
+          "start": 148.74,
+          "end": 154.48
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-41",
           "text": "and explore rhythm and tempo.",
-          "start": 154.48,
-          "end": 156.92,
           "subs": {
             "vi": "và khám phá nhịp điệu và nhịp độ."
-          }
+          },
+          "start": 154.48,
+          "end": 156.92
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-42",
           "text": "That must be fun!",
-          "start": 156.92,
-          "end": 158.7,
           "subs": {
             "vi": "Chắc là vui lắm!"
-          }
+          },
+          "start": 156.92,
+          "end": 158.7
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-43",
           "text": "Most children really enjoy it.",
-          "start": 158.84,
-          "end": 161.12,
           "subs": {
             "vi": "Hầu hết trẻ rất thích."
-          }
+          },
+          "start": 158.84,
+          "end": 161.12
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-44",
           "text": "And of course, all the activities are educational, too.",
-          "start": 161.12,
-          "end": 167.0,
           "subs": {
             "vi": "Và tất nhiên, mọi hoạt động cũng đều mang tính giáo dục."
-          }
+          },
+          "start": 161.12,
+          "end": 167
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-45",
           "text": "Learning outside the classroom encourages children to be creative,",
-          "start": 167.34,
-          "end": 172.1,
           "subs": {
             "vi": "Học bên ngoài lớp học khuyến khích trẻ sáng tạo,"
-          }
+          },
+          "start": 167.34,
+          "end": 172.1
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-46",
           "text": "and to explore and discover for themselves.",
-          "start": 172.1,
-          "end": 175.64,
           "subs": {
             "vi": "và tự khám phá, tự tìm hiểu."
-          }
+          },
+          "start": 172.1,
+          "end": 175.64
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-47",
           "text": "I would imagine they get a sense of freedom that might not be a normal part of their lives.",
-          "start": 175.78,
-          "end": 182.14,
           "subs": {
             "vi": "Tôi đoán các em có cảm giác tự do mà có thể không phải là một phần bình thường trong cuộc sống của các em."
-          }
+          },
+          "start": 175.78,
+          "end": 182.14
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-48",
           "text": "That's right.",
-          "start": 182.14,
-          "end": 182.86,
           "subs": {
             "vi": "Đúng vậy."
-          }
+          },
+          "start": 182.14,
+          "end": 182.86
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-49",
           "text": "And very often the children discover that they can do things they didn't know they could do,",
-          "start": 182.86,
-          "end": 189.02,
           "subs": {
             "vi": "Và rất thường các em phát hiện mình làm được những việc mà trước đó không biết mình làm được,"
-          }
+          },
+          "start": 182.86,
+          "end": 189.02
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-50",
           "text": "and they develop new skills.",
-          "start": 189.02,
-          "end": 191.52,
           "subs": {
             "vi": "và các em phát triển kỹ năng mới."
-          }
+          },
+          "start": 189.02,
+          "end": 191.52
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-51",
           "text": "This gives them greater self-confidence.",
-          "start": 192.02,
-          "end": 194.64,
           "subs": {
             "vi": "Điều này mang lại cho các em sự tự tin lớn hơn."
-          }
+          },
+          "start": 192.02,
+          "end": 194.64
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-52",
           "text": "It sounds great.",
-          "start": 194.9,
-          "end": 196.42,
           "subs": {
             "vi": "Nghe tuyệt quá."
-          }
+          },
+          "start": 194.9,
+          "end": 196.42
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-53",
           "text": "So, what about the practical side of it?",
-          "start": 196.98,
-          "end": 200.85,
           "subs": {
             "vi": "Vậy còn phần thực tế thì sao?"
-          }
+          },
+          "start": 196.98,
+          "end": 200.85
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-54",
           "text": "How much does it cost for a full-day visit?",
-          "start": 200.85,
-          "end": 204.26,
           "subs": {
             "vi": "Một chuyến thăm cả ngày tốn bao nhiêu?"
-          }
+          },
+          "start": 200.85,
+          "end": 204.26
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-55",
           "text": "We would expect to bring between 30 and 40 children.",
-          "start": 204.42,
-          "end": 208.88,
           "subs": {
             "vi": "Chúng tôi dự kiến đưa từ 30 đến 40 trẻ."
-          }
+          },
+          "start": 204.42,
+          "end": 208.88
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-56",
           "text": "If there are over 30,",
-          "start": 208.88,
-          "end": 211.08,
           "subs": {
             "vi": "Nếu có hơn 30 trẻ,"
-          }
+          },
+          "start": 208.88,
+          "end": 211.08
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-57",
           "text": "it costs £4.95 for each child who attends on the day.",
-          "start": 211.42,
-          "end": 217.5,
           "subs": {
             "vi": "chi phí là 4,95 bảng cho mỗi trẻ tham dự trong ngày."
-          }
+          },
+          "start": 211.42,
+          "end": 217.5
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-58",
           "text": "We invoice you afterwards,",
-          "start": 217.74,
-          "end": 219.82,
           "subs": {
             "vi": "Chúng tôi gửi hóa đơn sau đó,"
-          }
+          },
+          "start": 217.74,
+          "end": 219.82
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-59",
           "text": "so you don't pay for children who can't come because of sickness, for example.",
-          "start": 219.82,
-          "end": 224.88,
           "subs": {
             "vi": "nên bạn không phải trả tiền cho những trẻ không đến được vì bị bệnh, chẳng hạn."
-          }
+          },
+          "start": 219.82,
+          "end": 224.88
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-60",
           "text": "There's no charge for leaders and other adults - as many as you want to bring.",
-          "start": 225.22,
-          "end": 230.92,
           "subs": {
             "vi": "Không tính phí cho người dẫn đoàn và người lớn khác - bao nhiêu người cũng được."
-          }
+          },
+          "start": 225.22,
+          "end": 230.92
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-61",
           "text": "That sounds very fair.",
-          "start": 230.92,
-          "end": 233.26,
           "subs": {
             "vi": "Nghe rất hợp lý."
-          }
+          },
+          "start": 230.92,
+          "end": 233.26
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-62",
           "text": "Well, thanks for all the information.",
-          "start": 233.7,
-          "end": 236.36,
           "subs": {
             "vi": "Vâng, cảm ơn bạn vì mọi thông tin."
-          }
+          },
+          "start": 233.7,
+          "end": 236.36
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-63",
           "text": "I'll need to discuss it with my colleagues,",
-          "start": 236.5,
-          "end": 238.82,
           "subs": {
             "vi": "Tôi cần bàn với các đồng nghiệp,"
-          }
+          },
+          "start": 236.5,
+          "end": 238.82
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-64",
           "text": "and I hope to get back to you soon to make a booking.",
-          "start": 238.82,
-          "end": 242.83,
           "subs": {
             "vi": "và tôi hy vọng sẽ sớm liên lạc lại với bạn để đặt chỗ."
-          }
+          },
+          "start": 238.82,
+          "end": 242.83
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-65",
           "text": "We'll look forward to hearing from you.",
-          "start": 242.83,
-          "end": 245.32,
           "subs": {
             "vi": "Chúng tôi mong nhận được tin từ bạn."
-          }
+          },
+          "start": 242.83,
+          "end": 245.32
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-66",
           "text": "Goodbye.",
-          "start": 245.36,
-          "end": 246.22,
           "subs": {
             "vi": "Tạm biệt."
-          }
+          },
+          "start": 245.36,
+          "end": 246.22
         },
         {
           "id": "cam-19-test-1-part-1-school-visits-to-a-nature-park-67",
           "text": "Goodbye, and thank you.",
-          "start": 246.3,
-          "end": 248.6,
           "subs": {
             "vi": "Tạm biệt, và cảm ơn bạn."
-          }
+          },
+          "start": 246.3,
+          "end": 248.6
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
+      "order": 9,
       "folder": "IELTS",
       "vocab": [
         {
@@ -960,586 +961,587 @@
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-1",
           "text": "It's great to see so many members of the Twinning Association here tonight.",
-          "start": 0.0,
-          "end": 6.04,
           "subs": {
             "vi": "Thật vui khi thấy nhiều thành viên của Hội Kết nghĩa có mặt ở đây tối nay."
-          }
+          },
+          "start": 0,
+          "end": 6.04
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-2",
           "text": "Since the twinning link between our two towns, Stanthorpe here in England and Malatte in France, was established,",
-          "start": 6.38,
-          "end": 15.44,
           "subs": {
             "vi": "Kể từ khi mối liên kết kết nghĩa giữa hai thị trấn của chúng ta, Stanthorpe bên Anh và Malatte bên Pháp, được thiết lập,"
-          }
+          },
+          "start": 6.38,
+          "end": 15.44
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-3",
           "text": "the relationship between the towns has gone from strength to strength.",
-          "start": 15.7,
-          "end": 20.72,
           "subs": {
             "vi": "mối quan hệ giữa hai thị trấn ngày càng phát triển mạnh mẽ."
-          }
+          },
+          "start": 15.7,
+          "end": 20.72
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-4",
           "text": "Last month, 25 members of the association from Stanthorpe spent a weekend in Malatte.",
-          "start": 20.92,
-          "end": 27.98,
           "subs": {
             "vi": "Tháng trước, hai mươi lăm thành viên của hội từ Stanthorpe đã dành một cuối tuần ở Malatte."
-          }
+          },
+          "start": 20.92,
+          "end": 27.98
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-5",
           "text": "Our hosts had arranged a great programme.",
-          "start": 28.58,
-          "end": 32.22,
           "subs": {
             "vi": "Chủ nhà đã sắp xếp một chương trình tuyệt vời."
-          }
+          },
+          "start": 28.58,
+          "end": 32.22
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-6",
           "text": "We learned how cheese is produced in the region",
-          "start": 32.32,
-          "end": 35.89,
           "subs": {
             "vi": "Chúng tôi được tìm hiểu cách làm phô mai ở vùng này"
-          }
+          },
+          "start": 32.32,
+          "end": 35.89
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-7",
           "text": "and had the chance to taste the products.",
-          "start": 35.89,
-          "end": 38.66,
           "subs": {
             "vi": "và có cơ hội nếm thử các sản phẩm."
-          }
+          },
+          "start": 35.89,
+          "end": 38.66
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-8",
           "text": "The theme park trip had to be cancelled,",
-          "start": 38.84,
-          "end": 42.15,
           "subs": {
             "vi": "Chuyến đi công viên giải trí đã phải hủy,"
-          }
+          },
+          "start": 38.84,
+          "end": 42.15
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-9",
           "text": "but we all had a great time on the final boat trip down the river,",
-          "start": 42.15,
-          "end": 47.14,
           "subs": {
             "vi": "nhưng tất cả chúng tôi đều rất vui trong chuyến đi thuyền cuối cùng xuôi dòng sông,"
-          }
+          },
+          "start": 42.15,
+          "end": 47.14
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-10",
           "text": "that was the real highlight.",
-          "start": 47.14,
-          "end": 49.4,
           "subs": {
             "vi": "đó mới thật sự là điểm nhấn."
-          }
+          },
+          "start": 47.14,
+          "end": 49.4
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-11",
           "text": "This is a special year for the Association",
-          "start": 49.74,
-          "end": 52.98,
           "subs": {
             "vi": "Đây là một năm đặc biệt đối với Hội"
-          }
+          },
+          "start": 49.74,
+          "end": 52.98
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-12",
           "text": "because it's 25 years since we were founded.",
-          "start": 52.98,
-          "end": 57.4,
           "subs": {
             "vi": "vì đã hai mươi lăm năm kể từ ngày chúng ta được thành lập."
-          }
+          },
+          "start": 52.98,
+          "end": 57.4
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-13",
           "text": "In Malatte, they're planning to mark this by building a footbridge in the municipal park.",
-          "start": 57.6,
-          "end": 64.22,
           "subs": {
             "vi": "Ở Malatte, họ đang dự định kỷ niệm điều này bằng cách xây một cây cầu đi bộ trong công viên thành phố."
-          }
+          },
+          "start": 57.6,
+          "end": 64.22
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-14",
           "text": "We've been discussing what to do here",
-          "start": 64.48,
-          "end": 67.38,
           "subs": {
             "vi": "Chúng ta đã thảo luận xem nên làm gì ở đây"
-          }
+          },
+          "start": 64.48,
+          "end": 67.38
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-15",
           "text": "and we've decided to plant a poplar tree in the museum gardens.",
-          "start": 67.38,
-          "end": 72.54,
           "subs": {
             "vi": "và quyết định trồng một cây dương trong khu vườn của bảo tàng."
-          }
+          },
+          "start": 67.38,
+          "end": 72.54
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-16",
           "text": "We considered buying a garden seat to put there,",
-          "start": 72.7,
-          "end": 76.43,
           "subs": {
             "vi": "Chúng ta từng cân nhắc mua một chiếc ghế vườn để đặt ở đó,"
-          }
+          },
+          "start": 72.7,
+          "end": 76.43
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-17",
           "text": "but the authorities weren't happy with that idea.",
-          "start": 76.43,
-          "end": 79.68,
           "subs": {
             "vi": "nhưng chính quyền không hài lòng với ý tưởng đó."
-          }
+          },
+          "start": 76.43,
+          "end": 79.68
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-18",
           "text": "In terms of fundraising to support our activities,",
-          "start": 80.04,
-          "end": 84.44,
           "subs": {
             "vi": "Về mặt gây quỹ để hỗ trợ các hoạt động,"
-          }
+          },
+          "start": 80.04,
+          "end": 84.44
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-19",
           "text": "we've done very well.",
-          "start": 84.44,
-          "end": 86.52,
           "subs": {
             "vi": "chúng ta đã làm rất tốt."
-          }
+          },
+          "start": 84.44,
+          "end": 86.52
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-20",
           "text": "Our pancake evening was well attended and made record profits.",
-          "start": 86.68,
-          "end": 92.2,
           "subs": {
             "vi": "Buổi tối bánh kếp có rất đông người tham dự và đạt lợi nhuận kỷ lục."
-          }
+          },
+          "start": 86.68,
+          "end": 92.2
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-21",
           "text": "And everyone enjoyed the demonstration of French cookery,",
-          "start": 92.5,
-          "end": 96.61,
           "subs": {
             "vi": "Và mọi người đều thích buổi trình diễn nấu ăn kiểu Pháp,"
-          }
+          },
+          "start": 92.5,
+          "end": 96.61
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-22",
           "text": "which was nearly as successful.",
-          "start": 96.61,
-          "end": 99.04,
           "subs": {
             "vi": "buổi này gần như thành công không kém."
-          }
+          },
+          "start": 96.61,
+          "end": 99.04
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-23",
           "text": "Numbers for our film show were limited because of the venue",
-          "start": 99.74,
-          "end": 104.15,
           "subs": {
             "vi": "Số người xem buổi chiếu phim bị hạn chế vì địa điểm,"
-          }
+          },
+          "start": 99.74,
+          "end": 104.15
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-24",
           "text": "so we're looking for somewhere bigger next year.",
-          "start": 104.15,
-          "end": 107.74,
           "subs": {
             "vi": "nên chúng ta đang tìm một nơi rộng hơn cho năm sau."
-          }
+          },
+          "start": 104.15,
+          "end": 107.74
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-25",
           "text": "We're looking forward to welcoming our French visitors here next week,",
-          "start": 108.36,
-          "end": 113.34,
           "subs": {
             "vi": "Chúng ta đang mong chờ đón các vị khách Pháp tại đây vào tuần tới,"
-          }
+          },
+          "start": 108.36,
+          "end": 113.34
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-26",
           "text": "and I know that many of you here will be hosting individuals or families.",
-          "start": 113.36,
-          "end": 118.7,
           "subs": {
             "vi": "và tôi biết nhiều bạn ở đây sẽ đón tiếp từng người hoặc cả gia đình."
-          }
+          },
+          "start": 113.36,
+          "end": 118.7
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-27",
           "text": "The coach from France will arrive at 5 pm on Friday.",
-          "start": 119.22,
-          "end": 124.42,
           "subs": {
             "vi": "Xe khách từ Pháp sẽ đến lúc năm giờ chiều thứ Sáu."
-          }
+          },
+          "start": 119.22,
+          "end": 124.42
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-28",
           "text": "Don't try to do too much that first evening as they'll be tired,",
-          "start": 124.88,
-          "end": 129.9,
           "subs": {
             "vi": "Đừng cố làm quá nhiều vào buổi tối đầu tiên đó vì họ sẽ mệt,"
-          }
+          },
+          "start": 124.88,
+          "end": 129.9
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-29",
           "text": "so have dinner in the house or garden rather than eating out.",
-          "start": 130.22,
-          "end": 134.96,
           "subs": {
             "vi": "nên hãy ăn tối ở nhà hoặc trong vườn thay vì đi ăn ngoài."
-          }
+          },
+          "start": 130.22,
+          "end": 134.96
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-30",
           "text": "The weather looks as if it'll be okay",
-          "start": 135.16,
-          "end": 138.01,
           "subs": {
             "vi": "Thời tiết có vẻ sẽ ổn"
-          }
+          },
+          "start": 135.16,
+          "end": 138.01
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-31",
           "text": "so you might like to plan a barbecue.",
-          "start": 138.01,
-          "end": 141.02,
           "subs": {
             "vi": "nên bạn có thể muốn lên kế hoạch cho một bữa tiệc nướng."
-          }
+          },
+          "start": 138.01,
+          "end": 141.02
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-32",
           "text": "Then the next morning's market day in town,",
-          "start": 141.46,
-          "end": 145.66,
           "subs": {
             "vi": "Sáng hôm sau là ngày chợ trong thị trấn,"
-          }
+          },
+          "start": 141.46,
+          "end": 145.66
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-33",
           "text": "and that's always a good place to stroll round.",
-          "start": 145.66,
-          "end": 148.94,
           "subs": {
             "vi": "và đó luôn là nơi tốt để đi dạo."
-          }
+          },
+          "start": 145.66,
+          "end": 148.94
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-34",
           "text": "On Saturday evening, we'll all meet up at the football club,",
-          "start": 149.58,
-          "end": 154.09,
           "subs": {
             "vi": "Vào tối thứ Bảy, tất cả chúng ta sẽ gặp nhau tại câu lạc bộ bóng đá,"
-          }
+          },
+          "start": 149.58,
+          "end": 154.09
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-35",
           "text": "where once again we'll have Toby Sharp and his band",
-          "start": 154.09,
-          "end": 157.84,
           "subs": {
             "vi": "nơi một lần nữa chúng ta sẽ có Toby Sharp và ban nhạc của anh ấy"
-          }
+          },
+          "start": 154.09,
+          "end": 157.84
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-36",
           "text": "performing English and Scottish country songs.",
-          "start": 157.84,
-          "end": 161.52,
           "subs": {
             "vi": "biểu diễn các bài hát đồng quê của Anh và Scotland."
-          }
+          },
+          "start": 157.84,
+          "end": 161.52
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-37",
           "text": "Toby will already be well known to many of you",
-          "start": 161.94,
-          "end": 165.48,
           "subs": {
             "vi": "Nhiều bạn chắc đã biết rõ Toby"
-          }
+          },
+          "start": 161.94,
+          "end": 165.48
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-38",
           "text": "as last year he organised our special quiz night and presented the prizes.",
-          "start": 165.48,
-          "end": 171.54,
           "subs": {
             "vi": "vì năm ngoái anh ấy đã tổ chức đêm đố vui đặc biệt của chúng ta và trao giải thưởng."
-          }
+          },
+          "start": 165.48,
+          "end": 171.54
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-39",
           "text": "Now on Sunday, we'll be taking our visitors to Farley House.",
-          "start": 172.42,
-          "end": 177.98,
           "subs": {
             "vi": "Còn vào Chủ nhật, chúng ta sẽ đưa khách đến Farley House."
-          }
+          },
+          "start": 172.42,
+          "end": 177.98
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-40",
           "text": "You may not all be familiar with it, so here's a map to help you.",
-          "start": 178.26,
-          "end": 183.04,
           "subs": {
             "vi": "Có thể không phải ai cũng quen nơi này, nên đây là bản đồ để giúp các bạn."
-          }
+          },
+          "start": 178.26,
+          "end": 183.04
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-41",
           "text": "You can see the car park at the bottom of the map.",
-          "start": 183.12,
-          "end": 186.78,
           "subs": {
             "vi": "Bạn có thể thấy bãi đỗ xe ở phía dưới bản đồ."
-          }
+          },
+          "start": 183.12,
+          "end": 186.78
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-42",
           "text": "There's an excellent farm shop in the grounds where our visitors can buy local produce,",
-          "start": 186.88,
-          "end": 193.04,
           "subs": {
             "vi": "Trong khuôn viên có một cửa hàng nông sản rất tuyệt, nơi khách có thể mua đặc sản địa phương,"
-          }
+          },
+          "start": 186.88,
+          "end": 193.04
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-43",
           "text": "it's in the old stables, which is the first building you come to.",
-          "start": 193.04,
-          "end": 198.06,
           "subs": {
             "vi": "nó nằm trong khu chuồng ngựa cũ, là tòa nhà đầu tiên bạn đến."
-          }
+          },
+          "start": 193.04,
+          "end": 198.06
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-44",
           "text": "They're built round a courtyard, and the shop's in the far corner on the left.",
-          "start": 198.22,
-          "end": 204.34,
           "subs": {
             "vi": "Các tòa nhà được xây quanh một sân trong, và cửa hàng nằm ở góc xa phía bên trái."
-          }
+          },
+          "start": 198.22,
+          "end": 204.34
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-45",
           "text": "There's also a small café on the right as you go in.",
-          "start": 204.44,
-          "end": 208.8,
           "subs": {
             "vi": "Cũng có một quán cà phê nhỏ ở bên phải khi bạn đi vào."
-          }
+          },
+          "start": 204.44,
+          "end": 208.8
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-46",
           "text": "I know that one or two of our visitors may not be all that mobile.",
-          "start": 209.18,
-          "end": 214.84,
           "subs": {
             "vi": "Tôi biết một hai vị khách của chúng ta có thể đi lại không thuận tiện lắm."
-          }
+          },
+          "start": 209.18,
+          "end": 214.84
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-47",
           "text": "The main entrance to the house has a lot of steps",
-          "start": 215.22,
-          "end": 218.75,
           "subs": {
             "vi": "Lối vào chính của ngôi nhà có rất nhiều bậc thang"
-          }
+          },
+          "start": 215.22,
+          "end": 218.75
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-48",
           "text": "so you might want to use the disabled entry.",
-          "start": 218.75,
-          "end": 222.56,
           "subs": {
             "vi": "nên bạn có thể muốn dùng lối vào dành cho người khuyết tật."
-          }
+          },
+          "start": 218.75,
+          "end": 222.56
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-49",
           "text": "This is on the far side of the house from the car park.",
-          "start": 222.66,
-          "end": 226.76,
           "subs": {
             "vi": "Lối này ở phía xa của ngôi nhà so với bãi đỗ xe."
-          }
+          },
+          "start": 222.66,
+          "end": 226.76
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-50",
           "text": "Children will probably be most interested in the adventure playground.",
-          "start": 227.36,
-          "end": 232.28,
           "subs": {
             "vi": "Trẻ em có lẽ sẽ hứng thú nhất với sân chơi mạo hiểm."
-          }
+          },
+          "start": 227.36,
+          "end": 232.28
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-51",
           "text": "That's at the northern end of the larger lake,",
-          "start": 232.56,
-          "end": 236.41,
           "subs": {
             "vi": "Nó ở đầu phía bắc của hồ lớn hơn,"
-          }
+          },
+          "start": 232.56,
+          "end": 236.41
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-52",
           "text": "in a bend on the path that leads to the lake.",
-          "start": 236.41,
-          "end": 239.68,
           "subs": {
             "vi": "ở một khúc quanh trên con đường dẫn đến hồ."
-          }
+          },
+          "start": 236.41,
+          "end": 239.68
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-53",
           "text": "There's lots for children to do there.",
-          "start": 239.72,
-          "end": 242.7,
           "subs": {
             "vi": "Ở đó có rất nhiều thứ cho trẻ em làm."
-          }
+          },
+          "start": 239.72,
+          "end": 242.7
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-54",
           "text": "There are a number of lovely gardens near the house.",
-          "start": 243.12,
-          "end": 247.16,
           "subs": {
             "vi": "Có một số khu vườn xinh đẹp gần ngôi nhà."
-          }
+          },
+          "start": 243.12,
+          "end": 247.16
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-55",
           "text": "The kitchen gardens are rectangular and surrounded by a wall.",
-          "start": 247.3,
-          "end": 252.22,
           "subs": {
             "vi": "Các vườn rau hình chữ nhật và được bao quanh bởi một bức tường."
-          }
+          },
+          "start": 247.3,
+          "end": 252.22
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-56",
           "text": "They're to the north-east of the house, quite near the smaller lake.",
-          "start": 252.68,
-          "end": 256.78,
           "subs": {
             "vi": "Chúng nằm ở phía đông bắc của ngôi nhà, khá gần hồ nhỏ hơn."
-          }
+          },
+          "start": 252.68,
+          "end": 256.78
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-57",
           "text": "They're still in use and have a great collection of fruit and vegetables.",
-          "start": 256.78,
-          "end": 262.34,
           "subs": {
             "vi": "Chúng vẫn đang được sử dụng và có bộ sưu tập trái cây và rau củ tuyệt vời."
-          }
+          },
+          "start": 256.78,
+          "end": 262.34
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-58",
           "text": "The Temple of the Four Winds is a bit more of a walk,",
-          "start": 262.92,
-          "end": 267.48,
           "subs": {
             "vi": "Đền Tứ Phong thì phải đi bộ xa hơn một chút,"
-          }
+          },
+          "start": 262.92,
+          "end": 267.48
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-59",
           "text": "but it's worth it.",
-          "start": 267.48,
-          "end": 269.18,
           "subs": {
             "vi": "nhưng rất đáng."
-          }
+          },
+          "start": 267.48,
+          "end": 269.18
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-60",
           "text": "Take the path from the car park",
-          "start": 269.2,
-          "end": 271.64,
           "subs": {
             "vi": "Hãy đi theo con đường từ bãi đỗ xe"
-          }
+          },
+          "start": 269.2,
+          "end": 271.64
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-61",
           "text": "and go past the western sides of the stables and the house.",
-          "start": 271.64,
-          "end": 276.4,
           "subs": {
             "vi": "và đi qua phía tây của khu chuồng ngựa và ngôi nhà."
-          }
+          },
+          "start": 271.64,
+          "end": 276.4
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-62",
           "text": "Then when the path forks, take the right-hand path.",
-          "start": 276.6,
-          "end": 281.56,
           "subs": {
             "vi": "Rồi khi đường rẽ nhánh, hãy đi đường bên phải."
-          }
+          },
+          "start": 276.6,
+          "end": 281.56
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-63",
           "text": "Go up there with the woods on your left and the temple is right at the end.",
-          "start": 281.72,
-          "end": 287.28,
           "subs": {
             "vi": "Đi lên đó với khu rừng ở bên trái bạn và ngôi đền nằm ngay cuối đường."
-          }
+          },
+          "start": 281.72,
+          "end": 287.28
         },
         {
           "id": "cam-19-test-1-part-2-twinning-association-and-farley-house-64",
           "text": "There are great views over the whole area.",
-          "start": 287.34,
-          "end": 291.0,
           "subs": {
             "vi": "Từ đây có tầm nhìn tuyệt đẹp ra toàn khu vực."
-          }
+          },
+          "start": 287.34,
+          "end": 291
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
+      "order": 2,
       "folder": "IELTS",
       "vocab": [
         {
@@ -2553,11 +2555,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -3479,11 +3481,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -4642,11 +4644,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -5604,11 +5606,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -6686,11 +6688,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -7729,11 +7731,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -8856,11 +8858,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -9755,11 +9757,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -10939,11 +10941,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -11835,11 +11837,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -12938,11 +12940,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -13909,11 +13911,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -15189,11 +15191,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -16298,11 +16300,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -17362,11 +17364,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -18204,11 +18206,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -19211,11 +19213,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -20245,11 +20247,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -21399,11 +21401,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -22313,11 +22315,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -23377,11 +23379,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -24270,11 +24272,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -25373,11 +25375,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -26329,11 +26331,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -27252,11 +27254,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -28151,11 +28153,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -29191,11 +29193,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -30156,11 +30158,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -31181,11 +31183,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -32179,11 +32181,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -33249,11 +33251,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -34178,11 +34180,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -35347,11 +35349,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -36285,11 +36287,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -37526,11 +37528,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -38449,11 +38451,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -39480,11 +39482,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -40478,11 +40480,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -41551,11 +41553,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -42600,11 +42602,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -43748,11 +43750,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -44653,11 +44655,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -45609,11 +45611,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -46517,11 +46519,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -47641,11 +47643,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -48705,11 +48707,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -49790,11 +49792,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -50713,11 +50715,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -51759,11 +51761,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -52718,11 +52720,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -53734,11 +53736,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -54702,11 +54704,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -55793,11 +55795,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -56803,11 +56805,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -57933,11 +57935,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -58814,11 +58816,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -59758,11 +59760,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -60771,11 +60773,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -61925,11 +61927,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -62851,11 +62853,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -64008,11 +64010,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -65114,11 +65116,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -66139,11 +66141,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -67089,11 +67091,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -68075,11 +68077,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -69052,11 +69054,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -70182,11 +70184,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -71132,11 +71134,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -72277,11 +72279,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -73170,11 +73172,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -74366,11 +74368,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -75358,11 +75360,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -76353,11 +76355,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -77237,11 +77239,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -78403,11 +78405,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -79119,11 +79121,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -80255,11 +80257,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -81133,11 +81135,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -82251,11 +82253,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -83057,11 +83059,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -84139,11 +84141,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -85134,11 +85136,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -86156,11 +86158,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -87079,11 +87081,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -88146,11 +88148,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -89078,11 +89080,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -90124,11 +90126,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -90975,11 +90977,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -91907,11 +91909,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -92839,11 +92841,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -93831,11 +93833,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -94682,11 +94684,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -95749,11 +95751,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -96699,11 +96701,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -97541,11 +97543,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -98356,11 +98358,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -99333,11 +99335,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -100175,11 +100177,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -101224,11 +101226,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -102093,11 +102095,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -103151,11 +103153,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -104056,11 +104058,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -105066,11 +105068,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -105842,11 +105844,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -106945,11 +106947,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -107778,11 +107780,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -108755,11 +108757,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -109636,11 +109638,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -110661,11 +110663,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -111617,11 +111619,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -112669,11 +112671,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -113526,11 +113528,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -114524,11 +114526,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -115606,11 +115608,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -116676,11 +116678,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -117545,11 +117547,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -118573,11 +118575,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -119418,11 +119420,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -120572,11 +120574,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -121444,11 +121446,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -122565,11 +122567,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -123494,11 +123496,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -124540,11 +124542,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -125298,11 +125300,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B1",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -126329,11 +126331,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
@@ -127270,11 +127272,11 @@
           }
         }
       ],
-      "level": "A2",
+      "level": "B2",
       "source": {
-        "name": "Dailydictation",
-        "url": "https://learningenglish.voanews.com/",
-        "license": "chưa rõ"
+        "name": "Ghi chú nguồn",
+        "url": "DailyDictation",
+        "license": "Chỉ để tham khảo, không phải public domain"
       },
       "folder": "IELTS",
       "vocab": [
