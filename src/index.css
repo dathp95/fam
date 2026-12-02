@@ -442,3 +442,7 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 /* The search bar sits on the row of the magnifier button, taking the room left */
 .row:has(> .searchbox) { flex-wrap: nowrap; }
 .row > .searchbox { flex: 1 1 0; min-width: 0; }
+
+/* A lesson listened to half way: a thin bar of how far */
+.resume-bar { height: 5px; margin-top: 8px; max-width: 160px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.resume-bar > i { display: block; height: 100%; border-radius: 3px; background: var(--accent); }

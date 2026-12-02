@@ -13,7 +13,7 @@ import type { Lesson, MediaLesson, Picture, StaticLesson } from '../lib/types.ts
 import { matchesQuery } from '../lib/search.ts'
 import { favoritesFirst, loadFavorites, saveFavorites, toggleFolder, toggleLesson, type Favorites } from '../lib/favorites.ts'
 import { Album } from './Album.tsx'
-import { BackIcon, BookIcon, ChevronIcon, FavoriteIcon, SearchIcon, VisibilityIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PausedIcon, PencilIcon, PlayIcon, UnlockIcon } from './icons.tsx'
+import { BackIcon, BookIcon, ChevronIcon, FavoriteIcon, SearchIcon, VisibilityIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PencilIcon, PlayIcon, UnlockIcon } from './icons.tsx'
 import { PictureCard } from './PictureCard.tsx'
 
 interface Props {
@@ -817,11 +817,18 @@ function ListenCard({
           {l.sentences.length} câu · {formatDuration(l.duration)}{' '}
         </span>
         {mine && <span className="tag">File của bạn</span>}
-        {info?.position !== undefined && (
-          <span className="muted resume-at" title={`Dừng ở ${formatDuration(info.position)}`}>
-            {' '}
-            <PausedIcon /> {formatDuration(info.position)}
-          </span>
+        {info?.position !== undefined && l.duration > 0 && (
+          <div
+            className="resume-bar"
+            role="progressbar"
+            aria-label={`Đã nghe đến ${formatDuration(info.position)} trên ${formatDuration(l.duration)}`}
+            aria-valuemin={0}
+            aria-valuemax={100}
+            aria-valuenow={Math.round(Math.min(1, info.position / l.duration) * 100)}
+            title={`Dừng ở ${formatDuration(info.position)} / ${formatDuration(l.duration)}`}
+          >
+            <i style={{ width: `${Math.max(3, Math.min(100, (info.position / l.duration) * 100))}%` }} />
+          </div>
         )}
         {dictated && (
           <span className="muted resume-at" title={`Đang chép dở: câu ${dictated.next + 1}`}>
