@@ -1,5 +1,9 @@
 /** Export / import of the learner's progress as a small JSON file (pure; the UI does the file work). */
 
+import { parseDictations, type Dictations } from './dictate.ts'
+import { parseFavorites, type Favorites } from './favorites.ts'
+import { parseUnlocked } from './folders.ts'
+import { parseListenPrefs, type ListenPrefs } from './listen.ts'
 import { parseProgress, type Progress } from './progress.ts'
 
 export const BACKUP_APP = 'fam'
@@ -8,19 +12,54 @@ export const BACKUP_VERSION = 1
 /** Larger files are refused before parsing (a real backup is a few KB). */
 export const MAX_BACKUP_BYTES = 1024 * 1024
 
-export type BackupResult = { ok: true; progress: Progress } | { ok: false; error: string }
+/**
+ * What else the learner keeps on this device (all optional; the file is still version 1: an app that
+ * does not know `extras` just ignores it). A missing key leaves that setting of the device untouched.
+ */
+export interface BackupExtras {
+  favorites?: Favorites
+  /** Names of the folders this device has opened with their password. */
+  unlockedFolders?: string[]
+  listenPrefs?: ListenPrefs
+  dictations?: Dictations
+  /** Only an explicit choice; "follow the system" is not stored. */
+  theme?: 'light' | 'dark'
+}
+
+export type BackupResult = { ok: true; progress: Progress; extras?: BackupExtras } | { ok: false; error: string }
 
 const fail = (error: string): { ok: false; error: string } => ({ ok: false, error })
 
 /** The backup file content (pretty-printed JSON). */
-export function exportProgress(p: Progress, now: Date = new Date()): string {
+export function exportProgress(p: Progress, now: Date = new Date(), extras?: BackupExtras): string {
   return (
     JSON.stringify(
-      { app: BACKUP_APP, kind: BACKUP_KIND, version: BACKUP_VERSION, exportedAt: now.toISOString(), progress: p },
+      {
+        app: BACKUP_APP,
+        kind: BACKUP_KIND,
+        version: BACKUP_VERSION,
+        exportedAt: now.toISOString(),
+        progress: p,
+        ...(extras && { extras }),
+      },
       null,
       2,
     ) + '\n'
   )
+}
+
+const isRecord = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v)
+
+/** The `extras` of a backup file, each part sanitised like data read from localStorage; bad parts are left out. Never throws. */
+export function parseExtras(raw: unknown): BackupExtras | undefined {
+  if (!isRecord(raw)) return undefined
+  const out: BackupExtras = {}
+  if (isRecord(raw.favorites)) out.favorites = parseFavorites(JSON.stringify(raw.favorites))
+  if (Array.isArray(raw.unlockedFolders)) out.unlockedFolders = [...parseUnlocked(JSON.stringify(raw.unlockedFolders))]
+  if (isRecord(raw.listenPrefs)) out.listenPrefs = parseListenPrefs(raw.listenPrefs)
+  if (isRecord(raw.dictations)) out.dictations = parseDictations(raw.dictations)
+  if (raw.theme === 'light' || raw.theme === 'dark') out.theme = raw.theme
+  return Object.keys(out).length > 0 ? out : undefined
 }
 
 /** "fam-progress-2026-11-15.json" (local date). */
@@ -55,5 +94,6 @@ export function parseBackup(text: string): BackupResult {
   if (typeof file.progress !== 'object' || file.progress === null || Array.isArray(file.progress)) {
     return fail('File sao lưu không có dữ liệu tiến độ.')
   }
-  return { ok: true, progress: parseProgress(file.progress) }
+  const extras = parseExtras(file.extras)
+  return { ok: true, progress: parseProgress(file.progress), ...(extras && { extras }) }
 }

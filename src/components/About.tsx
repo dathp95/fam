@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react'
-import { exportProgressFile, readBackupFile } from '../lib/backupFile.ts'
+import { applyExtras, exportProgressFile, readBackupFile } from '../lib/backupFile.ts'
 import { DICTATION_ENABLED } from '../lib/features.ts'
 import type { Progress } from '../lib/progress.ts'
 import { ABOUT, BACKUP, CONTACT_EMAIL, INSTALL_HINT, mailto } from '../lib/siteInfo.ts'
@@ -35,6 +35,13 @@ export function About({ onBack, onDonate, progress, onImportProgress }: Props) {
     if (!result.ok) return setMessage({ ok: false, text: result.error })
     if (!window.confirm(BACKUP.confirmImport)) return
     onImportProgress(result.progress)
+    if (result.extras) {
+      // Stars, opened folders, listening options and theme are read when the page starts: reload to show them.
+      applyExtras(result.extras)
+      setMessage({ ok: true, text: BACKUP.importedReload })
+      window.setTimeout(() => window.location.reload(), 900)
+      return
+    }
     setMessage({ ok: true, text: BACKUP.imported })
   }
 

@@ -1,7 +1,5 @@
 import { useCallback, useEffect, useState } from 'react'
-import { dataThemeFor, parseThemeMode, resolveTheme, toggledMode, type ThemeMode } from '../lib/theme.ts'
-
-const KEY = 'fam.theme'
+import { dataThemeFor, parseThemeMode, resolveTheme, THEME_KEY as KEY, toggledMode, type ThemeMode } from '../lib/theme.ts'
 const darkQuery = () => window.matchMedia('(prefers-color-scheme: dark)')
 
 function readStored(): ThemeMode {

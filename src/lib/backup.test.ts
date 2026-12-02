@@ -140,3 +140,53 @@ describe('parseBackup: sanitises the progress', () => {
     expect(r.ok && r.progress.history).toEqual({})
   })
 })
+
+describe('backup extras (favourites, opened folders, listening options, dictations, theme)', () => {
+  const extras = {
+    favorites: { folders: ['IELTS'], lessons: ['a', 'b'] },
+    unlockedFolders: ['Lubi'],
+    listenPrefs: { showText: false, showSub: true, subLang: 'vi', rate: 1.5, shadowFactor: 2, repeat: 'all', shuffle: true },
+    dictations: { a: { next: 2, scores: [80, 90], at: 5 } },
+    theme: 'dark',
+  } as const
+
+  it('round trips', () => {
+    const r = parseBackup(exportProgress(sample(), new Date(), extras as never))
+    expect(r.ok && r.extras).toEqual(extras)
+  })
+  it('a file without extras (older files) gives none, so the device settings stay', () => {
+    const r = parseBackup(exportProgress(sample()))
+    expect(r.ok && r.extras).toBeUndefined()
+  })
+  it('the version stays 1: an older app reads the progress and ignores extras', () => {
+    expect(JSON.parse(exportProgress(sample(), new Date(), extras as never)).version).toBe(1)
+  })
+  it('sanitises bad parts and drops what is not valid', () => {
+    const r = parseBackup(
+      wrap({
+        extras: {
+          favorites: { folders: ['x', 3, ''], lessons: 'nope' },
+          unlockedFolders: ['ok', 7],
+          listenPrefs: { rate: 99, repeat: 'bogus' },
+          dictations: { z: { next: 3, scores: [1] } },
+          theme: 'purple',
+          junk: 1,
+        },
+      }),
+    )
+    expect(r.ok).toBe(true)
+    if (!r.ok) return
+    expect(r.extras?.favorites).toEqual({ folders: ['x'], lessons: [] })
+    expect(r.extras?.unlockedFolders).toEqual(['ok'])
+    expect(r.extras?.listenPrefs?.rate).toBe(1)
+    expect(r.extras?.listenPrefs?.repeat).toBe('off')
+    expect(r.extras?.dictations).toEqual({})
+    expect(r.extras?.theme).toBeUndefined()
+  })
+  it('ignores an extras that is not an object', () => {
+    for (const bad of [null, 5, 'x', [1]]) {
+      const r = parseBackup(wrap({ extras: bad }))
+      expect(r.ok && r.extras).toBeUndefined()
+    }
+  })
+})

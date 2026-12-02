@@ -1,5 +1,8 @@
 /** Theme mode: an explicit light/dark choice, or "system" (no data-theme attribute, follows the OS). */
 
+/** localStorage key of the saved choice. */
+export const THEME_KEY = 'fam.theme'
+
 export type ThemeMode = 'light' | 'dark' | 'system'
 
 /** Stored value -> mode. Anything unknown (or missing) means "system". */

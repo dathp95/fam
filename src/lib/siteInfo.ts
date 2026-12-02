@@ -41,10 +41,11 @@ export const BACKUP = {
   importButton: 'Nhập tiến độ',
   noteVi: 'Tiến độ chỉ lưu trong trình duyệt của bạn. Xuất file để chuyển sang máy khác hoặc phòng khi xóa dữ liệu.',
   noteEn: 'Your progress is kept only in your browser. Export a file to move it to another device or in case you clear your data.',
-  confirmImport: 'Nhập sẽ thay thế tiến độ hiện tại trên máy này. Tiếp tục?',
+  confirmImport: 'Nhập sẽ thay thế tiến độ (và yêu thích, thư mục đã mở, tùy chọn nghe, giao diện nếu file có) hiện tại trên máy này. Tiếp tục?',
   exported: 'Đã xuất tiến độ.',
   shared: 'Đã mở bảng chia sẻ: chọn "Lưu vào Tệp" để giữ file.',
   imported: 'Đã nhập tiến độ.',
+  importedReload: 'Đã nhập tiến độ và cài đặt. Đang tải lại…',
 } as const
 
 export const INSTALL_HINT = {
