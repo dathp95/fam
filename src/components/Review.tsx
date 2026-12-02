@@ -18,6 +18,8 @@ interface Props {
   catalogLessons: StaticLesson[]
   /** Folders named in the catalog (admin: suggestions and password state). */
   catalogFolders?: FolderDef[]
+  /** Admin: called after a lesson went into the catalog, so the app reloads it (the next edit shows the new data). */
+  onPublished?: () => void
 }
 
 const TIMING_NOTE: Record<Draft['timing'], string> = {
@@ -34,7 +36,7 @@ function problem(s: TimedSentence, duration: number, hasWords: boolean): string 
   return ''
 }
 
-export function Review({ draft, onSave, onCancel, catalogLessons, catalogFolders = [] }: Props) {
+export function Review({ draft, onSave, onCancel, catalogLessons, catalogFolders = [], onPublished }: Props) {
   const [title, setTitle] = useState(draft.title)
   const [sentences, setSentences] = useState(draft.sentences)
   const [saving, setSaving] = useState(false)
@@ -171,7 +173,8 @@ export function Review({ draft, onSave, onCancel, catalogLessons, catalogFolders
     const result = await publishLesson(built.value, force)
     setPublishing(false)
     if (result.ok) {
-      setExportNote(`Đã đưa bài ${result.id} vào danh mục (public/lessons/, file của thư mục bài). Tải lại trang để thấy bài.`)
+      setExportNote(`Đã đưa bài ${result.id} vào danh mục (public/lessons/, file của thư mục bài). Quay lại danh sách để thấy bài.`)
+      onPublished?.()
     } else {
       setExportError(result.error)
       setCanReplace(result.exists)

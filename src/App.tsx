@@ -455,7 +455,7 @@ File audio được chuyển vào inbox/lessons/done/, file của thư mục đ�
       {view.name === 'new' && (
         <NewLesson onCancel={goHome} onAnalyzed={(draft) => setView({ name: 'review', draft })} />
       )}
-      {view.name === 'review' && <Review draft={view.draft} onSave={saveDraft} onCancel={goHome} catalogLessons={catalog?.lessons ?? []} catalogFolders={catalog?.folders ?? []} />}
+      {view.name === 'review' && <Review draft={view.draft} onSave={saveDraft} onCancel={goHome} catalogLessons={catalog?.lessons ?? []} catalogFolders={catalog?.folders ?? []} onPublished={() => void loadCatalog().then(setCatalog)} />}
       {view.name === 'result' && (
         <Result
           scores={view.scores}
