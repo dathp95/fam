@@ -4,7 +4,7 @@ import { formatVocab, parseVocabText } from '../lib/vocab.ts'
 import { cleanFolderName, listFolders, type FolderDef } from '../lib/folders.ts'
 import { publishLesson, setFolderPassword, uploadLessonAudio } from '../lib/adminPublish.ts'
 import { buildStaticLesson, downloadJson, slugFromPath, typingSlug } from '../lib/export.ts'
-import { hasAdminAccess } from '../lib/features.ts'
+import { hasAdminAccess, hasAdminParam } from '../lib/features.ts'
 import { getLanguage } from '../lib/languages.ts'
 import { mergeSentences, splitSentenceAt } from '../lib/segment.ts'
 import { applySubtitleLines, countSubs, subLabel, SUB_LANGUAGES, withSub } from '../lib/subtitles.ts'
@@ -138,6 +138,8 @@ export function Review({ draft, onSave, onCancel, catalogLessons, catalogFolders
   // Dev server only: `import.meta.env.DEV` is false in production builds, so this (and the whole
   // bridge client) is removed from the public bundle.
   const showPublish = import.meta.env.DEV && hasAdminAccess(window.location.search)
+  // Folder passwords are for the master key only (the editor key adds and updates lessons).
+  const canLock = import.meta.env.DEV && hasAdminParam(window.location.search)
   const folderSuggestions = showPublish ? listFolders(catalogLessons, catalogFolders, true).map((f) => f.name) : []
   const folderLocked = showPublish && catalogFolders.some((d) => d.lock !== undefined && d.name.toLowerCase() === folder.trim().toLowerCase())
 
@@ -149,7 +151,7 @@ export function Review({ draft, onSave, onCancel, catalogLessons, catalogFolders
     const built = buildLesson()
     if (!built.ok) return setExportError(built.error)
     const folderName = cleanFolderName(folder)
-    const lockChange = folderPassword !== '' ? folderPassword : removeLock ? null : undefined
+    const lockChange = !canLock ? undefined : folderPassword !== '' ? folderPassword : removeLock ? null : undefined
     if (lockChange !== undefined && !folderName) return setExportError('Nhập tên thư mục trước khi đặt hoặc bỏ mật khẩu.')
     setPublishing(true)
     // The folder password goes into index.json first (a soft lock; see README).
@@ -353,6 +355,7 @@ export function Review({ draft, onSave, onCancel, catalogLessons, catalogFolders
                 </datalist>
                 <span className="muted">Gõ tên thư mục mới hoặc chọn thư mục đã có. Hiện ở tab Thư mục.</span>
               </label>
+              {canLock && (
               <label className="wide">
                 Mật khẩu thư mục (tùy chọn)
                 <input
@@ -364,7 +367,8 @@ export function Review({ draft, onSave, onCancel, catalogLessons, catalogFolders
                 />
                 <span className="muted">Khóa mềm: ẩn bài trong app cho tới khi nhập đúng; file bài vẫn công khai.</span>
               </label>
-              {folderLocked && (
+              )}
+              {canLock && folderLocked && (
                 <label className="wide check">
                   <input type="checkbox" checked={removeLock} onChange={(e) => setRemoveLock(e.target.checked)} /> Bỏ mật khẩu của thư mục này
                 </label>

@@ -403,8 +403,8 @@ File audio được chuyển vào inbox/lessons/done/, file của thư mục đ�
           onEditStatic={import.meta.env.DEV && hasAdminAccess(window.location.search) ? editStatic : undefined}
           onDeleteStatic={import.meta.env.DEV && hasAdminParam(window.location.search) ? deleteStatic : undefined}
           onCreateFolder={import.meta.env.DEV && hasAdminAccess(window.location.search) ? createFolder : undefined}
-          onSetFolderPassword={import.meta.env.DEV && hasAdminAccess(window.location.search) ? changeFolderPassword : undefined}
-          onSetFolderHidden={import.meta.env.DEV && hasAdminAccess(window.location.search) ? changeFolderHidden : undefined}
+          onSetFolderPassword={import.meta.env.DEV && hasAdminParam(window.location.search) ? changeFolderPassword : undefined}
+          onSetFolderHidden={import.meta.env.DEV && hasAdminParam(window.location.search) ? changeFolderHidden : undefined}
           onSwapFolders={import.meta.env.DEV && hasAdminAccess(window.location.search) ? swapFolderPlaces : undefined}
           onDelete={remove}
           onNew={() => setView({ name: 'new' })}

@@ -481,14 +481,16 @@ export function Home({
                   aria-label="Tên thư mục mới"
                   placeholder="Tên thư mục mới"
                 />
-                <input
-                  type="text"
-                  value={newFolderPassword}
-                  autoComplete="off"
-                  onChange={(e) => setNewFolderPassword(e.target.value)}
-                  aria-label="Mật khẩu thư mục (tùy chọn)"
-                  placeholder="Mật khẩu (tùy chọn)"
-                />
+                {onSetFolderPassword && (
+                  <input
+                    type="text"
+                    value={newFolderPassword}
+                    autoComplete="off"
+                    onChange={(e) => setNewFolderPassword(e.target.value)}
+                    aria-label="Mật khẩu thư mục (tùy chọn)"
+                    placeholder="Mật khẩu (tùy chọn)"
+                  />
+                )}
                 <button className="btn primary icon" type="submit" disabled={!newFolder.trim()} aria-label="Tạo thư mục" title="Tạo thư mục">
                   <CheckIcon />
                 </button>
