@@ -425,7 +425,8 @@ export function Home({
         {(tab === 'lessons' || tab === 'listen') && (
           <>
             {tab === 'listen' && ((!dictation && activeFolder) || listenable.length > 1 || canSearch) && (
-              <div className="row home-tools">
+              <div className="home-tools">
+              <div className="row tools-row">
                 {!dictation && activeFolder && (
                   <button className="btn chip" aria-label={`Thư mục ${activeFolder}, quay lại Menu`} title={`Quay lại Menu (${activeFolder})`} onClick={() => closeFolder()}>
                     <BackIcon size={18} />
@@ -435,7 +436,8 @@ export function Home({
                 {listenable.length > 1 && listenSelect.button}
                 {listenTools && listenable.length > 1 && <SortButton order={listenSort} onClick={() => setListenSort(nextSort(listenSort))} />}
                 {listenTools && canSearch && listenSearch.button}
-                {canSearch && listenOpen && listenSearch.bar}
+              </div>
+              {canSearch && listenOpen && listenSearch.bar}
               </div>
             )}
             {sourcesSection}
@@ -611,12 +613,14 @@ export function Home({
         {tab === 'recent' && (
           <>
             {(canSearch || recent.length > 1) && (
-              <div className="row home-tools">
+              <div className="home-tools">
+              <div className="row tools-row">
                 <ToolsButton open={recentTools} active={recentSort === 'oldest'} onClick={() => setRecentTools(!recentTools)} />
                 {recent.length > 1 && recentSelect.button}
                 {recentTools && recent.length > 1 && <SortButton order={recentSort} pressed={recentSort === 'oldest'} onClick={() => setRecentSort(recentSort === 'newest' ? 'oldest' : 'newest')} />}
                 {recentTools && canSearch && recentSearch.button}
-                {canSearch && recentOpen && recentSearch.bar}
+              </div>
+              {canSearch && recentOpen && recentSearch.bar}
               </div>
             )}
             {recent.length === 0 && <p className="muted">Bạn chưa nghe bài nào. Chọn một bài ở tab "Nghe" để bắt đầu.</p>}
