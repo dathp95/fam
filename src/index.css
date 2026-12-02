@@ -448,6 +448,12 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .ref-btn:hover { color: var(--accent); }
 .ref-note { margin: 6px 0 0; font-size: 0.85rem; line-height: 1.4; color: var(--muted); white-space: pre-wrap; overflow-wrap: anywhere; }
 .home-tools { position: sticky; top: 0; z-index: 6; padding: 8px 0; background: var(--bg); }
-.tools-on { border-color: var(--accent); color: var(--accent); }
+.home-tools { gap: 4px; flex-wrap: nowrap; }
+.home-tools .btn.chip { width: 34px; min-width: 0; height: 34px; padding: 0; border: 0; border-radius: 8px; background: none; box-shadow: none; }
+.home-tools .btn.chip[aria-pressed='true'] { background: var(--ok-bg); color: var(--ok); }
+.home-tools .btn.chip svg { width: 20px; height: 20px; }
+.home-tools .tools-on { color: var(--accent); background: var(--ok-bg); }
+.home-tools .searchbox { padding: 0 10px; border-radius: 8px; }
+.home-tools .searchbox input[type="search"] { padding: 7px 0; }
 .resume-bar { height: 5px; margin-top: 8px; max-width: 160px; border-radius: 3px; background: var(--line); overflow: hidden; }
 .resume-bar > i { display: block; height: 100%; border-radius: 3px; background: var(--accent); }

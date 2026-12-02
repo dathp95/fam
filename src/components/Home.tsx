@@ -427,8 +427,8 @@ export function Home({
             {tab === 'listen' && ((!dictation && activeFolder) || listenable.length > 1 || canSearch) && (
               <div className="row home-tools">
                 {!dictation && activeFolder && (
-                  <button className="btn chip" aria-label={`Thư mục ${activeFolder}, quay lại Menu`} title="Quay lại Menu" onClick={() => closeFolder()}>
-                    <BackIcon size={16} /> {activeFolder}
+                  <button className="btn chip" aria-label={`Thư mục ${activeFolder}, quay lại Menu`} title={`Quay lại Menu (${activeFolder})`} onClick={() => closeFolder()}>
+                    <BackIcon size={18} />
                   </button>
                 )}
                 <ToolsButton open={listenTools} active={selecting || listenSort !== null} onClick={() => setListenTools(!listenTools)} />
