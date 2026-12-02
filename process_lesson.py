@@ -79,6 +79,8 @@ IGNORED_HEADER_KEYS = ("topic",)  # khóa cũ: vẫn đọc được file .txt c
 
 DEFAULT_LEVEL = "A1"
 DEFAULT_SOURCE_NAME = "Voice of America"
+REFERENCE_SOURCE_NAME = "Nguồn tham khảo"  # phải trùng REFERENCE_SOURCE_NAME trong src/lib/sources.ts
+REFERENCE_LICENSE = "Chỉ để tham khảo, không phải public domain"
 DEFAULT_LICENSE = "public domain"
 DEFAULT_URL = "https://learningenglish.voanews.com/"
 
@@ -354,6 +356,11 @@ def resolve_meta(lesson_id: str, header: dict[str, str], levels: tuple[str, ...]
         order = int(text)
     url = header.get("url", "").strip()
     source_name = header.get("source", "").strip()
+    if re.match(r"^https?://", source_name, re.IGNORECASE):
+        # `source:` là một đường dẫn -> đó là nguồn tham khảo (khớp ô "Nguồn tham khảo" trong trang admin)
+        if not url:
+            url = source_name
+        source_name = REFERENCE_SOURCE_NAME
     if source_name and not url:  # nguồn không có đường dẫn bài (sub chép từ bên thứ ba): không cảnh báo
         url = {"youtube": "https://www.youtube.com/", "fam": "https://github.com/dathp95/fam"}.get(
             source_name.lower(), DEFAULT_URL)
@@ -520,6 +527,7 @@ def build_lesson(
             "license": (
                 "Tự biên soạn, giọng đọc tổng hợp"
                 if meta.source_name.lower() in ("fam", "tự biên soạn")
+                else REFERENCE_LICENSE if meta.source_name == REFERENCE_SOURCE_NAME
                 else "chưa rõ" if meta.source_name else DEFAULT_LICENSE
             ),
         },
