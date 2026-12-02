@@ -174,6 +174,16 @@ export const FavoriteIcon = ({ size, filled = false }: IconProps & { filled?: bo
 )
 
 /** Magnifier (search box). */
+/** Two arrows, up and down: sort. */
+export const SortIcon = ({ size }: IconProps) => (
+  <LineIcon size={size}>
+    <path d="m3 16 4 4 4-4" />
+    <path d="M7 20V4" />
+    <path d="m21 8-4-4-4 4" />
+    <path d="M17 4v16" />
+  </LineIcon>
+)
+
 export const SearchIcon = ({ size }: IconProps) => (
   <LineIcon size={size}>
     <circle cx="11" cy="11" r="7" />

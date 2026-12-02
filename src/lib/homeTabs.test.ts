@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { currentLesson, defaultTab, HOME_TABS, LISTEN_TABS, orderedLessons, recentLessons, stepTab, tabsFor } from './homeTabs.ts'
+import { currentLesson, defaultTab, HOME_TABS, LISTEN_TABS, nextSort, orderedLessons, recentLessons, sortByAdded, stepTab, tabsFor } from './homeTabs.ts'
 import type { Level, StaticLesson } from './types.ts'
 
 const l = (id: string, level: Level, order?: number): StaticLesson => ({
@@ -91,5 +91,28 @@ describe('recentLessons', () => {
   it('is empty without listens and does not change the input', () => {
     expect(recentLessons(lessons, {})).toEqual([])
     expect(lessons.map((l) => l.id)).toEqual(['a', 'b', 'c', 'd'])
+  })
+})
+
+describe('sorting by the day added', () => {
+  const L = [
+    { id: 'a', createdAt: 20 },
+    { id: 'b', createdAt: 30 },
+    { id: 'c', createdAt: 10 },
+  ]
+  it('newest or oldest first, without changing the input', () => {
+    expect(sortByAdded(L, 'newest').map((l) => l.id)).toEqual(['b', 'a', 'c'])
+    expect(sortByAdded(L, 'oldest').map((l) => l.id)).toEqual(['c', 'a', 'b'])
+    expect(L.map((l) => l.id)).toEqual(['a', 'b', 'c'])
+  })
+  it('the sort button goes default -> newest -> oldest -> default', () => {
+    expect(nextSort(null)).toBe('newest')
+    expect(nextSort('newest')).toBe('oldest')
+    expect(nextSort('oldest')).toBeNull()
+  })
+  it('recentLessons can list the least recently listened first', () => {
+    const listens = { a: { count: 1, last: '2026-01-02' }, b: { count: 1, last: '2026-01-03' }, c: { count: 1, last: '2026-01-01' } }
+    expect(recentLessons(L, listens as never, 'oldest').map((l) => l.id)).toEqual(['c', 'a', 'b'])
+    expect(recentLessons(L, listens as never).map((l) => l.id)).toEqual(['b', 'a', 'c'])
   })
 })

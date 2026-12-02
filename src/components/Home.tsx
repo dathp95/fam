@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react'
 import type { LoadedCatalog } from '../lib/catalog.ts'
-import { currentLesson, defaultTab, orderedLessons, recentLessons, stepTab, tabsFor, type HomeTab } from '../lib/homeTabs.ts'
+import { currentLesson, defaultTab, nextSort, orderedLessons, recentLessons, sortByAdded, stepTab, tabsFor, type HomeTab, type SortOrder } from '../lib/homeTabs.ts'
 import { checkPassword, isClosed, listFolders, loadUnlocked, lessonsInFolder, openLessons, saveUnlocked } from '../lib/folders.ts'
 import { groupStaticLessons } from '../lib/lessonGroups.ts'
 import { formatDuration } from '../lib/listen.ts'
@@ -13,7 +13,7 @@ import type { Lesson, MediaLesson, Picture, StaticLesson } from '../lib/types.ts
 import { matchesQuery } from '../lib/search.ts'
 import { favoritesFirst, loadFavorites, saveFavorites, toggleFolder, toggleLesson, type Favorites } from '../lib/favorites.ts'
 import { Album } from './Album.tsx'
-import { BackIcon, BookIcon, ChevronIcon, FavoriteIcon, InfoIcon, LinkIcon, SearchIcon, VisibilityIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PencilIcon, PlayIcon, UnlockIcon } from './icons.tsx'
+import { BackIcon, BookIcon, ChevronIcon, FavoriteIcon, InfoIcon, LinkIcon, SortIcon, SearchIcon, VisibilityIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PencilIcon, PlayIcon, UnlockIcon } from './icons.tsx'
 import { PictureCard } from './PictureCard.tsx'
 
 interface Props {
@@ -110,6 +110,9 @@ export function Home({
   const [query, setQuery] = useState('')
   const [recentOpen, setRecentOpen] = useState(false)
   const [recentQuery, setRecentQuery] = useState('')
+  // Sorting by the day a lesson was added (Nghe: null = the list's own order) or listened (Gần đây: newest first until changed).
+  const [listenSort, setListenSort] = useState<SortOrder | null>(null)
+  const [recentSort, setRecentSort] = useState<SortOrder>('newest')
   const [newFolder, setNewFolder] = useState('')
   const [newFolderPassword, setNewFolderPassword] = useState('')
   const [newFolderError, setNewFolderError] = useState('')
@@ -217,6 +220,7 @@ export function Home({
   // A filter whose folder is gone (catalog changed) or closed shows everything.
   const activeFolder =
     !dictation && folderFilter !== null && folders.some((f) => f.name === folderFilter) && !isFolderClosed(folderFilter) ? folderFilter : null
+  const sortedByAdded = <L extends { createdAt: number }>(lessons: L[]): L[] => (listenSort === null ? lessons : sortByAdded(lessons, listenSort))
   const groups: { name: string; lessons: StaticLesson[] }[] = !catalog
     ? []
     : dictation
@@ -225,7 +229,10 @@ export function Home({
           .filter((f) => f.count > 0 && !isFolderClosed(f.name) && (activeFolder === null || f.name === activeFolder))
           .map((f) => ({
             name: f.name,
-            lessons: favoritesFirst(groupStaticLessons(lessonsInFolder(catalog.lessons, f.name)).flatMap((g) => g.lessons), (l) => favorites.lessons.includes(l.id)),
+            lessons: favoritesFirst(
+              sortedByAdded(groupStaticLessons(lessonsInFolder(catalog.lessons, f.name)).flatMap((g) => g.lessons)),
+              (l) => favorites.lessons.includes(l.id),
+            ),
           }))
   // The search keeps the lessons whose title (or folder name) has every word typed.
   const levels = dictation
@@ -356,7 +363,7 @@ export function Home({
   const canSearch = !dictation && catalog !== null && catalog.lessons.length > 3
   const listenSearch = searchUi(listenOpen, query, setListenOpen, setQuery)
   const recentSearch = searchUi(recentOpen, recentQuery, setRecentOpen, setRecentQuery)
-  const recent = recentLessons<StaticLesson | MediaLesson>([...openLessons(catalog?.lessons ?? [], defs, unlocked), ...userLessons], progress.listens)
+  const recent = recentLessons<StaticLesson | MediaLesson>([...openLessons(catalog?.lessons ?? [], defs, unlocked), ...userLessons], progress.listens, recentSort)
   const shownRecent = recent.filter((l) => matchesQuery(recentQuery, l.title))
   // The Nghe tab and the Gần đây tab each have their own selection, like their own search.
   const listenSelect = selectUi(listenable, selecting, setSelecting, selected, setSelected, onListenMany)
@@ -422,6 +429,7 @@ export function Home({
                   </button>
                 )}
                 {listenable.length > 1 && listenSelect.button}
+                {listenable.length > 1 && <SortButton order={listenSort} onClick={() => setListenSort(nextSort(listenSort))} />}
                 {canSearch && listenSearch.button}
                 {canSearch && listenOpen && listenSearch.bar}
               </div>
@@ -601,6 +609,7 @@ export function Home({
             {(canSearch || recent.length > 1) && (
               <div className="row">
                 {recent.length > 1 && recentSelect.button}
+                {recent.length > 1 && <SortButton order={recentSort} pressed={recentSort === 'oldest'} onClick={() => setRecentSort(recentSort === 'newest' ? 'oldest' : 'newest')} />}
                 {canSearch && recentSearch.button}
                 {canSearch && recentOpen && recentSearch.bar}
               </div>
@@ -643,6 +652,16 @@ export function Home({
 
       {tab === 'recent' ? recentSelect.bar : listenSelect.bar}
     </div>
+  )
+}
+
+/** The sort button: pressed while a sort is on; its label says what it does now. */
+function SortButton({ order, pressed = order !== null, onClick }: { order: SortOrder | null; pressed?: boolean; onClick: () => void }) {
+  const now = order === 'newest' ? 'Mới nhất lên đầu' : order === 'oldest' ? 'Cũ nhất lên đầu' : 'Thứ tự mặc định'
+  return (
+    <button className="btn chip icon-chip" aria-pressed={pressed} aria-label={`Sắp xếp: ${now}`} title={`Sắp xếp: ${now} (bấm để đổi)`} onClick={onClick}>
+      <SortIcon />
+    </button>
   )
 }
 

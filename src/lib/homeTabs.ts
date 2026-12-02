@@ -31,11 +31,30 @@ export const defaultTab = (dictation: boolean): HomeTab => (dictation ? tabsFor(
  * Lessons the learner has listened to (fully or partly), most recent first. Ids without a lesson in
  * `lessons` (e.g. a lesson that was removed) are skipped.
  */
-export function recentLessons<L extends { id: string }>(lessons: L[], listens: Record<string, ListenInfo>): L[] {
+export function recentLessons<L extends { id: string }>(
+  lessons: L[],
+  listens: Record<string, ListenInfo>,
+  order: SortOrder = 'newest',
+): L[] {
+  const sign = order === 'newest' ? 1 : -1
   return lessons
     .filter((l) => Object.hasOwn(listens, l.id) && listens[l.id].last !== '')
-    .sort((a, b) => listens[b.id].last.localeCompare(listens[a.id].last))
+    .sort((a, b) => sign * listens[b.id].last.localeCompare(listens[a.id].last))
 }
+
+/** Sort order of a lesson list: the newest (or the oldest) first. */
+export type SortOrder = 'newest' | 'oldest'
+
+/** The lessons by the day they were added (`createdAt`), newest or oldest first; the input is not changed. */
+export function sortByAdded<L extends { createdAt: number }>(lessons: readonly L[], order: SortOrder): L[] {
+  const sign = order === 'newest' ? -1 : 1
+  return lessons.toSorted((a, b) => sign * (a.createdAt - b.createdAt))
+}
+
+/** What a tap on the sort button does: the list order -> newest -> oldest -> the list order. */
+export const nextSort = (current: SortOrder | null): SortOrder | null =>
+  current === null ? 'newest' : current === 'newest' ? 'oldest' : null
+
 
 /** Lessons in the order Home lists them: by level, then `order`. */
 export function orderedLessons(lessons: StaticLesson[]): StaticLesson[] {
