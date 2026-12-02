@@ -17,14 +17,27 @@ export const DICTATION_ENABLED: boolean = false
 /** SHA-256 of the admin key, so the key itself is not written in the code. Change it by hashing the new key. */
 export const ADMIN_KEY_HASH = '65e336605f29a340a426c79659a3111ba7952fbc15d464e67ed0b559efbed939'
 
+/** SHA-256 of the editor key: may add and update lessons, but not delete them (the master key does everything). */
+export const EDITOR_KEY_HASH = 'cc0d58ffce38effe1058d233ac95a52686b481fa95a5f87fa1bfdd37ea501599'
+
 /**
- * True when the query string is `?admin=<the admin key>` (the bare "?admin" no longer works).
+ * True when the query string is `?admin=<the master key>` (the bare "?admin" no longer works).
  * A convenience, not security: the admin tools also only exist on the dev server (see isAdminMode).
  */
 export const hasAdminParam = (search: string, keyHash: string = ADMIN_KEY_HASH): boolean => {
   const key = new URLSearchParams(search).get('admin')
   return key !== null && key !== '' && sha256Hex(key) === keyHash
 }
+
+/** True for the editor key (add / update lessons, no delete). */
+export const hasEditorParam = (search: string, keyHash: string = EDITOR_KEY_HASH): boolean => hasAdminParam(search, keyHash)
+
+/** True for either key: the admin tools are shown. Deleting needs `hasAdminParam` (the master key) as well. */
+export const hasAdminAccess = (
+  search: string,
+  masterHash: string = ADMIN_KEY_HASH,
+  editorHash: string = EDITOR_KEY_HASH,
+): boolean => hasAdminParam(search, masterHash) || hasAdminParam(search, editorHash)
 
 /**
  * Admin tools (source picker, edit/delete catalog lessons, publish to the catalog) exist only on the
@@ -33,7 +46,7 @@ export const hasAdminParam = (search: string, keyHash: string = ADMIN_KEY_HASH):
  * write `import.meta.env.DEV && hasAdminParam(...)` inline, so the bundler can drop the code.
  */
 export const isAdminMode = (search: string, dev: boolean = import.meta.env.DEV, keyHash: string = ADMIN_KEY_HASH): boolean =>
-  dev && hasAdminParam(search, keyHash)
+  dev && hasAdminAccess(search, keyHash)
 
 /** Whether Home shows the source picker (and the "Bài của bạn" section even when it is empty). */
 export function isSourcePickerVisible(

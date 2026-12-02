@@ -22,7 +22,7 @@ import { averageScore } from './lib/diff.ts'
 import { SHADOW_XP } from './lib/shadow.ts'
 import { defaultTab, type HomeTab } from './lib/homeTabs.ts'
 import { draftFromStaticLesson } from './lib/editStatic.ts'
-import { DICTATION_ENABLED, hasAdminParam, isSourcePickerVisible } from './lib/features.ts'
+import { DICTATION_ENABLED, hasAdminAccess, hasAdminParam, isSourcePickerVisible } from './lib/features.ts'
 import { ALL_TILES, bonusPictureId, isBonusLesson, revealedTiles } from './lib/pictures.ts'
 import {
   advancePicture,
@@ -400,12 +400,12 @@ File audio được chuyển vào inbox/lessons/done/, file của thư mục đ�
           onListenMany={(lessons) => void listen(lessons)}
           onVocab={(lesson) => setView({ name: 'vocab', lesson })}
           onEdit={edit}
-          onEditStatic={import.meta.env.DEV && hasAdminParam(window.location.search) ? editStatic : undefined}
+          onEditStatic={import.meta.env.DEV && hasAdminAccess(window.location.search) ? editStatic : undefined}
           onDeleteStatic={import.meta.env.DEV && hasAdminParam(window.location.search) ? deleteStatic : undefined}
-          onCreateFolder={import.meta.env.DEV && hasAdminParam(window.location.search) ? createFolder : undefined}
-          onSetFolderPassword={import.meta.env.DEV && hasAdminParam(window.location.search) ? changeFolderPassword : undefined}
-          onSetFolderHidden={import.meta.env.DEV && hasAdminParam(window.location.search) ? changeFolderHidden : undefined}
-          onSwapFolders={import.meta.env.DEV && hasAdminParam(window.location.search) ? swapFolderPlaces : undefined}
+          onCreateFolder={import.meta.env.DEV && hasAdminAccess(window.location.search) ? createFolder : undefined}
+          onSetFolderPassword={import.meta.env.DEV && hasAdminAccess(window.location.search) ? changeFolderPassword : undefined}
+          onSetFolderHidden={import.meta.env.DEV && hasAdminAccess(window.location.search) ? changeFolderHidden : undefined}
+          onSwapFolders={import.meta.env.DEV && hasAdminAccess(window.location.search) ? swapFolderPlaces : undefined}
           onDelete={remove}
           onNew={() => setView({ name: 'new' })}
           album={albumPictures(progress, catalog?.pictures ?? [])}

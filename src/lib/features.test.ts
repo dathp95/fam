@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { sha256Hex } from './sha256.ts'
-import { DICTATION_ENABLED, hasAdminParam, isAdminMode, isSourcePickerVisible, SOURCE_PICKER_ENABLED } from './features.ts'
+import { DICTATION_ENABLED, EDITOR_KEY_HASH, hasAdminAccess, hasAdminParam, hasEditorParam, isAdminMode, isSourcePickerVisible, SOURCE_PICKER_ENABLED } from './features.ts'
 
 // A key made up for the tests: the real one is never written in the code, only its hash.
 const KEY = 'test-key@1'
@@ -23,6 +23,24 @@ describe('hasAdminParam', () => {
     expect(hasAdminParam('?', HASH)).toBe(false)
     expect(hasAdminParam('?administrator=1', HASH)).toBe(false)
     expect(hasAdminParam('?user=admin', HASH)).toBe(false)
+  })
+})
+
+describe('editor key', () => {
+  const EDITOR = 'editor-key@1'
+  const EHASH = sha256Hex(EDITOR)
+  it('opens the admin tools but is not the master key (no delete)', () => {
+    expect(hasAdminAccess(`?admin=${EDITOR}`, HASH, EHASH)).toBe(true)
+    expect(hasAdminParam(`?admin=${EDITOR}`, HASH)).toBe(false)
+    expect(hasEditorParam(`?admin=${EDITOR}`, EHASH)).toBe(true)
+  })
+  it('the master key opens the tools too, a wrong key nothing', () => {
+    expect(hasAdminAccess(`?admin=${KEY}`, HASH, EHASH)).toBe(true)
+    expect(hasAdminAccess('?admin=nope', HASH, EHASH)).toBe(false)
+    expect(hasAdminAccess('', HASH, EHASH)).toBe(false)
+  })
+  it('the two hashes differ', () => {
+    expect(EDITOR_KEY_HASH).not.toBe(sha256Hex(''))
   })
 })
 

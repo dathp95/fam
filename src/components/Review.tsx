@@ -4,7 +4,7 @@ import { formatVocab, parseVocabText } from '../lib/vocab.ts'
 import { cleanFolderName, listFolders, type FolderDef } from '../lib/folders.ts'
 import { publishLesson, setFolderPassword, uploadLessonAudio } from '../lib/adminPublish.ts'
 import { buildStaticLesson, downloadJson, slugFromPath, typingSlug } from '../lib/export.ts'
-import { hasAdminParam } from '../lib/features.ts'
+import { hasAdminAccess } from '../lib/features.ts'
 import { getLanguage } from '../lib/languages.ts'
 import { mergeSentences, splitSentenceAt } from '../lib/segment.ts'
 import { applySubtitleLines, countSubs, subLabel, SUB_LANGUAGES, withSub } from '../lib/subtitles.ts'
@@ -135,7 +135,7 @@ export function Review({ draft, onSave, onCancel, catalogLessons, catalogFolders
 
   // Dev server only: `import.meta.env.DEV` is false in production builds, so this (and the whole
   // bridge client) is removed from the public bundle.
-  const showPublish = import.meta.env.DEV && hasAdminParam(window.location.search)
+  const showPublish = import.meta.env.DEV && hasAdminAccess(window.location.search)
   const folderSuggestions = showPublish ? listFolders(catalogLessons, catalogFolders, true).map((f) => f.name) : []
   const folderLocked = showPublish && catalogFolders.some((d) => d.lock !== undefined && d.name.toLowerCase() === folder.trim().toLowerCase())
 
