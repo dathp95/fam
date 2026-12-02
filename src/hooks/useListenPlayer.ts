@@ -77,8 +77,9 @@ export function useListenPlayer(source: PlaybackSource, { rate, startAt, autoPla
       cancelAnimationFrame(raf)
       raf = 0
     }
+    let disposed = false
     const save = () => {
-      if (played.current) saveRef.current(el.currentTime)
+      if (played.current && !disposed) saveRef.current(el.currentTime)
     }
     const timer = window.setInterval(() => {
       if (!el.paused) save()
@@ -166,6 +167,10 @@ export function useListenPlayer(source: PlaybackSource, { rate, startAt, autoPla
     document.addEventListener('visibilitychange', onHidden)
 
     return () => {
+      // Save where the audio is BEFORE tearing it down: removing the source resets currentTime to 0, and a
+      // save of 0 would erase the position (the card of the lesson would lose its progress bar).
+      save()
+      disposed = true
       stopTick()
       window.clearInterval(timer)
       window.clearInterval(watchdog)
@@ -188,7 +193,9 @@ export function useListenPlayer(source: PlaybackSource, { rate, startAt, autoPla
     el.src = url
     el.playbackRate = rateRef.current
     return () => {
-      if (played.current) saveRef.current(el.currentTime)
+      // When the whole screen closes the element effect (declared first) has already saved and cleared the
+      // element: do not save its reset time (0) over the real position.
+      if (played.current && elRef.current) saveRef.current(el.currentTime)
       played.current = false
       el.pause()
       el.removeAttribute('src')
