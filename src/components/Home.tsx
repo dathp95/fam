@@ -113,7 +113,7 @@ export function Home({
   // Sorting by the lesson's place in the series (Nghe: null = the list's own order) or listened (Gần đây: newest first until changed).
   const [listenSort, setListenSort] = useState<SortOrder | null>(null)
   const [recentSort, setRecentSort] = useState<SortOrder>('newest')
-  // The gear under the tabs opens the three tools (select | sort | search); each of the two tabs has its own.
+  // The gear under the tabs opens sort | search (select is always beside it); each of the two tabs has its own.
   const [listenTools, setListenTools] = useState(false)
   const [recentTools, setRecentTools] = useState(false)
   const [newFolder, setNewFolder] = useState('')
@@ -431,8 +431,8 @@ export function Home({
                     <BackIcon size={18} />
                   </button>
                 )}
-                <ToolsButton open={listenTools} active={selecting || listenSort !== null} onClick={() => setListenTools(!listenTools)} />
-                {listenTools && listenable.length > 1 && listenSelect.button}
+                <ToolsButton open={listenTools} active={listenSort !== null} onClick={() => setListenTools(!listenTools)} />
+                {listenable.length > 1 && listenSelect.button}
                 {listenTools && listenable.length > 1 && <SortButton order={listenSort} onClick={() => setListenSort(nextSort(listenSort))} />}
                 {listenTools && canSearch && listenSearch.button}
                 {canSearch && listenOpen && listenSearch.bar}
@@ -612,8 +612,8 @@ export function Home({
           <>
             {(canSearch || recent.length > 1) && (
               <div className="row home-tools">
-                <ToolsButton open={recentTools} active={recentSelecting || recentSort === 'oldest'} onClick={() => setRecentTools(!recentTools)} />
-                {recentTools && recent.length > 1 && recentSelect.button}
+                <ToolsButton open={recentTools} active={recentSort === 'oldest'} onClick={() => setRecentTools(!recentTools)} />
+                {recent.length > 1 && recentSelect.button}
                 {recentTools && recent.length > 1 && <SortButton order={recentSort} pressed={recentSort === 'oldest'} onClick={() => setRecentSort(recentSort === 'newest' ? 'oldest' : 'newest')} />}
                 {recentTools && canSearch && recentSearch.button}
                 {canSearch && recentOpen && recentSearch.bar}
@@ -660,15 +660,15 @@ export function Home({
   )
 }
 
-/** The gear that opens or closes the tools (select | sort | search); marked while a tool is on but folded away. */
+/** The gear that opens or closes the sort and search tools (select stays next to it); marked while a sort is on but folded away. */
 function ToolsButton({ open, active, onClick }: { open: boolean; active: boolean; onClick: () => void }) {
   return (
     <button
       className={`btn chip icon-chip${active && !open ? ' tools-on' : ''}`}
       aria-pressed={open}
       aria-expanded={open}
-      aria-label={open ? 'Đóng công cụ danh sách' : 'Công cụ danh sách: chọn, sắp xếp, tìm'}
-      title={open ? 'Đóng công cụ' : 'Chọn, sắp xếp, tìm'}
+      aria-label={open ? 'Đóng sắp xếp và tìm' : 'Sắp xếp và tìm bài'}
+      title={open ? 'Đóng' : 'Sắp xếp, tìm bài'}
       onClick={onClick}
     >
       <SettingsIcon />
