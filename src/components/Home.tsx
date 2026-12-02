@@ -443,6 +443,7 @@ export function Home({
                   </button>
                 )}
                 {canSearch && listenSearch.button}
+                {canSearch && listenOpen && listenSearch.bar}
                 {listenable.length > 1 && (
                   <button
                     className="btn chip icon-chip"
@@ -459,7 +460,6 @@ export function Home({
                 )}
               </div>
             )}
-            {tab === 'listen' && canSearch && listenOpen && listenSearch.bar}
             {sourcesSection}
             {catalogList}
             {mineSection}
@@ -635,9 +635,9 @@ export function Home({
             {canSearch && (
               <div className="row">
                 {recentSearch.button}
+                {recentOpen && recentSearch.bar}
               </div>
             )}
-            {canSearch && recentOpen && recentSearch.bar}
             {recent.length === 0 && <p className="muted">Bạn chưa nghe bài nào. Chọn một bài ở tab "Nghe" để bắt đầu.</p>}
             {recent.length > 0 && shownRecent.length === 0 && <p className="muted">{`Không tìm thấy bài nào với "${recentQuery.trim()}".`}</p>}
             {shownRecent.map((l) => (
