@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { currentLesson, defaultTab, HOME_TABS, LISTEN_TABS, nextSort, orderedLessons, recentLessons, sortByAdded, stepTab, tabsFor } from './homeTabs.ts'
+import { currentLesson, defaultTab, HOME_TABS, LISTEN_TABS, nextSort, orderedLessons, recentLessons, sortByLessonOrder, stepTab, tabsFor } from './homeTabs.ts'
 import type { Level, StaticLesson } from './types.ts'
 
 const l = (id: string, level: Level, order?: number): StaticLesson => ({
@@ -94,15 +94,15 @@ describe('recentLessons', () => {
   })
 })
 
-describe('sorting by the day added', () => {
+describe('sorting by the place in the series', () => {
   const L = [
-    { id: 'a', createdAt: 20 },
-    { id: 'b', createdAt: 30 },
-    { id: 'c', createdAt: 10 },
+    { id: 'a', title: 'Lesson P2 : B', createdAt: 10 },
+    { id: 'b', title: 'Lesson P10 : C', createdAt: 20 },
+    { id: 'c', title: 'Lesson P1 : A', createdAt: 30 },
   ]
-  it('newest or oldest first, without changing the input', () => {
-    expect(sortByAdded(L, 'newest').map((l) => l.id)).toEqual(['b', 'a', 'c'])
-    expect(sortByAdded(L, 'oldest').map((l) => l.id)).toEqual(['c', 'a', 'b'])
+  it('by the number in the title, not by the day added, without changing the input', () => {
+    expect(sortByLessonOrder(L, 'oldest').map((l) => l.id)).toEqual(['c', 'a', 'b']) // P1, P2, P10
+    expect(sortByLessonOrder(L, 'newest').map((l) => l.id)).toEqual(['b', 'a', 'c'])
     expect(L.map((l) => l.id)).toEqual(['a', 'b', 'c'])
   })
   it('the sort button goes default -> newest -> oldest -> default', () => {

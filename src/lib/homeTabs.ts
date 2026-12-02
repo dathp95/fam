@@ -42,13 +42,17 @@ export function recentLessons<L extends { id: string }>(
     .sort((a, b) => sign * listens[b.id].last.localeCompare(listens[a.id].last))
 }
 
-/** Sort order of a lesson list: the newest (or the oldest) first. */
+/** Sort order of a lesson list: the newest (the last lesson) or the oldest (the first lesson) first. */
 export type SortOrder = 'newest' | 'oldest'
 
-/** The lessons by the day they were added (`createdAt`), newest or oldest first; the input is not changed. */
-export function sortByAdded<L extends { createdAt: number }>(lessons: readonly L[], order: SortOrder): L[] {
+/**
+ * The lessons by their place in the series: the numbers in the title count as numbers ("Lesson P2" before
+ * "Lesson P10"), not by the day the lesson was added or edited. `oldest` puts the first lesson first,
+ * `newest` the last one. The input is not changed.
+ */
+export function sortByLessonOrder<L extends { title: string }>(lessons: readonly L[], order: SortOrder): L[] {
   const sign = order === 'newest' ? -1 : 1
-  return lessons.toSorted((a, b) => sign * (a.createdAt - b.createdAt))
+  return lessons.toSorted((a, b) => sign * a.title.localeCompare(b.title, 'en', { numeric: true, sensitivity: 'base' }))
 }
 
 /** What a tap on the sort button does: the list order -> newest -> oldest -> the list order. */

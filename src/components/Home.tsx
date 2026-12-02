@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react'
 import type { LoadedCatalog } from '../lib/catalog.ts'
-import { currentLesson, defaultTab, nextSort, orderedLessons, recentLessons, sortByAdded, stepTab, tabsFor, type HomeTab, type SortOrder } from '../lib/homeTabs.ts'
+import { currentLesson, defaultTab, nextSort, orderedLessons, recentLessons, sortByLessonOrder, stepTab, tabsFor, type HomeTab, type SortOrder } from '../lib/homeTabs.ts'
 import { checkPassword, isClosed, listFolders, loadUnlocked, lessonsInFolder, openLessons, saveUnlocked } from '../lib/folders.ts'
 import { groupStaticLessons } from '../lib/lessonGroups.ts'
 import { formatDuration } from '../lib/listen.ts'
@@ -110,7 +110,7 @@ export function Home({
   const [query, setQuery] = useState('')
   const [recentOpen, setRecentOpen] = useState(false)
   const [recentQuery, setRecentQuery] = useState('')
-  // Sorting by the day a lesson was added (Nghe: null = the list's own order) or listened (Gần đây: newest first until changed).
+  // Sorting by the lesson's place in the series (Nghe: null = the list's own order) or listened (Gần đây: newest first until changed).
   const [listenSort, setListenSort] = useState<SortOrder | null>(null)
   const [recentSort, setRecentSort] = useState<SortOrder>('newest')
   const [newFolder, setNewFolder] = useState('')
@@ -220,7 +220,7 @@ export function Home({
   // A filter whose folder is gone (catalog changed) or closed shows everything.
   const activeFolder =
     !dictation && folderFilter !== null && folders.some((f) => f.name === folderFilter) && !isFolderClosed(folderFilter) ? folderFilter : null
-  const sortedByAdded = <L extends { createdAt: number }>(lessons: L[]): L[] => (listenSort === null ? lessons : sortByAdded(lessons, listenSort))
+  const sortedByAdded = <L extends { title: string }>(lessons: L[]): L[] => (listenSort === null ? lessons : sortByLessonOrder(lessons, listenSort))
   const groups: { name: string; lessons: StaticLesson[] }[] = !catalog
     ? []
     : dictation
@@ -657,7 +657,7 @@ export function Home({
 
 /** The sort button: pressed while a sort is on; its label says what it does now. */
 function SortButton({ order, pressed = order !== null, onClick }: { order: SortOrder | null; pressed?: boolean; onClick: () => void }) {
-  const now = order === 'newest' ? 'Mới nhất lên đầu' : order === 'oldest' ? 'Cũ nhất lên đầu' : 'Thứ tự mặc định'
+  const now = order === 'newest' ? 'Bài cuối lên đầu' : order === 'oldest' ? 'Bài đầu lên đầu' : 'Thứ tự mặc định'
   return (
     <button className="btn chip icon-chip" aria-pressed={pressed} aria-label={`Sắp xếp: ${now}`} title={`Sắp xếp: ${now} (bấm để đổi)`} onClick={onClick}>
       <SortIcon />
