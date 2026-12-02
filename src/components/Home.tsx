@@ -122,12 +122,15 @@ export function Home({
   // Listening: pick several lessons to play as a list.
   const [selecting, setSelecting] = useState(false)
   const [selected, setSelected] = useState<ReadonlySet<string>>(new Set())
-  const toggleSelected = (id: string) =>
-    setSelected((set) => {
+  const [recentSelecting, setRecentSelecting] = useState(false)
+  const [recentSelected, setRecentSelected] = useState<ReadonlySet<string>>(new Set())
+  const toggleIn = (setIds: (update: (set: ReadonlySet<string>) => ReadonlySet<string>) => void, id: string) =>
+    setIds((set) => {
       const next = new Set(set)
       if (!next.delete(id)) next.add(id)
       return next
     })
+  const toggleSelected = (id: string) => toggleIn(setSelected, id)
   // A tab that does not exist in this mode (e.g. after the flag changed) falls back to the first one.
   const tab = tabs.some((t) => t.id === requestedTab) ? requestedTab : defaultTab(dictation)
 
@@ -353,36 +356,12 @@ export function Home({
   const canSearch = !dictation && catalog !== null && catalog.lessons.length > 3
   const listenSearch = searchUi(listenOpen, query, setListenOpen, setQuery)
   const recentSearch = searchUi(recentOpen, recentQuery, setRecentOpen, setRecentQuery)
-  const chosen = listenable.filter((l) => selected.has(l.id))
-  const allChosen = listenable.length > 0 && chosen.length === listenable.length
-
-  const selectionBar = !dictation && selecting && (
-    <div className="select-bar" role="group" aria-label="Chọn bài để nghe liền">
-      <span>{chosen.length}/{listenable.length}</span>
-      <button
-        className="btn icon"
-        aria-label={allChosen ? 'Bỏ chọn hết' : 'Chọn tất cả'}
-        title={allChosen ? 'Bỏ chọn hết' : 'Chọn tất cả'}
-        aria-pressed={allChosen}
-        onClick={() => setSelected(allChosen ? new Set() : new Set(listenable.map((l) => l.id)))}
-      >
-        <CheckAllIcon />
-      </button>
-      <button
-        className="btn primary icon"
-        disabled={chosen.length === 0}
-        aria-label={`Nghe danh sách (${chosen.length} bài)`}
-        title="Nghe danh sách"
-        onClick={() => onListenMany(chosen)}
-      >
-        <HeadphonesIcon />
-        {chosen.length > 0 && <span className="count">{chosen.length}</span>}
-      </button>
-    </div>
-  )
-
   const recent = recentLessons<StaticLesson | MediaLesson>([...openLessons(catalog?.lessons ?? [], defs, unlocked), ...userLessons], progress.listens)
   const shownRecent = recent.filter((l) => matchesQuery(recentQuery, l.title))
+  // The Nghe tab and the Gần đây tab each have their own selection, like their own search.
+  const listenSelect = selectUi(listenable, selecting, setSelecting, selected, setSelected, onListenMany)
+  const recentSelect = selectUi(shownRecent, recentSelecting, setRecentSelecting, recentSelected, setRecentSelected, onListenMany)
+
 
   return (
     <div className="stack">
@@ -442,22 +421,9 @@ export function Home({
                     <BackIcon size={16} /> {activeFolder}
                   </button>
                 )}
+                {listenable.length > 1 && listenSelect.button}
                 {canSearch && listenSearch.button}
                 {canSearch && listenOpen && listenSearch.bar}
-                {listenable.length > 1 && (
-                  <button
-                    className="btn chip icon-chip"
-                    aria-pressed={selecting}
-                    aria-label={selecting ? 'Xong, thoát chế độ chọn bài' : 'Chọn nhiều bài để nghe liền'}
-                    title={selecting ? 'Xong' : 'Chọn nhiều bài để nghe liền'}
-                    onClick={() => {
-                      setSelecting(!selecting)
-                      setSelected(new Set())
-                    }}
-                  >
-                    {selecting ? <CheckIcon /> : <ListChecksIcon />}
-                  </button>
-                )}
               </div>
             )}
             {sourcesSection}
@@ -632,10 +598,11 @@ export function Home({
 
         {tab === 'recent' && (
           <>
-            {canSearch && (
+            {(canSearch || recent.length > 1) && (
               <div className="row">
-                {recentSearch.button}
-                {recentOpen && recentSearch.bar}
+                {recent.length > 1 && recentSelect.button}
+                {canSearch && recentSearch.button}
+                {canSearch && recentOpen && recentSearch.bar}
               </div>
             )}
             {recent.length === 0 && <p className="muted">Bạn chưa nghe bài nào. Chọn một bài ở tab "Nghe" để bắt đầu.</p>}
@@ -650,6 +617,9 @@ export function Home({
                 onVocab={() => onVocab(l)}
                 onDictate={() => onDictate(l)}
                 dictated={resumeDictation(dictations, l.id, l.sentences.length)}
+                selecting={recentSelecting}
+                selected={recentSelected.has(l.id)}
+                onToggle={() => toggleIn(setRecentSelected, l.id)}
               />
             ))}
           </>
@@ -671,12 +641,67 @@ export function Home({
         </p>
       )}
 
-      {selectionBar}
+      {tab === 'recent' ? recentSelect.bar : listenSelect.bar}
     </div>
   )
 }
 
 /** A lesson row of the listening list: title, sentences · length, listened badge, "Nghe". */
+/** The selection mode of one tab: its button, and the bar with "select all" and "listen to the list". */
+function selectUi(
+  items: readonly (StaticLesson | MediaLesson)[],
+  selecting: boolean,
+  setSelecting: (on: boolean) => void,
+  selected: ReadonlySet<string>,
+  setSelected: (ids: ReadonlySet<string>) => void,
+  onListenMany: (lessons: (StaticLesson | MediaLesson)[]) => void,
+) {
+  const chosen = items.filter((l) => selected.has(l.id))
+  const allChosen = items.length > 0 && chosen.length === items.length
+  return {
+    button: (
+      <button
+        className="btn chip icon-chip"
+        aria-pressed={selecting}
+        aria-label={selecting ? 'Xong, thoát chế độ chọn bài' : 'Chọn nhiều bài để nghe liền'}
+        title={selecting ? 'Xong' : 'Chọn nhiều bài để nghe liền'}
+        onClick={() => {
+          setSelecting(!selecting)
+          setSelected(new Set())
+        }}
+      >
+        {selecting ? <CheckIcon /> : <ListChecksIcon />}
+      </button>
+    ),
+    bar: selecting && (
+      <div className="select-bar" role="group" aria-label="Chọn bài để nghe liền">
+        <span>
+          {chosen.length}/{items.length}
+        </span>
+        <button
+          className="btn icon"
+          aria-label={allChosen ? 'Bỏ chọn hết' : 'Chọn tất cả'}
+          title={allChosen ? 'Bỏ chọn hết' : 'Chọn tất cả'}
+          aria-pressed={allChosen}
+          onClick={() => setSelected(allChosen ? new Set() : new Set(items.map((l) => l.id)))}
+        >
+          <CheckAllIcon />
+        </button>
+        <button
+          className="btn primary icon"
+          disabled={chosen.length === 0}
+          aria-label={`Nghe danh sách (${chosen.length} bài)`}
+          title="Nghe danh sách"
+          onClick={() => onListenMany(chosen)}
+        >
+          <HeadphonesIcon />
+          {chosen.length > 0 && <span className="count">{chosen.length}</span>}
+        </button>
+      </div>
+    ),
+  }
+}
+
 /** The magnifier button and the search bar of one tab; closing the bar clears its text. */
 function searchUi(open: boolean, query: string, setOpen: (open: boolean) => void, setQuery: (query: string) => void) {
   return {
