@@ -24,6 +24,16 @@ export const ABOUT = {
     linkLabel: 'VOA Learning English',
     url: 'https://learningenglish.voanews.com/',
   },
+  /** Sites the lessons were made with the help of (reference only, not public domain). */
+  references: {
+    text: 'Tham khảo thêm:',
+    links: [
+      { label: 'DailyDictation', url: 'https://dailydictation.com/' },
+      { label: 'VnExpress', url: 'https://vnexpress.net/' },
+      { label: 'YouTube', url: 'https://www.youtube.com/' },
+    ],
+    more: 'và một số website khác. Nội dung tham khảo thuộc về chủ sở hữu của từng nguồn.',
+  },
   pictureSource: {
     text: 'Tranh: The Metropolitan Museum of Art, Open Access (CC0).',
     linkLabel: 'Met Open Access',

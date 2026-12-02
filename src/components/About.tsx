@@ -63,6 +63,18 @@ export function About({ onBack, onDonate, progress, onImportProgress }: Props) {
             {ABOUT.lessonSource.linkLabel}
           </a>
         </p>
+        <p>
+          {ABOUT.references.text}{' '}
+          {ABOUT.references.links.map((l, i) => (
+            <span key={l.url}>
+              {i > 0 && ', '}
+              <a href={l.url} {...external}>
+                {l.label}
+              </a>
+            </span>
+          ))}{' '}
+          {ABOUT.references.more}
+        </p>
         {DICTATION_ENABLED && (
           <>
             <p>
