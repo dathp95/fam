@@ -174,6 +174,14 @@ export const FavoriteIcon = ({ size, filled = false }: IconProps & { filled?: bo
 )
 
 /** Magnifier (search box). */
+/** A circle filled on one half: a lesson listened to halfway. */
+export const InProgressIcon = ({ size }: IconProps) => (
+  <LineIcon size={size}>
+    <circle cx="12" cy="12" r="9" />
+    <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" />
+  </LineIcon>
+)
+
 /** A gear: settings. */
 export const SettingsIcon = ({ size }: IconProps) => (
   <LineIcon size={size}>

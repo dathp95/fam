@@ -13,7 +13,7 @@ import type { Lesson, MediaLesson, Picture, StaticLesson } from '../lib/types.ts
 import { matchesQuery } from '../lib/search.ts'
 import { favoritesFirst, loadFavorites, saveFavorites, toggleFolder, toggleLesson, type Favorites } from '../lib/favorites.ts'
 import { Album } from './Album.tsx'
-import { BackIcon, BookIcon, ChevronIcon, FavoriteIcon, InfoIcon, LinkIcon, SettingsIcon, SortIcon, SearchIcon, VisibilityIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PencilIcon, PlayIcon, UnlockIcon } from './icons.tsx'
+import { BackIcon, BookIcon, ChevronIcon, FavoriteIcon, InfoIcon, InProgressIcon, LinkIcon, SettingsIcon, SortIcon, SearchIcon, VisibilityIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PencilIcon, PlayIcon, UnlockIcon } from './icons.tsx'
 import { PictureCard } from './PictureCard.tsx'
 
 interface Props {
@@ -118,6 +118,9 @@ export function Home({
   // Only the lessons marked as favourite (a star in the tools of each tab).
   const [listenFav, setListenFav] = useState(false)
   const [recentFav, setRecentFav] = useState(false)
+  // Only the lessons listened to halfway (there is a place to continue from).
+  const [listenHalf, setListenHalf] = useState(false)
+  const [recentHalf, setRecentHalf] = useState(false)
   const [recentTools, setRecentTools] = useState(false)
   const [newFolder, setNewFolder] = useState('')
   const [newFolderPassword, setNewFolderPassword] = useState('')
@@ -226,6 +229,7 @@ export function Home({
   // A filter whose folder is gone (catalog changed) or closed shows everything.
   const activeFolder =
     !dictation && folderFilter !== null && folders.some((f) => f.name === folderFilter) && !isFolderClosed(folderFilter) ? folderFilter : null
+  const isHalfway = (id: string) => Object.hasOwn(progress.listens, id) && progress.listens[id].position !== undefined
   const sortedByAdded = <L extends { title: string }>(lessons: L[]): L[] => (listenSort === null ? lessons : sortByLessonOrder(lessons, listenSort))
   const groups: { name: string; lessons: StaticLesson[] }[] = !catalog
     ? []
@@ -244,9 +248,9 @@ export function Home({
   const levels = dictation
     ? groups
     : groups
-        .map((g) => ({ ...g, lessons: g.lessons.filter((l) => matchesQuery(query, l.title, g.name) && (!listenFav || favorites.lessons.includes(l.id))) }))
+        .map((g) => ({ ...g, lessons: g.lessons.filter((l) => matchesQuery(query, l.title, g.name) && (!listenFav || favorites.lessons.includes(l.id)) && (!listenHalf || isHalfway(l.id))) }))
         .filter((g) => g.lessons.length > 0)
-  const shownMine = dictation ? userLessons : listenFav ? [] : userLessons.filter((l) => matchesQuery(query, l.title))
+  const shownMine = dictation ? userLessons : listenFav || listenHalf ? [] : userLessons.filter((l) => matchesQuery(query, l.title))
   const isDone = (id: string) => Object.hasOwn(progress.lessonsDone, id)
   const listenInfo = (id: string) => (Object.hasOwn(progress.listens, id) ? progress.listens[id] : undefined)
   const rowFor = (l: StaticLesson) =>
@@ -308,7 +312,9 @@ export function Home({
       {catalog?.error && <p className="muted">{catalog.error}</p>}
       {catalog && !catalog.error && levels.length === 0 && (
         <p className="muted">
-          {listenFav
+          {listenHalf
+            ? 'Không có bài nào đang nghe dở khớp với bộ lọc.'
+            : listenFav
             ? 'Chưa có bài yêu thích nào khớp. Bấm ngôi sao nhỏ ở đầu tên bài để đánh dấu.'
             : query.trim()
               ? `Không tìm thấy bài nào với "${query.trim()}".`
@@ -378,7 +384,7 @@ export function Home({
   const listenSearch = searchUi(listenOpen, query, setListenOpen, setQuery)
   const recentSearch = searchUi(recentOpen, recentQuery, setRecentOpen, setRecentQuery)
   const recent = recentLessons<StaticLesson | MediaLesson>([...openLessons(catalog?.lessons ?? [], defs, unlocked), ...userLessons], progress.listens, recentSort)
-  const shownRecent = recent.filter((l) => matchesQuery(recentQuery, l.title) && (!recentFav || favorites.lessons.includes(l.id)))
+  const shownRecent = recent.filter((l) => matchesQuery(recentQuery, l.title) && (!recentFav || favorites.lessons.includes(l.id)) && (!recentHalf || isHalfway(l.id)))
   // The Nghe tab and the Gần đây tab each have their own selection, like their own search.
   const listenSelect = selectUi(listenable, selecting, setSelecting, selected, setSelected, onListenMany)
   const recentSelect = selectUi(shownRecent, recentSelecting, setRecentSelecting, recentSelected, setRecentSelected, onListenMany)
@@ -435,7 +441,7 @@ export function Home({
 
         {(tab === 'lessons' || tab === 'listen') && (
           <>
-            {tab === 'listen' && ((!dictation && activeFolder) || listenable.length > 1 || canSearch || listenFav) && (
+            {tab === 'listen' && ((!dictation && activeFolder) || listenable.length > 1 || canSearch || listenFav || listenHalf) && (
               <div className="home-tools">
               <div className="row tools-row">
                 {!dictation && activeFolder && (
@@ -443,9 +449,10 @@ export function Home({
                     <BackIcon size={18} />
                   </button>
                 )}
-                <ToolsButton open={listenTools} active={listenSort !== null || listenFav} onClick={() => setListenTools(!listenTools)} />
                 {listenable.length > 1 && listenSelect.button}
+                <ToolsButton open={listenTools} active={listenSort !== null || listenFav || listenHalf} onClick={() => setListenTools(!listenTools)} />
                 {listenTools && <FavoriteFilter on={listenFav} onClick={() => setListenFav(!listenFav)} />}
+                {listenTools && <HalfwayFilter on={listenHalf} onClick={() => setListenHalf(!listenHalf)} />}
                 {listenTools && listenable.length > 1 && <SortButton order={listenSort} onClick={() => setListenSort(nextSort(listenSort))} />}
                 {listenTools && canSearch && listenSearch.button}
               </div>
@@ -624,12 +631,13 @@ export function Home({
 
         {tab === 'recent' && (
           <>
-            {(canSearch || recent.length > 1 || recentFav) && (
+            {(canSearch || recent.length > 1 || recentFav || recentHalf) && (
               <div className="home-tools">
               <div className="row tools-row">
-                <ToolsButton open={recentTools} active={recentSort === 'oldest' || recentFav} onClick={() => setRecentTools(!recentTools)} />
                 {recent.length > 1 && recentSelect.button}
+                <ToolsButton open={recentTools} active={recentSort === 'oldest' || recentFav || recentHalf} onClick={() => setRecentTools(!recentTools)} />
                 {recentTools && <FavoriteFilter on={recentFav} onClick={() => setRecentFav(!recentFav)} />}
+                {recentTools && <HalfwayFilter on={recentHalf} onClick={() => setRecentHalf(!recentHalf)} />}
                 {recentTools && recent.length > 1 && <SortButton order={recentSort} pressed={recentSort === 'oldest'} onClick={() => setRecentSort(recentSort === 'newest' ? 'oldest' : 'newest')} />}
                 {recentTools && canSearch && recentSearch.button}
               </div>
@@ -638,7 +646,7 @@ export function Home({
             )}
             {recent.length === 0 && <p className="muted">Bạn chưa nghe bài nào. Chọn một bài ở tab "Nghe" để bắt đầu.</p>}
             {recent.length > 0 && shownRecent.length === 0 && (
-              <p className="muted">{recentFav ? 'Chưa có bài yêu thích nào khớp trong danh sách này.' : `Không tìm thấy bài nào với "${recentQuery.trim()}".`}</p>
+              <p className="muted">{recentHalf ? 'Không có bài nào đang nghe dở trong danh sách này.' : recentFav ? 'Chưa có bài yêu thích nào khớp trong danh sách này.' : `Không tìm thấy bài nào với "${recentQuery.trim()}".`}</p>
             )}
             {shownRecent.map((l) => (
               <ListenCard
@@ -706,6 +714,21 @@ function FavoriteFilter({ on, onClick }: { on: boolean; onClick: () => void }) {
       onClick={onClick}
     >
       <FavoriteIcon filled={on} />
+    </button>
+  )
+}
+
+/** Show only the lessons listened to halfway (the half-filled circle in the tools). */
+function HalfwayFilter({ on, onClick }: { on: boolean; onClick: () => void }) {
+  return (
+    <button
+      className="btn chip icon-chip"
+      aria-pressed={on}
+      aria-label={on ? 'Đang chỉ hiện bài nghe dở, bấm để hiện tất cả' : 'Chỉ hiện bài đang nghe dở'}
+      title={on ? 'Hiện tất cả bài' : 'Chỉ hiện bài đang nghe dở'}
+      onClick={onClick}
+    >
+      <InProgressIcon />
     </button>
   )
 }
