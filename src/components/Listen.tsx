@@ -1,3 +1,4 @@
+import { assetUrl } from '../lib/catalog.ts'
 import { memo, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { useListenPlayer } from '../hooks/useListenPlayer.ts'
 import {
@@ -123,7 +124,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   const pendingStep = useRef<AfterEnd | null>(null)
   const onEnded = useCallback(() => queueHandlers.current.onEnded(), [])
   const player = useListenPlayer(current.source, { rate: prefs.rate, startAt: current.startAt, autoPlay: current.autoPlay, onSave: save, onEnded })
-  const { time, duration, playing } = player
+  const { time, duration, playing, handOff } = player
 
   // After the source changed (a new lesson): the lesson id and the counting flag follow. This runs
   // after the player released the previous lesson, which still saw the old values.
@@ -137,6 +138,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     async (newPos: number, newOrder: number[]) => {
       const next = queue[newOrder[newPos]]
       if (!next) return
+      // Screen off: start the next lesson's audio right now, inside the "ended" event (see handOff).
+      if (inBackground() && next.kind === 'static') handOff(assetUrl(next.audioUrl))
       const src = await resolveSource(next)
       if (src === undefined) {
         setQueueError(`Không mở được "${next.title}".`)
@@ -150,7 +153,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       setCurrent({ lesson: next, source: src, startAt: 0, autoPlay: true })
       window.scrollTo(0, 0)
     },
-    [queue, resolveSource, userMoved],
+    [queue, resolveSource, userMoved, handOff],
   )
 
   useEffect(() => {

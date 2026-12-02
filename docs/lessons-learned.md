@@ -59,3 +59,11 @@ Admin đổi trình độ rồi "Đưa vào danh mục" thành công, nhưng m�
 Mở thư mục Podcast, bật sắp xếp, vào Từ vựng của một bài rồi quay lại thì sắp xếp biến mất. Nguyên nhân: Home bị gỡ khỏi cây giao diện mỗi khi mở một màn khác, và `useState` bên trong Home mất theo. Thư mục đang mở đã được nâng lên `App` từ trước vì lý do này, nhưng sắp xếp, tìm kiếm, lọc và công cụ thì quên.
 
 Quy tắc: mỗi lần thêm một trạng thái cho một màn hình, hỏi "người dùng đi sang màn khác rồi quay lại thì có muốn giữ không?". Có thì dùng `useKept` (`src/hooks/useKept.ts`, giá trị sống đến khi tải lại trang), không thì để `useState`. Chế độ chọn nhiều bài cố ý không giữ: sau khi bấm nghe cả danh sách, quay lại mà vẫn đang chọn dở thì lạ. Khi kiểm tra một tính năng giao diện, thử cả vòng "làm gì đó, đi sang màn khác, quay lại", không chỉ thao tác trên một màn.
+
+## iPhone: bài kế tiếp phải bắt đầu ngay trong sự kiện "ended"
+
+Triệu chứng: tắt màn hình khi nghe cả danh sách (hoặc lặp), màn hình khóa vẫn có thanh tiến trình và số giây chạy nhưng không có tiếng. Màn hình khóa tự nội suy thời gian từ `playbackState` và `setPositionState` nên vẫn "chạy" dù âm thanh đã dừng; iPhone đóng băng trang ngay khi âm thanh dừng, nên mọi thứ chờ React vẽ, tải file rồi mới `play()` đều đến quá muộn.
+
+Cách làm: ngay trong sự kiện `ended`, gán `src` bài kế và gọi `play()` đồng bộ (`handOff` trong `useListenPlayer`); phần React đuổi theo sau và nhận lại bài đang phát thay vì tải lại. Chỉ làm khi trang đang ẩn và bài kế là bài có sẵn (link); bài tự tải lên (Blob trong IndexedDB) cần đọc bất đồng bộ nên chưa làm được.
+
+Bài học chung: với phát nền trên iOS, mọi bước nối hai bài phải nằm trong cùng một lần chạy của sự kiện kết thúc, không có `await`, không chờ render. Giả lập ở Chrome (ghi đè `visibilityState`) chỉ kiểm được logic nối bài, không kiểm được việc iOS đóng băng trang: phải thử trên iPhone thật.
