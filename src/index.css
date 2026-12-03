@@ -422,5 +422,7 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .home-tools .tools-on { color: var(--accent); background: var(--ok-bg); }
 .home-tools > .searchbox { margin-top: 4px; }
 .home-tools .searchbox input[type="search"] { padding: 10px 0; }
+.btn.resume-btn { background: var(--xp); border-color: var(--xp); color: var(--fam-green-900); }
+.btn.resume-btn:hover:not(:disabled) { filter: brightness(1.05); }
 .resume-bar { height: 5px; margin-top: 8px; max-width: 160px; border-radius: 3px; background: var(--line); overflow: hidden; }
 .resume-bar > i { display: block; height: 100%; border-radius: 3px; background: var(--accent); }

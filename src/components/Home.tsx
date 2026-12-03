@@ -969,21 +969,21 @@ function ListenCard({
         )}
         {onDictate && (
           <button
-            className="btn icon"
+            className={dictated ? 'btn icon resume-btn' : 'btn icon'}
             aria-label={`${dictated ? 'Chép tiếp' : 'Chép chính tả'}: ${l.title}`}
             title={dictated ? `Chép tiếp (câu ${dictated.next + 1})` : 'Chép chính tả'}
             onClick={onDictate}
           >
-            <PencilIcon dots={!!dictated} />
+            <PencilIcon />
           </button>
         )}
         <button
-          className="btn primary icon"
+          className={info?.position !== undefined ? 'btn icon resume-btn' : 'btn primary icon'}
           aria-label={`${info?.position !== undefined ? 'Nghe tiếp' : 'Nghe'}: ${l.title}`}
           title={info?.position !== undefined ? 'Nghe tiếp' : 'Nghe'}
           onClick={onListen}
         >
-          <HeadphonesIcon dots={info?.position !== undefined} />
+          <HeadphonesIcon />
         </button>
       </div>
       </div>
