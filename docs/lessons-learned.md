@@ -117,3 +117,5 @@ Cách làm và các bẫy gặp phải:
 
 - **Hiểu nhầm phạm vi "tự ẩn thanh" (chế độ xem phim hay màn nghe thường):** người dùng muốn thanh trên và thanh dưới tự ẩn ở **màn nghe thường** (sau 2 giây phát), còn chế độ xem phim giữ như bản trước (nút X hiện 1 giây, thanh dưới 2 giây). Mình đã gắn nhầm vào chế độ xem phim và còn bỏ nút X. Đã hoàn tác (`git revert`) rồi làm đúng chỗ: ở màn nghe thường, khi đang phát, hai thanh mờ đi sau 2 giây; chạm vào màn hình thì hiện lại; tạm dừng thì hiện luôn; menu đang mở thì không ẩn.
 - **Bài học:** khi yêu cầu có ảnh của màn nào thì phạm vi là màn đó; nếu một câu có thể hiểu hai nơi (ảnh màn nghe nhưng đang bàn chế độ xem phim) thì hỏi lại trước khi làm, và không tự bỏ nút người dùng chưa bảo bỏ.
+
+- **Hoàn tác "chỉ để thanh timer khi shadow":** người dùng thử thấy không ổn nên đã `git revert` về bản trước (thanh dưới ẩn hẳn sau 2 giây, chạm thì hiện lại). Cách làm cũ (ẩn con trừ `.shadow-strip` bằng CSS) không còn trong code; nếu cần thử lại thì hỏi người dùng muốn thấy gì khi thanh ẩn (timer, hay thanh tiến trình mảnh) trước khi làm.
