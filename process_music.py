@@ -19,7 +19,7 @@ INBOX = Path('inbox/music')
 OUT = Path('public/music')
 MAX_SECONDS = 150
 TARGET_LUFS = -32  # lessons measure about -18 to -21 LUFS (a few quieter): the music sits roughly 12 dB under the voice
-BITRATE = '96k'
+BITRATE = '48k'
 CREDIT = 'Pixabay Content License'
 
 
