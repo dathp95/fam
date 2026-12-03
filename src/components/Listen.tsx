@@ -625,7 +625,12 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
         </button>
       )}
 
-      <div className={`listen-bar${cinema ? ' over-cinema' : ''}`} role="group" aria-label={t.listen.controls}>
+      <div
+        className={`listen-bar${cinema ? ' over-cinema' : ''}${cinema && !exitVisible && !speedOpen && !shadowOpen ? ' faded' : ''}`}
+        role="group"
+        aria-label={t.listen.controls}
+        onClick={() => cinema && setExitShown((n) => n + 1)}
+      >
         {speedOpen && (
           <SpeedMenu
             rate={prefs.rate}
