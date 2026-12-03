@@ -1,5 +1,6 @@
 /** What the "lesson listened to the end" celebration shows. Pure: the component only renders it. */
 
+import { MESSAGES, type Messages } from './messages.ts'
 import { effectiveStreak, levelOf, xpIntoLevel, type Progress } from './progress.ts'
 
 export interface Celebration {
@@ -18,21 +19,21 @@ export interface Celebration {
   /** XP bar before and after, in percent of the current level (the bar fills to 100 on a level up). */
   fromPct: number
   toPct: number
-  /** A short congratulation. */
+  /** A short congratulation (in Vietnamese; the screen picks it again in its own language with `congratsTitle`). */
   title: string
+  /** The random number (0..1) that picked the cheer, so the same cheer is chosen in every language. */
+  pick: number
 }
-
-const TITLES = ['Tuyệt vời!', 'Làm tốt lắm!', 'Giỏi quá!', 'Chúc mừng!', 'Quá đỉnh!'] as const
 
 /**
  * The congratulation: special wording for the first listen of a lesson, for a level up and for every
  * fifth listen; otherwise one of a few cheers picked by `pick` (0..1, e.g. Math.random()).
  */
-export function congratsTitle(count: number, levelUp: number | null, pick: number): string {
-  if (levelUp !== null) return `Lên cấp ${levelUp}!`
-  if (count === 1) return 'Bài đầu tiên, chúc mừng bạn!'
-  if (count % 5 === 0) return `${count} lần rồi, kiên trì quá!`
-  return TITLES[Math.min(TITLES.length - 1, Math.floor(Math.max(0, pick) * TITLES.length))]
+export function congratsTitle(count: number, levelUp: number | null, pick: number, texts: Messages['celebrate'] = MESSAGES.vi.celebrate): string {
+  if (levelUp !== null) return texts.levelUp(levelUp)
+  if (count === 1) return texts.first
+  if (count % 5 === 0) return texts.every5(count)
+  return texts.cheers[Math.min(texts.cheers.length - 1, Math.floor(Math.max(0, pick) * texts.cheers.length))]
 }
 
 /** Compare the progress before and after a listen. */
@@ -59,5 +60,6 @@ export function buildCelebration(
     fromPct: xpIntoLevel(before.xp),
     toPct: levelUp !== null ? 100 : xpIntoLevel(after.xp),
     title: congratsTitle(count, levelUp, pick),
+    pick,
   }
 }

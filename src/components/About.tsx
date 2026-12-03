@@ -1,7 +1,8 @@
 import { useRef, useState } from 'react'
 import { applyExtras, exportProgressFile, readBackupFile } from '../lib/backupFile.ts'
+import { useLang } from '../hooks/useLang.ts'
 import type { Progress } from '../lib/progress.ts'
-import { ABOUT, BACKUP, CONTACT_EMAIL, INSTALL_HINT, mailto } from '../lib/siteInfo.ts'
+import { ABOUT, CONTACT_EMAIL, mailto } from '../lib/siteInfo.ts'
 
 interface Props {
   onBack: () => void
@@ -14,16 +15,18 @@ interface Props {
 const external = { target: '_blank', rel: 'noreferrer noopener' } as const
 
 export function About({ onBack, onDonate, progress, onImportProgress }: Props) {
+  const { m } = useLang()
+  const b = m.backup
   const fileInput = useRef<HTMLInputElement>(null)
   const [message, setMessage] = useState<{ ok: boolean; text: string } | null>(null)
 
   async function exportFile() {
     try {
       const outcome = await exportProgressFile(progress)
-      if (outcome === 'downloaded') setMessage({ ok: true, text: BACKUP.exported })
-      else if (outcome === 'shared') setMessage({ ok: true, text: BACKUP.shared })
+      if (outcome === 'downloaded') setMessage({ ok: true, text: b.exported })
+      else if (outcome === 'shared') setMessage({ ok: true, text: b.shared })
     } catch {
-      setMessage({ ok: false, text: 'Không xuất được file.' })
+      setMessage({ ok: false, text: m.about.exportFailed })
     }
   }
 
@@ -31,39 +34,39 @@ export function About({ onBack, onDonate, progress, onImportProgress }: Props) {
     if (fileInput.current) fileInput.current.value = '' // allow choosing the same file again
     if (!file) return
     const result = await readBackupFile(file)
-    if (!result.ok) return setMessage({ ok: false, text: result.error })
-    if (!window.confirm(BACKUP.confirmImport)) return
+    if (!result.ok) return setMessage({ ok: false, text: result.code === 'readFailed' ? m.about.readFailed : b[result.code] })
+    if (!window.confirm(b.confirmImport)) return
     onImportProgress(result.progress)
     if (result.extras) {
       // Stars, opened folders, listening options and theme are read when the page starts: reload to show them.
       applyExtras(result.extras)
-      setMessage({ ok: true, text: BACKUP.importedReload })
+      setMessage({ ok: true, text: b.importedReload })
       window.setTimeout(() => window.location.reload(), 900)
       return
     }
-    setMessage({ ok: true, text: BACKUP.imported })
+    setMessage({ ok: true, text: b.imported })
   }
 
   return (
     <div className="stack">
       <button className="btn link" onClick={onBack}>
-        ← Quay lại
+        {m.about.back}
       </button>
-      <h2>{ABOUT.title}</h2>
+      <h2>{m.about.title}</h2>
       <section className="card stack">
-        <p>{ABOUT.intro}</p>
-        <p>{ABOUT.nonProfit}</p>
+        <p>{m.about.intro}</p>
+        <p>{m.about.nonProfit}</p>
       </section>
       <section className="card stack" aria-labelledby="sources-heading">
-        <h3 id="sources-heading">{ABOUT.sourcesTitle}</h3>
+        <h3 id="sources-heading">{m.about.sourcesTitle}</h3>
         <p>
-          {ABOUT.lessonSource.text}{' '}
+          {m.about.lessonSource}{' '}
           <a href={ABOUT.lessonSource.url} {...external}>
             {ABOUT.lessonSource.linkLabel}
           </a>
         </p>
         <p>
-          {ABOUT.references.text}{' '}
+          {m.about.referencesText}{' '}
           {ABOUT.references.links.map((l, i) => (
             <span key={l.url}>
               {i > 0 && ', '}
@@ -72,17 +75,17 @@ export function About({ onBack, onDonate, progress, onImportProgress }: Props) {
               </a>
             </span>
           ))}{' '}
-          {ABOUT.references.more}
+          {m.about.referencesMore}
         </p>
       </section>
       <section className="card stack" aria-labelledby="backup-heading">
-        <h3 id="backup-heading">{BACKUP.title}</h3>
+        <h3 id="backup-heading">{b.title}</h3>
         <div className="backup-actions">
           <button className="btn" onClick={() => void exportFile()}>
-            {BACKUP.exportButton}
+            {b.exportButton}
           </button>
           <button className="btn" onClick={() => fileInput.current?.click()}>
-            {BACKUP.importButton}
+            {b.importButton}
           </button>
           <input
             ref={fileInput}
@@ -98,22 +101,20 @@ export function About({ onBack, onDonate, progress, onImportProgress }: Props) {
           </p>
         )}
         <p className="muted">
-          {BACKUP.noteVi}
-          <br />
-          <span lang="en">{BACKUP.noteEn}</span>
+          {b.note}
         </p>
         <p className="muted">
-          {INSTALL_HINT.android}
+          {b.android}
           <br />
-          {INSTALL_HINT.iphone}
+          {b.iphone}
         </p>
       </section>
       <p>
-        {ABOUT.contactLabel} <a href={mailto()}>{CONTACT_EMAIL}</a>
+        {m.about.contact} <a href={mailto()}>{CONTACT_EMAIL}</a>
       </p>
       <div className="row">
         <button className="btn primary" onClick={onDonate}>
-          {ABOUT.donateButton}
+          {m.about.donate}
         </button>
       </div>
     </div>

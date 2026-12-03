@@ -1,5 +1,6 @@
 import { useEffect, type CSSProperties } from 'react'
-import type { Celebration } from '../lib/celebrate.ts'
+import { useLang } from '../hooks/useLang.ts'
+import { congratsTitle, type Celebration } from '../lib/celebrate.ts'
 import { FlameIcon, StarIcon } from './icons.tsx'
 
 /** How long the celebration stays (tap to close earlier). It never blocks playback. */
@@ -25,6 +26,7 @@ const piece = (i: number): CSSProperties =>
  * Give it `key={data.id}` so a new celebration restarts the animation.
  */
 export function CelebrationToast({ data, onDone }: { data: Celebration; onDone: () => void }) {
+  const { m } = useLang()
   useEffect(() => {
     const id = window.setTimeout(onDone, SHOW_MS)
     return () => window.clearTimeout(id)
@@ -41,15 +43,15 @@ export function CelebrationToast({ data, onDone }: { data: Celebration; onDone: 
         <span className="celebrate-star">
           <StarIcon size={44} />
         </span>
-        <b className="celebrate-title">{data.title}</b>
+        <b className="celebrate-title">{congratsTitle(data.count, data.levelUp, data.pick, m.celebrate)}</b>
         <span className="celebrate-xp">+{data.xp} XP</span>
         <div className="xpbar celebrate-bar" aria-hidden="true">
           <i style={{ '--from': `${data.fromPct}%`, '--to': `${data.toPct}%` } as CSSProperties} />
         </div>
         {data.streak > 0 && (
-          <span className="celebrate-streak" title={`Chuỗi ${data.streak} ngày`}>
+          <span className="celebrate-streak" title={m.celebrate.streakDays(data.streak)}>
             <FlameIcon size={22} number={data.streak} />
-            <span>{data.newDay ? 'Chuỗi hôm nay đã được tính' : `Chuỗi ${data.streak} ngày`}</span>
+            <span>{data.newDay ? m.celebrate.streakCounted : m.celebrate.streakDays(data.streak)}</span>
           </span>
         )}
       </div>

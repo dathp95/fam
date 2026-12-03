@@ -142,6 +142,7 @@ describe('backup extras (favourites, opened folders, listening options, dictatio
     listenPrefs: { showText: false, showSub: true, subLang: 'vi', rate: 1.5, shadowFactor: 2, repeat: 'all', shuffle: true },
     dictations: { a: { next: 2, scores: [80, 90], at: 5 } },
     vocabRead: ['a', 'b'],
+    uiLang: 'en',
     theme: 'dark',
   } as const
 
@@ -165,6 +166,7 @@ describe('backup extras (favourites, opened folders, listening options, dictatio
           listenPrefs: { rate: 99, repeat: 'bogus' },
           dictations: { z: { next: 3, scores: [1] } },
           vocabRead: ['ok', 7, ''],
+          uiLang: 'de',
           theme: 'purple',
           junk: 1,
         },
@@ -178,6 +180,7 @@ describe('backup extras (favourites, opened folders, listening options, dictatio
     expect(r.extras?.listenPrefs?.repeat).toBe('off')
     expect(r.extras?.dictations).toEqual({})
     expect(r.extras?.vocabRead).toEqual(['ok'])
+    expect(r.extras?.uiLang).toBeUndefined()
     expect(r.extras?.theme).toBeUndefined()
   })
   it('ignores an extras that is not an object', () => {
@@ -185,5 +188,21 @@ describe('backup extras (favourites, opened folders, listening options, dictatio
       const r = parseBackup(wrap({ extras: bad }))
       expect(r.ok && r.extras).toBeUndefined()
     }
+  })
+})
+
+describe('parseBackup: refusals carry a code for the screen language', () => {
+  it('maps each refusal to a code', () => {
+    const code = (text: string) => {
+      const r = parseBackup(text)
+      return r.ok ? null : r.code
+    }
+    expect(code('{nope')).toBe('errNotJson')
+    expect(code('[]')).toBe('errNotBackup')
+    expect(code(JSON.stringify({ app: 'x', kind: 'progress', version: 1, progress: {} }))).toBe('errNotBackup')
+    expect(code(JSON.stringify({ app: 'fam', kind: 'progress', version: 0, progress: {} }))).toBe('errVersion')
+    expect(code(JSON.stringify({ app: 'fam', kind: 'progress', version: 99, progress: {} }))).toBe('errNewer')
+    expect(code(JSON.stringify({ app: 'fam', kind: 'progress', version: 1 }))).toBe('errNoProgress')
+    expect(code('x'.repeat(MAX_BACKUP_BYTES + 1))).toBe('errTooBig')
   })
 })

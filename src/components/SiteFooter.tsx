@@ -1,3 +1,5 @@
+import { useLang } from '../hooks/useLang.ts'
+
 interface Props {
   onAbout: () => void
   onDonate: () => void
@@ -5,13 +7,14 @@ interface Props {
 
 /** "Giới thiệu và nguồn" and "Ủng hộ", at the bottom of every page (pushed down on short pages). */
 export function SiteFooter({ onAbout, onDonate }: Props) {
+  const { m } = useLang()
   return (
-    <nav className="site-footer" aria-label="Thông tin">
+    <nav className="site-footer" aria-label={m.footer.nav}>
       <button className="btn link" onClick={onAbout}>
-        Giới thiệu và nguồn
+        {m.footer.about}
       </button>
       <button className="btn" onClick={onDonate}>
-        Ủng hộ
+        {m.footer.donate}
       </button>
     </nav>
   )

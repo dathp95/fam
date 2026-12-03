@@ -1,5 +1,6 @@
 import { assetUrl } from '../lib/catalog.ts'
 import { memo, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { useLang } from '../hooks/useLang.ts'
 import { useListenPlayer } from '../hooks/useListenPlayer.ts'
 import {
   activeSentenceIndex,
@@ -17,7 +18,7 @@ import {
   SPEEDS,
   type ListenPrefs,
 } from '../lib/listen.ts'
-import { afterEnd, type AfterEnd, makeOrder, modeFor, modeOf, MODE_LABEL, nextMode, positionOf, settingsOf, stepPosition } from '../lib/playlist.ts'
+import { afterEnd, type AfterEnd, makeOrder, modeFor, modeOf, nextMode, positionOf, settingsOf, stepPosition } from '../lib/playlist.ts'
 import { shadowPauseMs, shadowStep } from '../lib/shadow.ts'
 import { availableSubLangs, subLabel, subShort, subText } from '../lib/subtitles.ts'
 import { BackIcon, LineIcon } from './icons.tsx'
@@ -63,6 +64,7 @@ const reducedMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce
 const inBackground = (): boolean => document.visibilityState === 'hidden'
 
 export function Listen({ queue, index, source, startAt, resolveSource, onFinished, onPosition, onBack, theme, onToggleTheme, celebrating }: Props) {
+  const { m: t } = useLang()
   const [prefs, setPrefs] = useState<ListenPrefs>(loadListenPrefs)
   // A list starts playing at once; a single lesson waits for the play button (browsers may block autoplay).
   const [current, setCurrent] = useState<Current>({ lesson: queue[index], source, startAt, autoPlay: queue.length > 1 })
@@ -142,7 +144,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       if (inBackground() && next.kind === 'static') handOff(assetUrl(next.audioUrl))
       const src = await resolveSource(next)
       if (src === undefined) {
-        setQueueError(`Không mở được "${next.title}".`)
+        setQueueError(t.listen.openFailed(next.title))
         return
       }
       setQueueError('')
@@ -153,7 +155,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       setCurrent({ lesson: next, source: src, startAt: 0, autoPlay: true })
       window.scrollTo(0, 0)
     },
-    [queue, resolveSource, userMoved, handOff],
+    [queue, resolveSource, userMoved, handOff, t],
   )
 
   useEffect(() => {
@@ -464,15 +466,15 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
 
   return (
     <div className="stack listen">
-      <div className="listen-prefs" role="group" aria-label="Phụ đề và hẹn giờ">
-        <button className="btn icon back-btn" aria-label="Về danh sách" title="Về danh sách" onClick={onBack}>
+      <div className="listen-prefs" role="group" aria-label={t.listen.prefsGroup}>
+        <button className="btn icon back-btn" aria-label={t.listen.back} title={t.listen.back} onClick={onBack}>
           <BackIcon />
         </button>
         <button
           className="btn chip"
           aria-pressed={prefs.showText}
-          aria-label="Phụ đề English"
-          title="Phụ đề English"
+          aria-label={t.listen.subEnglish}
+          title={t.listen.subEnglish}
           onClick={() => updatePrefs({ showText: !prefs.showText })}
         >
           EN
@@ -484,8 +486,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
               key={code}
               className="btn chip"
               aria-pressed={on}
-              aria-label={`Phụ đề ${subLabel(code)}`}
-              title={`Phụ đề ${subLabel(code)}`}
+              aria-label={t.listen.sub(t.listen.langLabel(code, subLabel(code)))}
+              title={t.listen.sub(t.listen.langLabel(code, subLabel(code)))}
               onClick={() => updatePrefs(on ? { showSub: false } : { subLang: code, showSub: true })}
             >
               {subShort(code)}
@@ -494,8 +496,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
         })}
         <button
           className="theme-toggle"
-          aria-label={theme === 'dark' ? 'Chuyển sang giao diện sáng' : 'Chuyển sang giao diện tối'}
-          title={theme === 'dark' ? 'Giao diện sáng' : 'Giao diện tối'}
+          aria-label={theme === 'dark' ? t.top.themeToLight : t.top.themeToDark}
+          title={theme === 'dark' ? t.listen.themeTitleToLight : t.listen.themeTitleToDark}
           onClick={onToggleTheme}
         >
           <span aria-hidden="true">{theme === 'dark' ? '☀️' : '🌕'}</span>
@@ -507,8 +509,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             aria-pressed={sleep !== null}
             aria-haspopup="listbox"
             aria-expanded={sleepOpen}
-            aria-label={sleep ? `Hẹn giờ tắt: còn ${formatCountdown(sleepLeft)}` : 'Hẹn giờ tắt'}
-            title="Hẹn giờ tắt"
+            aria-label={sleep ? t.listen.sleepLeft(formatCountdown(sleepLeft)) : t.listen.sleep}
+            title={t.listen.sleep}
             onClick={() => setSleepOpen((o) => !o)}
           >
             <ClockIcon />
@@ -532,7 +534,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
         <h2>{lesson.title}</h2>
         {queue.length > 1 && (
           <span className="muted">
-            Bài {pos + 1}/{queue.length}
+            {t.listen.position(pos + 1, queue.length)}
           </span>
         )}
       </div>
@@ -545,9 +547,9 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
 
       {player.failed && (
         <p className="err" role="alert">
-          Không phát được audio của bài này.{' '}
+          {t.listen.audioFailed}{' '}
           <button className="btn" onClick={player.retry}>
-            Thử lại
+            {t.listen.retry}
           </button>
         </p>
       )}
@@ -570,12 +572,12 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       </ol>
 
       {showJump && active >= 0 && (
-        <button className="btn primary jump-btn" aria-label="Về câu đang phát" title="Về câu đang phát" onClick={backToActive}>
+        <button className="btn primary jump-btn" aria-label={t.listen.jump} title={t.listen.jump} onClick={backToActive}>
           <LocateIcon />
         </button>
       )}
 
-      <div className="listen-bar" role="group" aria-label="Điều khiển phát">
+      <div className="listen-bar" role="group" aria-label={t.listen.controls}>
         {speedOpen && (
           <SpeedMenu
             rate={prefs.rate}
@@ -590,7 +592,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
           <SpeedMenu
             rate={prefs.shadowFactor}
             values={SHADOW_FACTORS}
-            label="Thời gian nói theo (gấp mấy lần độ dài câu)"
+            label={t.listen.shadowFactor}
             menuId="shadow"
             end
             onPick={(factor) => {
@@ -605,11 +607,11 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             <MicIcon />
             {waiting ? (
               <>
-                <span>Nói theo</span>
+                <span>{t.listen.shadowSay}</span>
                 <i key={waiting.at} style={{ animationDuration: `${waiting.ms}ms` }} />
               </>
             ) : (
-              <span className="muted">Shadow: nghe rồi nói theo</span>
+              <span className="muted">{t.listen.shadow}</span>
             )}
           </div>
         )}
@@ -620,8 +622,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
               data-menu="speed"
               aria-haspopup="listbox"
               aria-expanded={speedOpen}
-              aria-label={`Tốc độ phát ${formatRate(prefs.rate)}`}
-              title="Tốc độ phát"
+              aria-label={t.listen.speedAria(formatRate(prefs.rate))}
+              title={t.listen.speed}
               onClick={() => {
                 setShadowOpen(false)
                 setSpeedOpen((o) => !o)
@@ -629,7 +631,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             >
               {formatRate(prefs.rate)}
             </button>
-            <ControlButton small label={`Chế độ phát: ${MODE_LABEL[mode]}`} pressed={mode !== 'off'} onClick={cycleMode}>
+            <ControlButton small label={t.listen.mode(t.mode[mode])} pressed={mode !== 'off'} onClick={cycleMode}>
               {mode === 'shuffle' ? <ShuffleIcon /> : <RepeatIcon one={mode === 'one'} />}
             </ControlButton>
           </div>
@@ -640,8 +642,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             max={total || 1}
             step={0.1}
             value={Math.min(time, total || 1)}
-            aria-label="Vị trí phát"
-            aria-valuetext={`${formatDuration(time)} trên ${formatDuration(total)}`}
+            aria-label={t.listen.seek}
+            aria-valuetext={t.listen.seekValue(formatDuration(time), formatDuration(total))}
             // Only shows the position: it cannot be dragged (jump with the sentences and the 5 s buttons).
             readOnly
             tabIndex={-1}
@@ -654,8 +656,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
               aria-haspopup="listbox"
               aria-expanded={shadow && shadowOpen}
               disabled={!shadow}
-              aria-label={`Thời gian nói theo: ${formatRate(prefs.shadowFactor)} độ dài câu`}
-              title="Thời gian nói theo (gấp mấy lần độ dài câu)"
+              aria-label={t.listen.shadowFactorAria(formatRate(prefs.shadowFactor))}
+              title={t.listen.shadowFactor}
               onClick={() => {
                 setSpeedOpen(false)
                 setShadowOpen((o) => !o)
@@ -665,7 +667,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             </button>
             <ControlButton
               small
-              label="Shadow: nghe rồi nói theo"
+              label={t.listen.shadow}
               pressed={shadow}
               onClick={() => {
                 setShadow(!shadow)
@@ -680,29 +682,29 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
         <div className="listen-controls">
           {/* With a list the previous / next buttons move between lessons, otherwise between sentences. */}
           {queue.length > 1 ? (
-            <ControlButton label="Bài trước" disabled={!canStep(-1)} onClick={() => queueHandlers.current.goStep(-1)}>
+            <ControlButton label={t.listen.prevLesson} disabled={!canStep(-1)} onClick={() => queueHandlers.current.goStep(-1)}>
               <Icon d="M6 5h2v14H6zM20 5v14L9 12z" />
             </ControlButton>
           ) : (
-            <ControlButton label="Câu trước" onClick={goPrevious}>
+            <ControlButton label={t.listen.prevSentence} onClick={goPrevious}>
               <Icon d="M6 5h2v14H6zM20 5v14L9 12z" />
             </ControlButton>
           )}
-          <ControlButton label="Lùi 5 giây" onClick={() => skip(-5)}>
+          <ControlButton label={t.listen.back5} onClick={() => skip(-5)}>
             <SkipIcon forward={false} />
           </ControlButton>
-          <ControlButton label={playing ? 'Tạm dừng' : 'Phát'} big onClick={toggle}>
+          <ControlButton label={playing ? t.listen.pause : t.listen.play} big onClick={toggle}>
             {playing ? <Icon d="M7 5h4v14H7zM13 5h4v14h-4z" /> : <Icon d="M8 5v14l11-7z" />}
           </ControlButton>
-          <ControlButton label="Tiến 5 giây" onClick={() => skip(5)}>
+          <ControlButton label={t.listen.fwd5} onClick={() => skip(5)}>
             <SkipIcon forward />
           </ControlButton>
           {queue.length > 1 ? (
-            <ControlButton label="Bài sau" disabled={!canStep(1)} onClick={() => queueHandlers.current.goStep(1)}>
+            <ControlButton label={t.listen.nextLesson} disabled={!canStep(1)} onClick={() => queueHandlers.current.goStep(1)}>
               <Icon d="M16 5h2v14h-2zM4 5v14l11-7z" />
             </ControlButton>
           ) : (
-            <ControlButton label="Câu sau" onClick={goNext}>
+            <ControlButton label={t.listen.nextSentence} onClick={goNext}>
               <Icon d="M16 5h2v14h-2zM4 5v14l11-7z" />
             </ControlButton>
           )}
@@ -852,27 +854,28 @@ const SentenceRow = memo(function SentenceRow({
   onPlay: (index: number) => void
   onToggleReveal: (index: number) => void
 }) {
+  const { m: t } = useLang()
   const text = showText || revealed
   const translated = showSub || revealed
   // The eye only matters when something of this sentence is hidden by the switches.
   const canReveal = !showText || (!showSub && !!sub)
   return (
     <li className={`sentence-row${active ? ' active' : ''}`} data-active={active} aria-current={active ? 'true' : undefined}>
-      <button className="replay" aria-label={`Nghe câu ${index + 1}`} title="Nghe câu này" onClick={() => onPlay(index)}>
+      <button className="replay" aria-label={t.listen.playSentence(index + 1)} title={t.listen.playSentenceTitle} onClick={() => onPlay(index)}>
         ↺
       </button>
       <button className="sentence-text" onClick={() => onPlay(index)} tabIndex={-1}>
         {text && <span className="en">{sentence.text}</span>}
         {translated && sub && <span className="vi">{sub}</span>}
         {/* The "Câu n" label only stands in when no text and no subtitle is shown. */}
-        {!text && !(translated && sub) && <span className="en muted">Câu {index + 1}</span>}
+        {!text && !(translated && sub) && <span className="en muted">{t.listen.sentenceN(index + 1)}</span>}
       </button>
       {canReveal && (
         <button
           className="eye"
-          aria-label={revealed ? `Ẩn phụ đề câu ${index + 1}` : `Hiện phụ đề câu ${index + 1}`}
+          aria-label={t.listen.reveal(revealed, index + 1)}
           aria-pressed={revealed}
-          title={revealed ? 'Ẩn phụ đề câu này' : 'Hiện phụ đề câu này'}
+          title={t.listen.revealTitle(revealed)}
           onClick={() => onToggleReveal(index)}
         >
           <EyeIcon off={revealed} />
@@ -898,7 +901,7 @@ function SpeedMenu({
   onPick,
   onClose,
   values = SPEEDS,
-  label = 'Tốc độ phát',
+  label,
   menuId = 'speed',
   end = false,
 }: {
@@ -913,6 +916,7 @@ function SpeedMenu({
   /** Open against the right edge (for a button on the right). */
   end?: boolean
 }) {
+  const { m: t } = useLang()
   const ref = useRef<HTMLDivElement>(null)
   const closeRef = useRef(onClose)
   useEffect(() => {
@@ -937,7 +941,7 @@ function SpeedMenu({
     }
   }, [menuId])
   return (
-    <div className={`speed-menu${end ? ' end' : ''}`} role="listbox" aria-label={label} ref={ref}>
+    <div className={`speed-menu${end ? ' end' : ''}`} role="listbox" aria-label={label ?? t.listen.speed} ref={ref}>
       {[...values].reverse().map((r) => (
         <button key={r} role="option" aria-selected={r === rate} className={r === rate ? 'on' : ''} onClick={() => onPick(r)}>
           {formatRate(r)}
@@ -949,6 +953,7 @@ function SpeedMenu({
 
 /** The sleep timer choices: off, or listen for 5 / 10 / 15… more minutes. */
 function SleepMenu({ minutes, onPick, onClose }: { minutes: number | null; onPick: (minutes: number | null) => void; onClose: () => void }) {
+  const { m: t } = useLang()
   const ref = useRef<HTMLDivElement>(null)
   const closeRef = useRef(onClose)
   useEffect(() => {
@@ -970,13 +975,13 @@ function SleepMenu({ minutes, onPick, onClose }: { minutes: number | null; onPic
     }
   }, [])
   return (
-    <div className="sleep-menu" role="listbox" aria-label="Hẹn giờ tắt" ref={ref}>
+    <div className="sleep-menu" role="listbox" aria-label={t.listen.sleep} ref={ref}>
       <button role="option" aria-selected={minutes === null} className={minutes === null ? 'on' : ''} onClick={() => onPick(null)}>
-        Tắt hẹn giờ
+        {t.listen.sleepOff}
       </button>
-      {SLEEP_MINUTES.map((m) => (
-        <button key={m} role="option" aria-selected={m === minutes} className={m === minutes ? 'on' : ''} onClick={() => onPick(m)}>
-          {m} phút
+      {SLEEP_MINUTES.map((min) => (
+        <button key={min} role="option" aria-selected={min === minutes} className={min === minutes ? 'on' : ''} onClick={() => onPick(min)}>
+          {t.listen.minutes(min)}
         </button>
       ))}
     </div>

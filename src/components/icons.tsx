@@ -118,6 +118,42 @@ export const PlayIcon = ({ size = 24 }: IconProps) => (
   </svg>
 )
 
+/** Points of a five-pointed star centred on (cx, cy), one tip up. */
+const starPoints = (cx: number, cy: number, outer: number, inner: number): string =>
+  Array.from({ length: 10 }, (_, k) => {
+    const r = k % 2 === 0 ? outer : inner
+    const a = -Math.PI / 2 + (k * Math.PI) / 5
+    return `${(cx + r * Math.cos(a)).toFixed(2)},${(cy + r * Math.sin(a)).toFixed(2)}`
+  }).join(' ')
+
+/** A round flag: Vietnam (red, yellow star) or the United Kingdom (Union Jack). Decorative: the button carries the label. */
+export const FlagIcon = ({ lang, size = 28 }: { lang: 'vi' | 'en'; size?: number }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+    <defs>
+      <clipPath id={`flag-round-${lang}`}>
+        <circle cx="12" cy="12" r="11" />
+      </clipPath>
+    </defs>
+    <g clipPath={`url(#flag-round-${lang})`}>
+      {lang === 'vi' ? (
+        <>
+          <rect width="24" height="24" fill="#da251d" />
+          <polygon points={starPoints(12, 12.6, 6.6, 2.6)} fill="#ffff00" />
+        </>
+      ) : (
+        <>
+          <rect width="24" height="24" fill="#012169" />
+          <path d="M0 0 24 24M24 0 0 24" stroke="#ffffff" strokeWidth="4.8" />
+          <path d="M0 0 24 24M24 0 0 24" stroke="#c8102e" strokeWidth="1.6" />
+          <path d="M12 0v24M0 12h24" stroke="#ffffff" strokeWidth="6.4" />
+          <path d="M12 0v24M0 12h24" stroke="#c8102e" strokeWidth="3.6" />
+        </>
+      )}
+    </g>
+    <circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" strokeOpacity="0.25" />
+  </svg>
+)
+
 /** Skip to the next one ("Bỏ qua"). */
 export const SkipNextIcon = ({ size }: IconProps) => (
   <LineIcon size={size}>

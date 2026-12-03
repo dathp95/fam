@@ -1,4 +1,5 @@
 import { useEffect, useRef } from 'react'
+import { useLang } from '../hooks/useLang.ts'
 import type { MediaLesson, StaticLesson } from '../lib/types.ts'
 import { loadVocabRead, saveVocabRead, withVocabRead } from '../lib/vocabRead.ts'
 import { BackIcon, HeadphonesIcon } from './icons.tsx'
@@ -9,6 +10,7 @@ import { BackIcon, HeadphonesIcon } from './icons.tsx'
  * as read (the book button on the card turns green).
  */
 export function Vocab({ lesson, onBack, onListen }: { lesson: StaticLesson | MediaLesson; onBack: () => void; onListen: () => void }) {
+  const { m } = useLang()
   const vocab = lesson.vocab ?? []
   const end = useRef<HTMLDivElement>(null)
   useEffect(() => {
@@ -35,21 +37,21 @@ export function Vocab({ lesson, onBack, onListen }: { lesson: StaticLesson | Med
   return (
     <div className="stack vocab-screen">
       <div className="vocab-head">
-        <button className="btn icon" onClick={onBack} aria-label="Về danh sách" title="Về danh sách">
+        <button className="btn icon" onClick={onBack} aria-label={m.vocab.back} title={m.vocab.back}>
           <BackIcon />
         </button>
         <div className="vocab-title">
-          <h2>Từ vựng</h2>
+          <h2>{m.vocab.title}</h2>
           <span className="muted">
-            {lesson.title} · {vocab.length} từ
+            {m.vocab.count(lesson.title, vocab.length)}
           </span>
         </div>
-        <button className="btn primary icon" onClick={onListen} aria-label={`Nghe: ${lesson.title}`} title="Nghe">
+        <button className="btn primary icon" onClick={onListen} aria-label={`${m.vocab.listen}: ${lesson.title}`} title={m.vocab.listen}>
           <HeadphonesIcon />
         </button>
       </div>
-      {vocab.length === 0 && <p className="muted">Bài này chưa có từ vựng.</p>}
-      <section className="card vocab" aria-label={`Từ vựng của ${lesson.title}`}>
+      {vocab.length === 0 && <p className="muted">{m.vocab.none}</p>}
+      <section className="card vocab" aria-label={m.vocab.ofLesson(lesson.title)}>
         <dl>
           {vocab.map((v, i) => (
             <div key={i}>

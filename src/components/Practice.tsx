@@ -1,4 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from 'react'
+import { useLang } from '../hooks/useLang.ts'
 import { useSegmentPlayer } from '../hooks/useSegmentPlayer.ts'
 import { useVisualViewport } from '../hooks/useVisualViewport.ts'
 import { HINT_PENALTY, maskHint, scoreAnswer, type ScoreResult } from '../lib/diff.ts'
@@ -62,6 +63,7 @@ export function Practice({
   onSave,
   onRestart,
 }: Props) {
+  const { m } = useLang()
   const lang = getLanguage(lesson.langId)
   const player = useSegmentPlayer(source)
   /** The device voice is reading the sentence (lessons without audio). */
@@ -121,7 +123,7 @@ export function Practice({
       setSpeaking(true)
       if (!speak(sentence.text, lang.tts, rate, () => setSpeaking(false))) {
         setSpeaking(false)
-        setMsg('Trình duyệt này không hỗ trợ đọc giọng nói.')
+        setMsg(m.practice.noSpeech)
       }
     } else {
       const s = lesson.sentences[i]
@@ -138,7 +140,7 @@ export function Practice({
   function check() {
     const user = lang.tokenize(answer)
     if (!user.length) {
-      setMsg('Hãy gõ những gì bạn nghe được trước.')
+      setMsg(m.practice.typeFirst)
       return
     }
     const res = scoreAnswer(ref, user, hints)
@@ -249,8 +251,8 @@ export function Practice({
     return () => document.removeEventListener('keydown', onKey)
   }, [menuOpen])
 
-  const hintLabel = `Gợi ý (trừ ${HINT_PENALTY} điểm)`
-  const shortcutHint = `Phím tắt: ${formatShortcut(shortcut)}`
+  const hintLabel = m.practice.hint(HINT_PENALTY)
+  const shortcutHint = m.practice.shortcut(formatShortcut(shortcut))
   const style = viewport
     ? ({ '--vvh': `${viewport.height}px`, '--vv-top': `${viewport.top}px` } as CSSProperties)
     : undefined
@@ -263,12 +265,12 @@ export function Practice({
     <div
       className="practice-result"
       role="group"
-      aria-label={plain ? `Kết quả: ${shown.res.score} điểm` : `Kết quả: ${shown.res.score} điểm, cộng ${shown.xp} XP`}
+      aria-label={plain ? m.practice.resultAria(shown.res.score) : m.practice.resultAriaXp(shown.res.score, shown.xp)}
     >
       <div className={`practice-score${verdict.pass ? '' : ' low'}`}>
         <b>{shown.res.score}</b>
         <span>
-          {verdict.label}
+          {verdict.pass ? m.practice.pass : m.practice.fail}
           {!plain && (
             <>
               {' '}
@@ -277,7 +279,7 @@ export function Practice({
           )}
         </span>
       </div>
-      <div className="diff" aria-label="So sánh từng từ">
+      <div className="diff" aria-label={m.practice.compare}>
         {shown.res.ops.map(([kind, word], k) => (
           <span key={k} className={`w ${kind}`}>
             {word}
@@ -292,7 +294,7 @@ export function Practice({
       <header className="practice-top">
         <button
           className="icon-btn"
-          aria-label="Thoát"
+          aria-label={m.practice.quit}
           onClick={() => {
             stopAll()
             inputRef.current?.blur()
@@ -302,13 +304,13 @@ export function Practice({
           ✕
         </button>
         <span className="practice-title">{lesson.title}</span>
-        <span className="practice-count" aria-label={`Câu ${i + 1} trên ${n}`}>
+        <span className="practice-count" aria-label={m.practice.count(i + 1, n)}>
           {i + 1} / {n}
         </span>
         <button
           ref={menuButtonRef}
           className="icon-btn"
-          aria-label="Xem tiến độ"
+          aria-label={m.practice.progress}
           aria-haspopup="dialog"
           aria-expanded={menuOpen}
           onClick={() => setMenuOpen((o) => !o)}
@@ -318,7 +320,7 @@ export function Practice({
         {menuOpen && (
           <>
             <div className="practice-backdrop" onClick={() => setMenuOpen(false)} />
-            <div className="practice-menu" role="dialog" aria-label="Tiến độ của bạn">
+            <div className="practice-menu" role="dialog" aria-label={m.practice.progressDialog}>
               <ProgressStats progress={progress} />
               {onRestart && (
                 <button
@@ -329,7 +331,7 @@ export function Practice({
                     onRestart()
                   }}
                 >
-                  Chép lại từ đầu
+                  {m.practice.restart}
                 </button>
               )}
             </div>
@@ -351,7 +353,7 @@ export function Practice({
         }}
       >
         <div className="practice-controls">
-          <button className="btn primary play-btn" onClick={replay} aria-label={playing ? 'Đang phát câu' : 'Phát câu'} title={shortcutHint}>
+          <button className="btn primary play-btn" onClick={replay} aria-label={playing ? m.practice.playing : m.practice.play} title={shortcutHint}>
             {playing ? <PlayingIcon /> : <PlayIcon />}
           </button>
           <button
@@ -360,7 +362,7 @@ export function Practice({
               setSpeed(toggleSpeed)
               inputRef.current?.focus()
             }}
-            aria-label={`Tốc độ phát ${speedLabel(speed)}, bấm để đổi`}
+            aria-label={m.practice.speedAria(speedLabel(speed))}
           >
             {speedLabel(speed)}
           </button>
@@ -385,8 +387,8 @@ export function Practice({
           ref={inputRef}
           className={done ? 'is-hidden' : undefined}
           rows={2}
-          aria-label="Gõ lại câu bạn nghe được"
-          placeholder="Gõ những gì bạn nghe được…"
+          aria-label={m.practice.inputLabel}
+          placeholder={m.practice.inputPlaceholder}
           autoComplete="off"
           autoCapitalize="off"
           spellCheck={false}
@@ -405,7 +407,7 @@ export function Practice({
           }}
         />
         {done && (
-          <div className="practice-reveal" role="group" aria-label="Câu đúng và phụ đề">
+          <div className="practice-reveal" role="group" aria-label={m.practice.revealGroup}>
             <b>{sentence.text}</b>
             {'subs' in sentence && sentence.subs && Object.values(sentence.subs).map((s, k) => <span key={k}>{s}</span>)}
           </div>
@@ -418,17 +420,17 @@ export function Practice({
 
         {/* One button row for both states: same buttons, same place; only the labels and actions change. */}
         <div className="practice-buttons">
-          <button className="btn icon" onClick={done ? retry : skip} aria-label={done ? 'Làm lại' : 'Bỏ qua'} title={done ? 'Làm lại' : 'Bỏ qua (xem đáp án)'}>
+          <button className="btn icon" onClick={done ? retry : skip} aria-label={done ? m.practice.retry : m.practice.skip} title={done ? m.practice.retry : m.practice.skipTitle}>
             {done ? <UndoIcon /> : <SkipNextIcon />}
           </button>
-          <button className="btn icon" onClick={replay} title={shortcutHint} aria-label={playing ? 'Đang phát câu' : 'Nghe lại'}>
+          <button className="btn icon" onClick={replay} title={shortcutHint} aria-label={playing ? m.practice.playing : m.practice.replay}>
             {playing ? <PlayingIcon /> : <SpeakerIcon />}
           </button>
           <button
             className="btn primary icon"
             onClick={done ? next : check}
-            aria-label={done ? (last ? 'Hoàn thành' : 'Tiếp') : 'Kiểm tra'}
-            title={done ? (last ? 'Hoàn thành' : 'Tiếp') : 'Kiểm tra'}
+            aria-label={done ? (last ? m.practice.finish : m.practice.next) : m.practice.check}
+            title={done ? (last ? m.practice.finish : m.practice.next) : m.practice.check}
           >
             {done ? last ? <CheckAllIcon /> : <ArrowRightIcon /> : <CheckIcon />}
           </button>

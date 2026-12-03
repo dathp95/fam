@@ -71,3 +71,16 @@ Bài học chung: với phát nền trên iOS, mọi bước nối hai bài ph�
 ## Hủy một tính năng: xóa theo lớp, giữ lại phần dùng chung
 
 Khi hủy dự án tranh, phần ghép tranh dính vào nhiều lớp: dữ liệu, bộ nạp, tiến độ người dùng, giao diện (tab, thẻ, màn hình), service worker, test, tài liệu. Thứ tự đỡ rối: (1) tìm những hàm dùng chung nằm lẫn trong file của tính năng (ở đây `shuffle` của chế độ nghe ngẫu nhiên nằm trong `pictures.ts`) và chuyển ra file riêng trước; (2) xóa file và dữ liệu; (3) để trình biên dịch (`tsc -b`) dẫn đường sửa từng chỗ còn tham chiếu, rồi dọn mã chết mà nó báo "declared but never read"; (4) sửa test cho đúng hành vi mới, đừng xóa test chung chỉ vì nó nằm cạnh test của tính năng; (5) dọn CSS, service worker, README và TASKS. Dữ liệu cũ trong máy người dùng (khóa `picture`, `album` trong tiến độ) không cần di chuyển: bộ đọc bỏ qua trường lạ, lần lưu sau là mất hẳn; chỉ cần có một test khẳng định điều đó.
+
+## Đa ngôn ngữ giao diện: chốt trước, gom chữ một chỗ, kiểm bằng máy
+
+Yêu cầu "thêm cờ VN/EN và làm tiếng Anh cho đúng" có ba chỗ chủ dự án phải quyết (cờ Anh hay Mỹ, có dịch màn admin không, lần đầu mở theo ngôn ngữ nào). Đã hỏi trước khi viết mã nên không phải làm lại: với việc lớn có nhiều lựa chọn thì hỏi trước, đừng đoán.
+
+Cách làm và các bẫy gặp phải:
+- Gom mọi chữ của người học vào một file (`messages.ts`) với hai đối tượng cùng kiểu (`en: typeof vi`): thêm chữ ở một bên mà quên bên kia thì `tsc` báo ngay. Thêm test so "hình dạng" của hai bên để chắc.
+- Hàm chữ có hai nhánh (ví dụ `on ? 'A' : 'B'`) bị TypeScript suy ra kiểu chữ cố định ('A' | 'B'), nên bản tiếng Anh không gán được: khai báo kiểu trả về `string`.
+- Chữ sinh ra lúc sự kiện xảy ra (lời chúc mừng sau khi nghe xong) mà lưu thành chuỗi thì đổi ngôn ngữ không đổi theo: lưu đầu vào (`count`, `levelUp`, số ngẫu nhiên `pick`) rồi dịch lúc hiển thị.
+- Lỗi trả về từ hàm thuần (đọc file sao lưu) nên trả mã (`errNotJson`...) chứ không trả câu tiếng Việt, để màn hình chọn câu theo ngôn ngữ; giữ cả câu cũ để test cũ vẫn dùng được.
+- File vừa có hook vừa có component làm cảnh báo fast refresh: tách hook/context ra `.ts`, component ra `.tsx`.
+- Kiểm bằng máy, không bằng mắt: một đoạn quét DOM ở chế độ tiếng Anh tìm ký tự có dấu trong chữ, `aria-label`, `title`, `placeholder` (bỏ qua nội dung bài) tìm ra các chỗ sót như nhãn "Tiếng Việt subtitles".
+- Chủ dự án muốn nhớ lâu dài mọi lần "bảo sửa" nên mỗi sửa đổi đều ghi vào file này.

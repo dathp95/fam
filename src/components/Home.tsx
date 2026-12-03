@@ -1,5 +1,7 @@
 import { useState, type FormEvent } from 'react'
 import { useKept } from '../hooks/useKept.ts'
+import { useLang } from '../hooks/useLang.ts'
+import type { Messages } from '../lib/messages.ts'
 import type { LoadedCatalog } from '../lib/catalog.ts'
 import { currentLesson, defaultTab, nextSort, orderedLessons, recentLessons, sortByLessonOrder, stepTab, tabsFor, type HomeTab, type SortOrder } from '../lib/homeTabs.ts'
 import { checkPassword, isClosed, listFolders, loadUnlocked, lessonsInFolder, openLessons, saveUnlocked } from '../lib/folders.ts'
@@ -91,6 +93,7 @@ export function Home({
   folder: folderFilter,
   onFolder: setFolderFilter,
 }: Props) {
+  const { m } = useLang()
   const tabs = tabsFor(dictation)
   // Listening: the folder picked in the Menu tab (null = every open folder), and the folders unlocked on this device.
   const [favorites, setFavorites] = useState<Favorites>(loadFavorites)
@@ -303,17 +306,17 @@ export function Home({
 
   const catalogList = (
     <div className="stack" id={CATALOG_SECTION_ID}>
-      {catalog === null && <p className="status">Đang tải bài có sẵn…</p>}
-      {catalog?.error && <p className="muted">{catalog.error}</p>}
+      {catalog === null && <p className="status">{m.home.loadingLessons}</p>}
+      {catalog?.error && <p className="muted">{m.home.loadError}</p>}
       {catalog && !catalog.error && levels.length === 0 && (
         <p className="muted">
           {listenHalf
-            ? 'Không có bài nào đang nghe dở khớp với bộ lọc.'
+            ? m.home.noHalf
             : listenFav
-            ? 'Chưa có bài yêu thích nào khớp. Bấm ngôi sao nhỏ ở đầu tên bài để đánh dấu.'
+            ? m.home.noFavorite
             : query.trim()
-              ? `Không tìm thấy bài nào với "${query.trim()}".`
-              : 'Chưa có bài có sẵn.'}
+              ? m.home.noMatch(query.trim())
+              : m.home.noLessons}
         </p>
       )}
       {levels.map((g) => (
@@ -378,11 +381,11 @@ export function Home({
   // Every lesson that can be listened to, in the order the lists show them.
   const listenable: (StaticLesson | MediaLesson)[] = [...(dictation ? orderedLessons(catalog?.lessons ?? []) : levels.flatMap((g) => g.lessons)), ...shownMine]
   const canSearch = !dictation && catalog !== null && catalog.lessons.length > 3
-  const listenSearch = searchUi(listenOpen, query, setListenOpen, setQuery)
+  const listenSearch = searchUi(listenOpen, query, setListenOpen, setQuery, m.tools)
   const recent = recentLessons<StaticLesson | MediaLesson>([...openLessons(catalog?.lessons ?? [], defs, unlocked), ...userLessons], progress.listens)
   // The Nghe tab and the Gần đây tab each have their own selection, like their own search.
-  const listenSelect = selectUi(listenable, selecting, setSelecting, selected, setSelected, onListenMany)
-  const recentSelect = selectUi(recent, recentSelecting, setRecentSelecting, recentSelected, setRecentSelected, onListenMany)
+  const listenSelect = selectUi(listenable, selecting, setSelecting, selected, setSelected, onListenMany, m.tools)
+  const recentSelect = selectUi(recent, recentSelecting, setRecentSelecting, recentSelected, setRecentSelected, onListenMany, m.tools)
 
 
   return (
@@ -390,7 +393,7 @@ export function Home({
       <div
         className="tabs"
         role="tablist"
-        aria-label="Màn hình chính"
+        aria-label={m.tabs.nav}
         onKeyDown={(e) => {
           if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return
           e.preventDefault()
@@ -407,8 +410,8 @@ export function Home({
             aria-selected={tab === t.id}
             aria-controls="home-panel"
             tabIndex={tab === t.id ? 0 : -1}
-            aria-label={t.label}
-            title={t.label}
+            aria-label={m.tabs[t.id as keyof typeof m.tabs]}
+            title={m.tabs[t.id as keyof typeof m.tabs]}
             onClick={() => onTab(t.id)}
           >
             {dictation ? t.label : <TabIcon id={t.id} />}
@@ -419,9 +422,9 @@ export function Home({
       <div className="stack" id="home-panel" role="tabpanel" aria-labelledby={`tab-${tab}`}>
         {tab === 'learning' && (
           <>
-            {catalog === null && <p className="status">Đang tải…</p>}
-            {catalog?.error && <p className="muted">{catalog.error}</p>}
-            {catalog && !catalog.error && !current && <p className="muted">Chưa có bài có sẵn.</p>}
+            {catalog === null && <p className="status">{m.home.loading}</p>}
+            {catalog?.error && <p className="muted">{m.home.loadError}</p>}
+            {catalog && !catalog.error && !current && <p className="muted">{m.home.noLessons}</p>}
             {current && rowFor(current)}
           </>
         )}
@@ -432,7 +435,7 @@ export function Home({
               <div className="home-tools">
               <div className="row tools-row">
                 {!dictation && activeFolder && (
-                  <button className="btn chip" aria-label={`Thư mục ${activeFolder}, quay lại Menu`} title={`Quay lại Menu (${activeFolder})`} onClick={() => closeFolder()}>
+                  <button className="btn chip" aria-label={m.home.folderBackAria(activeFolder)} title={m.home.folderBackTitle(activeFolder)} onClick={() => closeFolder()}>
                     <BackIcon size={18} />
                   </button>
                 )}
@@ -454,8 +457,8 @@ export function Home({
 
         {tab === 'menu' && (
           <>
-            {catalog === null && <p className="status">Đang tải…</p>}
-            {catalog && folders.length === 0 && <p className="muted">Chưa có thư mục nào.</p>}
+            {catalog === null && <p className="status">{m.home.loading}</p>}
+            {catalog && folders.length === 0 && <p className="muted">{m.home.noFolders}</p>}
             {onCreateFolder && (
               <form className="card folder-lock" onSubmit={(e) => void createFolder(e)}>
                 <input
@@ -518,20 +521,20 @@ export function Home({
                     <button
                       className="fav-mini"
                       aria-pressed={favorites.folders.includes(f.name)}
-                      aria-label={`${favorites.folders.includes(f.name) ? 'Bỏ yêu thích' : 'Yêu thích'}: ${f.name}`}
-                      title={favorites.folders.includes(f.name) ? 'Bỏ yêu thích' : 'Yêu thích (lên đầu danh sách)'}
+                      aria-label={`${m.home.favorite(favorites.folders.includes(f.name))}: ${f.name}`}
+                      title={m.home.favoriteTitle(favorites.folders.includes(f.name))}
                       onClick={() => changeFavorites(toggleFolder(favorites, f.name))}
                     >
                       <FavoriteIcon size={18} filled={favorites.folders.includes(f.name)} />
                     </button>
                     <button
                       className="folder-btn"
-                      aria-label={`${f.name}, ${f.count} bài${f.hidden ? ', đang ẩn với người học' : ''}${f.locked ? (closed ? ', có mật khẩu' : ', đã mở khóa') : ''}`}
+                      aria-label={`${m.home.folderAria(f.name, f.count, f.locked ? (closed ? 'closed' : 'open') : 'none')}${f.hidden ? ', đang ẩn với người học' : ''}`}
                       aria-expanded={closed ? asking === f.name : undefined}
                       onClick={() => pickFolder(f.name)}
                     >
                       <span className="folder-name">{f.name}</span>
-                      <span className="muted">{f.count} bài</span>
+                      <span className="muted">{m.home.lessonsCount(f.count)}</span>
                       {f.locked && !onSetFolderPassword && (closed ? <LockIcon /> : <UnlockIcon />)}
                     </button>
                     {onSetFolderHidden && (
@@ -598,15 +601,15 @@ export function Home({
                             setPassword(e.target.value)
                             setPasswordError(false)
                           }}
-                          aria-label={`Mật khẩu thư mục ${f.name}`}
-                          placeholder="Mật khẩu"
+                          aria-label={m.home.passwordFor(f.name)}
+                          placeholder={m.home.passwordPlaceholder}
                         />
-                        <button className="btn primary icon" type="submit" aria-label="Mở thư mục" title="Mở thư mục">
+                        <button className="btn primary icon" type="submit" aria-label={m.home.openFolder} title={m.home.openFolder}>
                           <CheckIcon />
                         </button>
                         {passwordError && (
                           <p className="err" role="alert">
-                            Sai mật khẩu.
+                            {m.home.wrongPassword}
                           </p>
                         )}
                       </form>
@@ -625,7 +628,7 @@ export function Home({
                 <div className="row tools-row">{recentSelect.button}</div>
               </div>
             )}
-            {recent.length === 0 && <p className="muted">Bạn chưa nghe bài nào. Chọn một bài ở tab "Nghe" để bắt đầu.</p>}
+            {recent.length === 0 && <p className="muted">{m.home.recentEmpty}</p>}
             {recent.map((l) => (
               <ListenCard
                 key={l.id}
@@ -661,13 +664,14 @@ export function Home({
 
 /** The gear that opens or closes the sort and search tools (select stays next to it); marked while a sort is on but folded away. */
 function ToolsButton({ open, active, onClick }: { open: boolean; active: boolean; onClick: () => void }) {
+  const { m } = useLang()
   return (
     <button
       className={`btn chip icon-chip${active && !open ? ' tools-on' : ''}`}
       aria-pressed={open}
       aria-expanded={open}
-      aria-label={open ? 'Đóng sắp xếp và tìm' : 'Sắp xếp và tìm bài'}
-      title={open ? 'Đóng' : 'Sắp xếp, tìm bài'}
+      aria-label={open ? m.tools.closeAria : m.tools.openAria}
+      title={open ? m.tools.closeTitle : m.tools.openTitle}
       onClick={onClick}
     >
       <SettingsIcon />
@@ -677,12 +681,13 @@ function ToolsButton({ open, active, onClick }: { open: boolean; active: boolean
 
 /** Show only the favourite lessons (the star in the tools). */
 function FavoriteFilter({ on, onClick }: { on: boolean; onClick: () => void }) {
+  const { m } = useLang()
   return (
     <button
       className="btn chip icon-chip"
       aria-pressed={on}
-      aria-label={on ? 'Đang chỉ hiện bài yêu thích, bấm để hiện tất cả' : 'Chỉ hiện bài yêu thích'}
-      title={on ? 'Hiện tất cả bài' : 'Chỉ hiện bài yêu thích'}
+      aria-label={on ? m.tools.favOnAria : m.tools.favOffAria}
+      title={on ? m.tools.showAll : m.tools.favOffAria}
       onClick={onClick}
     >
       <FavoriteIcon filled={on} />
@@ -692,12 +697,13 @@ function FavoriteFilter({ on, onClick }: { on: boolean; onClick: () => void }) {
 
 /** Show only the lessons listened to halfway (the half-filled circle in the tools). */
 function HalfwayFilter({ on, onClick }: { on: boolean; onClick: () => void }) {
+  const { m } = useLang()
   return (
     <button
       className="btn chip icon-chip"
       aria-pressed={on}
-      aria-label={on ? 'Đang chỉ hiện bài nghe dở, bấm để hiện tất cả' : 'Chỉ hiện bài đang nghe dở'}
-      title={on ? 'Hiện tất cả bài' : 'Chỉ hiện bài đang nghe dở'}
+      aria-label={on ? m.tools.halfOnAria : m.tools.halfOffAria}
+      title={on ? m.tools.showAll : m.tools.halfTitle}
       onClick={onClick}
     >
       <InProgressIcon />
@@ -707,9 +713,10 @@ function HalfwayFilter({ on, onClick }: { on: boolean; onClick: () => void }) {
 
 /** The sort button: pressed while a sort is on; its label says what it does now. */
 function SortButton({ order, pressed = order !== null, onClick }: { order: SortOrder | null; pressed?: boolean; onClick: () => void }) {
-  const now = order === 'newest' ? 'Bài cuối lên đầu' : order === 'oldest' ? 'Bài đầu lên đầu' : 'Thứ tự mặc định'
+  const { m } = useLang()
+  const now = order === 'newest' ? m.tools.sortNewest : order === 'oldest' ? m.tools.sortOldest : m.tools.sortDefault
   return (
-    <button className="btn chip icon-chip" aria-pressed={pressed} aria-label={`Sắp xếp: ${now}`} title={`Sắp xếp: ${now} (bấm để đổi)`} onClick={onClick}>
+    <button className="btn chip icon-chip" aria-pressed={pressed} aria-label={m.tools.sort(now)} title={m.tools.sortTitle(now)} onClick={onClick}>
       <SortIcon />
     </button>
   )
@@ -724,6 +731,7 @@ function selectUi(
   selected: ReadonlySet<string>,
   setSelected: (ids: ReadonlySet<string>) => void,
   onListenMany: (lessons: (StaticLesson | MediaLesson)[]) => void,
+  t: Messages['tools'],
 ) {
   const chosen = items.filter((l) => selected.has(l.id))
   const allChosen = items.length > 0 && chosen.length === items.length
@@ -732,8 +740,8 @@ function selectUi(
       <button
         className="btn chip icon-chip"
         aria-pressed={selecting}
-        aria-label={selecting ? 'Xong, thoát chế độ chọn bài' : 'Chọn nhiều bài để nghe liền'}
-        title={selecting ? 'Xong' : 'Chọn nhiều bài để nghe liền'}
+        aria-label={selecting ? t.selectDone : t.selectOff}
+        title={selecting ? t.selectDoneTitle : t.selectOff}
         onClick={() => {
           setSelecting(!selecting)
           setSelected(new Set())
@@ -743,14 +751,14 @@ function selectUi(
       </button>
     ),
     bar: selecting && (
-      <div className="select-bar" role="group" aria-label="Chọn bài để nghe liền">
+      <div className="select-bar" role="group" aria-label={t.selectGroup}>
         <span>
           {chosen.length}/{items.length}
         </span>
         <button
           className="btn icon"
-          aria-label={allChosen ? 'Bỏ chọn hết' : 'Chọn tất cả'}
-          title={allChosen ? 'Bỏ chọn hết' : 'Chọn tất cả'}
+          aria-label={allChosen ? t.selectNone : t.selectAll}
+          title={allChosen ? t.selectNone : t.selectAll}
           aria-pressed={allChosen}
           onClick={() => setSelected(allChosen ? new Set() : new Set(items.map((l) => l.id)))}
         >
@@ -759,8 +767,8 @@ function selectUi(
         <button
           className="btn primary icon"
           disabled={chosen.length === 0}
-          aria-label={`Nghe danh sách (${chosen.length} bài)`}
-          title="Nghe danh sách"
+          aria-label={t.playList(chosen.length)}
+          title={t.playListTitle}
           onClick={() => onListenMany(chosen)}
         >
           <HeadphonesIcon />
@@ -772,15 +780,15 @@ function selectUi(
 }
 
 /** The magnifier button and the search bar of one tab; closing the bar clears its text. */
-function searchUi(open: boolean, query: string, setOpen: (open: boolean) => void, setQuery: (query: string) => void) {
+function searchUi(open: boolean, query: string, setOpen: (open: boolean) => void, setQuery: (query: string) => void, t: Messages['tools']) {
   return {
     button: (
       <button
         className="btn chip icon-chip"
         aria-pressed={open}
         aria-expanded={open}
-        aria-label={open ? 'Đóng ô tìm bài' : 'Tìm bài'}
-        title={open ? 'Đóng ô tìm' : 'Tìm bài'}
+        aria-label={open ? t.searchClose : t.searchOpen}
+        title={open ? t.searchCloseTitle : t.searchOpen}
         onClick={() => {
           setOpen(!open)
           setQuery('')
@@ -789,18 +797,18 @@ function searchUi(open: boolean, query: string, setOpen: (open: boolean) => void
         <SearchIcon />
       </button>
     ),
-    bar: <SearchBox value={query} onChange={setQuery} label="Tìm bài" placeholder="Tìm bài…" />,
+    bar: <SearchBox value={query} onChange={setQuery} label={t.searchLabel} placeholder={t.searchPlaceholder} clearLabel={t.searchClear} />,
   }
 }
 
 /** A small search field with a magnifier and a clear button. */
-function SearchBox({ value, onChange, label, placeholder }: { value: string; onChange: (v: string) => void; label: string; placeholder: string }) {
+function SearchBox({ value, onChange, label, placeholder, clearLabel }: { value: string; onChange: (v: string) => void; label: string; placeholder: string; clearLabel: string }) {
   return (
     <div className="searchbox">
       <SearchIcon size={18} />
       <input type="search" autoFocus value={value} onChange={(e) => onChange(e.target.value)} aria-label={label} placeholder={placeholder} autoComplete="off" spellCheck={false} />
       {value !== '' && (
-        <button type="button" className="fav-mini" aria-label="Xóa ô tìm" title="Xóa ô tìm" onClick={() => onChange('')}>
+        <button type="button" className="fav-mini" aria-label={clearLabel} title={clearLabel} onClick={() => onChange('')}>
           <XIcon size={16} />
         </button>
       )}
@@ -849,6 +857,7 @@ function ListenCard({
   favorite?: boolean
   onFavorite?: () => void
 }) {
+  const { m } = useLang()
   const heard = info !== undefined && info.count > 0
   const vocab = l.vocab ?? []
   const reference = l.kind === 'static' ? referenceOf(l.source) : null
@@ -856,15 +865,15 @@ function ListenCard({
   if (selecting) {
     return (
       <label className={`card lesson select${selected ? ' picked' : ''}`}>
-        <input type="checkbox" checked={selected} onChange={onToggle} aria-label={`Chọn ${l.title}`} />
+        <input type="checkbox" checked={selected} onChange={onToggle} aria-label={m.card.choose(l.title)} />
         <span className="select-title">
           <b>{l.title}</b>
           <span className="muted">
-            {l.sentences.length} câu · {formatDuration(l.duration)}
+            {m.card.sentences(l.sentences.length)} · {formatDuration(l.duration)}
           </span>
         </span>
         {heard && (
-          <span className="tag ok" title="Đã nghe">
+          <span className="tag ok" title={m.card.heard}>
             <CheckIcon size={14} />
           </span>
         )}
@@ -879,8 +888,8 @@ function ListenCard({
             <button
               className="fav-mini"
               aria-pressed={favorite}
-              aria-label={`${favorite ? 'Bỏ yêu thích' : 'Yêu thích'}: ${l.title}`}
-              title={favorite ? 'Bỏ yêu thích' : 'Yêu thích (lên đầu danh sách)'}
+              aria-label={`${m.home.favorite(favorite)}: ${l.title}`}
+              title={m.home.favoriteTitle(favorite)}
               onClick={onFavorite}
             >
               <FavoriteIcon size={16} filled={favorite} />
@@ -891,7 +900,7 @@ function ListenCard({
       <div className="lesson-foot">
       <div>
         <span className="muted">
-          {l.sentences.length} câu · {formatDuration(l.duration)}{' '}
+          {m.card.sentences(l.sentences.length)} · {formatDuration(l.duration)}{' '}
         </span>
         {reference?.kind === 'link' && (
           <a
@@ -899,8 +908,8 @@ function ListenCard({
             href={reference.value}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label={`Nguồn tham khảo: ${l.title}`}
-            title="Nguồn tham khảo (mở link)"
+            aria-label={m.card.sourceAria(l.title)}
+            title={m.card.sourceLink}
           >
             <LinkIcon size={15} />
           </a>
@@ -909,30 +918,30 @@ function ListenCard({
           <button
             className="ref-btn"
             aria-expanded={noteOpen}
-            aria-label={`Nguồn tham khảo: ${l.title}`}
-            title="Nguồn tham khảo"
+            aria-label={m.card.sourceAria(l.title)}
+            title={m.card.sourceNote}
             onClick={() => setNoteOpen((o) => !o)}
           >
             <InfoIcon size={15} />
           </button>
         )}
         {reference?.kind === 'note' && noteOpen && <p className="ref-note">{reference.value}</p>}
-        {mine && <span className="tag">File của bạn</span>}
+        {mine && <span className="tag">{m.card.myFile}</span>}
         {info?.position !== undefined && l.duration > 0 && (
           <div
             className="resume-bar"
             role="progressbar"
-            aria-label={`Đã nghe đến ${formatDuration(info.position)} trên ${formatDuration(l.duration)}`}
+            aria-label={m.card.heardUntil(formatDuration(info.position), formatDuration(l.duration))}
             aria-valuemin={0}
             aria-valuemax={100}
             aria-valuenow={Math.round(Math.min(1, info.position / l.duration) * 100)}
-            title={`Dừng ở ${formatDuration(info.position)} / ${formatDuration(l.duration)}`}
+            title={m.card.stoppedAt(formatDuration(info.position), formatDuration(l.duration))}
           >
             <i style={{ width: `${Math.max(3, Math.min(100, (info.position / l.duration) * 100))}%` }} />
           </div>
         )}
         {dictated && (
-          <span className="muted resume-at" title={`Đang chép dở: câu ${dictated.next + 1}`}>
+          <span className="muted resume-at" title={m.card.dictatingAt(dictated.next + 1)}>
             {' '}
             <PencilIcon size={14} /> {dictated.next}/{l.sentences.length}
           </span>
@@ -940,7 +949,7 @@ function ListenCard({
       </div>
       <div className="row">
         {heard && (
-          <span className="tag ok" title={`Đã nghe ${info.count} lần`} aria-label={`Đã nghe ${info.count} lần`}>
+          <span className="tag ok" title={m.card.heardTimes(info.count)} aria-label={m.card.heardTimes(info.count)}>
             <CheckIcon size={14} />
             {info.count > 1 && <span> {info.count}</span>}
           </span>
@@ -958,8 +967,8 @@ function ListenCard({
         {vocab.length > 0 && onVocab && (
           <button
             className={vocabRead ? 'btn primary icon' : 'btn icon'}
-            aria-label={`Từ vựng (${vocab.length} từ): ${l.title}`}
-            title={`Từ vựng (${vocab.length})`}
+            aria-label={m.card.vocabAria(vocab.length, l.title)}
+            title={m.card.vocabTitle(vocab.length)}
             onClick={onVocab}
           >
             <BookIcon />
@@ -968,8 +977,8 @@ function ListenCard({
         {onDictate && (
           <button
             className={dictated ? 'btn icon resume-btn' : dictationDone ? 'btn primary icon' : 'btn icon'}
-            aria-label={`${dictated ? 'Chép tiếp' : 'Chép chính tả'}: ${l.title}`}
-            title={dictated ? `Chép tiếp (câu ${dictated.next + 1})` : 'Chép chính tả'}
+            aria-label={`${dictated ? m.card.dictateContinue : m.card.dictate}: ${l.title}`}
+            title={dictated ? m.card.dictateContinueTitle(dictated.next + 1) : m.card.dictate}
             onClick={onDictate}
           >
             <PencilIcon />
@@ -977,8 +986,8 @@ function ListenCard({
         )}
         <button
           className={info?.position !== undefined ? 'btn icon resume-btn' : 'btn primary icon'}
-          aria-label={`${info?.position !== undefined ? 'Nghe tiếp' : 'Nghe'}: ${l.title}`}
-          title={info?.position !== undefined ? 'Nghe tiếp' : 'Nghe'}
+          aria-label={`${info?.position !== undefined ? m.card.listenContinue : m.card.listen}: ${l.title}`}
+          title={info?.position !== undefined ? m.card.listenContinue : m.card.listen}
           onClick={onListen}
         >
           <HeadphonesIcon />

@@ -3,6 +3,7 @@
 import { backupFileName, exportProgress, MAX_BACKUP_BYTES, parseBackup, type BackupExtras, type BackupResult } from './backup.ts'
 import { loadDictations, saveDictations } from './dictate.ts'
 import { loadFavorites, saveFavorites } from './favorites.ts'
+import { loadUiLang, saveUiLang } from './i18n.ts'
 import { loadUnlocked, saveUnlocked } from './folders.ts'
 import { loadListenPrefs, saveListenPrefs } from './listen.ts'
 import type { Progress } from './progress.ts'
@@ -25,6 +26,7 @@ export function collectExtras(): BackupExtras {
     listenPrefs: loadListenPrefs(),
     dictations: loadDictations(),
     vocabRead: [...loadVocabRead()],
+    uiLang: loadUiLang(),
     ...(theme && { theme }),
   }
 }
@@ -36,6 +38,7 @@ export function applyExtras(extras: BackupExtras): void {
   if (extras.listenPrefs) saveListenPrefs(extras.listenPrefs)
   if (extras.dictations) saveDictations(extras.dictations)
   if (extras.vocabRead) saveVocabRead(new Set(extras.vocabRead))
+  if (extras.uiLang) saveUiLang(extras.uiLang)
   if (extras.theme) {
     try {
       localStorage.setItem(THEME_KEY, extras.theme)
@@ -78,6 +81,6 @@ export async function readBackupFile(file: File): Promise<BackupResult> {
   try {
     return parseBackup(await file.text())
   } catch {
-    return { ok: false, error: 'Không đọc được file này.' }
+    return { ok: false, error: 'Không đọc được file này.', code: 'readFailed' }
   }
 }

@@ -1,9 +1,12 @@
 import { useState } from 'react'
+import { useLang } from '../hooks/useLang.ts'
 import { assetUrl } from '../lib/catalog.ts'
 import { copyText } from '../lib/clipboard.ts'
-import { CONTACT_EMAIL, DONATE, mailto, QR_IMAGE, TRANSFER_NOTE } from '../lib/siteInfo.ts'
+import { ACCOUNT_NUMBER, BANK_NAME, CONTACT_EMAIL, mailto, OWNER_NAME, QR_IMAGE, TRANSFER_NOTE } from '../lib/siteInfo.ts'
 
 export function Donate({ onBack }: { onBack: () => void }) {
+  const { m } = useLang()
+  const d = m.donate
   const [qrFailed, setQrFailed] = useState(false)
   const [copied, setCopied] = useState(false)
 
@@ -17,36 +20,32 @@ export function Donate({ onBack }: { onBack: () => void }) {
   return (
     <div className="stack">
       <button className="btn link" onClick={onBack}>
-        ← Quay lại
+        {d.back}
       </button>
-      <h2>{DONATE.title}</h2>
-      <p>{DONATE.vi}</p>
-      <p lang="en">{DONATE.en}</p>
+      <h2>{d.title}</h2>
+      <p>{d.text}</p>
       {qrFailed ? (
         <p className="muted donate-center">
-          {DONATE.qrMissingVi}
-          <br />
-          {DONATE.qrMissingEn}
+          {d.qrMissing}
         </p>
       ) : (
-        <img className="donate-qr" src={assetUrl(QR_IMAGE)} alt={DONATE.qrAlt} onError={() => setQrFailed(true)} />
+        <img className="donate-qr" src={assetUrl(QR_IMAGE)} alt={d.qrAlt} onError={() => setQrFailed(true)} />
       )}
       <div className="stack donate-center">
-        <DetailLines lines={DONATE.detailsVi} />
-        <DetailLines lines={DONATE.detailsEn} lang="en" muted />
+        <DetailLines lines={d.details(OWNER_NAME, BANK_NAME, ACCOUNT_NUMBER, TRANSFER_NOTE)} />
         <div className="row donate-center">
           <button className="btn" onClick={() => void copyNote()}>
-            {DONATE.copyButton}
+            {d.copy}
           </button>
           {copied && (
             <span className="status" role="status">
-              {DONATE.copied}
+              {d.copied}
             </span>
           )}
         </div>
       </div>
       <p>
-        {DONATE.contactLabel} <a href={mailto()}>{CONTACT_EMAIL}</a>
+        {d.contact} <a href={mailto()}>{CONTACT_EMAIL}</a>
       </p>
     </div>
   )

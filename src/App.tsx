@@ -12,6 +12,7 @@ import { Review } from './components/Review.tsx'
 import { Streak } from './components/Streak.tsx'
 import { SiteFooter } from './components/SiteFooter.tsx'
 import { TopBar } from './components/TopBar.tsx'
+import { useLang } from './hooks/useLang.ts'
 import { useTheme } from './hooks/useTheme.ts'
 import { deleteCatalogLesson, setFolderHidden, setFolderPassword, swapFolders } from './lib/adminPublish.ts'
 import { cleanFolderName } from './lib/folders.ts'
@@ -69,6 +70,7 @@ type View =
 
 export default function App() {
   const { theme, toggle } = useTheme()
+  const { m } = useLang()
   const [progress, setProgress] = useState<Progress>(loadProgress)
   const [saved, setSaved] = useState<MediaLesson[]>([])
   const [catalog, setCatalog] = useState<LoadedCatalog | null>(null)
@@ -91,11 +93,11 @@ export default function App() {
     try {
       setSaved(await listLessons())
     } catch {
-      setMessage('Không đọc được các bài đã lưu (trình duyệt có thể đang chặn lưu trữ).')
+      setMessage(m.app.savedLessonsError)
     } finally {
       setLoading(false)
     }
-  }, [])
+  }, [m.app.savedLessonsError])
 
   useEffect(() => {
     void refresh()
@@ -139,12 +141,12 @@ export default function App() {
         try {
           const blob = await getMedia(lesson.id)
           if (!blob) {
-            setMessage('Không tìm thấy file audio của bài này.')
+            setMessage(m.app.noAudio)
             return undefined
           }
           return blob
         } catch {
-          setMessage('Không mở được file audio của bài này.')
+          setMessage(m.app.audioOpenFailed)
           return undefined
         }
     }
