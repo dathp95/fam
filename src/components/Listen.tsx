@@ -688,8 +688,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             {cinemaSentence && prefs.showText && <p className="cinema-en">{cinemaSentence.text}</p>}
             {cinemaSentence && prefs.showSub && subText(cinemaSentence, subLang) && <p className="cinema-sub">{subText(cinemaSentence, subLang)}</p>}
             {!(prefs.showText || (prefs.showSub && subLang)) && (
-              <div className="cinema-logo" aria-hidden="true">
-                <FamLogo variant="mark" height={84} />
+              <div className={`cinema-logo${playing ? '' : ' paused'}`} aria-hidden="true">
+                <FamLogo variant="disc" height={168} />
               </div>
             )}
           </div>

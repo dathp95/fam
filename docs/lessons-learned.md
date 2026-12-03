@@ -143,3 +143,6 @@ Cách làm và các bẫy gặp phải:
 
 - **Chế độ xem phim khi tắt cả EN và VN:** giữa màn hình hiện logo FAM (dấu `mark` có mầm cây) trong vòng tròn 168 px. Vòng tròn dùng nền `--card`, viền `--line`, độ đậm 0,85; logo dùng sẵn biến `--fam-logo-body`/`--fam-logo-leaf` của bộ thương hiệu nên tự đổi màu theo sáng/tối, không viết cứng mã màu. Điều kiện hiện: không dòng nào được hiển thị (`!(showText || (showSub && subLang))`), nên bài không có bản dịch mà đang bật VN cũng hiện logo thay vì màn trống.
 - **Bài học:** màn trống cần một trạng thái "nghỉ" có chủ ý; dùng lại logo/biến thương hiệu có sẵn, kiểm bằng ảnh chụp cả sáng lẫn tối trước khi báo xong.
+
+- **Logo xem phim đổi thành biểu tượng app tròn, quay chậm:** thêm kiểu `disc` cho `FamLogo` (nền tròn `--fam-logo-tile`, chữ A kem `--fam-logo-on-tile`, mầm vàng `--fam-logo-leaf-on-tile`, đúng bộ màu biểu tượng app trong ảnh người dùng gửi) thay vì vòng tròn xám với logo mảnh. Quay 12 giây một vòng, `animation-play-state: paused` khi bài tạm dừng nên dừng tại chỗ chứ không giật về 0 độ (nếu gỡ class animation thì logo nhảy về vị trí đầu). Tắt hẳn khi máy bật "giảm chuyển động" (`prefers-reduced-motion`). Độ đậm 0,9 và bóng đổ nhẹ để dịu mắt ở cả hai theme.
+- **Bài học:** ảnh người dùng đưa là mẫu cụ thể thì bám theo mẫu (màu, hình), đừng tự suy diễn lại; mọi màu vẫn qua biến thương hiệu có sẵn.
