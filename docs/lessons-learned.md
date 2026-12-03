@@ -111,3 +111,6 @@ Cách làm và các bẫy gặp phải:
 - **Thanh điều khiển dưới cũng tự ẩn trong chế độ xem phim:** dùng chung cơ chế với nút X (`exitVisible`): hiện 1 giây rồi ẩn, chạm màn hình thì hiện lại, bấm vào thanh cũng gia hạn. Thanh không ẩn khi menu tốc độ/shadow đang mở (ẩn lúc đó thì menu biến mất giữa chừng). Dùng `visibility:hidden` để nút ẩn không bấm được và không nhận Tab.
 
 - **Hai thời gian hiện khác nhau:** nút X hiện 1 giây, thanh điều khiển dưới hiện 2 giây (bấm vào thanh 2 giây là đủ để chọn nút). Mỗi phần tử có cờ hiện riêng (`exitVisible`, `barVisible`) nhưng chung một hẹn giờ khởi động lại bằng `exitShown`; đừng dùng chung một cờ khi thời gian khác nhau.
+
+- **Chế độ xem phim: thanh trên và thanh dưới cùng tự ẩn sau 2 giây:** thanh trên (quay lại, EN, VN, xem phim, giao diện, hẹn giờ) cũng được nâng lên trên màn đen và dùng chung hẹn giờ 2 giây với thanh dưới; chạm màn hình hoặc bấm vào thanh thì hiện lại. Không ẩn khi menu tốc độ/shadow/hẹn giờ đang mở. Vì thanh trên đã có chỗ thoát, mình bỏ nút X riêng (nó chồng lên nút giao diện/hẹn giờ ở góc phải): nút xem phim (đang bật) và nút mũi tên quay lại đều thoát chế độ này.
+- **Bài học:** yêu cầu nói "cả thanh trên và dưới" là nói tới thanh có sẵn trong ảnh; dùng lại chúng thay vì giữ thêm một nút phụ chồng lên. Khi bỏ một nút đã làm theo lời yêu cầu trước, phải nói rõ với người dùng.

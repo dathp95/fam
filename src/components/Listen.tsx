@@ -476,24 +476,20 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
 
   // ---- cinema mode: one sentence at a time on a black screen; a gap between sentences keeps the last one
   const [cinema, setCinema] = useState(false)
-  // The close button shows for a second when the mode opens, then hides; a tap on the screen brings it back.
-  const [exitShown, setExitShown] = useState(0) // counts the "show" requests: each one restarts the timer
-  const [exitVisible, setExitVisible] = useState(false)
-  const [barVisible, setBarVisible] = useState(false) // the control bar stays a second longer than the close button
+  // The top and bottom bars show for two seconds when the mode opens, then hide; a tap on the screen brings them back.
+  const [shownCount, setShownCount] = useState(0) // counts the "show" requests: each one restarts the timer
+  const [barVisible, setBarVisible] = useState(false)
   useEffect(() => {
     if (!cinema) return
-    const show = window.setTimeout(() => {
-      setExitVisible(true)
-      setBarVisible(true)
-    }, 0)
-    const hide = window.setTimeout(() => setExitVisible(false), 1000)
-    const hideBar = window.setTimeout(() => setBarVisible(false), 2000)
+    const show = window.setTimeout(() => setBarVisible(true), 0)
+    const hide = window.setTimeout(() => setBarVisible(false), 2000)
     return () => {
       window.clearTimeout(show)
       window.clearTimeout(hide)
-      window.clearTimeout(hideBar)
     }
-  }, [cinema, exitShown])
+  }, [cinema, shownCount])
+  const wakeBars = () => cinema && setShownCount((n) => n + 1)
+  const barsFaded = cinema && !barVisible && !speedOpen && !shadowOpen && !sleepOpen
   const [held, setHeld] = useState({ lesson: current.lesson, idx: -1 })
   if (held.lesson !== current.lesson) setHeld({ lesson: current.lesson, idx: -1 })
   else if (active >= 0 && active !== held.idx) setHeld({ lesson: current.lesson, idx: active })
@@ -502,8 +498,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
 
   return (
     <div className="stack listen">
-      <div className="listen-prefs" role="group" aria-label={t.listen.prefsGroup}>
-        <button className="btn icon back-btn" aria-label={t.listen.back} title={t.listen.back} onClick={onBack}>
+      <div className={`listen-prefs${cinema ? ' over-cinema' : ''}${barsFaded ? ' faded' : ''}`} onClick={wakeBars} role="group" aria-label={t.listen.prefsGroup}>
+        <button className="btn icon back-btn" aria-label={t.listen.back} title={t.listen.back} onClick={cinema ? () => setCinema(false) : onBack}>
           <BackIcon />
         </button>
         <button
@@ -530,10 +526,16 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             </button>
           )
         })}
-        <button className="btn chip icon-chip" aria-label={t.listen.cinema} title={t.listen.cinema} onClick={() => {
-            setCinema(true)
-            setExitShown((n) => n + 1)
-          }}>
+        <button
+          className="btn chip icon-chip"
+          aria-pressed={cinema}
+          aria-label={cinema ? t.listen.cinemaExit : t.listen.cinema}
+          title={cinema ? t.listen.cinemaExit : t.listen.cinema}
+          onClick={() => {
+            setCinema(!cinema)
+            setShownCount((n) => n + 1)
+          }}
+        >
           <CinemaIcon />
         </button>
         <button
@@ -597,10 +599,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       )}
 
       {cinema && (
-        <div className="cinema" role="dialog" aria-modal="true" aria-label={t.listen.cinema} onClick={() => setExitShown((n) => n + 1)}>
-          <button className={`cinema-exit${exitVisible ? ' shown' : ''}`} tabIndex={exitVisible ? 0 : -1} aria-label={t.listen.cinemaExit} title={t.listen.cinemaExit} onClick={() => setCinema(false)}>
-            <CloseIcon />
-          </button>
+        <div className="cinema" role="dialog" aria-modal="true" aria-label={t.listen.cinema} onClick={wakeBars}>
           <div className="cinema-text">
             {cinemaSentence && prefs.showText && <p className="cinema-en">{cinemaSentence.text}</p>}
             {cinemaSentence && prefs.showSub && subText(cinemaSentence, subLang) && <p className="cinema-sub">{subText(cinemaSentence, subLang)}</p>}
@@ -632,10 +631,10 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       )}
 
       <div
-        className={`listen-bar${cinema ? ' over-cinema' : ''}${cinema && !barVisible && !speedOpen && !shadowOpen ? ' faded' : ''}`}
+        className={`listen-bar${cinema ? ' over-cinema' : ''}${barsFaded ? ' faded' : ''}`}
         role="group"
         aria-label={t.listen.controls}
-        onClick={() => cinema && setExitShown((n) => n + 1)}
+        onClick={wakeBars}
       >
         {speedOpen && (
           <SpeedMenu
@@ -819,14 +818,6 @@ function CinemaIcon() {
     <LineIcon>
       <rect x="3" y="5" width="18" height="14" rx="2" />
       <path d="M7 9h10M7 15h6" />
-    </LineIcon>
-  )
-}
-
-function CloseIcon() {
-  return (
-    <LineIcon>
-      <path d="M6 6l12 12M18 6L6 18" />
     </LineIcon>
   )
 }
