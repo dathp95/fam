@@ -19,7 +19,7 @@ import {
   type ListenPrefs,
 } from '../lib/listen.ts'
 import { afterEnd, type AfterEnd, makeOrder, modeFor, modeOf, nextMode, positionOf, settingsOf, stepPosition } from '../lib/playlist.ts'
-import { countsListen, hasSteps, isShadowStep, lastStep, viewOfStep, type SpecialMode, type StepView } from '../lib/cinemaModes.ts'
+import { countsListen, FULL_VIEW, hasSteps, isShadowStep, lastStep, viewOfStep, type SpecialMode, type StepView } from '../lib/cinemaModes.ts'
 import { parseMusic, pickTrack, type MusicTrack } from '../lib/music.ts'
 import { shadowPauseMs, shadowStep } from '../lib/shadow.ts'
 import { availableSubLangs, subLabel, subShort, subText } from '../lib/subtitles.ts'
@@ -147,7 +147,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   /** Show step `n` of A / M and play the lesson again from its start. */
   function goToStep(n: number, mode: SpecialMode) {
     setStep(n)
-    setStepView(viewOfStep(n))
+    setStepView(viewOfStep(mode, n))
     setShadow(isShadowStep(mode, n))
     userMoved()
     player.playFrom(0)
@@ -158,7 +158,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     if (next.kind === 'replay') goToStep(0, special)
     else if (next.kind === 'goto') {
       setStep(0)
-      setStepView(viewOfStep(0))
+      setStepView(viewOfStep(special, 0))
       setShadow(false)
       void goToPos(next.pos, order)
     }
@@ -171,7 +171,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     specialRef.current = next
     if (hasSteps(next)) goToStep(0, next)
     else {
-      setStepView(next === 'F' ? viewOfStep(1) : null) // F always shows EN + VN; the normal mode goes back to the learner's switches
+      setStepView(next === 'F' ? FULL_VIEW : null) // F always shows EN + VN; the normal mode goes back to the learner's switches
       setStep(0)
       if (hasSteps(special)) {
         userMoved()
@@ -386,8 +386,9 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       shadowCur.current = i + 1
       player.playFrom(sentences[i + 1].start)
     } else if (hasSteps(special)) {
-      shadowCur.current = -1 // the shadow step of M was the last one
-      endCycle()
+      shadowCur.current = -1 // the shadow step of M is over: its last step (plain playback) comes next
+      if (step < lastStep(special)) goToStep(step + 1, special)
+      else endCycle()
     } else {
       shadowCur.current = -1
       finishLesson(true) // only now: the last sentence has been said

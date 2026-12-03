@@ -7,25 +7,33 @@ export interface StepView {
   vi: boolean
 }
 
-/** A: EN, EN + VN, VN, then no subtitles. M: the same, then shadow (with no subtitles). */
-const VIEWS: readonly StepView[] = [
-  { en: true, vi: false },
-  { en: true, vi: true },
-  { en: false, vi: true },
-  { en: false, vi: false },
-  { en: false, vi: false },
-]
+const EN: StepView = { en: true, vi: false }
+const BOTH: StepView = { en: true, vi: true }
+const VN: StepView = { en: false, vi: true }
+const NONE: StepView = { en: false, vi: false }
+
+/** A: EN, EN + VN, VN, no subtitles. M: EN, EN + VN, VN, shadow (EN + VN), then plain playback with no subtitles. */
+const VIEWS: Record<'A' | 'M', readonly StepView[]> = {
+  A: [EN, BOTH, VN, NONE],
+  M: [EN, BOTH, VN, BOTH, NONE],
+}
+
+/** F always shows both lines. */
+export const FULL_VIEW: StepView = BOTH
 
 /** A and M go through steps; F and the normal mode do not. */
 export const hasSteps = (mode: SpecialMode): boolean => mode === 'A' || mode === 'M'
 
-/** Index of the last step: A ends with the no-subtitle step, M with the shadow step. */
+/** Index of the last step: the no-subtitle step in both A and M. */
 export const lastStep = (mode: SpecialMode): number => (mode === 'M' ? 4 : mode === 'A' ? 3 : -1)
 
-export const viewOfStep = (step: number): StepView => VIEWS[Math.min(Math.max(step, 0), VIEWS.length - 1)]
+export const viewOfStep = (mode: SpecialMode, step: number): StepView => {
+  const list = VIEWS[mode === 'M' ? 'M' : 'A']
+  return list[Math.min(Math.max(step, 0), list.length - 1)]
+}
 
-/** In M the last step is the shadow one. */
-export const isShadowStep = (mode: SpecialMode, step: number): boolean => mode === 'M' && step === 4
+/** In M the fourth step (index 3) is the shadow one. */
+export const isShadowStep = (mode: SpecialMode, step: number): boolean => mode === 'M' && step === 3
 
 /** Every special mode leaves the listen counter and the XP alone. */
 export const countsListen = (mode: SpecialMode): boolean => mode === 'none'

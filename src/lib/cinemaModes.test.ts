@@ -9,18 +9,26 @@ describe('cinema special modes', () => {
     expect(hasSteps('F')).toBe(false)
     expect(hasSteps('A') && hasSteps('M')).toBe(true)
   })
-  it('walks EN, EN + VN, VN, none', () => {
-    expect([0, 1, 2, 3].map(viewOfStep)).toEqual([
+  it('A walks EN, EN + VN, VN, none', () => {
+    expect([0, 1, 2, 3].map((n) => viewOfStep('A', n))).toEqual([
       { en: true, vi: false },
       { en: true, vi: true },
       { en: false, vi: true },
       { en: false, vi: false },
     ])
   })
-  it('only M has a shadow step, the last one', () => {
-    expect(isShadowStep('M', 4)).toBe(true)
-    expect(isShadowStep('M', 3)).toBe(false)
-    expect(isShadowStep('A', 4)).toBe(false)
+  it('M walks EN, EN + VN, VN, shadow with EN + VN, then none', () => {
+    expect([0, 1, 2, 3, 4].map((n) => viewOfStep('M', n))).toEqual([
+      { en: true, vi: false },
+      { en: true, vi: true },
+      { en: false, vi: true },
+      { en: true, vi: true },
+      { en: false, vi: false },
+    ])
+  })
+  it('only the fourth step of M is the shadow one', () => {
+    expect([0, 1, 2, 3, 4].map((n) => isShadowStep('M', n))).toEqual([false, false, false, true, false])
+    expect(isShadowStep('A', 3)).toBe(false)
   })
   it('only the normal mode counts a listen', () => {
     expect(countsListen('none')).toBe(true)
