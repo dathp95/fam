@@ -433,10 +433,10 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 
 /* Cinema mode: one sentence at a time, in the app's own theme (surface, ink, primary) so it follows light / dark */
 .cinema { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; background: var(--bg); color: var(--ink); }
-.cinema-text { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 0.7em; padding: 56px 7vw 230px; text-align: center; line-height: 1.3; }
+.cinema-text { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 0.7em; padding: 56px 7vw 230px; min-height: 0; overflow: hidden; text-align: center; line-height: 1.3; }
 .cinema-en, .cinema-sub { margin: 0; overflow-wrap: anywhere; }
-.cinema-en { font-family: var(--display); font-weight: 700; font-size: clamp(22px, 5.5vw, 42px); letter-spacing: -0.01em; color: var(--ink); }
-.cinema-sub { font-family: var(--body); font-weight: 500; font-size: clamp(17px, 4.2vw, 30px); color: var(--accent); }
+.cinema-en { font-family: var(--display); font-weight: 700; font-size: calc(var(--cinema-scale, 1) * clamp(18px, min(5.5vw, 6.5vh), 42px)); letter-spacing: -0.01em; color: var(--ink); }
+.cinema-sub { font-family: var(--body); font-weight: 500; font-size: calc(var(--cinema-scale, 1) * clamp(15px, min(4.2vw, 5vh), 30px)); color: var(--accent); }
 .listen-bar.over-cinema { position: fixed; left: 0; right: 0; bottom: 0; z-index: 61; padding-left: 16px; padding-right: 16px; }
 .listen-bar.over-cinema { transition: opacity 0.25s, visibility 0.25s; }
 .listen-bar.over-cinema.faded { opacity: 0; visibility: hidden; }
@@ -464,3 +464,4 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .listen-head .muted { flex: none; white-space: nowrap; }
 .music-btn[aria-pressed='true'] { border-color: var(--accent); color: var(--accent); }
 .listen-head .back-btn { width: 32px; min-width: 0; height: 32px; padding: 0; border: 0; background: none; margin: 0 -2px 0 0; }
+@media (orientation: landscape) and (max-height: 520px) { .cinema-text { padding: 52px 6vw 150px; gap: 0.4em; } }

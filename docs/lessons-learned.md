@@ -173,3 +173,11 @@ Cách làm và các bẫy gặp phải:
 - **Đổi bố cục:** hàng trên giờ là nhạc | EN | VN | xem phim … giao diện | hẹn giờ; mũi tên quay lại chuyển xuống đứng trước tên bài ("← Lesson P3"), nhỏ, không viền để không chiếm chỗ. Trước đây nút quay lại nằm đầu hàng trên nên khi bỏ chỗ đó cho nhạc thì phải có chỗ mới cho nó.
 - **Nhạc dùng chung ở cả hai màn:** nút nhạc là một hàm `musicButton(className)` dùng cho hàng trên của màn nghe và của chế độ xem phim; trạng thái nhạc (đang bật, bài nào) nằm một chỗ nên bật ở màn này sang màn kia vẫn chạy tiếp. Danh sách bài nhạc tải ngay khi vào màn nghe (không đợi vào chế độ xem phim). Bỏ việc "mỗi lần vào chế độ xem phim nhạc luôn tắt" vì không còn hợp (bật nhạc ở màn nghe rồi vào chế độ xem phim mà tự tắt thì lạ).
 - **Bài học:** khi thêm tính năng vào màn thứ hai, đưa phần chung (nút, trạng thái) ra khỏi chỗ ban đầu thay vì chép lại; và rà lại quyết định cũ gắn với màn cũ (ở đây là "nhạc tắt khi vào chế độ xem phim") xem còn đúng không, rồi ghi lại.
+
+## Chế độ xem phim xoay ngang: chữ VN bị cắt
+
+- **Lỗi:** xoay ngang iPhone thì câu dài bị tràn, dòng VN dưới bị cắt mất.
+- **Nguyên nhân:** cỡ chữ chỉ tính theo chiều rộng (`5.5vw`), xoay ngang chiều rộng tăng gấp đôi nên chữ to lên trong khi chiều cao chỉ còn khoảng 390 px, lại còn bị hai thanh điều khiển chiếm bớt.
+- **Cách sửa:** (1) cỡ chữ lấy cái nhỏ hơn của chiều rộng và chiều cao (`min(5.5vw, 6.5vh)`); (2) khi xoay ngang, khoảng chừa cho thanh dưới giảm từ 230 px còn 150 px; (3) quan trọng nhất: sau mỗi lần vẽ, nếu chữ vẫn tràn (`scrollHeight > clientHeight`) thì thu nhỏ từng 5% (có sàn 40%) bằng biến CSS `--cinema-scale`, chạy lại khi đổi câu, đổi lượt A/M, hoặc xoay/đổi cỡ màn hình. Không dùng `useState` cho hệ số này để tránh vẽ lại thừa.
+- **Kiểm bằng Chrome:** giả lập 844×390 với câu dài trong ảnh của người dùng (EN 3 dòng, VN 2 dòng, vừa khít giữa hai thanh); màn nhỏ hơn 640×260 tự thu còn 70% mà không tràn.
+- **Bài học:** cỡ chữ theo `vw` thôi chỉ đúng với màn dọc; màn hình xoay thì phải xét cả chiều cao. Nội dung độ dài tùy ý (lời thoại) nên có cơ chế "co vừa khung" chứ không dựa vào chọn một cỡ chữ cố định. Cần thử bằng câu dài thật rồi chụp ảnh, không chỉ câu ngắn.

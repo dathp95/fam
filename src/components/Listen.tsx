@@ -1,5 +1,5 @@
 import { assetUrl } from '../lib/catalog.ts'
-import { memo, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { useLang } from '../hooks/useLang.ts'
 import { useListenPlayer } from '../hooks/useListenPlayer.ts'
 import {
@@ -626,6 +626,25 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   // What the cinema shows: the step of A / M, otherwise the learner's own switches.
   const showEn = stepView ? stepView.en : prefs.showText
   const showVi = stepView ? stepView.vi : prefs.showSub
+  // Landscape (or a long sentence): shrink the text step by step until it fits in the space between the bars.
+  const textRef = useRef<HTMLDivElement>(null)
+  const [viewport, setViewport] = useState(0) // bumps when the window is resized or turned
+  useEffect(() => {
+    if (!cinema) return
+    const on = () => setViewport((n) => n + 1)
+    window.addEventListener('resize', on)
+    return () => window.removeEventListener('resize', on)
+  }, [cinema])
+  useLayoutEffect(() => {
+    const el = textRef.current
+    if (!el) return
+    let scale = 1
+    el.style.setProperty('--cinema-scale', '1')
+    while (el.scrollHeight > el.clientHeight + 1 && scale > 0.4) {
+      scale = Math.round((scale - 0.05) * 100) / 100
+      el.style.setProperty('--cinema-scale', String(scale))
+    }
+  }, [cinema, cinemaIdx, showEn, showVi, viewport, current.lesson, special, step])
   const cinemaSub = stepView ? (subLang ?? subLangs[0] ?? null) : subLang
   const cinemaSentence = cinemaIdx >= 0 ? sentences[cinemaIdx] : undefined
 
@@ -772,7 +791,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
               <CloseIcon />
             </button>
           </div>
-          <div className="cinema-text">
+          <div className="cinema-text" ref={textRef}>
             {cinemaSentence && showEn && <p className="cinema-en">{cinemaSentence.text}</p>}
             {cinemaSentence && showVi && subText(cinemaSentence, cinemaSub) && <p className="cinema-sub">{subText(cinemaSentence, cinemaSub)}</p>}
             {!(showEn || (showVi && cinemaSub)) && (
