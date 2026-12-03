@@ -444,7 +444,4 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .listen-bar.over-cinema { transition: opacity 0.25s, visibility 0.25s; }
 .listen-bar.over-cinema.faded { opacity: 0; visibility: hidden; }
 .listen-prefs, .listen-bar { transition: opacity 0.25s, visibility 0.25s; }
-.listen-prefs.faded, .listen-bar.over-cinema.faded { opacity: 0; visibility: hidden; }
-/* Listen screen while shadowing: only the running timer strip stays when the bar fades */
-.listen-bar.faded:not(.over-cinema) > :not(.shadow-strip) { opacity: 0; visibility: hidden; transition: opacity 0.25s, visibility 0.25s; }
-.listen-bar.faded:not(.over-cinema) { border-top-color: transparent; }
+.listen-prefs.faded, .listen-bar.faded { opacity: 0; visibility: hidden; }
