@@ -84,3 +84,10 @@ Cách làm và các bẫy gặp phải:
 - File vừa có hook vừa có component làm cảnh báo fast refresh: tách hook/context ra `.ts`, component ra `.tsx`.
 - Kiểm bằng máy, không bằng mắt: một đoạn quét DOM ở chế độ tiếng Anh tìm ký tự có dấu trong chữ, `aria-label`, `title`, `placeholder` (bỏ qua nội dung bài) tìm ra các chỗ sót như nhãn "Tiếng Việt subtitles".
 - Chủ dự án muốn nhớ lâu dài mọi lần "bảo sửa" nên mỗi sửa đổi đều ghi vào file này.
+
+## Nghe liền nhiều bài: sang bài mới phải về đầu danh sách ngay
+
+- **Lỗi:** nghe xong bài 1 (có thẻ cộng điểm), sang bài 2 nhưng màn hình không ở đầu bài; phải đến câu thứ 2 mới cuộn về đúng chỗ.
+- **Nguyên nhân:** (1) `window.scrollTo(0, 0)` chạy trong `goToPos` khi danh sách cũ còn trên màn hình, rồi danh sách mới vẽ ra với vị trí cuộn cũ; (2) `time` còn của bài trước nên câu "đang phát" bị tính sai; (3) lần chạm/cuộn tay trong lúc xem thẻ chúc mừng làm tự cuộn bị tạm hoãn sang bài sau.
+- **Cách sửa:** khi đổi bài, một effect sau lần vẽ lại đặt lại tạm hoãn cuộn tay, cuộn về đầu và ẩn nút "về câu đang phát"; câu đang phát là -1 cho tới khi trình phát báo `ready`.
+- **Bài học:** thao tác cuộn/focus sau khi đổi nội dung phải đặt trong effect chạy sau render, không đặt cạnh `setState`; trạng thái "của bài trước" (time, cờ cuộn tay) phải bị vô hiệu khi đổi bài.

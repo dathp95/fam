@@ -225,10 +225,11 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   // During a shadow pause the sentence to say stays highlighted (the clock has already reached the next one).
   const active = useMemo(() => {
     if (waiting) return waiting.idx
+    if (!player.ready) return -1 // `time` still belongs to the previous lesson: do not light (and scroll to) a wrong sentence
     const a = activeSentenceIndex(sentences, time)
     // Sentences overlap a little: in shadow mode the next one is not lit while the previous is still being said (no flicker before the pause).
     return shadow && a > 0 && time < sentences[a - 1].end - 0.03 ? a - 1 : a
-  }, [sentences, time, waiting, shadow])
+  }, [sentences, time, waiting, shadow, player.ready])
   // Translation languages this lesson has; the learner's preferred one is used when it is among them.
   const subLangs = useMemo(() => availableSubLangs(sentences), [sentences])
   const subLang = subLangs.includes(prefs.subLang) ? prefs.subLang : null
@@ -279,6 +280,15 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       window.removeEventListener('touchmove', onUser)
     }
   }, [])
+
+  // A new lesson starts at its top, whatever the learner did to the previous list (scrolled by hand, celebration card).
+  // Done after the render: scrolling in goToPos ran while the old list was still on the screen.
+  useEffect(() => {
+    manualUntil.current = 0
+    window.scrollTo(0, 0)
+    const id = window.setTimeout(() => setShowJump(false), 0)
+    return () => window.clearTimeout(id)
+  }, [current.lesson])
 
   useEffect(() => {
     if (active < 0 || Date.now() < manualUntil.current) return
