@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { isVideoUrl } from '../lib/media.ts'
 import type { PlaybackSource } from '../lib/types.ts'
 
@@ -9,6 +9,8 @@ import type { PlaybackSource } from '../lib/types.ts'
  */
 export function useSegmentPlayer(source: PlaybackSource) {
   const elRef = useRef<HTMLMediaElement | null>(null)
+  /** A range is playing now (the screen shows a "playing" icon). */
+  const [playing, setPlaying] = useState(false)
   const timer = useRef<number | undefined>(undefined)
   /** Cancels a pending "wait for metadata" listener, if any. */
   const cancelPending = useRef<(() => void) | null>(null)
@@ -31,6 +33,7 @@ export function useSegmentPlayer(source: PlaybackSource) {
     return () => {
       clearPending()
       window.clearInterval(timer.current)
+      setPlaying(false)
       el.pause()
       el.removeAttribute('src')
       el.load()
@@ -43,6 +46,7 @@ export function useSegmentPlayer(source: PlaybackSource) {
     clearPending()
     window.clearInterval(timer.current)
     elRef.current?.pause()
+    setPlaying(false)
   }, [clearPending])
 
   const play = useCallback(
@@ -55,11 +59,13 @@ export function useSegmentPlayer(source: PlaybackSource) {
       const run = () => {
         el.currentTime = start
         el.playbackRate = rate
-        el.play().catch(() => {})
+        setPlaying(true)
+        el.play().catch(() => setPlaying(false))
         timer.current = window.setInterval(() => {
           if (el.currentTime >= end || el.ended) {
             el.pause()
             window.clearInterval(timer.current)
+            setPlaying(false)
           }
         }, 60)
       }
@@ -78,5 +84,5 @@ export function useSegmentPlayer(source: PlaybackSource) {
     [clearPending],
   )
 
-  return { play, stop }
+  return { play, stop, playing }
 }

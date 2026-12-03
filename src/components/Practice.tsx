@@ -19,6 +19,7 @@ import { formatShortcut, loadShortcut, matchesShortcut } from '../lib/shortcut.t
 import type { Progress } from '../lib/progress.ts'
 import { speak, stopSpeaking } from '../lib/tts.ts'
 import type { Lesson, Picture as PictureData, PlaybackSource } from '../lib/types.ts'
+import { LightbulbIcon, PlayIcon, PlayingIcon } from './icons.tsx'
 import { Picture } from './Picture.tsx'
 import { ProgressStats } from './ProgressStats.tsx'
 
@@ -73,6 +74,8 @@ export function Practice({
 }: Props) {
   const lang = getLanguage(lesson.langId)
   const player = useSegmentPlayer(source)
+  /** The device voice is reading the sentence (lessons without audio). */
+  const [speaking, setSpeaking] = useState(false)
   const inputRef = useRef<HTMLTextAreaElement>(null)
   const menuButtonRef = useRef<HTMLButtonElement>(null)
   const viewport = useVisualViewport()
@@ -85,6 +88,8 @@ export function Practice({
   const [tally, setTally] = useState<Tally>(() => (startScores.length ? { scores: [...startScores], gained: 0 } : EMPTY_TALLY))
   /** The current sentence already has a score (its first attempt was checked). */
   const [counted, setCounted] = useState(false)
+  /** "Bỏ qua" was pressed: the sentence (and its subtitle) is shown and "Tiếp" goes on. */
+  const [skipped, setSkipped] = useState(false)
   const [speed, setSpeed] = useState<Speed>(1)
   // The shortcut (default Alt+R, or one saved earlier) is no longer editable on this screen.
   const [shortcut] = useState(loadShortcut)
@@ -94,10 +99,14 @@ export function Practice({
   const sentence = lesson.sentences[i]
   const ref = lang.tokenize(sentence.text)
   const checked = shown !== null
+  /** The sentence is answered or skipped: the typing box gives way to the result. */
+  const done = checked || skipped
+  const playing = lesson.kind === 'tts' ? speaking : player.playing
 
   function stopAll() {
     player.stop()
     stopSpeaking()
+    setSpeaking(false)
   }
 
   // Stop any playback when leaving the screen.
@@ -107,7 +116,7 @@ export function Practice({
   // after "Kiểm tra" and the button row never moves.
   useEffect(() => {
     inputRef.current?.focus()
-  }, [i, checked, hints])
+  }, [i, done, hints])
 
   // Grow the textarea with its content (it has a max-height in CSS).
   useLayoutEffect(() => {
@@ -115,11 +124,15 @@ export function Practice({
     if (!el) return
     el.style.height = 'auto'
     el.style.height = `${el.scrollHeight + (el.offsetHeight - el.clientHeight)}px`
-  }, [answer, checked])
+  }, [answer, done])
 
   function play(slow: boolean) {
     if (lesson.kind === 'tts') {
-      if (!speak(sentence.text, lang.tts, slow)) setMsg('Trình duyệt này không hỗ trợ đọc giọng nói.')
+      setSpeaking(true)
+      if (!speak(sentence.text, lang.tts, slow, () => setSpeaking(false))) {
+        setSpeaking(false)
+        setMsg('Trình duyệt này không hỗ trợ đọc giọng nói.')
+      }
     } else {
       const s = lesson.sentences[i]
       player.play(s.start, s.end, slow ? 0.75 : 1)
@@ -154,6 +167,7 @@ export function Practice({
   function retry() {
     stopAll()
     setShown(null)
+    setSkipped(false)
     setAnswer('')
     setMsg('')
   }
@@ -164,6 +178,7 @@ export function Practice({
       onSave?.(t.scores)
       setI(i + 1)
       setShown(null)
+      setSkipped(false)
       setHints(0)
       setAnswer('')
       setMsg('')
@@ -176,11 +191,13 @@ export function Practice({
 
   const next = () => advance(tally)
 
-  /** "Bỏ qua": score 0 and no XP (unless the sentence was already scored), then move on. */
+  /** "Bỏ qua": score 0 and no XP (unless the sentence was already scored); show the sentence, then "Tiếp" moves on. */
   function skip() {
-    const t = applySkip(tally, counted)
-    setTally(t)
-    advance(t)
+    setTally(applySkip(tally, counted))
+    setCounted(true)
+    setSkipped(true)
+    setMsg('')
+    play(false) // hear it while reading it
   }
 
   // Keyboard shortcut for "Nghe lại" (works before and after checking).
@@ -215,7 +232,7 @@ export function Practice({
     nextRef.current = next
   })
   useEffect(() => {
-    if (!checked) return
+    if (!done) return
     // The Enter that triggered "Kiểm tra" is still bubbling to `document` when React flushes
     // this effect; ignore any key event that started before the listener was armed.
     const armedAt = performance.now()
@@ -228,7 +245,7 @@ export function Practice({
     }
     document.addEventListener('keydown', onKey)
     return () => document.removeEventListener('keydown', onKey)
-  }, [checked])
+  }, [done])
 
   // The "⋯" menu (progress summary) closes with Escape.
   useEffect(() => {
@@ -325,8 +342,8 @@ export function Practice({
         }}
       >
         <div className="practice-controls">
-          <button className="btn primary play-btn" onClick={replay} aria-label="Phát câu" title={shortcutHint}>
-            ▶
+          <button className="btn primary play-btn" onClick={replay} aria-label={playing ? 'Đang phát câu' : 'Phát câu'} title={shortcutHint}>
+            {playing ? <PlayingIcon /> : <PlayIcon />}
           </button>
           <button
             className="btn speed"
@@ -339,16 +356,16 @@ export function Practice({
             {speedLabel(speed)}
           </button>
           <button
-            className="btn hint-btn"
+            className="btn hint-btn icon"
             onClick={() => setHints((h) => h + 1)}
-            disabled={checked || hints >= ref.length}
+            disabled={done || hints >= ref.length}
             aria-label={hintLabel}
             title={hintLabel}
           >
-            Gợi ý
+            <LightbulbIcon />
           </button>
         </div>
-        {hints > 0 && !checked && (
+        {hints > 0 && !done && (
           <p className="hint" aria-live="polite">
             {maskHint(ref, hints)}
           </p>
@@ -357,7 +374,7 @@ export function Practice({
         {/* The textarea always stays mounted; once checked it is only visually hidden. */}
         <textarea
           ref={inputRef}
-          className={checked ? 'is-hidden' : undefined}
+          className={done ? 'is-hidden' : undefined}
           rows={2}
           aria-label="Gõ lại câu bạn nghe được"
           placeholder="Gõ những gì bạn nghe được…"
@@ -367,10 +384,10 @@ export function Practice({
           enterKeyHint="done"
           value={answer}
           onChange={(e) => {
-            if (!checked) setAnswer(e.target.value)
+            if (!done) setAnswer(e.target.value)
           }}
           onKeyDown={(e) => {
-            if (checked) return // Enter then moves on (see the document listener above)
+            if (done) return // Enter then moves on (see the document listener above)
             // Enter checks, Shift+Enter inserts a newline.
             if (e.key === 'Enter' && !e.shiftKey && !e.nativeEvent.isComposing) {
               e.preventDefault()
@@ -405,6 +422,12 @@ export function Practice({
             </div>
           </div>
         )}
+        {skipped && !shown && (
+          <div className="practice-reveal" role="group" aria-label="Câu đã bỏ qua">
+            <b>{sentence.text}</b>
+            {'subs' in sentence && sentence.subs && Object.values(sentence.subs).map((s, k) => <span key={k}>{s}</span>)}
+          </div>
+        )}
         {msg && (
           <p className="status" role="status">
             {msg}
@@ -413,14 +436,14 @@ export function Practice({
 
         {/* One button row for both states: same buttons, same place; only the labels and actions change. */}
         <div className="practice-buttons">
-          <button className="btn" onClick={checked ? retry : skip}>
-            {checked ? 'Làm lại' : 'Bỏ qua'}
+          <button className="btn" onClick={done ? retry : skip}>
+            {done ? 'Làm lại' : 'Bỏ qua'}
           </button>
-          <button className="btn" onClick={replay} title={shortcutHint}>
-            Nghe lại
+          <button className="btn" onClick={replay} title={shortcutHint} aria-label={playing ? 'Đang phát câu' : 'Nghe lại'}>
+            {playing ? <PlayingIcon size={20} /> : 'Nghe lại'}
           </button>
-          <button className="btn primary" onClick={checked ? next : check}>
-            {checked ? (last ? 'Hoàn thành' : 'Tiếp') : 'Kiểm tra'}
+          <button className="btn primary" onClick={done ? next : check}>
+            {done ? (last ? 'Hoàn thành' : 'Tiếp') : 'Kiểm tra'}
           </button>
         </div>
       </div>
