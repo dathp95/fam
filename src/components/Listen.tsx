@@ -152,6 +152,17 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     userMoved()
     player.playFrom(0)
   }
+  /** The last step of A / M is over: a list goes on with the next lesson, whose steps start from the first one; a single lesson stops. */
+  function endCycle() {
+    const next = afterEnd(queue.length, pos, repeat)
+    if (next.kind === 'replay') goToStep(0, special)
+    else if (next.kind === 'goto') {
+      setStep(0)
+      setStepView(viewOfStep(0))
+      setShadow(false)
+      void goToPos(next.pos, order)
+    }
+  }
   /** F / A / M button: pressing the active one goes back to the normal mode. */
   function pickSpecial(kind: 'F' | 'A' | 'M') {
     const next: SpecialMode = special === kind ? 'none' : kind
@@ -231,6 +242,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
           if (hasSteps(special)) {
             // A / M: the next step (the lesson again, other subtitles); after the last one everything stops.
             if (step < lastStep(special)) goToStep(step + 1, special)
+            else endCycle()
             return
           }
           endLesson()
@@ -374,7 +386,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       shadowCur.current = i + 1
       player.playFrom(sentences[i + 1].start)
     } else if (hasSteps(special)) {
-      shadowCur.current = -1 // the shadow step of M was the last one: stop
+      shadowCur.current = -1 // the shadow step of M was the last one
+      endCycle()
     } else {
       shadowCur.current = -1
       finishLesson(true) // only now: the last sentence has been said

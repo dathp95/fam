@@ -157,3 +157,10 @@ Cách làm và các bẫy gặp phải:
 
 - **F / A / M không phụ thuộc nút EN/VN:** đã hỏi chốt: F luôn hiện EN + VN; trong F, A, M các nút EN/VN bị khóa (`disabled`) và chỉ sáng theo cái chế độ đang hiển thị; thoát chế độ thì trả về đúng công tắc EN/VN người dùng đã đặt trước đó (không bị ghi đè vì chế độ dùng `stepView` riêng). Nút khóa vẫn phải sáng rõ (`opacity: 1`), nếu để mặc định của `disabled` thì trông như hỏng. Đã kiểm trên Chrome: tắt cả EN/VN rồi bấm F vẫn hiện cả hai dòng, bấm EN trong F không đổi gì, bấm A hiện EN, bấm A lần nữa về lại đúng trạng thái đã tắt cả hai.
 - **Bài học:** bản đầu ("vẫn bấm được từng lượt") là lựa chọn của người dùng nhưng sau khi dùng thử họ muốn chế độ chạy "đúng như đã định"; khi người dùng đổi ý sau lúc thử thì cập nhật quyết định, ghi lại lý do, và hỏi lại những chỗ mới mơ hồ (F hiện gì) thay vì đoán.
+
+## Danh sách phát ở chế độ A / M dừng sau bài đầu
+
+- **Lỗi:** chạy một danh sách phát ở A hoặc M, xong bài đầu thì dừng, không sang bài kế.
+- **Nguyên nhân:** lúc làm A/M mình đã hỏi "hết vòng thì làm gì" và người dùng chọn "Dừng lại", nhưng mình áp cho cả danh sách, trong khi câu hỏi chỉ nói về một bài. Với danh sách, "dừng" nghĩa là dừng ở cuối cả danh sách. Cả hai chỗ kết thúc (hết bước cuối của A, hết bước shadow của M) đều `return` thẳng, bỏ qua `afterEnd` mà chế độ thường dùng để chọn bài kế.
+- **Cách sửa:** gom thành `endCycle()` dùng `afterEnd(queue.length, pos, repeat)` như chế độ thường: có bài kế thì sang bài đó và bắt đầu lại từ bước 1 (EN, tắt shadow); chế độ lặp một bài thì chạy lại vòng từ đầu; hết danh sách (hoặc chỉ một bài) thì dừng. Kiểm bằng Chrome: chọn 2 bài, bấm A, bắn sự kiện `ended` bằng tay, thấy bài 1 đi hết bốn bước rồi sang bài 2 bắt đầu bằng EN.
+- **Bài học:** câu trả lời của người dùng cho một tình huống (một bài) không tự đúng cho tình huống lớn hơn (cả danh sách); khi làm tính năng mới phải thử cả trường hợp danh sách và lặp, không chỉ một bài. Nên nói rõ với người dùng "dừng" nghĩa là gì ở từng trường hợp.
