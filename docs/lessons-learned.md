@@ -97,3 +97,6 @@ Cách làm và các bẫy gặp phải:
 - **Việc:** màn đen, mỗi lúc một câu (EN trắng, VN vàng) như phụ đề phim. Đã hỏi chốt trước: nút vào ở màn nghe, giữ câu cũ khi có khoảng lặng, theo nút EN/VN hiện có, điều khiển gồm phát/dừng, tốc độ, câu trước/sau, thoát.
 - **Cách làm:** không thêm trình phát mới; lớp phủ toàn màn hình dùng chung `player`, `active`, `prefs`. Câu giữ lại khi `active = -1` lưu theo bài (`held`) để sang bài mới không hiện nhầm câu cũ.
 - **Bài học:** tính năng "chỉ đổi cách hiển thị" nên đứng trên trạng thái đã có, không nhân đôi trạng thái phát.
+
+- **Chỉnh lại (chế độ xem phim):** bản đầu mình chép nguyên màu trong ảnh tham khảo (nền đen, vàng chói) nên lệch phong cách app. Ảnh người dùng gửi chỉ để tham khảo bố cục, không phải bảng màu. Màn mới dùng biến của app (`--bg`, `--ink`, `--accent`, `--card`, `--line`, `--display`) nên tự theo sáng/tối và đồng bộ với các nút khác.
+- **Bài học:** ảnh mẫu từ app khác chỉ lấy ý tưởng; màu, phông, viền luôn lấy từ biến theme của FAM, không viết cứng mã màu.
