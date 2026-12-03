@@ -5,6 +5,7 @@ import { parseFavorites, type Favorites } from './favorites.ts'
 import { parseUnlocked } from './folders.ts'
 import { parseListenPrefs, type ListenPrefs } from './listen.ts'
 import { parseProgress, type Progress } from './progress.ts'
+import { parseVocabRead } from './vocabRead.ts'
 
 export const BACKUP_APP = 'fam'
 export const BACKUP_KIND = 'progress'
@@ -22,6 +23,8 @@ export interface BackupExtras {
   unlockedFolders?: string[]
   listenPrefs?: ListenPrefs
   dictations?: Dictations
+  /** Ids of the lessons whose vocabulary was read to the end. */
+  vocabRead?: string[]
   /** Only an explicit choice; "follow the system" is not stored. */
   theme?: 'light' | 'dark'
 }
@@ -58,6 +61,7 @@ export function parseExtras(raw: unknown): BackupExtras | undefined {
   if (Array.isArray(raw.unlockedFolders)) out.unlockedFolders = [...parseUnlocked(JSON.stringify(raw.unlockedFolders))]
   if (isRecord(raw.listenPrefs)) out.listenPrefs = parseListenPrefs(raw.listenPrefs)
   if (isRecord(raw.dictations)) out.dictations = parseDictations(raw.dictations)
+  if (Array.isArray(raw.vocabRead)) out.vocabRead = [...parseVocabRead(JSON.stringify(raw.vocabRead))]
   if (raw.theme === 'light' || raw.theme === 'dark') out.theme = raw.theme
   return Object.keys(out).length > 0 ? out : undefined
 }

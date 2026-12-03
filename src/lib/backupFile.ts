@@ -7,6 +7,7 @@ import { loadUnlocked, saveUnlocked } from './folders.ts'
 import { loadListenPrefs, saveListenPrefs } from './listen.ts'
 import type { Progress } from './progress.ts'
 import { parseThemeMode, THEME_KEY } from './theme.ts'
+import { loadVocabRead, saveVocabRead } from './vocabRead.ts'
 
 /** What this device keeps besides the progress: stars, opened folders, listening options, unfinished dictations, theme. */
 export function collectExtras(): BackupExtras {
@@ -23,6 +24,7 @@ export function collectExtras(): BackupExtras {
     unlockedFolders: [...loadUnlocked()],
     listenPrefs: loadListenPrefs(),
     dictations: loadDictations(),
+    vocabRead: [...loadVocabRead()],
     ...(theme && { theme }),
   }
 }
@@ -33,6 +35,7 @@ export function applyExtras(extras: BackupExtras): void {
   if (extras.unlockedFolders) saveUnlocked(new Set(extras.unlockedFolders))
   if (extras.listenPrefs) saveListenPrefs(extras.listenPrefs)
   if (extras.dictations) saveDictations(extras.dictations)
+  if (extras.vocabRead) saveVocabRead(new Set(extras.vocabRead))
   if (extras.theme) {
     try {
       localStorage.setItem(THEME_KEY, extras.theme)

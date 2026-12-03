@@ -1,12 +1,37 @@
+import { useEffect, useRef } from 'react'
 import type { MediaLesson, StaticLesson } from '../lib/types.ts'
+import { loadVocabRead, saveVocabRead, withVocabRead } from '../lib/vocabRead.ts'
 import { BackIcon, HeadphonesIcon } from './icons.tsx'
 
 /**
  * The vocabulary of a lesson on a screen of its own, to look through before listening. The headphones
- * button starts the lesson; back returns to the list.
+ * button starts the lesson; back returns to the list. Scrolling to the end of the list marks the vocabulary
+ * as read (the book button on the card turns green).
  */
 export function Vocab({ lesson, onBack, onListen }: { lesson: StaticLesson | MediaLesson; onBack: () => void; onListen: () => void }) {
   const vocab = lesson.vocab ?? []
+  const end = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    const el = end.current
+    if (!el || vocab.length === 0) return
+    const seen = () => {
+      const ids = loadVocabRead()
+      const next = withVocabRead(ids, lesson.id)
+      if (next !== ids) saveVocabRead(next)
+    }
+    if (typeof IntersectionObserver === 'undefined') {
+      seen()
+      return
+    }
+    const watcher = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) {
+        seen()
+        watcher.disconnect()
+      }
+    })
+    watcher.observe(el)
+    return () => watcher.disconnect()
+  }, [lesson.id, vocab.length])
   return (
     <div className="stack vocab-screen">
       <div className="vocab-head">
@@ -40,6 +65,7 @@ export function Vocab({ lesson, onBack, onListen }: { lesson: StaticLesson | Med
           ))}
         </dl>
       </section>
+      <div ref={end} aria-hidden="true" />
     </div>
   )
 }

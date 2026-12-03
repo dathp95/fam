@@ -11,6 +11,7 @@ import { PASS_SCORE, type LessonDone, type ListenInfo, type Progress } from '../
 import { LESSON_SOURCES, referenceOf, type LessonSourceId } from '../lib/sources.ts'
 import type { Lesson, MediaLesson, StaticLesson } from '../lib/types.ts'
 import { matchesQuery } from '../lib/search.ts'
+import { loadVocabRead } from '../lib/vocabRead.ts'
 import { favoritesFirst, loadFavorites, saveFavorites, toggleFolder, toggleLesson, type Favorites } from '../lib/favorites.ts'
 import { BackIcon, BookIcon, ChevronIcon, FavoriteIcon, InfoIcon, InProgressIcon, LinkIcon, SettingsIcon, SortIcon, SearchIcon, VisibilityIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PencilIcon, UnlockIcon } from './icons.tsx'
 
@@ -98,6 +99,8 @@ export function Home({
     saveFavorites(next)
   }
   const [unlocked, setUnlocked] = useState<Set<string>>(loadUnlocked)
+  // Lessons whose vocabulary was read to the end (the book button turns green); read again whenever Home appears.
+  const [vocabRead] = useState<Set<string>>(loadVocabRead)
   const [asking, setAsking] = useState<string | null>(null)
   // Typing-to-find (tabs Nghe and Gần đây): the magnifier opens the search bar; closing it clears the filter.
   // The Nghe tab and the Gần đây tab each have their own bar and their own text.
@@ -240,6 +243,8 @@ export function Home({
         .map((g) => ({ ...g, lessons: g.lessons.filter((l) => matchesQuery(query, l.title, g.name) && (!listenFav || favorites.lessons.includes(l.id)) && (!listenHalf || isHalfway(l.id))) }))
         .filter((g) => g.lessons.length > 0)
   const shownMine = dictation ? userLessons : listenFav || listenHalf ? [] : userLessons.filter((l) => matchesQuery(query, l.title))
+  /** The dictation of the whole lesson was finished at least once. */
+  const isWritten = (id: string) => Object.hasOwn(progress.history, id) && progress.history[id].length > 0
   const isDone = (id: string) => Object.hasOwn(progress.lessonsDone, id)
   const listenInfo = (id: string) => (Object.hasOwn(progress.listens, id) ? progress.listens[id] : undefined)
   const rowFor = (l: StaticLesson) =>
@@ -265,6 +270,8 @@ export function Home({
         onVocab={() => onVocab(l)}
         onDictate={() => onDictate(l)}
         dictated={resumeDictation(dictations, l.id, l.sentences.length)}
+        dictationDone={isWritten(l.id)}
+        vocabRead={vocabRead.has(l.id)}
         favorite={favorites.lessons.includes(l.id)}
         onFavorite={() => changeFavorites(toggleLesson(favorites, l.id))}
         onEdit={onEditStatic && (() => onEditStatic(l))}
@@ -358,6 +365,8 @@ export function Home({
             onVocab={() => onVocab(l)}
             onDictate={() => onDictate(l)}
             dictated={resumeDictation(dictations, l.id, l.sentences.length)}
+            dictationDone={isWritten(l.id)}
+            vocabRead={vocabRead.has(l.id)}
             onEdit={() => onEdit(l)}
             onDelete={() => onDelete(l)}
           />
@@ -627,6 +636,8 @@ export function Home({
                 onVocab={() => onVocab(l)}
                 onDictate={() => onDictate(l)}
                 dictated={resumeDictation(dictations, l.id, l.sentences.length)}
+                dictationDone={isWritten(l.id)}
+                vocabRead={vocabRead.has(l.id)}
                 selecting={recentSelecting}
                 selected={recentSelected.has(l.id)}
                 onToggle={() => toggleIn(setRecentSelected, l.id)}
@@ -808,6 +819,8 @@ function ListenCard({
   onVocab,
   onDictate,
   dictated = null,
+  dictationDone = false,
+  vocabRead = false,
   onEdit,
   onDelete,
   favorite = false,
@@ -827,6 +840,10 @@ function ListenCard({
   onDictate?: () => void
   /** Where an unfinished dictation of this lesson stopped, or null. */
   dictated?: { next: number } | null
+  /** The dictation of the whole lesson was finished: the pencil button turns green. */
+  dictationDone?: boolean
+  /** The vocabulary was read to the end: the book button turns green. */
+  vocabRead?: boolean
   onEdit?: () => void
   onDelete?: () => void
   favorite?: boolean
@@ -940,7 +957,7 @@ function ListenCard({
         )}
         {vocab.length > 0 && onVocab && (
           <button
-            className="btn icon"
+            className={vocabRead ? 'btn primary icon' : 'btn icon'}
             aria-label={`Từ vựng (${vocab.length} từ): ${l.title}`}
             title={`Từ vựng (${vocab.length})`}
             onClick={onVocab}
@@ -950,7 +967,7 @@ function ListenCard({
         )}
         {onDictate && (
           <button
-            className={dictated ? 'btn icon resume-btn' : 'btn icon'}
+            className={dictated ? 'btn icon resume-btn' : dictationDone ? 'btn primary icon' : 'btn icon'}
             aria-label={`${dictated ? 'Chép tiếp' : 'Chép chính tả'}: ${l.title}`}
             title={dictated ? `Chép tiếp (câu ${dictated.next + 1})` : 'Chép chính tả'}
             onClick={onDictate}

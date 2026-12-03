@@ -141,6 +141,7 @@ describe('backup extras (favourites, opened folders, listening options, dictatio
     unlockedFolders: ['Lubi'],
     listenPrefs: { showText: false, showSub: true, subLang: 'vi', rate: 1.5, shadowFactor: 2, repeat: 'all', shuffle: true },
     dictations: { a: { next: 2, scores: [80, 90], at: 5 } },
+    vocabRead: ['a', 'b'],
     theme: 'dark',
   } as const
 
@@ -163,6 +164,7 @@ describe('backup extras (favourites, opened folders, listening options, dictatio
           unlockedFolders: ['ok', 7],
           listenPrefs: { rate: 99, repeat: 'bogus' },
           dictations: { z: { next: 3, scores: [1] } },
+          vocabRead: ['ok', 7, ''],
           theme: 'purple',
           junk: 1,
         },
@@ -175,6 +177,7 @@ describe('backup extras (favourites, opened folders, listening options, dictatio
     expect(r.extras?.listenPrefs?.rate).toBe(1)
     expect(r.extras?.listenPrefs?.repeat).toBe('off')
     expect(r.extras?.dictations).toEqual({})
+    expect(r.extras?.vocabRead).toEqual(['ok'])
     expect(r.extras?.theme).toBeUndefined()
   })
   it('ignores an extras that is not an object', () => {
