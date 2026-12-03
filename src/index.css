@@ -433,9 +433,11 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 
 /* Cinema mode: one sentence at a time, in the app's own theme (surface, ink, primary) so it follows light / dark */
 .cinema { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; background: var(--bg); color: var(--ink); }
-.cinema-text { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 0.7em; padding: 56px 7vw 230px; text-align: center; cursor: pointer; line-height: 1.3; }
+.cinema-text { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 0.7em; padding: 56px 7vw 230px; text-align: center; line-height: 1.3; }
 .cinema-en, .cinema-sub { margin: 0; overflow-wrap: anywhere; }
 .cinema-en { font-family: var(--display); font-weight: 700; font-size: clamp(22px, 5.5vw, 42px); letter-spacing: -0.01em; color: var(--ink); }
 .cinema-sub { font-family: var(--body); font-weight: 500; font-size: clamp(17px, 4.2vw, 30px); color: var(--accent); }
 .cinema-exit { position: absolute; top: calc(10px + env(safe-area-inset-top)); right: 12px; width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: var(--card); color: var(--ink); cursor: pointer; }
 .listen-bar.over-cinema { position: fixed; left: 0; right: 0; bottom: 0; z-index: 61; padding-left: 16px; padding-right: 16px; }
+.cinema-exit { opacity: 0; pointer-events: none; transition: opacity 0.25s; }
+.cinema-exit.shown { opacity: 1; pointer-events: auto; }

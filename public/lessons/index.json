@@ -10,6 +10,10 @@
       "file": "a2.json"
     },
     {
+      "name": "TOEIC",
+      "file": "toeic.json"
+    },
+    {
       "name": "IELTS",
       "file": "ielts.json"
     },
