@@ -29,7 +29,9 @@
 }
 * { box-sizing: border-box; }
 html, body { height: 100%; }
-body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.5; }
+html { background: var(--bg); }
+/* viewport-fit=cover lets the page reach the notch side in landscape: ordinary screens keep clear of it with this padding */
+body { margin: 0; padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 17px; line-height: 1.5; }
 button, input, textarea { font: inherit; color: inherit; }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 .wrap { max-width: 720px; margin: 0 auto; padding: 16px; display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; }
@@ -465,3 +467,7 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .music-btn[aria-pressed='true'] { border-color: var(--accent); color: var(--accent); }
 .listen-head .back-btn { width: 32px; min-width: 0; height: 32px; padding: 0; border: 0; background: none; margin: 0 -2px 0 0; }
 @media (orientation: landscape) and (max-height: 520px) { .cinema-text { padding: 52px 6vw 150px; gap: 0.4em; } }
+/* Cinema mode is full-bleed (no green strip beside the notch); its own contents keep clear of the notch */
+.cinema { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
+.cinema-top { left: calc(12px + env(safe-area-inset-left)); right: calc(12px + env(safe-area-inset-right)); }
+.listen-bar.over-cinema { padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right)); }

@@ -181,3 +181,11 @@ Cách làm và các bẫy gặp phải:
 - **Cách sửa:** (1) cỡ chữ lấy cái nhỏ hơn của chiều rộng và chiều cao (`min(5.5vw, 6.5vh)`); (2) khi xoay ngang, khoảng chừa cho thanh dưới giảm từ 230 px còn 150 px; (3) quan trọng nhất: sau mỗi lần vẽ, nếu chữ vẫn tràn (`scrollHeight > clientHeight`) thì thu nhỏ từng 5% (có sàn 40%) bằng biến CSS `--cinema-scale`, chạy lại khi đổi câu, đổi lượt A/M, hoặc xoay/đổi cỡ màn hình. Không dùng `useState` cho hệ số này để tránh vẽ lại thừa.
 - **Kiểm bằng Chrome:** giả lập 844×390 với câu dài trong ảnh của người dùng (EN 3 dòng, VN 2 dòng, vừa khít giữa hai thanh); màn nhỏ hơn 640×260 tự thu còn 70% mà không tràn.
 - **Bài học:** cỡ chữ theo `vw` thôi chỉ đúng với màn dọc; màn hình xoay thì phải xét cả chiều cao. Nội dung độ dài tùy ý (lời thoại) nên có cơ chế "co vừa khung" chứ không dựa vào chọn một cỡ chữ cố định. Cần thử bằng câu dài thật rồi chụp ảnh, không chỉ câu ngắn.
+
+## Chế độ xem phim xoay ngang: dải xanh hai bên (vùng tai thỏ)
+
+- **Lỗi:** xoay ngang iPhone, hai bên màn đen của chế độ xem phim có hai dải xanh lá.
+- **Nguyên nhân:** trang không khai báo `viewport-fit=cover`, nên iOS chừa vùng an toàn (tai thỏ) hai bên và tô nó bằng màu `theme-color` của app (xanh lá).
+- **Cách sửa:** thêm `viewport-fit=cover` vào thẻ viewport để trang tràn hết màn; vì vậy mọi màn thường phải tự tránh tai thỏ nên `body` có `padding-left/right: env(safe-area-inset-*)`; riêng chế độ xem phim (`position: fixed; inset: 0`) tràn hết màn, còn các nút và chữ bên trong cũng cộng `env(safe-area-inset-*)` để không nằm dưới tai thỏ. `html` cũng có nền `var(--bg)` để không lộ màu khác khi kéo quá mép.
+- **Cách kiểm:** Chrome không có tai thỏ, nhưng giả lập được bằng lệnh `Emulation.setSafeAreaInsetsOverride` (47 px hai bên, ngang 844×390): khung chế độ xem phim rộng đủ 844 px, hàng nút bắt đầu cách mép 59 px. Chưa thử trên iPhone thật.
+- **Bài học:** dải màu lạ ở hai bên màn ngang trên iPhone gần như luôn là vùng an toàn chưa được phủ; sửa bằng `viewport-fit=cover` thì phải đồng thời bù `env(safe-area-inset-*)` cho phần nội dung thường, kẻo chữ chui xuống dưới tai thỏ. Thay đổi này ảnh hưởng toàn app khi xoay ngang, nên cần nhờ người dùng thử các màn khác.
