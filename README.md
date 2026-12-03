@@ -155,3 +155,7 @@ Màn "Giới thiệu và nguồn" có thẻ "Sao lưu tiến độ": "Xuất ti�
 **Hàng nút của tab Nghe và Gần đây:** chọn nhiều bài | kính lúp | thanh tìm (khi mở). Tab Gần đây cũng chọn nhiều bài để nghe liền, chọn tất cả và nghe danh sách như tab Nghe; hai tab có phần chọn và phần tìm riêng, không ảnh hưởng nhau.
 
 **Báo bản mới:** vì `sw.js` hầu như không đổi giữa các lần deploy, app tự so sánh phiên bản: khi quay lại phía trước, khi có mạng lại và mỗi 30 phút nó tải `index.html` và so file `assets/index-<mã>.js` với bản đang chạy; khác nhau thì hiện thanh "Có bản mới – Tải lại". Trên iPhone, mở lại app từ màn hình chính (hoặc tab Safari) là đủ để thấy thanh này sau vài giây.
+
+### Nhạc nền (chế độ xem phim)
+
+Thêm file mp3 không lời (đã hạ âm lượng sẵn) vào `public/music/` rồi khai báo trong `public/music/index.json`: `[{"id":"calm","title":"Calm","file":"calm.mp3","credit":"Nguồn, giấy phép"}]`. Danh sách rỗng thì nút nhạc không hiện.

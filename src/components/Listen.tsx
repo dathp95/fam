@@ -19,6 +19,7 @@ import {
   type ListenPrefs,
 } from '../lib/listen.ts'
 import { afterEnd, type AfterEnd, makeOrder, modeFor, modeOf, nextMode, positionOf, settingsOf, stepPosition } from '../lib/playlist.ts'
+import { nextTrack, parseMusic, type MusicTrack } from '../lib/music.ts'
 import { shadowPauseMs, shadowStep } from '../lib/shadow.ts'
 import { availableSubLangs, subLabel, subShort, subText } from '../lib/subtitles.ts'
 import { BackIcon, LineIcon } from './icons.tsx'
@@ -503,6 +504,35 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     return () => window.removeEventListener('pointerdown', wake)
   }, [playing, cinema])
   const barsFaded = hides && !barVisible && !speedOpen && !shadowOpen && !sleepOpen
+  // Background music (instrumental, already quiet in the file): only in cinema mode, only while the lesson plays.
+  const [tracks, setTracks] = useState<MusicTrack[]>([])
+  const [music, setMusic] = useState(-1)
+  const musicEl = useRef<HTMLAudioElement | null>(null)
+  useEffect(() => {
+    if (!cinema || tracks.length > 0) return
+    let live = true
+    fetch(assetUrl('music/index.json'))
+      .then((r) => (r.ok ? r.json() : []))
+      .then((raw) => live && setTracks(parseMusic(raw)))
+      .catch(() => {})
+    return () => {
+      live = false
+    }
+  }, [cinema, tracks.length])
+  const track = cinema && music >= 0 ? tracks[music] : undefined
+  useEffect(() => {
+    if (!track) {
+      musicEl.current?.pause()
+      return
+    }
+    const el = musicEl.current ?? (musicEl.current = new Audio())
+    el.loop = true
+    const url = assetUrl(`music/${track.file}`)
+    if (!el.src.endsWith(url)) el.src = url
+    if (playing) void el.play().catch(() => {})
+    else el.pause()
+  }, [track, playing])
+  useEffect(() => () => musicEl.current?.pause(), [])
   const [held, setHeld] = useState({ lesson: current.lesson, idx: -1 })
   if (held.lesson !== current.lesson) setHeld({ lesson: current.lesson, idx: -1 })
   else if (active >= 0 && active !== held.idx) setHeld({ lesson: current.lesson, idx: active })
@@ -610,6 +640,18 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
           <button className={`cinema-exit${exitVisible ? ' shown' : ''}`} tabIndex={exitVisible ? 0 : -1} aria-label={t.listen.cinemaExit} title={t.listen.cinemaExit} onClick={() => setCinema(false)}>
             <CloseIcon />
           </button>
+          {tracks.length > 0 && (
+            <button
+              className={`cinema-music${exitVisible ? ' shown' : ''}`}
+              tabIndex={exitVisible ? 0 : -1}
+              aria-pressed={music >= 0}
+              aria-label={track ? t.listen.music(track.title) : t.listen.musicOff}
+              title={track ? `${t.listen.music(track.title)}${track.credit ? ` · ${track.credit}` : ''}` : t.listen.musicOff}
+              onClick={() => setMusic((m) => nextTrack(m, tracks.length))}
+            >
+              <MusicIcon />
+            </button>
+          )}
           <div className="cinema-text">
             {cinemaSentence && prefs.showText && <p className="cinema-en">{cinemaSentence.text}</p>}
             {cinemaSentence && prefs.showSub && subText(cinemaSentence, subLang) && <p className="cinema-sub">{subText(cinemaSentence, subLang)}</p>}
@@ -820,6 +862,16 @@ function ControlButton({
     >
       {children}
     </button>
+  )
+}
+
+function MusicIcon() {
+  return (
+    <LineIcon>
+      <path d="M9 18V6l11-2v12" />
+      <circle cx="6.5" cy="18" r="2.5" />
+      <circle cx="17.5" cy="16" r="2.5" />
+    </LineIcon>
   )
 }
 

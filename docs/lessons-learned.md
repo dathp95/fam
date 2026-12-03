@@ -119,3 +119,9 @@ Cách làm và các bẫy gặp phải:
 - **Bài học:** khi yêu cầu có ảnh của màn nào thì phạm vi là màn đó; nếu một câu có thể hiểu hai nơi (ảnh màn nghe nhưng đang bàn chế độ xem phim) thì hỏi lại trước khi làm, và không tự bỏ nút người dùng chưa bảo bỏ.
 
 - **Hoàn tác "chỉ để thanh timer khi shadow":** người dùng thử thấy không ổn nên đã `git revert` về bản trước (thanh dưới ẩn hẳn sau 2 giây, chạm thì hiện lại). Cách làm cũ (ẩn con trừ `.shadow-strip` bằng CSS) không còn trong code; nếu cần thử lại thì hỏi người dùng muốn thấy gì khi thanh ẩn (timer, hay thanh tiến trình mảnh) trước khi làm.
+
+## Nhạc nền không lời trong chế độ xem phim
+
+- **Đã hỏi chốt trước:** chỉ chế độ xem phim; nhạc đã hạ âm lượng sẵn trong file (iPhone không cho đổi `volume` của audio thường, Web Audio thì có nguy cơ làm ngắt âm thanh khi tắt màn hình); một nút bấm đổi bài lần lượt (tắt → bài 1 → bài 2 → … → tắt); nguồn nhạc mình chỉ gợi ý, người dùng tự tải.
+- **Cách làm:** danh sách ở `public/music/index.json` (`id`, `title`, `file`, `credit`), đọc bằng `parseMusic` (bỏ mục sai, trùng, tên file lạ như `../`). Một phần tử `Audio` thứ hai, lặp lại, chỉ chạy khi chế độ xem phim bật và bài nghe đang phát; thoát chế độ hoặc tạm dừng là dừng. Danh sách rỗng thì nút nhạc không hiện.
+- **Bài học:** tính năng cần file người dùng tự chuẩn bị thì làm khung chạy được với danh sách rỗng, rồi cho cách thêm file rõ ràng; mức âm lượng chỉnh trong file (kiểm tra trên iPhone thật).
