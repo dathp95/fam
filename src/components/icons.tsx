@@ -118,6 +118,39 @@ export const PlayIcon = ({ size = 24 }: IconProps) => (
   </svg>
 )
 
+/** Skip to the next one ("Bỏ qua"). */
+export const SkipNextIcon = ({ size }: IconProps) => (
+  <LineIcon size={size}>
+    <path d="M5 4l10 8-10 8z" />
+    <path d="M19 5v14" />
+  </LineIcon>
+)
+
+/** A speaker with waves: hear it again. */
+export const SpeakerIcon = ({ size }: IconProps) => (
+  <LineIcon size={size}>
+    <path d="M11 5 6 9H2v6h4l5 4z" />
+    <path d="M15.5 8.5a5 5 0 0 1 0 7" />
+    <path d="M19 5a10 10 0 0 1 0 14" />
+  </LineIcon>
+)
+
+/** An arrow turning back: try again. */
+export const UndoIcon = ({ size }: IconProps) => (
+  <LineIcon size={size}>
+    <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+    <path d="M3 3v5h5" />
+  </LineIcon>
+)
+
+/** An arrow to the right: go on. */
+export const ArrowRightIcon = ({ size }: IconProps) => (
+  <LineIcon size={size}>
+    <path d="M5 12h14" />
+    <path d="m12 5 7 7-7 7" />
+  </LineIcon>
+)
+
 /** A lightbulb: a hint. */
 export const LightbulbIcon = ({ size }: IconProps) => (
   <LineIcon size={size}>

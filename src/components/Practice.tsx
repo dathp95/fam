@@ -17,7 +17,7 @@ import { formatShortcut, loadShortcut, matchesShortcut } from '../lib/shortcut.t
 import type { Progress } from '../lib/progress.ts'
 import { speak, stopSpeaking } from '../lib/tts.ts'
 import type { Lesson, PlaybackSource } from '../lib/types.ts'
-import { LightbulbIcon, PlayIcon, PlayingIcon } from './icons.tsx'
+import { ArrowRightIcon, CheckAllIcon, CheckIcon, LightbulbIcon, PlayIcon, PlayingIcon, SkipNextIcon, SpeakerIcon, UndoIcon } from './icons.tsx'
 import { ProgressStats } from './ProgressStats.tsx'
 
 interface Props {
@@ -418,14 +418,19 @@ export function Practice({
 
         {/* One button row for both states: same buttons, same place; only the labels and actions change. */}
         <div className="practice-buttons">
-          <button className="btn" onClick={done ? retry : skip}>
-            {done ? 'Làm lại' : 'Bỏ qua'}
+          <button className="btn icon" onClick={done ? retry : skip} aria-label={done ? 'Làm lại' : 'Bỏ qua'} title={done ? 'Làm lại' : 'Bỏ qua (xem đáp án)'}>
+            {done ? <UndoIcon /> : <SkipNextIcon />}
           </button>
-          <button className="btn" onClick={replay} title={shortcutHint} aria-label={playing ? 'Đang phát câu' : 'Nghe lại'}>
-            {playing ? <PlayingIcon size={20} /> : 'Nghe lại'}
+          <button className="btn icon" onClick={replay} title={shortcutHint} aria-label={playing ? 'Đang phát câu' : 'Nghe lại'}>
+            {playing ? <PlayingIcon /> : <SpeakerIcon />}
           </button>
-          <button className="btn primary" onClick={done ? next : check}>
-            {done ? (last ? 'Hoàn thành' : 'Tiếp') : 'Kiểm tra'}
+          <button
+            className="btn primary icon"
+            onClick={done ? next : check}
+            aria-label={done ? (last ? 'Hoàn thành' : 'Tiếp') : 'Kiểm tra'}
+            title={done ? (last ? 'Hoàn thành' : 'Tiếp') : 'Kiểm tra'}
+          >
+            {done ? last ? <CheckAllIcon /> : <ArrowRightIcon /> : <CheckIcon />}
           </button>
         </div>
       </div>
