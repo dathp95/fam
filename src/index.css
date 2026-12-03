@@ -457,3 +457,10 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 @keyframes cinema-spin { to { transform: rotate(360deg); } }
 /* EN / VN are locked while F, A or M runs: they only show what the step displays, so they must not look dimmed */
 .cinema-top .btn.chip:disabled { opacity: 1; cursor: default; }
+/* The back arrow now stands before the lesson title; the music button opens the top row */
+.listen-head { flex-wrap: nowrap; align-items: flex-start; }
+.listen-head .back-btn { flex: none; margin-top: -2px; }
+.listen-head h2 { flex: 1; min-width: 0; }
+.listen-head .muted { flex: none; white-space: nowrap; }
+.music-btn[aria-pressed='true'] { border-color: var(--accent); color: var(--accent); }
+.listen-head .back-btn { width: 32px; min-width: 0; height: 32px; padding: 0; border: 0; background: none; margin: 0 -2px 0 0; }

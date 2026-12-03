@@ -569,13 +569,13 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     return () => window.removeEventListener('pointerdown', wake)
   }, [playing, cinema])
   const barsFaded = hides && !barVisible && !speedOpen && !shadowOpen && !sleepOpen
-  // Background music (instrumental, already quiet in the file): only in cinema mode, only while the lesson plays.
+  // Background music (instrumental, already quiet in the file): on the listen screen and in cinema mode, only while the lesson plays.
   const [tracks, setTracks] = useState<MusicTrack[]>([])
   const [music, setMusic] = useState(-1)
   const lastTrack = useRef(-1)
   const musicEl = useRef<HTMLAudioElement | null>(null)
   useEffect(() => {
-    if (!cinema || tracks.length > 0) return
+    if (tracks.length > 0) return
     let live = true
     fetch(assetUrl('music/index.json'))
       .then((r) => (r.ok ? r.json() : []))
@@ -584,8 +584,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     return () => {
       live = false
     }
-  }, [cinema, tracks.length])
-  const track = cinema && music >= 0 ? tracks[music] : undefined
+  }, [tracks.length])
+  const track = music >= 0 ? tracks[music] : undefined
   useEffect(() => {
     if (!track) {
       musicEl.current?.pause()
@@ -599,6 +599,26 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     else el.pause()
   }, [track, playing])
   useEffect(() => () => musicEl.current?.pause(), [])
+  /** The music on / off button; the same one sits in the listen screen's top row and in the cinema's. */
+  const musicButton = (className: string) =>
+    tracks.length > 0 && (
+      <button
+        className={className}
+        aria-pressed={music >= 0}
+        aria-label={track ? t.listen.music(track.title) : t.listen.musicOff}
+        title={track ? `${t.listen.music(track.title)}${track.credit ? ` · ${track.credit}` : ''}` : t.listen.musicOff}
+        onClick={() => {
+          if (music >= 0) setMusic(-1)
+          else {
+            const next = pickTrack(lastTrack.current, tracks.length)
+            lastTrack.current = next
+            setMusic(next)
+          }
+        }}
+      >
+        <MusicIcon />
+      </button>
+    )
   const [held, setHeld] = useState({ lesson: current.lesson, idx: -1 })
   if (held.lesson !== current.lesson) setHeld({ lesson: current.lesson, idx: -1 })
   else if (active >= 0 && active !== held.idx) setHeld({ lesson: current.lesson, idx: active })
@@ -612,9 +632,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   return (
     <div className="stack listen">
       <div className={`listen-prefs${barsFaded ? ' faded' : ''}`} role="group" aria-label={t.listen.prefsGroup}>
-        <button className="btn icon back-btn" aria-label={t.listen.back} title={t.listen.back} onClick={onBack}>
-          <BackIcon />
-        </button>
+        {musicButton('btn chip icon-chip music-btn')}
         <button
           className="btn chip"
           aria-pressed={prefs.showText}
@@ -641,7 +659,6 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
         })}
         <button className="btn chip icon-chip" aria-label={t.listen.cinema} title={t.listen.cinema} onClick={() => {
             setCinema(true)
-            setMusic(-1) // every visit to the cinema mode starts without music
             setExitShown((n) => n + 1)
           }}>
           <CinemaIcon />
@@ -683,6 +700,9 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       </div>
 
       <div className="listen-head">
+        <button className="btn icon back-btn" aria-label={t.listen.back} title={t.listen.back} onClick={onBack}>
+          <BackIcon />
+        </button>
         <h2>{lesson.title}</h2>
         {queue.length > 1 && (
           <span className="muted">
@@ -709,24 +729,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       {cinema && (
         <div className="cinema" role="dialog" aria-modal="true" aria-label={t.listen.cinema} onClick={() => setExitShown((n) => n + 1)}>
           <div className={`cinema-top${exitVisible ? ' shown' : ''}`} inert={!exitVisible}>
-            {tracks.length > 0 && (
-                <button
-                  className="cinema-music"
-                  aria-pressed={music >= 0}
-                  aria-label={track ? t.listen.music(track.title) : t.listen.musicOff}
-                  title={track ? `${t.listen.music(track.title)}${track.credit ? ` · ${track.credit}` : ''}` : t.listen.musicOff}
-                  onClick={() => {
-                    if (music >= 0) setMusic(-1)
-                    else {
-                      const next = pickTrack(lastTrack.current, tracks.length)
-                      lastTrack.current = next
-                      setMusic(next)
-                    }
-                  }}
-                >
-                  <MusicIcon />
-                </button>
-              )}
+            {musicButton('cinema-music')}
               <button
               className="btn chip"
               aria-pressed={showEn}

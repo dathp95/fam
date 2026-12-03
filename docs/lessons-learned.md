@@ -167,3 +167,9 @@ Cách làm và các bẫy gặp phải:
 
 - **Đổi thứ tự bước của M:** từ "EN → EN+VN → VN → không sub → shadow (không sub)" thành "EN → EN+VN → VN → **shadow (hiện EN+VN)** → chạy không phụ đề". A giữ nguyên bốn bước. Vì mỗi chế độ có bảng bước riêng, `viewOfStep` giờ nhận cả chế độ (`viewOfStep(mode, step)`) và bước shadow của M là chỉ số 3 (không còn là bước cuối), nên khi hết lượt shadow phải sang bước kế (`goToStep(step + 1)`) thay vì kết thúc vòng; bước cuối (không phụ đề, shadow tắt) mới gọi `endCycle()`. Kiểm bằng Chrome: M đi đúng 5 bước, bước 4 mic sáng cùng EN+VN, bước 5 hiện logo và mic tắt.
 - **Bài học:** khi thứ tự bước là dữ liệu thì đặt trong một bảng (`VIEWS`) và để mọi chỗ khác hỏi bảng; đổi thứ tự chỉ cần sửa bảng và những chỗ giả định "bước shadow là bước cuối". Tìm các giả định kiểu đó trước khi đổi.
+
+## Màn nghe thường: nhạc nền, mũi tên quay lại đặt trước tên bài
+
+- **Đổi bố cục:** hàng trên giờ là nhạc | EN | VN | xem phim … giao diện | hẹn giờ; mũi tên quay lại chuyển xuống đứng trước tên bài ("← Lesson P3"), nhỏ, không viền để không chiếm chỗ. Trước đây nút quay lại nằm đầu hàng trên nên khi bỏ chỗ đó cho nhạc thì phải có chỗ mới cho nó.
+- **Nhạc dùng chung ở cả hai màn:** nút nhạc là một hàm `musicButton(className)` dùng cho hàng trên của màn nghe và của chế độ xem phim; trạng thái nhạc (đang bật, bài nào) nằm một chỗ nên bật ở màn này sang màn kia vẫn chạy tiếp. Danh sách bài nhạc tải ngay khi vào màn nghe (không đợi vào chế độ xem phim). Bỏ việc "mỗi lần vào chế độ xem phim nhạc luôn tắt" vì không còn hợp (bật nhạc ở màn nghe rồi vào chế độ xem phim mà tự tắt thì lạ).
+- **Bài học:** khi thêm tính năng vào màn thứ hai, đưa phần chung (nút, trạng thái) ra khỏi chỗ ban đầu thay vì chép lại; và rà lại quyết định cũ gắn với màn cũ (ở đây là "nhạc tắt khi vào chế độ xem phim") xem còn đúng không, rồi ghi lại.
