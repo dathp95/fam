@@ -19,6 +19,7 @@ import {
   type ListenPrefs,
 } from '../lib/listen.ts'
 import { afterEnd, type AfterEnd, makeOrder, modeFor, modeOf, nextMode, positionOf, settingsOf, stepPosition } from '../lib/playlist.ts'
+import { countsListen, hasSteps, isShadowStep, lastStep, viewOfStep, type SpecialMode, type StepView } from '../lib/cinemaModes.ts'
 import { parseMusic, pickTrack, type MusicTrack } from '../lib/music.ts'
 import { shadowPauseMs, shadowStep } from '../lib/shadow.ts'
 import { availableSubLangs, subLabel, subShort, subText } from '../lib/subtitles.ts'
@@ -109,17 +110,25 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
 
   // A listen is counted once per pass: it re-arms when the learner goes back before the last sentence.
   const finished = useRef(false)
+  // Special cinema modes (F / A / M): nothing is scored, and A / M also walk through steps.
+  const [special, setSpecial] = useState<SpecialMode>('none')
+  const [step, setStep] = useState(0)
+  const [stepView, setStepView] = useState<StepView | null>(null) // what A / M show right now; null = the learner's own EN / VN switches
+  const specialRef = useRef<SpecialMode>('none')
+  useEffect(() => {
+    specialRef.current = special
+  }, [special])
   const currentRef = useRef(current)
   const save = useCallback(
     (seconds: number) => {
-      if (!finished.current) onPosition(currentRef.current.lesson.id, seconds)
+      if (!finished.current && countsListen(specialRef.current)) onPosition(currentRef.current.lesson.id, seconds)
     },
     [onPosition],
   )
   /** Count one listen (once per pass) and give the XP; `shadowed` lessons give more. */
   const finishLesson = useCallback(
     (shadowed: boolean) => {
-      if (finished.current) return
+      if (finished.current || !countsListen(specialRef.current)) return
       finished.current = true
       onFinished(currentRef.current.lesson.id, shadowed)
     },
@@ -132,6 +141,37 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   const onEnded = useCallback(() => queueHandlers.current.onEnded(), [])
   const player = useListenPlayer(current.source, { rate: prefs.rate, startAt: current.startAt, autoPlay: current.autoPlay, onSave: save, onEnded })
   const { time, duration, playing, handOff } = player
+
+  // ---- cinema special modes
+  const shadowBefore = useRef(false)
+  /** Show step `n` of A / M and play the lesson again from its start. */
+  function goToStep(n: number, mode: SpecialMode) {
+    setStep(n)
+    setStepView(viewOfStep(n))
+    setShadow(isShadowStep(mode, n))
+    userMoved()
+    player.playFrom(0)
+  }
+  /** F / A / M button: pressing the active one goes back to the normal mode. */
+  function pickSpecial(kind: 'F' | 'A' | 'M') {
+    const next: SpecialMode = special === kind ? 'none' : kind
+    if (special === 'none' && next !== 'none') shadowBefore.current = shadow
+    setSpecial(next)
+    specialRef.current = next
+    if (hasSteps(next)) goToStep(0, next)
+    else {
+      setStepView(null)
+      setStep(0)
+      if (hasSteps(special)) {
+        userMoved()
+        setShadow(shadowBefore.current) // A / M had their own shadow setting
+      }
+    }
+  }
+  function leaveCinema() {
+    if (special !== 'none') pickSpecial(special)
+    setCinema(false)
+  }
 
   // After the source changed (a new lesson): the lesson id and the counting flag follow. This runs
   // after the player released the previous lesson, which still saw the old values.
@@ -187,7 +227,12 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
         if (!shadowOn.current) {
           // The audio played to its end, so this is a finished listen even if the clock (`time`) has not
           // reported it yet: count it now, or the repeat below would restart the lesson before it is counted.
-          if (sentences.length > 0) finishLesson(false)
+          if (sentences.length > 0) finishLesson(false) // does nothing in F / A / M
+          if (hasSteps(special)) {
+            // A / M: the next step (the lesson again, other subtitles); after the last one everything stops.
+            if (step < lastStep(special)) goToStep(step + 1, special)
+            return
+          }
           endLesson()
         }        else if (sentences.length > 0 && !waitTimer.current) shadowApi.current.begin(sentences.length - 1)
       },
@@ -328,6 +373,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     if (i + 1 < sentences.length) {
       shadowCur.current = i + 1
       player.playFrom(sentences[i + 1].start)
+    } else if (hasSteps(special)) {
+      shadowCur.current = -1 // the shadow step of M was the last one: stop
     } else {
       shadowCur.current = -1
       finishLesson(true) // only now: the last sentence has been said
@@ -542,6 +589,10 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   if (held.lesson !== current.lesson) setHeld({ lesson: current.lesson, idx: -1 })
   else if (active >= 0 && active !== held.idx) setHeld({ lesson: current.lesson, idx: active })
   const cinemaIdx = active >= 0 ? active : held.idx
+  // What the cinema shows: the step of A / M, otherwise the learner's own switches.
+  const showEn = stepView ? stepView.en : prefs.showText
+  const showVi = stepView ? stepView.vi : prefs.showSub
+  const cinemaSub = stepView ? (subLang ?? subLangs[0] ?? null) : subLang
   const cinemaSentence = cinemaIdx >= 0 ? sentences[cinemaIdx] : undefined
 
   return (
@@ -662,11 +713,17 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
                   <MusicIcon />
                 </button>
               )}
-              <button className="btn chip" aria-pressed={prefs.showText} aria-label={t.listen.subEnglish} title={t.listen.subEnglish} onClick={() => updatePrefs({ showText: !prefs.showText })}>
+              <button
+              className="btn chip"
+              aria-pressed={showEn}
+              aria-label={t.listen.subEnglish}
+              title={t.listen.subEnglish}
+              onClick={() => (stepView ? setStepView({ ...stepView, en: !stepView.en }) : updatePrefs({ showText: !prefs.showText }))}
+            >
               EN
             </button>
             {subLangs.map((code) => {
-              const on = prefs.showSub && subLang === code
+              const on = showVi && cinemaSub === code
               return (
                 <button
                   key={code}
@@ -674,20 +731,35 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
                   aria-pressed={on}
                   aria-label={t.listen.sub(t.listen.langLabel(code, subLabel(code)))}
                   title={t.listen.sub(t.listen.langLabel(code, subLabel(code)))}
-                  onClick={() => updatePrefs(on ? { showSub: false } : { subLang: code, showSub: true })}
+                  onClick={() => {
+                    if (stepView) setStepView({ ...stepView, vi: !stepView.vi })
+                    else updatePrefs(on ? { showSub: false } : { subLang: code, showSub: true })
+                  }}
                 >
                   {subShort(code)}
                 </button>
               )
             })}
-            <button className="cinema-exit" aria-label={t.listen.cinemaExit} title={t.listen.cinemaExit} onClick={() => setCinema(false)}>
+            {(['F', 'A', 'M'] as const).map((kind) => (
+              <button
+                key={kind}
+                className="btn chip"
+                aria-pressed={special === kind}
+                aria-label={t.listen.special[kind]}
+                title={t.listen.special[kind]}
+                onClick={() => pickSpecial(kind)}
+              >
+                {kind}
+              </button>
+            ))}
+            <button className="cinema-exit" aria-label={t.listen.cinemaExit} title={t.listen.cinemaExit} onClick={leaveCinema}>
               <CloseIcon />
             </button>
           </div>
           <div className="cinema-text">
-            {cinemaSentence && prefs.showText && <p className="cinema-en">{cinemaSentence.text}</p>}
-            {cinemaSentence && prefs.showSub && subText(cinemaSentence, subLang) && <p className="cinema-sub">{subText(cinemaSentence, subLang)}</p>}
-            {!(prefs.showText || (prefs.showSub && subLang)) && (
+            {cinemaSentence && showEn && <p className="cinema-en">{cinemaSentence.text}</p>}
+            {cinemaSentence && showVi && subText(cinemaSentence, cinemaSub) && <p className="cinema-sub">{subText(cinemaSentence, cinemaSub)}</p>}
+            {!(showEn || (showVi && cinemaSub)) && (
               <div className={`cinema-logo${playing ? '' : ' paused'}`} aria-hidden="true">
                 <FamLogo variant="disc" height={168} />
               </div>

@@ -169,6 +169,11 @@ const vi = {
     cinema: 'Chế độ xem phim',
     cinemaExit: 'Thoát chế độ xem phim',
     musicOff: 'Bật nhạc nền',
+    special: {
+      F: 'F: chỉ phát, không cộng điểm',
+      A: 'A: chạy lần lượt EN, EN+VN, VN, không phụ đề (không cộng điểm)',
+      M: 'M: như A, thêm shadow ở cuối (không cộng điểm)',
+    },
     music: (title: string) => `Tắt nhạc nền: ${title}`,
     controls: 'Điều khiển phát',
     shadowFactor: 'Thời gian nói theo (gấp mấy lần độ dài câu)',
@@ -436,6 +441,11 @@ const en: typeof vi = {
     cinema: 'Cinema mode',
     cinemaExit: 'Leave cinema mode',
     musicOff: 'Play background music',
+    special: {
+      F: 'F: just play, no points',
+      A: 'A: runs EN, EN+VN, VN, no subtitles in turn (no points)',
+      M: 'M: like A, then shadowing at the end (no points)',
+    },
     music: (title: string) => `Stop background music: ${title}`,
     controls: 'Playback controls',
     shadowFactor: 'Time to speak (times the sentence length)',

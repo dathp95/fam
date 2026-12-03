@@ -146,3 +146,11 @@ Cách làm và các bẫy gặp phải:
 
 - **Logo xem phim đổi thành biểu tượng app tròn, quay chậm:** thêm kiểu `disc` cho `FamLogo` (nền tròn `--fam-logo-tile`, chữ A kem `--fam-logo-on-tile`, mầm vàng `--fam-logo-leaf-on-tile`, đúng bộ màu biểu tượng app trong ảnh người dùng gửi) thay vì vòng tròn xám với logo mảnh. Quay 12 giây một vòng, `animation-play-state: paused` khi bài tạm dừng nên dừng tại chỗ chứ không giật về 0 độ (nếu gỡ class animation thì logo nhảy về vị trí đầu). Tắt hẳn khi máy bật "giảm chuyển động" (`prefers-reduced-motion`). Độ đậm 0,9 và bóng đổ nhẹ để dịu mắt ở cả hai theme.
 - **Bài học:** ảnh người dùng đưa là mẫu cụ thể thì bám theo mẫu (màu, hình), đừng tự suy diễn lại; mọi màu vẫn qua biến thương hiệu có sẵn.
+
+## Chế độ đặc biệt F / A / M trong chế độ xem phim
+
+- **Đã hỏi chốt trước:** hết vòng thì dừng; F, A, M loại trừ nhau (bấm lại nút đang bật thì về chế độ thường); nút EN/VN hiện đúng trạng thái từng bước và vẫn bấm được (chỉ đổi bước này); không hiện chữ "bước 1/4". Bước shadow của M mình tự chọn **không phụ đề** (nói theo trí nhớ) và nói rõ với người dùng.
+- **F** chỉ tắt cộng điểm. **A**: EN → EN+VN → VN → không phụ đề (hiện logo tròn). **M**: như A rồi thêm bước shadow theo tốc độ và hệ số đang cài. Cả ba không đếm lượt nghe, không cộng XP và không lưu vị trí nghe dở (khỏi để thẻ bài báo "dừng ở cuối bài").
+- **Cách làm:** logic thuần ở `src/lib/cinemaModes.ts` (có test); `Listen.tsx` giữ `special`, `step`, `stepView` (cái A/M đang hiển thị, `null` = công tắc EN/VN của người dùng, nên không ghi đè cài đặt đã lưu). Mỗi lần âm thanh phát hết (`ended`) mà còn bước thì sang bước sau và phát lại từ đầu. Chặn cộng điểm ở **một chỗ** (`finishLesson` và `save` hỏi `countsListen`) thay vì sửa từng nơi gọi. Thoát chế độ xem phim hay bấm lại nút thì trả shadow về như trước khi vào A/M.
+- **Cách kiểm:** Chrome thử nghiệm, chặn `HTMLMediaElement.play` để lấy phần tử âm thanh rồi bắn sự kiện `ended` bằng tay; thấy M đi đúng EN → EN+VN → VN → logo → shadow (mic bật) rồi dừng.
+- **Bài học:** muốn kiểm luồng phụ thuộc thời gian dài thì giả lập sự kiện thay vì chờ phát thật; khi mở trình dev bằng thư mục khác (vite chạy nhầm thư mục tạm) cả lần kiểm sẽ sai im lặng, luôn chạy từ thư mục dự án.
