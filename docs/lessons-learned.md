@@ -138,3 +138,5 @@ Cách làm và các bẫy gặp phải:
 
 - **Hàng nút trên của chế độ xem phim: nhạc | EN | VN … X:** gom nút nhạc, EN, VN (và X căn phải) vào một hàng `.cinema-top` thay cho các nút đặt tuyệt đối riêng lẻ; cả hàng cùng hiện 1 giây rồi ẩn như trước. EN/VN dùng lại `updatePrefs` của màn nghe nên màn xem phim và danh sách câu luôn đồng bộ. Hàng ẩn dùng `inert` để không nhận chạm lẫn Tab.
 - **Bài học:** nút cùng nhóm thì đặt chung một hàng flex, đừng đặt `position: absolute` từng nút (khó thêm nút thứ ba, dễ chồng nhau). Chụp màn hình thật để kiểm bố cục.
+
+- **Một thời gian ẩn chung 2,5 giây:** hàng nút trên của chế độ xem phim và thanh dưới (cả màn nghe thường) cùng ẩn sau `BARS_HIDE_MS = 2500` ms thay vì 1 giây và 2 giây riêng. Một hằng số duy nhất để lần sau đổi một chỗ; các cờ hiện riêng `exitVisible`/`barVisible` vẫn tách nhưng cùng hẹn giờ.

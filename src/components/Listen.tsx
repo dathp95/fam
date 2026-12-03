@@ -56,6 +56,9 @@ interface Current {
   autoPlay: boolean
 }
 
+/** The bars (and the cinema top row) fade this long after the last touch or after playback starts. */
+const BARS_HIDE_MS = 2500
+
 /** After the learner scrolls by hand, auto-scroll stays off for this long. */
 const MANUAL_SCROLL_PAUSE_MS = 3000
 
@@ -489,8 +492,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       setExitVisible(true)
       setBarVisible(true)
     }, 0)
-    const hide = window.setTimeout(() => setExitVisible(false), 1000)
-    const hideBar = window.setTimeout(() => setBarVisible(false), 2000)
+    const hide = window.setTimeout(() => setExitVisible(false), BARS_HIDE_MS)
+    const hideBar = window.setTimeout(() => setBarVisible(false), BARS_HIDE_MS)
     return () => {
       window.clearTimeout(show)
       window.clearTimeout(hide)
