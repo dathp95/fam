@@ -135,3 +135,6 @@ Cách làm và các bẫy gặp phải:
 
 - **Bỏ thanh âm lượng nhạc, làm lại đơn giản:** người dùng muốn nút nhạc chỉ bật/tắt. Đã xóa phần giữ-để-chỉnh-âm-lượng, hàm đọc/ghi âm lượng và test của nó. Mỗi lần vào chế độ xem phim nhạc luôn tắt; bấm bật (bài kế tiếp), bấm tắt, bấm tiếp lại bật. Mức to nhỏ chỉ nằm trong file (đã hạ về -32 LUFS).
 - **Bài học:** thêm tính năng phụ (thanh âm lượng, nhận biết giữ) khi người dùng chỉ mô tả bật/tắt làm phức tạp thêm và vẫn bị bỏ; làm đúng phần được nói trước, hỏi trước khi thêm điều khiển mới.
+
+- **Hàng nút trên của chế độ xem phim: nhạc | EN | VN … X:** gom nút nhạc, EN, VN (và X căn phải) vào một hàng `.cinema-top` thay cho các nút đặt tuyệt đối riêng lẻ; cả hàng cùng hiện 1 giây rồi ẩn như trước. EN/VN dùng lại `updatePrefs` của màn nghe nên màn xem phim và danh sách câu luôn đồng bộ. Hàng ẩn dùng `inert` để không nhận chạm lẫn Tab.
+- **Bài học:** nút cùng nhóm thì đặt chung một hàng flex, đừng đặt `position: absolute` từng nút (khó thêm nút thứ ba, dễ chồng nhau). Chụp màn hình thật để kiểm bố cục.

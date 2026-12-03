@@ -639,28 +639,47 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
 
       {cinema && (
         <div className="cinema" role="dialog" aria-modal="true" aria-label={t.listen.cinema} onClick={() => setExitShown((n) => n + 1)}>
-          <button className={`cinema-exit${exitVisible ? ' shown' : ''}`} tabIndex={exitVisible ? 0 : -1} aria-label={t.listen.cinemaExit} title={t.listen.cinemaExit} onClick={() => setCinema(false)}>
-            <CloseIcon />
-          </button>
-          {tracks.length > 0 && (
-            <button
-              className={`cinema-music${exitVisible ? ' shown' : ''}`}
-              tabIndex={exitVisible ? 0 : -1}
-              aria-pressed={music >= 0}
-              aria-label={track ? t.listen.music(track.title) : t.listen.musicOff}
-              title={track ? `${t.listen.music(track.title)}${track.credit ? ` · ${track.credit}` : ''}` : t.listen.musicOff}
-              onClick={() => {
-                if (music >= 0) setMusic(-1)
-                else {
-                  const next = pickTrack(lastTrack.current, tracks.length)
-                  lastTrack.current = next
-                  setMusic(next)
-                }
-              }}
-            >
-              <MusicIcon />
+          <div className={`cinema-top${exitVisible ? ' shown' : ''}`} inert={!exitVisible}>
+            {tracks.length > 0 && (
+                <button
+                  className="cinema-music"
+                  aria-pressed={music >= 0}
+                  aria-label={track ? t.listen.music(track.title) : t.listen.musicOff}
+                  title={track ? `${t.listen.music(track.title)}${track.credit ? ` · ${track.credit}` : ''}` : t.listen.musicOff}
+                  onClick={() => {
+                    if (music >= 0) setMusic(-1)
+                    else {
+                      const next = pickTrack(lastTrack.current, tracks.length)
+                      lastTrack.current = next
+                      setMusic(next)
+                    }
+                  }}
+                >
+                  <MusicIcon />
+                </button>
+              )}
+              <button className="btn chip" aria-pressed={prefs.showText} aria-label={t.listen.subEnglish} title={t.listen.subEnglish} onClick={() => updatePrefs({ showText: !prefs.showText })}>
+              EN
             </button>
-          )}
+            {subLangs.map((code) => {
+              const on = prefs.showSub && subLang === code
+              return (
+                <button
+                  key={code}
+                  className="btn chip"
+                  aria-pressed={on}
+                  aria-label={t.listen.sub(t.listen.langLabel(code, subLabel(code)))}
+                  title={t.listen.sub(t.listen.langLabel(code, subLabel(code)))}
+                  onClick={() => updatePrefs(on ? { showSub: false } : { subLang: code, showSub: true })}
+                >
+                  {subShort(code)}
+                </button>
+              )
+            })}
+            <button className="cinema-exit" aria-label={t.listen.cinemaExit} title={t.listen.cinemaExit} onClick={() => setCinema(false)}>
+              <CloseIcon />
+            </button>
+          </div>
           <div className="cinema-text">
             {cinemaSentence && prefs.showText && <p className="cinema-en">{cinemaSentence.text}</p>}
             {cinemaSentence && prefs.showSub && subText(cinemaSentence, subLang) && <p className="cinema-sub">{subText(cinemaSentence, subLang)}</p>}
