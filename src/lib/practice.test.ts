@@ -5,7 +5,6 @@ import {
   applyCheck,
   applySkip,
   EMPTY_TALLY,
-  isSlow,
   scoreVerdict,
   SENTENCE_PASS_SCORE,
   speedLabel,
@@ -15,26 +14,24 @@ import {
 } from './practice.ts'
 
 describe('playback speed', () => {
-  it('toggles between 1x and 0.75x', () => {
-    expect(toggleSpeed(1)).toBe(0.75)
-    expect(toggleSpeed(0.75)).toBe(1)
-    expect(toggleSpeed(toggleSpeed(1))).toBe(1)
+  it('cycles 1x -> 0.8x -> 0.7x -> 1x', () => {
+    expect(toggleSpeed(1)).toBe(0.8)
+    expect(toggleSpeed(0.8)).toBe(0.7)
+    expect(toggleSpeed(0.7)).toBe(1)
   })
 
   it('labels the pill', () => {
     expect(speedLabel(1)).toBe('1x')
-    expect(speedLabel(0.75)).toBe('0.75x')
+    expect(speedLabel(0.8)).toBe('0.8x')
+    expect(speedLabel(0.7)).toBe('0.7x')
   })
 
-  it('is slow only below 1x', () => {
-    expect(isSlow(1)).toBe(false)
-    expect(isSlow(0.75)).toBe(true)
-  })
-
-  it('stays a valid Speed after many toggles', () => {
+  it('comes back to 1x after three taps, whatever the number of rounds', () => {
     let s: Speed = 1
-    for (let k = 0; k < 7; k++) s = toggleSpeed(s)
-    expect(s).toBe(0.75)
+    for (let k = 0; k < 9; k++) s = toggleSpeed(s)
+    expect(s).toBe(1)
+    s = toggleSpeed(toggleSpeed(toggleSpeed(toggleSpeed(s))))
+    expect(s).toBe(0.8)
   })
 })
 

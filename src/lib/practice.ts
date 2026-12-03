@@ -1,12 +1,11 @@
 /** Pure helpers of the Practice screen: playback speed and the score bookkeeping of a lesson. */
 
 /** Playback speed shared by "▶", "Nghe lại" and the keyboard shortcut. */
-export type Speed = 1 | 0.75
+export type Speed = 1 | 0.8 | 0.7
 
-export const toggleSpeed = (s: Speed): Speed => (s === 1 ? 0.75 : 1)
-export const speedLabel = (s: Speed): string => (s === 1 ? '1x' : '0.75x')
-/** Whether to use the slow playback of the player/TTS. */
-export const isSlow = (s: Speed): boolean => s < 1
+/** One tap on the speed pill: 1x -> 0.8x -> 0.7x -> 1x. */
+export const toggleSpeed = (s: Speed): Speed => (s === 1 ? 0.8 : s === 0.8 ? 0.7 : 1)
+export const speedLabel = (s: Speed): string => `${s}x`
 
 /** Scores and XP that count for the lesson so far (one score per sentence at most). */
 export interface Tally {

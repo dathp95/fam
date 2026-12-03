@@ -7,7 +7,6 @@ import {
   applyCheck,
   applySkip,
   EMPTY_TALLY,
-  isSlow,
   scoreVerdict,
   speedLabel,
   toggleSpeed,
@@ -117,22 +116,22 @@ export function Practice({
     el.style.height = `${el.scrollHeight + (el.offsetHeight - el.clientHeight)}px`
   }, [answer, done])
 
-  function play(slow: boolean) {
+  function play(rate: number) {
     if (lesson.kind === 'tts') {
       setSpeaking(true)
-      if (!speak(sentence.text, lang.tts, slow, () => setSpeaking(false))) {
+      if (!speak(sentence.text, lang.tts, rate, () => setSpeaking(false))) {
         setSpeaking(false)
         setMsg('Trình duyệt này không hỗ trợ đọc giọng nói.')
       }
     } else {
       const s = lesson.sentences[i]
-      player.play(s.start, s.end, slow ? 0.75 : 1)
+      player.play(s.start, s.end, rate)
     }
   }
 
   /** Play the current sentence at the chosen speed (▶, "Nghe lại" and the shortcut). */
   const replay = () => {
-    play(isSlow(speed))
+    play(speed)
     inputRef.current?.focus()
   }
 
@@ -151,7 +150,7 @@ export function Practice({
     }
     setShown({ res, xp: applied.xp })
     setMsg('')
-    play(false) // let the learner hear the correct sentence right after checking
+    play(1) // let the learner hear the correct sentence right after checking
   }
 
   /** "Làm lại": back to typing for the same sentence; scores and XP stay as they were. */
@@ -188,7 +187,7 @@ export function Practice({
     setCounted(true)
     setSkipped(true)
     setMsg('')
-    play(false) // hear it while reading it
+    play(1) // hear it while reading it
   }
 
   // Keyboard shortcut for "Nghe lại" (works before and after checking).
@@ -214,7 +213,7 @@ export function Practice({
   useEffect(() => {
     if (playedIndex.current === i) return
     playedIndex.current = i
-    playRef.current(false)
+    playRef.current(1)
   }, [i])
 
   // Enter moves on once a sentence has been checked.
