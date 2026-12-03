@@ -142,6 +142,7 @@ body:has(.practice) { overflow: hidden; overscroll-behavior: none; }
    group, centered; the group is sized from the area itself so the picture keeps its aspect ratio
    (--ar) and is never cropped. 26px = caption (19.5px) + gap (6px). Too little room: it is hidden. */
 .practice-picture { flex: 1 1 0; min-height: 0; display: flex; align-items: center; justify-content: center; container-type: size; }
+.practice-picture > .practice-result { width: 100%; max-height: 100%; }
 .practice-picture-group { display: flex; flex-direction: column; gap: 6px; width: 100%; }
 @supports (width: 1cqw) {
   .practice-picture-group { width: min(100cqw, max(0px, calc((100cqh - 26px) * var(--ar, 1.5)))); }

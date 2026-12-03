@@ -267,6 +267,36 @@ export function Practice({
   const verdict = shown ? scoreVerdict(shown.res.score) : null
   const last = i + 1 >= n
 
+  /** The score and the word-by-word comparison: in the empty space above when there is no picture, else above the buttons. */
+  const resultEl =
+    shown && verdict ? (
+    <div
+      className="practice-result"
+      role="group"
+      aria-label={plain ? `Kết quả: ${shown.res.score} điểm` : `Kết quả: ${shown.res.score} điểm, cộng ${shown.xp} XP`}
+    >
+      <div className={`practice-score${verdict.pass ? '' : ' low'}`}>
+        <b>{shown.res.score}</b>
+        <span>
+          {verdict.label}
+          {!plain && (
+            <>
+              {' '}
+              · <strong>+{shown.xp} XP</strong>
+            </>
+          )}
+        </span>
+      </div>
+      <div className="diff" aria-label="So sánh từng từ">
+        {shown.res.ops.map(([kind, word], k) => (
+          <span key={k} className={`w ${kind}`}>
+            {word}
+          </span>
+        ))}
+      </div>
+    </div>
+    ) : null
+
   return (
     <div className={`practice${viewport?.keyboard ? ' practice--kb' : ''}`} style={style}>
       <header className="practice-top">
@@ -321,6 +351,7 @@ export function Practice({
       </div>
 
       <div className="practice-picture">
+        {!picture && resultEl}
         {picture && (
           <div
             className="practice-picture-group"
@@ -395,35 +426,9 @@ export function Practice({
             }
           }}
         />
-        {shown && verdict && (
-          <div
-            className="practice-result"
-            role="group"
-            aria-label={plain ? `Kết quả: ${shown.res.score} điểm` : `Kết quả: ${shown.res.score} điểm, cộng ${shown.xp} XP`}
-          >
-            <div className={`practice-score${verdict.pass ? '' : ' low'}`}>
-              <b>{shown.res.score}</b>
-              <span>
-                {verdict.label}
-                {!plain && (
-                  <>
-                    {' '}
-                    · <strong>+{shown.xp} XP</strong>
-                  </>
-                )}
-              </span>
-            </div>
-            <div className="diff" aria-label="So sánh từng từ">
-              {shown.res.ops.map(([kind, word], k) => (
-                <span key={k} className={`w ${kind}`}>
-                  {word}
-                </span>
-              ))}
-            </div>
-          </div>
-        )}
-        {skipped && !shown && (
-          <div className="practice-reveal" role="group" aria-label="Câu đã bỏ qua">
+        {picture && resultEl}
+        {done && (
+          <div className="practice-reveal" role="group" aria-label="Câu đúng và phụ đề">
             <b>{sentence.text}</b>
             {'subs' in sentence && sentence.subs && Object.values(sentence.subs).map((s, k) => <span key={k}>{s}</span>)}
           </div>
