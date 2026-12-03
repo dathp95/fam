@@ -159,3 +159,5 @@ Màn "Giới thiệu và nguồn" có thẻ "Sao lưu tiến độ": "Xuất ti�
 ### Nhạc nền (chế độ xem phim)
 
 Thêm file mp3 không lời (đã hạ âm lượng sẵn) vào `public/music/` rồi khai báo trong `public/music/index.json`: `[{"id":"calm","title":"Calm","file":"calm.mp3","credit":"Nguồn, giấy phép"}]`. Danh sách rỗng thì nút nhạc không hiện.
+
+Để thêm hàng loạt: bỏ mp3 vào `inbox/music/` rồi chạy `python process_music.py` (cần ffmpeg). Script cắt gọn, hạ âm lượng, đổi tên và ghi lại `public/music/index.json` (ghi đè).

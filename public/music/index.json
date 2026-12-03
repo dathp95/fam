@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "id": "music-01",
+    "title": "Instrumental 01",
+    "file": "music-01.mp3",
+    "credit": "Pixabay Content License · andriig"
+  },
+  {
+    "id": "music-02",
+    "title": "Instrumental 02",
+    "file": "music-02.mp3",
+    "credit": "Pixabay Content License · atlasaudio"
+  },
+  {
+    "id": "music-03",
+    "title": "Instrumental 03",
+    "file": "music-03.mp3",
+    "credit": "Pixabay Content License · atlasaudio"
+  },
+  {
+    "id": "music-04",
+    "title": "Instrumental 04",
+    "file": "music-04.mp3",
+    "credit": "Pixabay Content License · atlasaudio"
+  },
+  {
+    "id": "music-05",
+    "title": "Instrumental 05",
+    "file": "music-05.mp3",
+    "credit": "Pixabay Content License · dailyvibe"
+  },
+  {
+    "id": "music-06",
+    "title": "Instrumental 06",
+    "file": "music-06.mp3",
+    "credit": "Pixabay Content License · leberch"
+  },
+  {
+    "id": "music-07",
+    "title": "Instrumental 07",
+    "file": "music-07.mp3",
+    "credit": "Pixabay Content License · lnplusmusic"
+  },
+  {
+    "id": "music-08",
+    "title": "Instrumental 08",
+    "file": "music-08.mp3",
+    "credit": "Pixabay Content License · mondamusic"
+  },
+  {
+    "id": "music-09",
+    "title": "Instrumental 09",
+    "file": "music-09.mp3",
+    "credit": "Pixabay Content License · monume"
+  },
+  {
+    "id": "music-10",
+    "title": "Instrumental 10",
+    "file": "music-10.mp3",
+    "credit": "Pixabay Content License · nastelbom"
+  },
+  {
+    "id": "music-11",
+    "title": "Instrumental 11",
+    "file": "music-11.mp3",
+    "credit": "Pixabay Content License · sub clair"
+  },
+  {
+    "id": "music-12",
+    "title": "Instrumental 12",
+    "file": "music-12.mp3",
+    "credit": "Pixabay Content License · the mountain"
+  }
+]
