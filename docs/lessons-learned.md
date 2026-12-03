@@ -140,3 +140,6 @@ Cách làm và các bẫy gặp phải:
 - **Bài học:** nút cùng nhóm thì đặt chung một hàng flex, đừng đặt `position: absolute` từng nút (khó thêm nút thứ ba, dễ chồng nhau). Chụp màn hình thật để kiểm bố cục.
 
 - **Một thời gian ẩn chung 2,5 giây:** hàng nút trên của chế độ xem phim và thanh dưới (cả màn nghe thường) cùng ẩn sau `BARS_HIDE_MS = 2500` ms thay vì 1 giây và 2 giây riêng. Một hằng số duy nhất để lần sau đổi một chỗ; các cờ hiện riêng `exitVisible`/`barVisible` vẫn tách nhưng cùng hẹn giờ.
+
+- **Chế độ xem phim khi tắt cả EN và VN:** giữa màn hình hiện logo FAM (dấu `mark` có mầm cây) trong vòng tròn 168 px. Vòng tròn dùng nền `--card`, viền `--line`, độ đậm 0,85; logo dùng sẵn biến `--fam-logo-body`/`--fam-logo-leaf` của bộ thương hiệu nên tự đổi màu theo sáng/tối, không viết cứng mã màu. Điều kiện hiện: không dòng nào được hiển thị (`!(showText || (showSub && subLang))`), nên bài không có bản dịch mà đang bật VN cũng hiện logo thay vì màn trống.
+- **Bài học:** màn trống cần một trạng thái "nghỉ" có chủ ý; dùng lại logo/biến thương hiệu có sẵn, kiểm bằng ảnh chụp cả sáng lẫn tối trước khi báo xong.

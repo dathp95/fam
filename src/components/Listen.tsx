@@ -22,6 +22,7 @@ import { afterEnd, type AfterEnd, makeOrder, modeFor, modeOf, nextMode, position
 import { parseMusic, pickTrack, type MusicTrack } from '../lib/music.ts'
 import { shadowPauseMs, shadowStep } from '../lib/shadow.ts'
 import { availableSubLangs, subLabel, subShort, subText } from '../lib/subtitles.ts'
+import { FamLogo } from './brand/FamLogo.tsx'
 import { BackIcon, LineIcon } from './icons.tsx'
 import type { MediaLesson, PlaybackSource, StaticLesson, TimedSentence } from '../lib/types.ts'
 
@@ -686,6 +687,11 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
           <div className="cinema-text">
             {cinemaSentence && prefs.showText && <p className="cinema-en">{cinemaSentence.text}</p>}
             {cinemaSentence && prefs.showSub && subText(cinemaSentence, subLang) && <p className="cinema-sub">{subText(cinemaSentence, subLang)}</p>}
+            {!(prefs.showText || (prefs.showSub && subLang)) && (
+              <div className="cinema-logo" aria-hidden="true">
+                <FamLogo variant="mark" height={84} />
+              </div>
+            )}
           </div>
         </div>
       )}

@@ -447,3 +447,5 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .cinema-top .cinema-exit { margin-left: auto; }
 .cinema-music, .cinema-exit { flex: none; width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: var(--card); color: var(--ink); cursor: pointer; }
 .cinema-music[aria-pressed='true'] { border-color: var(--accent); color: var(--accent); }
+/* Both subtitle lines off: a calm round FAM mark, drawn in the theme's own colours at low contrast so it stays easy on the eyes */
+.cinema-logo { align-self: center; width: 168px; height: 168px; display: grid; place-items: center; border-radius: 50%; background: var(--card); border: 1px solid var(--line); opacity: 0.85; }
