@@ -198,81 +198,49 @@ describe('assetUrl', () => {
 
 describe('loadCatalog', () => {
   const lessonsFile = { version: 1, lessons: [lesson()] }
-  const picturesFile = {
-    version: 1,
-    pictures: [
-      {
-        id: 'met-1',
-        title: 'Test picture',
-        image: { src: 'pictures/met-1.webp', width: 10, height: 10, alt: 'a', credit: { text: 't', url: 'https://example.com' } },
-        description: ['Một.'],
-        commentary: { story: 'a', view: 'b', takeaway: 'c' },
-        intro: ['One.'],
-      },
-    ],
-  }
   const ok = (body: unknown) => ({ ok: true, status: 200, json: () => Promise.resolve(body) })
 
-  /** Mock fetch by URL; a null body makes that file fail (HTTP 404). Returns the requested URLs. */
-  const mockFetch = (files: { lessons: unknown; pictures: unknown }) => {
+  /** Mock fetch: a null body makes the file fail (HTTP 404). Returns the requested URLs. */
+  const mockFetch = (lessons: unknown) => {
     const calls: string[] = []
     vi.stubGlobal('fetch', (url: string) => {
       calls.push(url)
-      const body = url.endsWith('lessons/index.json') ? files.lessons : files.pictures
-      return Promise.resolve(body === null ? { ok: false, status: 404, json: () => Promise.reject(new Error('x')) } : ok(body))
+      return Promise.resolve(lessons === null ? { ok: false, status: 404, json: () => Promise.reject(new Error('x')) } : ok(lessons))
     })
     return calls
   }
 
   afterEach(() => vi.unstubAllGlobals())
 
-  it('fetches both files and returns lessons and pictures', async () => {
-    const calls = mockFetch({ lessons: lessonsFile, pictures: picturesFile })
+  it('fetches the lessons file only', async () => {
+    const calls = mockFetch(lessonsFile)
     const r = await loadCatalog()
-    expect(calls.map((u) => u.replace(/^.*?(lessons|pictures)\/index\.json$/, '$1')).sort()).toEqual(['lessons', 'pictures'])
+    expect(calls).toHaveLength(1)
+    expect(calls[0]).toMatch(/lessons\/index\.json$/)
     expect(r.error).toBeNull()
     expect(r.warnings).toEqual([])
     expect(r.lessons.map((l) => l.id)).toEqual(['test-l01'])
-    expect(r.pictures.map((p) => p.id)).toEqual(['met-1'])
+    expect('pictures' in r).toBe(false)
   })
 
-  it('keeps the pictures when the lessons file fails', async () => {
-    mockFetch({ lessons: null, pictures: picturesFile })
+  it('sets error when the lessons file fails', async () => {
+    mockFetch(null)
     const r = await loadCatalog()
     expect(r.lessons).toEqual([])
     expect(r.error).toContain('Không tải được danh sách bài có sẵn')
-    expect(r.pictures.map((p) => p.id)).toEqual(['met-1'])
   })
 
-  it('keeps the lessons when the pictures file fails, with a separate message', async () => {
-    mockFetch({ lessons: lessonsFile, pictures: null })
-    const r = await loadCatalog()
-    expect(r.lessons.map((l) => l.id)).toEqual(['test-l01'])
-    expect(r.pictures).toEqual([])
-    expect(r.error).toBeNull()
-    expect(r.warnings).toEqual(['Không tải được danh sách tranh.'])
-  })
-
-  it('does not throw when both fail, and sets error', async () => {
+  it('does not throw when the network is down', async () => {
     vi.stubGlobal('fetch', () => Promise.reject(new Error('offline')))
     const r = await loadCatalog()
     expect(r.lessons).toEqual([])
-    expect(r.pictures).toEqual([])
     expect(r.error).not.toBeNull()
-    expect(r.warnings).toEqual(['Không tải được danh sách tranh.'])
   })
 
-  it('does not take pictures from a legacy "pictures" array in the lessons file', async () => {
-    mockFetch({ lessons: { ...lessonsFile, pictures: picturesFile.pictures }, pictures: { version: 1, pictures: [] } })
+  it('reports validation warnings', async () => {
+    mockFetch({ version: 1, lessons: [null] })
     const r = await loadCatalog()
-    expect(r.lessons).toHaveLength(1)
-    expect(r.pictures).toEqual([])
-  })
-
-  it('reports validation warnings of either file', async () => {
-    mockFetch({ lessons: { version: 1, lessons: [null] }, pictures: { version: 1, pictures: [5] } })
-    const r = await loadCatalog()
-    expect(r.warnings).toHaveLength(2)
+    expect(r.warnings).toHaveLength(1)
   })
 })
 

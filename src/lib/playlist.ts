@@ -1,6 +1,6 @@
 /** Pure logic of the listening queue: play order, repeat modes, what happens when a lesson ends. */
 
-import { shuffle, type Random } from './pictures.ts'
+import { shuffle, type Random } from './random.ts'
 
 /** off: stop after the last lesson; all: start again after the last lesson; one: repeat the current lesson. */
 export type RepeatMode = 'off' | 'all' | 'one'

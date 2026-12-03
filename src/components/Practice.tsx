@@ -3,7 +3,6 @@ import { useSegmentPlayer } from '../hooks/useSegmentPlayer.ts'
 import { useVisualViewport } from '../hooks/useVisualViewport.ts'
 import { HINT_PENALTY, maskHint, scoreAnswer, type ScoreResult } from '../lib/diff.ts'
 import { getLanguage } from '../lib/languages.ts'
-import { PICTURE_TILES } from '../lib/pictures.ts'
 import {
   applyCheck,
   applySkip,
@@ -18,9 +17,8 @@ import {
 import { formatShortcut, loadShortcut, matchesShortcut } from '../lib/shortcut.ts'
 import type { Progress } from '../lib/progress.ts'
 import { speak, stopSpeaking } from '../lib/tts.ts'
-import type { Lesson, Picture as PictureData, PlaybackSource } from '../lib/types.ts'
+import type { Lesson, PlaybackSource } from '../lib/types.ts'
 import { LightbulbIcon, PlayIcon, PlayingIcon } from './icons.tsx'
-import { Picture } from './Picture.tsx'
 import { ProgressStats } from './ProgressStats.tsx'
 
 interface Props {
@@ -29,10 +27,6 @@ interface Props {
   source: PlaybackSource
   /** XP, level and streak, shown in the "⋯" menu (live: it grows while you answer). */
   progress: Progress
-  /** The picture being uncovered, as it was BEFORE this attempt (tiles open only at the end). */
-  picture?: PictureData | null
-  /** Indexes of the open tiles of `picture`. */
-  revealed?: number[]
   /** Called once per sentence, for the first checked attempt only. */
   onAnswered: (xp: number) => void
   onFinish: (scores: number[], gained: number) => void
@@ -54,15 +48,12 @@ interface Shown {
   xp: number
 }
 
-const NO_TILES: number[] = []
 const NO_SCORES: number[] = []
 
 export function Practice({
   lesson,
   source,
   progress,
-  picture = null,
-  revealed = NO_TILES,
   onAnswered,
   onFinish,
   onQuit,
@@ -267,7 +258,7 @@ export function Practice({
   const verdict = shown ? scoreVerdict(shown.res.score) : null
   const last = i + 1 >= n
 
-  /** The score and the word-by-word comparison: in the empty space above when there is no picture, else above the buttons. */
+  /** The score and the word-by-word comparison, shown in the empty space above the controls. */
   const resultEl =
     shown && verdict ? (
     <div
@@ -350,20 +341,8 @@ export function Practice({
         <i style={{ width: `${(i / n) * 100}%` }} />
       </div>
 
-      <div className="practice-picture">
-        {!picture && resultEl}
-        {picture && (
-          <div
-            className="practice-picture-group"
-            style={{ '--ar': picture.image.width / picture.image.height } as CSSProperties}
-          >
-            <Picture picture={picture} revealed={revealed} />
-            <p className="muted practice-caption">
-              {revealed.length} / {PICTURE_TILES} mảnh
-            </p>
-          </div>
-        )}
-      </div>
+      {/* The empty space above the controls: the score and the word-by-word comparison appear here. */}
+      <div className="practice-stage">{resultEl}</div>
 
       {/* Pressing a button must not take focus from the textarea (that would close the keyboard). */}
       <div
@@ -426,7 +405,6 @@ export function Practice({
             }
           }}
         />
-        {picture && resultEl}
         {done && (
           <div className="practice-reveal" role="group" aria-label="Câu đúng và phụ đề">
             <b>{sentence.text}</b>

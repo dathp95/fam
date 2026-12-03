@@ -23,11 +23,7 @@ import { SHADOW_XP } from './lib/shadow.ts'
 import { defaultTab, type HomeTab } from './lib/homeTabs.ts'
 import { draftFromStaticLesson } from './lib/editStatic.ts'
 import { DICTATION_ENABLED, hasAdminAccess, hasAdminParam, isSourcePickerVisible } from './lib/features.ts'
-import { ALL_TILES, bonusPictureId, isBonusLesson, revealedTiles } from './lib/pictures.ts'
 import {
-  advancePicture,
-  albumPictures,
-  ensureActivePicture,
   LISTEN_XP,
   loadProgress,
   recordAnswer,
@@ -37,9 +33,7 @@ import {
   recordListen,
   recordPosition,
   resumePosition,
-  recordPicturePass,
   saveProgress,
-  type PictureOutcome,
   type Progress,
 } from './lib/progress.ts'
 import { deleteLesson, getMedia, listLessons, requestPersistence, saveLesson } from './lib/storage.ts'
@@ -59,7 +53,7 @@ type View =
       lesson: Lesson
       source: PlaybackSource
       run: number
-      /** Dictation started from the listening list: no picture, XP for the whole lesson, can be continued. */
+      /** Dictation started from the listening list: XP for the whole lesson, can be continued. */
       plain?: boolean
       resume?: { next: number; scores: number[] } | null
     }
@@ -70,7 +64,6 @@ type View =
       run: number
       scores: number[]
       gained: number
-      outcome: PictureOutcome | null
       plain?: boolean
     }
 
@@ -115,8 +108,6 @@ export default function App() {
       if (cancelled) return
       for (const w of c.warnings) console.warn(`[catalog] ${w}`)
       setCatalog(c)
-      // Make sure there is a covered picture to show on Home.
-      setProgress((p) => ensureActivePicture(p, c.pictures))
     })
     return () => {
       cancelled = true
@@ -159,17 +150,11 @@ export default function App() {
     }
   }
 
-  /** A finished picture is replaced by a new, covered one as soon as another lesson starts. */
-  function beginAttempt(lesson: Lesson) {
-    if (catalog && !isBonusLesson(lesson.id)) setProgress((p) => advancePicture(p, catalog.pictures))
-  }
-
   async function start(lesson: Lesson) {
     if (!DICTATION_ENABLED) return // dictation is hidden: there is no way into Practice
     setMessage('')
     const source = await loadSource(lesson)
     if (source === undefined) return
-    beginAttempt(lesson)
     setView({ name: 'practice', lesson, source, run: 0 })
   }
 
@@ -293,26 +278,15 @@ File audio ﾄ柁ｰ盻｣c chuy盻ハ vﾃo inbox/lessons/done/, file c盻ｧa thﾆｰ m盻･c ﾄ柁
     setProgress((p) => recordAnswer(p, xp))
   }
 
-  /**
-   * Remember the score and, unless this was the bonus lesson, let a pass (average 竕･ PASS_SCORE)
-   * open the next tile of the current picture.
-   */
-  function finishLesson(lesson: Lesson, scores: number[]): PictureOutcome | null {
+  /** Remember the score of a finished attempt and, from PASS_SCORE up, the best passing score. */
+  function finishLesson(lesson: Lesson, scores: number[]) {
     const avg = averageScore(scores)
-    let next = recordLessonDone(recordAttempt(progress, lesson.id, avg), lesson.id, avg)
-    let outcome: PictureOutcome | null = null
-    if (catalog && !isBonusLesson(lesson.id)) {
-      const pass = recordPicturePass(next, catalog.pictures, avg)
-      next = pass.progress
-      outcome = pass.outcome
-    }
-    setProgress(next)
-    return outcome
+    setProgress(recordLessonDone(recordAttempt(progress, lesson.id, avg), lesson.id, avg))
   }
 
   // The practice screen is full-height and has its own header, so it is rendered outside .wrap.
   if (view.name === 'practice' && view.plain) {
-    // Dictation from the listening list: no picture; XP for the whole lesson; saved after each sentence.
+    // Dictation from the listening list: XP for the whole lesson; saved after each sentence.
     const lesson = view.lesson
     return (
       <Practice
@@ -320,7 +294,6 @@ File audio ﾄ柁ｰ盻｣c chuy盻ハ vﾃo inbox/lessons/done/, file c盻ｧa thﾆｰ m盻･c ﾄ柁
         lesson={lesson}
         source={view.source}
         progress={progress}
-        picture={null}
         plain
         startAt={view.resume?.next ?? 0}
         startScores={view.resume?.scores ?? []}
@@ -340,39 +313,28 @@ File audio ﾄ柁ｰ盻｣c chuy盻ハ vﾃo inbox/lessons/done/, file c盻ｧa thﾆｰ m盻･c ﾄ柁
           const gained = dictationXp(avg)
           setProgress((p) => recordDictationDone(p, lesson.id, avg, gained, scores.length))
           setDictations((d) => forgetDictation(d, lesson.id))
-          setView({ ...view, name: 'result', scores, gained, outcome: null })
+          setView({ ...view, name: 'result', scores, gained })
         }}
       />
     )
   }
   if (view.name === 'practice') {
-    // The picture as it is BEFORE this attempt: tiles only open when the lesson ends. A bonus lesson
-    // shows its own (finished) picture, whichever one is being uncovered now.
-    const bonusId = bonusPictureId(view.lesson.id)
-    const active = bonusId
-      ? catalog?.pictures.find((p) => p.id === bonusId)
-      : progress.picture
-        ? catalog?.pictures.find((p) => p.id === progress.picture?.id)
-        : undefined
     return (
       <Practice
         key={view.run}
         lesson={view.lesson}
         source={view.source}
         progress={progress}
-        picture={active ?? null}
-        revealed={bonusId ? ALL_TILES : revealedTiles(progress.picture)}
         onAnswered={onAnswered}
         onQuit={goHome}
         onFinish={(scores, gained) => {
-          // Even if the picture bookkeeping fails, still show the result screen.
-          let outcome: PictureOutcome | null = null
+          // Even if recording the score fails, still show the result screen.
           try {
-            outcome = finishLesson(view.lesson, scores)
+            finishLesson(view.lesson, scores)
           } catch (e) {
             console.error('Could not record the finished lesson:', e)
           }
-          setView({ ...view, name: 'result', scores, gained, outcome })
+          setView({ ...view, name: 'result', scores, gained })
         }}
       />
     )
@@ -408,7 +370,6 @@ File audio ﾄ柁ｰ盻｣c chuy盻ハ vﾃo inbox/lessons/done/, file c盻ｧa thﾆｰ m盻･c ﾄ柁
           onSwapFolders={import.meta.env.DEV && hasAdminAccess(window.location.search) ? swapFolderPlaces : undefined}
           onDelete={remove}
           onNew={() => setView({ name: 'new' })}
-          album={albumPictures(progress, catalog?.pictures ?? [])}
           tab={homeTab}
           onTab={setHomeTab}
           folder={homeFolder}
@@ -460,9 +421,7 @@ File audio ﾄ柁ｰ盻｣c chuy盻ハ vﾃo inbox/lessons/done/, file c盻ｧa thﾆｰ m盻･c ﾄ柁
         <Result
           scores={view.scores}
           gained={view.gained}
-          outcome={view.outcome}
           onAgain={() => {
-            if (!view.plain) beginAttempt(view.lesson)
             setView({ name: 'practice', lesson: view.lesson, source: view.source, run: view.run + 1, plain: view.plain })
           }}
           onHome={goHome}

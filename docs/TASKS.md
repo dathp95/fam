@@ -13,7 +13,7 @@ Dự án: Vite + React + TypeScript (xem `CLAUDE.md` và `README.md`). Đọc to
 ## Quyết định đã chốt
 1. Ngưỡng để một lần hoàn thành bài được tính là "qua bài": điểm trung bình **>= 60** (hằng số `PASS_SCORE = 60`).
 2. Nguồn audio A1: VOA "Let's Learn English – Level 1" (public domain). Ghi nguồn trong app. ELLLO chưa gắn sẵn (chưa rõ điều khoản dùng lại), chỉ dùng qua chế độ tải file của người dùng.
-3. **Bộ sưu tập tranh ngẫu nhiên (Task E)**: mỗi tranh là một tác phẩm public domain của Met (Open Access), lưới cố định 3×2 (6 mảnh), thứ tự mở ngẫu nhiên. **Mỗi lần qua bài (kể cả luyện lại) mở thêm `TILES_PER_PASS` mảnh: hiện là 1 (cần 6 bài); đặt 6 để thử nghiệm (một bài mở cả bức tranh).** Mở đủ 6 mảnh thì hiện mô tả tiếng Việt, nguồn ảnh và bài thưởng; lần qua bài tiếp theo bắt đầu một tranh mới. Quyết định này thay thế các quyết định cũ về chuỗi tranh "thiên nhiên" 10 bài (lưới 5×2, mở theo `lessonIds`).
+3. ~~Bộ sưu tập tranh ngẫu nhiên (Task E)~~: **đã hủy**, xem mục "dự án tranh đã HỦY" bên dưới.
 
 ---
 
@@ -64,11 +64,10 @@ export interface StaticLesson extends LessonBase {
 
 ### B2. Danh mục bài (`public/lessons/index.json`)
 ```json
-{ "version": 1, "lessons": [], "pictures": [] }
+{ "version": 1, "lessons": [] }
 ```
 - `lessons`: mảng `StaticLesson` (đã có `kind: "static"`).
-- `pictures`: bộ sưu tập tranh của Task E. (Khóa `series` của Task C đã bỏ; nếu còn trong file cũ thì bị bỏ qua, không báo lỗi.)
-- Người dùng thêm bài bằng nút xuất JSON; thêm tranh bằng công cụ `npm run ingest:pictures` (Task E).
+- Người dùng thêm bài bằng nút xuất JSON.
 - `src/lib/catalog.ts`: `loadCatalog(): Promise<Catalog>` đọc `import.meta.env.BASE_URL + 'lessons/index.json'`, kiểm tra kiểu ở runtime (hàm `parseCatalog(raw: unknown)` thuần, có test). Bài hoặc tranh sai định dạng bị bỏ qua và ghi vào danh sách cảnh báo; lỗi mạng/JSON hỏng trả về catalog rỗng kèm thông báo tiếng Việt, không làm app lỗi.
 
 ### B3. Phát audio từ URL
@@ -109,120 +108,12 @@ export const LESSON_SOURCES: LessonSourceOption[] = [...]
 
 ---
 
-## Task C — Chuỗi tranh mở dần (ĐÃ BỊ THAY THẾ bởi Task E)
+## Tasks C, E, I, S, "Chuyển sang chế độ thật cho tranh": dự án tranh đã HỦY
 
-Thiết kế cũ: mỗi chuỗi (`series`) gắn với một danh sách `lessonIds`, lưới `cols × rows` bằng số bài, `revealOrder` cố định trong JSON, mở mảnh khi qua đúng các bài của chuỗi. **Không còn dùng.** Đã gỡ khỏi code: kiểu `Series`, `src/lib/series.ts`, khóa `series` trong `index.json`, `lessonIds`, `revealOrder`, `grid` theo từng tranh.
-
-Những gì được giữ lại trong Task E: `PASS_SCORE = 60`, lưới ô che phủ lên ảnh, hiệu ứng mờ dần ~600 ms và `prefers-reduced-motion`, bài thưởng đọc chính tả các câu giới thiệu bằng TTS, và bức tranh Hokusai (nay là `met-39799`). Chi tiết thiết kế cũ nằm trong lịch sử git.
-
----
-
-## Task E — Bộ sưu tập tranh ngẫu nhiên
-
-### E1. Dữ liệu (`public/pictures/index.json` → `pictures`; từ Task I, trước đó nằm trong `public/lessons/index.json`)
-```ts
-export interface PictureCredit { text: string; url: string }   // text tiếng Việt, hiển thị nguyên văn
-export interface Picture {
-  id: string                  // "met-<objectId>"
-  title: string
-  byline?: string             // "tác giả · năm" (vd. "Pieter Bruegel the Elder · 1565"), hiện mờ dưới tên tranh; tùy chọn
-  image: { src: string; width: number; height: number; alt: string; credit: PictureCredit }
-  description: string[]       // tiếng Việt, 3–5 câu, hiện cho người dùng khi tranh hoàn chỉnh; KHÔNG nêu kích thước tác phẩm
-  commentary: PictureCommentary // bắt buộc; hiện sau description khi tranh hoàn chỉnh
-  intro: string[]             // tiếng Anh A1, 3–5 câu, <= 10 từ/câu, thì hiện tại đơn; dùng cho bài thưởng
-}
-export interface PictureCommentary {
-  story: string               // chuyện gì đang diễn ra trong cảnh
-  view: string                // họa sĩ thể hiện thế nào / nên chú ý gì
-  takeaway: string            // một câu rút ra; lưu KHÔNG kèm nhãn "Rút ra" (giao diện tự thêm nhãn)
-}
-export interface PictureProgress { id: string; opened: number; order: number[] }
-```
-- `image.src` là đường dẫn tương đối `pictures/met-<objectId>.webp` (file nằm trong `public/pictures/`), `alt` tiếng Việt.
-- **Lưới là hằng số**, không lưu theo từng tranh: `PICTURE_COLS = 3`, `PICTURE_ROWS = 2`, `PICTURE_TILES = 6` (trong `src/lib/pictures.ts`). Không có `lessonIds`, `revealOrder`, `grid`, `level` trong tranh.
-- `parseCatalog` kiểm tra cấu trúc (id, title, image đủ trường, `description` và `intro` là danh sách chuỗi không rỗng, id không trùng) và kiểm tra **nghiêm ngặt** `commentary`: phải là đối tượng có `story`, `view`, `takeaway` đều là chuỗi không rỗng (lỗi tiếng Việt nêu đúng trường, vd. "commentary.story phải là chuỗi không rỗng."); `byline` nếu có thì phải không rỗng. Tranh sai bị bỏ qua kèm cảnh báo, không làm hỏng bài học.
-- Quy tắc nội dung (hàm thuần `contentIssues` trong `src/lib/pictures.ts`, dùng ở công cụ ingest và test dữ liệu thật, **không** dùng ở parser để một câu dài không làm ẩn cả bức tranh): `description` và `intro` mỗi loại 3–5 câu; mỗi câu `intro` tối đa 10 từ; **không câu `description` nào chứa "Kích thước"** (kích thước tác phẩm không thuộc phần mô tả); `commentary` đủ `story`, `view`, `takeaway`. Nên tránh chữ có dấu trong `intro` (vd. "Cézanne"), vì trình chấm tiếng Anh chỉ giữ ký tự `a-z`, người học gõ "Cezanne" sẽ bị chấm sai.
-- Không dùng và không migrate dữ liệu cũ: khóa `series` bị bỏ qua.
-- Bức tranh có sẵn: `met-39799` (Hokusai, *Under the Wave off Kanagawa*), giữ nguyên ảnh, credit và `intro`; `description` gồm 4 câu tiếng Việt đã duyệt.
-
-### E2. Tiến độ (`src/lib/progress.ts`)
-```ts
-interface Progress {
-  xp; streak; last; sentences
-  lessonsDone: Record<string, { best: number; at: number }>   // chỉ để hiện "Đã qua · 90"
-  picture: PictureProgress | null     // tranh đang mở
-  picturesDone: string[]              // tranh đã hoàn thành trong vòng hiện tại (cũ → mới)
-}
-```
-- `loadProgress` kiểm tra các trường mới: `picture` phải có `id` không rỗng, `opened` nguyên 0..6, `order` là hoán vị của 0..5, nếu không thì `null`; `picturesDone` giữ chuỗi không rỗng, bỏ trùng. Dữ liệu cũ (không có trường mới, hoặc có `passes`/trường thừa) vẫn đọc được; trường thừa bị bỏ.
-- Mọi hàm ngẫu nhiên nhận tham số `random: Random = Math.random` (`() => number` trong [0, 1)) để test xác định được. `shuffle(n, random)` là Fisher–Yates trong `pictures.ts`.
-- `pickNextPicture(pictures, picturesDone, random)`: chọn ngẫu nhiên một tranh **chưa** có trong `picturesDone`. Nếu đã hoàn thành hết thì bắt đầu vòng mới: chọn trong các tranh khác tranh hoàn thành gần nhất (`picturesDone` còn lại đúng tranh đó); chỉ có một tranh thì lặp lại chính nó. Id đã xong nhưng không còn trong catalog bị bỏ qua.
-- `ensureActivePicture(p, pictures, random)`: nếu chưa có tranh đang mở (hoặc tranh đó không còn trong catalog) thì chọn tranh mới, `opened = 0`, `order = shuffle(6)`. Tranh đang mở, kể cả đã hoàn chỉnh, được giữ nguyên. Gọi khi catalog tải xong để Home luôn có tranh để hiện.
-- `recordPicturePass(p, pictures, avgScore, random, tilesPerPass = TILES_PER_PASS)` → `{ progress, outcome }`. `TILES_PER_PASS` là hằng số trong `src/lib/pictures.ts` (hiện **1 = chế độ thật**, 6 bài mỗi tranh; đặt **6** để thử nghiệm, một bài mở cả tranh; không cần sửa gì khác):
-  - `avgScore < PASS_SCORE`: không đổi, `outcome = { kind: 'failed' }`.
-  - Ngược lại: nếu chưa có tranh, tranh đã hoàn chỉnh hoặc không còn trong catalog thì bắt đầu tranh mới trước (`started = true` khi trước đó đã có tranh); sau đó `opened + 1` (kể cả luyện lại bài cũ). Khi `opened` chạm 6 thì tranh hoàn chỉnh và thêm vào `picturesDone` (không trùng). `outcome = { kind: 'opened', picture, revealed, fresh: order[opened-1], count, complete, started }`.
-  - Mỗi lần qua bài mở `tilesPerPass` mảnh kế tiếp (tối thiểu 1, không vượt quá 6); `fresh` là danh sách các ô vừa mở. Màn Kết quả ghi "Bạn vừa mở k mảnh (n/6)" khi mở nhiều ô cùng lúc, "Bạn vừa mở mảnh thứ n/6" khi mở một ô.
-  - Không có tranh nào trong catalog: `outcome = null`.
-- `advancePicture(p, pictures, random)`: gọi khi bắt đầu luyện một bài (trừ bài thưởng, cả khi bấm "Luyện lại" ở màn Kết quả). Nếu tranh hiện tại đã hoàn chỉnh thì chọn ngay một tranh mới còn che (`opened = 0`), để màn luyện tập luôn hiện tranh còn trắng chứ không hiện lại tranh vừa xong. Tranh hoàn chỉnh chỉ hiện trên Home (mô tả, bài thưởng) cho đến lúc đó. Trạng thái khác thì giữ nguyên.
-- Mọi bài hoàn thành đều tính (bài có sẵn, bài của người dùng, bài mẫu) **trừ bài thưởng** (`bonus:<pictureId>`), vì bài thưởng chỉ dành cho tranh đã hoàn chỉnh. Việc ghi điểm cao nhất của bài vào `lessonsDone` do `recordLessonDone` đảm nhiệm, tách khỏi việc mở mảnh.
-
-### E3. Giao diện
-- **Home**: mục "Bức tranh của bạn" hiện tranh đang mở (`PictureCard`): ảnh nằm dưới, 6 ô che phủ lên theo `opened`/`order` (ô đã mở trong suốt), chú thích "Đã mở x/6 mảnh". Khi chưa hoàn chỉnh, tiêu đề là "Bức tranh bí ẩn" kèm dòng hướng dẫn mở mảnh. Ảnh đặt `role="img"` với `aria-label` từ `alt`; ô che có `aria-hidden`.
-- **Khi hoàn chỉnh** (Home và Album; không hiện khi còn đang mở dở), theo thứ tự: tiêu đề tác phẩm, dòng `byline` ("tác giả · năm", mờ), ảnh đầy đủ, `description` (tiếng Việt), rồi `commentary`: hai đoạn `story` và `view`, và `takeaway` trong khối nổi bật (nhãn nhỏ mờ "Rút ra" phía trên, thanh trái 3px màu `--accent`, chữ thường); sau cùng là dòng "Nguồn ảnh: <credit.text>" cùng link tới bảo tàng (chỉ khi là http/https) và nút "Bài thưởng: chép chính tả về bức tranh". Chữ dùng dòng cao ~1.6, cột chữ tối đa 62 ký tự. Lần qua bài tiếp theo bắt đầu tranh mới. Màn Kết quả khi vừa mở hết tranh không hiện phần chữ này (hướng người dùng về trang chính).
-- **Result** khi qua bài: "Bạn vừa mở mảnh thứ k/6" và ảnh với ô vừa mở được làm nổi (viền nhấn và hiệu ứng mờ dần ~600 ms; tắt hiệu ứng khi `prefers-reduced-motion`, viền vẫn giữ). Nếu vừa bắt đầu tranh mới: "Một bức tranh mới bắt đầu!". Khi vừa hoàn chỉnh: nhắc về trang chính để xem giới thiệu và làm bài thưởng. Điểm < `PASS_SCORE`: "Cần điểm trung bình từ 60 để mở mảnh tranh" và nút "Luyện lại".
-- **Bài thưởng**: bài `tts` dựng từ `picture.intro` (hàm thuần `buildBonusLesson` trong `pictures.ts`; id `bonus:<pictureId>`, `langId: 'en'`), chép chính tả các câu tiếng Anh. Hoàn thành thì ghi điểm vào `lessonsDone` với khóa `bonus:<pictureId>`, nhận XP như thường, không mở mảnh.
-- Toàn bộ chữ trên giao diện là tiếng Việt, trừ `intro`.
-
-### E3b. Album
-- `Progress.album: string[]` là danh sách mọi tranh đã hoàn thành (cũ → mới), **không bao giờ bị đặt lại** (khác `picturesDone`, bị đặt lại mỗi vòng). Một tranh được thêm vào khi mở đủ 6 mảnh, không trùng. `loadProgress` với dữ liệu cũ chưa có `album` (hoặc `album` hỏng) thì suy ra từ `picturesDone` cộng tranh hiện tại nếu đã hoàn chỉnh.
-- Hàm thuần `albumPictures(progress, pictures)` trả về các tranh trong album còn tồn tại trong catalog, theo thứ tự đã sưu tập.
-- **Home**: mục "Album" (hiện khi catalog có tranh) với dòng "Đã sưu tập n/N tranh" và tối đa 3 ảnh thu nhỏ; bấm vào để mở màn Album.
-- **Màn Album** (`Album.tsx`): lưới 2 cột các tranh đã sưu tập (ảnh đầy đủ, không che, kèm tên); chưa có tranh thì hiện câu hướng dẫn. Bấm một tranh để xem chi tiết (dùng `PictureCard` với `inAlbum`): tên, ảnh đầy đủ, mô tả tiếng Việt, nguồn ảnh và nút "Bài thưởng". Bài thưởng bắt đầu từ album hiện đúng tranh đó (đã mở đủ 6 mảnh), không đổi tranh đang mở và không mở mảnh.
-- **Chuyển giữa các tranh trong màn chi tiết**: nút ‹ › (44px) kèm số thứ tự "2 / 3", phím ← →, và vuốt ngang trên điện thoại. Không quay vòng: nút bị vô hiệu ở tranh đầu/cuối. Hàm thuần `stepIndex` và `swipeDirection` trong `src/lib/album.ts` (vuốt tối thiểu 60px và phải ngang rõ rệt hơn dọc, để cuộn trang không đổi tranh). Màn chi tiết đặt `touch-action: pan-y` để vuốt ngang không kích hoạt cử chỉ "vuốt để quay lại" của trình duyệt.
-- Khi bắt đầu một bài, tranh hoàn chỉnh trên Home được thay bằng tranh mới (`advancePicture`), nhưng tranh cũ vẫn nằm trong album.
-
-### E4. Công cụ nạp tranh (`npm run ingest:pictures`)
-Mã: `scripts/ingest-pictures.ts` (chạy bằng `node`, không thêm thư viện); phần thuần nằm ở `src/lib/ingest.ts` và có test. Thư mục `inbox/` đã được gitignore.
-
-Bước 1, chuyển ảnh (`npm run ingest:pictures`):
-- Đầu vào: `inbox/images/<objectId>.(jpg|jpeg|png)`, trong đó `<objectId>` là số ở cuối link Met.
-- Với mỗi file, gọi `https://collectionapi.metmuseum.org/public/collection/v1/objects/<objectId>` (không cần API key). **Nếu `isPublicDomain` không phải đúng `true` thì bỏ qua và báo bằng tiếng Việt; không bao giờ dùng ảnh đó** (kiểm tra xong mới chuyển ảnh).
-- Thu nhỏ về rộng 1600 px, định dạng webp bằng ffmpeg vào `public/pictures/met-<objectId>.webp`; đọc `width`/`height` bằng ffprobe. ffmpeg/ffprobe lấy từ biến `FFMPEG_PATH`/`FFPROBE_PATH`, rồi PATH, rồi thư mục cài WinGet (`Gyan.FFmpeg`).
-- Ghi `inbox/images/<objectId>.draft.json` chỉ gồm các trường API: `title`, `artistDisplayName`, `objectDate`, `medium`, `dimensions`, `department`, `culture`, `period`, `creditLine`, `objectURL`.
-
-Bước 2, viết nội dung (làm trong cuộc trò chuyện với Claude, không tự động):
-- Claude đọc từng draft và viết `inbox/images/<objectId>.content.json` gồm `description` (tiếng Việt, 3–5 câu, không nêu kích thước), `commentary` (bắt buộc), `intro` (tiếng Anh A1, 3–5 câu, <= 10 từ, thì hiện tại đơn) và `alt` (tiếng Việt). Định dạng:
-  ```json
-  {
-    "alt": "Bức tranh sơn dầu trên vải tên …",
-    "description": ["Câu 1.", "Câu 2.", "Câu 3."],
-    "commentary": {
-      "story": "Chuyện gì đang diễn ra trong cảnh.",
-      "view": "Họa sĩ thể hiện thế nào, nên chú ý gì.",
-      "takeaway": "Một câu rút ra (không ghi nhãn \"Rút ra\")."
-    },
-    "intro": ["This picture is called …", "The artist is …", "It is from …"]
-  }
-  ```
-  `byline` ("tác giả · năm") không cần viết tay: công cụ tự tạo từ `artistDisplayName` và `objectDate` của draft. `commentary` mô tả điều nhìn thấy trong tranh và ý nghĩa của nó; không thêm sự kiện lịch sử hay tiểu sử ngoài draft. Thiếu hoặc rỗng `commentary` thì bước ghép từ chối và không ghi `index.json`.
-- **Chỉ dùng dữ kiện có trong draft; không bịa, không thêm kiến thức nền.** `alt` chỉ mô tả cảnh khi rõ từ tên tác phẩm/chất liệu; nếu không rõ thì bỏ trống để dùng `alt` trung tính "Tác phẩm <title>".
-
-Bước 3, ghép (`npm run ingest:pictures -- --merge`):
-- Với mỗi draft có file nội dung: dựng `Picture` (id `met-<objectId>`, `src` `pictures/met-<objectId>.webp`, kích thước đo bằng ffprobe, `credit.url = objectURL`), kiểm tra bằng `parsePicturesFile` và `contentIssues`, rồi ghép vào mảng `pictures` của `public/pictures/index.json` (cùng id thì thay thế).
-- Credit tiếng Việt: `<artistDisplayName>, "<title>", <objectDate>. The Metropolitan Museum of Art, <creditLine>. Ảnh thuộc phạm vi công cộng (Met Open Access).` (bỏ phần tác giả khi rỗng; hàm thuần `buildCreditText`).
-- **Chỉ ghi `index.json` khi toàn bộ danh mục hợp lệ**; nếu có lỗi thì in lỗi và giữ nguyên file. Ghi qua file tạm rồi đổi tên. File được ghi lại với thụt lề 2 dấu cách.
-
-### E5. Test
-- `pictures.ts`: `shuffle` (hoán vị, xác định theo nguồn ngẫu nhiên), `isPermutation`, `revealedTiles`, bài thưởng, `contentIssues` (3–5 câu, 10 từ).
-- `progress.ts`: `loadProgress` với dữ liệu cũ/hợp lệ/sai; `recordLessonDone`; `pickNextPicture` (chưa xong, vòng mới tránh tranh vừa xong, một tranh duy nhất, id không còn trong catalog); `ensureActivePicture`; `recordPicturePass` (dưới/đúng ngưỡng 60, mở từng mảnh theo `order`, hoàn chỉnh ở mảnh 6, tranh mới sau khi hoàn chỉnh, không trùng trong `picturesDone`, không sửa đầu vào).
-- `catalog.ts`: tranh hợp lệ/thiếu trường/sai kiểu/trùng id, khóa `series` cũ bị bỏ qua.
-- `ingest.ts`: tên file, `isPublicDomain` (chỉ `true`), `pickDraftFields` (chỉ 10 trường), `buildCreditText` (có/không tác giả), `parseContent`, `buildPicture`, `mergePicture`, `mergeIntoCatalog` (không ghi khi sai).
-- Dữ liệu thật (`shippedCatalog.test.ts`): cả hai file `index.json` không có cảnh báo, mọi tranh có file ảnh trong `public/pictures/`, đúng quy tắc nội dung, credit là credit Met bằng tiếng Việt.
-
----
+Dự án tranh (bộ sưu tập tranh Met Open Access, mở dần từng mảnh sau mỗi bài đạt điểm, album, bài thưởng, công cụ `npm run ingest:pictures`) đã bị hủy theo yêu cầu của chủ dự án. Đã xóa: mã (`Picture`, `PictureCard`, `Album`, `pictures.ts`, `album.ts`, `ingest.ts`, `scripts/ingest-pictures.ts`, phần tranh trong `progress.ts`, `catalog.ts`, `Home`, `Practice`, `Result`, `App`), dữ liệu (`public/pictures/`, `inbox/images/`), test liên quan và các mục trong README. Khóa `picture`, `picturesDone`, `album` trong tiến độ cũ bị bỏ khi đọc (lưu lại là mất hẳn). `shuffle`, `randomIndex`, `isPermutation` được giữ ở `src/lib/random.ts` (dùng cho nghe ngẫu nhiên). Lịch sử chi tiết các task này còn trong git (commit trước khi hủy).
 
 ## Việc người dùng tự làm (Claude Code không làm thay)
-1. **Chọn tranh** ở https://www.metmuseum.org: bật lọc Open Access, tải ảnh về, đổi tên thành `<objectId>.jpg` (số cuối link trang tác phẩm) và đặt vào `inbox/images/`. Chạy `npm run ingest:pictures`; nhờ Claude viết file nội dung từ các file `.draft.json`; đọc lại cho đúng rồi chạy `npm run ingest:pictures -- --merge`.
+1. ~~Chọn tranh~~ (đã hủy cùng dự án tranh).
 2. **Nạp bài VOA bằng Python** (xem mục "Nạp bài bằng Python" trong README): cắt audio nếu cần (`ffmpeg -ss <bắt đầu> -to <kết thúc> -i bai.mp4 -vn l01.mp3`), đặt `<id>.mp3` và `<id>.txt` (transcript, có thể kèm phần đầu title/url/topic/level/order) vào `inbox/lessons/`, chạy `python process_lesson.py --id <id> --dry-run` để xem bảng câu rồi chạy không có `--dry-run`. Đối chiếu transcript với trang VOA, nghe thử từng câu và sửa mốc thời gian trong `public/lessons/index.json` nếu lệch. (Cách cũ vẫn dùng được: nạp ở màn hình "Tải file" → "Xem lại các câu" → "Xuất bài (JSON)" rồi dán vào mảng `lessons` của `public/lessons/index.json`; hiện mục "Tải file" ẩn trừ khi mở bằng `?admin=<khóa>`.)
 3. Chỉ lấy chữ và audio VOA, không lấy ảnh của họ. Giữ dòng ghi nguồn "Voice of America · public domain".
 
@@ -239,15 +130,6 @@ Script độc lập ở thư mục gốc, Python 3.10+ chỉ dùng thư viện c
 - **Ghi `index.json` an toàn**: giữ nguyên mọi thứ khác (kể cả các khóa lạ), chỉ thêm bài (thay bài cùng id khi `--force`, không thì bỏ qua); luôn sao lưu `index.json.bak`; ghi file tạm cùng thư mục rồi `os.replace`; thụt lề 2 dấu cách, UTF-8, có xuống dòng cuối. File gốc được chuyển sang `inbox/lessons/done/`; script không bao giờ xóa file người dùng.
 - **Cờ**: `--id`, `--force`, `--dry-run` (không chuyển audio, không ghi gì; đo từ file gốc), `--keep-inbox`. Mã thoát 1 nếu có bài lỗi. Mọi thông báo bằng tiếng Việt; sau mỗi bài in bảng `n, start, end, text` và cảnh báo (câu > 16 từ, câu < 0,6 giây, câu kết thúc bằng dấu phẩy, im lặng đầu/cuối > 2 giây, không tìm thấy quãng im lặng nào).
 - **Test**: `tests/test_process_lesson.py` (`npm run test:py`), đối chiếu với code TypeScript qua `tests/segment_vectors.json` (sinh bằng `node tests/gen_segment_vectors.mjs`); phần chạy thật với ffmpeg tự bỏ qua nếu máy không có ffmpeg.
-
-## Task I — Tách danh mục tranh khỏi danh mục bài
-
-Chỉ tổ chức lại dữ liệu và bộ nạp; không đổi giao diện, lối chơi hay nội dung.
-
-- **Hai file danh mục**: `public/lessons/index.json` = `{ "version": 1, "lessons": [...] }` (bài có sẵn; `process_lesson.py` và "Xuất bài (JSON)" ghi/dán vào đây, mảng `lessons`) và `public/pictures/index.json` = `{ "version": 1, "pictures": [...] }` (tranh; `npm run ingest:pictures -- --merge` ghi vào đây, tự tạo file nếu chưa có). `image.src` vẫn tính từ `public/` (`pictures/met-<id>.webp`).
-- **Bộ nạp** (`src/lib/catalog.ts`): `parseLessonsFile` và `parsePicturesFile` (cùng cách kiểm tra như trước: version, từng mục, id trùng bị bỏ và có cảnh báo tiếng Việt). Khóa cũ `pictures` hay `series` trong file bài bị bỏ qua. `parseCatalog` đã bỏ. Hằng số `LESSONS_INDEX`, `PICTURES_INDEX`.
-- **`loadCatalog()`** tải song song hai file (`Promise.allSettled`), không bao giờ ném lỗi; một file hỏng không làm mất file kia. Lỗi file bài: `lessons = []` và `error` như cũ; lỗi file tranh: `pictures = []` và cảnh báo "Không tải được danh sách tranh.".
-- **Test**: `shippedCatalog.test.ts` đọc cả hai file thật (không cảnh báo, ảnh tồn tại, quy tắc nội dung và credit); `catalog.test.ts` có test `loadCatalog` khi một file lỗi và khi file bài còn mảng `pictures` cũ; `test_process_lesson.py` có test file bài không có khóa `pictures`.
 
 ## Task K — Nhóm bài theo trình độ/chủ đề; form xuất bài tối giản
 
@@ -281,7 +163,7 @@ Chỉ tổ chức lại dữ liệu và bộ nạp; không đổi giao diện, l
 
 - Bỏ công tắc "Sáng | Tối | Theo hệ thống" và nút "Tiến độ được lưu ở đâu?". Chỉ còn hàng XP/chuỗi ngày và một nút tròn 🌕 (`theme-toggle`) đổi giao diện: đang tối thì sang sáng, đang sáng thì sang tối. Khi chưa chọn, giao diện theo hệ thống; chạm lần đầu thì lưu lựa chọn rõ ràng (`fam.theme`). Logic thuần: `resolveTheme`, `toggledMode` trong `src/lib/theme.ts` (có test).
 
-## Task S — Home có ba tab: Đang học | Bài tập | Albums
+## Task S — Home có ba tab: Đang học | Bài tập | Albums (Albums đã bỏ cùng dự án tranh)
 
 - Dưới header là một dòng tab (`role="tablist"`, tab đang chọn có đường kẻ chân bằng màu chính; ← / → đổi tab). Tab nhớ trong phiên (state ở `App`), mặc định "Đang học".
 - **Đang học**: bài để học tiếp (bài đầu tiên chưa qua theo thứ tự danh sách, hết bài chưa qua thì bài cuối; hàm thuần `currentLesson` trong `src/lib/homeTabs.ts`) và bức tranh bí ẩn hiện tại.
@@ -324,10 +206,6 @@ Chỉ tổ chức lại dữ liệu và bộ nạp; không đổi giao diện, l
 
 - Mọi công cụ admin (Chọn nguồn bài/tải file, Chỉnh sửa, Xóa, Đưa vào danh mục, Thay bài cũ) chỉ có khi `import.meta.env.DEV` **và** có `?admin=<khóa>`. Trước đây `?admin=<khóa>` trên bản public vẫn mở "Chọn nguồn bài"; nay `isSourcePickerVisible` cũng đòi `DEV` (`isAdminMode` trong `src/lib/features.ts`), nên `?admin=<khóa>` trên trang đã đăng hay máy khác không đổi gì: chỉ có giao diện luyện tập.
 - Cầu nối ghi file (`/__admin/*`) chỉ tồn tại ở `npm run dev` và chỉ nhận yêu cầu từ chính máy này. `dist` không chứa `__admin`, `publish-lesson`, `delete-lesson`, "Đưa vào danh mục", "Thay bài cũ".
-
-## Chuyển sang chế độ thật cho tranh
-
-- `TILES_PER_PASS` = 1: mỗi lần qua bài mở một mảnh, đủ 6 lần thì mở cả tranh và vào album. Test mặc định kiểm tra 1 mảnh/lần; các test chế độ thử (6 mảnh) truyền `tilesPerPass` rõ ràng.
 
 ## Sửa lỗi Safari "Response served by service worker has redirections" (Cloudflare)
 
@@ -433,3 +311,4 @@ Quyết định (Milestone 0): bỏ Albums, Home chỉ có tab "Nghe" | "Gần �
 - **Khóa biên tập bị bớt quyền** (`onSetFolderPassword`, `onSetFolderHidden` trong `App.tsx`, `canLock` trong `Review.tsx`, ô mật khẩu của form tạo thư mục trong `Home.tsx`): chỉ khóa chính (`hasAdminParam`) thấy ẩn/hiện thư mục, mật khẩu thư mục và xóa bài; khóa biên tập vẫn thêm/sửa bài, tạo thư mục, đổi vị trí. Đã kiểm tra bằng Chrome headless với cả hai khóa.
 - **Chép chính tả: Bỏ qua hiện đáp án, gợi ý và đang phát bằng biểu tượng** (`skipped`/`done`, `playing` trong `Practice.tsx`; `LightbulbIcon`, `PlayingIcon` và `.playing-bars` (ba thanh nhảy, tôn trọng giảm chuyển động); `useSegmentPlayer` trả thêm `playing`; `speak(..., onEnd)` trong `tts.ts`): "Bỏ qua" tính 0 điểm, hiện câu tiếng Anh và phụ đề rồi phát lại câu, nút đổi thành "Làm lại" và "Tiếp"; "Gợi ý" thành biểu tượng bóng đèn; nút ▶ và "Nghe lại" đổi thành biểu tượng đang phát trong lúc phát. Đã kiểm tra bằng Chrome headless.
 - **Chép chính tả: kết quả ở vùng trống phía trên** (`resultEl` trong `Practice.tsx`, `.practice-picture > .practice-result`): điểm và so sánh từng từ nằm ở giữa vùng trống khi không có tranh (có tranh thì vẫn nằm trên hàng nút); ô dưới hàng nút luôn hiện câu đúng và phụ đề (`.practice-reveal`) sau khi Kiểm tra hoặc Bỏ qua. Đã kiểm tra bằng Chrome headless.
+- **Hủy dự án tranh** (commit này): xóa mã, dữ liệu (`public/pictures/`, `inbox/images/`), test, script `ingest:pictures`, quy tắc service worker và mục README liên quan; `random.ts` giữ `shuffle`/`randomIndex`/`isPermutation`; kết quả chép chính tả luôn hiện ở vùng trống phía trên (`practice-stage`).

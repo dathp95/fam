@@ -17,9 +17,9 @@ const l = (id: string, level: Level, order?: number): StaticLesson => ({
 })
 
 describe('HOME_TABS', () => {
-  it('has Đang học, Bài tập and Albums in that order', () => {
-    expect(HOME_TABS.map((t) => t.label)).toEqual(['Đang học', 'Bài tập', 'Albums'])
-    expect(HOME_TABS.map((t) => t.id)).toEqual(['learning', 'lessons', 'album'])
+  it('has Đang học and Bài tập in that order', () => {
+    expect(HOME_TABS.map((t) => t.label)).toEqual(['Đang học', 'Bài tập'])
+    expect(HOME_TABS.map((t) => t.id)).toEqual(['learning', 'lessons'])
   })
 })
 
@@ -52,8 +52,8 @@ describe('orderedLessons / currentLesson', () => {
 describe('stepTab', () => {
   it('moves right and left and wraps around', () => {
     expect(stepTab('learning', 1)).toBe('lessons')
-    expect(stepTab('album', 1)).toBe('learning')
-    expect(stepTab('learning', -1)).toBe('album')
+    expect(stepTab('lessons', 1)).toBe('learning')
+    expect(stepTab('learning', -1)).toBe('lessons')
     expect(stepTab('lessons', -1)).toBe('learning')
   })
 })

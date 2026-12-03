@@ -5,17 +5,14 @@ import { currentLesson, defaultTab, nextSort, orderedLessons, recentLessons, sor
 import { checkPassword, isClosed, listFolders, loadUnlocked, lessonsInFolder, openLessons, saveUnlocked } from '../lib/folders.ts'
 import { groupStaticLessons } from '../lib/lessonGroups.ts'
 import { formatDuration } from '../lib/listen.ts'
-import { bonusLessonId, buildBonusLesson } from '../lib/pictures.ts'
 import type { Dictations } from '../lib/dictate.ts'
 import { resumeDictation } from '../lib/dictate.ts'
 import { PASS_SCORE, type LessonDone, type ListenInfo, type Progress } from '../lib/progress.ts'
 import { LESSON_SOURCES, referenceOf, type LessonSourceId } from '../lib/sources.ts'
-import type { Lesson, MediaLesson, Picture, StaticLesson } from '../lib/types.ts'
+import type { Lesson, MediaLesson, StaticLesson } from '../lib/types.ts'
 import { matchesQuery } from '../lib/search.ts'
 import { favoritesFirst, loadFavorites, saveFavorites, toggleFolder, toggleLesson, type Favorites } from '../lib/favorites.ts'
-import { Album } from './Album.tsx'
 import { BackIcon, BookIcon, ChevronIcon, FavoriteIcon, InfoIcon, InProgressIcon, LinkIcon, SettingsIcon, SortIcon, SearchIcon, VisibilityIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PencilIcon, PlayIcon, UnlockIcon } from './icons.tsx'
-import { PictureCard } from './PictureCard.tsx'
 
 interface Props {
   progress: Progress
@@ -56,8 +53,6 @@ interface Props {
   onSetFolderHidden?: (name: string, hidden: boolean) => Promise<string | null>
   /** Admin only: swap the places of two folders in the list. Resolves to an error message, or null when done. */
   onSwapFolders?: (name: string, other: string) => Promise<string | null>
-  /** Completed pictures (the album), oldest first. */
-  album: Picture[]
   tab: HomeTab
   onTab: (tab: HomeTab) => void
   /** The folder opened from the Menu tab (null = none); kept by the app so that coming back from a lesson returns to it. */
@@ -90,7 +85,6 @@ export function Home({
   onSetFolderPassword,
   onSetFolderHidden,
   onSwapFolders,
-  album,
   tab: requestedTab,
   onTab,
   folder: folderFilter,
@@ -283,9 +277,8 @@ export function Home({
         onDelete={onDeleteStatic && (() => onDeleteStatic(l))}
       />
     )
-  // The lesson to continue, and the picture being uncovered (missing while the catalog loads).
+  // The lesson to continue (missing while the catalog loads).
   const current = catalog ? currentLesson(catalog.lessons, isDone) : undefined
-  const activePicture = progress.picture ? catalog?.pictures.find((p) => p.id === progress.picture?.id) : undefined
 
   // Lessons the user already saved stay reachable even when the picker is hidden.
   const showMine = showSources || userLessons.length > 0
@@ -429,14 +422,6 @@ export function Home({
             {catalog?.error && <p className="muted">{catalog.error}</p>}
             {catalog && !catalog.error && !current && <p className="muted">Chưa có bài có sẵn.</p>}
             {current && rowFor(current)}
-            {activePicture && progress.picture && (
-              <PictureCard
-                picture={activePicture}
-                state={progress.picture}
-                bonusDone={isDone(bonusLessonId(activePicture.id))}
-                onStartBonus={() => onStart(buildBonusLesson(activePicture))}
-              />
-            )}
           </>
         )}
 
@@ -669,14 +654,6 @@ export function Home({
           </>
         )}
 
-        {tab === 'album' && (
-          <Album
-            pictures={album}
-            total={catalog?.pictures.length ?? 0}
-            bonusDone={(id) => isDone(bonusLessonId(id))}
-            onStartBonus={(picture) => onStart(buildBonusLesson(picture))}
-          />
-        )}
       </div>
 
       {message && (

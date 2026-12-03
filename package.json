@@ -10,7 +10,6 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "test": "vitest run",
-    "ingest:pictures": "node scripts/ingest-pictures.ts",
     "test:py": "python -m unittest discover -s tests"
   },
   "dependencies": {

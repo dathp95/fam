@@ -67,3 +67,7 @@ Triệu chứng: tắt màn hình khi nghe cả danh sách (hoặc lặp), màn 
 Cách làm: ngay trong sự kiện `ended`, gán `src` bài kế và gọi `play()` đồng bộ (`handOff` trong `useListenPlayer`); phần React đuổi theo sau và nhận lại bài đang phát thay vì tải lại. Chỉ làm khi trang đang ẩn và bài kế là bài có sẵn (link); bài tự tải lên (Blob trong IndexedDB) cần đọc bất đồng bộ nên chưa làm được.
 
 Bài học chung: với phát nền trên iOS, mọi bước nối hai bài phải nằm trong cùng một lần chạy của sự kiện kết thúc, không có `await`, không chờ render. Giả lập ở Chrome (ghi đè `visibilityState`) chỉ kiểm được logic nối bài, không kiểm được việc iOS đóng băng trang: phải thử trên iPhone thật.
+
+## Hủy một tính năng: xóa theo lớp, giữ lại phần dùng chung
+
+Khi hủy dự án tranh, phần ghép tranh dính vào nhiều lớp: dữ liệu, bộ nạp, tiến độ người dùng, giao diện (tab, thẻ, màn hình), service worker, test, tài liệu. Thứ tự đỡ rối: (1) tìm những hàm dùng chung nằm lẫn trong file của tính năng (ở đây `shuffle` của chế độ nghe ngẫu nhiên nằm trong `pictures.ts`) và chuyển ra file riêng trước; (2) xóa file và dữ liệu; (3) để trình biên dịch (`tsc -b`) dẫn đường sửa từng chỗ còn tham chiếu, rồi dọn mã chết mà nó báo "declared but never read"; (4) sửa test cho đúng hành vi mới, đừng xóa test chung chỉ vì nó nằm cạnh test của tính năng; (5) dọn CSS, service worker, README và TASKS. Dữ liệu cũ trong máy người dùng (khóa `picture`, `album` trong tiến độ) không cần di chuyển: bộ đọc bỏ qua trường lạ, lần lưu sau là mất hẳn; chỉ cần có một test khẳng định điều đó.

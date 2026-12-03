@@ -1,13 +1,12 @@
-/** Catalogs of built-in lessons (public/lessons/index.json plus one <folder>.json per folder) and pictures (public/pictures/index.json): loading and runtime validation. */
+/** Catalogs of built-in lessons (public/lessons/index.json plus one <folder>.json per folder): loading and runtime validation. */
 
 import { cleanFolderName, parseFolders, type FolderDef } from './folders.ts'
 import { parseVocab } from './vocab.ts'
 import { parseSubs } from './subtitles.ts'
-import { LEVELS, type Picture, type PictureCommentary, type StaticLesson, type TimedSentence, type VocabItem } from './types.ts'
+import { LEVELS, type StaticLesson, type TimedSentence, type VocabItem } from './types.ts'
 
 export interface Catalog {
   lessons: StaticLesson[]
-  pictures: Picture[]
   /** Human-readable notes about entries that were skipped. */
   warnings: string[]
 }
@@ -23,7 +22,6 @@ export type ParseResult<T> = { ok: true; value: T } | { ok: false; error: string
 
 /** Catalog files, relative to public/ (and to BASE_URL at runtime). */
 export const LESSONS_INDEX = 'lessons/index.json'
-export const PICTURES_INDEX = 'pictures/index.json'
 
 const SUPPORTED_VERSION = 1
 const TIME_TOLERANCE = 0.01
@@ -131,76 +129,6 @@ export function parseStaticLesson(raw: unknown): ParseResult<StaticLesson> {
   }
 }
 
-const positiveInt = (v: unknown): v is number => typeof v === 'number' && Number.isInteger(v) && v >= 1
-
-/** Non-empty list of non-empty strings (trimmed), else null. */
-function textList(v: unknown): string[] | null {
-  if (!Array.isArray(v) || v.length === 0) return null
-  const out = (v as unknown[]).map(text)
-  return out.every((s): s is string => s !== null) ? out : null
-}
-
-/** story, view and takeaway must all be non-empty strings (strict: no defaults). */
-export function parseCommentary(raw: unknown): ParseResult<PictureCommentary> {
-  if (!isRecord(raw)) return fail('thiếu commentary (cần story, view và takeaway).')
-  const story = text(raw.story)
-  if (!story) return fail('commentary.story phải là chuỗi không rỗng.')
-  const view = text(raw.view)
-  if (!view) return fail('commentary.view phải là chuỗi không rỗng.')
-  const takeaway = text(raw.takeaway)
-  if (!takeaway) return fail('commentary.takeaway phải là chuỗi không rỗng.')
-  return { ok: true, value: { story, view, takeaway } }
-}
-
-/**
- * Validate one picture from JSON. Only the structure is checked here; the sentence-count and
- * word-count rules live in `contentIssues` (pictures.ts) so a long sentence never hides a picture.
- */
-export function parsePicture(raw: unknown): ParseResult<Picture> {
-  if (!isRecord(raw)) return fail('không phải một đối tượng.')
-  const id = text(raw.id)
-  if (!id) return fail('thiếu id.')
-  const title = text(raw.title)
-  if (!title) return fail('thiếu title.')
-
-  if (!isRecord(raw.image)) return fail('thiếu image.')
-  const { src: rawSrc, alt: rawAlt, width, height, credit } = raw.image
-  const src = text(rawSrc)
-  const alt = text(rawAlt)
-  if (!src) return fail('image.src bị thiếu.')
-  if (!alt) return fail('image.alt bị thiếu.')
-  if (!positiveInt(width) || !positiveInt(height)) return fail('image.width và image.height phải là số nguyên dương.')
-  if (!isRecord(credit)) return fail('thiếu image.credit.')
-  const creditText = text(credit.text)
-  const creditUrl = text(credit.url)
-  if (!creditText || !creditUrl) return fail('image.credit cần đủ text và url.')
-
-  const description = textList(raw.description)
-  if (!description) return fail('description phải có ít nhất một câu không rỗng.')
-  const commentary = parseCommentary(raw.commentary)
-  if (!commentary.ok) return commentary
-  const intro = textList(raw.intro)
-  if (!intro) return fail('intro phải có ít nhất một câu không rỗng.')
-  let byline: string | undefined
-  if (raw.byline !== undefined) {
-    byline = text(raw.byline) ?? undefined
-    if (!byline) return fail('byline (nếu có) phải là chuỗi không rỗng.')
-  }
-
-  return {
-    ok: true,
-    value: {
-      id,
-      title,
-      ...(byline !== undefined && { byline }),
-      image: { src, width, height, alt, credit: { text: creditText, url: creditUrl } },
-      description,
-      commentary: commentary.value,
-      intro,
-    },
-  }
-}
-
 export interface LessonsFile {
   lessons: StaticLesson[]
   warnings: string[]
@@ -208,13 +136,8 @@ export interface LessonsFile {
   folders?: FolderDef[]
 }
 
-export interface PicturesFile {
-  pictures: Picture[]
-  warnings: string[]
-}
-
 /** Shared checks for a catalog file: object, version 1, array under `key`. Returns the array or a warning. */
-function listOf(raw: unknown, key: 'lessons' | 'pictures', what: string): { list: unknown[] } | { warning: string } {
+function listOf(raw: unknown, key: 'lessons', what: string): { list: unknown[] } | { warning: string } {
   if (!isRecord(raw)) return { warning: `${what} không đúng định dạng.` }
   if (raw.version !== SUPPORTED_VERSION) {
     return { warning: `Phiên bản ${what.toLowerCase()} không được hỗ trợ (cần version ${SUPPORTED_VERSION}).` }
@@ -252,30 +175,7 @@ export function parseLessonsFile(raw: unknown): LessonsFile {
   return { lessons, warnings, ...(folders.length > 0 && { folders }) }
 }
 
-/** Validate the pictures file (public/pictures/index.json); invalid or duplicate pictures are skipped and listed in warnings. */
-export function parsePicturesFile(raw: unknown): PicturesFile {
-  const found = listOf(raw, 'pictures', 'Danh mục tranh')
-  if ('warning' in found) return { pictures: [], warnings: [found.warning] }
-  const warnings: string[] = []
-  const pictures: Picture[] = []
-  const ids = new Set<string>()
-  found.list.forEach((item, i) => {
-    const label = `Tranh #${i + 1}${idOf(item) ? ` (${idOf(item)})` : ''}`
-    const parsed = parsePicture(item)
-    if (!parsed.ok) {
-      warnings.push(`${label}: ${parsed.error}`)
-    } else if (ids.has(parsed.value.id)) {
-      warnings.push(`${label}: trùng id, đã bỏ qua.`)
-    } else {
-      ids.add(parsed.value.id)
-      pictures.push(parsed.value)
-    }
-  })
-  return { pictures, warnings }
-}
-
 const LOAD_ERROR = 'Không tải được danh sách bài có sẵn. Bạn vẫn có thể dùng bài mẫu hoặc tải file của bạn.'
-const PICTURES_LOAD_ERROR = 'Không tải được danh sách tranh.'
 
 async function fetchJson(path: string): Promise<unknown> {
   const res = await fetch(assetUrl(path))
@@ -321,32 +221,19 @@ export async function loadLessons(fetchJsonFn: (path: string) => Promise<unknown
   return { lessons, warnings, ...(folders.length > 0 && { folders }) }
 }
 
-/**
- * Fetch and validate both catalog files in parallel. Never throws; one file failing does not hide
- * the other. `error` is set (as before) only when the lessons file could not be loaded, and a
- * pictures failure is added to `warnings`. Both failing sets `error` and keeps the pictures note.
- */
+/** Load and validate the lessons. Never throws: a failure sets `error` and leaves the lessons empty. */
 export async function loadCatalog(): Promise<LoadedCatalog> {
-  const [lessonsRes, picturesRes] = await Promise.allSettled([loadLessons(), fetchJson(PICTURES_INDEX)])
   const warnings: string[] = []
   let lessons: StaticLesson[] = []
   let folders: FolderDef[] = []
-  let pictures: Picture[] = []
   let error: string | null = null
-
-  if (lessonsRes.status === 'fulfilled') {
-    lessons = lessonsRes.value.lessons
-    folders = lessonsRes.value.folders ?? []
-    warnings.push(...lessonsRes.value.warnings)
-  } else {
+  try {
+    const loaded = await loadLessons()
+    lessons = loaded.lessons
+    folders = loaded.folders ?? []
+    warnings.push(...loaded.warnings)
+  } catch {
     error = LOAD_ERROR
   }
-  if (picturesRes.status === 'fulfilled') {
-    const parsed = parsePicturesFile(picturesRes.value)
-    pictures = parsed.pictures
-    warnings.push(...parsed.warnings)
-  } else {
-    warnings.push(PICTURES_LOAD_ERROR)
-  }
-  return { lessons, pictures, folders, warnings, error }
+  return { lessons, folders, warnings, error }
 }

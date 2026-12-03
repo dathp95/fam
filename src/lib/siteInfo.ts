@@ -34,12 +34,6 @@ export const ABOUT = {
     ],
     more: 'và một số website khác. Nội dung tham khảo thuộc về chủ sở hữu của từng nguồn.',
   },
-  pictureSource: {
-    text: 'Tranh: The Metropolitan Museum of Art, Open Access (CC0).',
-    linkLabel: 'Met Open Access',
-    url: 'https://www.metmuseum.org/about-the-met/policies-and-documents/open-access',
-  },
-  creditNote: 'Lời ghi nguồn của từng bức tranh hiện ở màn hình tranh khi mở đủ 6 mảnh.',
   contactLabel: 'Email mời hợp tác:',
   donateButton: 'Ủng hộ dự án',
 } as const

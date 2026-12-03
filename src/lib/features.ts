@@ -9,7 +9,7 @@ import { sha256Hex } from './sha256.ts'
 export const SOURCE_PICKER_ENABLED = false
 
 /**
- * Dictation (Practice, Result, XP per answer, pictures, albums) is hidden for now: FAM is a listening
+ * Dictation (Practice, Result, XP per answer) is hidden for now: FAM is a listening
  * app. The code and its tests stay in the repo; set this to true to bring the old Home back.
  */
 export const DICTATION_ENABLED: boolean = false

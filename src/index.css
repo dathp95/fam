@@ -112,24 +112,11 @@ textarea { min-height: 140px; }
   .sources, .publish .form { grid-template-columns: 1fr; }
 }
 
-/* Picture reveal */
-.picture { position: relative; width: 100%; overflow: hidden; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); }
-.picture img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.tiles { position: absolute; inset: 0; display: grid; }
-.tile { background-color: var(--card); border: 1px solid var(--line); }
-.tile.open { background-color: transparent; border-color: transparent; }
-.tile.fresh { outline: 3px solid var(--xp); outline-offset: -3px; animation: tile-reveal 600ms ease-out; }
-@keyframes tile-reveal {
-  from { background-color: var(--card); border-color: var(--line); }
-  to { background-color: transparent; border-color: transparent; }
-}
-@media (prefers-reduced-motion: reduce) { .tile.fresh { animation: none; } }
-.picture-card h3 { margin: 0; font-family: var(--display); font-size: 17px; }
-.picture-card a, .muted a { color: var(--accent); }
+.muted a { color: var(--accent); }
 
 /* Practice screen: mobile first, one centered column. All rules are scoped under .practice.
    The screen is fixed to the VISIBLE part of the page (--vv-top / --vvh come from visualViewport), so
-   the on-screen keyboard never covers the button row: the picture area is what shrinks. */
+   the on-screen keyboard never covers the button row: the empty space above is what shrinks. */
 body:has(.practice) { overflow: hidden; overscroll-behavior: none; }
 .practice { position: fixed; top: var(--vv-top, 0px); left: 0; right: 0; height: var(--vvh, 100dvh); width: 100%; max-width: 480px; margin: 0 auto; padding: 12px 16px 0; display: flex; flex-direction: column; gap: 12px; overflow: hidden; background: var(--bg); }
 .practice-top { position: relative; display: flex; align-items: center; gap: 4px; flex: none; }
@@ -138,19 +125,9 @@ body:has(.practice) { overflow: hidden; overscroll-behavior: none; }
 .practice .icon-btn { width: 44px; height: 44px; flex: none; display: grid; place-items: center; border: 0; border-radius: 10px; background: none; color: var(--ink); font-size: 18px; line-height: 1; cursor: pointer; }
 .practice .icon-btn:hover { background: var(--card); }
 .practice .prog { flex: none; height: 4px; }
-/* The picture area takes the free height and shrinks first. The picture and its caption form one
-   group, centered; the group is sized from the area itself so the picture keeps its aspect ratio
-   (--ar) and is never cropped. 26px = caption (19.5px) + gap (6px). Too little room: it is hidden. */
-.practice-picture { flex: 1 1 0; min-height: 0; display: flex; align-items: center; justify-content: center; container-type: size; }
-.practice-picture > .practice-result { width: 100%; max-height: 100%; }
-.practice-picture-group { display: flex; flex-direction: column; gap: 6px; width: 100%; }
-@supports (width: 1cqw) {
-  .practice-picture-group { width: min(100cqw, max(0px, calc((100cqh - 26px) * var(--ar, 1.5)))); }
-}
-@container (max-height: 70px) { .practice-picture-group { display: none; } }
-.practice .picture { width: 100%; border-radius: 10px; }
-.practice-caption { margin: 0; font-size: 13px; line-height: 1.5; }
-/* Everything below the picture is docked at the bottom of the visible area (just above the keyboard). */
+.practice-stage { flex: 1 1 0; min-height: 0; display: flex; align-items: center; justify-content: center; }
+.practice-stage > .practice-result { width: 100%; max-height: 100%; }
+/* Everything below the stage is docked at the bottom of the visible area (just above the keyboard). */
 .practice-bottom { flex: none; display: flex; flex-direction: column; gap: 8px; padding: 8px 0 max(12px, env(safe-area-inset-bottom)); background: var(--bg); }
 .practice--kb .practice-bottom { padding-bottom: 8px; }
 .practice-controls { display: flex; align-items: center; gap: 8px; }
@@ -188,25 +165,6 @@ body:has(.practice) { overflow: hidden; overscroll-behavior: none; }
 .attempt.high { background: var(--ok); }
 .lesson.done { background: var(--ok-bg); }
 
-/* Album */
-.album-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.album-item { display: flex; flex-direction: column; gap: 8px; width: 100%; padding: 8px; text-align: left; cursor: pointer; }
-.album-item:hover { border-color: var(--accent); }
-.album-item img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; border-radius: 8px; background: var(--bg); }
-.album-item span { font-size: 14px; font-weight: 600; overflow-wrap: anywhere; }
-.album-arrows { gap: 8px; flex-wrap: nowrap; }
-.album-arrows .btn { width: 44px; padding: 0; font-size: 22px; line-height: 1; }
-.album-arrows span { min-width: 3.5em; text-align: center; font-variant-numeric: tabular-nums; }
-/* Horizontal swipes belong to the app here (previous/next picture), not to the browser (history swipe). */
-.album-detail { touch-action: pan-y; }
-body:has(.album-detail) { overscroll-behavior-x: none; }
-
-/* Completed picture: description and commentary (readable column, relaxed line height) */
-.picture-card .byline { margin: -8px 0 0; font-size: 14px; }
-.prose { display: flex; flex-direction: column; gap: 12px; max-width: 62ch; line-height: 1.6; }
-.prose p { margin: 0; }
-.takeaway { padding: 2px 0 2px 14px; border-left: 3px solid var(--accent); border-radius: 0; }
-.takeaway-label { display: block; margin-bottom: 2px; font-size: 13px; color: var(--muted); }
 
 .donate-qr { display: block; width: 100%; max-width: 280px; height: auto; margin: 0 auto; border-radius: 8px; }
 .donate-center { text-align: center; justify-content: center; }
