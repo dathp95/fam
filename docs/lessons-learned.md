@@ -91,3 +91,9 @@ Cách làm và các bẫy gặp phải:
 - **Nguyên nhân:** (1) `window.scrollTo(0, 0)` chạy trong `goToPos` khi danh sách cũ còn trên màn hình, rồi danh sách mới vẽ ra với vị trí cuộn cũ; (2) `time` còn của bài trước nên câu "đang phát" bị tính sai; (3) lần chạm/cuộn tay trong lúc xem thẻ chúc mừng làm tự cuộn bị tạm hoãn sang bài sau.
 - **Cách sửa:** khi đổi bài, một effect sau lần vẽ lại đặt lại tạm hoãn cuộn tay, cuộn về đầu và ẩn nút "về câu đang phát"; câu đang phát là -1 cho tới khi trình phát báo `ready`.
 - **Bài học:** thao tác cuộn/focus sau khi đổi nội dung phải đặt trong effect chạy sau render, không đặt cạnh `setState`; trạng thái "của bài trước" (time, cờ cuộn tay) phải bị vô hiệu khi đổi bài.
+
+## Chế độ xem phim: hỏi chốt trước, dùng lại dữ liệu và trình phát sẵn có
+
+- **Việc:** màn đen, mỗi lúc một câu (EN trắng, VN vàng) như phụ đề phim. Đã hỏi chốt trước: nút vào ở màn nghe, giữ câu cũ khi có khoảng lặng, theo nút EN/VN hiện có, điều khiển gồm phát/dừng, tốc độ, câu trước/sau, thoát.
+- **Cách làm:** không thêm trình phát mới; lớp phủ toàn màn hình dùng chung `player`, `active`, `prefs`. Câu giữ lại khi `active = -1` lưu theo bài (`held`) để sang bài mới không hiện nhầm câu cũ.
+- **Bài học:** tính năng "chỉ đổi cách hiển thị" nên đứng trên trạng thái đã có, không nhân đôi trạng thái phát.

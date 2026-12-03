@@ -474,6 +474,14 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
 
   const total = duration || lesson.duration
 
+  // ---- cinema mode: one sentence at a time on a black screen; a gap between sentences keeps the last one
+  const [cinema, setCinema] = useState(false)
+  const [held, setHeld] = useState({ lesson: current.lesson, idx: -1 })
+  if (held.lesson !== current.lesson) setHeld({ lesson: current.lesson, idx: -1 })
+  else if (active >= 0 && active !== held.idx) setHeld({ lesson: current.lesson, idx: active })
+  const cinemaIdx = active >= 0 ? active : held.idx
+  const cinemaSentence = cinemaIdx >= 0 ? sentences[cinemaIdx] : undefined
+
   return (
     <div className="stack listen">
       <div className="listen-prefs" role="group" aria-label={t.listen.prefsGroup}>
@@ -504,6 +512,9 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             </button>
           )
         })}
+        <button className="btn chip icon-chip" aria-label={t.listen.cinema} title={t.listen.cinema} onClick={() => setCinema(true)}>
+          <CinemaIcon />
+        </button>
         <button
           className="theme-toggle"
           aria-label={theme === 'dark' ? t.top.themeToLight : t.top.themeToDark}
@@ -562,6 +573,37 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             {t.listen.retry}
           </button>
         </p>
+      )}
+
+      {cinema && (
+        <div className="cinema" role="dialog" aria-modal="true" aria-label={t.listen.cinema}>
+          <button className="cinema-exit" aria-label={t.listen.cinemaExit} title={t.listen.cinemaExit} onClick={() => setCinema(false)}>
+            <CloseIcon />
+          </button>
+          <div className="cinema-text" onClick={toggle}>
+            {cinemaSentence && prefs.showText && <p className="cinema-en">{cinemaSentence.text}</p>}
+            {cinemaSentence && prefs.showSub && subText(cinemaSentence, subLang) && <p className="cinema-sub">{subText(cinemaSentence, subLang)}</p>}
+          </div>
+          <div className="cinema-bar">
+            <button
+              className="cinema-speed"
+              aria-label={t.listen.speedAria(formatRate(prefs.rate))}
+              title={t.listen.speed}
+              onClick={() => updatePrefs({ rate: SPEEDS[(SPEEDS.indexOf(prefs.rate) + 1) % SPEEDS.length] })}
+            >
+              {formatRate(prefs.rate)}
+            </button>
+            <button aria-label={t.listen.prevSentence} title={t.listen.prevSentence} onClick={goPrevious}>
+              <Icon d="M6 5h2v14H6zM20 5v14L9 12z" />
+            </button>
+            <button className="big" aria-label={playing ? t.listen.pause : t.listen.play} onClick={toggle}>
+              {playing ? <Icon d="M7 5h4v14H7zM13 5h4v14h-4z" /> : <Icon d="M8 5v14l11-7z" />}
+            </button>
+            <button aria-label={t.listen.nextSentence} title={t.listen.nextSentence} onClick={goNext}>
+              <Icon d="M16 5h2v14h-2zM4 5v14l11-7z" />
+            </button>
+          </div>
+        </div>
       )}
 
       <ol className="sentence-list" ref={listRef}>
@@ -762,6 +804,23 @@ function ControlButton({
     >
       {children}
     </button>
+  )
+}
+
+function CinemaIcon() {
+  return (
+    <LineIcon>
+      <rect x="3" y="5" width="18" height="14" rx="2" />
+      <path d="M7 9h10M7 15h6" />
+    </LineIcon>
+  )
+}
+
+function CloseIcon() {
+  return (
+    <LineIcon>
+      <path d="M6 6l12 12M18 6L6 18" />
+    </LineIcon>
   )
 }
 
