@@ -442,3 +442,7 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .cinema-bar button { width: 48px; height: 48px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: var(--card); color: var(--ink); font: inherit; cursor: pointer; }
 .cinema-bar button.big { width: 60px; height: 60px; border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }
 .cinema-bar .cinema-speed { width: auto; min-width: 54px; padding: 0 12px; border: 1.5px solid var(--accent); border-radius: 24px; background: transparent; color: var(--accent); font-weight: 700; font-size: 14px; }
+.cinema-shadow { padding: 0 7vw; justify-content: center; }
+.cinema-shadow i { max-width: 160px; }
+.cinema-bar button.cinema-mic.on { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }
+.cinema-bar button:disabled { opacity: 0.4; cursor: default; }

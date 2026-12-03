@@ -100,3 +100,5 @@ Cách làm và các bẫy gặp phải:
 
 - **Chỉnh lại (chế độ xem phim):** bản đầu mình chép nguyên màu trong ảnh tham khảo (nền đen, vàng chói) nên lệch phong cách app. Ảnh người dùng gửi chỉ để tham khảo bố cục, không phải bảng màu. Màn mới dùng biến của app (`--bg`, `--ink`, `--accent`, `--card`, `--line`, `--display`) nên tự theo sáng/tối và đồng bộ với các nút khác.
 - **Bài học:** ảnh mẫu từ app khác chỉ lấy ý tưởng; màu, phông, viền luôn lấy từ biến theme của FAM, không viết cứng mã màu.
+
+- **Chế độ xem phim + shadow:** thêm nút mic (bật shadow) và nút hệ số thời gian nói theo ngay trong màn đen, cùng thanh đếm ngược; dùng lại `shadow`, `waiting`, `prefs.shadowFactor` của màn nghe nên không có logic shadow thứ hai. Yêu cầu có chữ lặp/khó hiểu ("thay timer shadow"): mình hiểu là "thêm timer shadow" và nói rõ cách hiểu để người dùng sửa nếu sai.

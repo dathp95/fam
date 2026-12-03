@@ -584,7 +584,41 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             {cinemaSentence && prefs.showText && <p className="cinema-en">{cinemaSentence.text}</p>}
             {cinemaSentence && prefs.showSub && subText(cinemaSentence, subLang) && <p className="cinema-sub">{subText(cinemaSentence, subLang)}</p>}
           </div>
+          {shadow && (
+            <div className={`shadow-strip cinema-shadow${waiting ? ' waiting' : ''}`} role="status">
+              <MicIcon />
+              {waiting ? (
+                <>
+                  <span>{t.listen.shadowSay}</span>
+                  <i key={waiting.at} style={{ animationDuration: `${waiting.ms}ms` }} />
+                </>
+              ) : (
+                <span>{t.listen.shadow}</span>
+              )}
+            </div>
+          )}
           <div className="cinema-bar">
+            <button
+              className={`cinema-mic${shadow ? ' on' : ''}`}
+              aria-pressed={shadow}
+              aria-label={t.listen.shadow}
+              title={t.listen.shadow}
+              onClick={() => {
+                setShadow(!shadow)
+                userMoved()
+              }}
+            >
+              <MicIcon />
+            </button>
+            <button
+              className="cinema-speed"
+              disabled={!shadow}
+              aria-label={t.listen.shadowFactorAria(formatRate(prefs.shadowFactor))}
+              title={t.listen.shadowFactor}
+              onClick={() => updatePrefs({ shadowFactor: SHADOW_FACTORS[(SHADOW_FACTORS.indexOf(prefs.shadowFactor) + 1) % SHADOW_FACTORS.length] })}
+            >
+              {formatRate(prefs.shadowFactor)}
+            </button>
             <button
               className="cinema-speed"
               aria-label={t.listen.speedAria(formatRate(prefs.rate))}
