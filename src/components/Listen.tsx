@@ -584,59 +584,6 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             {cinemaSentence && prefs.showText && <p className="cinema-en">{cinemaSentence.text}</p>}
             {cinemaSentence && prefs.showSub && subText(cinemaSentence, subLang) && <p className="cinema-sub">{subText(cinemaSentence, subLang)}</p>}
           </div>
-          {shadow && (
-            <div className={`shadow-strip cinema-shadow${waiting ? ' waiting' : ''}`} role="status">
-              <MicIcon />
-              {waiting ? (
-                <>
-                  <span>{t.listen.shadowSay}</span>
-                  <i key={waiting.at} style={{ animationDuration: `${waiting.ms}ms` }} />
-                </>
-              ) : (
-                <span>{t.listen.shadow}</span>
-              )}
-            </div>
-          )}
-          <div className="cinema-bar">
-            <button
-              className={`cinema-mic${shadow ? ' on' : ''}`}
-              aria-pressed={shadow}
-              aria-label={t.listen.shadow}
-              title={t.listen.shadow}
-              onClick={() => {
-                setShadow(!shadow)
-                userMoved()
-              }}
-            >
-              <MicIcon />
-            </button>
-            <button
-              className="cinema-speed"
-              disabled={!shadow}
-              aria-label={t.listen.shadowFactorAria(formatRate(prefs.shadowFactor))}
-              title={t.listen.shadowFactor}
-              onClick={() => updatePrefs({ shadowFactor: SHADOW_FACTORS[(SHADOW_FACTORS.indexOf(prefs.shadowFactor) + 1) % SHADOW_FACTORS.length] })}
-            >
-              {formatRate(prefs.shadowFactor)}
-            </button>
-            <button
-              className="cinema-speed"
-              aria-label={t.listen.speedAria(formatRate(prefs.rate))}
-              title={t.listen.speed}
-              onClick={() => updatePrefs({ rate: SPEEDS[(SPEEDS.indexOf(prefs.rate) + 1) % SPEEDS.length] })}
-            >
-              {formatRate(prefs.rate)}
-            </button>
-            <button aria-label={t.listen.prevSentence} title={t.listen.prevSentence} onClick={goPrevious}>
-              <Icon d="M6 5h2v14H6zM20 5v14L9 12z" />
-            </button>
-            <button className="big" aria-label={playing ? t.listen.pause : t.listen.play} onClick={toggle}>
-              {playing ? <Icon d="M7 5h4v14H7zM13 5h4v14h-4z" /> : <Icon d="M8 5v14l11-7z" />}
-            </button>
-            <button aria-label={t.listen.nextSentence} title={t.listen.nextSentence} onClick={goNext}>
-              <Icon d="M16 5h2v14h-2zM4 5v14l11-7z" />
-            </button>
-          </div>
         </div>
       )}
 
@@ -663,7 +610,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
         </button>
       )}
 
-      <div className="listen-bar" role="group" aria-label={t.listen.controls}>
+      <div className={`listen-bar${cinema ? ' over-cinema' : ''}`} role="group" aria-label={t.listen.controls}>
         {speedOpen && (
           <SpeedMenu
             rate={prefs.rate}

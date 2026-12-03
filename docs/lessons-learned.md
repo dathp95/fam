@@ -102,3 +102,6 @@ Cách làm và các bẫy gặp phải:
 - **Bài học:** ảnh mẫu từ app khác chỉ lấy ý tưởng; màu, phông, viền luôn lấy từ biến theme của FAM, không viết cứng mã màu.
 
 - **Chế độ xem phim + shadow:** thêm nút mic (bật shadow) và nút hệ số thời gian nói theo ngay trong màn đen, cùng thanh đếm ngược; dùng lại `shadow`, `waiting`, `prefs.shadowFactor` của màn nghe nên không có logic shadow thứ hai. Yêu cầu có chữ lặp/khó hiểu ("thay timer shadow"): mình hiểu là "thêm timer shadow" và nói rõ cách hiểu để người dùng sửa nếu sai.
+
+- **Chế độ xem phim dùng đúng thanh điều khiển của màn nghe:** bản trước mình tự vẽ một thanh nút riêng (mic, hệ số, tốc độ, trước/sau), người dùng muốn giữ nguyên thanh quen thuộc (tốc độ, chế độ lặp, thanh tiến trình, hệ số shadow, mic, 5 giây, bài trước/sau). Cách sửa: không nhân đôi thanh; khi vào chế độ xem phim chính thanh `listen-bar` đó được nâng lên cố định ở đáy, trên lớp màn đen (`over-cinema`).
+- **Bài học:** muốn "giữ như màn cũ" thì dùng lại chính phần tử cũ và chỉ đổi vị trí/lớp, đừng vẽ bản mới giống giống.
