@@ -12,7 +12,7 @@ import { LESSON_SOURCES, referenceOf, type LessonSourceId } from '../lib/sources
 import type { Lesson, MediaLesson, StaticLesson } from '../lib/types.ts'
 import { matchesQuery } from '../lib/search.ts'
 import { favoritesFirst, loadFavorites, saveFavorites, toggleFolder, toggleLesson, type Favorites } from '../lib/favorites.ts'
-import { BackIcon, BookIcon, ChevronIcon, FavoriteIcon, InfoIcon, InProgressIcon, LinkIcon, SettingsIcon, SortIcon, SearchIcon, VisibilityIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PencilIcon, PlayIcon, UnlockIcon } from './icons.tsx'
+import { BackIcon, BookIcon, ChevronIcon, FavoriteIcon, InfoIcon, InProgressIcon, LinkIcon, SettingsIcon, SortIcon, SearchIcon, VisibilityIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PencilIcon, UnlockIcon } from './icons.tsx'
 
 interface Props {
   progress: Progress
@@ -974,7 +974,7 @@ function ListenCard({
             title={dictated ? `Chép tiếp (câu ${dictated.next + 1})` : 'Chép chính tả'}
             onClick={onDictate}
           >
-            <PencilIcon />
+            <PencilIcon dots={!!dictated} />
           </button>
         )}
         <button
@@ -983,7 +983,7 @@ function ListenCard({
           title={info?.position !== undefined ? 'Nghe tiếp' : 'Nghe'}
           onClick={onListen}
         >
-          {info?.position !== undefined ? <PlayIcon /> : <HeadphonesIcon />}
+          <HeadphonesIcon dots={info?.position !== undefined} />
         </button>
       </div>
       </div>

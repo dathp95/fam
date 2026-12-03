@@ -19,10 +19,20 @@ export const BackIcon = ({ size }: IconProps) => (
   </LineIcon>
 )
 
-/** Headphones: listening. */
-export const HeadphonesIcon = ({ size }: IconProps) => (
+/** Three small dots: "not finished" (inside an icon). */
+const Dots = ({ cx, cy, gap }: { cx: number; cy: number; gap: number }) => (
+  <g fill="currentColor" stroke="none">
+    {[-1, 0, 1].map((k) => (
+      <circle key={k} cx={cx + k * gap} cy={cy} r="1.4" />
+    ))}
+  </g>
+)
+
+/** Headphones: listening. With `dots` there are three dots between the ear cups: a lesson heard halfway. */
+export const HeadphonesIcon = ({ size, dots = false }: IconProps & { dots?: boolean }) => (
   <LineIcon size={size}>
     <path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3" />
+    {dots && <Dots cx={12} cy={17} gap={2.2} />}
   </LineIcon>
 )
 
@@ -170,10 +180,11 @@ export const PlayingIcon = ({ size = 24 }: IconProps) => (
 )
 
 /** Pencil: dictation ("chép chính tả"). */
-export const PencilIcon = ({ size }: IconProps) => (
+export const PencilIcon = ({ size, dots = false }: IconProps & { dots?: boolean }) => (
   <LineIcon size={size}>
     <path d="M4 20h4L19 9a2.8 2.8 0 0 0-4-4L4 16z" />
     <path d="M13.5 6.5l4 4" />
+    {dots && <Dots cx={17} cy={19.5} gap={2.6} />}
   </LineIcon>
 )
 
