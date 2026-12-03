@@ -160,7 +160,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     specialRef.current = next
     if (hasSteps(next)) goToStep(0, next)
     else {
-      setStepView(null)
+      setStepView(next === 'F' ? viewOfStep(1) : null) // F always shows EN + VN; the normal mode goes back to the learner's switches
       setStep(0)
       if (hasSteps(special)) {
         userMoved()
@@ -718,7 +718,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
               aria-pressed={showEn}
               aria-label={t.listen.subEnglish}
               title={t.listen.subEnglish}
-              onClick={() => (stepView ? setStepView({ ...stepView, en: !stepView.en }) : updatePrefs({ showText: !prefs.showText }))}
+              disabled={special !== 'none'}
+              onClick={() => updatePrefs({ showText: !prefs.showText })}
             >
               EN
             </button>
@@ -731,10 +732,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
                   aria-pressed={on}
                   aria-label={t.listen.sub(t.listen.langLabel(code, subLabel(code)))}
                   title={t.listen.sub(t.listen.langLabel(code, subLabel(code)))}
-                  onClick={() => {
-                    if (stepView) setStepView({ ...stepView, vi: !stepView.vi })
-                    else updatePrefs(on ? { showSub: false } : { subLang: code, showSub: true })
-                  }}
+                  disabled={special !== 'none'}
+                  onClick={() => updatePrefs(on ? { showSub: false } : { subLang: code, showSub: true })}
                 >
                   {subShort(code)}
                 </button>

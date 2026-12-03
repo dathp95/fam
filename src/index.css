@@ -455,3 +455,5 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
   .cinema-logo.paused { animation-play-state: paused; } /* stops where it is, no jump back */
 }
 @keyframes cinema-spin { to { transform: rotate(360deg); } }
+/* EN / VN are locked while F, A or M runs: they only show what the step displays, so they must not look dimmed */
+.cinema-top .btn.chip:disabled { opacity: 1; cursor: default; }
