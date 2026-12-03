@@ -28,27 +28,3 @@ export function parseMusic(raw: unknown): MusicTrack[] {
 export function pickTrack(last: number, count: number): number {
   return count <= 0 ? -1 : (last + 1) % count
 }
-
-export const MUSIC_VOLUME_KEY = 'fam.music.volume'
-export const DEFAULT_MUSIC_VOLUME = 1
-
-export function parseMusicVolume(raw: unknown): number {
-  const n = typeof raw === 'string' ? Number(raw) : typeof raw === 'number' ? raw : NaN
-  return Number.isFinite(n) ? Math.min(1, Math.max(0, n)) : DEFAULT_MUSIC_VOLUME
-}
-
-export function loadMusicVolume(): number {
-  try {
-    return parseMusicVolume(localStorage.getItem(MUSIC_VOLUME_KEY))
-  } catch {
-    return DEFAULT_MUSIC_VOLUME
-  }
-}
-
-export function saveMusicVolume(volume: number): void {
-  try {
-    localStorage.setItem(MUSIC_VOLUME_KEY, String(volume))
-  } catch {
-    /* private mode: the volume just is not kept */
-  }
-}
