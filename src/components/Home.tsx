@@ -103,20 +103,14 @@ export function Home({
   // The Nghe tab and the Gần đây tab each have their own bar and their own text.
   const [listenOpen, setListenOpen] = useKept('home.listenOpen', false)
   const [query, setQuery] = useKept('home.query', '')
-  const [recentOpen, setRecentOpen] = useKept('home.recentOpen', false)
-  const [recentQuery, setRecentQuery] = useKept('home.recentQuery', '')
   // Sorting by the lesson's place in the series (Nghe: null = the list's own order) or listened (Gần đây: newest first until changed).
   const [listenSort, setListenSort] = useKept<SortOrder | null>('home.listenSort', null)
-  const [recentSort, setRecentSort] = useKept<SortOrder>('home.recentSort', 'newest')
   // The gear under the tabs opens sort | search (select is always beside it); each of the two tabs has its own.
   const [listenTools, setListenTools] = useKept('home.listenTools', false)
   // Only the lessons marked as favourite (a star in the tools of each tab).
   const [listenFav, setListenFav] = useKept('home.listenFav', false)
-  const [recentFav, setRecentFav] = useKept('home.recentFav', false)
   // Only the lessons listened to halfway (there is a place to continue from).
   const [listenHalf, setListenHalf] = useKept('home.listenHalf', false)
-  const [recentHalf, setRecentHalf] = useKept('home.recentHalf', false)
-  const [recentTools, setRecentTools] = useKept('home.recentTools', false)
   const [newFolder, setNewFolder] = useState('')
   const [newFolderPassword, setNewFolderPassword] = useState('')
   const [newFolderError, setNewFolderError] = useState('')
@@ -376,12 +370,10 @@ export function Home({
   const listenable: (StaticLesson | MediaLesson)[] = [...(dictation ? orderedLessons(catalog?.lessons ?? []) : levels.flatMap((g) => g.lessons)), ...shownMine]
   const canSearch = !dictation && catalog !== null && catalog.lessons.length > 3
   const listenSearch = searchUi(listenOpen, query, setListenOpen, setQuery)
-  const recentSearch = searchUi(recentOpen, recentQuery, setRecentOpen, setRecentQuery)
-  const recent = recentLessons<StaticLesson | MediaLesson>([...openLessons(catalog?.lessons ?? [], defs, unlocked), ...userLessons], progress.listens, recentSort)
-  const shownRecent = recent.filter((l) => matchesQuery(recentQuery, l.title) && (!recentFav || favorites.lessons.includes(l.id)) && (!recentHalf || isHalfway(l.id)))
+  const recent = recentLessons<StaticLesson | MediaLesson>([...openLessons(catalog?.lessons ?? [], defs, unlocked), ...userLessons], progress.listens)
   // The Nghe tab and the Gần đây tab each have their own selection, like their own search.
   const listenSelect = selectUi(listenable, selecting, setSelecting, selected, setSelected, onListenMany)
-  const recentSelect = selectUi(shownRecent, recentSelecting, setRecentSelecting, recentSelected, setRecentSelected, onListenMany)
+  const recentSelect = selectUi(recent, recentSelecting, setRecentSelecting, recentSelected, setRecentSelected, onListenMany)
 
 
   return (
@@ -619,24 +611,13 @@ export function Home({
 
         {tab === 'recent' && (
           <>
-            {(canSearch || recent.length > 1 || recentFav || recentHalf) && (
+            {recent.length > 1 && (
               <div className="home-tools">
-              <div className="row tools-row">
-                {recent.length > 1 && recentSelect.button}
-                <ToolsButton open={recentTools} active={recentSort === 'oldest' || recentFav || recentHalf} onClick={() => setRecentTools(!recentTools)} />
-                {recentTools && <FavoriteFilter on={recentFav} onClick={() => setRecentFav(!recentFav)} />}
-                {recentTools && <HalfwayFilter on={recentHalf} onClick={() => setRecentHalf(!recentHalf)} />}
-                {recentTools && recent.length > 1 && <SortButton order={recentSort} pressed={recentSort === 'oldest'} onClick={() => setRecentSort(recentSort === 'newest' ? 'oldest' : 'newest')} />}
-                {recentTools && canSearch && recentSearch.button}
-              </div>
-              {canSearch && recentOpen && recentSearch.bar}
+                <div className="row tools-row">{recentSelect.button}</div>
               </div>
             )}
             {recent.length === 0 && <p className="muted">Bạn chưa nghe bài nào. Chọn một bài ở tab "Nghe" để bắt đầu.</p>}
-            {recent.length > 0 && shownRecent.length === 0 && (
-              <p className="muted">{recentHalf ? 'Không có bài nào đang nghe dở trong danh sách này.' : recentFav ? 'Chưa có bài yêu thích nào khớp trong danh sách này.' : `Không tìm thấy bài nào với "${recentQuery.trim()}".`}</p>
-            )}
-            {shownRecent.map((l) => (
+            {recent.map((l) => (
               <ListenCard
                 key={l.id}
                 lesson={l}
