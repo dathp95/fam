@@ -479,13 +479,19 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   // The close button shows for a second when the mode opens, then hides; a tap on the screen brings it back.
   const [exitShown, setExitShown] = useState(0) // counts the "show" requests: each one restarts the timer
   const [exitVisible, setExitVisible] = useState(false)
+  const [barVisible, setBarVisible] = useState(false) // the control bar stays a second longer than the close button
   useEffect(() => {
     if (!cinema) return
-    const show = window.setTimeout(() => setExitVisible(true), 0)
+    const show = window.setTimeout(() => {
+      setExitVisible(true)
+      setBarVisible(true)
+    }, 0)
     const hide = window.setTimeout(() => setExitVisible(false), 1000)
+    const hideBar = window.setTimeout(() => setBarVisible(false), 2000)
     return () => {
       window.clearTimeout(show)
       window.clearTimeout(hide)
+      window.clearTimeout(hideBar)
     }
   }, [cinema, exitShown])
   const [held, setHeld] = useState({ lesson: current.lesson, idx: -1 })
@@ -626,7 +632,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       )}
 
       <div
-        className={`listen-bar${cinema ? ' over-cinema' : ''}${cinema && !exitVisible && !speedOpen && !shadowOpen ? ' faded' : ''}`}
+        className={`listen-bar${cinema ? ' over-cinema' : ''}${cinema && !barVisible && !speedOpen && !shadowOpen ? ' faded' : ''}`}
         role="group"
         aria-label={t.listen.controls}
         onClick={() => cinema && setExitShown((n) => n + 1)}

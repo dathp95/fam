@@ -109,3 +109,5 @@ Cách làm và các bẫy gặp phải:
 - **Nút thoát chế độ xem phim tự ẩn:** hiện 1 giây khi vào rồi ẩn, chạm màn hình thì hiện lại 1 giây (như trình xem video). Dùng bộ đếm yêu cầu `exitShown` làm khóa của effect để mỗi lần chạm tự đặt lại hẹn giờ. Vì chạm giờ dành cho việc gọi nút thoát, mình bỏ việc "chạm chữ để phát/dừng" để khỏi dừng nhầm; phát/dừng đã có ở thanh dưới. Nút ẩn vẫn phải tắt `pointer-events` và `tabIndex` để không bấm trúng khi vô hình.
 
 - **Thanh điều khiển dưới cũng tự ẩn trong chế độ xem phim:** dùng chung cơ chế với nút X (`exitVisible`): hiện 1 giây rồi ẩn, chạm màn hình thì hiện lại, bấm vào thanh cũng gia hạn. Thanh không ẩn khi menu tốc độ/shadow đang mở (ẩn lúc đó thì menu biến mất giữa chừng). Dùng `visibility:hidden` để nút ẩn không bấm được và không nhận Tab.
+
+- **Hai thời gian hiện khác nhau:** nút X hiện 1 giây, thanh điều khiển dưới hiện 2 giây (bấm vào thanh 2 giây là đủ để chọn nút). Mỗi phần tử có cờ hiện riêng (`exitVisible`, `barVisible`) nhưng chung một hẹn giờ khởi động lại bằng `exitShown`; đừng dùng chung một cờ khi thời gian khác nhau.
