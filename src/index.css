@@ -448,3 +448,5 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .cinema-music { position: absolute; top: calc(10px + env(safe-area-inset-top)); left: 12px; width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: var(--card); color: var(--ink); cursor: pointer; opacity: 0; pointer-events: none; transition: opacity 0.25s; }
 .cinema-music.shown { opacity: 1; pointer-events: auto; }
 .cinema-music[aria-pressed='true'] { border-color: var(--accent); color: var(--accent); }
+.cinema-volume { position: absolute; top: calc(62px + env(safe-area-inset-top)); left: 12px; z-index: 2; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+.cinema-volume input { width: 150px; accent-color: var(--accent); }

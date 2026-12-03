@@ -19,7 +19,7 @@ import {
   type ListenPrefs,
 } from '../lib/listen.ts'
 import { afterEnd, type AfterEnd, makeOrder, modeFor, modeOf, nextMode, positionOf, settingsOf, stepPosition } from '../lib/playlist.ts'
-import { nextTrack, parseMusic, type MusicTrack } from '../lib/music.ts'
+import { loadMusicVolume, parseMusic, pickTrack, saveMusicVolume, type MusicTrack } from '../lib/music.ts'
 import { shadowPauseMs, shadowStep } from '../lib/shadow.ts'
 import { availableSubLangs, subLabel, subShort, subText } from '../lib/subtitles.ts'
 import { BackIcon, LineIcon } from './icons.tsx'
@@ -507,6 +507,24 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   // Background music (instrumental, already quiet in the file): only in cinema mode, only while the lesson plays.
   const [tracks, setTracks] = useState<MusicTrack[]>([])
   const [music, setMusic] = useState(-1)
+  const lastTrack = useRef(-1)
+  const [volume, setVolume] = useState(loadMusicVolume)
+  const [volOpen, setVolOpen] = useState(false) // opened by holding the music button
+  const holdTimer = useRef(0)
+  const held_ = useRef(false)
+  const volTimer = useRef(0)
+  const keepVolOpen = () => {
+    window.clearTimeout(volTimer.current)
+    volTimer.current = window.setTimeout(() => setVolOpen(false), 3500)
+  }
+  useEffect(() => {
+    if (!volOpen) return
+    const away = (e: Event) => {
+      if (!(e.target as HTMLElement).closest?.('.cinema-music, .cinema-volume')) setVolOpen(false)
+    }
+    document.addEventListener('pointerdown', away)
+    return () => document.removeEventListener('pointerdown', away)
+  }, [volOpen])
   const musicEl = useRef<HTMLAudioElement | null>(null)
   useEffect(() => {
     if (!cinema || tracks.length > 0) return
@@ -527,11 +545,12 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     }
     const el = musicEl.current ?? (musicEl.current = new Audio())
     el.loop = true
+    el.volume = volume // iOS ignores this (the file is already quiet there)
     const url = assetUrl(`music/${track.file}`)
     if (!el.src.endsWith(url)) el.src = url
     if (playing) void el.play().catch(() => {})
     else el.pause()
-  }, [track, playing])
+  }, [track, playing, volume])
   useEffect(() => () => musicEl.current?.pause(), [])
   const [held, setHeld] = useState({ lesson: current.lesson, idx: -1 })
   if (held.lesson !== current.lesson) setHeld({ lesson: current.lesson, idx: -1 })
@@ -571,6 +590,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
         })}
         <button className="btn chip icon-chip" aria-label={t.listen.cinema} title={t.listen.cinema} onClick={() => {
             setCinema(true)
+            setVolOpen(false)
             setExitShown((n) => n + 1)
           }}>
           <CinemaIcon />
@@ -642,15 +662,58 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
           </button>
           {tracks.length > 0 && (
             <button
-              className={`cinema-music${exitVisible ? ' shown' : ''}`}
-              tabIndex={exitVisible ? 0 : -1}
+              className={`cinema-music${exitVisible || volOpen ? ' shown' : ''}`}
+              tabIndex={exitVisible || volOpen ? 0 : -1}
               aria-pressed={music >= 0}
               aria-label={track ? t.listen.music(track.title) : t.listen.musicOff}
               title={track ? `${t.listen.music(track.title)}${track.credit ? ` · ${track.credit}` : ''}` : t.listen.musicOff}
-              onClick={() => setMusic((m) => nextTrack(m, tracks.length))}
+              onPointerDown={() => {
+                held_.current = false
+                window.clearTimeout(holdTimer.current)
+                holdTimer.current = window.setTimeout(() => {
+                  held_.current = true
+                  setVolOpen(true)
+                  keepVolOpen()
+                }, 450)
+              }}
+              onPointerUp={() => window.clearTimeout(holdTimer.current)}
+              onPointerLeave={() => window.clearTimeout(holdTimer.current)}
+              onPointerCancel={() => window.clearTimeout(holdTimer.current)}
+              onContextMenu={(e) => e.preventDefault()}
+              onClick={() => {
+                if (held_.current) {
+                  held_.current = false // the hold opened the volume: it is not a tap
+                  return
+                }
+                setVolOpen(false)
+                if (music >= 0) setMusic(-1)
+                else {
+                  const next = pickTrack(lastTrack.current, tracks.length)
+                  lastTrack.current = next
+                  setMusic(next)
+                }
+              }}
             >
               <MusicIcon />
             </button>
+          )}
+          {volOpen && (
+            <div className="cinema-volume">
+              <input
+                type="range"
+                min={0}
+                max={1}
+                step={0.05}
+                value={volume}
+                aria-label={t.listen.musicVolume}
+                onChange={(e) => {
+                  const v = Number(e.target.value)
+                  setVolume(v)
+                  saveMusicVolume(v)
+                  keepVolOpen()
+                }}
+              />
+            </div>
           )}
           <div className="cinema-text">
             {cinemaSentence && prefs.showText && <p className="cinema-en">{cinemaSentence.text}</p>}

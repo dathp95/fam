@@ -24,8 +24,31 @@ export function parseMusic(raw: unknown): MusicTrack[] {
   return out
 }
 
-/** The track after `current` (-1 = off): 0, 1, ... last, then off again. */
-export function nextTrack(current: number, count: number): number {
-  if (count <= 0) return -1
-  return current + 1 >= count ? -1 : current + 1
+/** The track to play when the music is turned on: the one after the last played, so each turn-on is a new track. */
+export function pickTrack(last: number, count: number): number {
+  return count <= 0 ? -1 : (last + 1) % count
+}
+
+export const MUSIC_VOLUME_KEY = 'fam.music.volume'
+export const DEFAULT_MUSIC_VOLUME = 1
+
+export function parseMusicVolume(raw: unknown): number {
+  const n = typeof raw === 'string' ? Number(raw) : typeof raw === 'number' ? raw : NaN
+  return Number.isFinite(n) ? Math.min(1, Math.max(0, n)) : DEFAULT_MUSIC_VOLUME
+}
+
+export function loadMusicVolume(): number {
+  try {
+    return parseMusicVolume(localStorage.getItem(MUSIC_VOLUME_KEY))
+  } catch {
+    return DEFAULT_MUSIC_VOLUME
+  }
+}
+
+export function saveMusicVolume(volume: number): void {
+  try {
+    localStorage.setItem(MUSIC_VOLUME_KEY, String(volume))
+  } catch {
+    /* private mode: the volume just is not kept */
+  }
 }

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { nextTrack, parseMusic } from './music.ts'
+import { parseMusic, parseMusicVolume, pickTrack } from './music.ts'
 
 describe('parseMusic', () => {
   it('keeps good entries and drops bad ones', () => {
@@ -19,11 +19,21 @@ describe('parseMusic', () => {
   })
 })
 
-describe('nextTrack', () => {
-  it('cycles off, 0, 1, off', () => {
-    expect(nextTrack(-1, 2)).toBe(0)
-    expect(nextTrack(0, 2)).toBe(1)
-    expect(nextTrack(1, 2)).toBe(-1)
-    expect(nextTrack(-1, 0)).toBe(-1)
+describe('pickTrack', () => {
+  it('goes to the next track each time and wraps around', () => {
+    expect(pickTrack(-1, 2)).toBe(0)
+    expect(pickTrack(0, 2)).toBe(1)
+    expect(pickTrack(1, 2)).toBe(0)
+    expect(pickTrack(-1, 0)).toBe(-1)
+  })
+})
+
+describe('parseMusicVolume', () => {
+  it('clamps to 0..1 and falls back to full volume', () => {
+    expect(parseMusicVolume('0.4')).toBe(0.4)
+    expect(parseMusicVolume('7')).toBe(1)
+    expect(parseMusicVolume(-1)).toBe(0)
+    expect(parseMusicVolume(null)).toBe(1)
+    expect(parseMusicVolume('abc')).toBe(1)
   })
 })
