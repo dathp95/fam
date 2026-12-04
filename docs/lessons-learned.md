@@ -208,3 +208,6 @@ Cách làm và các bẫy gặp phải:
 
 - **Sửa lại phạm vi: "cùng cỡ chữ" chỉ áp dụng khi chỉ hiện EN:** người dùng chỉ muốn đổi hiệu ứng ở lượt chỉ EN; lượt EN+VN giữ như cũ (câu đang phát to, hai câu bên thu nhỏ 0,72, câu xa ẩn). Mình đã áp dụng cho cả hai lượt vì hiểu "tất cả" quá rộng. Giờ danh sách có thêm class `with-sub` khi đang hiện VN, chỉ class này mới có thu nhỏ.
 - **Bài học:** khi yêu cầu chỉnh một hiệu ứng mà đang có nhiều trạng thái dùng chung, hỏi/đoán phạm vi hẹp nhất và chỉ đổi trạng thái được nhắc tới; ví dụ ảnh người dùng gửi kèm thường cho biết trạng thái nào.
+
+- **Chỉ hiện sub VN thì chữ quá nhỏ:** cỡ chữ VN được đặt nhỏ hơn EN vì nó là dòng phụ dưới EN, nhưng khi EN tắt thì VN là chữ chính. Thêm class `vi-only` (khi tắt EN, bật VN) để VN dùng đúng cỡ chữ của EN; vẫn nằm trong vòng thu nhỏ `--cinema-scale` nên câu dài/xoay ngang vẫn vừa khung.
+- **Bài học:** cỡ chữ phải theo vai trò hiện tại của dòng (chính/phụ), không gắn cứng theo ngôn ngữ.

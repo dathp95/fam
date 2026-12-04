@@ -814,7 +814,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
               <CloseIcon />
             </button>
           </div>
-          <div className="cinema-text" ref={textRef}>
+          <div className={`cinema-text${!showEn && showVi ? ' vi-only' : ''}`} ref={textRef}>
             {flowing ? (
               // F / A / M with English: the sentences drift past, the one playing in the middle, bright, with its neighbours dim.
               <div className="cinema-viewport" ref={viewportRef}>
