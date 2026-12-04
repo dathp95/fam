@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { countsListen, hasSteps, isShadowStep, lastStep, viewOfStep } from './cinemaModes.ts'
+import { countsListen, hasSteps, isShadowStep, lastStep, stepKind, viewOfStep } from './cinemaModes.ts'
 
 describe('cinema special modes', () => {
   it('F has three steps, A four and M five', () => {
@@ -41,5 +41,13 @@ describe('cinema special modes', () => {
   it('only the normal mode counts a listen', () => {
     expect(countsListen('none')).toBe(true)
     expect(['F', 'A', 'M'].some((m) => countsListen(m as 'F'))).toBe(false)
+  })
+})
+
+describe('stepKind', () => {
+  it('names each step of F, A and M', () => {
+    expect([0, 1, 2].map((n) => stepKind('F', n))).toEqual(['en', 'both', 'vi'])
+    expect([0, 1, 2, 3].map((n) => stepKind('A', n))).toEqual(['en', 'both', 'vi', 'none'])
+    expect([0, 1, 2, 3, 4].map((n) => stepKind('M', n))).toEqual(['en', 'both', 'vi', 'shadow', 'none'])
   })
 })

@@ -490,3 +490,14 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .cinema-logo-wrap { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; }
 .cinema-logo-wrap .cinema-logo { align-self: auto; }
 .cinema-line .cinema-sub { margin-top: 0.3em; }
+
+/* The caption of a F / A / M round: covers the sentences for 2 s before the lesson plays */
+.cinema-caption { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.6em; padding: 0 8vw; text-align: center; background: var(--bg); }
+.cinema-caption p { margin: 0; }
+.cinema-caption-title { font-family: var(--body); font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink); opacity: 0.6; }
+.cinema-caption-step { font-family: var(--display); font-weight: 700; font-size: clamp(22px, min(7vw, 8vh), 40px); line-height: 1.25; color: var(--ink); }
+.cinema-caption-count { font-family: var(--body); font-weight: 600; font-size: 16px; color: var(--accent); }
+@media (prefers-reduced-motion: no-preference) {
+  .cinema-caption { animation: cinema-caption-in 0.35s ease both; }
+  @keyframes cinema-caption-in { from { opacity: 0; } to { opacity: 1; } }
+}

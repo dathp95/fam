@@ -19,7 +19,7 @@ import {
   type ListenPrefs,
 } from '../lib/listen.ts'
 import { afterEnd, type AfterEnd, makeOrder, modeFor, modeOf, nextMode, positionOf, settingsOf, stepPosition } from '../lib/playlist.ts'
-import { countsListen, hasSteps, isShadowStep, lastStep, viewOfStep, type SpecialMode, type StepView } from '../lib/cinemaModes.ts'
+import { countsListen, hasSteps, isShadowStep, lastStep, stepKind, viewOfStep, type SpecialMode, type StepView } from '../lib/cinemaModes.ts'
 import { parseMusic, pickTrack, type MusicTrack } from '../lib/music.ts'
 import { shadowPauseMs, shadowStep } from '../lib/shadow.ts'
 import { availableSubLangs, subLabel, subShort, subText } from '../lib/subtitles.ts'
@@ -68,6 +68,8 @@ const reducedMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce
 
 /** The page is hidden (the screen is off or another app is in front): there is nobody to watch a card or wait for. */
 const inBackground = (): boolean => document.visibilityState === 'hidden'
+/** How long the caption of a F / A / M round stays before the lesson plays. */
+const CAPTION_MS = 2000
 
 export function Listen({ queue, index, source, startAt, resolveSource, onFinished, onPosition, onBack, theme, onToggleTheme, celebrating }: Props) {
   const { m: t } = useLang()
@@ -141,16 +143,38 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   const onEnded = useCallback(() => queueHandlers.current.onEnded(), [])
   const player = useListenPlayer(current.source, { rate: prefs.rate, startAt: current.startAt, autoPlay: current.autoPlay, onSave: save, onEnded })
   const { time, duration, playing, handOff } = player
+  const playRef = useRef(player.play)
+  useEffect(() => {
+    playRef.current = player.play
+  }, [player.play])
 
   // ---- cinema special modes
   const shadowBefore = useRef(false)
+  const [caption, setCaption] = useState<{ mode: SpecialMode; step: number } | null>(null)
+  const captionTimer = useRef(0)
+  useEffect(() => () => window.clearTimeout(captionTimer.current), [])
+  /** The caption of the method (which subtitles this round has) is shown for CAPTION_MS, then `then` starts the audio. */
+  const showCaption = useCallback((n: number, mode: SpecialMode, then: () => void) => {
+    window.clearTimeout(captionTimer.current)
+    setCaption({ mode, step: n })
+    captionTimer.current = window.setTimeout(() => {
+      setCaption(null)
+      then()
+    }, CAPTION_MS)
+  }, [])
   /** Show step `n` of A / M and play the lesson again from its start. */
   function goToStep(n: number, mode: SpecialMode) {
     setStep(n)
     setStepView(viewOfStep(mode, n))
     setShadow(isShadowStep(mode, n))
     userMoved()
-    player.playFrom(0)
+    if (inBackground()) {
+      player.playFrom(0) // nobody sees the caption, and a page that is not playing is suspended soon
+      return
+    }
+    player.pause()
+    player.seek(0)
+    showCaption(n, mode, () => player.play())
   }
   /** The last step of A / M is over: a list goes on with the next lesson, whose steps start from the first one; a single lesson stops. */
   function endCycle() {
@@ -160,7 +184,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       setStep(0)
       setStepView(viewOfStep(special, 0))
       setShadow(false)
-      void goToPos(next.pos, order)
+      void goToPos(next.pos, order, true)
     }
   }
   /** F / A / M button: pressing the active one goes back to the normal mode. */
@@ -171,6 +195,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     specialRef.current = next
     if (hasSteps(next)) goToStep(0, next)
     else {
+      window.clearTimeout(captionTimer.current)
+      setCaption(null)
       setStepView(null) // the normal mode goes back to the learner's switches
       setStep(0)
       if (hasSteps(special)) {
@@ -193,7 +219,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
 
   /** Move to the lesson at `newPos` in the play order and start it. */
   const goToPos = useCallback(
-    async (newPos: number, newOrder: number[]) => {
+    async (newPos: number, newOrder: number[], captioned = false) => {
       const next = queue[newOrder[newPos]]
       if (!next) return
       // Screen off: start the next lesson's audio right now, inside the "ended" event (see handOff).
@@ -208,10 +234,13 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       setPos(newPos)
       setRevealed(new Set())
       userMoved() // no pause carries over to the next lesson
-      setCurrent({ lesson: next, source: src, startAt: 0, autoPlay: true })
+      // F / A / M: the next lesson waits for the caption of its first round (not when the screen is off).
+      const hold = captioned && !inBackground()
+      if (hold) showCaption(0, specialRef.current, () => playRef.current())
+      setCurrent({ lesson: next, source: src, startAt: 0, autoPlay: !hold })
       window.scrollTo(0, 0)
     },
-    [queue, resolveSource, userMoved, handOff, t],
+    [queue, resolveSource, userMoved, handOff, t, showCaption],
   )
 
   useEffect(() => {
@@ -818,6 +847,15 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
               <CloseIcon />
             </button>
           </div>
+          {caption && (
+            <div className="cinema-caption" key={`${caption.mode}${caption.step}`} role="status">
+              <p className="cinema-caption-title">{t.listen.method}</p>
+              <p className="cinema-caption-step">{t.listen.methodStep[stepKind(caption.mode, caption.step)]}</p>
+              <p className="cinema-caption-count">
+                {caption.mode} · {t.listen.methodCount(caption.step + 1, lastStep(caption.mode) + 1)}
+              </p>
+            </div>
+          )}
           <div className={`cinema-text${!showEn && showVi ? ' vi-only' : ''}`} ref={textRef}>
             {flowing ? (
               // F / A / M with English: the sentences drift past, the one playing in the middle, bright, with its neighbours dim.

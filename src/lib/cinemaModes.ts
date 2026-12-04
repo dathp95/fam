@@ -35,3 +35,12 @@ export const isShadowStep = (mode: SpecialMode, step: number): boolean => mode =
 
 /** Every special mode leaves the listen counter and the XP alone. */
 export const countsListen = (mode: SpecialMode): boolean => mode === 'none'
+
+/** What one step is, for the caption shown before it starts. */
+export type StepKind = 'en' | 'both' | 'vi' | 'shadow' | 'none'
+
+export const stepKind = (mode: SpecialMode, step: number): StepKind => {
+  if (isShadowStep(mode, step)) return 'shadow'
+  const v = viewOfStep(mode, step)
+  return v.en && v.vi ? 'both' : v.en ? 'en' : v.vi ? 'vi' : 'none'
+}

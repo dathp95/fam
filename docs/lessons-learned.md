@@ -225,3 +225,11 @@ Cách làm và các bẫy gặp phải:
 
 - **Câu trôi chỉ hiện 3 câu, giãn cách rộng hơn:** màn dọc cao nên các câu xa (mờ 16%) cũng lọt vào khung, nhìn rối. Câu xa giờ ẩn hẳn (`opacity: 0; visibility: hidden`) nên chỉ còn câu trước, đang phát, kế tiếp; khoảng đệm mỗi dòng tăng từ 0,45em lên 0,8em. Vòng thu nhỏ chữ đã đo đúng khối ba câu nên vẫn vừa khung.
 - **Bài học:** hiệu ứng "mờ dần theo khoảng cách" tùy vào độ cao màn hình; người dùng nói "3 câu" thì cắt cứng ở 3 chứ không dựa vào khung cắt.
+
+## F / A / M: chú thích trước mỗi lượt
+
+- **Yêu cầu:** mỗi lần chuyển lượt ở F / A / M hiện chú thích "Phương pháp luyện nghe của FAM: nghe với sub EN / EN+VN / VN / Shadow...", khoảng 2 giây trước khi chạy bài.
+- **Cách làm:** `goToStep` không phát ngay nữa: tạm dừng, tua về 0, hiện lớp phủ `.cinema-caption` (tiêu đề, tên lượt, "A · Lần 2/4"), hẹn giờ `CAPTION_MS = 2000` rồi mới `play()`. Bài kế tiếp trong danh sách cũng chờ chú thích của lượt 1 (`goToPos(..., captioned)` đặt `autoPlay: false`). Tên lượt lấy từ `stepKind(mode, step)` trong `cinemaModes.ts` (có test). Thoát F/A/M thì hủy hẹn giờ và chú thích.
+- **Ngoại lệ:** khi tắt màn hình (`inBackground()`) không chờ, phát luôn vì iOS treo trang không phát và hẹn giờ có thể không chạy.
+- **Lint:** khai báo hàm `showCaption` bằng `function` làm cảnh báo `react(purity)` ở `Date.now` của shadow (trình biên dịch React suy sai chuỗi gọi); đổi thành `useCallback` đặt trước `goToStep` thì hết.
+- **Kiểm:** Chrome không đầu: chú thích hiện đúng chữ ở lượt 1 và 2, mất sau ~2 giây. Chrome không đầu không tự phát âm thanh nên chưa thấy được âm thanh bắt đầu sau chú thích; chưa thử trên iPhone. Nhạc nền cũng tạm dừng trong 2 giây đó vì nó chỉ phát khi bài đang phát.
