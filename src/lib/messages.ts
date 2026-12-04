@@ -665,7 +665,7 @@ const en: typeof vi = {
           'Shadowing: after each sentence the app pauses so you can say it aloud; set the time to speak on the control bar. A finished listen earns points, and shadowing earns more.',
           'Instrumental background music: press the music icon to turn it on or off (each time a random track).',
           'Offline listening: turn on "Download starred lessons and folders ahead" in the About screen and starred lessons and folders download while the app is open; a full circle with a tick next to the star means they are ready.',
-          'Offline listening: while you play a list, the app downloads the other lessons in the background (see the status after each folder's lesson count). A green circle with a tick means the whole folder plays with no network; downloading on mobile data uses your data plan.',
+          'Offline listening: while you play a list, the app downloads the other lessons in the background (see the status after the lesson count of each folder). A green circle with a tick means the whole folder plays with no network; downloading on mobile data uses your data plan.',
         ],
       },
       {
