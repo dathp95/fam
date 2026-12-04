@@ -222,3 +222,6 @@ Cách làm và các bẫy gặp phải:
 - **Cách sửa:** nút luôn hiện. Lần bấm bật nhạc mà chưa có danh sách thì đọc lại rồi mới phát; đọc lỗi thì lần bấm sau đọc tiếp.
 - **Phát ngẫu nhiên:** `pickTrack(last, count, random)` chọn bài ngẫu nhiên, không trùng bài vừa phát (trừ khi chỉ có một bài); test bơm `random` để kiểm.
 - **Bài học:** nút điều khiển không được phụ thuộc vào một lần tải mạng đã có thể thất bại; luôn hiện và tải lại khi người dùng bấm. Chưa thử trên iPhone thật.
+
+- **Câu trôi chỉ hiện 3 câu, giãn cách rộng hơn:** màn dọc cao nên các câu xa (mờ 16%) cũng lọt vào khung, nhìn rối. Câu xa giờ ẩn hẳn (`opacity: 0; visibility: hidden`) nên chỉ còn câu trước, đang phát, kế tiếp; khoảng đệm mỗi dòng tăng từ 0,45em lên 0,8em. Vòng thu nhỏ chữ đã đo đúng khối ba câu nên vẫn vừa khung.
+- **Bài học:** hiệu ứng "mờ dần theo khoảng cách" tùy vào độ cao màn hình; người dùng nói "3 câu" thì cắt cứng ở 3 chứ không dựa vào khung cắt.

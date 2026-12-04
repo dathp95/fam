@@ -482,9 +482,9 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
   .cinema-line { transition: opacity 0.6s ease; }
   .cinema-line .cinema-sub { transition: opacity 0.5s ease; }
 }
-.cinema-line { padding: 0.45em 0; transform-origin: center; }
+.cinema-line { padding: 0.8em 0; transform-origin: center; }
 .cinema-line.near { opacity: 0.38; }
-.cinema-line.far { opacity: 0.16; }
+.cinema-line.far { opacity: 0; visibility: hidden; }
 .cinema-line:not(.now) .cinema-sub { opacity: 0; }
 /* The turning logo sits in the middle of the whole phone, not of the space between the bars */
 .cinema-logo-wrap { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; }
