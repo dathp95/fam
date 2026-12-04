@@ -2,10 +2,9 @@ import { useMemo, useState, type FormEvent, type ReactNode } from 'react'
 import { useKept } from '../hooks/useKept.ts'
 import { useLang } from '../hooks/useLang.ts'
 import { useCachedAudio } from '../hooks/useCachedAudio.ts'
-import { useFavoriteOffline } from '../hooks/useFavoriteOffline.ts'
+import { useDownloads } from '../hooks/useDownloads.ts'
 import { useOfflineMusic } from '../hooks/useOfflineMusic.ts'
 import { OfflineRing } from './OfflineRing.tsx'
-import { favoriteAudio, loadOfflineFavorites } from '../lib/favoriteOffline.ts'
 import { browserEnv } from '../lib/offline.ts'
 import { assetUrl } from '../lib/catalog.ts'
 import type { Messages } from '../lib/messages.ts'
@@ -109,66 +108,51 @@ export function Home({
     saveFavorites(next)
   }
   const [unlocked, setUnlocked] = useState<Set<string>>(loadUnlocked)
-  // Starred folders and lessons are fetched in the background for offline listening, when the learner turned that on (About screen).
-  const [offlineFavorites] = useState(loadOfflineFavorites)
-  const favAudio = useMemo(
-    () => favoriteAudio(catalog?.lessons ?? [], catalog?.folders ?? [], unlocked, favorites, (l) => assetUrl(l.audioUrl)),
-    [catalog, unlocked, favorites],
-  )
-  // Which files are already stored on this device: a folder whose files all are gets a green circle (starred or not).
+  // Download icons: the learner asks for a folder or a lesson, and its audio (with the background music) is fetched in the background.
   const folderAudio = useMemo(() => {
     const open = openLessons(catalog?.lessons ?? [], catalog?.folders ?? [], unlocked)
     return new Map(listFolders(open, catalog?.folders ?? []).map((f) => [f.name, lessonsInFolder(open, f.name).map((l) => assetUrl(l.audioUrl))]))
   }, [catalog, unlocked])
-  // Folders the learner asked to download right now with the download icon (kept for this visit; the files stay stored).
-  const [manual, setManual] = useState<string[]>([])
-  const wantedUrls = useMemo(() => {
-    const manualUrls = manual.flatMap((name) => folderAudio.get(name) ?? [])
-    return [...new Set([...manualUrls, ...(offlineFavorites ? favAudio.urls : [])])]
-  }, [manual, folderAudio, favAudio, offlineFavorites])
-  const favOffline = useFavoriteOffline(offlineFavorites || manual.length > 0, wantedUrls)
-  useOfflineMusic(favOffline.status === 'done') // the background music follows the lessons
-  const storedAudio = useCachedAudio([...new Set([...[...folderAudio.values()].flat(), ...favAudio.urls])], favOffline.cached.size)
+  const [wanted, setWanted] = useState<string[]>([]) // files asked for during this visit (they stay stored afterwards)
+  const downloads = useDownloads(wanted)
+  useOfflineMusic(wanted.length > 0 && downloads.status === 'done') // the music follows the lessons; tracks already stored are skipped
+  const storedAudio = useCachedAudio([...new Set([...folderAudio.values()].flat())], downloads.cached.size)
+  const wantedSet = useMemo(() => new Set(wanted), [wanted])
+  const canDownload = browserEnv().hasWorker()
   /**
-   * The circle of a folder or lesson: full green with a tick when every file is stored; the progress circle while a starred
-   * one is being fetched (`progress`); nothing otherwise.
+   * What stands by a folder or a lesson: a green circle (all its files are stored), the progress circle (being fetched),
+   * or the download button. `size` is the icon size; a long list asks first because it uses the learner's data.
    */
-  const ringFor = (urls: string[] | undefined, progress: boolean, solid: boolean): ReactNode => {
-    if (!urls || urls.length === 0) return null
-    const done = urls.filter((u) => storedAudio.has(u) || favOffline.cached.has(u)).length
-    const status = done === urls.length ? 'done' : favOffline.status === 'failed' ? 'failed' : 'running'
-    if (status !== 'done' && !(progress && favOffline.status !== 'off')) return null
-    const label = status === 'done' ? m.listen.offline.done(urls.length) : status === 'failed' ? m.listen.offline.failed(done, urls.length) : m.listen.offline.running(done, urls.length)
+  const downloadStatus = (urls: string[], name: string, size: number): ReactNode => {
+    if (urls.length === 0) return null
+    const have = urls.filter((u) => storedAudio.has(u) || downloads.cached.has(u)).length
+    const todo = urls.length - have
+    if (todo > 0 && !(downloads.status !== 'off' && urls.every((u) => wantedSet.has(u)))) {
+      const title = canDownload ? m.home.downloadFolder(todo) : m.home.downloadUnavailable
+      return (
+        <button
+          className="fav-mini offline-download"
+          aria-label={`${title}: ${name}`}
+          title={title}
+          disabled={!canDownload}
+          onClick={() => {
+            if (todo > 30 && !window.confirm(m.home.downloadConfirm(name, todo))) return
+            setWanted((list) => [...new Set([...urls, ...list])])
+          }}
+        >
+          <DownloadIcon size={size} />
+        </button>
+      )
+    }
+    const status = todo === 0 ? 'done' : downloads.status === 'failed' ? 'failed' : 'running'
+    const label = status === 'done' ? m.listen.offline.done(urls.length) : status === 'failed' ? m.listen.offline.failed(have, urls.length) : m.listen.offline.running(have, urls.length)
     return (
       <span className="offline-mini" role="img" aria-label={label} title={label}>
-        <OfflineRing fill={done / urls.length} status={status} size={solid ? 14 : 16} solid={solid} />
+        <OfflineRing fill={have / urls.length} status={status} size={size - 2} solid />
       </span>
     )
   }
-  /** What stands after a folder's lesson count: a green circle (all stored), the progress circle (being fetched), or the download icon. */
-  const canDownload = browserEnv().hasWorker()
-  const folderStatus = (name: string): ReactNode => {
-    const urls = folderAudio.get(name)
-    if (!urls || urls.length === 0) return null
-    const have = urls.filter((u) => storedAudio.has(u) || favOffline.cached.has(u)).length
-    if (have === urls.length) return ringFor(urls, true, true)
-    if (favOffline.status !== 'off' && (manual.includes(name) || (offlineFavorites && favorites.folders.includes(name)))) return ringFor(urls, true, true)
-    const title = canDownload ? m.home.downloadFolder(urls.length - have) : m.home.downloadUnavailable
-    return (
-      <button
-        className="fav-mini offline-download"
-        aria-label={`${title}: ${name}`}
-        title={title}
-        disabled={!canDownload}
-        onClick={() => {
-          if (urls.length - have > 30 && !window.confirm(m.home.downloadConfirm(name, urls.length - have))) return
-          setManual((list) => (list.includes(name) ? list : [name, ...list]))
-        }}
-      >
-        <DownloadIcon size={16} />
-      </button>
-    )
-  }
+  const folderStatus = (name: string): ReactNode => downloadStatus(folderAudio.get(name) ?? [], name, 16)
   // Lessons whose vocabulary was read to the end (the book button turns green); read again whenever Home appears.
   const [vocabRead] = useState<Set<string>>(loadVocabRead)
   const [asking, setAsking] = useState<string | null>(null)
@@ -344,7 +328,7 @@ export function Home({
         vocabRead={vocabRead.has(l.id)}
         favorite={favorites.lessons.includes(l.id)}
         onFavorite={() => changeFavorites(toggleLesson(favorites, l.id))}
-        offline={favorites.lessons.includes(l.id) ? ringFor([favAudio.lessons.get(l.id)].filter((u): u is string => u !== undefined), true, false) : null}
+        offline={downloadStatus([assetUrl(l.audioUrl)], l.title, 16)}
         onEdit={onEditStatic && (() => onEditStatic(l))}
         onDelete={onDeleteStatic && (() => onDeleteStatic(l))}
       />
@@ -926,7 +910,7 @@ function ListenCard({
   onDelete?: () => void
   favorite?: boolean
   onFavorite?: () => void
-  /** Progress circle of the offline copy (starred lessons, when the switch is on). */
+  /** Download state of the lesson's audio (download button, progress circle or green circle), beside the sentence count. */
   offline?: ReactNode
 }) {
   const { m } = useLang()
@@ -967,11 +951,11 @@ function ListenCard({
               <FavoriteIcon size={16} filled={favorite} />
             </button>
           )}
-          {offline}
           <h3>{l.title}</h3>
         </div>
       <div className="lesson-foot">
-      <div>
+      <div className="lesson-meta">
+        {offline}
         <span className="muted">
           {m.card.sentences(l.sentences.length)} · {formatDuration(l.duration)}{' '}
         </span>

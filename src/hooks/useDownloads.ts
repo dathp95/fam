@@ -1,8 +1,8 @@
 import { useCallback, useEffect, useState } from 'react'
 import { prefetchAudio, type PrefetchResult } from '../lib/offline.ts'
 
-export interface FavoriteOffline {
-  /** 'off': switch off, nothing to fetch or no service worker; 'running'; 'done'; 'failed': stopped, needs the network. */
+export interface Downloads {
+  /** 'off': nothing asked for, or no service worker; 'running'; 'done'; 'failed': stopped, needs the network. */
   status: 'off' | 'running' | 'done' | 'failed'
   /** The files that can already be played with no network. */
   cached: ReadonlySet<string>
@@ -10,10 +10,11 @@ export interface FavoriteOffline {
 }
 
 const NONE: ReadonlySet<string> = new Set()
+const SEP = String.fromCharCode(10)
 
-/** While Home is open and the switch is on: fetch the audio of the starred folders and lessons in the background, one file at a time. */
-export function useFavoriteOffline(enabled: boolean, urls: string[]): FavoriteOffline {
-  const key = enabled ? urls.join('\n') : ''
+/** Fetches the audio files the learner asked to download (the download icons of Home), one file at a time, while Home is open. */
+export function useDownloads(urls: string[]): Downloads {
+  const key = urls.join(SEP)
   const [attempt, setAttempt] = useState(0)
   const [state, setState] = useState<{ key: string; cached: ReadonlySet<string>; result: PrefetchResult | null }>({ key: '', cached: NONE, result: null })
   useEffect(() => {

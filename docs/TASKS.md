@@ -327,4 +327,4 @@ Quyết định (Milestone 0): bỏ Albums, Home chỉ có tab "Nghe" | "Gần �
 - [x] Chế độ xem phim: hiện tên bài 3 giây trước khi phát (F / A / M chỉ ở lượt đầu).
 - [x] Tải trước cả danh sách để nghe offline: vòng tròn tiến độ cạnh nút nhạc ở màn nghe, đầy kèm tick là xong (`src/lib/offline.ts`, `useOfflineAudio`).
 - [x] Header bảo mật (`public/_headers`: CSP, nosniff, chống nhúng khung...) và gỡ mã băm khoá admin khỏi bản build.
-- [x] Tải trước bài và thư mục yêu thích (công tắc ở Giới thiệu, mặc định tắt; vòng tiến độ cạnh ngôi sao).
+- [x] Tải offline do người dùng tự bấm: biểu tượng tải xuống ở mỗi thư mục (sau số bài) và mỗi bài (cạnh số câu), tải kèm nhạc nền; bỏ mọi việc tải tự động (màn nghe, bài/thư mục gắn sao, công tắc ở Giới thiệu).
