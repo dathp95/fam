@@ -910,7 +910,7 @@ function ListenCard({
   onDelete?: () => void
   favorite?: boolean
   onFavorite?: () => void
-  /** Download state of the lesson's audio (download button, progress circle or green circle), beside the sentence count. */
+  /** Download state of the lesson's audio (download button, progress circle or green circle), before the title, beside the star. */
   offline?: ReactNode
 }) {
   const { m } = useLang()
@@ -951,11 +951,11 @@ function ListenCard({
               <FavoriteIcon size={16} filled={favorite} />
             </button>
           )}
+          {offline}
           <h3>{l.title}</h3>
         </div>
       <div className="lesson-foot">
-      <div className="lesson-meta">
-        {offline}
+      <div>
         <span className="muted">
           {m.card.sentences(l.sentences.length)} · {formatDuration(l.duration)}{' '}
         </span>

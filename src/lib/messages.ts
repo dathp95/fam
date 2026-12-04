@@ -315,7 +315,7 @@ const vi = {
           'Bật phụ đề EN và VN theo ý bạn. Bấm một câu để nghe lại đúng câu đó.',
           'Shadow: nghe xong mỗi câu thì app dừng cho bạn nói theo; chỉnh thời gian nói theo ở thanh điều khiển. Hoàn thành một lượt nghe sẽ được cộng điểm, nghe shadow được nhiều hơn.',
           'Nhạc nền không lời: bấm biểu tượng nhạc để bật hoặc tắt (mỗi lần bật là một bài ngẫu nhiên).',
-          'Nghe offline: ở tab Thư mục, bấm biểu tượng tải xuống sau số bài của một thư mục (hoặc cạnh số câu của một bài) để tải về máy; nhạc nền được tải kèm. Hình tròn xanh có dấu tick là đã sẵn sàng nghe khi không có mạng. App không tự tải gì, và tải bằng dữ liệu di động sẽ tốn dung lượng.',
+          'Nghe offline: ở tab Thư mục, bấm biểu tượng tải xuống sau số bài của một thư mục (hoặc cạnh ngôi sao của một bài) để tải về máy; nhạc nền được tải kèm. Hình tròn xanh có dấu tick là đã sẵn sàng nghe khi không có mạng. App không tự tải gì, và tải bằng dữ liệu di động sẽ tốn dung lượng.',
         ],
       },
       {
@@ -655,7 +655,7 @@ const en: typeof vi = {
           'Turn EN and VN subtitles on or off as you like. Tap a sentence to hear just that sentence.',
           'Shadowing: after each sentence the app pauses so you can say it aloud; set the time to speak on the control bar. A finished listen earns points, and shadowing earns more.',
           'Instrumental background music: press the music icon to turn it on or off (each time a random track).',
-          'Offline listening: in the folders tab, press the download icon after the lesson count of a folder (or beside the sentence count of a lesson) to save it on your device; the background music comes with it. A green circle with a tick means it plays with no network. The app downloads nothing by itself, and downloading on mobile data uses your data plan.',
+          'Offline listening: in the folders tab, press the download icon after the lesson count of a folder (or beside the star of a lesson) to save it on your device; the background music comes with it. A green circle with a tick means it plays with no network. The app downloads nothing by itself, and downloading on mobile data uses your data plan.',
         ],
       },
       {
