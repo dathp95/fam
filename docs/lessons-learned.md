@@ -192,3 +192,10 @@ Cách làm và các bẫy gặp phải:
 
 - **F có lượt như A và M:** từ "chỉ phát, luôn EN+VN" thành ba lượt EN → EN+VN → VN (vẫn không cộng điểm). Hết lượt VN thì dùng đúng đường kết thúc của A/M (`endCycle()`): bài kế trong danh sách bắt đầu lại từ EN, lặp một bài thì chạy lại vòng, bài cuối hoặc một bài thì dừng. Vì cả ba chế độ giờ đều có bước, `hasSteps` chỉ loại chế độ thường và bảng `VIEWS` có ba hàng F/A/M; hằng `FULL_VIEW` (F luôn hiện hai dòng) không còn dùng nên đã xóa cùng nhánh code riêng của F. Kiểm bằng Chrome: bắn `ended` bằng tay, F đi EN → EN+VN → VN rồi đứng yên.
 - **Bài học:** khi một chế độ đổi từ "không có bước" sang "có bước" thì cái đơn giản nhất là đưa nó vào cùng bảng dữ liệu với các chế độ còn lại và xóa nhánh đặc biệt, thay vì thêm nhánh nữa. Lần này mình vẫn nói rõ cho người dùng: F vẫn bị khóa nút EN/VN như A, M.
+
+## F / A / M: câu trôi, thấy câu trước và câu sau
+
+- **Đã hỏi chốt trước:** chỉ áp dụng khi lượt có EN (lượt chỉ VN vẫn hiện một câu như cũ); 1 câu trước và 1 câu sau; câu đang phát sáng và to, hai câu bên mờ và nhỏ hơn; lượt không phụ đề giữ logo. VN (lượt EN+VN) chỉ hiện dưới câu đang phát, không hiện dưới câu mờ, cho đỡ rối (mình tự chọn và báo người dùng).
+- **Cách làm:** vẽ cả danh sách câu trong một khung cắt (`.cinema-viewport`), phần xa mờ hoàn toàn và ẩn; sau mỗi lần vẽ, `useLayoutEffect` đo vị trí câu đang phát rồi trượt danh sách bằng `translateY` cho câu đó nằm giữa khung (có hiệu ứng 0,45 giây, tắt khi máy bật giảm chuyển động). Cùng effect đó thu nhỏ chữ (`--cinema-scale`) cho tới khi ba câu trước/nay/sau vừa khung, nên xoay ngang vẫn vừa. Gán thẳng vào `style` thay vì `useState` để tránh vẽ lại.
+- **Logo lệch:** logo nằm trong khung chữ có chừa chỗ cho hai thanh (trên 56 px, dưới 230 px) nên bị lệch lên. Khi các thanh ẩn thì thấy rõ. Đã đưa logo ra ngoài khung chữ, đặt `inset: 0` + `place-items: center` để căn đúng giữa **cả màn hình**; đo bằng Chrome ra đúng tâm (195, 400 trên màn 390×800).
+- **Bài học:** phần tử trang trí không nên chia sẻ khung bố cục của chữ; "căn giữa" phải nói rõ là giữa khung nào. Kiểm bằng ảnh chụp ở giữa bài (không chỉ câu đầu) để thấy cả câu trước lẫn câu sau.

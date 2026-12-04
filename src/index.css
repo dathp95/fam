@@ -471,3 +471,15 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .cinema { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
 .cinema-top { left: calc(12px + env(safe-area-inset-left)); right: calc(12px + env(safe-area-inset-right)); }
 .listen-bar.over-cinema { padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right)); }
+/* Flowing sentences in F / A / M: the current one bright and large in the middle, the neighbours dim and smaller */
+.cinema-viewport { position: relative; flex: 1; min-height: 0; overflow: hidden; }
+.cinema-flow { position: absolute; left: 0; right: 0; top: 0; margin: 0; padding: 0; list-style: none; }
+@media (prefers-reduced-motion: no-preference) { .cinema-flow { transition: transform 0.45s ease; } .cinema-line { transition: opacity 0.35s; } }
+.cinema-line { padding: 0.35em 0; }
+.cinema-line.near { opacity: 0.38; }
+.cinema-line.far { opacity: 0; visibility: hidden; }
+.cinema-line.near .cinema-en { font-size: calc(var(--cinema-scale, 1) * clamp(13px, min(3.8vw, 4.6vh), 26px)); font-weight: 600; }
+.cinema-line .cinema-sub { margin-top: 0.3em; }
+/* The turning logo sits in the middle of the whole phone, not of the space between the bars */
+.cinema-logo-wrap { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; }
+.cinema-logo-wrap .cinema-logo { align-self: auto; }
