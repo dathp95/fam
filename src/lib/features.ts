@@ -14,11 +14,15 @@ export const SOURCE_PICKER_ENABLED = false
  */
 export const DICTATION_ENABLED: boolean = false
 
-/** SHA-256 of the admin key, so the key itself is not written in the code. Change it by hashing the new key. */
-export const ADMIN_KEY_HASH = '65e336605f29a340a426c79659a3111ba7952fbc15d464e67ed0b559efbed939'
+/**
+ * SHA-256 of the admin key, so the key itself is not written in the code. Change it by hashing the new key.
+ * Only the dev server has it: in a production build `import.meta.env.DEV` is false, so the hash is empty and does not
+ * ship in the bundle (an empty hash matches no key; hasAdminParam also rejects an empty hash explicitly).
+ */
+export const ADMIN_KEY_HASH: string = import.meta.env.DEV ? '65e336605f29a340a426c79659a3111ba7952fbc15d464e67ed0b559efbed939' : ''
 
 /** SHA-256 of the editor key: may add and update lessons, but not delete them (the master key does everything). */
-export const EDITOR_KEY_HASH = '5ba1f0eab841b26a49a4972bea6b5e7c301b80112373bfda54a7117e761baab7'
+export const EDITOR_KEY_HASH: string = import.meta.env.DEV ? '5ba1f0eab841b26a49a4972bea6b5e7c301b80112373bfda54a7117e761baab7' : ''
 
 /**
  * True when the query string is `?admin=<the master key>` (the bare "?admin" no longer works).
@@ -26,7 +30,7 @@ export const EDITOR_KEY_HASH = '5ba1f0eab841b26a49a4972bea6b5e7c301b80112373bfda
  */
 export const hasAdminParam = (search: string, keyHash: string = ADMIN_KEY_HASH): boolean => {
   const key = new URLSearchParams(search).get('admin')
-  return key !== null && key !== '' && sha256Hex(key) === keyHash
+  return key !== null && key !== '' && keyHash !== '' && sha256Hex(key) === keyHash
 }
 
 /** True for the editor key (add / update lessons, no delete). */

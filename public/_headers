@@ -1,0 +1,11 @@
+# Security headers for every response (Cloudflare Workers static assets read this file from the build output).
+# The inline script in index.html (theme before first paint) is allowed by its hash: src/lib/securityHeaders.test.ts
+# fails when the script and this hash drift apart. Update both together.
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-DlIvXtXkmyHgdtYT3XPhW8oCrom6Atrp+33MRXCQCzs='; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Cross-Origin-Opener-Policy: same-origin
+  Strict-Transport-Security: max-age=31536000
