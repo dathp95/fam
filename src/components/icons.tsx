@@ -82,6 +82,14 @@ export const LinkIcon = ({ size }: IconProps) => (
   </LineIcon>
 )
 
+export const DownloadIcon = ({ size }: IconProps) => (
+  <LineIcon size={size}>
+    <path d="M12 4v11" />
+    <path d="M7.5 11 12 15.5 16.5 11" />
+    <path d="M5 20h14" />
+  </LineIcon>
+)
+
 export const InfoIcon = ({ size }: IconProps) => (
   <LineIcon size={size}>
     <circle cx="12" cy="12" r="10" />

@@ -50,6 +50,9 @@ const vi = {
     folderBackAria: (name: string) => `Thư mục ${name}, quay lại Menu`,
     folderBackTitle: (name: string) => `Quay lại Menu (${name})`,
     lessonsCount: (n: number) => `${n} bài`,
+    downloadFolder: (n: number) => `Tải ${n} bài để nghe offline`,
+    downloadUnavailable: 'Chưa tải được ở bản này: nghe offline chỉ hoạt động ở bản đã cài trên web (HTTPS)',
+    downloadConfirm: (name: string, n: number) => `Tải ${n} bài của "${name}" (khoảng ${n} MB, dùng dữ liệu di động nếu không có wifi)?`,
     folderAria: (name: string, count: number, locked: 'none' | 'closed' | 'open') =>
       `${name}, ${count} bài${locked === 'closed' ? ', có mật khẩu' : locked === 'open' ? ', đã mở khóa' : ''}`,
     favorite: (on: boolean): string => (on ? 'Bỏ yêu thích' : 'Yêu thích'),
@@ -392,6 +395,9 @@ const en: typeof vi = {
     folderBackAria: (name: string) => `Folder ${name}, back to the menu`,
     folderBackTitle: (name: string) => `Back to the menu (${name})`,
     lessonsCount: (n: number) => sentences(n, `${n} lesson`, `${n} lessons`),
+    downloadFolder: (n: number) => `Download ${n} ${n === 1 ? 'lesson' : 'lessons'} for offline listening`,
+    downloadUnavailable: 'Cannot download in this version: offline listening only works in the installed (HTTPS) web version',
+    downloadConfirm: (name: string, n: number) => `Download ${n} lessons of "${name}" (about ${n} MB, uses mobile data if you are not on wifi)?`,
     folderAria: (name: string, count: number, locked: 'none' | 'closed' | 'open') =>
       `${name}, ${sentences(count, `${count} lesson`, `${count} lessons`)}${locked === 'closed' ? ', password protected' : locked === 'open' ? ', unlocked' : ''}`,
     favorite: (on: boolean) => (on ? 'Remove from favourites' : 'Add to favourites'),

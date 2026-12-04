@@ -5,6 +5,7 @@ import { useCachedAudio } from '../hooks/useCachedAudio.ts'
 import { useFavoriteOffline } from '../hooks/useFavoriteOffline.ts'
 import { OfflineRing } from './OfflineRing.tsx'
 import { favoriteAudio, loadOfflineFavorites } from '../lib/favoriteOffline.ts'
+import { browserEnv } from '../lib/offline.ts'
 import { assetUrl } from '../lib/catalog.ts'
 import type { Messages } from '../lib/messages.ts'
 import type { LoadedCatalog } from '../lib/catalog.ts'
@@ -20,7 +21,7 @@ import type { Lesson, MediaLesson, StaticLesson } from '../lib/types.ts'
 import { matchesQuery } from '../lib/search.ts'
 import { loadVocabRead } from '../lib/vocabRead.ts'
 import { favoritesFirst, loadFavorites, saveFavorites, toggleFolder, toggleLesson, type Favorites } from '../lib/favorites.ts'
-import { BackIcon, BookIcon, ChevronIcon, FavoriteIcon, InfoIcon, InProgressIcon, LinkIcon, SettingsIcon, SortIcon, SearchIcon, VisibilityIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PencilIcon, UnlockIcon } from './icons.tsx'
+import { BackIcon, BookIcon, DownloadIcon, ChevronIcon, FavoriteIcon, InfoIcon, InProgressIcon, LinkIcon, SettingsIcon, SortIcon, SearchIcon, VisibilityIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PencilIcon, UnlockIcon } from './icons.tsx'
 
 interface Props {
   progress: Progress
@@ -113,12 +114,18 @@ export function Home({
     () => favoriteAudio(catalog?.lessons ?? [], catalog?.folders ?? [], unlocked, favorites, (l) => assetUrl(l.audioUrl)),
     [catalog, unlocked, favorites],
   )
-  const favOffline = useFavoriteOffline(offlineFavorites, favAudio.urls)
   // Which files are already stored on this device: a folder whose files all are gets a green circle (starred or not).
   const folderAudio = useMemo(() => {
     const open = openLessons(catalog?.lessons ?? [], catalog?.folders ?? [], unlocked)
     return new Map(listFolders(open, catalog?.folders ?? []).map((f) => [f.name, lessonsInFolder(open, f.name).map((l) => assetUrl(l.audioUrl))]))
   }, [catalog, unlocked])
+  // Folders the learner asked to download right now with the download icon (kept for this visit; the files stay stored).
+  const [manual, setManual] = useState<string[]>([])
+  const wantedUrls = useMemo(() => {
+    const manualUrls = manual.flatMap((name) => folderAudio.get(name) ?? [])
+    return [...new Set([...manualUrls, ...(offlineFavorites ? favAudio.urls : [])])]
+  }, [manual, folderAudio, favAudio, offlineFavorites])
+  const favOffline = useFavoriteOffline(offlineFavorites || manual.length > 0, wantedUrls)
   const storedAudio = useCachedAudio([...new Set([...[...folderAudio.values()].flat(), ...favAudio.urls])], favOffline.cached.size)
   /**
    * The circle of a folder or lesson: full green with a tick when every file is stored; the progress circle while a starred
@@ -134,6 +141,30 @@ export function Home({
       <span className="offline-mini" role="img" aria-label={label} title={label}>
         <OfflineRing fill={done / urls.length} status={status} size={solid ? 14 : 16} solid={solid} />
       </span>
+    )
+  }
+  /** What stands after a folder's lesson count: a green circle (all stored), the progress circle (being fetched), or the download icon. */
+  const canDownload = browserEnv().hasWorker()
+  const folderStatus = (name: string): ReactNode => {
+    const urls = folderAudio.get(name)
+    if (!urls || urls.length === 0) return null
+    const have = urls.filter((u) => storedAudio.has(u) || favOffline.cached.has(u)).length
+    if (have === urls.length) return ringFor(urls, true, true)
+    if (favOffline.status !== 'off' && (manual.includes(name) || (offlineFavorites && favorites.folders.includes(name)))) return ringFor(urls, true, true)
+    const title = canDownload ? m.home.downloadFolder(urls.length - have) : m.home.downloadUnavailable
+    return (
+      <button
+        className="fav-mini offline-download"
+        aria-label={`${title}: ${name}`}
+        title={title}
+        disabled={!canDownload}
+        onClick={() => {
+          if (urls.length - have > 30 && !window.confirm(m.home.downloadConfirm(name, urls.length - have))) return
+          setManual((list) => (list.includes(name) ? list : [name, ...list]))
+        }}
+      >
+        <DownloadIcon size={16} />
+      </button>
     )
   }
   // Lessons whose vocabulary was read to the end (the book button turns green); read again whenever Home appears.
@@ -570,9 +601,9 @@ export function Home({
                     >
                       <span className="folder-name">{f.name}</span>
                       <span className="muted">{m.home.lessonsCount(f.count)}</span>
-                      {ringFor(folderAudio.get(f.name), favorites.folders.includes(f.name), true)}
                       {f.locked && !onSetFolderPassword && (closed ? <LockIcon /> : <UnlockIcon />)}
                     </button>
+                    {!closed && folderStatus(f.name)}
                     {onSetFolderHidden && (
                       <button
                         className="fav-mini"
