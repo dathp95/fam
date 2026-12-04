@@ -27,7 +27,11 @@
     },
     {
       "name": "Redo 1",
-      "file": "redo-1.json"
+      "file": "redo-1.json",
+      "lock": {
+        "salt": "a92fb1a4e08a0304",
+        "hash": "9c08a8beafcb7c47e9bf72c5d41452dc67ead2dd2c20c649cf61c31e86e744a0"
+      }
     }
   ]
 }
