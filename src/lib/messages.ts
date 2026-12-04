@@ -320,7 +320,7 @@ const vi = {
           'Shadow: nghe xong mỗi câu thì app dừng cho bạn nói theo; chỉnh thời gian nói theo ở thanh điều khiển. Hoàn thành một lượt nghe sẽ được cộng điểm, nghe shadow được nhiều hơn.',
           'Nhạc nền không lời: bấm biểu tượng nhạc để bật hoặc tắt (mỗi lần bật là một bài ngẫu nhiên).',
           'Nghe offline: bật "Tải trước bài và thư mục yêu thích" ở màn Giới thiệu thì bài và thư mục gắn sao được tải sẵn khi bạn mở app; vòng tròn cạnh ngôi sao đầy kèm dấu tick là đã sẵn sàng.',
-          'Nghe offline: khi nghe một danh sách, app tải sẵn các bài còn lại ở nền (vòng tròn cạnh biểu tượng nhạc). Vòng đầy và có dấu tick là cả danh sách nghe được khi không có mạng; tải bằng dữ liệu di động sẽ tốn dung lượng.',
+          'Nghe offline: khi nghe một danh sách, app tải sẵn các bài còn lại ở nền (trạng thái ở tab Thư mục). Vòng đầy và có dấu tick là cả danh sách nghe được khi không có mạng; tải bằng dữ liệu di động sẽ tốn dung lượng.',
         ],
       },
       {
@@ -665,7 +665,7 @@ const en: typeof vi = {
           'Shadowing: after each sentence the app pauses so you can say it aloud; set the time to speak on the control bar. A finished listen earns points, and shadowing earns more.',
           'Instrumental background music: press the music icon to turn it on or off (each time a random track).',
           'Offline listening: turn on "Download starred lessons and folders ahead" in the About screen and starred lessons and folders download while the app is open; a full circle with a tick next to the star means they are ready.',
-          'Offline listening: while you play a list, the app downloads the other lessons in the background (the circle next to the music icon). A full circle with a tick means the whole list plays with no network; downloading on mobile data uses your data plan.',
+          'Offline listening: while you play a list, the app downloads the other lessons in the background (see the status after each folder's lesson count). A green circle with a tick means the whole folder plays with no network; downloading on mobile data uses your data plan.',
         ],
       },
       {
