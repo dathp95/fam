@@ -1,6 +1,7 @@
 import { useMemo, useState, type FormEvent, type ReactNode } from 'react'
 import { useKept } from '../hooks/useKept.ts'
 import { useLang } from '../hooks/useLang.ts'
+import { useCachedAudio } from '../hooks/useCachedAudio.ts'
 import { useFavoriteOffline } from '../hooks/useFavoriteOffline.ts'
 import { OfflineRing } from './OfflineRing.tsx'
 import { favoriteAudio, loadOfflineFavorites } from '../lib/favoriteOffline.ts'
@@ -113,15 +114,25 @@ export function Home({
     [catalog, unlocked, favorites],
   )
   const favOffline = useFavoriteOffline(offlineFavorites, favAudio.urls)
-  /** The progress circle of a starred folder or lesson (null when there is nothing to show). */
-  const ringFor = (urls: string[] | undefined): ReactNode => {
-    if (favOffline.status === 'off' || !urls || urls.length === 0) return null
-    const done = urls.filter((u) => favOffline.cached.has(u)).length
+  // Which files are already stored on this device: a folder whose files all are gets a green circle (starred or not).
+  const folderAudio = useMemo(() => {
+    const open = openLessons(catalog?.lessons ?? [], catalog?.folders ?? [], unlocked)
+    return new Map(listFolders(open, catalog?.folders ?? []).map((f) => [f.name, lessonsInFolder(open, f.name).map((l) => assetUrl(l.audioUrl))]))
+  }, [catalog, unlocked])
+  const storedAudio = useCachedAudio([...new Set([...[...folderAudio.values()].flat(), ...favAudio.urls])], favOffline.cached.size)
+  /**
+   * The circle of a folder or lesson: full green with a tick when every file is stored; the progress circle while a starred
+   * one is being fetched (`progress`); nothing otherwise.
+   */
+  const ringFor = (urls: string[] | undefined, progress: boolean, solid: boolean): ReactNode => {
+    if (!urls || urls.length === 0) return null
+    const done = urls.filter((u) => storedAudio.has(u) || favOffline.cached.has(u)).length
     const status = done === urls.length ? 'done' : favOffline.status === 'failed' ? 'failed' : 'running'
+    if (status !== 'done' && !(progress && favOffline.status !== 'off')) return null
     const label = status === 'done' ? m.listen.offline.done(urls.length) : status === 'failed' ? m.listen.offline.failed(done, urls.length) : m.listen.offline.running(done, urls.length)
     return (
       <span className="offline-mini" role="img" aria-label={label} title={label}>
-        <OfflineRing fill={done / urls.length} status={status} size={16} />
+        <OfflineRing fill={done / urls.length} status={status} size={solid ? 14 : 16} solid={solid} />
       </span>
     )
   }
@@ -300,7 +311,7 @@ export function Home({
         vocabRead={vocabRead.has(l.id)}
         favorite={favorites.lessons.includes(l.id)}
         onFavorite={() => changeFavorites(toggleLesson(favorites, l.id))}
-        offline={favorites.lessons.includes(l.id) ? ringFor([favAudio.lessons.get(l.id)].filter((u): u is string => u !== undefined)) : null}
+        offline={favorites.lessons.includes(l.id) ? ringFor([favAudio.lessons.get(l.id)].filter((u): u is string => u !== undefined), true, false) : null}
         onEdit={onEditStatic && (() => onEditStatic(l))}
         onDelete={onDeleteStatic && (() => onDeleteStatic(l))}
       />
@@ -551,7 +562,6 @@ export function Home({
                     >
                       <FavoriteIcon size={18} filled={favorites.folders.includes(f.name)} />
                     </button>
-                    {favorites.folders.includes(f.name) && ringFor(favAudio.folders.get(f.name))}
                     <button
                       className="folder-btn"
                       aria-label={`${m.home.folderAria(f.name, f.count, f.locked ? (closed ? 'closed' : 'open') : 'none')}${f.hidden ? ', đang ẩn với người học' : ''}`}
@@ -560,6 +570,7 @@ export function Home({
                     >
                       <span className="folder-name">{f.name}</span>
                       <span className="muted">{m.home.lessonsCount(f.count)}</span>
+                      {ringFor(folderAudio.get(f.name), favorites.folders.includes(f.name), true)}
                       {f.locked && !onSetFolderPassword && (closed ? <LockIcon /> : <UnlockIcon />)}
                     </button>
                     {onSetFolderHidden && (
