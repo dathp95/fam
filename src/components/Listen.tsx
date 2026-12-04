@@ -818,7 +818,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             {flowing ? (
               // F / A / M with English: the sentences drift past, the one playing in the middle, bright, with its neighbours dim.
               <div className="cinema-viewport" ref={viewportRef}>
-                <ol className="cinema-flow" ref={flowRef}>
+                <ol className={`cinema-flow${showVi ? ' with-sub' : ''}`} ref={flowRef}>
                   {sentences.map((sent, i) => {
                     const d = Math.abs(i - flowIdx)
                     return (

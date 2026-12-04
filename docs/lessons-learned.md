@@ -205,3 +205,6 @@ Cách làm và các bẫy gặp phải:
 
 - **Chỉnh lại: mọi câu cùng một cỡ chữ, chỉ cuộn lên và highlight câu đang đọc:** người dùng thấy câu bên cạnh nhỏ hơn không cần thiết. Đã bỏ `transform: scale()` ở câu gần/xa; mọi câu giờ cùng cỡ chữ, chỉ khác độ sáng (câu đang phát sáng rõ, câu gần mờ 0,38, câu xa mờ 0,16 và bị khung cắt). Danh sách vẫn trượt lên bằng một `translateY`. Bỏ luôn transition `transform` ở từng dòng.
 - **Bài học:** khi người dùng nói "highlight", họ muốn khác biệt bằng màu/độ sáng chứ không phải kích thước; đừng thêm hiệu ứng thứ hai mà họ không xin.
+
+- **Sửa lại phạm vi: "cùng cỡ chữ" chỉ áp dụng khi chỉ hiện EN:** người dùng chỉ muốn đổi hiệu ứng ở lượt chỉ EN; lượt EN+VN giữ như cũ (câu đang phát to, hai câu bên thu nhỏ 0,72, câu xa ẩn). Mình đã áp dụng cho cả hai lượt vì hiểu "tất cả" quá rộng. Giờ danh sách có thêm class `with-sub` khi đang hiện VN, chỉ class này mới có thu nhỏ.
+- **Bài học:** khi yêu cầu chỉnh một hiệu ứng mà đang có nhiều trạng thái dùng chung, hỏi/đoán phạm vi hẹp nhất và chỉ đổi trạng thái được nhắc tới; ví dụ ảnh người dùng gửi kèm thường cho biết trạng thái nào.
