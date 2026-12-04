@@ -233,3 +233,6 @@ Cách làm và các bẫy gặp phải:
 - **Ngoại lệ:** khi tắt màn hình (`inBackground()`) không chờ, phát luôn vì iOS treo trang không phát và hẹn giờ có thể không chạy.
 - **Lint:** khai báo hàm `showCaption` bằng `function` làm cảnh báo `react(purity)` ở `Date.now` của shadow (trình biên dịch React suy sai chuỗi gọi); đổi thành `useCallback` đặt trước `goToStep` thì hết.
 - **Kiểm:** Chrome không đầu: chú thích hiện đúng chữ ở lượt 1 và 2, mất sau ~2 giây. Chrome không đầu không tự phát âm thanh nên chưa thấy được âm thanh bắt đầu sau chú thích; chưa thử trên iPhone. Nhạc nền cũng tạm dừng trong 2 giây đó vì nó chỉ phát khi bài đang phát.
+
+- **Rà soát chế độ xem phim (sau khi thêm chú thích):** đọc lại luồng F / A / M. Lỗi thật tìm được: nếu tắt màn hình đúng lúc đang hiện chú thích, iOS có thể không chạy hẹn giờ 2 giây nên bài đứng im. Đã thêm nghe `visibilitychange`: ẩn trang thì bỏ chú thích và phát ngay (dọn listener khi xong, khi thoát F/A/M, khi rời màn). Chưa thử trên iPhone thật.
+- **Còn hỏi người dùng:** (1) bấm Tạm dừng trong 2 giây chú thích thì sau 2 giây vẫn tự phát; (2) bấm bài trước/sau (hoặc màn khóa) khi đang ở F/A/M thì giữ nguyên lượt hiện tại, không về lượt 1 và không có chú thích.

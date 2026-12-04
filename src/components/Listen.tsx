@@ -152,15 +152,32 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   const shadowBefore = useRef(false)
   const [caption, setCaption] = useState<{ mode: SpecialMode; step: number } | null>(null)
   const captionTimer = useRef(0)
-  useEffect(() => () => window.clearTimeout(captionTimer.current), [])
+  const captionStop = useRef(() => {})
+  useEffect(
+    () => () => {
+      window.clearTimeout(captionTimer.current)
+      captionStop.current()
+    },
+    [],
+  )
   /** The caption of the method (which subtitles this round has) is shown for CAPTION_MS, then `then` starts the audio. */
   const showCaption = useCallback((n: number, mode: SpecialMode, then: () => void) => {
     window.clearTimeout(captionTimer.current)
+    captionStop.current()
     setCaption({ mode, step: n })
-    captionTimer.current = window.setTimeout(() => {
+    const done = () => {
+      window.clearTimeout(captionTimer.current)
+      document.removeEventListener('visibilitychange', onHide)
       setCaption(null)
       then()
-    }, CAPTION_MS)
+    }
+    // The screen went off during the caption: iOS may never run the timer of a page that is not playing, so start at once.
+    const onHide = () => {
+      if (document.visibilityState === 'hidden') done()
+    }
+    document.addEventListener('visibilitychange', onHide)
+    captionTimer.current = window.setTimeout(done, CAPTION_MS)
+    captionStop.current = () => document.removeEventListener('visibilitychange', onHide)
   }, [])
   /** Show step `n` of A / M and play the lesson again from its start. */
   function goToStep(n: number, mode: SpecialMode) {
@@ -196,6 +213,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     if (hasSteps(next)) goToStep(0, next)
     else {
       window.clearTimeout(captionTimer.current)
+      captionStop.current()
       setCaption(null)
       setStepView(null) // the normal mode goes back to the learner's switches
       setStep(0)
