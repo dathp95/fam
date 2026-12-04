@@ -20,6 +20,7 @@ import {
 } from '../lib/listen.ts'
 import { afterEnd, type AfterEnd, makeOrder, modeFor, modeOf, nextMode, positionOf, settingsOf, stepPosition } from '../lib/playlist.ts'
 import { countsListen, hasSteps, isShadowStep, lastStep, stepKind, viewOfStep, type SpecialMode, type StepView } from '../lib/cinemaModes.ts'
+import { useOfflineAudio } from '../hooks/useOfflineAudio.ts'
 import { parseMusic, pickTrack, type MusicTrack } from '../lib/music.ts'
 import { shadowPauseMs, shadowStep } from '../lib/shadow.ts'
 import { availableSubLangs, subLabel, subShort, subText } from '../lib/subtitles.ts'
@@ -143,6 +144,12 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   const onEnded = useCallback(() => queueHandlers.current.onEnded(), [])
   const player = useListenPlayer(current.source, { rate: prefs.rate, startAt: current.startAt, autoPlay: current.autoPlay, onSave: save, onEnded })
   const { time, duration, playing, handOff } = player
+  // Every audio file of the list is fetched ahead (current lesson last: the player is already fetching it), so the list plays with no network.
+  const offlineUrls = queue
+    .slice(index + 1)
+    .concat(queue.slice(0, index + 1))
+    .flatMap((l) => (l.kind === 'static' ? [assetUrl(l.audioUrl)] : []))
+  const offline = useOfflineAudio(offlineUrls)
   const playRef = useRef(player.play)
   useEffect(() => {
     playRef.current = player.play
@@ -652,6 +659,12 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     window.addEventListener('pointerdown', wake, { passive: true })
     return () => window.removeEventListener('pointerdown', wake)
   }, [playing, cinema])
+  const offlineLabel =
+    offline.status === 'done'
+      ? t.listen.offline.done(offline.total)
+      : offline.status === 'failed'
+        ? t.listen.offline.failed(offline.done, offline.total)
+        : t.listen.offline.running(offline.done, offline.total)
   const barsFaded = hides && !barVisible && !speedOpen && !shadowOpen && !sleepOpen
   // Background music (instrumental, already quiet in the file): on the listen screen and in cinema mode, only while the lesson plays.
   const [tracks, setTracks] = useState<MusicTrack[]>([])
@@ -763,6 +776,21 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     <div className="stack listen">
       <div className={`listen-prefs${barsFaded ? ' faded' : ''}`} role="group" aria-label={t.listen.prefsGroup}>
         {musicButton('btn chip icon-chip music-btn')}
+        {offline.status !== 'none' && (
+          <button
+            className={`btn chip icon-chip offline-ring ${offline.status}`}
+            aria-label={offlineLabel}
+            title={offlineLabel}
+            disabled={offline.status !== 'failed'}
+            onClick={offline.retry}
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+              <circle className="ring-track" cx="12" cy="12" r="9" />
+              <circle className="ring-fill" cx="12" cy="12" r="9" pathLength="100" strokeDasharray={`${Math.round(offline.fill * 100)} 100`} transform="rotate(-90 12 12)" />
+              {offline.status === 'done' && <path className="ring-check" d="M8 12.5l2.7 2.7L16 9.5" />}
+            </svg>
+          </button>
+        )}
         <button
           className="btn chip"
           aria-pressed={prefs.showText}

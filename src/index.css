@@ -505,3 +505,16 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .guide-list { margin: 0; padding-left: 1.2em; display: grid; gap: 0.5em; line-height: 1.5; }
 
 .cinema-caption-lesson { font-family: var(--display); font-weight: 700; font-size: clamp(24px, min(8vw, 9vh), 44px); line-height: 1.2; color: var(--ink); margin-bottom: 0.4em !important; }
+
+/* Progress circle of the audio fetched ahead for offline listening: full (with a tick) = ready */
+.btn.offline-ring { padding: 0; }
+.btn.offline-ring:disabled { opacity: 1; cursor: default; }
+.offline-ring svg { display: block; }
+.offline-ring circle { fill: none; stroke-width: 2.6; }
+.offline-ring .ring-track { stroke: var(--line); }
+.offline-ring .ring-fill { stroke: var(--accent); stroke-linecap: round; }
+.offline-ring.failed .ring-fill { stroke: var(--muted); }
+.offline-ring .ring-check { fill: none; stroke: var(--accent); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+@media (prefers-reduced-motion: no-preference) {
+  .offline-ring .ring-fill { transition: stroke-dasharray 0.4s ease; }
+}

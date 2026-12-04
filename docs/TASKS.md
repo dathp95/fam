@@ -325,3 +325,4 @@ Quyết định (Milestone 0): bỏ Albums, Home chỉ có tab "Nghe" | "Gần �
 - [x] F / A / M: mỗi lần chuyển lượt hiện chú thích "Phương pháp luyện nghe của FAM" (sub EN / EN+VN / VN / shadow / không sub, Lần n/N) 3 giây rồi mới phát; tắt màn hình thì phát ngay.
 - [x] Nút "Hướng dẫn" (Guidance) ở chân trang: trang hướng dẫn dùng app, từ vựng, viết, nghe, chế độ xem phim F / A / M.
 - [x] Chế độ xem phim: hiện tên bài 3 giây trước khi phát (F / A / M chỉ ở lượt đầu).
+- [x] Tải trước cả danh sách để nghe offline: vòng tròn tiến độ cạnh nút nhạc ở màn nghe, đầy kèm tick là xong (`src/lib/offline.ts`, `useOfflineAudio`).

@@ -114,6 +114,7 @@ Chân trang Home có hai liên kết nhỏ: "Giới thiệu và nguồn" (giới
 - **Phiên bản cache**: `fam-static-v3`, `fam-media-v3`, `fam-data-v3` (số cuối là `CACHE_VERSION` trong `sw.js`). Khi đổi luật lưu trong `sw.js`, tăng `CACHE_VERSION` ở đầu file; lúc kích hoạt, mọi cache `fam-` cũ bị xóa.
 - **Cập nhật**: worker mới chờ đến khi người học bấm "Tải lại" ở thanh "Có bản mới"; app không tự tải lại (nhất là khi đang luyện). Chỉ cần đổi nội dung file `sw.js` hoặc build mới là trình duyệt tự phát hiện bản mới.
 - **Thử offline**: `npm run build` (hoặc `build:pages`), `npx vite preview`, mở trang, tải lại một lần để worker nắm quyền, nghe một bài, rồi DevTools → Network → Offline và tải lại.
+- **Tải trước danh sách để nghe offline**: khi mở màn nghe, `useOfflineAudio` + `prefetchAudio` (`src/lib/offline.ts`) tải lần lượt âm thanh của cả danh sách (bài đang phát để cuối cùng), service worker tự lưu từng file. Vòng tròn cạnh nút nhạc đầy dần theo số bài và phần bài đang tải; đầy kèm dấu tick là xong. Mất mạng thì vòng chuyển xám và dừng, bấm vào (hoặc có mạng lại) để tải tiếp. Cần service worker đang điều khiển trang (bản build, đã tải lại một lần); khi chạy `npm run dev` không có vòng tròn. Lưu ý: danh sách dài tải rất nhiều dữ liệu (mỗi bài khoảng 1 MB).
 
 ## Sao lưu tiến độ
 

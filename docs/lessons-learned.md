@@ -255,3 +255,11 @@ Cách làm và các bẫy gặp phải:
 - **Bài học:** khi yêu cầu mơ hồ về phạm vi ("trước khi phát một bài"), chọn cách ít gây phiền nhất và nói rõ để người dùng sửa.
 
 - **Chú thích 2 giây thành 3 giây:** người dùng muốn lâu hơn để kịp đọc (cả chú thích phương pháp lẫn tên bài). Chỉ đổi một hằng `CAPTION_MS` trong `Listen.tsx` từ 2000 lên 3000, và sửa chữ "2 giây" ở trang Hướng dẫn và `TASKS.md`. Bài học: con số hiển thị trong chữ hướng dẫn phải đi cùng hằng số; nên tìm các chỗ viết con số đó khi đổi.
+
+## Tải trước danh sách để nghe offline
+
+- **Vấn đề:** chọn 20 bài rồi tắt mạng thì chỉ phát được bài đã nghe, vì service worker chỉ lưu file khi nó được phát tới.
+- **Cách làm:** `prefetchAudio` (`src/lib/offline.ts`) gọi `fetch` đầy đủ từng file âm thanh, lần lượt (bài đang phát để cuối vì player đang tải nó). Service worker có sẵn tự lưu file đi qua nó, nên không thêm đường lưu nào mới; mỗi file chỉ được tính xong khi `caches.match` thấy nó đã nằm trong kho. Vòng tròn `.offline-ring` đầy theo số bài đã xong cộng phần bài đang tải (đọc từng khúc theo `content-length`); đầy kèm dấu tick là xong. Mất mạng: dừng, vòng xám, bấm để tải tiếp hoặc tự tiếp khi sự kiện `online`. Không có service worker điều khiển (bản dev, lần mở đầu) thì không tải và không hiện vòng.
+- **Kiểm:** bản build + `vite preview` trong Chrome không đầu: chọn tất cả 274 bài, vòng tăng dần tới 100%, rồi bật chế độ offline, 3 yêu cầu Range tới file âm thanh đều trả 206 từ kho. Có 6 test cho `fraction`/`prefetchAudio` (bài đã có thì bỏ qua, lỗi mạng, file 404, không có worker, hủy). Chưa thử iPhone thật.
+- **Cần lưu ý:** danh sách dài tải rất nhiều dữ liệu (274 bài khoảng 296 MB); app không phân biệt wifi hay dữ liệu di động. Đã nói với người dùng để quyết giới hạn.
+- **Bài học:** muốn "nghe được offline" thì phải kiểm bằng cách thật sự tắt mạng sau khi tải, không chỉ tin vào thanh tiến độ; và đo kích thước dữ liệu trước khi hứa "tải cả danh sách".

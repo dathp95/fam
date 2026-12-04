@@ -174,6 +174,11 @@ const vi = {
       A: 'A: chạy lần lượt EN, EN+VN, VN, không phụ đề (không cộng điểm)',
       M: 'M: như A, thêm shadow ở cuối (không cộng điểm)',
     },
+    offline: {
+      running: (done: number, total: number) => `Đang tải trước để nghe offline: ${done}/${total} bài`,
+      done: (total: number) => `Đã tải xong ${total} bài, nghe được khi không có mạng`,
+      failed: (done: number, total: number) => `Tải dở ${done}/${total} bài (cần mạng). Bấm để tải tiếp`,
+    },
     method: 'Phương pháp luyện nghe của FAM',
     methodStep: {
       en: 'Nghe với sub EN',
@@ -307,6 +312,7 @@ const vi = {
           'Bật phụ đề EN và VN theo ý bạn. Bấm một câu để nghe lại đúng câu đó.',
           'Shadow: nghe xong mỗi câu thì app dừng cho bạn nói theo; chỉnh thời gian nói theo ở thanh điều khiển. Hoàn thành một lượt nghe sẽ được cộng điểm, nghe shadow được nhiều hơn.',
           'Nhạc nền không lời: bấm biểu tượng nhạc để bật hoặc tắt (mỗi lần bật là một bài ngẫu nhiên).',
+          'Nghe offline: khi nghe một danh sách, app tải sẵn các bài còn lại ở nền (vòng tròn cạnh biểu tượng nhạc). Vòng đầy và có dấu tick là cả danh sách nghe được khi không có mạng; tải bằng dữ liệu di động sẽ tốn dung lượng.',
         ],
       },
       {
@@ -505,6 +511,11 @@ const en: typeof vi = {
       A: 'A: runs EN, EN+VN, VN, no subtitles in turn (no points)',
       M: 'M: like A, then shadowing at the end (no points)',
     },
+    offline: {
+      running: (done: number, total: number) => `Downloading for offline: ${done}/${total} lessons`,
+      done: (total: number) => `All ${total} lessons downloaded, they play with no network`,
+      failed: (done: number, total: number) => `Stopped at ${done}/${total} lessons (needs network). Tap to continue`,
+    },
     method: 'FAM listening method',
     methodStep: {
       en: 'Listen with EN subtitles',
@@ -638,6 +649,7 @@ const en: typeof vi = {
           'Turn EN and VN subtitles on or off as you like. Tap a sentence to hear just that sentence.',
           'Shadowing: after each sentence the app pauses so you can say it aloud; set the time to speak on the control bar. A finished listen earns points, and shadowing earns more.',
           'Instrumental background music: press the music icon to turn it on or off (each time a random track).',
+          'Offline listening: while you play a list, the app downloads the other lessons in the background (the circle next to the music icon). A full circle with a tick means the whole list plays with no network; downloading on mobile data uses your data plan.',
         ],
       },
       {
