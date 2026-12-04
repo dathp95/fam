@@ -211,3 +211,6 @@ Cách làm và các bẫy gặp phải:
 
 - **Chỉ hiện sub VN thì chữ quá nhỏ:** cỡ chữ VN được đặt nhỏ hơn EN vì nó là dòng phụ dưới EN, nhưng khi EN tắt thì VN là chữ chính. Thêm class `vi-only` (khi tắt EN, bật VN) để VN dùng đúng cỡ chữ của EN; vẫn nằm trong vòng thu nhỏ `--cinema-scale` nên câu dài/xoay ngang vẫn vừa khung.
 - **Bài học:** cỡ chữ phải theo vai trò hiện tại của dòng (chính/phụ), không gắn cứng theo ngôn ngữ.
+
+- **Chỉ EN mới trôi; EN+VN hiện từng câu:** mình hiểu sai "giữ như cũ" là giữ danh sách trôi có thu nhỏ. Người dùng muốn lượt EN+VN trở về kiểu một câu một lần (EN trên, VN dưới, như ảnh). Giờ `flowing` chỉ bật khi hiện EN mà không hiện VN; đã xóa class `with-sub` và các luật thu nhỏ không còn dùng.
+- **Bài học:** "như cũ" nghĩa là kiểu hiển thị trước khi có tính năng mới, không phải bản gần nhất mình làm; khi mơ hồ thì dựa vào ảnh người dùng gửi.

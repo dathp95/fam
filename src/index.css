@@ -480,15 +480,11 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 @media (prefers-reduced-motion: no-preference) {
   .cinema-flow { transition: transform 0.7s cubic-bezier(0.22, 0.61, 0.36, 1); }
   .cinema-line { transition: opacity 0.6s ease; }
-  .cinema-flow.with-sub .cinema-line { transition: opacity 0.6s ease, transform 0.7s cubic-bezier(0.22, 0.61, 0.36, 1); }
   .cinema-line .cinema-sub { transition: opacity 0.5s ease; }
 }
 .cinema-line { padding: 0.45em 0; transform-origin: center; }
 .cinema-line.near { opacity: 0.38; }
 .cinema-line.far { opacity: 0.16; }
-/* With the Vietnamese line shown too, the playing sentence stays larger and the neighbours shrink (as before) */
-.cinema-flow.with-sub .cinema-line.near { transform: scale(0.72); }
-.cinema-flow.with-sub .cinema-line.far { opacity: 0; transform: scale(0.6); visibility: hidden; }
 .cinema-line:not(.now) .cinema-sub { opacity: 0; }
 /* The turning logo sits in the middle of the whole phone, not of the space between the bars */
 .cinema-logo-wrap { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; }

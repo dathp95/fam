@@ -646,7 +646,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     }
   }, [cinema, cinemaIdx, showEn, showVi, viewport, current.lesson, special, step])
   // The flowing view (F / A / M with English subtitles): which sentence is in the middle.
-  const flowing = special !== 'none' && showEn && sentences.length > 0
+  const flowing = special !== 'none' && showEn && !showVi && sentences.length > 0
   const flowIdx = Math.max(cinemaIdx, 0)
   const viewportRef = useRef<HTMLDivElement>(null)
   const flowRef = useRef<HTMLOListElement>(null)
@@ -818,7 +818,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             {flowing ? (
               // F / A / M with English: the sentences drift past, the one playing in the middle, bright, with its neighbours dim.
               <div className="cinema-viewport" ref={viewportRef}>
-                <ol className={`cinema-flow${showVi ? ' with-sub' : ''}`} ref={flowRef}>
+                <ol className="cinema-flow" ref={flowRef}>
                   {sentences.map((sent, i) => {
                     const d = Math.abs(i - flowIdx)
                     return (
