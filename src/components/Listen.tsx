@@ -150,9 +150,15 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
 
   // ---- cinema special modes
   const shadowBefore = useRef(false)
-  const [caption, setCaption] = useState<{ mode: SpecialMode; step: number } | null>(null)
+  const [caption, setCaption] = useState<{ mode: SpecialMode; step: number; held: boolean } | null>(null)
+  /** The running caption, so the play / pause button can hold it (pause) or end it now (play). */
+  const captionRun = useRef<{ done: () => void; hold: () => void; held: boolean } | null>(null)
+  /** The play button shows "pause" while a caption counts down (the lesson is about to play), "play" once it is held. */
+  const shownPlaying = caption ? !caption.held : playing
   const captionTimer = useRef(0)
-  const captionStop = useRef(() => {})
+  const captionStop = useRef(() => {
+    captionRun.current = null
+  })
   useEffect(
     () => () => {
       window.clearTimeout(captionTimer.current)
@@ -164,20 +170,34 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   const showCaption = useCallback((n: number, mode: SpecialMode, then: () => void) => {
     window.clearTimeout(captionTimer.current)
     captionStop.current()
-    setCaption({ mode, step: n })
+    setCaption({ mode, step: n, held: false })
     const done = () => {
       window.clearTimeout(captionTimer.current)
-      document.removeEventListener('visibilitychange', onHide)
+      captionStop.current()
       setCaption(null)
       then()
     }
-    // The screen went off during the caption: iOS may never run the timer of a page that is not playing, so start at once.
+    // The screen went off during the caption: iOS may never run the timer of a page that is not playing, so start at once
+    // (unless the learner paused it: then it waits for them).
     const onHide = () => {
-      if (document.visibilityState === 'hidden') done()
+      if (document.visibilityState === 'hidden' && !run.held) done()
     }
+    const run = {
+      done,
+      held: false,
+      hold: () => {
+        window.clearTimeout(captionTimer.current)
+        run.held = true
+        setCaption((c) => c && { ...c, held: true })
+      },
+    }
+    captionRun.current = run
     document.addEventListener('visibilitychange', onHide)
     captionTimer.current = window.setTimeout(done, CAPTION_MS)
-    captionStop.current = () => document.removeEventListener('visibilitychange', onHide)
+    captionStop.current = () => {
+      document.removeEventListener('visibilitychange', onHide)
+      captionRun.current = null
+    }
   }, [])
   /** Show step `n` of A / M and play the lesson again from its start. */
   function goToStep(n: number, mode: SpecialMode) {
@@ -300,7 +320,14 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
         shadowCur.current = -1
         pendingStep.current = null
         const to = stepPosition(queue.length, pos, dir, repeat)
-        if (to !== null) void goToPos(to, order)
+        if (to === null) return
+        // F / A / M: another lesson starts again from the first round of the mode, with its caption.
+        if (hasSteps(special)) {
+          setStep(0)
+          setStepView(viewOfStep(special, 0))
+          setShadow(false)
+        }
+        void goToPos(to, order, hasSteps(special))
       },
     }
     // The celebration just ended while the lesson had already finished: carry on now.
@@ -475,7 +502,12 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
 
   /** The play button: during a pause it means "done, next sentence". */
   const toggle = () => {
-    if (waitTimer.current) shadowApi.current.finish(shadowCur.current)
+    const run = captionRun.current
+    if (run) {
+      // A F / A / M caption is showing: pause holds it until the learner presses play, which starts the lesson at once.
+      if (run.held) run.done()
+      else run.hold()
+    } else if (waitTimer.current) shadowApi.current.finish(shadowCur.current)
     else player.toggle()
   }
   const skip = (delta: number) => {
@@ -1052,8 +1084,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
           <ControlButton label={t.listen.back5} onClick={() => skip(-5)}>
             <SkipIcon forward={false} />
           </ControlButton>
-          <ControlButton label={playing ? t.listen.pause : t.listen.play} big onClick={toggle}>
-            {playing ? <Icon d="M7 5h4v14H7zM13 5h4v14h-4z" /> : <Icon d="M8 5v14l11-7z" />}
+          <ControlButton label={shownPlaying ? t.listen.pause : t.listen.play} big onClick={toggle}>
+            {shownPlaying ? <Icon d="M7 5h4v14H7zM13 5h4v14h-4z" /> : <Icon d="M8 5v14l11-7z" />}
           </ControlButton>
           <ControlButton label={t.listen.fwd5} onClick={() => skip(5)}>
             <SkipIcon forward />
