@@ -239,3 +239,10 @@ Cách làm và các bẫy gặp phải:
 
 - **Chốt hai câu hỏi sau rà soát:** (1) bấm tạm dừng trong lúc chú thích thì chú thích đứng yên chờ người dùng bấm phát (bấm phát thì vào bài ngay). Trong 2 giây đếm ngược nút hiện "Tạm dừng" (vì bài sắp phát), sau khi giữ lại hiện "Phát"; lệnh từ phím cách và màn khoá đi qua cùng hàm `toggle`. Tắt màn hình lúc đang giữ thì không tự phát. (2) Bấm bài trước/sau trong F / A / M: luôn về lượt 1 của chế độ, kèm chú thích (`goStep` đặt lại step 0 và gọi `goToPos(..., true)`).
 - **Bài học:** khi hỏi người dùng, chọn lại đúng chỗ mình để hở; câu trả lời là quy tắc nên ghi vào code dưới dạng một chỗ duy nhất (`toggle`, `goStep`) thay vì rải ra nhiều nút. Kiểm bằng Chrome: chú thích còn nguyên sau 2,6 giây khi đã bấm tạm dừng, bấm phát thì mất ngay; chưa kiểm được việc đổi bài vì chỉ thử một bài, và chưa thử trên iPhone.
+
+## Trang Hướng dẫn (Guidance)
+
+- **Yêu cầu:** nút "Hướng dẫn" ở chân trang, cạnh "Giới thiệu và nguồn" và "Ủng hộ"; ghi sơ qua cách dùng app: từ vựng, viết, nghe, chế độ nghe FAM (F / A / M) hiệu quả.
+- **Cách làm:** màn mới `Guide` (view `guide` trong `App.tsx`), chữ nằm trong `messages.ts` (`guide.sections`, có cả tiếng Việt và tiếng Anh; nút chân trang tiếng Anh là "Guidance"). Chân trang cho phép xuống dòng khi màn hẹp vì giờ có ba nút.
+- **Sai sót tự bắt được:** bản nháp đầu viết "nghe phát âm từng từ" ở phần từ vựng, nhưng màn từ vựng không có phát âm từng từ; đối chiếu `Vocab.tsx` rồi sửa. Tên nút tiếng Anh ("Listen again", "Continue dictation") cũng lấy lại đúng từ `messages.ts`.
+- **Bài học:** văn bản hướng dẫn phải đối chiếu với code từng câu; mô tả tính năng theo trí nhớ dễ nói sai. Khi thêm tính năng mới, nhớ cập nhật `guide` trong `messages.ts`.

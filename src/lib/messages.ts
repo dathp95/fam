@@ -28,7 +28,7 @@ const vi = {
     levelBar: 'Tiến độ lên cấp',
     xpLeft: (xp: number, left: number) => `${xp} XP · còn ${left} lên cấp`,
   },
-  footer: { nav: 'Thông tin', about: 'Giới thiệu và nguồn', donate: 'Ủng hộ' },
+  footer: { nav: 'Thông tin', guide: 'Hướng dẫn', about: 'Giới thiệu và nguồn', donate: 'Ủng hộ' },
   update: { newVersion: 'Có bản mới', reload: 'Tải lại', later: 'Để sau' },
   error: {
     title: 'Có lỗi xảy ra',
@@ -272,6 +272,56 @@ const vi = {
     errNewer: 'File sao lưu được tạo bởi phiên bản FAM mới hơn. Hãy cập nhật ứng dụng rồi thử lại.',
     errNoProgress: 'File sao lưu không có dữ liệu tiến độ.',
   },
+  guide: {
+    back: '← Quay lại',
+    title: 'Hướng dẫn',
+    intro: 'FAM giúp bạn luyện nghe tiếng Anh mỗi ngày. Dưới đây là cách dùng nhanh và các chế độ học.',
+    sections: [
+      {
+        title: 'Bắt đầu nhanh',
+        items: [
+          'Tab "Nghe": chọn một bài rồi bấm nút Nghe. Bấm biểu tượng chọn nhiều bài để nghe liền cả danh sách.',
+          'Tab "Thư mục" gom bài theo chủ đề; tab "Gần đây" cho bạn nghe lại bài vừa học. Có thể đánh dấu sao để đưa bài yêu thích lên đầu, tìm bài bằng kính lúp.',
+          'App nhớ chỗ bạn nghe dở để nghe tiếp, và tự đếm chuỗi ngày học, XP, cấp độ. Tiến độ lưu trong trình duyệt: vào "Giới thiệu và nguồn" để xuất file sao lưu.',
+        ],
+      },
+      {
+        title: 'Học từ vựng',
+        items: [
+          'Ở mỗi bài có nút quyển sách: mở danh sách từ vựng của bài; đọc đến cuối thì nút chuyển xanh, rồi bấm Nghe để vào nghe bài ngay.',
+          'Nên xem từ vựng trước khi nghe, rồi nghe lại để thấy các từ đó trong câu.',
+        ],
+      },
+      {
+        title: 'Luyện viết (chép chính tả)',
+        items: [
+          'Bấm nút bút chì ở bài: nghe từng câu, gõ lại những gì bạn nghe được rồi bấm Kiểm tra.',
+          'App so sánh từng từ và chấm điểm; từ 60 điểm là đạt. Dùng Gợi ý khi bí (bị trừ điểm), Bỏ qua để xem đáp án, Nghe lại để nghe lại câu.',
+          'Chép dở thì lần sau có nút "Chép tiếp". Chép đúng giúp cộng XP.',
+        ],
+      },
+      {
+        title: 'Luyện nghe',
+        items: [
+          'Chỉnh tốc độ (chậm lại khi mới nghe), lặp một bài hoặc cả danh sách, hoặc phát ngẫu nhiên. Có hẹn giờ ngủ.',
+          'Bật phụ đề EN và VN theo ý bạn. Bấm một câu để nghe lại đúng câu đó.',
+          'Shadow: nghe xong mỗi câu thì app dừng cho bạn nói theo; chỉnh thời gian nói theo ở thanh điều khiển. Hoàn thành một lượt nghe sẽ được cộng điểm, nghe shadow được nhiều hơn.',
+          'Nhạc nền không lời: bấm biểu tượng nhạc để bật hoặc tắt (mỗi lần bật là một bài ngẫu nhiên).',
+        ],
+      },
+      {
+        title: 'Chế độ xem phim và cách nghe FAM hiệu quả',
+        items: [
+          'Bấm biểu tượng xem phim ở màn nghe: chữ lớn, từng câu theo lời đọc, các thanh tự ẩn sau vài giây (chạm màn hình để hiện lại).',
+          'Ba chế độ đặc biệt F, A, M chạy nhiều lượt cùng một bài, mỗi lượt đổi cách hỗ trợ; trước mỗi lượt có chú thích 2 giây. Các chế độ này không cộng điểm.',
+          'F: EN → EN + VN → VN. Dùng khi mới học bài: hiểu nghĩa rồi nghe quen tai.',
+          'A: như F, thêm một lượt không phụ đề để tự kiểm tra bạn đã nghe được chưa.',
+          'M: như A, thêm lượt shadow (nói theo) trước lượt không phụ đề, để luyện phát âm và nhịp nói.',
+          'Gợi ý lộ trình: ngày đầu chạy F; những ngày sau chạy A; khi đã quen, chạy M rồi tự nói theo. Mỗi lượt chọn tốc độ vừa sức; bấm lại F / A / M đang bật để quay về chế độ thường.',
+        ],
+      },
+    ],
+  },
   donate: {
     back: '← Quay lại',
     title: 'Ủng hộ FAM',
@@ -309,7 +359,7 @@ const en: typeof vi = {
     levelBar: 'Progress to the next level',
     xpLeft: (xp: number, left: number) => `${xp} XP · ${left} to the next level`,
   },
-  footer: { nav: 'Information', about: 'About and sources', donate: 'Support' },
+  footer: { nav: 'Information', guide: 'Guidance', about: 'About and sources', donate: 'Support' },
   update: { newVersion: 'A new version is ready', reload: 'Reload', later: 'Later' },
   error: {
     title: 'Something went wrong',
@@ -552,6 +602,56 @@ const en: typeof vi = {
     errVersion: 'The backup file has a missing or wrong version number.',
     errNewer: 'This backup was made by a newer version of FAM. Update the app and try again.',
     errNoProgress: 'The backup file has no progress data.',
+  },
+  guide: {
+    back: '← Back',
+    title: 'Guidance',
+    intro: 'FAM helps you practice English listening every day. Here is a quick guide and the study modes.',
+    sections: [
+      {
+        title: 'Quick start',
+        items: [
+          'The "Nghe" (Listen) tab: pick a lesson and press Listen. Use the multi-select icon to play a whole list in a row.',
+          'The folders tab groups lessons by topic; the "Recent" tab lets you replay what you just studied. Star a lesson to put it first, and use the magnifier to search.',
+          'The app remembers where you stopped, and counts your streak, XP and level. Progress is kept in your browser: open "About and sources" to export a backup file.',
+        ],
+      },
+      {
+        title: 'Learning vocabulary',
+        items: [
+          "Each lesson has a book button: it opens the lesson's vocabulary; read to the end and the button turns green, then press Listen to play the lesson.",
+          'Read the vocabulary before listening, then listen again to hear those words in sentences.',
+        ],
+      },
+      {
+        title: 'Writing (dictation)',
+        items: [
+          'Press the pencil button on a lesson: listen to each sentence, type what you hear, then press Check.',
+          'The app compares word by word and scores you; 60 points or more is a pass. Use Hint when stuck (it costs points), Skip to see the answer, and Listen again to hear the sentence once more.',
+          'If you stop halfway, a "Continue dictation" button appears next time. Correct answers earn XP.',
+        ],
+      },
+      {
+        title: 'Listening',
+        items: [
+          'Change the speed (slower at first), repeat one lesson or the whole list, or shuffle. There is a sleep timer.',
+          'Turn EN and VN subtitles on or off as you like. Tap a sentence to hear just that sentence.',
+          'Shadowing: after each sentence the app pauses so you can say it aloud; set the time to speak on the control bar. A finished listen earns points, and shadowing earns more.',
+          'Instrumental background music: press the music icon to turn it on or off (each time a random track).',
+        ],
+      },
+      {
+        title: 'Cinema mode and listening the FAM way',
+        items: [
+          'Press the cinema icon on the listen screen: big text, one sentence at a time following the voice, and the bars hide by themselves after a few seconds (tap the screen to bring them back).',
+          'The special modes F, A and M run the same lesson several rounds, each with different support; a 2-second caption comes before each round. These modes give no points.',
+          'F: EN → EN + VN → VN. Use it when the lesson is new: understand the meaning, then get used to the sound.',
+          'A: like F, plus a round with no subtitles to check what you can really hear.',
+          'M: like A, plus a shadowing round before the no-subtitle round, to practice pronunciation and rhythm.',
+          'Suggested path: F on day one; A on the next days; once it feels easy, M and say it aloud. Pick a comfortable speed; press the active F / A / M again to go back to the normal mode.',
+        ],
+      },
+    ],
   },
   donate: {
     back: '← Back',

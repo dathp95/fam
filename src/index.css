@@ -170,7 +170,7 @@ body:has(.practice) { overflow: hidden; overscroll-behavior: none; }
 
 .donate-qr { display: block; width: 100%; max-width: 280px; height: auto; margin: 0 auto; border-radius: 8px; }
 .donate-center { text-align: center; justify-content: center; }
-.site-footer { display: flex; justify-content: center; align-items: center; gap: 16px; margin-top: auto; padding-top: 24px; }
+.site-footer { flex-wrap: wrap; display: flex; justify-content: center; align-items: center; gap: 16px; margin-top: auto; padding-top: 24px; }
 .site-footer .btn.link { font-size: 14px; color: var(--muted); }
 .wrap p a { color: var(--accent); }
 
@@ -501,3 +501,5 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
   .cinema-caption { animation: cinema-caption-in 0.35s ease both; }
   @keyframes cinema-caption-in { from { opacity: 0; } to { opacity: 1; } }
 }
+
+.guide-list { margin: 0; padding-left: 1.2em; display: grid; gap: 0.5em; line-height: 1.5; }

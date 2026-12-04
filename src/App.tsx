@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { About } from './components/About.tsx'
+import { Guide } from './components/Guide.tsx'
 import { CelebrationToast } from './components/Celebration.tsx'
 import { Donate } from './components/Donate.tsx'
 import { Home } from './components/Home.tsx'
@@ -44,6 +45,7 @@ type View =
   | { name: 'home' }
   | { name: 'new' }
   | { name: 'about' }
+  | { name: 'guide' }
   | { name: 'streak' }
   | { name: 'vocab'; lesson: StaticLesson | MediaLesson }
   | { name: 'donate'; from: 'home' | 'about' }
@@ -412,6 +414,7 @@ File audio được chuyển vào inbox/lessons/done/, file của thư mục đ�
           }}
         />
       )}
+      {view.name === 'guide' && <Guide onBack={goHome} />}
       {view.name === 'donate' && (
         <Donate onBack={() => (view.from === 'about' ? setView({ name: 'about' }) : goHome())} />
       )}
@@ -433,6 +436,7 @@ File audio được chuyển vào inbox/lessons/done/, file của thư mục đ�
       {/* The footer would sit below the control bar and push it up at the end of the list. */}
       {view.name !== 'listen' && (
         <SiteFooter
+          onGuide={() => setView({ name: 'guide' })}
           onAbout={() => setView({ name: 'about' })}
           onDonate={() => setView({ name: 'donate', from: view.name === 'about' ? 'about' : 'home' })}
         />
