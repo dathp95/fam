@@ -69,7 +69,7 @@ const reducedMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce
 /** The page is hidden (the screen is off or another app is in front): there is nobody to watch a card or wait for. */
 const inBackground = (): boolean => document.visibilityState === 'hidden'
 /** How long the caption of a F / A / M round stays before the lesson plays. */
-const CAPTION_MS = 2000
+const CAPTION_MS = 3000
 
 export function Listen({ queue, index, source, startAt, resolveSource, onFinished, onPosition, onBack, theme, onToggleTheme, celebrating }: Props) {
   const { m: t } = useLang()

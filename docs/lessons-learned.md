@@ -229,7 +229,7 @@ Cách làm và các bẫy gặp phải:
 ## F / A / M: chú thích trước mỗi lượt
 
 - **Yêu cầu:** mỗi lần chuyển lượt ở F / A / M hiện chú thích "Phương pháp luyện nghe của FAM: nghe với sub EN / EN+VN / VN / Shadow...", khoảng 2 giây trước khi chạy bài.
-- **Cách làm:** `goToStep` không phát ngay nữa: tạm dừng, tua về 0, hiện lớp phủ `.cinema-caption` (tiêu đề, tên lượt, "A · Lần 2/4"), hẹn giờ `CAPTION_MS = 2000` rồi mới `play()`. Bài kế tiếp trong danh sách cũng chờ chú thích của lượt 1 (`goToPos(..., captioned)` đặt `autoPlay: false`). Tên lượt lấy từ `stepKind(mode, step)` trong `cinemaModes.ts` (có test). Thoát F/A/M thì hủy hẹn giờ và chú thích.
+- **Cách làm:** `goToStep` không phát ngay nữa: tạm dừng, tua về 0, hiện lớp phủ `.cinema-caption` (tiêu đề, tên lượt, "A · Lần 2/4"), hẹn giờ `CAPTION_MS` (nay là 3000) rồi mới `play()`. Bài kế tiếp trong danh sách cũng chờ chú thích của lượt 1 (`goToPos(..., captioned)` đặt `autoPlay: false`). Tên lượt lấy từ `stepKind(mode, step)` trong `cinemaModes.ts` (có test). Thoát F/A/M thì hủy hẹn giờ và chú thích.
 - **Ngoại lệ:** khi tắt màn hình (`inBackground()`) không chờ, phát luôn vì iOS treo trang không phát và hẹn giờ có thể không chạy.
 - **Lint:** khai báo hàm `showCaption` bằng `function` làm cảnh báo `react(purity)` ở `Date.now` của shadow (trình biên dịch React suy sai chuỗi gọi); đổi thành `useCallback` đặt trước `goToStep` thì hết.
 - **Kiểm:** Chrome không đầu: chú thích hiện đúng chữ ở lượt 1 và 2, mất sau ~2 giây. Chrome không đầu không tự phát âm thanh nên chưa thấy được âm thanh bắt đầu sau chú thích; chưa thử trên iPhone. Nhạc nền cũng tạm dừng trong 2 giây đó vì nó chỉ phát khi bài đang phát.
@@ -253,3 +253,5 @@ Cách làm và các bẫy gặp phải:
 - **Cách hiểu (mình tự chọn, đã báo người dùng):** chỉ áp dụng trong chế độ xem phim, vì màn nghe thường đã luôn có tên bài. Dùng lại lớp chú thích 2 giây có sẵn: chú thích có thêm trường `title`. Chế độ thường: chỉ hiện tên bài (khi sang bài kế trong danh sách, bấm bài trước/sau, hoặc lặp lại một bài). F / A / M: tên bài nằm trên chú thích phương pháp, chỉ ở lượt 1 (`goToStep` truyền `title` khi `n === 0`; bài kế trong danh sách cũng vậy); các lượt sau chỉ có chú thích phương pháp. Không hiện khi vừa mở chế độ xem phim giữa lúc bài đang phát để khỏi làm ngắt bài.
 - **Kiểm:** Chrome không đầu: lượt 1 của A có tên bài + phương pháp, lượt 2 chỉ phương pháp, thoát A thì không còn chú thích. Chưa thử chế độ thường (đổi bài, lặp một bài) và iPhone.
 - **Bài học:** khi yêu cầu mơ hồ về phạm vi ("trước khi phát một bài"), chọn cách ít gây phiền nhất và nói rõ để người dùng sửa.
+
+- **Chú thích 2 giây thành 3 giây:** người dùng muốn lâu hơn để kịp đọc (cả chú thích phương pháp lẫn tên bài). Chỉ đổi một hằng `CAPTION_MS` trong `Listen.tsx` từ 2000 lên 3000, và sửa chữ "2 giây" ở trang Hướng dẫn và `TASKS.md`. Bài học: con số hiển thị trong chữ hướng dẫn phải đi cùng hằng số; nên tìm các chỗ viết con số đó khi đổi.

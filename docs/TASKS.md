@@ -322,6 +322,6 @@ Quyết định (Milestone 0): bỏ Albums, Home chỉ có tab "Nghe" | "Gần �
 - [x] Chế độ xem phim trong màn nghe: màn đen, từng câu EN (trắng) + VN (vàng), nút phát/dừng, tốc độ, câu trước/sau, thoát.
 - [x] Nhạc nền không lời trong chế độ xem phim: nút bấm đổi bài, danh sách `public/music/index.json` (đang rỗng, chờ file).
 - [x] Chế độ đặc biệt F / A / M trong chế độ xem phim (F: không cộng điểm; A: EN → EN+VN → VN → không sub; M: thêm shadow).
-- [x] F / A / M: mỗi lần chuyển lượt hiện chú thích "Phương pháp luyện nghe của FAM" (sub EN / EN+VN / VN / shadow / không sub, Lần n/N) 2 giây rồi mới phát; tắt màn hình thì phát ngay.
+- [x] F / A / M: mỗi lần chuyển lượt hiện chú thích "Phương pháp luyện nghe của FAM" (sub EN / EN+VN / VN / shadow / không sub, Lần n/N) 3 giây rồi mới phát; tắt màn hình thì phát ngay.
 - [x] Nút "Hướng dẫn" (Guidance) ở chân trang: trang hướng dẫn dùng app, từ vựng, viết, nghe, chế độ xem phim F / A / M.
-- [x] Chế độ xem phim: hiện tên bài 2 giây trước khi phát (F / A / M chỉ ở lượt đầu).
+- [x] Chế độ xem phim: hiện tên bài 3 giây trước khi phát (F / A / M chỉ ở lượt đầu).

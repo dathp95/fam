@@ -313,7 +313,7 @@ const vi = {
         title: 'Chế độ xem phim và cách nghe FAM hiệu quả',
         items: [
           'Bấm biểu tượng xem phim ở màn nghe: chữ lớn, từng câu theo lời đọc, các thanh tự ẩn sau vài giây (chạm màn hình để hiện lại).',
-          'Ba chế độ đặc biệt F, A, M chạy nhiều lượt cùng một bài, mỗi lượt đổi cách hỗ trợ; trước mỗi lượt có chú thích 2 giây. Các chế độ này không cộng điểm.',
+          'Ba chế độ đặc biệt F, A, M chạy nhiều lượt cùng một bài, mỗi lượt đổi cách hỗ trợ; trước mỗi lượt có chú thích 3 giây. Các chế độ này không cộng điểm.',
           'F: EN → EN + VN → VN. Dùng khi mới học bài: hiểu nghĩa rồi nghe quen tai.',
           'A: như F, thêm một lượt không phụ đề để tự kiểm tra bạn đã nghe được chưa.',
           'M: như A, thêm lượt shadow (nói theo) trước lượt không phụ đề, để luyện phát âm và nhịp nói.',
@@ -644,7 +644,7 @@ const en: typeof vi = {
         title: 'Cinema mode and listening the FAM way',
         items: [
           'Press the cinema icon on the listen screen: big text, one sentence at a time following the voice, and the bars hide by themselves after a few seconds (tap the screen to bring them back).',
-          'The special modes F, A and M run the same lesson several rounds, each with different support; a 2-second caption comes before each round. These modes give no points.',
+          'The special modes F, A and M run the same lesson several rounds, each with different support; a 3-second caption comes before each round. These modes give no points.',
           'F: EN → EN + VN → VN. Use it when the lesson is new: understand the meaning, then get used to the sound.',
           'A: like F, plus a round with no subtitles to check what you can really hear.',
           'M: like A, plus a shadowing round before the no-subtitle round, to practice pronunciation and rhythm.',
