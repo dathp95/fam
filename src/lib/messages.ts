@@ -245,6 +245,10 @@ const vi = {
   about: {
     back: '← Quay lại',
     title: 'Giới thiệu và nguồn',
+    offlineTitle: 'Nghe offline',
+    offlineSwitch: 'Tải trước bài và thư mục yêu thích',
+    offlineNote:
+      'Khi bật, app tải sẵn âm thanh của các bài và thư mục bạn gắn sao để nghe được khi không có mạng. Mỗi bài khoảng 1 MB và việc tải dùng dữ liệu di động nếu bạn không dùng wifi. App chỉ tải khi đang mở ở màn hình chính; bỏ sao không xóa bài đã tải.',
     intro:
       'FAM là viết tắt của FAMILY: một gia đình cùng học mỗi ngày. Hiện FAM luyện nghe tiếng Anh, và trong tương lai sẽ có thêm nhiều ngôn ngữ khác. Cái tên cũng gần với "farm": mỗi ngày cày một chút, bài nghe là hạt giống, mỗi lần nghe là một lần tưới.',
     nonProfit: 'FAM là dự án phi lợi nhuận, miễn phí, không cần đăng ký.',
@@ -312,6 +316,7 @@ const vi = {
           'Bật phụ đề EN và VN theo ý bạn. Bấm một câu để nghe lại đúng câu đó.',
           'Shadow: nghe xong mỗi câu thì app dừng cho bạn nói theo; chỉnh thời gian nói theo ở thanh điều khiển. Hoàn thành một lượt nghe sẽ được cộng điểm, nghe shadow được nhiều hơn.',
           'Nhạc nền không lời: bấm biểu tượng nhạc để bật hoặc tắt (mỗi lần bật là một bài ngẫu nhiên).',
+          'Nghe offline: bật "Tải trước bài và thư mục yêu thích" ở màn Giới thiệu thì bài và thư mục gắn sao được tải sẵn khi bạn mở app; vòng tròn cạnh ngôi sao đầy kèm dấu tick là đã sẵn sàng.',
           'Nghe offline: khi nghe một danh sách, app tải sẵn các bài còn lại ở nền (vòng tròn cạnh biểu tượng nhạc). Vòng đầy và có dấu tick là cả danh sách nghe được khi không có mạng; tải bằng dữ liệu di động sẽ tốn dung lượng.',
         ],
       },
@@ -582,6 +587,10 @@ const en: typeof vi = {
   about: {
     back: '← Back',
     title: 'About and sources',
+    offlineTitle: 'Offline listening',
+    offlineSwitch: 'Download starred lessons and folders ahead',
+    offlineNote:
+      'When on, the app downloads the audio of the lessons and folders you starred so they play with no network. Each lesson is about 1 MB and the download uses mobile data if you are not on wifi. It only downloads while the app is open on the home screen; removing a star does not delete lessons already downloaded.',
     intro:
       'FAM stands for FAMILY: a family learning together every day. Today FAM trains English listening, and more languages will come later. The name also sounds like "farm": a little work every day, a lesson is a seed and every listen is a watering.',
     nonProfit: 'FAM is a free, non-profit project and needs no sign-up.',
@@ -649,6 +658,7 @@ const en: typeof vi = {
           'Turn EN and VN subtitles on or off as you like. Tap a sentence to hear just that sentence.',
           'Shadowing: after each sentence the app pauses so you can say it aloud; set the time to speak on the control bar. A finished listen earns points, and shadowing earns more.',
           'Instrumental background music: press the music icon to turn it on or off (each time a random track).',
+          'Offline listening: turn on "Download starred lessons and folders ahead" in the About screen and starred lessons and folders download while the app is open; a full circle with a tick next to the star means they are ready.',
           'Offline listening: while you play a list, the app downloads the other lessons in the background (the circle next to the music icon). A full circle with a tick means the whole list plays with no network; downloading on mobile data uses your data plan.',
         ],
       },

@@ -3,6 +3,7 @@ import { applyExtras, exportProgressFile, readBackupFile } from '../lib/backupFi
 import { useLang } from '../hooks/useLang.ts'
 import type { Progress } from '../lib/progress.ts'
 import { ABOUT, CONTACT_EMAIL, mailto } from '../lib/siteInfo.ts'
+import { loadOfflineFavorites, saveOfflineFavorites } from '../lib/favoriteOffline.ts'
 
 interface Props {
   onBack: () => void
@@ -19,6 +20,7 @@ export function About({ onBack, onDonate, progress, onImportProgress }: Props) {
   const b = m.backup
   const fileInput = useRef<HTMLInputElement>(null)
   const [message, setMessage] = useState<{ ok: boolean; text: string } | null>(null)
+  const [offlineFavorites, setOfflineFavorites] = useState(loadOfflineFavorites)
 
   async function exportFile() {
     try {
@@ -77,6 +79,21 @@ export function About({ onBack, onDonate, progress, onImportProgress }: Props) {
           ))}{' '}
           {m.about.referencesMore}
         </p>
+      </section>
+      <section className="card stack" aria-labelledby="offline-heading">
+        <h3 id="offline-heading">{m.about.offlineTitle}</h3>
+        <label className="row switch-row">
+          <input
+            type="checkbox"
+            checked={offlineFavorites}
+            onChange={(e) => {
+              setOfflineFavorites(e.target.checked)
+              saveOfflineFavorites(e.target.checked)
+            }}
+          />
+          <span>{m.about.offlineSwitch}</span>
+        </label>
+        <p className="muted">{m.about.offlineNote}</p>
       </section>
       <section className="card stack" aria-labelledby="backup-heading">
         <h3 id="backup-heading">{b.title}</h3>

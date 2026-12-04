@@ -1,6 +1,10 @@
-import { useState, type FormEvent } from 'react'
+import { useMemo, useState, type FormEvent, type ReactNode } from 'react'
 import { useKept } from '../hooks/useKept.ts'
 import { useLang } from '../hooks/useLang.ts'
+import { useFavoriteOffline } from '../hooks/useFavoriteOffline.ts'
+import { OfflineRing } from './OfflineRing.tsx'
+import { favoriteAudio, loadOfflineFavorites } from '../lib/favoriteOffline.ts'
+import { assetUrl } from '../lib/catalog.ts'
 import type { Messages } from '../lib/messages.ts'
 import type { LoadedCatalog } from '../lib/catalog.ts'
 import { currentLesson, defaultTab, nextSort, orderedLessons, recentLessons, sortByLessonOrder, stepTab, tabsFor, type HomeTab, type SortOrder } from '../lib/homeTabs.ts'
@@ -102,6 +106,25 @@ export function Home({
     saveFavorites(next)
   }
   const [unlocked, setUnlocked] = useState<Set<string>>(loadUnlocked)
+  // Starred folders and lessons are fetched in the background for offline listening, when the learner turned that on (About screen).
+  const [offlineFavorites] = useState(loadOfflineFavorites)
+  const favAudio = useMemo(
+    () => favoriteAudio(catalog?.lessons ?? [], catalog?.folders ?? [], unlocked, favorites, (l) => assetUrl(l.audioUrl)),
+    [catalog, unlocked, favorites],
+  )
+  const favOffline = useFavoriteOffline(offlineFavorites, favAudio.urls)
+  /** The progress circle of a starred folder or lesson (null when there is nothing to show). */
+  const ringFor = (urls: string[] | undefined): ReactNode => {
+    if (favOffline.status === 'off' || !urls || urls.length === 0) return null
+    const done = urls.filter((u) => favOffline.cached.has(u)).length
+    const status = done === urls.length ? 'done' : favOffline.status === 'failed' ? 'failed' : 'running'
+    const label = status === 'done' ? m.listen.offline.done(urls.length) : status === 'failed' ? m.listen.offline.failed(done, urls.length) : m.listen.offline.running(done, urls.length)
+    return (
+      <span className="offline-mini" role="img" aria-label={label} title={label}>
+        <OfflineRing fill={done / urls.length} status={status} size={16} />
+      </span>
+    )
+  }
   // Lessons whose vocabulary was read to the end (the book button turns green); read again whenever Home appears.
   const [vocabRead] = useState<Set<string>>(loadVocabRead)
   const [asking, setAsking] = useState<string | null>(null)
@@ -277,6 +300,7 @@ export function Home({
         vocabRead={vocabRead.has(l.id)}
         favorite={favorites.lessons.includes(l.id)}
         onFavorite={() => changeFavorites(toggleLesson(favorites, l.id))}
+        offline={favorites.lessons.includes(l.id) ? ringFor([favAudio.lessons.get(l.id)].filter((u): u is string => u !== undefined)) : null}
         onEdit={onEditStatic && (() => onEditStatic(l))}
         onDelete={onDeleteStatic && (() => onDeleteStatic(l))}
       />
@@ -527,6 +551,7 @@ export function Home({
                     >
                       <FavoriteIcon size={18} filled={favorites.folders.includes(f.name)} />
                     </button>
+                    {favorites.folders.includes(f.name) && ringFor(favAudio.folders.get(f.name))}
                     <button
                       className="folder-btn"
                       aria-label={`${m.home.folderAria(f.name, f.count, f.locked ? (closed ? 'closed' : 'open') : 'none')}${f.hidden ? ', đang ẩn với người học' : ''}`}
@@ -833,6 +858,7 @@ function ListenCard({
   onDelete,
   favorite = false,
   onFavorite,
+  offline = null,
 }: {
   lesson: StaticLesson | MediaLesson
   info: ListenInfo | undefined
@@ -856,6 +882,8 @@ function ListenCard({
   onDelete?: () => void
   favorite?: boolean
   onFavorite?: () => void
+  /** Progress circle of the offline copy (starred lessons, when the switch is on). */
+  offline?: ReactNode
 }) {
   const { m } = useLang()
   const heard = info !== undefined && info.count > 0
@@ -895,6 +923,7 @@ function ListenCard({
               <FavoriteIcon size={16} filled={favorite} />
             </button>
           )}
+          {offline}
           <h3>{l.title}</h3>
         </div>
       <div className="lesson-foot">

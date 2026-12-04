@@ -23,12 +23,12 @@ export function fraction(done: number, total: number, partial = 0): number {
 }
 
 /**
- * Fetches `urls` one after another (those already stored are skipped) and reports progress as `(finished files, 0..1 of the current one)`.
+ * Fetches `urls` one after another (those already stored are skipped) and reports progress as `(finished files, 0..1 of the current one, the file that just finished)`.
  * A network error stops it with 'failed'; a file that does not exist is skipped but also makes the result 'failed'.
  */
 export async function prefetchAudio(
   urls: string[],
-  onProgress: (done: number, partial: number) => void,
+  onProgress: (done: number, partial: number, finished?: string) => void,
   signal: AbortSignal,
   env: PrefetchEnv = browserEnv(),
 ): Promise<PrefetchResult> {
@@ -40,7 +40,7 @@ export async function prefetchAudio(
     if (signal.aborted) return 'aborted'
     if (await env.isCached(url)) {
       done++
-      onProgress(done, 0)
+      onProgress(done, 0, url)
       continue
     }
     try {
@@ -70,7 +70,7 @@ export async function prefetchAudio(
       }
       if (!stored) return 'unavailable'
       done++
-      onProgress(done, 0)
+      onProgress(done, 0, url)
     } catch {
       return signal.aborted ? 'aborted' : 'failed'
     }

@@ -509,12 +509,15 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 /* Progress circle of the audio fetched ahead for offline listening: full (with a tick) = ready */
 .btn.offline-ring { padding: 0; }
 .btn.offline-ring:disabled { opacity: 1; cursor: default; }
-.offline-ring svg { display: block; }
-.offline-ring circle { fill: none; stroke-width: 2.6; }
-.offline-ring .ring-track { stroke: var(--line); }
-.offline-ring .ring-fill { stroke: var(--accent); stroke-linecap: round; }
-.offline-ring.failed .ring-fill { stroke: var(--muted); }
-.offline-ring .ring-check { fill: none; stroke: var(--accent); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.offline-ring svg, .offline-mini svg { display: block; }
+.offline-mini { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; }
+.title-row .offline-mini { height: 18px; }
+.switch-row { gap: 10px; align-items: center; cursor: pointer; }
+.offline-ring-svg circle { fill: none; stroke-width: 2.6; }
+.offline-ring-svg .ring-track { stroke: var(--line); }
+.offline-ring-svg .ring-fill { stroke: var(--accent); stroke-linecap: round; }
+.offline-ring-svg.failed .ring-fill { stroke: var(--muted); }
+.offline-ring-svg .ring-check { fill: none; stroke: var(--accent); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 @media (prefers-reduced-motion: no-preference) {
-  .offline-ring .ring-fill { transition: stroke-dasharray 0.4s ease; }
+  .offline-ring-svg .ring-fill { transition: stroke-dasharray 0.4s ease; }
 }

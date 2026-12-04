@@ -21,6 +21,7 @@ import {
 import { afterEnd, type AfterEnd, makeOrder, modeFor, modeOf, nextMode, positionOf, settingsOf, stepPosition } from '../lib/playlist.ts'
 import { countsListen, hasSteps, isShadowStep, lastStep, stepKind, viewOfStep, type SpecialMode, type StepView } from '../lib/cinemaModes.ts'
 import { useOfflineAudio } from '../hooks/useOfflineAudio.ts'
+import { OfflineRing } from './OfflineRing.tsx'
 import { parseMusic, pickTrack, type MusicTrack } from '../lib/music.ts'
 import { shadowPauseMs, shadowStep } from '../lib/shadow.ts'
 import { availableSubLangs, subLabel, subShort, subText } from '../lib/subtitles.ts'
@@ -784,11 +785,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             disabled={offline.status !== 'failed'}
             onClick={offline.retry}
           >
-            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
-              <circle className="ring-track" cx="12" cy="12" r="9" />
-              <circle className="ring-fill" cx="12" cy="12" r="9" pathLength="100" strokeDasharray={`${Math.round(offline.fill * 100)} 100`} transform="rotate(-90 12 12)" />
-              {offline.status === 'done' && <path className="ring-check" d="M8 12.5l2.7 2.7L16 9.5" />}
-            </svg>
+            <OfflineRing fill={offline.fill} status={offline.status} />
           </button>
         )}
         <button
