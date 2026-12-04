@@ -19,7 +19,7 @@ import {
   type ListenPrefs,
 } from '../lib/listen.ts'
 import { afterEnd, type AfterEnd, makeOrder, modeFor, modeOf, nextMode, positionOf, settingsOf, stepPosition } from '../lib/playlist.ts'
-import { countsListen, FULL_VIEW, hasSteps, isShadowStep, lastStep, viewOfStep, type SpecialMode, type StepView } from '../lib/cinemaModes.ts'
+import { countsListen, hasSteps, isShadowStep, lastStep, viewOfStep, type SpecialMode, type StepView } from '../lib/cinemaModes.ts'
 import { parseMusic, pickTrack, type MusicTrack } from '../lib/music.ts'
 import { shadowPauseMs, shadowStep } from '../lib/shadow.ts'
 import { availableSubLangs, subLabel, subShort, subText } from '../lib/subtitles.ts'
@@ -171,7 +171,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     specialRef.current = next
     if (hasSteps(next)) goToStep(0, next)
     else {
-      setStepView(next === 'F' ? FULL_VIEW : null) // F always shows EN + VN; the normal mode goes back to the learner's switches
+      setStepView(null) // the normal mode goes back to the learner's switches
       setStep(0)
       if (hasSteps(special)) {
         userMoved()

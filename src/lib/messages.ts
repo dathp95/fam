@@ -170,7 +170,7 @@ const vi = {
     cinemaExit: 'Thoát chế độ xem phim',
     musicOff: 'Bật nhạc nền',
     special: {
-      F: 'F: chỉ phát, không cộng điểm',
+      F: 'F: chạy lần lượt EN, EN+VN, VN (không cộng điểm)',
       A: 'A: chạy lần lượt EN, EN+VN, VN, không phụ đề (không cộng điểm)',
       M: 'M: như A, thêm shadow ở cuối (không cộng điểm)',
     },
@@ -442,7 +442,7 @@ const en: typeof vi = {
     cinemaExit: 'Leave cinema mode',
     musicOff: 'Play background music',
     special: {
-      F: 'F: just play, no points',
+      F: 'F: runs EN, EN+VN, VN in turn (no points)',
       A: 'A: runs EN, EN+VN, VN, no subtitles in turn (no points)',
       M: 'M: like A, then shadowing at the end (no points)',
     },

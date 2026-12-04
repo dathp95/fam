@@ -2,12 +2,20 @@ import { describe, expect, it } from 'vitest'
 import { countsListen, hasSteps, isShadowStep, lastStep, viewOfStep } from './cinemaModes.ts'
 
 describe('cinema special modes', () => {
-  it('A has four steps and M has five', () => {
+  it('F has three steps, A four and M five', () => {
+    expect(lastStep('F')).toBe(2)
     expect(lastStep('A')).toBe(3)
     expect(lastStep('M')).toBe(4)
-    expect(lastStep('F')).toBe(-1)
-    expect(hasSteps('F')).toBe(false)
-    expect(hasSteps('A') && hasSteps('M')).toBe(true)
+    expect(lastStep('none')).toBe(-1)
+    expect(hasSteps('none')).toBe(false)
+    expect(['F', 'A', 'M'].every((m) => hasSteps(m as 'F'))).toBe(true)
+  })
+  it('F walks EN, EN + VN, VN', () => {
+    expect([0, 1, 2].map((n) => viewOfStep('F', n))).toEqual([
+      { en: true, vi: false },
+      { en: true, vi: true },
+      { en: false, vi: true },
+    ])
   })
   it('A walks EN, EN + VN, VN, none', () => {
     expect([0, 1, 2, 3].map((n) => viewOfStep('A', n))).toEqual([
