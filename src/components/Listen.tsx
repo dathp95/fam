@@ -21,6 +21,7 @@ import {
 import { afterEnd, type AfterEnd, makeOrder, modeFor, modeOf, nextMode, positionOf, settingsOf, stepPosition } from '../lib/playlist.ts'
 import { countsListen, hasSteps, isShadowStep, lastStep, stepKind, viewOfStep, type SpecialMode, type StepView } from '../lib/cinemaModes.ts'
 import { useOfflineAudio } from '../hooks/useOfflineAudio.ts'
+import { useOfflineMusic } from '../hooks/useOfflineMusic.ts'
 import { OfflineRing } from './OfflineRing.tsx'
 import { parseMusic, pickTrack, type MusicTrack } from '../lib/music.ts'
 import { shadowPauseMs, shadowStep } from '../lib/shadow.ts'
@@ -151,6 +152,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     .concat(queue.slice(0, index + 1))
     .flatMap((l) => (l.kind === 'static' ? [assetUrl(l.audioUrl)] : []))
   const offline = useOfflineAudio(offlineUrls)
+  useOfflineMusic(offline.status === 'done') // the background music follows the lessons
   const playRef = useRef(player.play)
   useEffect(() => {
     playRef.current = player.play

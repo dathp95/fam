@@ -3,6 +3,7 @@ import { useKept } from '../hooks/useKept.ts'
 import { useLang } from '../hooks/useLang.ts'
 import { useCachedAudio } from '../hooks/useCachedAudio.ts'
 import { useFavoriteOffline } from '../hooks/useFavoriteOffline.ts'
+import { useOfflineMusic } from '../hooks/useOfflineMusic.ts'
 import { OfflineRing } from './OfflineRing.tsx'
 import { favoriteAudio, loadOfflineFavorites } from '../lib/favoriteOffline.ts'
 import { browserEnv } from '../lib/offline.ts'
@@ -126,6 +127,7 @@ export function Home({
     return [...new Set([...manualUrls, ...(offlineFavorites ? favAudio.urls : [])])]
   }, [manual, folderAudio, favAudio, offlineFavorites])
   const favOffline = useFavoriteOffline(offlineFavorites || manual.length > 0, wantedUrls)
+  useOfflineMusic(favOffline.status === 'done') // the background music follows the lessons
   const storedAudio = useCachedAudio([...new Set([...[...folderAudio.values()].flat(), ...favAudio.urls])], favOffline.cached.size)
   /**
    * The circle of a folder or lesson: full green with a tick when every file is stored; the progress circle while a starred

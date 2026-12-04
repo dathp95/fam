@@ -5,7 +5,7 @@
  *
  *   shell      precached on install (index.html, manifest, icons, the hashed /assets/ files index.html uses)
  *   navigation network first, cached index.html when offline
- *   catalogs   lessons/index.json and the lessons/<folder>.json files: stale-while-revalidate
+ *   catalogs   lessons/index.json, the lessons/<folder>.json files and music/index.json: stale-while-revalidate
  *   assets/    cache first (hashed file names never change)
  *   audio      cache first, with Range (206) support for Safari; cached the first time it is played
  *
@@ -25,6 +25,8 @@ const INDEX_HTML = at('index.html')
 const HOME = SCOPE // the app's own address: hosts such as Cloudflare redirect /index.html to /
 const SHELL = ['site.webmanifest', 'favicon.ico', 'icons/favicon.svg', 'icons/apple-touch-icon.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'].map(at)
 const CATALOGS = [at('lessons/index.json')]
+/** The list of background music tracks: kept like the catalogs so the music button works offline. */
+const MUSIC_INDEX = at('music/index.json')
 /** Lesson data: index.json and the <folder>.json files next to it (not the audio, which lives in lessons/voa/). */
 const isCatalogPath = (path) => /^lessons\/[a-z0-9][a-z0-9-]*\.json$/.test(path)
 
@@ -219,7 +221,7 @@ self.addEventListener('fetch', (event) => {
   const path = url.pathname.slice(new URL(SCOPE).pathname.length)
   const bare = at(path) // same URL without the query string
 
-  if (CATALOGS.includes(bare) || isCatalogPath(path)) {
+  if (CATALOGS.includes(bare) || bare === MUSIC_INDEX || isCatalogPath(path)) {
     event.respondWith(staleWhileRevalidate(new Request(bare), DATA_CACHE))
   } else if (path.startsWith('assets/')) {
     event.respondWith(cacheFirst(request, STATIC_CACHE))
