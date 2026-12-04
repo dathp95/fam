@@ -824,7 +824,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
                     return (
                       <li key={sent.id} className={`cinema-line${d === 0 ? ' now' : d === 1 ? ' near' : ' far'}`}>
                         <p className="cinema-en">{sent.text}</p>
-                        {d === 0 && showVi && subText(sent, cinemaSub) && <p className="cinema-sub">{subText(sent, cinemaSub)}</p>}
+                        {showVi && subText(sent, cinemaSub) && <p className="cinema-sub">{subText(sent, cinemaSub)}</p>}
                       </li>
                     )
                   })}

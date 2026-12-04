@@ -474,12 +474,17 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 /* Flowing sentences in F / A / M: the current one bright and large in the middle, the neighbours dim and smaller */
 .cinema-viewport { position: relative; flex: 1; min-height: 0; overflow: hidden; }
 .cinema-flow { position: absolute; left: 0; right: 0; top: 0; margin: 0; padding: 0; list-style: none; }
-@media (prefers-reduced-motion: no-preference) { .cinema-flow { transition: transform 0.45s ease; } .cinema-line { transition: opacity 0.35s; } }
-.cinema-line { padding: 0.35em 0; }
-.cinema-line.near { opacity: 0.38; }
-.cinema-line.far { opacity: 0; visibility: hidden; }
-.cinema-line.near .cinema-en { font-size: calc(var(--cinema-scale, 1) * clamp(13px, min(3.8vw, 4.6vh), 26px)); font-weight: 600; }
-.cinema-line .cinema-sub { margin-top: 0.3em; }
+/* Every line has the same layout size, so nothing jumps when the sentence changes: the neighbours are only scaled down and faded, and the whole list glides up. */
+@media (prefers-reduced-motion: no-preference) {
+  .cinema-flow { transition: transform 0.7s cubic-bezier(0.22, 0.61, 0.36, 1); }
+  .cinema-line { transition: opacity 0.6s ease, transform 0.7s cubic-bezier(0.22, 0.61, 0.36, 1); }
+  .cinema-line .cinema-sub { transition: opacity 0.5s ease; }
+}
+.cinema-line { padding: 0.45em 0; transform-origin: center; }
+.cinema-line.near { opacity: 0.38; transform: scale(0.72); }
+.cinema-line.far { opacity: 0; transform: scale(0.6); visibility: hidden; }
+.cinema-line:not(.now) .cinema-sub { opacity: 0; }
 /* The turning logo sits in the middle of the whole phone, not of the space between the bars */
 .cinema-logo-wrap { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; }
 .cinema-logo-wrap .cinema-logo { align-self: auto; }
+.cinema-line .cinema-sub { margin-top: 0.3em; }
