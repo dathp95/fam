@@ -307,3 +307,10 @@ Cách làm và các bẫy gặp phải:
 - **Bài học:** khi người dùng đổi hướng (từ tự động sang chủ động), xóa hẳn đường code cũ thay vì để lại cờ tắt: ít chỗ sai hơn, và nhớ rà lại chữ hướng dẫn nhắc tới tính năng đã bỏ. Mình vẫn gặp lỗi chuỗi có `\n` khi viết file bằng script: dùng hằng `String.fromCharCode(10)` hoặc công cụ ghi file.
 
 - **Biểu tượng tải của bài chuyển lên dòng tên bài:** người dùng muốn thứ tự "ngôi sao | biểu tượng tải | tên bài" (không còn ở dòng 2 cạnh số câu). Đã chuyển lại vào `.title-row` và bỏ lớp `.lesson-meta`. Ảnh chụp cho thấy chữ tên bài lệch nhau 4 px giữa bài đã tải (hình tròn 20 px) và chưa tải (nút 24 px): đặt chiều rộng hình tròn bằng nút (24 px). Bài học: các trạng thái thay nhau trong cùng một khe phải có cùng kích thước, nếu không các hàng không thẳng.
+
+## Đổi mật khẩu thư mục thì các máy đã mở khoá phải bị khoá lại
+
+- **Lỗi:** đổi mật khẩu thư mục "Redo 1" nhưng điện thoại từng mở khoá vẫn vào thẳng. Nguyên nhân: máy chỉ lưu **tên** thư mục khi mở khoá (`fam.folders.unlocked`), không lưu gì về mật khẩu, nên mật khẩu mới không làm mất mở khoá cũ.
+- **Cách sửa:** máy lưu `unlockToken` = tên thư mục (chữ thường) + `::` + mã băm mật khẩu lúc mở. `isClosed` so token hiện tại với những token đã lưu; đổi mật khẩu thì mã băm đổi (muối mới) nên token cũ không khớp, thư mục tự khoá lại. Định dạng cũ (chỉ lưu tên) không khớp nên mọi máy phải nhập mật khẩu lại một lần sau khi cập nhật (đã báo người dùng). Phần sao lưu tiến độ vẫn lưu danh sách chuỗi nên không cần đổi định dạng file sao lưu.
+- **Kiểm:** 1 test mới (đổi mật khẩu thì khoá lại; định dạng cũ bị hỏi lại) và bản build trong Chrome: định dạng cũ → "password protected"; token đúng mã băm → "unlocked"; token mã băm khác → "password protected".
+- **Bài học:** trạng thái "đã mở khoá" phải gắn với phiên bản bí mật mà nó mở (mã băm), không chỉ với tên; mọi chỗ lưu quyền truy cập cục bộ nên có cách thu hồi khi bí mật đổi. Chỉ là khoá mềm: người biết đường dẫn vẫn tải thẳng được file.

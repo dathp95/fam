@@ -11,6 +11,7 @@ import {
   openLessons,
   parseFolders,
   parseUnlocked,
+  unlockToken,
   type FolderDef,
 } from './folders.ts'
 import type { StaticLesson } from './types.ts'
@@ -103,10 +104,18 @@ describe('folders of lessons', () => {
 
   it('hides the lessons of a locked folder until it is unlocked', () => {
     expect(isClosed(defs, new Set(), 'Lubi')).toBe(true)
-    expect(isClosed(defs, new Set(['lubi']), 'Lubi')).toBe(false)
+    expect(isClosed(defs, new Set([unlockToken(defs[0])]), 'Lubi')).toBe(false)
     expect(isClosed(defs, new Set(), 'Redo')).toBe(false)
     expect(openLessons(lessons, defs, new Set()).map((l) => l.id)).toEqual(['a', 'b', 'c', 'e'])
-    expect(openLessons(lessons, defs, new Set(['Lubi'])).map((l) => l.id)).toEqual(['a', 'b', 'c', 'd', 'e'])
+    expect(openLessons(lessons, defs, new Set([unlockToken(defs[0])])).map((l) => l.id)).toEqual(['a', 'b', 'c', 'd', 'e'])
+  })
+
+  it('locks a folder again when its password changes, and ignores unlocks saved as plain names', () => {
+    const before = new Set([unlockToken(defs[0])])
+    const changed = [{ ...defs[0], lock: makeLock('new-salt', 'other') }, ...defs.slice(1)]
+    expect(isClosed(defs, before, 'Lubi')).toBe(false)
+    expect(isClosed(changed, before, 'Lubi')).toBe(true)
+    expect(isClosed(defs, new Set(['Lubi']), 'Lubi')).toBe(true) // the old format: asked once more
   })
 })
 

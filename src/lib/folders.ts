@@ -102,9 +102,17 @@ export function listFolders(lessons: readonly StaticLesson[], defs: readonly Fol
 export const lessonsInFolder = <L extends Pick<StaticLesson, 'folder' | 'level'>>(lessons: readonly L[], name: string): L[] =>
   lessons.filter((l) => same(folderOf(l), name))
 
-/** Whether a folder is closed: hidden by the admin, or it has a password and is not unlocked on this device. */
-export const isClosed = (defs: readonly FolderDef[], unlocked: ReadonlySet<string>, name: string): boolean =>
-  defOf(defs, name)?.hidden === true || (defOf(defs, name)?.lock !== undefined && ![...unlocked].some((u) => same(u, name)))
+/**
+ * What this device saves when a folder is unlocked: the folder name together with the hash of the password at that moment.
+ * When the admin sets a new password the hash differs, so the saved token no longer matches and the folder is locked again.
+ */
+export const unlockToken = (def: Pick<FolderDef, 'name' | 'lock'>): string => `${def.name.toLocaleLowerCase()}::${def.lock?.hash ?? ''}`
+
+/** Whether a folder is closed: hidden by the admin, or it has a password and this device has not unlocked that password. */
+export const isClosed = (defs: readonly FolderDef[], unlocked: ReadonlySet<string>, name: string): boolean => {
+  const def = defOf(defs, name)
+  return def?.hidden === true || (def?.lock !== undefined && !unlocked.has(unlockToken(def)))
+}
 
 /** The lessons the learner may see: those of folders that are not closed. */
 export const openLessons = <L extends Pick<StaticLesson, 'folder' | 'level'>>(

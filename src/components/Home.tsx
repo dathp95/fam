@@ -10,7 +10,7 @@ import { assetUrl } from '../lib/catalog.ts'
 import type { Messages } from '../lib/messages.ts'
 import type { LoadedCatalog } from '../lib/catalog.ts'
 import { currentLesson, defaultTab, nextSort, orderedLessons, recentLessons, sortByLessonOrder, stepTab, tabsFor, type HomeTab, type SortOrder } from '../lib/homeTabs.ts'
-import { checkPassword, isClosed, listFolders, loadUnlocked, lessonsInFolder, openLessons, saveUnlocked } from '../lib/folders.ts'
+import { checkPassword, isClosed, unlockToken, listFolders, loadUnlocked, lessonsInFolder, openLessons, saveUnlocked } from '../lib/folders.ts'
 import { groupStaticLessons } from '../lib/lessonGroups.ts'
 import { formatDuration } from '../lib/listen.ts'
 import type { Dictations } from '../lib/dictate.ts'
@@ -239,12 +239,13 @@ export function Home({
 
   function tryUnlock(e: FormEvent, name: string) {
     e.preventDefault()
-    const lock = defs.find((d) => d.name === name)?.lock
-    if (!lock || !checkPassword(lock, password)) {
+    const def = defs.find((d) => d.name === name)
+    const lock = def?.lock
+    if (!def || !lock || !checkPassword(lock, password)) {
       setPasswordError(true)
       return
     }
-    const next = new Set(unlocked).add(name)
+    const next = new Set(unlocked).add(unlockToken(def))
     setUnlocked(next)
     saveUnlocked(next)
     setPassword('')
