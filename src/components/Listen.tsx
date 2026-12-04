@@ -150,7 +150,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
 
   // ---- cinema special modes
   const shadowBefore = useRef(false)
-  const [caption, setCaption] = useState<{ mode: SpecialMode; step: number; held: boolean } | null>(null)
+  const [caption, setCaption] = useState<{ mode: SpecialMode; step: number; held: boolean; title?: string } | null>(null)
   /** The running caption, so the play / pause button can hold it (pause) or end it now (play). */
   const captionRun = useRef<{ done: () => void; hold: () => void; held: boolean } | null>(null)
   /** The play button shows "pause" while a caption counts down (the lesson is about to play), "play" once it is held. */
@@ -167,10 +167,10 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     [],
   )
   /** The caption of the method (which subtitles this round has) is shown for CAPTION_MS, then `then` starts the audio. */
-  const showCaption = useCallback((n: number, mode: SpecialMode, then: () => void) => {
+  const showCaption = useCallback((n: number, mode: SpecialMode, then: () => void, title?: string) => {
     window.clearTimeout(captionTimer.current)
     captionStop.current()
-    setCaption({ mode, step: n, held: false })
+    setCaption({ mode, step: n, held: false, title })
     const done = () => {
       window.clearTimeout(captionTimer.current)
       captionStop.current()
@@ -211,7 +211,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     }
     player.pause()
     player.seek(0)
-    showCaption(n, mode, () => player.play())
+    showCaption(n, mode, () => player.play(), n === 0 ? current.lesson.title : undefined)
   }
   /** The last step of A / M is over: a list goes on with the next lesson, whose steps start from the first one; a single lesson stops. */
   function endCycle() {
@@ -274,7 +274,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       userMoved() // no pause carries over to the next lesson
       // F / A / M: the next lesson waits for the caption of its first round (not when the screen is off).
       const hold = captioned && !inBackground()
-      if (hold) showCaption(0, specialRef.current, () => playRef.current())
+      if (hold) showCaption(0, specialRef.current, () => playRef.current(), next.title)
       setCurrent({ lesson: next, source: src, startAt: 0, autoPlay: !hold })
       window.scrollTo(0, 0)
     },
@@ -283,8 +283,13 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
 
   useEffect(() => {
     const run = (step: AfterEnd) => {
-      if (step.kind === 'replay') player.playFrom(0)
-      else if (step.kind === 'goto') void goToPos(step.pos, order)
+      if (step.kind === 'replay') {
+        if (cinema && !inBackground()) {
+          player.pause()
+          player.seek(0)
+          showCaption(0, 'none', () => player.play(), current.lesson.title) // cinema: the title first, then the lesson again
+        } else player.playFrom(0)
+      } else if (step.kind === 'goto') void goToPos(step.pos, order, cinema)
     }
     /** The lesson is over (for shadow mode: its last pause too): carry on as the play mode says. */
     const endLesson = () => {
@@ -327,7 +332,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
           setStepView(viewOfStep(special, 0))
           setShadow(false)
         }
-        void goToPos(to, order, hasSteps(special))
+        void goToPos(to, order, hasSteps(special) || cinema)
       },
     }
     // The celebration just ended while the lesson had already finished: carry on now.
@@ -899,11 +904,14 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
           </div>
           {caption && (
             <div className="cinema-caption" key={`${caption.mode}${caption.step}`} role="status">
-              <p className="cinema-caption-title">{t.listen.method}</p>
-              <p className="cinema-caption-step">{t.listen.methodStep[stepKind(caption.mode, caption.step)]}</p>
+              {caption.title && <p className="cinema-caption-lesson">{caption.title}</p>}
+              {caption.mode !== 'none' && <p className="cinema-caption-title">{t.listen.method}</p>}
+              {caption.mode !== 'none' && <p className="cinema-caption-step">{t.listen.methodStep[stepKind(caption.mode, caption.step)]}</p>}
+              {caption.mode !== 'none' && (
               <p className="cinema-caption-count">
                 {caption.mode} · {t.listen.methodCount(caption.step + 1, lastStep(caption.mode) + 1)}
               </p>
+              )}
             </div>
           )}
           <div className={`cinema-text${!showEn && showVi ? ' vi-only' : ''}`} ref={textRef}>

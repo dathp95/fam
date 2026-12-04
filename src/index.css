@@ -503,3 +503,5 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 }
 
 .guide-list { margin: 0; padding-left: 1.2em; display: grid; gap: 0.5em; line-height: 1.5; }
+
+.cinema-caption-lesson { font-family: var(--display); font-weight: 700; font-size: clamp(24px, min(8vw, 9vh), 44px); line-height: 1.2; color: var(--ink); margin-bottom: 0.4em !important; }

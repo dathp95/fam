@@ -246,3 +246,10 @@ Cách làm và các bẫy gặp phải:
 - **Cách làm:** màn mới `Guide` (view `guide` trong `App.tsx`), chữ nằm trong `messages.ts` (`guide.sections`, có cả tiếng Việt và tiếng Anh; nút chân trang tiếng Anh là "Guidance"). Chân trang cho phép xuống dòng khi màn hẹp vì giờ có ba nút.
 - **Sai sót tự bắt được:** bản nháp đầu viết "nghe phát âm từng từ" ở phần từ vựng, nhưng màn từ vựng không có phát âm từng từ; đối chiếu `Vocab.tsx` rồi sửa. Tên nút tiếng Anh ("Listen again", "Continue dictation") cũng lấy lại đúng từ `messages.ts`.
 - **Bài học:** văn bản hướng dẫn phải đối chiếu với code từng câu; mô tả tính năng theo trí nhớ dễ nói sai. Khi thêm tính năng mới, nhớ cập nhật `guide` trong `messages.ts`.
+
+## Tên bài trước khi phát (chế độ xem phim)
+
+- **Yêu cầu:** trước khi phát một bài, hiện tên bài 2 giây; ở F / A / M chỉ hiện ở lượt đầu tiên.
+- **Cách hiểu (mình tự chọn, đã báo người dùng):** chỉ áp dụng trong chế độ xem phim, vì màn nghe thường đã luôn có tên bài. Dùng lại lớp chú thích 2 giây có sẵn: chú thích có thêm trường `title`. Chế độ thường: chỉ hiện tên bài (khi sang bài kế trong danh sách, bấm bài trước/sau, hoặc lặp lại một bài). F / A / M: tên bài nằm trên chú thích phương pháp, chỉ ở lượt 1 (`goToStep` truyền `title` khi `n === 0`; bài kế trong danh sách cũng vậy); các lượt sau chỉ có chú thích phương pháp. Không hiện khi vừa mở chế độ xem phim giữa lúc bài đang phát để khỏi làm ngắt bài.
+- **Kiểm:** Chrome không đầu: lượt 1 của A có tên bài + phương pháp, lượt 2 chỉ phương pháp, thoát A thì không còn chú thích. Chưa thử chế độ thường (đổi bài, lặp một bài) và iPhone.
+- **Bài học:** khi yêu cầu mơ hồ về phạm vi ("trước khi phát một bài"), chọn cách ít gây phiền nhất và nói rõ để người dùng sửa.
