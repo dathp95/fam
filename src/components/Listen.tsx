@@ -574,17 +574,19 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   const [music, setMusic] = useState(-1)
   const lastTrack = useRef(-1)
   const musicEl = useRef<HTMLAudioElement | null>(null)
-  useEffect(() => {
-    if (tracks.length > 0) return
-    let live = true
+  /** Reads the track list (the manifest is not cached offline, so a failed read is simply tried again at the next tap). */
+  const loadTracks = (): Promise<MusicTrack[]> =>
     fetch(assetUrl('music/index.json'))
       .then((r) => (r.ok ? r.json() : []))
-      .then((raw) => live && setTracks(parseMusic(raw)))
-      .catch(() => {})
-    return () => {
-      live = false
-    }
-  }, [tracks.length])
+      .then((raw) => {
+        const list = parseMusic(raw)
+        setTracks(list)
+        return list
+      })
+      .catch(() => [])
+  useEffect(() => {
+    void loadTracks()
+  }, [])
   const track = music >= 0 ? tracks[music] : undefined
   useEffect(() => {
     if (!track) {
@@ -600,25 +602,27 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   }, [track, playing])
   useEffect(() => () => musicEl.current?.pause(), [])
   /** The music on / off button; the same one sits in the listen screen's top row and in the cinema's. */
-  const musicButton = (className: string) =>
-    tracks.length > 0 && (
-      <button
-        className={className}
-        aria-pressed={music >= 0}
-        aria-label={track ? t.listen.music(track.title) : t.listen.musicOff}
-        title={track ? `${t.listen.music(track.title)}${track.credit ? ` · ${track.credit}` : ''}` : t.listen.musicOff}
-        onClick={() => {
-          if (music >= 0) setMusic(-1)
-          else {
-            const next = pickTrack(lastTrack.current, tracks.length)
-            lastTrack.current = next
-            setMusic(next)
-          }
-        }}
-      >
-        <MusicIcon />
-      </button>
-    )
+  const turnMusicOn = (list: MusicTrack[]) => {
+    const next = pickTrack(lastTrack.current, list.length)
+    if (next < 0) return
+    lastTrack.current = next
+    setMusic(next)
+  }
+  const musicButton = (className: string) => (
+    <button
+      className={className}
+      aria-pressed={music >= 0}
+      aria-label={track ? t.listen.music(track.title) : t.listen.musicOff}
+      title={track ? `${t.listen.music(track.title)}${track.credit ? ` · ${track.credit}` : ''}` : t.listen.musicOff}
+      onClick={() => {
+        if (music >= 0) setMusic(-1)
+        else if (tracks.length > 0) turnMusicOn(tracks)
+        else void loadTracks().then(turnMusicOn)
+      }}
+    >
+      <MusicIcon />
+    </button>
+  )
   const [held, setHeld] = useState({ lesson: current.lesson, idx: -1 })
   if (held.lesson !== current.lesson) setHeld({ lesson: current.lesson, idx: -1 })
   else if (active >= 0 && active !== held.idx) setHeld({ lesson: current.lesson, idx: active })

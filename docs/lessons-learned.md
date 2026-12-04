@@ -214,3 +214,11 @@ Cách làm và các bẫy gặp phải:
 
 - **Chỉ EN mới trôi; EN+VN hiện từng câu:** mình hiểu sai "giữ như cũ" là giữ danh sách trôi có thu nhỏ. Người dùng muốn lượt EN+VN trở về kiểu một câu một lần (EN trên, VN dưới, như ảnh). Giờ `flowing` chỉ bật khi hiện EN mà không hiện VN; đã xóa class `with-sub` và các luật thu nhỏ không còn dùng.
 - **Bài học:** "như cũ" nghĩa là kiểu hiển thị trước khi có tính năng mới, không phải bản gần nhất mình làm; khi mơ hồ thì dựa vào ảnh người dùng gửi.
+
+## Nút nhạc biến mất; bật nhạc phát ngẫu nhiên
+
+- **Lỗi:** có lần mở chế độ xem phim thì không có nút nhạc (ảnh iPhone: chỉ EN VN F A M X).
+- **Nguyên nhân:** nút chỉ vẽ khi đã đọc xong `music/index.json` (`tracks.length > 0 && ...`). Danh sách đọc một lần lúc mở màn nghe; nếu mạng 4G chập chờn làm lần đọc đó hỏng thì không bao giờ đọc lại, nút biến mất cho tới khi mở lại màn nghe. File này cũng không được service worker lưu nên offline là mất.
+- **Cách sửa:** nút luôn hiện. Lần bấm bật nhạc mà chưa có danh sách thì đọc lại rồi mới phát; đọc lỗi thì lần bấm sau đọc tiếp.
+- **Phát ngẫu nhiên:** `pickTrack(last, count, random)` chọn bài ngẫu nhiên, không trùng bài vừa phát (trừ khi chỉ có một bài); test bơm `random` để kiểm.
+- **Bài học:** nút điều khiển không được phụ thuộc vào một lần tải mạng đã có thể thất bại; luôn hiện và tải lại khi người dùng bấm. Chưa thử trên iPhone thật.

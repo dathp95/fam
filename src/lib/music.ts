@@ -24,7 +24,11 @@ export function parseMusic(raw: unknown): MusicTrack[] {
   return out
 }
 
-/** The track to play when the music is turned on: the one after the last played, so each turn-on is a new track. */
-export function pickTrack(last: number, count: number): number {
-  return count <= 0 ? -1 : (last + 1) % count
+/** A random track for when the music is turned on, never the one played last (unless it is the only one). `random` is injectable for tests. */
+export function pickTrack(last: number, count: number, random: () => number = Math.random): number {
+  if (count <= 0) return -1
+  if (count === 1) return 0
+  const skip = last >= 0 && last < count
+  const n = Math.min(Math.floor(random() * (skip ? count - 1 : count)), (skip ? count - 1 : count) - 1)
+  return skip && n >= last ? n + 1 : n
 }

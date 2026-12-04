@@ -20,10 +20,18 @@ describe('parseMusic', () => {
 })
 
 describe('pickTrack', () => {
-  it('goes to the next track each time and wraps around', () => {
-    expect(pickTrack(-1, 2)).toBe(0)
-    expect(pickTrack(0, 2)).toBe(1)
-    expect(pickTrack(1, 2)).toBe(0)
+  it('picks at random but never the track played last', () => {
+    for (let r = 0; r < 1; r += 0.05) {
+      const n = pickTrack(2, 5, () => r)
+      expect(n).toBeGreaterThanOrEqual(0)
+      expect(n).toBeLessThan(5)
+      expect(n).not.toBe(2)
+    }
+    expect(pickTrack(-1, 3, () => 0.99)).toBe(2)
+    expect(pickTrack(-1, 3, () => 0)).toBe(0)
+  })
+  it('copes with one track or none', () => {
+    expect(pickTrack(0, 1)).toBe(0)
     expect(pickTrack(-1, 0)).toBe(-1)
   })
 })
