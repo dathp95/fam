@@ -60,6 +60,8 @@ interface Current {
 
 /** The bars (and the cinema top row) fade this long after the last touch or after playback starts. */
 const BARS_HIDE_MS = 2500
+/** On the listen screen while the lesson is paused the bars wait longer before they hide. */
+const BARS_HIDE_PAUSED_MS = 5000
 
 /** After the learner scrolls by hand, auto-scroll stays off for this long. */
 const MANUAL_SCROLL_PAUSE_MS = 3000
@@ -629,28 +631,45 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   // The close button shows for a second when the mode opens, then hides; a tap on the screen brings it back.
   const [exitShown, setExitShown] = useState(0) // counts the "show" requests: each one restarts the timer
   const [exitVisible, setExitVisible] = useState(false)
-  const [barVisible, setBarVisible] = useState(false) // the control bar stays a second longer than the close button
-  // The bars also hide 2 s after playback starts (not while paused); touching the screen brings them back.
-  const hides = cinema || playing
+  const [barVisible, setBarVisible] = useState(true) // the control bar stays a second longer than the close button
+  // The bars hide by themselves, 2.5 s after the lesson starts playing (and in cinema mode), or 5 s without a touch while it
+  // is paused; touching the screen brings them back.
+  const hideAfter = cinema || playing ? BARS_HIDE_MS : BARS_HIDE_PAUSED_MS
   useEffect(() => {
-    if (!hides) return
     const show = window.setTimeout(() => {
       setExitVisible(true)
       setBarVisible(true)
     }, 0)
-    const hide = window.setTimeout(() => setExitVisible(false), BARS_HIDE_MS)
-    const hideBar = window.setTimeout(() => setBarVisible(false), BARS_HIDE_MS)
+    const hide = window.setTimeout(() => setExitVisible(false), hideAfter)
+    const hideBar = window.setTimeout(() => setBarVisible(false), hideAfter)
     return () => {
       window.clearTimeout(show)
       window.clearTimeout(hide)
       window.clearTimeout(hideBar)
     }
-  }, [hides, cinema, exitShown])
+  }, [hideAfter, cinema, exitShown])
+  // The tap that wakes hidden bars must not also press whatever lies under them (a sentence would start playing while paused).
+  const barsHidden = useRef(false)
+  const swallowClickUntil = useRef(0)
   useEffect(() => {
-    if (!playing || cinema) return
-    const wake = () => setExitShown((n) => n + 1)
-    window.addEventListener('pointerdown', wake, { passive: true })
-    return () => window.removeEventListener('pointerdown', wake)
+    if (cinema) return
+    const wake = () => {
+      if (barsHidden.current && !playing) swallowClickUntil.current = Date.now() + 500
+      setExitShown((n) => n + 1)
+    }
+    const swallow = (e: MouseEvent) => {
+      if (Date.now() < swallowClickUntil.current) {
+        swallowClickUntil.current = 0
+        e.stopPropagation()
+        e.preventDefault()
+      }
+    }
+    window.addEventListener('pointerdown', wake, { passive: true, capture: true })
+    window.addEventListener('click', swallow, { capture: true })
+    return () => {
+      window.removeEventListener('pointerdown', wake, { capture: true })
+      window.removeEventListener('click', swallow, { capture: true })
+    }
   }, [playing, cinema])
   // The jump-to-current button sits just above the control bar, whatever height the bar has (its padding and safe area differ per phone).
   const barRef = useRef<HTMLDivElement>(null)
@@ -664,7 +683,10 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     watcher.observe(bar)
     return () => watcher.disconnect()
   }, [])
-  const barsFaded = hides && !barVisible && !speedOpen && !shadowOpen && !sleepOpen
+  const barsFaded = !barVisible && !speedOpen && !shadowOpen && !sleepOpen
+  useEffect(() => {
+    barsHidden.current = barsFaded
+  }, [barsFaded])
   // Background music (instrumental, already quiet in the file): on the listen screen and in cinema mode, only while the lesson plays.
   const [tracks, setTracks] = useState<MusicTrack[]>([])
   const [music, setMusic] = useState(-1)
