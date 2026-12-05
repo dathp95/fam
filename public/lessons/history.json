@@ -1,0 +1,3117 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "how-touchscreens-work-the-history-and-layered-structure",
+      "kind": "static",
+      "title": "How Touchscreens Work (P1) : The History and Layered Structure",
+      "langId": "en",
+      "createdAt": 1796440494400,
+      "audioUrl": "lessons/voa/how-touchscreens-work-the-history-and-layered-structure.mp3",
+      "duration": 133.824,
+      "sentences": [
+        {
+          "id": "how-touchscreens-work-the-history-and-layered-structure-1",
+          "text": "The idea of controlling a computer by touching its screen is older than modern phones.",
+          "start": 0.0,
+          "end": 5.5,
+          "subs": {
+            "vi": "Ý tưởng điều khiển máy tính bằng cách chạm vào màn hình đã có từ lâu hơn cả điện thoại hiện đại."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-the-history-and-layered-structure-2",
+          "text": "During the 1960s, engineers looked for ways to use computers easily without traditional keyboards.",
+          "start": 6.29,
+          "end": 13.28,
+          "subs": {
+            "vi": "Trong những năm 1960, các kỹ sư đã tìm cách sử dụng máy tính dễ dàng mà không cần bàn phím truyền thống."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-the-history-and-layered-structure-3",
+          "text": "In 1965, British engineer E. A. Johnson created a finger-operated touchscreen in England.",
+          "start": 14.06,
+          "end": 21.01,
+          "subs": {
+            "vi": "Vào năm 1965, kỹ sư người Anh E. A. Johnson đã tạo ra một màn hình cảm ứng vận hành bằng ngón tay tại Anh."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-the-history-and-layered-structure-4",
+          "text": "His design used electricity to detect a finger touching or moving near a screen.",
+          "start": 21.79,
+          "end": 26.91,
+          "subs": {
+            "vi": "Thiết kế của ông sử dụng điện năng để phát hiện ngón tay chạm vào hoặc di chuyển lại gần màn hình."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-the-history-and-layered-structure-5",
+          "text": "This helped air traffic controllers work with information faster.",
+          "start": 27.7,
+          "end": 31.47,
+          "subs": {
+            "vi": "Điều này giúp các nhân viên kiểm soát không lưu xử lý thông tin nhanh hơn."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-the-history-and-layered-structure-6",
+          "text": "A few years later, American physicist Samuel Hurst and his team developed another type.",
+          "start": 32.26,
+          "end": 37.83,
+          "subs": {
+            "vi": "Vài năm sau, nhà vật lý người Mỹ Samuel Hurst cùng nhóm của ông đã phát triển một loại khác."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-the-history-and-layered-structure-7",
+          "text": "Their design used physical pressure instead of electricity from the human body.",
+          "start": 38.62,
+          "end": 43.57,
+          "subs": {
+            "vi": "Thiết kế của họ sử dụng lực ấn vật lý thay vì điện năng từ cơ thể con người."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-the-history-and-layered-structure-8",
+          "text": "This became known as resistive touchscreen technology.",
+          "start": 44.35,
+          "end": 47.98,
+          "subs": {
+            "vi": "Công nghệ này sau đó được biết đến là công nghệ màn hình cảm ứng điện trở."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-the-history-and-layered-structure-9",
+          "text": "Later, touchscreens appeared in special machines, factory systems, and early personal computers.",
+          "start": 48.77,
+          "end": 54.77,
+          "subs": {
+            "vi": "Sau này, màn hình cảm ứng xuất hiện trong các thiết bị chuyên dụng, hệ thống nhà máy và máy tính cá nhân đời đầu."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-the-history-and-layered-structure-10",
+          "text": "As electronics got smaller, engineers made thinner screens with better touch detection.",
+          "start": 55.56,
+          "end": 60.97,
+          "subs": {
+            "vi": "Khi đồ điện tử trở nên nhỏ gọn hơn, các kỹ sư đã tạo ra màn hình mỏng hơn với khả năng nhận diện chạm tốt hơn."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-the-history-and-layered-structure-11",
+          "text": "Eventually, multi-touch technology allowed screens to recognize several fingers at once.",
+          "start": 61.75,
+          "end": 67.47,
+          "subs": {
+            "vi": "Cuối cùng, công nghệ cảm ứng đa điểm đã cho phép màn hình nhận diện nhiều ngón tay cùng một lúc."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-the-history-and-layered-structure-12",
+          "text": "This turned touchscreens into the interactive displays we use on smartphones and tablets today.",
+          "start": 68.26,
+          "end": 74.21,
+          "subs": {
+            "vi": "Điều này biến màn hình cảm ứng thành những màn hình tương tác mà chúng ta sử dụng trên điện thoại thông minh và máy tính bảng ngày nay."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-the-history-and-layered-structure-13",
+          "text": "To understand how a touchscreen recognizes your finger, you should know it has several layers.",
+          "start": 75.0,
+          "end": 80.38,
+          "subs": {
+            "vi": "Để hiểu cách màn hình cảm ứng nhận ra ngón tay của bạn, bạn nên biết rằng nó có nhiều lớp."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-the-history-and-layered-structure-14",
+          "text": "The outer glass protects the phone from everyday scratches and drops.",
+          "start": 81.17,
+          "end": 85.23,
+          "subs": {
+            "vi": "Lớp kính bên ngoài bảo vệ điện thoại khỏi các vết trầy xước và va đập hằng ngày."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-the-history-and-layered-structure-15",
+          "text": "Underneath the glass are layers that detect touch, show images, and control light.",
+          "start": 86.02,
+          "end": 90.89,
+          "subs": {
+            "vi": "Bên dưới lớp kính là các lớp giúp phát hiện thao tác chạm, hiển thị hình ảnh và điều khiển ánh sáng."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-the-history-and-layered-structure-16",
+          "text": "One very important part is the touch sensor.",
+          "start": 91.68,
+          "end": 94.57,
+          "subs": {
+            "vi": "Một bộ phận rất quan trọng là cảm biến chạm."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-the-history-and-layered-structure-17",
+          "text": "Unlike the pixels that show pictures and text, this layer detects physical touch.",
+          "start": 95.35,
+          "end": 100.35,
+          "subs": {
+            "vi": "Không giống như các điểm ảnh dùng để hiển thị hình ảnh và văn bản, lớp này phát hiện sự tiếp xúc vật lý."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-the-history-and-layered-structure-18",
+          "text": "In modern smartphones, the touch sensor is very thin and sits close to the display.",
+          "start": 101.14,
+          "end": 106.35,
+          "subs": {
+            "vi": "Trong điện thoại thông minh hiện đại, cảm biến chạm rất mỏng và nằm sát màn hình hiển thị."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-the-history-and-layered-structure-19",
+          "text": "It has a network of clear conductive materials arranged in hidden patterns.",
+          "start": 107.14,
+          "end": 111.63,
+          "subs": {
+            "vi": "Nó có một mạng lưới các vật liệu dẫn điện trong suốt được sắp xếp theo các hoa văn ẩn."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-the-history-and-layered-structure-20",
+          "text": "These materials let electrical signals travel through the sensor.",
+          "start": 112.42,
+          "end": 116.31,
+          "subs": {
+            "vi": "Những vật liệu này cho phép các tín hiệu điện truyền qua cảm biến."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-the-history-and-layered-structure-21",
+          "text": "A separate electronic part called the touch controller watches those signals for changes.",
+          "start": 117.1,
+          "end": 122.31,
+          "subs": {
+            "vi": "Một bộ phận điện tử riêng biệt gọi là bộ điều khiển cảm ứng sẽ theo dõi các tín hiệu đó để tìm sự thay đổi."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-the-history-and-layered-structure-22",
+          "text": "The screen does not need to see your finger or feel hard pressure.",
+          "start": 123.1,
+          "end": 126.85,
+          "subs": {
+            "vi": "Màn hình không cần phải nhìn thấy ngón tay của bạn hay cảm nhận lực ấn mạnh."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-the-history-and-layered-structure-23",
+          "text": "Instead, it uses a natural connection between your body and the device's electronics.",
+          "start": 127.63,
+          "end": 133.04,
+          "subs": {
+            "vi": "Thay vào đó, nó sử dụng một sự kết nối tự nhiên giữa cơ thể bạn và các linh kiện điện tử bên trong thiết bị."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://www.youtube.com/@historyofsimplethings",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "History",
+      "vocab": [
+        {
+          "word": "engineer",
+          "meaning": "kỹ sư",
+          "ipa": "/ˌen.dʒɪˈnɪr/",
+          "example": "Engineers looked for easier computer ways."
+        },
+        {
+          "word": "traditional",
+          "meaning": "truyền thống",
+          "ipa": "/trəˈdɪʃ.ən.əl/",
+          "example": "Use computers easily without traditional keyboards."
+        },
+        {
+          "word": "electricity",
+          "meaning": "điện năng, dòng điện",
+          "ipa": "/ɪˌlekˈtrɪs.ə.t̬i/",
+          "example": "His design used electricity to detect."
+        },
+        {
+          "word": "detect",
+          "meaning": "phát hiện, nhận biết",
+          "ipa": "/dɪˈtekt/",
+          "example": "Detect a finger touching a screen."
+        },
+        {
+          "word": "physicist",
+          "meaning": "nhà vật lý học",
+          "ipa": "/ˈfɪz.ə.sɪst/",
+          "example": "American physicist Samuel Hurst developed type."
+        },
+        {
+          "word": "pressure",
+          "meaning": "áp lực, lực ấn",
+          "ipa": "/ˈpreʃ.ɚ/",
+          "example": "Their design used physical finger pressure."
+        },
+        {
+          "word": "resistive",
+          "meaning": "điện trở (công nghệ cảm ứng)",
+          "ipa": "/rɪˈzɪs.tɪv/",
+          "example": "Known as resistive touchscreen technology later."
+        },
+        {
+          "word": "appear",
+          "meaning": "xuất hiện",
+          "ipa": "/əˈpɪr/",
+          "example": "Touchscreens appeared in early personal computers."
+        },
+        {
+          "word": "recognize",
+          "meaning": "nhận diện, nhận ra",
+          "ipa": "/ˈrek.əɡ.naɪz/",
+          "example": "Screens recognize several fingers at once."
+        },
+        {
+          "word": "interactive",
+          "meaning": "có tính tương tác",
+          "ipa": "/ˌɪn.t̬ɚˈæk.tɪv/",
+          "example": "Turned touchscreens into interactive modern displays."
+        },
+        {
+          "word": "layer",
+          "meaning": "lớp",
+          "ipa": "/ˈleɪ.ɚ/",
+          "example": "The smartphone display has several layers."
+        },
+        {
+          "word": "outer",
+          "meaning": "bên ngoài",
+          "ipa": "/ˈaʊ.t̬ɚ/",
+          "example": "The outer glass protects the phone."
+        },
+        {
+          "word": "scratch",
+          "meaning": "vết trầy xước",
+          "ipa": "/skrætʃ/",
+          "example": "Protects phone from everyday glass scratches."
+        },
+        {
+          "word": "pixel",
+          "meaning": "điểm ảnh",
+          "ipa": "/ˈpɪk.səl/",
+          "example": "Pixels show clear pictures and text."
+        },
+        {
+          "word": "sensor",
+          "meaning": "bộ cảm biến",
+          "ipa": "/ˈsen.sɚ/",
+          "example": "One important part is touch sensor."
+        },
+        {
+          "word": "conductive",
+          "meaning": "dẫn điện",
+          "ipa": "/kənˈdʌk.tɪv/",
+          "example": "Network of clear conductive materials inside."
+        },
+        {
+          "word": "arrange",
+          "meaning": "sắp xếp",
+          "ipa": "/əˈreɪndʒ/",
+          "example": "Materials are arranged in hidden patterns."
+        },
+        {
+          "word": "pattern",
+          "meaning": "hoa văn, mô hình",
+          "ipa": "/ˈpæt̬.ɚn/",
+          "example": "Arranged in hidden patterns inside screen."
+        },
+        {
+          "word": "signal",
+          "meaning": "tín hiệu",
+          "ipa": "/ˈsɪɡ.nəl/",
+          "example": "Electrical signals travel through the sensor."
+        },
+        {
+          "word": "controller",
+          "meaning": "bộ điều khiển",
+          "ipa": "/kənˈtroʊ.lɚ/",
+          "example": "Touch controller watches signals for changes."
+        },
+        {
+          "word": "look for",
+          "meaning": "tìm kiếm",
+          "ipa": "/lʊk fɔːr/",
+          "example": "Engineers looked for easier computer ways."
+        },
+        {
+          "word": "instead of",
+          "meaning": "thay vì",
+          "ipa": "/ɪnˈsted əv/",
+          "example": "Used physical pressure instead of electricity."
+        },
+        {
+          "word": "at once",
+          "meaning": "cùng một lúc",
+          "ipa": "/æt wʌns/",
+          "example": "Screens recognize several fingers at once."
+        },
+        {
+          "word": "air traffic controller",
+          "meaning": "nhân viên kiểm soát không lưu",
+          "ipa": "/er ˈtræf.ɪk kənˈtroʊ.lɚ/",
+          "example": "Helped air traffic controllers work faster."
+        },
+        {
+          "word": "multi-touch",
+          "meaning": "cảm ứng đa điểm",
+          "ipa": "/ˌmʌl.tiˈtʌtʃ/",
+          "example": "Multi-touch technology recognizes several fingers easily."
+        }
+      ]
+    },
+    {
+      "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates",
+      "kind": "static",
+      "title": "How Touchscreens Work (P2) : Capacitive Technology and Finger Coordinates",
+      "langId": "en",
+      "createdAt": 1796440641971,
+      "audioUrl": "lessons/voa/how-touchscreens-work-capacitive-technology-and-finger-coordinates.mp3",
+      "duration": 150.024,
+      "sentences": [
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-1",
+          "text": "Most modern smartphones use a technology called a capacitive touchscreen.",
+          "start": 0.0,
+          "end": 4.9,
+          "subs": {
+            "vi": "Hầu hết các điện thoại thông minh hiện đại đều sử dụng một công nghệ gọi là màn hình cảm ứng điện dung."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-2",
+          "text": "It works because of a basic electrical property known as capacitance.",
+          "start": 5.69,
+          "end": 10.01,
+          "subs": {
+            "vi": "Nó hoạt động nhờ vào một đặc tính điện cơ bản được gọi là điện dung."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-3",
+          "text": "To understand this, imagine two conductive surfaces separated by an insulating material.",
+          "start": 10.8,
+          "end": 16.64,
+          "subs": {
+            "vi": "Để hiểu điều này, hãy tưởng tượng hai bề mặt dẫn điện được ngăn cách bởi một vật liệu cách điện."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-4",
+          "text": "Together, they can store an electrical charge, and this setup is called a capacitor.",
+          "start": 17.42,
+          "end": 22.52,
+          "subs": {
+            "vi": "Cùng với nhau, chúng có thể lưu trữ điện tích, và cấu trúc này được gọi là tụ điện."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-5",
+          "text": "Your touchscreen uses tiny electrical parts that work in a very similar way.",
+          "start": 23.3,
+          "end": 28.09,
+          "subs": {
+            "vi": "Màn hình cảm ứng của bạn sử dụng các bộ phận điện tử siêu nhỏ hoạt động theo cách rất giống như vậy."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-6",
+          "text": "The human body naturally conducts electricity because it contains water and minerals.",
+          "start": 28.87,
+          "end": 34.13,
+          "subs": {
+            "vi": "Cơ thể con người dẫn điện một cách tự nhiên vì bên trong chứa nước và các khoáng chất."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-7",
+          "text": "When your finger touches the screen, it interacts with the sensor's electrical field.",
+          "start": 34.92,
+          "end": 39.92,
+          "subs": {
+            "vi": "Khi ngón tay bạn chạm vào màn hình, nó sẽ tương tác với điện trường của bộ cảm biến."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-8",
+          "text": "This contact changes the electrical charge measured by the touchscreen.",
+          "start": 40.7,
+          "end": 45.25,
+          "subs": {
+            "vi": "Sự tiếp xúc này làm thay đổi điện tích mà màn hình cảm ứng đo được."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-9",
+          "text": "The sensor notices this tiny change and sends the data to the touch controller.",
+          "start": 46.03,
+          "end": 50.93,
+          "subs": {
+            "vi": "Cảm biến nhận thấy sự thay đổi siêu nhỏ này và gửi dữ liệu đến bộ điều khiển cảm ứng."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-10",
+          "text": "The controller then knows that a finger has touched a specific spot on the screen.",
+          "start": 51.72,
+          "end": 56.12,
+          "subs": {
+            "vi": "Sau đó, bộ điều khiển biết được rằng một ngón tay đã chạm vào một điểm cụ thể trên màn hình."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-11",
+          "text": "This is why tapping the glass with your bare finger works without any physical buttons.",
+          "start": 56.9,
+          "end": 61.52,
+          "subs": {
+            "vi": "Đây là lý do tại sao việc chạm vào mặt kính bằng ngón tay trần lại có tác dụng mà không cần bất kỳ nút bấm vật lý nào."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-12",
+          "text": "However, knowing a touch happened is only half of the job.",
+          "start": 62.3,
+          "end": 65.84,
+          "subs": {
+            "vi": "Tuy nhiên, việc biết có một cú chạm xảy ra chỉ là một nửa công việc."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-13",
+          "text": "The screen also needs to find out the exact location of your finger.",
+          "start": 66.62,
+          "end": 70.9,
+          "subs": {
+            "vi": "Màn hình cũng cần tìm ra vị trí chính xác của ngón tay bạn."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-14",
+          "text": "To find your finger's position, modern touchscreens use a grid of sensor electrodes.",
+          "start": 71.69,
+          "end": 76.78,
+          "subs": {
+            "vi": "Để xác định vị trí ngón tay, màn hình cảm ứng hiện đại sử dụng một mạng lưới các điện cực cảm biến."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-15",
+          "text": "These tiny electrodes are arranged in crossing horizontal and vertical lines.",
+          "start": 77.57,
+          "end": 82.47,
+          "subs": {
+            "vi": "Những điện cực siêu nhỏ này được sắp xếp theo các đường ngang và dọc giao cắt nhau."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-16",
+          "text": "Each crossing point creates a small sensing area that the system can watch.",
+          "start": 83.26,
+          "end": 87.87,
+          "subs": {
+            "vi": "Mỗi điểm giao nhau tạo ra một vùng cảm ứng nhỏ mà hệ thống có thể theo dõi."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-17",
+          "text": "When you touch the screen, the electrical properties of nearby sensing areas change.",
+          "start": 88.66,
+          "end": 93.75,
+          "subs": {
+            "vi": "Khi bạn chạm vào màn hình, đặc tính điện của các vùng cảm ứng lân cận sẽ thay đổi."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-18",
+          "text": "The controller measures these changes and finds which parts of the grid were affected.",
+          "start": 94.54,
+          "end": 99.44,
+          "subs": {
+            "vi": "Bộ điều khiển đo lường những thay đổi này và tìm ra phần nào của mạng lưới đã bị tác động."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-19",
+          "text": "By comparing signals from different lines, the system calculates your finger's position in two directions.",
+          "start": 100.22,
+          "end": 106.4,
+          "subs": {
+            "vi": "Bằng cách so sánh tín hiệu từ các đường khác nhau, hệ thống tính toán vị trí ngón tay của bạn theo hai hướng."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-20",
+          "text": "It measures the horizontal X-axis and the vertical Y-axis.",
+          "start": 107.18,
+          "end": 111.41,
+          "subs": {
+            "vi": "Nó đo lường trục ngang X và trục dọc Y."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-21",
+          "text": "These coordinates tell the phone the exact spot where your touch happened.",
+          "start": 112.2,
+          "end": 116.14,
+          "subs": {
+            "vi": "Những tọa độ này cho điện thoại biết chính xác điểm mà cú chạm của bạn đã diễn ra."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-22",
+          "text": "For example, when you tap an app icon, the screen finds your finger's coordinates.",
+          "start": 116.93,
+          "end": 121.73,
+          "subs": {
+            "vi": "Ví dụ, khi bạn chạm vào một biểu tượng ứng dụng, màn hình sẽ tìm ra tọa độ ngón tay của bạn."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-23",
+          "text": "The operating system compares that spot with the icons shown on the display.",
+          "start": 122.52,
+          "end": 127.33,
+          "subs": {
+            "vi": "Hệ điều hành so sánh điểm đó với các biểu tượng đang hiển thị trên màn hình."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-24",
+          "text": "If your touch lands inside an icon's border, the phone opens that application.",
+          "start": 128.11,
+          "end": 133.21,
+          "subs": {
+            "vi": "Nếu cú chạm của bạn nằm gọn bên trong đường viền của biểu tượng, điện thoại sẽ mở ứng dụng đó lên."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-25",
+          "text": "All of this happens extremely fast, often within milliseconds.",
+          "start": 133.99,
+          "end": 138.08,
+          "subs": {
+            "vi": "Tất cả những điều này diễn ra cực kỳ nhanh chóng, thường chỉ trong vài mili giây."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-26",
+          "text": "That is why your smartphone screen seems to respond right away.",
+          "start": 138.86,
+          "end": 142.61,
+          "subs": {
+            "vi": "Đó là lý do tại sao màn hình điện thoại thông minh của bạn dường như phản hồi ngay lập tức."
+          }
+        },
+        {
+          "id": "how-touchscreens-work-capacitive-technology-and-finger-coordinates-27",
+          "text": "Although touchscreens look simple in daily life, they represent decades of engineering research.",
+          "start": 143.4,
+          "end": 149.24,
+          "subs": {
+            "vi": "Mặc dù màn hình cảm ứng trông có vẻ đơn giản trong cuộc sống hằng ngày, nhưng chúng đại diện cho hàng thập kỷ nghiên cứu kỹ thuật."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://www.youtube.com/@historyofsimplethings",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "History",
+      "vocab": [
+        {
+          "word": "capacitive",
+          "meaning": "điện dung (công nghệ cảm ứng)",
+          "ipa": "/kəˈpæs.ə.t̬ɪv/",
+          "example": "Modern smartphones use capacitive touchscreen technology."
+        },
+        {
+          "word": "capacitance",
+          "meaning": "điện dung",
+          "ipa": "/kəˈpæs.ə.t̬əns/",
+          "example": "Works because of property called capacitance."
+        },
+        {
+          "word": "surface",
+          "meaning": "bề mặt",
+          "ipa": "/ˈsɝː.fɪs/",
+          "example": "Imagine two flat conductive metal surfaces."
+        },
+        {
+          "word": "insulating",
+          "meaning": "cách điện, cách nhiệt",
+          "ipa": "/ˈɪn.sə.leɪ.t̬ɪŋ/",
+          "example": "Separated by an insulating thin material."
+        },
+        {
+          "word": "charge",
+          "meaning": "điện tích",
+          "ipa": "/tʃɑːrdʒ/",
+          "example": "Together they store an electrical charge."
+        },
+        {
+          "word": "capacitor",
+          "meaning": "tụ điện",
+          "ipa": "/kəˈpæs.ə.t̬ɚ/",
+          "example": "This electrical setup is called capacitor."
+        },
+        {
+          "word": "mineral",
+          "meaning": "khoáng chất",
+          "ipa": "/ˈmɪn.ɚ.əl/",
+          "example": "Human body contains water and minerals."
+        },
+        {
+          "word": "interact",
+          "meaning": "tương tác",
+          "ipa": "/ˌɪn.t̬ɚˈækt/",
+          "example": "Finger interacts with sensor's electrical field."
+        },
+        {
+          "word": "contact",
+          "meaning": "sự tiếp xúc",
+          "ipa": "/ˈkɑːn.tækt/",
+          "example": "This contact changes the electrical charge."
+        },
+        {
+          "word": "measure",
+          "meaning": "đo lường",
+          "ipa": "/ˈmeʒ.ɚ/",
+          "example": "Controller measures these tiny electrical changes."
+        },
+        {
+          "word": "specific",
+          "meaning": "cụ thể",
+          "ipa": "/spəˈsɪf.ɪk/",
+          "example": "Finger touched a specific screen spot."
+        },
+        {
+          "word": "bare",
+          "meaning": "trần, không che chắn",
+          "ipa": "/ber/",
+          "example": "Tapping glass with your bare finger."
+        },
+        {
+          "word": "grid",
+          "meaning": "mạng lưới, ô vuông",
+          "ipa": "/ɡrɪd/",
+          "example": "Touchscreens use grid of sensor electrodes."
+        },
+        {
+          "word": "electrode",
+          "meaning": "điện cực",
+          "ipa": "/iˈlek.troʊd/",
+          "example": "Tiny electrodes are arranged in lines."
+        },
+        {
+          "word": "horizontal",
+          "meaning": "nằm ngang",
+          "ipa": "/ˌhɔːr.ɪˈzɑːn.t̬əl/",
+          "example": "Arranged in crossing horizontal vertical lines."
+        },
+        {
+          "word": "vertical",
+          "meaning": "thẳng đứng, dọc",
+          "ipa": "/ˈvɝː.t̬ɪ.kəl/",
+          "example": "Measures horizontal X-axis and vertical Y-axis."
+        },
+        {
+          "word": "calculate",
+          "meaning": "tính toán",
+          "ipa": "/ˈkæl.kjə.leɪt/",
+          "example": "System calculates your exact finger position."
+        },
+        {
+          "word": "coordinate",
+          "meaning": "tọa độ",
+          "ipa": "/koʊˈɔːr.dən.ət/",
+          "example": "Coordinates tell phone the exact spot."
+        },
+        {
+          "word": "border",
+          "meaning": "đường viền, ranh giới",
+          "ipa": "/ˈbɔːr.dɚ/",
+          "example": "Touch lands inside an icon's border."
+        },
+        {
+          "word": "millisecond",
+          "meaning": "mili giây (một phần nghìn giây)",
+          "ipa": "/ˈmɪl.ɪˌsek.ənd/",
+          "example": "Everything happens fast within few milliseconds."
+        },
+        {
+          "word": "respond",
+          "meaning": "phản hồi, đáp lại",
+          "ipa": "/rɪˈspɑːnd/",
+          "example": "Smartphone screen seems to respond fast."
+        },
+        {
+          "word": "decade",
+          "meaning": "thập kỷ (10 năm)",
+          "ipa": "/ˈdek.eɪd/",
+          "example": "Touchscreens represent decades of engineering research."
+        },
+        {
+          "word": "find out",
+          "meaning": "tìm ra, khám phá ra",
+          "ipa": "/faɪnd aʊt/",
+          "example": "Screen needs to find out location."
+        },
+        {
+          "word": "right away",
+          "meaning": "ngay lập tức",
+          "ipa": "/raɪt əˈweɪ/",
+          "example": "Smartphone screen seems respond right away."
+        },
+        {
+          "word": "operating system",
+          "meaning": "hệ điều hành",
+          "ipa": "/ˈɑː.pə.reɪ.t̬ɪŋ ˈsɪs.təm/",
+          "example": "Operating system compares spot with icons."
+        }
+      ]
+    },
+    {
+      "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition",
+      "kind": "static",
+      "title": "Why Smartphone Companies Release New Phones Every Year (P1) : History and Market Competition",
+      "langId": "en",
+      "createdAt": 1796441499420,
+      "audioUrl": "lessons/voa/why-smartphone-companies-release-new-phones-every-year-history-and-market-competition.mp3",
+      "duration": 135.312,
+      "sentences": [
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-1",
+          "text": "Before smartphones became part of daily life, mobile phones followed a different pattern.",
+          "start": 0.0,
+          "end": 5.74,
+          "subs": {
+            "vi": "Trước khi điện thoại thông minh trở thành một phần của cuộc sống hằng ngày, điện thoại di động đi theo một mô hình khác."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-2",
+          "text": "During the 1990s and early 2000s, phone makers regularly introduced new designs.",
+          "start": 6.53,
+          "end": 13.18,
+          "subs": {
+            "vi": "Trong những năm 1990 và đầu những năm 2000, các nhà sản xuất điện thoại thường xuyên giới thiệu những thiết kế mới."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-3",
+          "text": "They made smaller bodies, better batteries, color screens, and extra features.",
+          "start": 13.97,
+          "end": 18.89,
+          "subs": {
+            "vi": "Họ tạo ra thân máy nhỏ gọn hơn, pin tốt hơn, màn hình màu và các tính năng bổ sung."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-4",
+          "text": "Companies competed to make phones that looked different and new.",
+          "start": 19.68,
+          "end": 23.69,
+          "subs": {
+            "vi": "Các công ty cạnh tranh để tạo ra những chiếc điện thoại trông khác biệt và mới mẻ."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-5",
+          "text": "At that time, technology improved very fast.",
+          "start": 24.48,
+          "end": 28.09,
+          "subs": {
+            "vi": "Vào thời điểm đó, công nghệ cải tiến rất nhanh chóng."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-6",
+          "text": "A phone that seemed modern one year could look old just a few years later.",
+          "start": 28.87,
+          "end": 33.7,
+          "subs": {
+            "vi": "Một chiếc điện thoại có vẻ hiện đại trong năm nay có thể trông lỗi thời chỉ vài năm sau đó."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-7",
+          "text": "Everything changed when Apple introduced the first iPhone in 2007.",
+          "start": 34.49,
+          "end": 39.77,
+          "subs": {
+            "vi": "Mọi thứ đã thay đổi khi Apple giới thiệu chiếc iPhone đầu tiên vào năm 2007."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-8",
+          "text": "It combined a touchscreen, internet browsing, music, and calls into one device.",
+          "start": 40.56,
+          "end": 45.87,
+          "subs": {
+            "vi": "Nó kết hợp màn hình cảm ứng, trình duyệt internet, âm nhạc và cuộc gọi vào trong một thiết bị."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-9",
+          "text": "Instead of just making calls and texts, phones became mini computers people carried everywhere.",
+          "start": 46.66,
+          "end": 52.95,
+          "subs": {
+            "vi": "Thay vì chỉ nghe gọi và nhắn tin, điện thoại đã trở thành những chiếc máy tính thu nhỏ mà mọi người mang theo khắp nơi."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-10",
+          "text": "As smartphones got popular, competition grew stronger.",
+          "start": 53.74,
+          "end": 57.73,
+          "subs": {
+            "vi": "Khi điện thoại thông minh trở nên phổ biến, sự cạnh tranh ngày càng gay gắt hơn."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-11",
+          "text": "Samsung, Apple, and other brands built faster chips, better cameras, and clearer screens.",
+          "start": 58.51,
+          "end": 64.06,
+          "subs": {
+            "vi": "Samsung, Apple và các thương hiệu khác đã chế tạo ra chip nhanh hơn, máy ảnh tốt hơn và màn hình sắc nét hơn."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-12",
+          "text": "By the early 2010s, a clear pattern appeared.",
+          "start": 64.85,
+          "end": 68.62,
+          "subs": {
+            "vi": "Đến đầu những năm 2010, một quy luật rõ ràng đã xuất hiện."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-13",
+          "text": "Big companies started releasing their main phones on a regular yearly schedule.",
+          "start": 69.41,
+          "end": 74.45,
+          "subs": {
+            "vi": "Các công ty lớn bắt đầu ra mắt các dòng điện thoại chủ lực theo một lịch trình cố định hằng năm."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-14",
+          "text": "Apple usually showed new iPhones in the second half of the year.",
+          "start": 75.24,
+          "end": 79.47,
+          "subs": {
+            "vi": "Apple thường ra mắt iPhone mới vào nửa cuối năm."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-15",
+          "text": "Samsung also set its own yearly schedule for Galaxy phones.",
+          "start": 80.26,
+          "end": 84.65,
+          "subs": {
+            "vi": "Samsung cũng thiết lập lịch trình ra mắt hằng năm riêng cho các dòng điện thoại Galaxy."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-16",
+          "text": "This turned product launches into big yearly tech events for buyers and competitors.",
+          "start": 85.44,
+          "end": 90.75,
+          "subs": {
+            "vi": "Điều này đã biến các buổi ra mắt sản phẩm thành những sự kiện công nghệ lớn hằng năm đối với người mua và đối thủ cạnh tranh."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-17",
+          "text": "Today, phone companies do not just sell devices for calling.",
+          "start": 91.54,
+          "end": 95.72,
+          "subs": {
+            "vi": "Ngày nay, các công ty điện thoại không chỉ bán thiết bị để liên lạc."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-18",
+          "text": "They compete for customers, market share, and brand loyalty.",
+          "start": 96.5,
+          "end": 100.47,
+          "subs": {
+            "vi": "Họ cạnh tranh để giành khách hàng, thị phần và lòng trung thành với thương hiệu."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-19",
+          "text": "If one brand releases a much better camera, others cannot fall behind.",
+          "start": 101.26,
+          "end": 106.18,
+          "subs": {
+            "vi": "Nếu một thương hiệu tung ra một chiếc máy ảnh tốt hơn nhiều, các hãng khác không thể tụt lại phía sau."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-20",
+          "text": "So they also improve their own cameras, chips, and screens.",
+          "start": 106.97,
+          "end": 111.1,
+          "subs": {
+            "vi": "Vì vậy, họ cũng cải tiến máy ảnh, chip và màn hình của riêng mình."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-21",
+          "text": "Yearly launches also create excitement and attract media attention.",
+          "start": 111.89,
+          "end": 116.65,
+          "subs": {
+            "vi": "Các đợt ra mắt hằng năm cũng tạo ra sự phấn khích và thu hút sự chú ý của truyền thông."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-22",
+          "text": "They remind customers that their favorite brands are still creating new things.",
+          "start": 117.43,
+          "end": 122.14,
+          "subs": {
+            "vi": "Chúng nhắc nhở khách hàng rằng các thương hiệu yêu thích của họ vẫn đang không ngừng sáng tạo những điều mới mẻ."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-23",
+          "text": "Behind the scenes, these launches involve huge supply chains and many factories.",
+          "start": 122.93,
+          "end": 128.19,
+          "subs": {
+            "vi": "Ở hậu trường, những đợt ra mắt này liên quan đến các chuỗi cung ứng khổng lồ và nhiều nhà máy."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition-24",
+          "text": "A regular yearly schedule helps companies organize this complex production process.",
+          "start": 128.98,
+          "end": 134.53,
+          "subs": {
+            "vi": "Một lịch trình cố định hằng năm giúp các công ty tổ chức quy trình sản xuất phức tạp này."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://www.youtube.com/@historyofsimplethings",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "History",
+      "vocab": [
+        {
+          "word": "pattern",
+          "meaning": "mô hình, quy luật",
+          "ipa": "/ˈpæt̬.ɚn/",
+          "example": "Mobile phones followed a different pattern."
+        },
+        {
+          "word": "regularly",
+          "meaning": "thường xuyên, đều đặn",
+          "ipa": "/ˈreɡ.jə.lɚ.li/",
+          "example": "Phone makers regularly introduced new designs."
+        },
+        {
+          "word": "introduce",
+          "meaning": "giới thiệu, ra mắt",
+          "ipa": "/ˌɪn.trəˈduːs/",
+          "example": "Apple introduced the first iPhone 2007."
+        },
+        {
+          "word": "design",
+          "meaning": "thiết kế",
+          "ipa": "/dɪˈzaɪn/",
+          "example": "Makers regularly introduced new phone designs."
+        },
+        {
+          "word": "battery",
+          "meaning": "cục pin",
+          "ipa": "/ˈbæt̬.ɚ.i/",
+          "example": "Phones had smaller bodies, better batteries."
+        },
+        {
+          "word": "feature",
+          "meaning": "tính năng, đặc điểm",
+          "ipa": "/ˈfiː.tʃɚ/",
+          "example": "Color screens and extra phone features."
+        },
+        {
+          "word": "compete",
+          "meaning": "cạnh tranh",
+          "ipa": "/kəmˈpiːt/",
+          "example": "Companies competed to make different phones."
+        },
+        {
+          "word": "improve",
+          "meaning": "cải thiện, nâng cấp",
+          "ipa": "/ɪmˈpruːv/",
+          "example": "Technology improved very fast back then."
+        },
+        {
+          "word": "modern",
+          "meaning": "hiện đại",
+          "ipa": "/ˈmɑː.dɚn/",
+          "example": "A phone seemed modern one year."
+        },
+        {
+          "word": "combine",
+          "meaning": "kết hợp",
+          "ipa": "/kəmˈbaɪn/",
+          "example": "It combined a touchscreen and internet."
+        },
+        {
+          "word": "device",
+          "meaning": "thiết bị",
+          "ipa": "/dɪˈvaɪs/",
+          "example": "Combined many features into one device."
+        },
+        {
+          "word": "popular",
+          "meaning": "phổ biến, được ưa chuộng",
+          "ipa": "/ˈpɑː.pjə.lɚ/",
+          "example": "As smartphones got popular, competition grew."
+        },
+        {
+          "word": "competition",
+          "meaning": "sự cạnh tranh",
+          "ipa": "/ˌkɑːm.pəˈtɪʃ.ən/",
+          "example": "Competition grew stronger among phone brands."
+        },
+        {
+          "word": "brand",
+          "meaning": "thương hiệu",
+          "ipa": "/brænd/",
+          "example": "Other brands built faster phone chips."
+        },
+        {
+          "word": "schedule",
+          "meaning": "lịch trình",
+          "ipa": "/ˈskedʒ.uːl/",
+          "example": "Releasing phones on a yearly schedule."
+        },
+        {
+          "word": "launch",
+          "meaning": "sự ra mắt (sản phẩm)",
+          "ipa": "/lɑːntʃ/",
+          "example": "Product launches became big tech events."
+        },
+        {
+          "word": "competitor",
+          "meaning": "đối thủ cạnh tranh",
+          "ipa": "/kəmˈpet̬.ə.t̬ɚ/",
+          "example": "Events for both buyers and competitors."
+        },
+        {
+          "word": "loyalty",
+          "meaning": "lòng trung thành",
+          "ipa": "/ˈlɔɪ.əl.ti/",
+          "example": "Compete for customers and brand loyalty."
+        },
+        {
+          "word": "attract",
+          "meaning": "thu hút",
+          "ipa": "/əˈtrækt/",
+          "example": "Launches create excitement, attract media attention."
+        },
+        {
+          "word": "media",
+          "meaning": "truyền thông",
+          "ipa": "/ˈmiː.di.ə/",
+          "example": "Yearly launches attract huge media attention."
+        },
+        {
+          "word": "involve",
+          "meaning": "liên quan đến, bao gồm",
+          "ipa": "/ɪnˈvɑːlv/",
+          "example": "Launches involve huge global supply chains."
+        },
+        {
+          "word": "factory",
+          "meaning": "nhà máy",
+          "ipa": "/ˈfæk.tɚ.i/",
+          "example": "Huge supply chains and many factories."
+        },
+        {
+          "word": "organize",
+          "meaning": "tổ chức, sắp xếp",
+          "ipa": "/ˈɔːr.ɡən.aɪz/",
+          "example": "Helps companies organize complex production process."
+        },
+        {
+          "word": "complex",
+          "meaning": "phức tạp",
+          "ipa": "/ˈkɑːm.pleks/",
+          "example": "Organize this complex phone production process."
+        },
+        {
+          "word": "production",
+          "meaning": "sự sản xuất",
+          "ipa": "/prəˈdʌk.ʃən/",
+          "example": "Organize this complex phone production process."
+        },
+        {
+          "word": "instead of",
+          "meaning": "thay vì",
+          "ipa": "/ɪnˈsted əv/",
+          "example": "Instead of just making simple calls."
+        },
+        {
+          "word": "fall behind",
+          "meaning": "tụt lại phía sau",
+          "ipa": "/fɔːl bɪˈhaɪnd/",
+          "example": "Other phone brands cannot fall behind."
+        },
+        {
+          "word": "behind the scenes",
+          "meaning": "ở hậu trường, phía sau cánh gà",
+          "ipa": "/bɪˈhaɪnd ðə siːnz/",
+          "example": "Behind the scenes, launches involve factories."
+        },
+        {
+          "word": "market share",
+          "meaning": "thị phần",
+          "ipa": "/ˈmɑːr.kɪt ʃer/",
+          "example": "Companies compete for customers, market share."
+        },
+        {
+          "word": "supply chain",
+          "meaning": "chuỗi cung ứng",
+          "ipa": "/səˈplaɪ tʃeɪn/",
+          "example": "Launches involve huge global supply chains."
+        }
+      ]
+    },
+    {
+      "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice",
+      "kind": "static",
+      "title": "Why Smartphone Companies Release New Phones Every Year (P2) : Business Strategy and Buying Advice",
+      "langId": "en",
+      "createdAt": 1796441641839,
+      "audioUrl": "lessons/voa/why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice.mp3",
+      "duration": 138.312,
+      "sentences": [
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-1",
+          "text": "The biggest reason companies release phones every year is to keep a steady flow of products.",
+          "start": 0.0,
+          "end": 5.55,
+          "subs": {
+            "vi": "Lý do lớn nhất khiến các công ty ra mắt điện thoại hằng năm là để duy trì dòng sản phẩm đều đặn."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-2",
+          "text": "Smartphones cost a lot of money to design, build, advertise, and sell.",
+          "start": 6.34,
+          "end": 11.14,
+          "subs": {
+            "vi": "Điện thoại thông minh tốn rất nhiều tiền để thiết kế, chế tạo, quảng cáo và bán ra thị trường."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-3",
+          "text": "Companies need regular sales to cover these costs and make a profit.",
+          "start": 11.93,
+          "end": 16.61,
+          "subs": {
+            "vi": "Các công ty cần doanh số bán hàng ổn định để bù đắp những chi phí này và tạo ra lợi nhuận."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-4",
+          "text": "If a brand released a main phone every four years, it would have fewer chances to attract buyers.",
+          "start": 17.4,
+          "end": 23.5,
+          "subs": {
+            "vi": "Nếu một thương hiệu chỉ ra mắt điện thoại chủ lực bốn năm một lần, họ sẽ có ít cơ hội thu hút người mua hơn."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-5",
+          "text": "Competitors would also have more time to steal attention and win customers.",
+          "start": 24.29,
+          "end": 29.41,
+          "subs": {
+            "vi": "Các đối thủ cạnh tranh cũng sẽ có nhiều thời gian hơn để giành sự chú ý và lôi kéo khách hàng."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-6",
+          "text": "A yearly launch gives a company a reliable chance to sell new devices.",
+          "start": 30.19,
+          "end": 35.12,
+          "subs": {
+            "vi": "Việc ra mắt hằng năm mang lại cho công ty một cơ hội đáng tin cậy để bán các thiết bị mới."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-7",
+          "text": "However, companies do not expect every person to buy a new phone each year.",
+          "start": 35.9,
+          "end": 40.95,
+          "subs": {
+            "vi": "Tuy nhiên, các công ty không kỳ vọng mọi người đều mua điện thoại mới mỗi năm."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-8",
+          "text": "Instead, they offer new choices to different groups of buyers.",
+          "start": 41.74,
+          "end": 45.7,
+          "subs": {
+            "vi": "Thay vào đó, họ mang đến những lựa chọn mới cho các nhóm người mua khác nhau."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-9",
+          "text": "Some people replace their phones right away because they love having the newest tech.",
+          "start": 46.49,
+          "end": 51.68,
+          "subs": {
+            "vi": "Một số người thay điện thoại ngay lập tức vì họ thích sở hữu công nghệ mới nhất."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-10",
+          "text": "Others wait two or three years until their old phones become too slow.",
+          "start": 52.46,
+          "end": 57.01,
+          "subs": {
+            "vi": "Những người khác đợi hai hoặc ba năm cho đến khi chiếc điện thoại cũ của họ trở nên quá chậm."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-11",
+          "text": "Some buyers choose older models after their prices drop.",
+          "start": 57.79,
+          "end": 61.95,
+          "subs": {
+            "vi": "Một số người mua chọn các mẫu đời cũ hơn sau khi giá của chúng giảm xuống."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-12",
+          "text": "This creates an active market where different phone generations sell at the same time.",
+          "start": 62.74,
+          "end": 67.95,
+          "subs": {
+            "vi": "Điều này tạo ra một thị trường sôi động nơi các thế hệ điện thoại khác nhau được bán cùng một lúc."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-13",
+          "text": "For example, when a brand launches its newest phone, last year's model often gets cheaper.",
+          "start": 68.74,
+          "end": 74.43,
+          "subs": {
+            "vi": "Ví dụ, khi một thương hiệu ra mắt điện thoại mới nhất, mẫu của năm ngoái thường trở nên rẻ hơn."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-14",
+          "text": "This helps companies reach buyers with different budgets while keeping sales going.",
+          "start": 75.22,
+          "end": 80.14,
+          "subs": {
+            "vi": "Điều này giúp các công ty tiếp cận người mua với nhiều mức ngân sách khác nhau trong khi vẫn duy trì doanh số."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-15",
+          "text": "In short, yearly releases are about keeping the smartphone business moving forward.",
+          "start": 80.93,
+          "end": 86.12,
+          "subs": {
+            "vi": "Nói tóm lại, việc ra mắt hằng năm là để giữ cho hoạt động kinh doanh điện thoại thông minh tiếp tục phát triển."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-16",
+          "text": "So, should you buy a new smartphone every year?",
+          "start": 86.9,
+          "end": 90.22,
+          "subs": {
+            "vi": "Vậy, bạn có nên mua một chiếc điện thoại thông minh mới mỗi năm không?"
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-17",
+          "text": "For most people, the answer is probably no.",
+          "start": 91.32,
+          "end": 94.57,
+          "subs": {
+            "vi": "Đối với hầu hết mọi người, câu trả lời có lẽ là không."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-18",
+          "text": "If your phone still has good battery life and runs your apps well, you do not need a new one.",
+          "start": 95.35,
+          "end": 100.76,
+          "subs": {
+            "vi": "Nếu điện thoại của bạn vẫn có thời lượng pin tốt và chạy các ứng dụng mượt mà, bạn không cần mua máy mới."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-19",
+          "text": "Upgrading makes sense when your phone breaks down, its battery dies fast, or updates stop.",
+          "start": 101.54,
+          "end": 107.36,
+          "subs": {
+            "vi": "Việc nâng cấp chỉ hợp lý khi điện thoại của bạn bị hỏng, pin hết nhanh hoặc ngừng cập nhật phần mềm."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-20",
+          "text": "The most important thing is knowing the difference between wanting a phone and needing one.",
+          "start": 108.14,
+          "end": 113.24,
+          "subs": {
+            "vi": "Điều quan trọng nhất là biết rõ sự khác biệt giữa việc muốn có một chiếc điện thoại và thực sự cần nó."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-21",
+          "text": "Companies will keep making new models to earn money, but you do not have to follow their schedule.",
+          "start": 114.02,
+          "end": 119.91,
+          "subs": {
+            "vi": "Các công ty sẽ tiếp tục tạo ra các mẫu mới để kiếm tiền, nhưng bạn không nhất thiết phải chạy theo lịch trình của họ."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-22",
+          "text": "Just because a newer phone comes out does not mean your current phone is useless.",
+          "start": 120.7,
+          "end": 125.5,
+          "subs": {
+            "vi": "Chỉ vì một chiếc điện thoại mới hơn ra mắt không có nghĩa là chiếc điện thoại hiện tại của bạn trở nên vô dụng."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-23",
+          "text": "Next time you see an ad for the newest phone, remember the business plan behind it.",
+          "start": 126.29,
+          "end": 131.36,
+          "subs": {
+            "vi": "Lần tới khi bạn thấy quảng cáo về chiếc điện thoại mới nhất, hãy nhớ đến kế hoạch kinh doanh đằng sau nó."
+          }
+        },
+        {
+          "id": "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice-24",
+          "text": "Sometimes the biggest upgrade is how companies make us feel like we need a new device.",
+          "start": 132.14,
+          "end": 137.53,
+          "subs": {
+            "vi": "Đôi khi bản nâng cấp lớn nhất chính là cách các công ty khiến chúng ta cảm thấy như mình cần một thiết bị mới."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://www.youtube.com/@historyofsimplethings",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "History",
+      "vocab": [
+        {
+          "word": "steady",
+          "meaning": "đều đặn, ổn định",
+          "ipa": "/ˈsted.i/",
+          "example": "Keep a steady flow of products."
+        },
+        {
+          "word": "flow",
+          "meaning": "dòng chảy, luồng",
+          "ipa": "/floʊ/",
+          "example": "Maintain a steady flow of products."
+        },
+        {
+          "word": "advertise",
+          "meaning": "quảng cáo",
+          "ipa": "/ˈæd.vɚ.taɪz/",
+          "example": "Cost money to build, advertise, sell."
+        },
+        {
+          "word": "regular",
+          "meaning": "thường xuyên, đều đặn",
+          "ipa": "/ˈreɡ.jə.lɚ/",
+          "example": "Companies need regular sales for profit."
+        },
+        {
+          "word": "cover",
+          "meaning": "bù đắp, trang trải (chi phí)",
+          "ipa": "/ˈkʌv.ɚ/",
+          "example": "Need regular sales to cover costs."
+        },
+        {
+          "word": "profit",
+          "meaning": "lợi nhuận",
+          "ipa": "/ˈprɑː.fɪt/",
+          "example": "Cover these costs and make profit."
+        },
+        {
+          "word": "steal",
+          "meaning": "lấy mất, giành lấy",
+          "ipa": "/stiːl/",
+          "example": "Competitors have time to steal attention."
+        },
+        {
+          "word": "reliable",
+          "meaning": "đáng tin cậy",
+          "ipa": "/rɪˈlaɪ.ə.bəl/",
+          "example": "Gives company a reliable sales chance."
+        },
+        {
+          "word": "expect",
+          "meaning": "kỳ vọng, mong đợi",
+          "ipa": "/ɪkˈspekt/",
+          "example": "Companies do not expect every person."
+        },
+        {
+          "word": "replace",
+          "meaning": "thay thế",
+          "ipa": "/rɪˈpleɪs/",
+          "example": "Some people replace their phones immediately."
+        },
+        {
+          "word": "model",
+          "meaning": "mẫu mã, đời máy",
+          "ipa": "/ˈmɑː.dəl/",
+          "example": "Buyers choose older models after prices."
+        },
+        {
+          "word": "drop",
+          "meaning": "giảm xuống",
+          "ipa": "/drɑːp/",
+          "example": "Older models sell after prices drop."
+        },
+        {
+          "word": "active",
+          "meaning": "sôi động, tích cực",
+          "ipa": "/ˈæk.tɪv/",
+          "example": "Creates an active market for phones."
+        },
+        {
+          "word": "generation",
+          "meaning": "thế hệ, đời",
+          "ipa": "/ˌdʒen.əˈreɪ.ʃən/",
+          "example": "Different phone generations sell at once."
+        },
+        {
+          "word": "budget",
+          "meaning": "ngân sách",
+          "ipa": "/ˈbʌdʒ.ɪt/",
+          "example": "Reach buyers with different shopping budgets."
+        },
+        {
+          "word": "probably",
+          "meaning": "có lẽ",
+          "ipa": "/ˈprɑː.bə.bli/",
+          "example": "For most people, answer is no."
+        },
+        {
+          "word": "upgrade",
+          "meaning": "nâng cấp",
+          "ipa": "/ˈʌp.ɡreɪd/",
+          "example": "Upgrading makes sense when phone breaks."
+        },
+        {
+          "word": "difference",
+          "meaning": "sự khác biệt",
+          "ipa": "/ˈdɪf.ɚ.əns/",
+          "example": "Knowing difference between wanting and needing."
+        },
+        {
+          "word": "current",
+          "meaning": "hiện tại",
+          "ipa": "/ˈkɝː.ənt/",
+          "example": "Current phone is not suddenly useless."
+        },
+        {
+          "word": "useless",
+          "meaning": "vô dụng",
+          "ipa": "/ˈjuːs.ləs/",
+          "example": "Current phone is not suddenly useless."
+        },
+        {
+          "word": "right away",
+          "meaning": "ngay lập tức",
+          "ipa": "/raɪt əˈweɪ/",
+          "example": "Replace their phones right away today."
+        },
+        {
+          "word": "at the same time",
+          "meaning": "cùng một lúc",
+          "ipa": "/æt ðə seɪm taɪm/",
+          "example": "Generations sell at the same time."
+        },
+        {
+          "word": "in short",
+          "meaning": "nói tóm lại",
+          "ipa": "/ɪn ʃɔːrt/",
+          "example": "In short, releases keep business moving."
+        },
+        {
+          "word": "make sense",
+          "meaning": "hợp lý, có lý",
+          "ipa": "/meɪk sens/",
+          "example": "Upgrading makes sense when battery dies."
+        },
+        {
+          "word": "break down",
+          "meaning": "bị hỏng, trục trặc",
+          "ipa": "/breɪk daʊn/",
+          "example": "Makes sense when your phone breaks."
+        },
+        {
+          "word": "come out",
+          "meaning": "ra mắt, xuất hiện",
+          "ipa": "/kʌm aʊt/",
+          "example": "Because a newer phone comes out."
+        },
+        {
+          "word": "battery life",
+          "meaning": "thời lượng pin",
+          "ipa": "/ˈbæt̬.ɚ.i laɪf/",
+          "example": "Phone still has good battery life."
+        }
+      ]
+    },
+    {
+      "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes",
+      "kind": "static",
+      "title": "Car Aerodynamics (P1) : Drag, Downforce, and Streamlined Shapes",
+      "langId": "en",
+      "createdAt": 1796443957012,
+      "audioUrl": "lessons/voa/car-aerodynamics-drag-downforce-and-streamlined-shapes.mp3",
+      "duration": 115.224,
+      "sentences": [
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-1",
+          "text": "Aerodynamics is the science of how air moves around objects.",
+          "start": 0.0,
+          "end": 3.89,
+          "subs": {
+            "vi": "Khí động học là ngành khoa học nghiên cứu cách không khí di chuyển xung quanh các vật thể."
+          }
+        },
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-2",
+          "text": "For cars, it means how air flows over, under, and around a moving vehicle.",
+          "start": 4.68,
+          "end": 9.17,
+          "subs": {
+            "vi": "Đối với ô tô, điều này có nghĩa là cách không khí luân chuyển phía trên, phía dưới và xung quanh một phương tiện đang di chuyển."
+          }
+        },
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-3",
+          "text": "Engineers spend thousands of hours designing and testing car shapes.",
+          "start": 9.96,
+          "end": 14.17,
+          "subs": {
+            "vi": "Các kỹ sư dành hàng nghìn giờ để thiết kế và thử nghiệm các hình dáng xe hơi."
+          }
+        },
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-4",
+          "text": "Their goal is to reduce air resistance, increase stability, and save fuel.",
+          "start": 14.95,
+          "end": 19.42,
+          "subs": {
+            "vi": "Mục tiêu của họ là giảm sức cản của không khí, tăng độ ổn định và tiết kiệm nhiên liệu."
+          }
+        },
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-5",
+          "text": "The main forces in car aerodynamics are drag, downforce, and lift.",
+          "start": 20.21,
+          "end": 24.61,
+          "subs": {
+            "vi": "Các lực chính trong khí động học ô tô là lực cản, lực ép xuống và lực nâng."
+          }
+        },
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-6",
+          "text": "Engineers want to reduce bad effects like high drag and increase good ones like downforce.",
+          "start": 25.39,
+          "end": 30.53,
+          "subs": {
+            "vi": "Các kỹ sư muốn giảm những tác động xấu như lực cản lớn và tăng những tác động tốt như lực ép xuống."
+          }
+        },
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-7",
+          "text": "One of the biggest enemies of speed and efficiency is drag.",
+          "start": 31.32,
+          "end": 34.83,
+          "subs": {
+            "vi": "Một trong những kẻ thù lớn nhất của tốc độ và hiệu suất là lực cản."
+          }
+        },
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-8",
+          "text": "Drag is the air resistance a car feels as it moves forward.",
+          "start": 35.62,
+          "end": 39.41,
+          "subs": {
+            "vi": "Lực cản là sức cản không khí mà một chiếc xe phải đối mặt khi tiến về phía trước."
+          }
+        },
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-9",
+          "text": "Think of it like swimming through water.",
+          "start": 40.2,
+          "end": 42.7,
+          "subs": {
+            "vi": "Hãy tưởng tượng nó giống như việc bơi trong nước vậy."
+          }
+        },
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-10",
+          "text": "The more resistance you face, the harder you must work to move forward.",
+          "start": 43.49,
+          "end": 47.41,
+          "subs": {
+            "vi": "Bạn gặp càng nhiều sức cản, bạn càng phải tốn nhiều sức hơn để tiến lên phía trước."
+          }
+        },
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-11",
+          "text": "Cars face two main types of drag: form drag and skin friction.",
+          "start": 48.19,
+          "end": 52.47,
+          "subs": {
+            "vi": "Ô tô phải đối mặt với hai loại lực cản chính: lực cản hình dáng và ma sát bề mặt."
+          }
+        },
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-12",
+          "text": "Form drag happens because of the car's shape.",
+          "start": 53.26,
+          "end": 56.17,
+          "subs": {
+            "vi": "Lực cản hình dáng xảy ra do hình thù của chiếc xe."
+          }
+        },
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-13",
+          "text": "If a truck is boxy, air cannot flow smoothly around it.",
+          "start": 56.95,
+          "end": 60.58,
+          "subs": {
+            "vi": "Nếu một chiếc xe tải có hình hộp vuông vức, không khí không thể lưu thông mượt mà quanh nó."
+          }
+        },
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-14",
+          "text": "Skin friction happens when air rubs against the car's surface.",
+          "start": 61.37,
+          "end": 65.07,
+          "subs": {
+            "vi": "Ma sát bề mặt xảy ra khi không khí cọ xát vào bề mặt của chiếc xe."
+          }
+        },
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-15",
+          "text": "To reduce drag, designers create smooth, streamlined shapes.",
+          "start": 65.86,
+          "end": 69.75,
+          "subs": {
+            "vi": "Để giảm lực cản, các nhà thiết kế tạo ra những hình dáng thuôn gọn, lướt gió."
+          }
+        },
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-16",
+          "text": "That is why sports cars have sloping roofs, smooth curves, and low bodies.",
+          "start": 70.54,
+          "end": 74.98,
+          "subs": {
+            "vi": "Đó là lý do tại sao xe thể thao có phần mui dốc, đường cong mượt mà và gầm thấp."
+          }
+        },
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-17",
+          "text": "Even small parts like side mirrors and door handles are shaped to keep airflow smooth.",
+          "start": 75.77,
+          "end": 80.72,
+          "subs": {
+            "vi": "Ngay cả những bộ phận nhỏ như gương chiếu hậu và tay nắm cửa cũng được tạo hình để giữ luồng khí trôi chảy."
+          }
+        },
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-18",
+          "text": "While low drag saves energy, race cars have another big problem.",
+          "start": 81.5,
+          "end": 85.69,
+          "subs": {
+            "vi": "Trong khi lực cản thấp giúp tiết kiệm năng lượng, xe đua lại gặp một vấn đề lớn khác."
+          }
+        },
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-19",
+          "text": "They must keep their tires pressed firmly onto the road at high speeds.",
+          "start": 86.47,
+          "end": 90.44,
+          "subs": {
+            "vi": "Chúng phải giữ cho lốp xe bám chặt xuống mặt đường ở tốc độ cao."
+          }
+        },
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-20",
+          "text": "That is where downforce comes in.",
+          "start": 91.22,
+          "end": 93.61,
+          "subs": {
+            "vi": "Đó chính là lúc lực ép xuống phát huy tác dụng."
+          }
+        },
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-21",
+          "text": "Downforce pushes the car down as air moves over it.",
+          "start": 94.39,
+          "end": 97.71,
+          "subs": {
+            "vi": "Lực ép xuống đẩy chiếc xe xuống mặt đường khi không khí lướt qua nó."
+          }
+        },
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-22",
+          "text": "Without enough downforce, a fast car can lose control or lift off the ground.",
+          "start": 98.5,
+          "end": 103.21,
+          "subs": {
+            "vi": "Nếu không có đủ lực ép xuống, một chiếc xe chạy nhanh có thể mất lái hoặc bị nhấc bổng khỏi mặt đất."
+          }
+        },
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-23",
+          "text": "Formula 1 cars create massive downforce using large wings and underbody parts.",
+          "start": 103.99,
+          "end": 109.13,
+          "subs": {
+            "vi": "Xe đua Công thức 1 tạo ra lực ép xuống cực lớn bằng cách sử dụng các cánh gió lớn và các bộ phận gầm xe."
+          }
+        },
+        {
+          "id": "car-aerodynamics-drag-downforce-and-streamlined-shapes-24",
+          "text": "These parts pull the car toward the road, giving better grip in fast corners.",
+          "start": 109.92,
+          "end": 114.44,
+          "subs": {
+            "vi": "Những bộ phận này kéo chiếc xe sát xuống mặt đường, mang lại độ bám đường tốt hơn ở những khúc cua tốc độ cao."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://www.youtube.com/@historyofsimplethings",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "History",
+      "vocab": [
+        {
+          "word": "aerodynamics",
+          "meaning": "khí động học",
+          "ipa": "/ˌer.oʊ.daɪˈnæm.ɪks/",
+          "example": "Aerodynamics is how air moves around."
+        },
+        {
+          "word": "object",
+          "meaning": "vật thể",
+          "ipa": "/ˈɑːb.dʒɪkt/",
+          "example": "Science of how air moves objects."
+        },
+        {
+          "word": "flow",
+          "meaning": "chảy, luân chuyển",
+          "ipa": "/floʊ/",
+          "example": "Air flows smoothly around moving vehicle."
+        },
+        {
+          "word": "vehicle",
+          "meaning": "phương tiện giao thông, xe cộ",
+          "ipa": "/ˈviː.ə.kəl/",
+          "example": "Air moves around a moving vehicle."
+        },
+        {
+          "word": "shape",
+          "meaning": "hình dáng, hình thù",
+          "ipa": "/ʃeɪp/",
+          "example": "Engineers spend hours testing car shapes."
+        },
+        {
+          "word": "reduce",
+          "meaning": "làm giảm",
+          "ipa": "/rɪˈduːs/",
+          "example": "Goal is to reduce air resistance."
+        },
+        {
+          "word": "resistance",
+          "meaning": "sức cản, sự cản trở",
+          "ipa": "/rɪˈzɪs.təns/",
+          "example": "Drag is air resistance cars face."
+        },
+        {
+          "word": "stability",
+          "meaning": "sự ổn định",
+          "ipa": "/stəˈbɪl.ə.t̬i/",
+          "example": "Reduce drag and increase car stability."
+        },
+        {
+          "word": "fuel",
+          "meaning": "nhiên liệu",
+          "ipa": "/ˈfjuː.əl/",
+          "example": "Good shapes increase stability, save fuel."
+        },
+        {
+          "word": "drag",
+          "meaning": "lực cản (không khí)",
+          "ipa": "/dræɡ/",
+          "example": "One enemy of speed is drag."
+        },
+        {
+          "word": "downforce",
+          "meaning": "lực ép xuống (mặt đường)",
+          "ipa": "/ˈdaʊn.fɔːrs/",
+          "example": "Main forces are drag and downforce."
+        },
+        {
+          "word": "lift",
+          "meaning": "lực nâng",
+          "ipa": "/lɪft/",
+          "example": "Forces are drag, downforce, and lift."
+        },
+        {
+          "word": "efficiency",
+          "meaning": "hiệu suất, sự tiết kiệm năng lượng",
+          "ipa": "/ɪˈfɪʃ.ən.si/",
+          "example": "Biggest enemies of speed and efficiency."
+        },
+        {
+          "word": "forward",
+          "meaning": "về phía trước",
+          "ipa": "/ˈfɔːr.wɚd/",
+          "example": "Car feels resistance moving forward fast."
+        },
+        {
+          "word": "boxy",
+          "meaning": "vuông vức như cái hộp",
+          "ipa": "/ˈbɑːk.si/",
+          "example": "If a truck is boxy, air."
+        },
+        {
+          "word": "smoothly",
+          "meaning": "một cách mượt mà, trôi chảy",
+          "ipa": "/ˈsmuːð.li/",
+          "example": "Air cannot flow smoothly around trucks."
+        },
+        {
+          "word": "rub",
+          "meaning": "cọ xát, chà xát",
+          "ipa": "/rʌb/",
+          "example": "Air rubs against the car's surface."
+        },
+        {
+          "word": "surface",
+          "meaning": "bề mặt",
+          "ipa": "/ˈsɝː.fɪs/",
+          "example": "Air rubbing against the car's surface."
+        },
+        {
+          "word": "streamlined",
+          "meaning": "thuôn gọn, lướt gió",
+          "ipa": "/ˈstriːm.laɪnd/",
+          "example": "Designers create smooth, streamlined car shapes."
+        },
+        {
+          "word": "sloping",
+          "meaning": "dốc, nghiêng",
+          "ipa": "/ˈsloʊ.pɪŋ/",
+          "example": "Sports cars have sloping roofs, curves."
+        },
+        {
+          "word": "curve",
+          "meaning": "đường cong",
+          "ipa": "/kɝːv/",
+          "example": "Sports cars have smooth curves, low."
+        },
+        {
+          "word": "firmly",
+          "meaning": "một cách chắc chắn, chặt chẽ",
+          "ipa": "/ˈfɝːm.li/",
+          "example": "Keep tires pressed firmly onto road."
+        },
+        {
+          "word": "grip",
+          "meaning": "độ bám đường",
+          "ipa": "/ɡrɪp/",
+          "example": "Giving better tire grip in corners."
+        },
+        {
+          "word": "come in",
+          "meaning": "phát huy tác dụng, xuất hiện",
+          "ipa": "/kʌm ɪn/",
+          "example": "That is where downforce comes in."
+        },
+        {
+          "word": "lift off",
+          "meaning": "nhấc bổng lên khỏi",
+          "ipa": "/lɪft ɔːf/",
+          "example": "Fast car can lift off ground."
+        },
+        {
+          "word": "side mirror",
+          "meaning": "gương chiếu hậu bên hông xe",
+          "ipa": "/saɪd ˈmɪr.ɚ/",
+          "example": "Small parts like side mirrors shaped."
+        },
+        {
+          "word": "door handle",
+          "meaning": "tay nắm cửa",
+          "ipa": "/dɔːr ˈhæn.dəl/",
+          "example": "Side mirrors and door handles shaped."
+        }
+      ]
+    },
+    {
+      "id": "car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving",
+      "kind": "static",
+      "title": "Car Aerodynamics (P2) : Wind Tunnels, Electric Vehicles, and Daily Driving",
+      "langId": "en",
+      "createdAt": 1796444053090,
+      "audioUrl": "lessons/voa/car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving.mp3",
+      "duration": 118.752,
+      "sentences": [
+        {
+          "id": "car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving-1",
+          "text": "Car designers take aerodynamics seriously because even small changes make a big difference.",
+          "start": 0.0,
+          "end": 5.57,
+          "subs": {
+            "vi": "Các nhà thiết kế ô tô rất coi trọng khí động học vì ngay cả những thay đổi nhỏ cũng tạo ra sự khác biệt lớn."
+          }
+        },
+        {
+          "id": "car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving-2",
+          "text": "A rounded front end helps air move smoothly over the car and reduces drag.",
+          "start": 6.36,
+          "end": 10.85,
+          "subs": {
+            "vi": "Phần đầu xe bo tròn giúp không khí di chuyển mượt mà qua xe và giảm lực cản."
+          }
+        },
+        {
+          "id": "car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving-3",
+          "text": "A sloped back end stops messy air from pulling the car backward.",
+          "start": 11.64,
+          "end": 15.49,
+          "subs": {
+            "vi": "Phần đuôi xe dốc ngăn không khí hỗn loạn kéo chiếc xe lại phía sau."
+          }
+        },
+        {
+          "id": "car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving-4",
+          "text": "That is why electric cars like the Tesla Model S have smooth, simple designs.",
+          "start": 16.27,
+          "end": 21.08,
+          "subs": {
+            "vi": "Đó là lý do tại sao những chiếc xe điện như Tesla Model S có thiết kế mượt mà, tối giản."
+          }
+        },
+        {
+          "id": "car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving-5",
+          "text": "Unlike gas cars that need large front grilles to cool the engine, electric cars need less airflow.",
+          "start": 21.86,
+          "end": 27.85,
+          "subs": {
+            "vi": "Không giống như xe chạy xăng cần lưới tản nhiệt lớn phía trước để làm mát động cơ, xe điện cần ít luồng khí hơn."
+          }
+        },
+        {
+          "id": "car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving-6",
+          "text": "This lets designers build super streamlined shapes that save energy and extend battery life.",
+          "start": 28.63,
+          "end": 33.94,
+          "subs": {
+            "vi": "Điều này cho phép các nhà thiết kế chế tạo ra những hình dáng siêu lướt gió giúp tiết kiệm năng lượng và kéo dài tuổi thọ pin."
+          }
+        },
+        {
+          "id": "car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving-7",
+          "text": "On the other hand, fast supercars use moving parts that adjust based on your speed.",
+          "start": 34.73,
+          "end": 39.51,
+          "subs": {
+            "vi": "Mặt khác, những chiếc siêu xe tốc độ cao sử dụng các bộ phận chuyển động tự điều chỉnh dựa trên tốc độ của bạn."
+          }
+        },
+        {
+          "id": "car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving-8",
+          "text": "To test these designs, engineers put car models inside a wind tunnel.",
+          "start": 40.3,
+          "end": 44.72,
+          "subs": {
+            "vi": "Để kiểm tra các thiết kế này, các kỹ sư đặt mô hình xe vào bên trong một đường hầm gió."
+          }
+        },
+        {
+          "id": "car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving-9",
+          "text": "A wind tunnel blows air over the car while sensors and smoke show how the air flows.",
+          "start": 45.5,
+          "end": 50.38,
+          "subs": {
+            "vi": "Đường hầm gió thổi không khí qua xe trong khi các cảm biến và làn khói cho thấy luồng khí di chuyển như thế nào."
+          }
+        },
+        {
+          "id": "car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving-10",
+          "text": "This helps engineers find problem areas where drag is too high.",
+          "start": 51.17,
+          "end": 55.06,
+          "subs": {
+            "vi": "Điều này giúp các kỹ sư tìm ra những khu vực có vấn đề nơi lực cản quá cao."
+          }
+        },
+        {
+          "id": "car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving-11",
+          "text": "Small changes like adjusting a rear wing or reshaping a bumper can make a huge difference.",
+          "start": 55.85,
+          "end": 61.16,
+          "subs": {
+            "vi": "Những thay đổi nhỏ như điều chỉnh cánh gió sau hoặc tạo hình lại cản xe có thể tạo ra sự khác biệt khổng lồ."
+          }
+        },
+        {
+          "id": "car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving-12",
+          "text": "A car that cuts through air easily goes faster and uses less fuel.",
+          "start": 61.94,
+          "end": 66.05,
+          "subs": {
+            "vi": "Một chiếc xe xé gió dễ dàng sẽ chạy nhanh hơn và tiêu tốn ít nhiên liệu hơn."
+          }
+        },
+        {
+          "id": "car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving-13",
+          "text": "Modern hybrid and electric cars also use smooth wheel covers and narrow tires to cut resistance.",
+          "start": 66.84,
+          "end": 72.63,
+          "subs": {
+            "vi": "Xe hybrid và xe điện hiện đại cũng sử dụng ốp bánh xe nhẵn và lốp hẹp để giảm sức cản."
+          }
+        },
+        {
+          "id": "car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving-14",
+          "text": "Some car makers even replace side mirrors with tiny cameras to improve airflow.",
+          "start": 73.42,
+          "end": 78.29,
+          "subs": {
+            "vi": "Một số hãng xe thậm chí còn thay thế gương chiếu hậu bằng các camera siêu nhỏ để cải thiện luồng khí."
+          }
+        },
+        {
+          "id": "car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving-15",
+          "text": "Aerodynamics is not just for race cars; it matters in everyday driving too.",
+          "start": 79.08,
+          "end": 84.01,
+          "subs": {
+            "vi": "Khí động học không chỉ dành cho xe đua; nó cũng rất quan trọng trong việc lái xe hằng ngày."
+          }
+        },
+        {
+          "id": "car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving-16",
+          "text": "A well-designed car is more stable on the highway, uses less fuel, and sounds quieter.",
+          "start": 84.79,
+          "end": 89.93,
+          "subs": {
+            "vi": "Một chiếc xe được thiết kế tốt sẽ ổn định hơn trên đường cao tốc, tốn ít nhiên liệu hơn và chạy êm hơn."
+          }
+        },
+        {
+          "id": "car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving-17",
+          "text": "For example, driving with your windows down at high speeds makes loud wind noise.",
+          "start": 90.72,
+          "end": 95.48,
+          "subs": {
+            "vi": "Ví dụ, việc lái xe với cửa sổ mở ở tốc độ cao sẽ tạo ra tiếng gió rít lớn."
+          }
+        },
+        {
+          "id": "car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving-18",
+          "text": "Open windows break up smooth airflow and create extra drag, wasting fuel.",
+          "start": 96.26,
+          "end": 100.93,
+          "subs": {
+            "vi": "Cửa sổ mở làm phá vỡ luồng khí mượt mà và tạo thêm lực cản, gây lãng phí nhiên liệu."
+          }
+        },
+        {
+          "id": "car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving-19",
+          "text": "Adding a roof rack or big boxes on top also hurts your car's efficiency.",
+          "start": 101.71,
+          "end": 106.42,
+          "subs": {
+            "vi": "Việc lắp thêm giá nóc hoặc các thùng lớn trên nóc xe cũng làm giảm hiệu suất của xe."
+          }
+        },
+        {
+          "id": "car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving-20",
+          "text": "Whether it is a race car or a family car, every vehicle is shaped by invisible air forces.",
+          "start": 107.21,
+          "end": 112.73,
+          "subs": {
+            "vi": "Dù là xe đua hay xe gia đình, mọi phương tiện đều được định hình bởi các lực không khí vô hình."
+          }
+        },
+        {
+          "id": "car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving-21",
+          "text": "Good aerodynamics makes cars smarter, cleaner, and safer for the road ahead.",
+          "start": 113.52,
+          "end": 117.97,
+          "subs": {
+            "vi": "Khí động học tốt giúp ô tô thông minh hơn, sạch hơn và an toàn hơn trên những chặng đường phía trước."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://www.youtube.com/@historyofsimplethings",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "History",
+      "vocab": [
+        {
+          "word": "seriously",
+          "meaning": "một cách nghiêm túc",
+          "ipa": "/ˈsɪr.i.əs.li/",
+          "example": "Car designers take aerodynamics very seriously."
+        },
+        {
+          "word": "rounded",
+          "meaning": "bo tròn",
+          "ipa": "/ˈraʊn.dɪd/",
+          "example": "A rounded front end helps air."
+        },
+        {
+          "word": "messy",
+          "meaning": "lộn xộn, hỗn loạn",
+          "ipa": "/ˈmes.i/",
+          "example": "Stops messy air pulling car backward."
+        },
+        {
+          "word": "backward",
+          "meaning": "về phía sau",
+          "ipa": "/ˈbæk.wɚd/",
+          "example": "Messy air pulls the car backward."
+        },
+        {
+          "word": "grille",
+          "meaning": "lưới tản nhiệt (đầu xe)",
+          "ipa": "/ɡrɪl/",
+          "example": "Gas cars need large front grilles."
+        },
+        {
+          "word": "engine",
+          "meaning": "động cơ",
+          "ipa": "/ˈen.dʒɪn/",
+          "example": "Grilles cool down the car engine."
+        },
+        {
+          "word": "airflow",
+          "meaning": "luồng không khí",
+          "ipa": "/ˈer.floʊ/",
+          "example": "Electric cars need much less airflow."
+        },
+        {
+          "word": "extend",
+          "meaning": "kéo dài",
+          "ipa": "/ɪkˈstend/",
+          "example": "Shapes save energy, extend battery life."
+        },
+        {
+          "word": "supercar",
+          "meaning": "siêu xe",
+          "ipa": "/ˈsuː.pɚ.kɑːr/",
+          "example": "Fast supercars use moving body parts."
+        },
+        {
+          "word": "adjust",
+          "meaning": "điều chỉnh",
+          "ipa": "/əˈdʒʌst/",
+          "example": "Moving parts adjust based on speed."
+        },
+        {
+          "word": "model",
+          "meaning": "mô hình",
+          "ipa": "/ˈmɑː.dəl/",
+          "example": "Engineers put car models inside tunnel."
+        },
+        {
+          "word": "blow",
+          "meaning": "thổi",
+          "ipa": "/bloʊ/",
+          "example": "Wind tunnel blows air over car."
+        },
+        {
+          "word": "sensor",
+          "meaning": "cảm biến",
+          "ipa": "/ˈsen.sɚ/",
+          "example": "Sensors and smoke show air flows."
+        },
+        {
+          "word": "smoke",
+          "meaning": "khói",
+          "ipa": "/smoʊk/",
+          "example": "Smoke shows how the air flows."
+        },
+        {
+          "word": "reshape",
+          "meaning": "tạo hình lại",
+          "ipa": "/ˌriːˈʃeɪp/",
+          "example": "Reshaping a bumper makes huge difference."
+        },
+        {
+          "word": "bumper",
+          "meaning": "thanh cản xe (trước/sau)",
+          "ipa": "/ˈbʌm.pɚ/",
+          "example": "Reshaping a bumper makes huge difference."
+        },
+        {
+          "word": "narrow",
+          "meaning": "hẹp, nhỏ",
+          "ipa": "/ˈner.oʊ/",
+          "example": "Modern cars use narrow rubber tires."
+        },
+        {
+          "word": "tire",
+          "meaning": "lốp xe",
+          "ipa": "/taɪr/",
+          "example": "Smooth covers and narrow car tires."
+        },
+        {
+          "word": "replace",
+          "meaning": "thay thế",
+          "ipa": "/rɪˈpleɪs/",
+          "example": "Car makers replace mirrors with cameras."
+        },
+        {
+          "word": "highway",
+          "meaning": "đường cao tốc",
+          "ipa": "/ˈhaɪ.weɪ/",
+          "example": "Car is more stable on highway."
+        },
+        {
+          "word": "waste",
+          "meaning": "lãng phí",
+          "ipa": "/weɪst/",
+          "example": "Extra drag ends up wasting fuel."
+        },
+        {
+          "word": "invisible",
+          "meaning": "vô hình",
+          "ipa": "/ɪnˈvɪz.ə.bəl/",
+          "example": "Shaped by invisible forces of air."
+        },
+        {
+          "word": "make a difference",
+          "meaning": "tạo ra sự khác biệt",
+          "ipa": "/meɪk ə ˈdɪf.ɚ.əns/",
+          "example": "Even small changes make big difference."
+        },
+        {
+          "word": "on the other hand",
+          "meaning": "mặt khác",
+          "ipa": "/ɑːn ði ˈʌð.ɚ hænd/",
+          "example": "On the other hand, supercars adjust."
+        },
+        {
+          "word": "cut through",
+          "meaning": "xuyên qua, xé (gió)",
+          "ipa": "/kʌt θruː/",
+          "example": "Car that cuts through air easily."
+        },
+        {
+          "word": "break up",
+          "meaning": "phá vỡ, làm gián đoạn",
+          "ipa": "/breɪk ʌp/",
+          "example": "Open windows break up smooth airflow."
+        },
+        {
+          "word": "wind tunnel",
+          "meaning": "đường hầm gió (thử nghiệm khí động học)",
+          "ipa": "/wɪnd ˈtʌn.əl/",
+          "example": "Put car models inside wind tunnel."
+        },
+        {
+          "word": "roof rack",
+          "meaning": "giá chở đồ trên nóc xe",
+          "ipa": "/ruːf ræk/",
+          "example": "Adding a roof rack hurts efficiency."
+        }
+      ]
+    },
+    {
+      "id": "stranded-vs-solid-wire-structure-flexibility-and-strength",
+      "kind": "static",
+      "title": "Stranded vs Solid Wire (P1) : Structure, Flexibility, and Strength",
+      "langId": "en",
+      "createdAt": 1796444513522,
+      "audioUrl": "lessons/voa/stranded-vs-solid-wire-structure-flexibility-and-strength.mp3",
+      "duration": 107.112,
+      "sentences": [
+        {
+          "id": "stranded-vs-solid-wire-structure-flexibility-and-strength-1",
+          "text": "When doing electrical work, people often choose between stranded wire and solid wire.",
+          "start": 0.0,
+          "end": 5.55,
+          "subs": {
+            "vi": "Khi làm các công việc về điện, mọi người thường phải chọn giữa dây điện nhiều sợi và dây điện lõi đặc."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-structure-flexibility-and-strength-2",
+          "text": "At first glance, all wires might look the same.",
+          "start": 6.34,
+          "end": 9.49,
+          "subs": {
+            "vi": "Thoạt nhìn, tất cả các loại dây điện có thể trông giống hệt nhau."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-structure-flexibility-and-strength-3",
+          "text": "However, choosing the right wire affects how well your project works and how long it lasts.",
+          "start": 10.27,
+          "end": 15.7,
+          "subs": {
+            "vi": "Tuy nhiên, việc chọn đúng loại dây sẽ ảnh hưởng đến hiệu quả hoạt động và độ bền của công trình."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-structure-flexibility-and-strength-4",
+          "text": "Solid wire is made of one thick piece of metal, usually copper.",
+          "start": 16.49,
+          "end": 20.74,
+          "subs": {
+            "vi": "Dây lõi đặc được làm từ một thanh kim loại dày duy nhất, thường là đồng."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-structure-flexibility-and-strength-5",
+          "text": "It is simple, strong, and very common in home wiring.",
+          "start": 21.53,
+          "end": 24.99,
+          "subs": {
+            "vi": "Nó đơn giản, chắc chắn và rất phổ biến trong hệ thống điện gia đình."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-structure-flexibility-and-strength-6",
+          "text": "On the other hand, stranded wire is made of many thin wires twisted together.",
+          "start": 25.78,
+          "end": 30.77,
+          "subs": {
+            "vi": "Mặt khác, dây nhiều sợi được tạo thành từ nhiều sợi dây mảnh xoắn lại với nhau."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-structure-flexibility-and-strength-7",
+          "text": "From the outside, both wires look similar because of their plastic covers.",
+          "start": 31.56,
+          "end": 36.1,
+          "subs": {
+            "vi": "Nhìn từ bên ngoài, cả hai loại dây trông khá giống nhau vì đều có lớp vỏ nhựa bọc ngoài."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-structure-flexibility-and-strength-8",
+          "text": "Inside, their different shapes make them act differently in real life.",
+          "start": 36.89,
+          "end": 40.9,
+          "subs": {
+            "vi": "Bên trong, cấu tạo khác nhau khiến chúng hoạt động khác nhau trong thực tế."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-structure-flexibility-and-strength-9",
+          "text": "First, let us look at flexibility.",
+          "start": 41.69,
+          "end": 44.14,
+          "subs": {
+            "vi": "Đầu tiên, hãy cùng xem xét độ dẻo dai và linh hoạt."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-structure-flexibility-and-strength-10",
+          "text": "Stranded wire is much easier to bend than solid wire.",
+          "start": 44.93,
+          "end": 48.73,
+          "subs": {
+            "vi": "Dây nhiều sợi dễ uốn cong hơn nhiều so với dây lõi đặc."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-structure-flexibility-and-strength-11",
+          "text": "This makes it great for tight corners or things that move a lot, like cars and robots.",
+          "start": 49.51,
+          "end": 54.97,
+          "subs": {
+            "vi": "Điều này làm cho nó rất tuyệt vời cho các góc hẹp hoặc những thứ di chuyển nhiều, như ô tô và rô-bốt."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-structure-flexibility-and-strength-12",
+          "text": "If you bend solid wire many times, it will get weak and break.",
+          "start": 55.75,
+          "end": 59.89,
+          "subs": {
+            "vi": "Nếu bạn uốn cong dây lõi đặc nhiều lần, nó sẽ yếu đi và bị gãy."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-structure-flexibility-and-strength-13",
+          "text": "Stranded wire can bend over and over without breaking.",
+          "start": 60.67,
+          "end": 64.23,
+          "subs": {
+            "vi": "Dây nhiều sợi có thể uốn đi uốn lại nhiều lần mà không bị đứt."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-structure-flexibility-and-strength-14",
+          "text": "It is also easier to pull through long pipes or tight spaces.",
+          "start": 65.02,
+          "end": 68.89,
+          "subs": {
+            "vi": "Nó cũng dễ luồn qua các đường ống dài hoặc không gian chật hẹp hơn."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-structure-flexibility-and-strength-15",
+          "text": "However, flexibility is not the only thing that matters.",
+          "start": 69.67,
+          "end": 73.4,
+          "subs": {
+            "vi": "Tuy nhiên, sự linh hoạt không phải là điều duy nhất quan trọng."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-structure-flexibility-and-strength-16",
+          "text": "When it comes to strength and lasting a long time, solid wire is better.",
+          "start": 74.18,
+          "end": 78.61,
+          "subs": {
+            "vi": "Khi nói đến độ bền chắc và thời gian sử dụng lâu dài, dây lõi đặc lại tốt hơn."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-structure-flexibility-and-strength-17",
+          "text": "It resists damage and rust better because less metal touches the air and water.",
+          "start": 79.39,
+          "end": 84.27,
+          "subs": {
+            "vi": "Nó chống hư hỏng và rỉ sét tốt hơn vì ít bề mặt kim loại tiếp xúc với không khí và nước hơn."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-structure-flexibility-and-strength-18",
+          "text": "In stranded wire, air and moisture can get between the tiny wires and cause damage faster.",
+          "start": 85.06,
+          "end": 91.04,
+          "subs": {
+            "vi": "Ở dây nhiều sợi, không khí và hơi ẩm có thể len lỏi vào giữa các sợi nhỏ và gây hư hại nhanh hơn."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-structure-flexibility-and-strength-19",
+          "text": "Solid wire also keeps its shape well after you bend it.",
+          "start": 91.82,
+          "end": 95.45,
+          "subs": {
+            "vi": "Dây lõi đặc cũng giữ nguyên hình dáng rất tốt sau khi bạn uốn nó."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-structure-flexibility-and-strength-20",
+          "text": "Once you put it in place behind a wall, it stays there safely for many years.",
+          "start": 96.24,
+          "end": 100.81,
+          "subs": {
+            "vi": "Một khi bạn đặt nó vào vị trí phía sau bức tường, nó sẽ nằm yên an toàn ở đó trong nhiều năm."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-structure-flexibility-and-strength-21",
+          "text": "That is why builders use solid wire in most houses and office buildings.",
+          "start": 101.59,
+          "end": 106.33,
+          "subs": {
+            "vi": "Đó là lý do tại sao các thợ xây dựng sử dụng dây lõi đặc trong hầu hết các ngôi nhà và tòa nhà văn phòng."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://www.youtube.com/@historyofsimplethings",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "History",
+      "vocab": [
+        {
+          "word": "electrical",
+          "meaning": "thuộc về điện",
+          "ipa": "/ɪˈlek.trɪ.kəl/",
+          "example": "People often do electrical home work."
+        },
+        {
+          "word": "wire",
+          "meaning": "dây điện, dây kim loại",
+          "ipa": "/waɪr/",
+          "example": "Choose between stranded and solid wire."
+        },
+        {
+          "word": "stranded",
+          "meaning": "bện nhiều sợi",
+          "ipa": "/ˈstræn.dɪd/",
+          "example": "Stranded wire bends easily around corners."
+        },
+        {
+          "word": "solid",
+          "meaning": "đặc, nguyên khối",
+          "ipa": "/ˈsɑː.lɪd/",
+          "example": "Solid wire is one thick piece."
+        },
+        {
+          "word": "project",
+          "meaning": "dự án, công trình",
+          "ipa": "/ˈprɑː.dʒekt/",
+          "example": "Right wire helps your project work."
+        },
+        {
+          "word": "thick",
+          "meaning": "dày",
+          "ipa": "/θɪk/",
+          "example": "Made of one thick copper piece."
+        },
+        {
+          "word": "metal",
+          "meaning": "kim loại",
+          "ipa": "/ˈmet̬.əl/",
+          "example": "Wire is made of strong metal."
+        },
+        {
+          "word": "copper",
+          "meaning": "đồng (kim loại)",
+          "ipa": "/ˈkɑː.pɚ/",
+          "example": "Electrical wires usually use red copper."
+        },
+        {
+          "word": "common",
+          "meaning": "phổ biến, thông thường",
+          "ipa": "/ˈkɑː.mən/",
+          "example": "Solid wire is common in homes."
+        },
+        {
+          "word": "thin",
+          "meaning": "mỏng, mảnh",
+          "ipa": "/θɪn/",
+          "example": "Made of many thin wires twisted."
+        },
+        {
+          "word": "twist",
+          "meaning": "xoắn, bện lại",
+          "ipa": "/twɪst/",
+          "example": "Thin wires are twisted together tightly."
+        },
+        {
+          "word": "cover",
+          "meaning": "lớp vỏ bọc",
+          "ipa": "/ˈkʌv.ɚ/",
+          "example": "Wires have protective plastic outer covers."
+        },
+        {
+          "word": "flexibility",
+          "meaning": "sự linh hoạt, độ dẻo dai",
+          "ipa": "/ˌflek.səˈbɪl.ə.t̬i/",
+          "example": "Let us look at wire flexibility."
+        },
+        {
+          "word": "bend",
+          "meaning": "uốn cong",
+          "ipa": "/bend/",
+          "example": "Stranded wire is easy to bend."
+        },
+        {
+          "word": "corner",
+          "meaning": "góc",
+          "ipa": "/ˈkɔːr.nɚ/",
+          "example": "Great for routing around tight corners."
+        },
+        {
+          "word": "pull",
+          "meaning": "kéo, luồn qua",
+          "ipa": "/pʊl/",
+          "example": "Easier to pull through long pipes."
+        },
+        {
+          "word": "pipe",
+          "meaning": "đường ống",
+          "ipa": "/paɪp/",
+          "example": "Pull wires through long plastic pipes."
+        },
+        {
+          "word": "strength",
+          "meaning": "sức mạnh, độ bền chắc",
+          "ipa": "/streŋθ/",
+          "example": "Solid wire wins in physical strength."
+        },
+        {
+          "word": "resist",
+          "meaning": "chống lại, chịu được",
+          "ipa": "/rɪˈzɪst/",
+          "example": "Solid wire resists damage and rust."
+        },
+        {
+          "word": "rust",
+          "meaning": "sự rỉ sét",
+          "ipa": "/rʌst/",
+          "example": "Less metal touches air, preventing rust."
+        },
+        {
+          "word": "moisture",
+          "meaning": "hơi ẩm, độ ẩm",
+          "ipa": "/ˈmɔɪs.tʃɚ/",
+          "example": "Moisture gets between tiny wire strands."
+        },
+        {
+          "word": "at first glance",
+          "meaning": "thoạt nhìn",
+          "ipa": "/æt fɝːst ɡlæns/",
+          "example": "At first glance, wires look same."
+        },
+        {
+          "word": "on the other hand",
+          "meaning": "mặt khác",
+          "ipa": "/ɑːn ði ˈʌð.ɚ hænd/",
+          "example": "On the other hand, stranded bends."
+        },
+        {
+          "word": "over and over",
+          "meaning": "lặp đi lặp lại nhiều lần",
+          "ipa": "/ˈoʊ.vɚ ænd ˈoʊ.vɚ/",
+          "example": "Stranded wire bends over and over."
+        },
+        {
+          "word": "in place",
+          "meaning": "đúng vị trí, cố định tại chỗ",
+          "ipa": "/ɪn pleɪs/",
+          "example": "Wire stays safely in place behind."
+        }
+      ]
+    },
+    {
+      "id": "stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire",
+      "kind": "static",
+      "title": "Stranded vs Solid Wire (P2) : Performance, Cost, and Choosing the Right Wire",
+      "langId": "en",
+      "createdAt": 1796444661279,
+      "audioUrl": "lessons/voa/stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire.mp3",
+      "duration": 121.872,
+      "sentences": [
+        {
+          "id": "stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire-1",
+          "text": "Both wire types carry electricity well, but there are small differences.",
+          "start": 0.0,
+          "end": 4.4,
+          "subs": {
+            "vi": "Cả hai loại dây đều dẫn điện tốt, nhưng vẫn có những sự khác biệt nhỏ."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire-2",
+          "text": "Stranded wire has slightly more electrical resistance than solid wire.",
+          "start": 5.18,
+          "end": 9.99,
+          "subs": {
+            "vi": "Dây nhiều sợi có điện trở cao hơn một chút so với dây lõi đặc."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire-3",
+          "text": "This happens because electricity moves through many tiny paths instead of one solid path.",
+          "start": 10.78,
+          "end": 16.28,
+          "subs": {
+            "vi": "Điều này xảy ra vì dòng điện phải đi qua nhiều đường dẫn nhỏ thay vì một đường dẫn đặc duy nhất."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire-4",
+          "text": "For short wires, this small difference does not matter at all.",
+          "start": 17.06,
+          "end": 20.74,
+          "subs": {
+            "vi": "Đối với các đoạn dây ngắn, sự khác biệt nhỏ này hoàn toàn không thành vấn đề."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire-5",
+          "text": "However, for very long wires, solid wire carries power better and loses less energy.",
+          "start": 21.53,
+          "end": 27.17,
+          "subs": {
+            "vi": "Tuy nhiên, đối với những đường dây rất dài, dây lõi đặc truyền tải điện năng tốt hơn và ít hao hụt năng lượng hơn."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire-6",
+          "text": "Now, let us talk about installation and cost.",
+          "start": 27.96,
+          "end": 30.89,
+          "subs": {
+            "vi": "Bây giờ, hãy nói về việc lắp đặt và chi phí."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire-7",
+          "text": "Solid wire is easier to push through walls and connect to wall outlets or switches.",
+          "start": 31.68,
+          "end": 36.94,
+          "subs": {
+            "vi": "Dây lõi đặc dễ đẩy qua tường và kết nối với các ổ cắm hoặc công tắc trên tường hơn."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire-8",
+          "text": "It holds tightly inside connections and makes strong, safe contact.",
+          "start": 37.73,
+          "end": 42.1,
+          "subs": {
+            "vi": "Nó giữ chặt bên trong các mối nối và tạo ra sự tiếp xúc chắc chắn, an toàn."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire-9",
+          "text": "Stranded wire can be harder to connect because the tiny strands can spread apart.",
+          "start": 42.89,
+          "end": 47.93,
+          "subs": {
+            "vi": "Dây nhiều sợi có thể khó kết nối hơn vì các sợi nhỏ có thể bị tòe ra."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire-10",
+          "text": "If you do not use the right tools, it might not make a strong connection.",
+          "start": 48.72,
+          "end": 53.0,
+          "subs": {
+            "vi": "Nếu bạn không sử dụng đúng dụng cụ, nó có thể không tạo được mối nối chắc chắn."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire-11",
+          "text": "Still, stranded wire is much easier to install in curved or tight spaces.",
+          "start": 53.78,
+          "end": 58.71,
+          "subs": {
+            "vi": "Tuy vậy, dây nhiều sợi lại dễ lắp đặt hơn nhiều trong các không gian cong hoặc chật hẹp."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire-12",
+          "text": "When it comes to price, solid wire usually wins because it is cheaper to make.",
+          "start": 59.5,
+          "end": 64.35,
+          "subs": {
+            "vi": "Khi nói đến giá cả, dây lõi đặc thường thắng thế vì chi phí sản xuất rẻ hơn."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire-13",
+          "text": "Stranded wire costs more because factories need extra steps to twist the thin wires together.",
+          "start": 65.14,
+          "end": 71.09,
+          "subs": {
+            "vi": "Dây nhiều sợi đắt hơn vì các nhà máy cần thêm nhiều công đoạn để xoắn các sợi mảnh lại với nhau."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire-14",
+          "text": "Another important factor is the environment where you use the wire.",
+          "start": 71.88,
+          "end": 76.11,
+          "subs": {
+            "vi": "Một yếu tố quan trọng khác là môi trường nơi bạn sử dụng dây."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire-15",
+          "text": "In places that shake or move a lot, like cars, boats, or planes, stranded wire is best.",
+          "start": 76.9,
+          "end": 83.09,
+          "subs": {
+            "vi": "Ở những nơi rung lắc hoặc di chuyển nhiều, như ô tô, tàu thuyền hoặc máy bay, dây nhiều sợi là lựa chọn tốt nhất."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire-16",
+          "text": "It does not snap easily from constant shaking.",
+          "start": 83.88,
+          "end": 86.77,
+          "subs": {
+            "vi": "Nó không dễ bị đứt gãy do sự rung lắc liên tục."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire-17",
+          "text": "Sometimes, stranded wire is covered with tin to stop rust near ocean water.",
+          "start": 87.55,
+          "end": 92.86,
+          "subs": {
+            "vi": "Đôi khi, dây nhiều sợi được phủ một lớp thiếc để chống rỉ sét khi ở gần nước biển."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire-18",
+          "text": "In quiet, still places like inside house walls, solid wire holds up much better.",
+          "start": 93.65,
+          "end": 99.34,
+          "subs": {
+            "vi": "Ở những nơi yên tĩnh, cố định như bên trong tường nhà, dây lõi đặc bền bỉ hơn nhiều."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire-19",
+          "text": "So, which wire should you choose for your project?",
+          "start": 100.13,
+          "end": 103.09,
+          "subs": {
+            "vi": "Vậy, bạn nên chọn loại dây nào cho dự án của mình?"
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire-20",
+          "text": "Use solid wire for home lights, wall outlets, and things that stay in one place.",
+          "start": 104.18,
+          "end": 109.28,
+          "subs": {
+            "vi": "Hãy dùng dây lõi đặc cho đèn trong nhà, ổ cắm tường và những thứ nằm cố định một chỗ."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire-21",
+          "text": "Use stranded wire for cars, robots, or speaker cords that move and bend every day.",
+          "start": 110.06,
+          "end": 115.66,
+          "subs": {
+            "vi": "Hãy dùng dây nhiều sợi cho ô tô, rô-bốt hoặc dây loa thường xuyên di chuyển và uốn cong hằng ngày."
+          }
+        },
+        {
+          "id": "stranded-vs-solid-wire-performance-cost-and-choosing-the-right-wire-22",
+          "text": "Knowing what each wire does best helps you pick the right one at the hardware store.",
+          "start": 116.45,
+          "end": 121.09,
+          "subs": {
+            "vi": "Việc biết rõ thế mạnh của từng loại dây sẽ giúp bạn chọn đúng loại tại cửa hàng đồ điện nước."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://www.youtube.com/@historyofsimplethings",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "History",
+      "vocab": [
+        {
+          "word": "carry",
+          "meaning": "mang, truyền tải (điện)",
+          "ipa": "/ˈker.i/",
+          "example": "Both wire types carry electricity well."
+        },
+        {
+          "word": "slightly",
+          "meaning": "một chút, hơi",
+          "ipa": "/ˈslaɪt.li/",
+          "example": "Stranded wire has slightly more resistance."
+        },
+        {
+          "word": "resistance",
+          "meaning": "điện trở, sức cản",
+          "ipa": "/rɪˈzɪs.təns/",
+          "example": "Stranded wire has higher electrical resistance."
+        },
+        {
+          "word": "path",
+          "meaning": "đường đi, đường dẫn",
+          "ipa": "/pæθ/",
+          "example": "Electricity moves through many tiny paths."
+        },
+        {
+          "word": "matter",
+          "meaning": "quan trọng, thành vấn đề",
+          "ipa": "/ˈmæt̬.ɚ/",
+          "example": "Small difference does not matter here."
+        },
+        {
+          "word": "energy",
+          "meaning": "năng lượng",
+          "ipa": "/ˈen.ɚ.dʒi/",
+          "example": "Solid wire loses much less energy."
+        },
+        {
+          "word": "installation",
+          "meaning": "sự lắp đặt",
+          "ipa": "/ˌɪn.stəˈleɪ.ʃən/",
+          "example": "Let us talk about wire installation."
+        },
+        {
+          "word": "outlet",
+          "meaning": "ổ cắm điện",
+          "ipa": "/ˈaʊt.let/",
+          "example": "Connect solid wire to wall outlets."
+        },
+        {
+          "word": "switch",
+          "meaning": "công tắc điện",
+          "ipa": "/swɪtʃ/",
+          "example": "Connect wires to outlets or switches."
+        },
+        {
+          "word": "tightly",
+          "meaning": "một cách chặt chẽ",
+          "ipa": "/ˈtaɪt.li/",
+          "example": "Solid wire holds tightly inside connections."
+        },
+        {
+          "word": "contact",
+          "meaning": "sự tiếp xúc",
+          "ipa": "/ˈkɑːn.tækt/",
+          "example": "Makes strong, safe electrical wire contact."
+        },
+        {
+          "word": "tool",
+          "meaning": "dụng cụ, công cụ",
+          "ipa": "/tuːl/",
+          "example": "Use the right tools for wiring."
+        },
+        {
+          "word": "curved",
+          "meaning": "cong",
+          "ipa": "/kɝːvd/",
+          "example": "Easy to install in curved spaces."
+        },
+        {
+          "word": "factory",
+          "meaning": "nhà máy",
+          "ipa": "/ˈfæk.tɚ.i/",
+          "example": "Factories need extra steps for production."
+        },
+        {
+          "word": "step",
+          "meaning": "bước, công đoạn",
+          "ipa": "/step/",
+          "example": "Need extra steps to twist wires."
+        },
+        {
+          "word": "factor",
+          "meaning": "yếu tố",
+          "ipa": "/ˈfæk.tɚ/",
+          "example": "Another important factor is the environment."
+        },
+        {
+          "word": "environment",
+          "meaning": "môi trường",
+          "ipa": "/ɪnˈvaɪ.rən.mənt/",
+          "example": "Consider the environment where wire goes."
+        },
+        {
+          "word": "shake",
+          "meaning": "rung lắc",
+          "ipa": "/ʃeɪk/",
+          "example": "Places that shake or move often."
+        },
+        {
+          "word": "snap",
+          "meaning": "đứt gãy đột ngột",
+          "ipa": "/snæp/",
+          "example": "Stranded wire does not snap easily."
+        },
+        {
+          "word": "constant",
+          "meaning": "liên tục, không ngừng",
+          "ipa": "/ˈkɑːn.stənt/",
+          "example": "Does not snap from constant shaking."
+        },
+        {
+          "word": "tin",
+          "meaning": "thiếc (kim loại)",
+          "ipa": "/tɪn/",
+          "example": "Covered with tin to stop rust."
+        },
+        {
+          "word": "cord",
+          "meaning": "dây điện, dây cáp",
+          "ipa": "/kɔːrd/",
+          "example": "Speaker cords bend every single day."
+        },
+        {
+          "word": "instead of",
+          "meaning": "thay vì",
+          "ipa": "/ɪnˈsted əv/",
+          "example": "Tiny paths instead of solid path."
+        },
+        {
+          "word": "spread apart",
+          "meaning": "tòe ra, tách rời ra",
+          "ipa": "/spred əˈpɑːrt/",
+          "example": "Tiny wire strands can spread apart."
+        },
+        {
+          "word": "hold up",
+          "meaning": "trụ vững, bền bỉ",
+          "ipa": "/hoʊld ʌp/",
+          "example": "Solid wire holds up much better."
+        },
+        {
+          "word": "hardware store",
+          "meaning": "cửa hàng ngũ kim, đồ điện nước",
+          "ipa": "/ˈhɑːrd.wer stɔːr/",
+          "example": "Pick right wire at hardware store."
+        }
+      ]
+    }
+  ]
+}
