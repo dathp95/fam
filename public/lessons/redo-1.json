@@ -855,6 +855,2349 @@
           "example": "I also speak calmly"
         }
       ]
+    },
+    {
+      "id": "finding-and-losing-things",
+      "kind": "static",
+      "title": "Finding and Losing Things",
+      "langId": "en",
+      "createdAt": 1796467794010,
+      "audioUrl": "lessons/voa/finding-and-losing-things.mp3",
+      "duration": 121.512,
+      "sentences": [
+        {
+          "id": "finding-and-losing-things-1",
+          "text": "What kinds of lost things have you found in a public place?",
+          "start": 0.0,
+          "end": 3.44,
+          "subs": {
+            "vi": "Bạn đã từng nhặt được những món đồ bị thất lạc nào ở nơi công cộng?"
+          }
+        },
+        {
+          "id": "finding-and-losing-things-2",
+          "text": "Honestly, I have found a few small things in public places.",
+          "start": 4.54,
+          "end": 8.45,
+          "subs": {
+            "vi": "Thành thật mà nói, tôi đã từng nhặt được một vài món đồ nhỏ ở nơi công cộng."
+          }
+        },
+        {
+          "id": "finding-and-losing-things-3",
+          "text": "For example, when I went for a walk in a park near my house,",
+          "start": 9.24,
+          "end": 12.99,
+          "subs": {
+            "vi": "Ví dụ, khi tôi đi dạo ở một công viên gần nhà,"
+          }
+        },
+        {
+          "id": "finding-and-losing-things-4",
+          "text": "I once saw a wallet on the pavement.",
+          "start": 13.46,
+          "end": 16.04,
+          "subs": {
+            "vi": "tôi từng thấy một chiếc ví nằm trên vỉa hè."
+          }
+        },
+        {
+          "id": "finding-and-losing-things-5",
+          "text": "Sometimes I also find keys or a water bottle left behind on a bench.",
+          "start": 16.82,
+          "end": 22.25,
+          "subs": {
+            "vi": "Thỉnh thoảng tôi cũng thấy chìa khóa hoặc bình nước bị bỏ quên trên ghế đá."
+          }
+        },
+        {
+          "id": "finding-and-losing-things-6",
+          "text": "Overall, people often drop small items when they are in a rush.",
+          "start": 23.04,
+          "end": 27.37,
+          "subs": {
+            "vi": "Nhìn chung, mọi người thường làm rơi đồ nhỏ khi họ đang vội vã."
+          }
+        },
+        {
+          "id": "finding-and-losing-things-7",
+          "text": "What would you do if you found something valuable, for example a phone?",
+          "start": 29.71,
+          "end": 33.73,
+          "subs": {
+            "vi": "Bạn sẽ làm gì nếu nhặt được thứ gì đó có giá trị, ví dụ như một chiếc điện thoại?"
+          }
+        },
+        {
+          "id": "finding-and-losing-things-8",
+          "text": "If I found a valuable phone, I would try to return it to the owner.",
+          "start": 34.82,
+          "end": 39.32,
+          "subs": {
+            "vi": "Nếu tôi nhặt được một chiếc điện thoại giá trị, tôi sẽ cố gắng trả lại cho chủ nhân."
+          }
+        },
+        {
+          "id": "finding-and-losing-things-9",
+          "text": "For example, I would stay in that place for a few minutes.",
+          "start": 40.1,
+          "end": 43.4,
+          "subs": {
+            "vi": "Ví dụ, tôi sẽ ở lại chỗ đó một vài phút"
+          }
+        },
+        {
+          "id": "finding-and-losing-things-10",
+          "text": "and wait for the owner to call.",
+          "start": 43.87,
+          "end": 45.99,
+          "subs": {
+            "vi": "và chờ chủ nhân gọi điện tới."
+          }
+        },
+        {
+          "id": "finding-and-losing-things-11",
+          "text": "If nobody called, I would give it to a security guard nearby.",
+          "start": 46.78,
+          "end": 51.13,
+          "subs": {
+            "vi": "Nếu không ai gọi, tôi sẽ đưa nó cho bảo vệ ở gần đó."
+          }
+        },
+        {
+          "id": "finding-and-losing-things-12",
+          "text": "Overall, I think we should be responsible for the community and help others.",
+          "start": 51.91,
+          "end": 56.62,
+          "subs": {
+            "vi": "Nhìn chung, tôi nghĩ chúng ta nên có trách nhiệm với cộng đồng và giúp đỡ người khác."
+          }
+        },
+        {
+          "id": "finding-and-losing-things-13",
+          "text": "Have you ever lost something which was found by a stranger?",
+          "start": 58.97,
+          "end": 62.43,
+          "subs": {
+            "vi": "Bạn đã bao giờ làm mất thứ gì đó mà được một người lạ nhặt được chưa?"
+          }
+        },
+        {
+          "id": "finding-and-losing-things-14",
+          "text": "Yes, I once lost my wallet when I was in a rush after work.",
+          "start": 63.53,
+          "end": 67.85,
+          "subs": {
+            "vi": "Rồi, tôi từng làm mất ví khi đang vội sau giờ làm việc."
+          }
+        },
+        {
+          "id": "finding-and-losing-things-15",
+          "text": "After a long and busy day, I forgot it at a small coffee shop.",
+          "start": 68.64,
+          "end": 73.06,
+          "subs": {
+            "vi": "Sau một ngày dài và bận rộn, tôi đã để quên nó ở một quán cà phê nhỏ."
+          }
+        },
+        {
+          "id": "finding-and-losing-things-16",
+          "text": "Luckily, a kind stranger found my wallet and gave it to the staff.",
+          "start": 73.85,
+          "end": 78.56,
+          "subs": {
+            "vi": "May mắn thay, một người lạ tốt bụng đã nhặt được ví và đưa cho nhân viên."
+          }
+        },
+        {
+          "id": "finding-and-losing-things-17",
+          "text": "When I came back to look for it, they returned it to me safely.",
+          "start": 79.34,
+          "end": 83.24,
+          "subs": {
+            "vi": "Khi tôi quay lại tìm, họ đã trả lại chiếc ví cho tôi an toàn."
+          }
+        },
+        {
+          "id": "finding-and-losing-things-18",
+          "text": "Overall, it was a memorable experience, and I really appreciated their kindness.",
+          "start": 84.02,
+          "end": 89.38,
+          "subs": {
+            "vi": "Nhìn chung, đó là một kỷ niệm đáng nhớ, và tôi thực sự trân trọng lòng tốt của họ."
+          }
+        },
+        {
+          "id": "finding-and-losing-things-19",
+          "text": "Would you ever ask for help on social media to find something you'd lost?",
+          "start": 91.73,
+          "end": 96.27,
+          "subs": {
+            "vi": "Bạn có bao giờ nhờ giúp đỡ trên mạng xã hội để tìm lại món đồ bị mất không?"
+          }
+        },
+        {
+          "id": "finding-and-losing-things-20",
+          "text": "Yes, I would definitely use social media to look for a lost item.",
+          "start": 97.37,
+          "end": 101.77,
+          "subs": {
+            "vi": "Có, tôi chắc chắn sẽ dùng mạng xã hội để tìm lại món đồ bị thất lạc."
+          }
+        },
+        {
+          "id": "finding-and-losing-things-21",
+          "text": "For example, I could post a photo of the item in a local group.",
+          "start": 102.55,
+          "end": 106.81,
+          "subs": {
+            "vi": "Ví dụ, tôi có thể đăng ảnh của món đồ lên một nhóm địa phương"
+          }
+        },
+        {
+          "id": "finding-and-losing-things-22",
+          "text": "so many people in my area could see it.",
+          "start": 107.28,
+          "end": 110.07,
+          "subs": {
+            "vi": "để nhiều người trong khu vực của tôi có thể nhìn thấy."
+          }
+        },
+        {
+          "id": "finding-and-losing-things-23",
+          "text": "This helps me save a lot of time and reach more people quickly.",
+          "start": 110.86,
+          "end": 114.89,
+          "subs": {
+            "vi": "Điều này giúp tôi tiết kiệm rất nhiều thời gian và tiếp cận nhiều người nhanh hơn."
+          }
+        },
+        {
+          "id": "finding-and-losing-things-24",
+          "text": "Overall, social media makes my daily life easier in these situations.",
+          "start": 115.68,
+          "end": 120.73,
+          "subs": {
+            "vi": "Nhìn chung, mạng xã hội giúp cuộc sống hằng ngày của tôi dễ dàng hơn trong những tình huống này."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM-Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "public",
+          "meaning": "công cộng",
+          "ipa": "/ˈpʌb.lɪk/",
+          "example": "I found items in public places."
+        },
+        {
+          "word": "wallet",
+          "meaning": "cái ví",
+          "ipa": "/ˈwɑː.lɪt/",
+          "example": "I saw a wallet on pavement."
+        },
+        {
+          "word": "pavement",
+          "meaning": "vỉa hè",
+          "ipa": "/ˈpeɪv.mənt/",
+          "example": "My wallet fell on the pavement."
+        },
+        {
+          "word": "bench",
+          "meaning": "ghế dài, ghế đá",
+          "ipa": "/bentʃ/",
+          "example": "I left my bottle on bench."
+        },
+        {
+          "word": "drop",
+          "meaning": "làm rơi",
+          "ipa": "/drɑːp/",
+          "example": "I often drop small items rushing."
+        },
+        {
+          "word": "item",
+          "meaning": "món đồ, vật dụng",
+          "ipa": "/ˈaɪ.t̬əm/",
+          "example": "I lost my favorite personal item."
+        },
+        {
+          "word": "valuable",
+          "meaning": "có giá trị",
+          "ipa": "/ˈvæl.ju.ə.bəl/",
+          "example": "I found a valuable phone yesterday."
+        },
+        {
+          "word": "owner",
+          "meaning": "chủ nhân",
+          "ipa": "/ˈoʊ.nɚ/",
+          "example": "I waited for the phone owner."
+        },
+        {
+          "word": "nearby",
+          "meaning": "ở gần đây",
+          "ipa": "/ˌnɪrˈbaɪ/",
+          "example": "I gave it to guards nearby."
+        },
+        {
+          "word": "responsible",
+          "meaning": "có trách nhiệm",
+          "ipa": "/rɪˈspɑːn.sə.bəl/",
+          "example": "I feel responsible for my community."
+        },
+        {
+          "word": "community",
+          "meaning": "cộng đồng",
+          "ipa": "/kəˈmjuː.nə.t̬i/",
+          "example": "I always help my local community."
+        },
+        {
+          "word": "stranger",
+          "meaning": "người lạ",
+          "ipa": "/ˈstreɪn.dʒɚ/",
+          "example": "A kind stranger found my wallet."
+        },
+        {
+          "word": "luckily",
+          "meaning": "may mắn thay",
+          "ipa": "/ˈlʌk.əl.i/",
+          "example": "Luckily, a stranger found my wallet."
+        },
+        {
+          "word": "staff",
+          "meaning": "nhân viên",
+          "ipa": "/stæf/",
+          "example": "They gave my wallet to staff."
+        },
+        {
+          "word": "safely",
+          "meaning": "một cách an toàn",
+          "ipa": "/ˈseɪf.li/",
+          "example": "They returned my wallet safely yesterday."
+        },
+        {
+          "word": "memorable",
+          "meaning": "đáng nhớ",
+          "ipa": "/ˈmem.ɚ.ə.bəl/",
+          "example": "It was memorable for me."
+        },
+        {
+          "word": "appreciate",
+          "meaning": "trân trọng, cảm kích",
+          "ipa": "/əˈpriː.ʃi.eɪt/",
+          "example": "I really appreciated their warm kindness."
+        },
+        {
+          "word": "kindness",
+          "meaning": "lòng tốt",
+          "ipa": "/ˈkaɪnd.nəs/",
+          "example": "I appreciated their kindness to me."
+        },
+        {
+          "word": "definitely",
+          "meaning": "chắc chắn",
+          "ipa": "/ˈdef.ən.ət.li/",
+          "example": "I would definitely use social media."
+        },
+        {
+          "word": "reach",
+          "meaning": "tiếp cận, liên lạc tới",
+          "ipa": "/riːtʃ/",
+          "example": "I can reach many people quickly."
+        },
+        {
+          "word": "go for a walk",
+          "meaning": "đi dạo",
+          "ipa": "/ɡoʊ fɔːr ə wɑːk/",
+          "example": "I went for a walk yesterday."
+        },
+        {
+          "word": "leave behind",
+          "meaning": "bỏ quên, để lại",
+          "ipa": "/liːv bɪˈhaɪnd/",
+          "example": "I left my keys behind today."
+        },
+        {
+          "word": "in a rush",
+          "meaning": "đang vội vã",
+          "ipa": "/ɪn ə rʌʃ/",
+          "example": "I was in a rush yesterday."
+        },
+        {
+          "word": "security guard",
+          "meaning": "nhân viên bảo vệ",
+          "ipa": "/səˈkjʊr.ə.t̬i ɡɑːrd/",
+          "example": "I gave phones to security guards."
+        },
+        {
+          "word": "after a long and busy day",
+          "meaning": "sau một ngày dài và bận rộn",
+          "ipa": "/ˈæf.tɚ ə lɔːŋ ænd ˈbɪz.i deɪ/",
+          "example": "I rested after my busy day."
+        },
+        {
+          "word": "look for",
+          "meaning": "tìm kiếm",
+          "ipa": "/lʊk fɔːr/",
+          "example": "I looked for my lost wallet."
+        },
+        {
+          "word": "social media",
+          "meaning": "mạng xã hội",
+          "ipa": "/ˈsoʊ.ʃəl ˈmiː.di.ə/",
+          "example": "I use social media for help."
+        },
+        {
+          "word": "save a lot of time",
+          "meaning": "tiết kiệm nhiều thời gian",
+          "ipa": "/seɪv ə lɑːt əv taɪm/",
+          "example": "It helps me save time daily."
+        }
+      ]
+    },
+    {
+      "id": "mobile-and-cell-phones",
+      "kind": "static",
+      "title": "Mobile and Cell Phones",
+      "langId": "en",
+      "createdAt": 1796467898847,
+      "audioUrl": "lessons/voa/mobile-and-cell-phones.mp3",
+      "duration": 106.896,
+      "sentences": [
+        {
+          "id": "mobile-and-cell-phones-1",
+          "text": "Do you like using mobile/cell phones?",
+          "start": 0.0,
+          "end": 3.01,
+          "subs": {
+            "vi": "Bạn có thích sử dụng điện thoại di động không?"
+          }
+        },
+        {
+          "id": "mobile-and-cell-phones-2",
+          "text": "Yes, I really like using my mobile phone because it is very convenient.",
+          "start": 4.1,
+          "end": 8.33,
+          "subs": {
+            "vi": "Có, tôi thực sự thích dùng điện thoại di động vì nó rất tiện lợi."
+          }
+        },
+        {
+          "id": "mobile-and-cell-phones-3",
+          "text": "For example, in my free time, I often watch short videos on social media.",
+          "start": 9.12,
+          "end": 13.54,
+          "subs": {
+            "vi": "Ví dụ, vào thời gian rảnh, tôi thường xem video ngắn trên mạng xã hội"
+          }
+        },
+        {
+          "id": "mobile-and-cell-phones-4",
+          "text": "or read news on my bed.",
+          "start": 14.02,
+          "end": 16.04,
+          "subs": {
+            "vi": "hoặc đọc tin tức trên giường."
+          }
+        },
+        {
+          "id": "mobile-and-cell-phones-5",
+          "text": "I also use it to contact my family and stay in touch with friends.",
+          "start": 16.82,
+          "end": 20.79,
+          "subs": {
+            "vi": "Tôi cũng dùng nó để liên lạc với gia đình và giữ liên lạc với bạn bè."
+          }
+        },
+        {
+          "id": "mobile-and-cell-phones-6",
+          "text": "Overall, my phone makes my daily life easier and helps me unwind.",
+          "start": 21.58,
+          "end": 25.64,
+          "subs": {
+            "vi": "Nhìn chung, điện thoại giúp cuộc sống hằng ngày của tôi dễ dàng hơn và giúp tôi thư giãn."
+          }
+        },
+        {
+          "id": "mobile-and-cell-phones-7",
+          "text": "Do you send many text messages?",
+          "start": 27.98,
+          "end": 30.56,
+          "subs": {
+            "vi": "Bạn có gửi nhiều tin nhắn văn bản không?"
+          }
+        },
+        {
+          "id": "mobile-and-cell-phones-8",
+          "text": "Yes, I send text messages every day, especially for my job.",
+          "start": 31.66,
+          "end": 35.77,
+          "subs": {
+            "vi": "Có, tôi gửi tin nhắn mỗi ngày, đặc biệt là cho công việc của mình."
+          }
+        },
+        {
+          "id": "mobile-and-cell-phones-9",
+          "text": "For example, when I have a busy schedule, I text my colleagues.",
+          "start": 36.55,
+          "end": 40.16,
+          "subs": {
+            "vi": "Ví dụ, khi tôi có lịch trình bận rộn, tôi nhắn tin cho đồng nghiệp"
+          }
+        },
+        {
+          "id": "mobile-and-cell-phones-10",
+          "text": "to discuss our tasks and meet deadlines.",
+          "start": 40.63,
+          "end": 43.33,
+          "subs": {
+            "vi": "để thảo luận công việc và hoàn thành đúng hạn."
+          }
+        },
+        {
+          "id": "mobile-and-cell-phones-11",
+          "text": "Sending messages is very fast, so I do not need to call every time.",
+          "start": 44.11,
+          "end": 48.32,
+          "subs": {
+            "vi": "Việc gửi tin nhắn rất nhanh, nên tôi không cần phải gọi điện mỗi lần."
+          }
+        },
+        {
+          "id": "mobile-and-cell-phones-12",
+          "text": "Overall, it helps me save a lot of time at work.",
+          "start": 49.1,
+          "end": 52.11,
+          "subs": {
+            "vi": "Nhìn chung, điều đó giúp tôi tiết kiệm rất nhiều thời gian khi làm việc."
+          }
+        },
+        {
+          "id": "mobile-and-cell-phones-13",
+          "text": "When did you first have a mobile/cellphone?",
+          "start": 54.46,
+          "end": 57.68,
+          "subs": {
+            "vi": "Bạn có chiếc điện thoại di động đầu tiên khi nào?"
+          }
+        },
+        {
+          "id": "mobile-and-cell-phones-14",
+          "text": "I first got a mobile phone when I was a university student.",
+          "start": 58.78,
+          "end": 62.43,
+          "subs": {
+            "vi": "Tôi có chiếc điện thoại di động đầu tiên khi còn là sinh viên đại học."
+          }
+        },
+        {
+          "id": "mobile-and-cell-phones-15",
+          "text": "It was a simple old phone with a small screen and buttons,",
+          "start": 63.22,
+          "end": 66.73,
+          "subs": {
+            "vi": "Đó là một chiếc điện thoại cũ đơn giản với màn hình nhỏ và bàn phím bấm,"
+          }
+        },
+        {
+          "id": "mobile-and-cell-phones-16",
+          "text": "and the battery died quickly after a few years.",
+          "start": 67.2,
+          "end": 70.06,
+          "subs": {
+            "vi": "và pin của nó tụt rất nhanh sau vài năm sử dụng."
+          }
+        },
+        {
+          "id": "mobile-and-cell-phones-17",
+          "text": "However, I still felt very excited because I could call my parents anytime.",
+          "start": 70.85,
+          "end": 75.37,
+          "subs": {
+            "vi": "Tuy nhiên, tôi vẫn thấy rất hào hứng vì có thể gọi cho bố mẹ bất cứ lúc nào."
+          }
+        },
+        {
+          "id": "mobile-and-cell-phones-18",
+          "text": "Overall, it was a simple device, but it was very meaningful to me.",
+          "start": 76.15,
+          "end": 80.02,
+          "subs": {
+            "vi": "Nhìn chung, đó là một thiết bị đơn giản, nhưng rất có ý nghĩa với tôi."
+          }
+        },
+        {
+          "id": "mobile-and-cell-phones-19",
+          "text": "Are there any places where you would not use a mobile/cell phone?",
+          "start": 82.37,
+          "end": 86.79,
+          "subs": {
+            "vi": "Có nơi nào mà bạn sẽ không sử dụng điện thoại di động không?"
+          }
+        },
+        {
+          "id": "mobile-and-cell-phones-20",
+          "text": "Yes, I would not use my phone during an important meeting at work.",
+          "start": 87.89,
+          "end": 91.66,
+          "subs": {
+            "vi": "Có, tôi sẽ không dùng điện thoại trong một cuộc họp quan trọng ở chỗ làm."
+          }
+        },
+        {
+          "id": "mobile-and-cell-phones-21",
+          "text": "I also avoid using it when I have a quiet dinner with my wife.",
+          "start": 92.45,
+          "end": 96.32,
+          "subs": {
+            "vi": "Tôi cũng tránh dùng nó khi đang ăn một bữa tối yên tĩnh cùng vợ."
+          }
+        },
+        {
+          "id": "mobile-and-cell-phones-22",
+          "text": "In those moments, using a phone is impolite and distracts me from others.",
+          "start": 97.1,
+          "end": 101.43,
+          "subs": {
+            "vi": "Trong những lúc đó, việc dùng điện thoại là bất lịch sự và làm tôi mất tập trung khỏi mọi người."
+          }
+        },
+        {
+          "id": "mobile-and-cell-phones-23",
+          "text": "Overall, putting my phone away shows respect to others around me.",
+          "start": 102.22,
+          "end": 106.11,
+          "subs": {
+            "vi": "Nhìn chung, việc cất điện thoại đi thể hiện sự tôn trọng với những người xung quanh."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM-Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "convenient",
+          "meaning": "tiện lợi",
+          "ipa": "/kənˈviː.njənt/",
+          "example": "My mobile phone is very convenient."
+        },
+        {
+          "word": "contact",
+          "meaning": "liên lạc",
+          "ipa": "/ˈkɑːn.tækt/",
+          "example": "I contact my family every day."
+        },
+        {
+          "word": "unwind",
+          "meaning": "thư giãn, xả hơi",
+          "ipa": "/ʌnˈwaɪnd/",
+          "example": "My phone helps me unwind daily."
+        },
+        {
+          "word": "especially",
+          "meaning": "đặc biệt là",
+          "ipa": "/ɪˈspeʃ.əl.i/",
+          "example": "I text daily, especially for work."
+        },
+        {
+          "word": "colleague",
+          "meaning": "đồng nghiệp",
+          "ipa": "/ˈkɑː.liːɡ/",
+          "example": "I text my colleagues at work."
+        },
+        {
+          "word": "discuss",
+          "meaning": "thảo luận",
+          "ipa": "/dɪˈskʌs/",
+          "example": "I discuss daily tasks with colleagues."
+        },
+        {
+          "word": "university",
+          "meaning": "trường đại học",
+          "ipa": "/ˌjuː.nəˈvɝː.sə.t̬i/",
+          "example": "I got my phone at university."
+        },
+        {
+          "word": "simple",
+          "meaning": "đơn giản",
+          "ipa": "/ˈsɪm.pəl/",
+          "example": "I used a simple old phone."
+        },
+        {
+          "word": "screen",
+          "meaning": "màn hình",
+          "ipa": "/skriːn/",
+          "example": "My first phone had small screens."
+        },
+        {
+          "word": "button",
+          "meaning": "nút bấm",
+          "ipa": "/ˈbʌt̬.ən/",
+          "example": "My old phone had physical buttons."
+        },
+        {
+          "word": "excited",
+          "meaning": "hào hứng, phấn khởi",
+          "ipa": "/ɪkˈsaɪ.t̬ɪd/",
+          "example": "I felt very excited back then."
+        },
+        {
+          "word": "anytime",
+          "meaning": "bất cứ lúc nào",
+          "ipa": "/ˈen.i.taɪm/",
+          "example": "I could call my parents anytime."
+        },
+        {
+          "word": "device",
+          "meaning": "thiết bị",
+          "ipa": "/dɪˈvaɪs/",
+          "example": "It was a simple mobile device."
+        },
+        {
+          "word": "meaningful",
+          "meaning": "có ý nghĩa",
+          "ipa": "/ˈmiː.nɪŋ.fəl/",
+          "example": "That old phone was meaningful to me."
+        },
+        {
+          "word": "important",
+          "meaning": "quan trọng",
+          "ipa": "/ɪmˈpɔːr.tənt/",
+          "example": "I avoid phones during important meetings."
+        },
+        {
+          "word": "avoid",
+          "meaning": "tránh",
+          "ipa": "/əˈvɔɪd/",
+          "example": "I avoid using my phone indoors."
+        },
+        {
+          "word": "impolite",
+          "meaning": "bất lịch sự",
+          "ipa": "/ˌɪm.pəˈlaɪt/",
+          "example": "Using phones at dinner feels impolite."
+        },
+        {
+          "word": "distract",
+          "meaning": "làm xao nhãng, mất tập trung",
+          "ipa": "/dɪˈstrækt/",
+          "example": "Mobile phones often distract me easily."
+        },
+        {
+          "word": "respect",
+          "meaning": "sự tôn trọng",
+          "ipa": "/rɪˈspekt/",
+          "example": "Putting phones away shows my respect."
+        },
+        {
+          "word": "mobile phone",
+          "meaning": "điện thoại di động",
+          "ipa": "/ˈmoʊ.bəl foʊn/",
+          "example": "I really like using mobile phones."
+        },
+        {
+          "word": "in my free time",
+          "meaning": "vào thời gian rảnh của tôi",
+          "ipa": "/ɪn maɪ friː taɪm/",
+          "example": "I watch videos in my free time."
+        },
+        {
+          "word": "stay in touch",
+          "meaning": "giữ liên lạc",
+          "ipa": "/steɪ ɪn tʌtʃ/",
+          "example": "I stay in touch with friends."
+        },
+        {
+          "word": "busy schedule",
+          "meaning": "lịch trình bận rộn",
+          "ipa": "/ˈbɪz.i ˈskedʒ.uːl/",
+          "example": "I have a very busy schedule."
+        },
+        {
+          "word": "meet deadlines",
+          "meaning": "hoàn thành đúng hạn",
+          "ipa": "/miːt ˈded.laɪnz/",
+          "example": "Texting helps me meet deadlines easily."
+        },
+        {
+          "word": "the battery dies quickly",
+          "meaning": "pin hết nhanh",
+          "ipa": "/ðə ˈbæt̬.ɚ.i daɪz ˈkwɪk.li/",
+          "example": "My old phone battery died quickly."
+        },
+        {
+          "word": "have a quiet dinner",
+          "meaning": "ăn tối yên tĩnh",
+          "ipa": "/hæv ə ˈkwaɪ.ət ˈdɪn.ɚ/",
+          "example": "I have a quiet dinner nightly."
+        },
+        {
+          "word": "show respect to others",
+          "meaning": "thể hiện sự tôn trọng với người khác",
+          "ipa": "/ʃoʊ rɪˈspekt tuː ˈʌð.ɚz/",
+          "example": "I always show respect to others."
+        }
+      ]
+    },
+    {
+      "id": "shopping-at-street-markets",
+      "kind": "static",
+      "title": "Shopping at Street Markets",
+      "langId": "en",
+      "createdAt": 1796468028050,
+      "audioUrl": "lessons/voa/shopping-at-street-markets.mp3",
+      "duration": 131.568,
+      "sentences": [
+        {
+          "id": "shopping-at-street-markets-1",
+          "text": "What are the best things to buy at street markets in your country?",
+          "start": 0.0,
+          "end": 3.82,
+          "subs": {
+            "vi": "Những thứ tốt nhất để mua ở chợ đường phố tại đất nước bạn là gì?"
+          }
+        },
+        {
+          "id": "shopping-at-street-markets-2",
+          "text": "Honestly, I think fresh vegetables, fruit, and local food are the best things to buy.",
+          "start": 4.92,
+          "end": 10.42,
+          "subs": {
+            "vi": "Thành thật mà nói, tôi nghĩ rau tươi, trái cây và đồ ăn địa phương là những thứ tốt nhất để mua."
+          }
+        },
+        {
+          "id": "shopping-at-street-markets-3",
+          "text": "At a traditional market, the ingredients are very fresh and affordable.",
+          "start": 11.21,
+          "end": 15.46,
+          "subs": {
+            "vi": "Tại một khu chợ truyền thống, các nguyên liệu rất tươi ngon và giá cả phải chăng."
+          }
+        },
+        {
+          "id": "shopping-at-street-markets-4",
+          "text": "For example, I really enjoy fresh vegetables, apples, and meat from local sellers.",
+          "start": 16.25,
+          "end": 21.63,
+          "subs": {
+            "vi": "Ví dụ, tôi thực sự thích rau tươi, táo và thịt từ những người bán hàng địa phương."
+          }
+        },
+        {
+          "id": "shopping-at-street-markets-5",
+          "text": "The people there are also very friendly and always smile at customers.",
+          "start": 22.42,
+          "end": 26.74,
+          "subs": {
+            "vi": "Mọi người ở đó cũng rất thân thiện và luôn mỉm cười với khách hàng."
+          }
+        },
+        {
+          "id": "shopping-at-street-markets-6",
+          "text": "Overall, buying fresh food at street markets is both cheap and enjoyable.",
+          "start": 27.53,
+          "end": 32.31,
+          "subs": {
+            "vi": "Nhìn chung, việc mua thực phẩm tươi ở chợ đường phố vừa rẻ vừa thú vị."
+          }
+        },
+        {
+          "id": "shopping-at-street-markets-7",
+          "text": "When was the last time you went to a street market?",
+          "start": 34.66,
+          "end": 38.05,
+          "subs": {
+            "vi": "Lần gần nhất bạn đi chợ đường phố là khi nào?"
+          }
+        },
+        {
+          "id": "shopping-at-street-markets-8",
+          "text": "The last time I went to a street market was last weekend with my wife.",
+          "start": 39.14,
+          "end": 43.54,
+          "subs": {
+            "vi": "Lần gần nhất tôi đi chợ đường phố là vào cuối tuần trước cùng với vợ tôi."
+          }
+        },
+        {
+          "id": "shopping-at-street-markets-9",
+          "text": "We went there in the morning to buy fresh vegetables, meat, and other groceries.",
+          "start": 44.33,
+          "end": 49.3,
+          "subs": {
+            "vi": "Chúng tôi đến đó vào buổi sáng để mua rau tươi, thịt và các đồ tạp hóa khác."
+          }
+        },
+        {
+          "id": "shopping-at-street-markets-10",
+          "text": "It was quite busy, so we walked around and talked to friendly sellers.",
+          "start": 50.09,
+          "end": 54.13,
+          "subs": {
+            "vi": "Chợ khá đông đúc, nên chúng tôi đi dạo xung quanh và trò chuyện với người bán thân thiện."
+          }
+        },
+        {
+          "id": "shopping-at-street-markets-11",
+          "text": "That helped us stock up for the week and prepare healthy meals at home.",
+          "start": 54.91,
+          "end": 58.85,
+          "subs": {
+            "vi": "Việc đó giúp chúng tôi dự trữ đồ cho cả tuần và chuẩn bị những bữa ăn lành mạnh tại nhà."
+          }
+        },
+        {
+          "id": "shopping-at-street-markets-12",
+          "text": "Overall, it was a great way for us to spend quality time together.",
+          "start": 59.64,
+          "end": 63.61,
+          "subs": {
+            "vi": "Nhìn chung, đó là một cách tuyệt vời để chúng tôi dành thời gian chất lượng bên nhau."
+          }
+        },
+        {
+          "id": "shopping-at-street-markets-13",
+          "text": "Do you like going to street markets when you're on holiday/vacation?",
+          "start": 65.95,
+          "end": 70.85,
+          "subs": {
+            "vi": "Bạn có thích đi chợ đường phố khi đi nghỉ mát/du lịch không?"
+          }
+        },
+        {
+          "id": "shopping-at-street-markets-14",
+          "text": "Yes, I really love visiting street markets whenever I go on holiday.",
+          "start": 71.95,
+          "end": 76.57,
+          "subs": {
+            "vi": "Có, tôi thực sự thích ghé thăm các khu chợ đường phố mỗi khi đi du lịch."
+          }
+        },
+        {
+          "id": "shopping-at-street-markets-15",
+          "text": "When I travel to a new city, I mainly want to explore the lively atmosphere.",
+          "start": 77.35,
+          "end": 81.46,
+          "subs": {
+            "vi": "Khi tôi đến một thành phố mới, tôi chủ yếu muốn khám phá bầu không khí nhộn nhịp"
+          }
+        },
+        {
+          "id": "shopping-at-street-markets-16",
+          "text": "and try local food from small stalls.",
+          "start": 81.94,
+          "end": 84.46,
+          "subs": {
+            "vi": "và thử các món ăn địa phương từ những quầy hàng nhỏ."
+          }
+        },
+        {
+          "id": "shopping-at-street-markets-17",
+          "text": "It helps me learn how people live in other places and broaden my horizons.",
+          "start": 85.25,
+          "end": 89.98,
+          "subs": {
+            "vi": "Điều đó giúp tôi biết mọi người sống ở nơi khác thế nào và mở rộng tầm nhìn."
+          }
+        },
+        {
+          "id": "shopping-at-street-markets-18",
+          "text": "Overall, visiting local markets makes my trip much more memorable.",
+          "start": 90.77,
+          "end": 95.17,
+          "subs": {
+            "vi": "Nhìn chung, việc tham quan chợ địa phương làm chuyến đi của tôi đáng nhớ hơn nhiều."
+          }
+        },
+        {
+          "id": "shopping-at-street-markets-19",
+          "text": "Which do you prefer: shopping at a street market or shopping at a shopping centre/mall?",
+          "start": 97.51,
+          "end": 103.49,
+          "subs": {
+            "vi": "Bạn thích cái nào hơn: mua sắm ở chợ đường phố hay mua sắm ở trung tâm thương mại?"
+          }
+        },
+        {
+          "id": "shopping-at-street-markets-20",
+          "text": "Honestly, I prefer shopping at a street market for my daily groceries.",
+          "start": 104.59,
+          "end": 108.92,
+          "subs": {
+            "vi": "Thành thật mà nói, tôi thích mua sắm ở chợ đường phố hơn cho nhu cầu thực phẩm hằng ngày."
+          }
+        },
+        {
+          "id": "shopping-at-street-markets-21",
+          "text": "It is much faster and more convenient than going to a huge shopping mall.",
+          "start": 109.7,
+          "end": 114.27,
+          "subs": {
+            "vi": "Nó nhanh hơn và tiện lợi hơn nhiều so với việc đi vào một trung tâm thương mại khổng lồ."
+          }
+        },
+        {
+          "id": "shopping-at-street-markets-22",
+          "text": "In contrast, a shopping mall is quieter and cleaner, so it is better for buying clothes.",
+          "start": 115.06,
+          "end": 120.68,
+          "subs": {
+            "vi": "Ngược lại, trung tâm thương mại yên tĩnh và sạch sẽ hơn, nên phù hợp hơn để mua quần áo."
+          }
+        },
+        {
+          "id": "shopping-at-street-markets-23",
+          "text": "However, for daily food, a street market helps me save money and time.",
+          "start": 121.46,
+          "end": 126.03,
+          "subs": {
+            "vi": "Tuy nhiên, với đồ ăn hằng ngày, chợ đường phố giúp tôi tiết kiệm tiền bạc và thời gian."
+          }
+        },
+        {
+          "id": "shopping-at-street-markets-24",
+          "text": "Overall, both places are useful depending on what I need to buy.",
+          "start": 126.82,
+          "end": 130.78,
+          "subs": {
+            "vi": "Nhìn chung, cả hai nơi đều hữu ích tùy thuộc vào thứ tôi cần mua."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM-Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "ingredient",
+          "meaning": "nguyên liệu",
+          "ipa": "/ɪnˈɡriː.di.ənt/",
+          "example": "I buy fresh ingredients every morning."
+        },
+        {
+          "word": "affordable",
+          "meaning": "giá cả phải chăng",
+          "ipa": "/əˈfɔːr.də.bəl/",
+          "example": "Local food is very affordable for me."
+        },
+        {
+          "word": "seller",
+          "meaning": "người bán hàng",
+          "ipa": "/ˈsel.ɚ/",
+          "example": "Friendly sellers always smile at me."
+        },
+        {
+          "word": "customer",
+          "meaning": "khách hàng",
+          "ipa": "/ˈkʌs.tə.mɚ/",
+          "example": "Sellers are kind to every customer."
+        },
+        {
+          "word": "enjoyable",
+          "meaning": "thú vị, dễ chịu",
+          "ipa": "/ɪnˈdʒɔɪ.ə.bəl/",
+          "example": "Shopping at street markets is enjoyable."
+        },
+        {
+          "word": "grocery",
+          "meaning": "hàng tạp hóa, thực phẩm",
+          "ipa": "/ˈɡroʊ.sɚ.i/",
+          "example": "I buy groceries with my wife."
+        },
+        {
+          "word": "prepare",
+          "meaning": "chuẩn bị",
+          "ipa": "/prɪˈper/",
+          "example": "I prepare healthy meals at home."
+        },
+        {
+          "word": "explore",
+          "meaning": "khám phá",
+          "ipa": "/ɪkˈsplɔːr/",
+          "example": "I love to explore new cities."
+        },
+        {
+          "word": "lively",
+          "meaning": "sôi động, nhộn nhịp",
+          "ipa": "/ˈlaɪv.li/",
+          "example": "I enjoy the lively market atmosphere."
+        },
+        {
+          "word": "stall",
+          "meaning": "quầy hàng",
+          "ipa": "/stɔːl/",
+          "example": "I try food from small stalls."
+        },
+        {
+          "word": "huge",
+          "meaning": "khổng lồ, rất lớn",
+          "ipa": "/hjuːdʒ/",
+          "example": "A huge mall takes much time."
+        },
+        {
+          "word": "cleaner",
+          "meaning": "sạch sẽ hơn",
+          "ipa": "/ˈkliː.nɚ/",
+          "example": "Shopping malls are usually cleaner inside."
+        },
+        {
+          "word": "depend",
+          "meaning": "phụ thuộc",
+          "ipa": "/dɪˈpend/",
+          "example": "My choice depends on my needs."
+        },
+        {
+          "word": "fresh vegetables",
+          "meaning": "rau tươi",
+          "ipa": "/freʃ ˈvedʒ.tə.bəlz/",
+          "example": "I really enjoy fresh vegetables daily."
+        },
+        {
+          "word": "traditional market",
+          "meaning": "chợ truyền thống",
+          "ipa": "/trəˈdɪʃ.ən.əl ˈmɑːr.kɪt/",
+          "example": "I visit a traditional market weekly."
+        },
+        {
+          "word": "stock up for the week",
+          "meaning": "mua dự trữ cho cả tuần",
+          "ipa": "/stɑːk ʌp fɔːr ðə wiːk/",
+          "example": "I stock up for the week."
+        },
+        {
+          "word": "healthy meals",
+          "meaning": "bữa ăn lành mạnh",
+          "ipa": "/ˈhel.θi miːlz/",
+          "example": "I cook healthy meals for family."
+        },
+        {
+          "word": "spend quality time together",
+          "meaning": "dành thời gian chất lượng bên nhau",
+          "ipa": "/spend ˈkwɑː.lə.t̬i taɪm təˈɡeð.ɚ/",
+          "example": "We spend quality time together weekends."
+        },
+        {
+          "word": "on holiday",
+          "meaning": "đang đi nghỉ mát, du lịch",
+          "ipa": "/ɑːn ˈhɑː.lə.deɪ/",
+          "example": "I visit markets when on holiday."
+        },
+        {
+          "word": "lively atmosphere",
+          "meaning": "bầu không khí nhộn nhịp",
+          "ipa": "/ˈlaɪv.li ˈæt.mə.sfɪr/",
+          "example": "I love the lively atmosphere there."
+        },
+        {
+          "word": "local food",
+          "meaning": "ẩm thực địa phương",
+          "ipa": "/ˈloʊ.kəl fuːd/",
+          "example": "I always try delicious local food."
+        },
+        {
+          "word": "broaden my horizons",
+          "meaning": "mở rộng tầm nhìn của tôi",
+          "ipa": "/ˈbrɔː.dən maɪ həˈraɪ.zənz/",
+          "example": "Traveling helps me broaden my horizons."
+        },
+        {
+          "word": "shopping mall",
+          "meaning": "trung tâm thương mại",
+          "ipa": "/ˈʃɑː.pɪŋ mɔːl/",
+          "example": "I buy clothes at shopping malls."
+        },
+        {
+          "word": "in contrast",
+          "meaning": "ngược lại",
+          "ipa": "/ɪn ˈkɑːn.træst/",
+          "example": "In contrast, malls are much quieter."
+        },
+        {
+          "word": "save money",
+          "meaning": "tiết kiệm tiền",
+          "ipa": "/seɪv ˈmʌn.i/",
+          "example": "Street markets help me save money."
+        }
+      ]
+    },
+    {
+      "id": "time-management",
+      "kind": "static",
+      "title": "Time Management",
+      "langId": "en",
+      "createdAt": 1796469564700,
+      "audioUrl": "lessons/voa/time-management.mp3",
+      "duration": 126.216,
+      "sentences": [
+        {
+          "id": "time-management-1",
+          "text": "How do you plan your time in a day?",
+          "start": 0.0,
+          "end": 2.12,
+          "subs": {
+            "vi": "Bạn lên kế hoạch thời gian trong một ngày như thế nào?"
+          }
+        },
+        {
+          "id": "time-management-2",
+          "text": "Honestly, I usually plan my day every morning before I start working.",
+          "start": 3.22,
+          "end": 8.19,
+          "subs": {
+            "vi": "Thành thật mà nói, tôi thường lên kế hoạch cho ngày mới mỗi sáng trước khi bắt đầu làm việc."
+          }
+        },
+        {
+          "id": "time-management-3",
+          "text": "For example, I write a simple to-do list and set clear goals",
+          "start": 8.98,
+          "end": 13.33,
+          "subs": {
+            "vi": "Ví dụ, tôi viết một danh sách việc cần làm đơn giản và đặt ra mục tiêu rõ ràng"
+          }
+        },
+        {
+          "id": "time-management-4",
+          "text": "for my most important tasks.",
+          "start": 13.8,
+          "end": 16.18,
+          "subs": {
+            "vi": "cho những nhiệm vụ quan trọng nhất của mình."
+          }
+        },
+        {
+          "id": "time-management-5",
+          "text": "This helps me stay on track and focus on one thing at a time.",
+          "start": 16.97,
+          "end": 21.46,
+          "subs": {
+            "vi": "Điều này giúp tôi đi đúng hướng và tập trung vào từng việc một."
+          }
+        },
+        {
+          "id": "time-management-6",
+          "text": "Overall, planning my day helps me save time and stay motivated.",
+          "start": 22.25,
+          "end": 26.84,
+          "subs": {
+            "vi": "Nhìn chung, việc lên kế hoạch cho ngày giúp tôi tiết kiệm thời gian và duy trì động lực."
+          }
+        },
+        {
+          "id": "time-management-7",
+          "text": "Is it easy to manage time?",
+          "start": 29.18,
+          "end": 31.06,
+          "subs": {
+            "vi": "Việc quản lý thời gian có dễ không?"
+          }
+        },
+        {
+          "id": "time-management-8",
+          "text": "Not really. Managing time is quite difficult when I have a busy schedule.",
+          "start": 32.16,
+          "end": 37.47,
+          "subs": {
+            "vi": "Không hẳn vậy. Quản lý thời gian khá khó khi tôi có một lịch trình bận rộn."
+          }
+        },
+        {
+          "id": "time-management-9",
+          "text": "For example, at work, unexpected problems or urgent tasks often appear",
+          "start": 38.26,
+          "end": 43.45,
+          "subs": {
+            "vi": "Ví dụ, ở chỗ làm, những vấn đề bất ngờ hoặc công việc khẩn cấp thường xuất hiện"
+          }
+        },
+        {
+          "id": "time-management-10",
+          "text": "and disrupt my original plan.",
+          "start": 43.92,
+          "end": 46.33,
+          "subs": {
+            "vi": "và làm xáo trộn kế hoạch ban đầu của tôi."
+          }
+        },
+        {
+          "id": "time-management-11",
+          "text": "However, if I stay calm and avoid procrastination, I can still finish my work.",
+          "start": 47.11,
+          "end": 53.07,
+          "subs": {
+            "vi": "Tuy nhiên, nếu tôi giữ bình tĩnh và tránh trì hoãn, tôi vẫn có thể hoàn thành công việc."
+          }
+        },
+        {
+          "id": "time-management-12",
+          "text": "Overall, it takes time and effort to build good time management habits.",
+          "start": 53.86,
+          "end": 58.81,
+          "subs": {
+            "vi": "Nhìn chung, cần có thời gian và nỗ lực để xây dựng thói quen quản lý thời gian tốt."
+          }
+        },
+        {
+          "id": "time-management-13",
+          "text": "Do you think it's useful to plan your time?",
+          "start": 61.15,
+          "end": 63.63,
+          "subs": {
+            "vi": "Bạn có nghĩ việc lên kế hoạch thời gian là hữu ích không?"
+          }
+        },
+        {
+          "id": "time-management-14",
+          "text": "Yes, I think planning my time is extremely useful in daily life.",
+          "start": 64.73,
+          "end": 69.29,
+          "subs": {
+            "vi": "Có, tôi nghĩ việc lên kế hoạch thời gian cực kỳ hữu ích trong cuộc sống hằng ngày."
+          }
+        },
+        {
+          "id": "time-management-15",
+          "text": "When I have a clear plan, I feel less overwhelmed and under pressure.",
+          "start": 70.08,
+          "end": 74.77,
+          "subs": {
+            "vi": "Khi có kế hoạch rõ ràng, tôi cảm thấy bớt quá tải và chịu áp lực hơn."
+          }
+        },
+        {
+          "id": "time-management-16",
+          "text": "For example, I can finish my work early and have free time",
+          "start": 75.55,
+          "end": 79.71,
+          "subs": {
+            "vi": "Ví dụ, tôi có thể xong việc sớm và có thời gian rảnh"
+          }
+        },
+        {
+          "id": "time-management-17",
+          "text": "to go for a walk or have a quiet dinner with my wife.",
+          "start": 80.18,
+          "end": 84.05,
+          "subs": {
+            "vi": "để đi dạo hoặc ăn một bữa tối yên tĩnh cùng vợ."
+          }
+        },
+        {
+          "id": "time-management-18",
+          "text": "Overall, good planning makes my daily life easier and helps me unwind.",
+          "start": 84.84,
+          "end": 90.13,
+          "subs": {
+            "vi": "Nhìn chung, việc lên kế hoạch tốt giúp cuộc sống hằng ngày của tôi dễ dàng hơn và giúp tôi thư giãn."
+          }
+        },
+        {
+          "id": "time-management-19",
+          "text": "What's the biggest difficulty you have when managing time?",
+          "start": 92.47,
+          "end": 95.89,
+          "subs": {
+            "vi": "Khó khăn lớn nhất bạn gặp phải khi quản lý thời gian là gì?"
+          }
+        },
+        {
+          "id": "time-management-20",
+          "text": "My biggest difficulty is dealing with distractions and sudden requests at work.",
+          "start": 96.98,
+          "end": 102.68,
+          "subs": {
+            "vi": "Khó khăn lớn nhất của tôi là đối phó với sự xao nhãng và những yêu cầu đột xuất ở chỗ làm."
+          }
+        },
+        {
+          "id": "time-management-21",
+          "text": "Sometimes I receive many messages or phone calls while I am focusing on a task.",
+          "start": 103.46,
+          "end": 109.35,
+          "subs": {
+            "vi": "Thỉnh thoảng tôi nhận được nhiều tin nhắn hoặc cuộc gọi khi đang tập trung làm một việc."
+          }
+        },
+        {
+          "id": "time-management-22",
+          "text": "In addition, after a long and busy day, I often feel exhausted",
+          "start": 110.14,
+          "end": 114.75,
+          "subs": {
+            "vi": "Ngoài ra, sau một ngày dài và bận rộn, tôi thường cảm thấy kiệt sức"
+          }
+        },
+        {
+          "id": "time-management-23",
+          "text": "and lose my motivation to work on personal projects.",
+          "start": 115.22,
+          "end": 119.21,
+          "subs": {
+            "vi": "và mất động lực để làm các dự án cá nhân của mình."
+          }
+        },
+        {
+          "id": "time-management-24",
+          "text": "Overall, staying focused and keeping a balance is the hardest part for me.",
+          "start": 120.0,
+          "end": 125.43,
+          "subs": {
+            "vi": "Nhìn chung, việc giữ sự tập trung và duy trì cân bằng là phần khó nhất đối với tôi."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM-Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "manage",
+          "meaning": "quản lý",
+          "ipa": "/ˈmæn.ɪdʒ/",
+          "example": "I manage my daily time carefully."
+        },
+        {
+          "word": "task",
+          "meaning": "nhiệm vụ, công việc",
+          "ipa": "/tæsk/",
+          "example": "I finish my important tasks first."
+        },
+        {
+          "word": "difficult",
+          "meaning": "khó khăn",
+          "ipa": "/ˈdɪf.ə.kəlt/",
+          "example": "Managing time is difficult for me."
+        },
+        {
+          "word": "unexpected",
+          "meaning": "bất ngờ, ngoài dự kiến",
+          "ipa": "/ˌʌn.ɪkˈspek.tɪd/",
+          "example": "Unexpected problems often disrupt my plan."
+        },
+        {
+          "word": "urgent",
+          "meaning": "khẩn cấp",
+          "ipa": "/ˈɝː.dʒənt/",
+          "example": "I handle urgent tasks at work."
+        },
+        {
+          "word": "disrupt",
+          "meaning": "làm xáo trộn, gián đoạn",
+          "ipa": "/dɪsˈrʌpt/",
+          "example": "Sudden phone calls disrupt my focus."
+        },
+        {
+          "word": "original",
+          "meaning": "ban đầu, gốc",
+          "ipa": "/əˈrɪdʒ.ən.əl/",
+          "example": "Urgent work changes my original plan."
+        },
+        {
+          "word": "procrastination",
+          "meaning": "sự trì hoãn",
+          "ipa": "/proʊˌkræs.təˈneɪ.ʃən/",
+          "example": "I fight procrastination to stay focused."
+        },
+        {
+          "word": "effort",
+          "meaning": "sự nỗ lực, cố gắng",
+          "ipa": "/ˈef.ɚt/",
+          "example": "Good habits take my daily effort."
+        },
+        {
+          "word": "extremely",
+          "meaning": "cực kỳ",
+          "ipa": "/ɪkˈstriːm.li/",
+          "example": "Planning my day is extremely useful."
+        },
+        {
+          "word": "overwhelmed",
+          "meaning": "bị quá tải, choáng ngợp",
+          "ipa": "/ˌoʊ.vɚˈwelmd/",
+          "example": "I feel less overwhelmed with plans."
+        },
+        {
+          "word": "distraction",
+          "meaning": "sự xao nhãng",
+          "ipa": "/dɪˈstræk.ʃən/",
+          "example": "I avoid distractions while working hard."
+        },
+        {
+          "word": "sudden",
+          "meaning": "đột ngột, bất thình lình",
+          "ipa": "/ˈsʌd.ən/",
+          "example": "Sudden requests interrupt my daily schedule."
+        },
+        {
+          "word": "request",
+          "meaning": "yêu cầu",
+          "ipa": "/rɪˈkwest/",
+          "example": "I receive many requests at work."
+        },
+        {
+          "word": "exhausted",
+          "meaning": "kiệt sức, mệt lử",
+          "ipa": "/ɪɡˈzɑːs.tɪd/",
+          "example": "I feel exhausted after busy days."
+        },
+        {
+          "word": "motivation",
+          "meaning": "động lực",
+          "ipa": "/ˌmoʊ.t̬əˈveɪ.ʃən/",
+          "example": "Tiredness lowers my motivation at night."
+        },
+        {
+          "word": "balance",
+          "meaning": "sự cân bằng",
+          "ipa": "/ˈbæl.əns/",
+          "example": "I try to keep life balance."
+        },
+        {
+          "word": "to-do list",
+          "meaning": "danh sách việc cần làm",
+          "ipa": "/təˈduː lɪst/",
+          "example": "I write a simple to-do list."
+        },
+        {
+          "word": "set clear goals",
+          "meaning": "đặt mục tiêu rõ ràng",
+          "ipa": "/set klɪr ɡoʊlz/",
+          "example": "I set clear goals every morning."
+        },
+        {
+          "word": "stay on track",
+          "meaning": "đi đúng hướng, đúng tiến độ",
+          "ipa": "/steɪ ɑːn træk/",
+          "example": "Planning helps me stay on track."
+        },
+        {
+          "word": "save time",
+          "meaning": "tiết kiệm thời gian",
+          "ipa": "/seɪv taɪm/",
+          "example": "Good schedules help me save time."
+        },
+        {
+          "word": "stay motivated",
+          "meaning": "duy trì động lực",
+          "ipa": "/steɪ ˈmoʊ.t̬ə.veɪ.t̬ɪd/",
+          "example": "Clear goals help me stay motivated."
+        },
+        {
+          "word": "busy schedule",
+          "meaning": "lịch trình bận rộn",
+          "ipa": "/ˈbɪz.i ˈskedʒ.uːl/",
+          "example": "I often have a busy schedule."
+        },
+        {
+          "word": "stay calm",
+          "meaning": "giữ bình tĩnh",
+          "ipa": "/steɪ kɑːm/",
+          "example": "I stay calm during busy days."
+        },
+        {
+          "word": "under pressure",
+          "meaning": "chịu áp lực",
+          "ipa": "/ˈʌn.dɚ ˈpreʃ.ɚ/",
+          "example": "I feel less under pressure today."
+        },
+        {
+          "word": "deal with",
+          "meaning": "đối phó, xử lý",
+          "ipa": "/diːl wɪð/",
+          "example": "I deal with distractions at work."
+        },
+        {
+          "word": "personal project",
+          "meaning": "dự án cá nhân",
+          "ipa": "/ˈpɝː.sən.əl ˈprɑː.dʒekt/",
+          "example": "I work on my personal project."
+        }
+      ]
+    },
+    {
+      "id": "mirrors",
+      "kind": "static",
+      "title": "Mirrors",
+      "langId": "en",
+      "createdAt": 1796469661363,
+      "audioUrl": "lessons/voa/mirrors.mp3",
+      "duration": 114.672,
+      "sentences": [
+        {
+          "id": "mirrors-1",
+          "text": "How often do you look at yourself in a mirror?",
+          "start": 0.0,
+          "end": 3.32,
+          "subs": {
+            "vi": "Bạn có thường xuyên soi gương không?"
+          }
+        },
+        {
+          "id": "mirrors-2",
+          "text": "Honestly, I look at myself in a mirror at least twice a day.",
+          "start": 4.42,
+          "end": 7.95,
+          "subs": {
+            "vi": "Thành thật mà nói, tôi soi gương ít nhất hai lần một ngày."
+          }
+        },
+        {
+          "id": "mirrors-3",
+          "text": "For example, every morning before going to work, I check my hair and clothes.",
+          "start": 8.74,
+          "end": 13.21,
+          "subs": {
+            "vi": "Ví dụ, mỗi sáng trước khi đi làm, tôi kiểm tra tóc và quần áo"
+          }
+        },
+        {
+          "id": "mirrors-4",
+          "text": "to make sure I look neat and tidy.",
+          "start": 13.68,
+          "end": 16.11,
+          "subs": {
+            "vi": "để đảm bảo mình trông gọn gàng và tươm tất."
+          }
+        },
+        {
+          "id": "mirrors-5",
+          "text": "I also look in the mirror before going to bed when I brush my teeth.",
+          "start": 16.9,
+          "end": 20.65,
+          "subs": {
+            "vi": "Tôi cũng soi gương trước khi đi ngủ khi tôi đánh răng."
+          }
+        },
+        {
+          "id": "mirrors-6",
+          "text": "Overall, checking the mirror helps me feel more confident and make a good impression.",
+          "start": 21.43,
+          "end": 25.95,
+          "subs": {
+            "vi": "Nhìn chung, việc soi gương giúp tôi cảm thấy tự tin hơn và tạo ấn tượng tốt."
+          }
+        },
+        {
+          "id": "mirrors-7",
+          "text": "Have you ever bought a mirror?",
+          "start": 28.3,
+          "end": 30.73,
+          "subs": {
+            "vi": "Bạn đã bao giờ mua một chiếc gương chưa?"
+          }
+        },
+        {
+          "id": "mirrors-8",
+          "text": "Yes, I bought a large wall mirror when my wife and I moved into our house.",
+          "start": 31.82,
+          "end": 36.2,
+          "subs": {
+            "vi": "Rồi, tôi đã mua một chiếc gương treo tường lớn khi vợ chồng tôi chuyển vào nhà mới."
+          }
+        },
+        {
+          "id": "mirrors-9",
+          "text": "We went to a local furniture store together to choose a simple design.",
+          "start": 36.98,
+          "end": 40.97,
+          "subs": {
+            "vi": "Chúng tôi cùng nhau đến một cửa hàng nội thất địa phương để chọn một thiết kế đơn giản"
+          }
+        },
+        {
+          "id": "mirrors-10",
+          "text": "that matched our bedroom walls.",
+          "start": 41.45,
+          "end": 43.61,
+          "subs": {
+            "vi": "hợp với bức tường phòng ngủ của chúng tôi."
+          }
+        },
+        {
+          "id": "mirrors-11",
+          "text": "It was not very expensive, and the staff delivered it to our home safely.",
+          "start": 44.4,
+          "end": 48.7,
+          "subs": {
+            "vi": "Nó không đắt lắm, và nhân viên đã giao nó tới nhà chúng tôi an toàn."
+          }
+        },
+        {
+          "id": "mirrors-12",
+          "text": "Overall, it was a very useful purchase for our daily life.",
+          "start": 49.49,
+          "end": 53.09,
+          "subs": {
+            "vi": "Nhìn chung, đó là một món đồ mua rất hữu ích cho cuộc sống hằng ngày của chúng tôi."
+          }
+        },
+        {
+          "id": "mirrors-13",
+          "text": "Would you buy clothes without checking yourself in a mirror first?",
+          "start": 55.44,
+          "end": 59.69,
+          "subs": {
+            "vi": "Bạn có mua quần áo mà không soi gương trước không?"
+          }
+        },
+        {
+          "id": "mirrors-14",
+          "text": "No, I would definitely not buy clothes without checking in a mirror first.",
+          "start": 60.79,
+          "end": 65.02,
+          "subs": {
+            "vi": "Không, tôi chắc chắn sẽ không mua quần áo mà không soi gương trước."
+          }
+        },
+        {
+          "id": "mirrors-15",
+          "text": "When I go shopping at a store, I always try on shirts or trousers.",
+          "start": 65.81,
+          "end": 69.77,
+          "subs": {
+            "vi": "Khi đi mua sắm ở cửa hàng, tôi luôn mặc thử áo sơ mi hoặc quần dài"
+          }
+        },
+        {
+          "id": "mirrors-16",
+          "text": "to see if they fit me well and look good on me.",
+          "start": 70.25,
+          "end": 73.06,
+          "subs": {
+            "vi": "để xem chúng có vừa vặn và hợp với mình không."
+          }
+        },
+        {
+          "id": "mirrors-17",
+          "text": "Even when I buy clothes online, I check the mirror right after they arrive.",
+          "start": 73.85,
+          "end": 78.32,
+          "subs": {
+            "vi": "Ngay cả khi mua quần áo trực tuyến, tôi cũng soi gương ngay sau khi hàng tới."
+          }
+        },
+        {
+          "id": "mirrors-18",
+          "text": "Overall, looking in a mirror helps me avoid buying the wrong size or style.",
+          "start": 79.1,
+          "end": 83.55,
+          "subs": {
+            "vi": "Nhìn chung, việc soi gương giúp tôi tránh mua nhầm kích cỡ hoặc kiểu dáng."
+          }
+        },
+        {
+          "id": "mirrors-19",
+          "text": "Do you think mirrors are a good way to decorate a room?",
+          "start": 85.9,
+          "end": 89.62,
+          "subs": {
+            "vi": "Bạn có nghĩ gương là một cách tốt để trang trí phòng không?"
+          }
+        },
+        {
+          "id": "mirrors-20",
+          "text": "Yes, I think mirrors are a great and simple way to decorate a room.",
+          "start": 90.72,
+          "end": 94.71,
+          "subs": {
+            "vi": "Có, tôi nghĩ gương là một cách tuyệt vời và đơn giản để trang trí phòng."
+          }
+        },
+        {
+          "id": "mirrors-21",
+          "text": "For example, placing a big mirror in a small living room reflects natural light.",
+          "start": 95.5,
+          "end": 100.04,
+          "subs": {
+            "vi": "Ví dụ, đặt một chiếc gương lớn trong phòng khách nhỏ sẽ phản chiếu ánh sáng tự nhiên"
+          }
+        },
+        {
+          "id": "mirrors-22",
+          "text": "and makes the space look much brighter and larger.",
+          "start": 100.51,
+          "end": 103.47,
+          "subs": {
+            "vi": "và làm cho không gian trông sáng sủa và rộng rãi hơn nhiều."
+          }
+        },
+        {
+          "id": "mirrors-23",
+          "text": "In addition, a mirror with a nice wooden frame can make the room look more modern.",
+          "start": 104.26,
+          "end": 108.87,
+          "subs": {
+            "vi": "Ngoài ra, một chiếc gương có khung gỗ đẹp có thể làm căn phòng trông hiện đại hơn."
+          }
+        },
+        {
+          "id": "mirrors-24",
+          "text": "Overall, mirrors are both practical and stylish for home decoration.",
+          "start": 109.66,
+          "end": 113.89,
+          "subs": {
+            "vi": "Nhìn chung, gương vừa thiết thực vừa phong cách cho việc trang trí nhà cửa."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM-Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "mirror",
+          "meaning": "cái gương",
+          "ipa": "/ˈmɪr.ɚ/",
+          "example": "I look in my bedroom mirror."
+        },
+        {
+          "word": "neat",
+          "meaning": "gọn gàng, ngăn nắp",
+          "ipa": "/niːt/",
+          "example": "I check my mirror to look neat."
+        },
+        {
+          "word": "tidy",
+          "meaning": "tươm tất, ngăn nắp",
+          "ipa": "/ˈtaɪ.di/",
+          "example": "I keep my appearance clean and tidy."
+        },
+        {
+          "word": "confident",
+          "meaning": "tự tin",
+          "ipa": "/ˈkɑːn.fə.dənt/",
+          "example": "Checking mirrors makes me feel confident."
+        },
+        {
+          "word": "furniture",
+          "meaning": "đồ nội thất",
+          "ipa": "/ˈfɝː.nɪ.tʃɚ/",
+          "example": "I visited a local furniture store."
+        },
+        {
+          "word": "match",
+          "meaning": "phù hợp, ăn nhập với",
+          "ipa": "/mætʃ/",
+          "example": "The mirror matches my bedroom walls."
+        },
+        {
+          "word": "deliver",
+          "meaning": "giao hàng",
+          "ipa": "/dɪˈlɪv.ɚ/",
+          "example": "Staff delivered the mirror to me."
+        },
+        {
+          "word": "purchase",
+          "meaning": "món đồ mua, sự mua sắm",
+          "ipa": "/ˈpɝː.tʃəs/",
+          "example": "That mirror was my useful purchase."
+        },
+        {
+          "word": "trousers",
+          "meaning": "quần dài, quần tây",
+          "ipa": "/ˈtraʊ.zɚz/",
+          "example": "I always try on new trousers."
+        },
+        {
+          "word": "fit",
+          "meaning": "vừa vặn",
+          "ipa": "/fɪt/",
+          "example": "I check if clothes fit me."
+        },
+        {
+          "word": "size",
+          "meaning": "kích cỡ",
+          "ipa": "/saɪz/",
+          "example": "Mirrors help me avoid wrong sizes."
+        },
+        {
+          "word": "style",
+          "meaning": "kiểu dáng, phong cách",
+          "ipa": "/staɪl/",
+          "example": "I check if the style suits me."
+        },
+        {
+          "word": "decorate",
+          "meaning": "trang trí",
+          "ipa": "/ˈdek.ə.reɪt/",
+          "example": "I use mirrors to decorate rooms."
+        },
+        {
+          "word": "reflect",
+          "meaning": "phản chiếu",
+          "ipa": "/rɪˈflekt/",
+          "example": "Mirrors reflect natural light for me."
+        },
+        {
+          "word": "wooden",
+          "meaning": "bằng gỗ",
+          "ipa": "/ˈwʊd.ən/",
+          "example": "I like mirrors with wooden frames."
+        },
+        {
+          "word": "frame",
+          "meaning": "cái khung",
+          "ipa": "/freɪm/",
+          "example": "My wall mirror has wooden frames."
+        },
+        {
+          "word": "modern",
+          "meaning": "hiện đại",
+          "ipa": "/ˈmɑː.dɚn/",
+          "example": "Nice mirrors make my room modern."
+        },
+        {
+          "word": "practical",
+          "meaning": "thiết thực, thực tế",
+          "ipa": "/ˈpræk.tɪ.kəl/",
+          "example": "Mirrors are very practical for me."
+        },
+        {
+          "word": "stylish",
+          "meaning": "phong cách, hợp thời trang",
+          "ipa": "/ˈstaɪ.lɪʃ/",
+          "example": "A wooden mirror looks very stylish."
+        },
+        {
+          "word": "at least",
+          "meaning": "ít nhất",
+          "ipa": "/æt liːst/",
+          "example": "I check mirrors at least twice."
+        },
+        {
+          "word": "make sure",
+          "meaning": "đảm bảo, chắc chắn",
+          "ipa": "/meɪk ʃʊr/",
+          "example": "I check mirrors to make sure."
+        },
+        {
+          "word": "make a good impression",
+          "meaning": "tạo ấn tượng tốt",
+          "ipa": "/meɪk ə ɡʊd ɪmˈpreʃ.ən/",
+          "example": "Neat clothes help me make impressions."
+        },
+        {
+          "word": "try on",
+          "meaning": "mặc thử (quần áo)",
+          "ipa": "/traɪ ɑːn/",
+          "example": "I always try on clothes first."
+        },
+        {
+          "word": "living room",
+          "meaning": "phòng khách",
+          "ipa": "/ˈlɪv.ɪŋ ruːm/",
+          "example": "I placed mirrors in living rooms."
+        },
+        {
+          "word": "natural light",
+          "meaning": "ánh sáng tự nhiên",
+          "ipa": "/ˈnætʃ.ɚ.əl laɪt/",
+          "example": "Mirrors reflect natural light in rooms."
+        }
+      ]
+    },
+    {
+      "id": "dreams",
+      "kind": "static",
+      "title": "Dreams",
+      "langId": "en",
+      "createdAt": 1796469784681,
+      "audioUrl": "lessons/voa/dreams.mp3",
+      "duration": 129.624,
+      "sentences": [
+        {
+          "id": "dreams-1",
+          "text": "How often do you remember your dreams after you wake up?",
+          "start": 0.0,
+          "end": 3.68,
+          "subs": {
+            "vi": "Bạn có thường xuyên nhớ giấc mơ của mình sau khi thức dậy không?"
+          }
+        },
+        {
+          "id": "dreams-2",
+          "text": "Honestly, I rarely remember my dreams after I wake up in the morning.",
+          "start": 4.78,
+          "end": 9.37,
+          "subs": {
+            "vi": "Thành thật mà nói, tôi hiếm khi nhớ giấc mơ của mình sau khi thức dậy vào buổi sáng."
+          }
+        },
+        {
+          "id": "dreams-3",
+          "text": "Usually, when I have a busy schedule, I feel very tired and sleep deeply,",
+          "start": 10.15,
+          "end": 15.03,
+          "subs": {
+            "vi": "Thông thường, khi có lịch trình bận rộn, tôi cảm thấy rất mệt và ngủ sâu,"
+          }
+        },
+        {
+          "id": "dreams-4",
+          "text": "so I forget everything as soon as I open my eyes.",
+          "start": 15.5,
+          "end": 19.25,
+          "subs": {
+            "vi": "nên tôi quên sạch mọi thứ ngay khi mở mắt ra."
+          }
+        },
+        {
+          "id": "dreams-5",
+          "text": "However, if I have a strange or scary dream, I can remember it for a few days.",
+          "start": 20.04,
+          "end": 25.57,
+          "subs": {
+            "vi": "Tuy nhiên, nếu gặp một giấc mơ kỳ lạ hoặc đáng sợ, tôi có thể nhớ nó trong vài ngày."
+          }
+        },
+        {
+          "id": "dreams-6",
+          "text": "Overall, most of my dreams fade away very quickly after waking up.",
+          "start": 26.35,
+          "end": 31.06,
+          "subs": {
+            "vi": "Nhìn chung, hầu hết giấc mơ của tôi đều phai nhạt rất nhanh sau khi thức dậy."
+          }
+        },
+        {
+          "id": "dreams-7",
+          "text": "Do you like hearing about other people's dreams?",
+          "start": 33.41,
+          "end": 36.63,
+          "subs": {
+            "vi": "Bạn có thích nghe kể về giấc mơ của người khác không?"
+          }
+        },
+        {
+          "id": "dreams-8",
+          "text": "Yes, I actually enjoy hearing about other people's dreams, especially my wife's.",
+          "start": 37.73,
+          "end": 43.35,
+          "subs": {
+            "vi": "Có, tôi thực sự thích nghe về giấc mơ của người khác, đặc biệt là của vợ tôi."
+          }
+        },
+        {
+          "id": "dreams-9",
+          "text": "Sometimes she tells me about her funny or crazy dreams over breakfast,",
+          "start": 44.14,
+          "end": 49.04,
+          "subs": {
+            "vi": "Thỉnh thoảng cô ấy kể cho tôi nghe về những giấc mơ hài hước hoặc kỳ quặc trong bữa sáng,"
+          }
+        },
+        {
+          "id": "dreams-10",
+          "text": "and we always laugh a lot together.",
+          "start": 49.51,
+          "end": 52.01,
+          "subs": {
+            "vi": "và chúng tôi luôn cười rất nhiều cùng nhau."
+          }
+        },
+        {
+          "id": "dreams-11",
+          "text": "It is a fun way to start the day and share stories about our daily lives.",
+          "start": 52.8,
+          "end": 57.7,
+          "subs": {
+            "vi": "Đó là một cách vui vẻ để bắt đầu ngày mới và chia sẻ những câu chuyện về cuộc sống hằng ngày."
+          }
+        },
+        {
+          "id": "dreams-12",
+          "text": "Overall, listening to her dreams makes me feel relaxed and happy.",
+          "start": 58.49,
+          "end": 62.91,
+          "subs": {
+            "vi": "Nhìn chung, việc lắng nghe giấc mơ của cô ấy khiến tôi cảm thấy thư giãn và vui vẻ."
+          }
+        },
+        {
+          "id": "dreams-13",
+          "text": "Do you think dreams can have special meanings?",
+          "start": 65.26,
+          "end": 68.43,
+          "subs": {
+            "vi": "Bạn có nghĩ giấc mơ có thể mang những ý nghĩa đặc biệt không?"
+          }
+        },
+        {
+          "id": "dreams-14",
+          "text": "Not really. I think dreams are mostly a reflection of our daily thoughts and stress.",
+          "start": 69.53,
+          "end": 74.84,
+          "subs": {
+            "vi": "Không hẳn vậy. Tôi nghĩ giấc mơ chủ yếu là sự phản ánh những suy nghĩ và căng thẳng hằng ngày của chúng ta."
+          }
+        },
+        {
+          "id": "dreams-15",
+          "text": "For example, when I feel overwhelmed and under pressure at work,",
+          "start": 75.62,
+          "end": 79.78,
+          "subs": {
+            "vi": "Ví dụ, khi tôi cảm thấy quá tải và chịu áp lực ở chỗ làm,"
+          }
+        },
+        {
+          "id": "dreams-16",
+          "text": "I often dream about missing deadlines or forgetting important tasks.",
+          "start": 80.26,
+          "end": 84.87,
+          "subs": {
+            "vi": "tôi thường mơ thấy việc trễ hạn chót hoặc quên các nhiệm vụ quan trọng."
+          }
+        },
+        {
+          "id": "dreams-17",
+          "text": "In my opinion, dreams do not predict the future in any special way.",
+          "start": 85.66,
+          "end": 90.44,
+          "subs": {
+            "vi": "Theo ý kiến của tôi, giấc mơ không dự đoán tương lai theo bất kỳ cách đặc biệt nào."
+          }
+        },
+        {
+          "id": "dreams-18",
+          "text": "Overall, they just show what our minds are thinking about during the day.",
+          "start": 91.22,
+          "end": 95.36,
+          "subs": {
+            "vi": "Nhìn chung, chúng chỉ cho thấy tâm trí chúng ta đang nghĩ gì vào ban ngày."
+          }
+        },
+        {
+          "id": "dreams-19",
+          "text": "Would you like to learn more about the subject of dreams?",
+          "start": 97.7,
+          "end": 101.31,
+          "subs": {
+            "vi": "Bạn có muốn tìm hiểu thêm về chủ đề giấc mơ không?"
+          }
+        },
+        {
+          "id": "dreams-20",
+          "text": "Yes, I would love to learn more about the science of dreams in my free time.",
+          "start": 102.41,
+          "end": 107.33,
+          "subs": {
+            "vi": "Có, tôi rất muốn tìm hiểu thêm về khoa học giấc mơ vào thời gian rảnh của mình."
+          }
+        },
+        {
+          "id": "dreams-21",
+          "text": "I am curious about why our brains create strange stories while we are sleeping",
+          "start": 108.12,
+          "end": 113.07,
+          "subs": {
+            "vi": "Tôi tò mò về lý do tại sao bộ não tạo ra những câu chuyện kỳ lạ khi chúng ta đang ngủ"
+          }
+        },
+        {
+          "id": "dreams-22",
+          "text": "and how dreams affect our sleep quality.",
+          "start": 113.54,
+          "end": 116.62,
+          "subs": {
+            "vi": "và giấc mơ ảnh hưởng thế nào đến chất lượng giấc ngủ của chúng ta."
+          }
+        },
+        {
+          "id": "dreams-23",
+          "text": "Reading articles or watching short videos about this topic could broaden my horizons.",
+          "start": 117.41,
+          "end": 123.39,
+          "subs": {
+            "vi": "Việc đọc các bài báo hoặc xem video ngắn về chủ đề này có thể mở rộng tầm nhìn của tôi."
+          }
+        },
+        {
+          "id": "dreams-24",
+          "text": "Overall, understanding dreams better would be very interesting for me.",
+          "start": 124.18,
+          "end": 128.84,
+          "subs": {
+            "vi": "Nhìn chung, việc hiểu rõ hơn về giấc mơ sẽ rất thú vị đối với tôi."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM-Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "dream",
+          "meaning": "giấc mơ",
+          "ipa": "/driːm/",
+          "example": "I rarely remember my morning dreams."
+        },
+        {
+          "word": "rarely",
+          "meaning": "hiếm khi",
+          "ipa": "/ˈrer.li/",
+          "example": "I rarely remember dreams after waking."
+        },
+        {
+          "word": "deeply",
+          "meaning": "một cách sâu sắc, ngủ say",
+          "ipa": "/ˈdiːp.li/",
+          "example": "I sleep deeply after busy days."
+        },
+        {
+          "word": "strange",
+          "meaning": "kỳ lạ",
+          "ipa": "/streɪndʒ/",
+          "example": "I sometimes have very strange dreams."
+        },
+        {
+          "word": "scary",
+          "meaning": "đáng sợ",
+          "ipa": "/ˈsker.i/",
+          "example": "Scary dreams stay in my mind."
+        },
+        {
+          "word": "crazy",
+          "meaning": "kỳ quặc, điên rồ",
+          "ipa": "/ˈkreɪ.zi/",
+          "example": "My wife shares her crazy dreams."
+        },
+        {
+          "word": "reflection",
+          "meaning": "sự phản ánh",
+          "ipa": "/rɪˈflek.ʃən/",
+          "example": "Dreams are reflections of my stress."
+        },
+        {
+          "word": "thought",
+          "meaning": "suy nghĩ",
+          "ipa": "/θɔːt/",
+          "example": "Dreams show my daily thoughts clearly."
+        },
+        {
+          "word": "stress",
+          "meaning": "sự căng thẳng",
+          "ipa": "/stres/",
+          "example": "Work stress often affects my dreams."
+        },
+        {
+          "word": "predict",
+          "meaning": "dự đoán",
+          "ipa": "/prɪˈdɪkt/",
+          "example": "Dreams cannot predict my future life."
+        },
+        {
+          "word": "science",
+          "meaning": "khoa học",
+          "ipa": "/ˈsaɪ.əns/",
+          "example": "I like learning dream science daily."
+        },
+        {
+          "word": "curious",
+          "meaning": "tò mò",
+          "ipa": "/ˈkjʊr.i.əs/",
+          "example": "I am curious about human brains."
+        },
+        {
+          "word": "brain",
+          "meaning": "bộ não",
+          "ipa": "/breɪn/",
+          "example": "My brain creates stories during sleep."
+        },
+        {
+          "word": "affect",
+          "meaning": "ảnh hưởng, tác động",
+          "ipa": "/əˈfekt/",
+          "example": "Bad dreams affect my sleep quality."
+        },
+        {
+          "word": "quality",
+          "meaning": "chất lượng",
+          "ipa": "/ˈkwɑː.lə.t̬i/",
+          "example": "Good sleep quality helps me relax."
+        },
+        {
+          "word": "article",
+          "meaning": "bài báo",
+          "ipa": "/ˈɑːr.t̬ɪ.kəl/",
+          "example": "I read interesting articles about dreams."
+        },
+        {
+          "word": "wake up",
+          "meaning": "thức dậy",
+          "ipa": "/weɪk ʌp/",
+          "example": "I forget dreams when waking up."
+        },
+        {
+          "word": "as soon as",
+          "meaning": "ngay khi",
+          "ipa": "/æz suːn æz/",
+          "example": "I forget dreams as soon as waking."
+        },
+        {
+          "word": "fade away",
+          "meaning": "phai nhạt dần, biến mất",
+          "ipa": "/feɪd əˈweɪ/",
+          "example": "Most dreams fade away for me."
+        },
+        {
+          "word": "over breakfast",
+          "meaning": "trong lúc ăn sáng",
+          "ipa": "/ˈoʊ.vɚ ˈbrek.fəst/",
+          "example": "We talk about dreams over breakfast."
+        },
+        {
+          "word": "share stories",
+          "meaning": "chia sẻ những câu chuyện",
+          "ipa": "/ʃer ˈstɔːr.iz/",
+          "example": "We share stories about daily lives."
+        },
+        {
+          "word": "miss deadlines",
+          "meaning": "trễ hạn chót",
+          "ipa": "/mɪs ˈded.laɪnz/",
+          "example": "I dream about missing work deadlines."
+        },
+        {
+          "word": "in my opinion",
+          "meaning": "theo ý kiến của tôi",
+          "ipa": "/ɪn maɪ əˈpɪn.jən/",
+          "example": "In my opinion, dreams reflect stress."
+        },
+        {
+          "word": "broaden my horizons",
+          "meaning": "mở rộng tầm nhìn của tôi",
+          "ipa": "/ˈbrɔː.dən maɪ həˈraɪ.zənz/",
+          "example": "Reading articles helps broaden my horizons."
+        }
+      ]
     }
   ]
 }
