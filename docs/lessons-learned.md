@@ -314,3 +314,11 @@ Cách làm và các bẫy gặp phải:
 - **Cách sửa:** máy lưu `unlockToken` = tên thư mục (chữ thường) + `::` + mã băm mật khẩu lúc mở. `isClosed` so token hiện tại với những token đã lưu; đổi mật khẩu thì mã băm đổi (muối mới) nên token cũ không khớp, thư mục tự khoá lại. Định dạng cũ (chỉ lưu tên) không khớp nên mọi máy phải nhập mật khẩu lại một lần sau khi cập nhật (đã báo người dùng). Phần sao lưu tiến độ vẫn lưu danh sách chuỗi nên không cần đổi định dạng file sao lưu.
 - **Kiểm:** 1 test mới (đổi mật khẩu thì khoá lại; định dạng cũ bị hỏi lại) và bản build trong Chrome: định dạng cũ → "password protected"; token đúng mã băm → "unlocked"; token mã băm khác → "password protected".
 - **Bài học:** trạng thái "đã mở khoá" phải gắn với phiên bản bí mật mà nó mở (mã băm), không chỉ với tên; mọi chỗ lưu quyền truy cập cục bộ nên có cách thu hồi khi bí mật đổi. Chỉ là khoá mềm: người biết đường dẫn vẫn tải thẳng được file.
+
+## Nút "về câu đang phát" bị thanh điều khiển che mất một nửa
+
+- **Lỗi:** trên iPhone, nút tròn (biểu tượng ngắm) giúp cuộn về câu đang phát nằm nửa dưới thanh điều khiển, chỉ thấy nửa trên (ảnh của người dùng).
+- **Nguyên nhân:** `.jump-btn` đặt `position: sticky; bottom: 150px`, tức là con số cố định, trong khi thanh điều khiển cao hơn thế: có hai hàng nút, `padding-bottom: 28px` cộng vùng an toàn của iPhone (khoảng 34 px), nên cao hơn 180 px. Nút nằm dưới đỉnh thanh nên bị thanh (z-index cao hơn) che.
+- **Cách sửa:** đo chiều cao thật của thanh bằng `ResizeObserver` (`barRef`), ghi vào biến CSS `--listen-bar-h`, và đặt nút ở `bottom: calc(var(--listen-bar-h) + 14px)`, vẫn `align-self: center` nên nằm giữa chiều ngang. Thanh đổi chiều cao (xoay màn hình, mở menu, vùng an toàn) thì nút theo.
+- **Kiểm:** Chrome không đầu, 390×800, giả lập vùng an toàn dưới 34 px: thanh cao 181 px, nút cách đỉnh thanh đúng 14 px, tâm nút ở giữa (195 / 195), ảnh chụp thấy nút trọn vẹn. Chưa thử iPhone thật.
+- **Bài học:** đừng đặt khoảng cách cố định (px) cho thứ nằm sát một thanh có chiều cao thay đổi theo máy; đo thanh rồi đặt theo. Khi thêm hoặc đổi padding cho thanh, nhớ rà các phần tử nằm trên nó.

@@ -652,6 +652,18 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     window.addEventListener('pointerdown', wake, { passive: true })
     return () => window.removeEventListener('pointerdown', wake)
   }, [playing, cinema])
+  // The jump-to-current button sits just above the control bar, whatever height the bar has (its padding and safe area differ per phone).
+  const barRef = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    const bar = barRef.current
+    const box = bar?.parentElement
+    if (!bar || !box || typeof ResizeObserver === 'undefined') return
+    const set = () => box.style.setProperty('--listen-bar-h', `${bar.offsetHeight}px`)
+    set()
+    const watcher = new ResizeObserver(set)
+    watcher.observe(bar)
+    return () => watcher.disconnect()
+  }, [])
   const barsFaded = hides && !barVisible && !speedOpen && !shadowOpen && !sleepOpen
   // Background music (instrumental, already quiet in the file): on the listen screen and in cinema mode, only while the lesson plays.
   const [tracks, setTracks] = useState<MusicTrack[]>([])
@@ -972,6 +984,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       )}
 
       <div
+        ref={barRef}
         className={`listen-bar${cinema ? ' over-cinema' : ''}${barsFaded ? ' faded' : ''}`}
         role="group"
         aria-label={t.listen.controls}
