@@ -796,6 +796,9 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   return (
     <div className="stack listen">
       <div className={`listen-prefs${barsFaded ? ' faded' : ''}`} role="group" aria-label={t.listen.prefsGroup}>
+        <button className="btn chip icon-chip back-btn" aria-label={t.listen.back} title={t.listen.back} onClick={onBack}>
+          <BackIcon />
+        </button>
         {musicButton('btn chip icon-chip music-btn')}
         <button
           className="btn chip"
@@ -864,9 +867,6 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       </div>
 
       <div className="listen-head">
-        <button className="btn icon back-btn" aria-label={t.listen.back} title={t.listen.back} onClick={onBack}>
-          <BackIcon />
-        </button>
         <h2>{lesson.title}</h2>
         {queue.length > 1 && (
           <span className="muted">

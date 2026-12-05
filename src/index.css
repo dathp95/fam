@@ -531,3 +531,10 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 
 .title-row .offline-download, .title-row .offline-mini { height: 18px; }
 .title-row .offline-mini { width: 24px; } /* same width as the download button, so the titles line up */
+
+/* Pinned row: back, music, EN, VN, cinema, theme and timer (seven) fit on one line of a phone */
+.listen-prefs { gap: 6px; flex-wrap: nowrap; }
+.listen-prefs .btn.chip, .listen-prefs .theme-toggle { flex: none; width: 40px; min-width: 40px; height: 40px; min-height: 40px; padding: 0; display: inline-flex; align-items: center; justify-content: center; }
+.listen-prefs .theme-toggle { font-size: 20px; }
+.listen-prefs .btn.chip.sleep-btn { width: auto; min-width: 40px; padding: 0 8px; }
+.listen-prefs .back-btn { margin-right: 0; border: 1px solid var(--line); }
