@@ -1,6 +1,6 @@
 /** The vocabulary of every open lesson gathered into one list (the Từ vựng tab). */
 
-import { matchesQuery } from './search.ts'
+import { squash } from './search.ts'
 import type { StaticLesson, VocabItem } from './types.ts'
 
 export interface WordEntry {
@@ -13,6 +13,8 @@ export interface WordEntry {
   examples: string[]
   /** The lessons that teach the word, in the order given. */
   lessons: { id: string; title: string }[]
+  /** The word and the meanings, prepared for searching (see filterVocab). */
+  keys: string[]
 }
 
 /** Words that differ only by case or by the spaces around them are one word. */
@@ -27,7 +29,7 @@ export function collectVocab(lessons: readonly Pick<StaticLesson, 'id' | 'title'
       if (key === '') continue
       let entry = byWord.get(key)
       if (!entry) {
-        entry = { word: item.word.trim(), meanings: [], examples: [], lessons: [] }
+        entry = { word: item.word.trim(), meanings: [], examples: [], lessons: [], keys: [] }
         byWord.set(key, entry)
       }
       const meaning = item.meaning.trim()
@@ -38,11 +40,16 @@ export function collectVocab(lessons: readonly Pick<StaticLesson, 'id' | 'title'
       if (!entry.lessons.some((x) => x.id === l.id)) entry.lessons.push({ id: l.id, title: l.title })
     }
   }
-  return [...byWord.values()].sort((a, b) => a.word.localeCompare(b.word, 'en', { sensitivity: 'base' }))
+  const collator = new Intl.Collator('en', { sensitivity: 'base' }) // one collator: localeCompare would build one per comparison
+  const entries = [...byWord.values()].sort((a, b) => collator.compare(a.word, b.word))
+  for (const e of entries) e.keys = [squash(e.word), ...e.meanings.map(squash)]
+  return entries
 }
 
 /** The entries whose word or meaning contains what was typed (accents and case ignored). */
 export function filterVocab(entries: readonly WordEntry[], query: string): WordEntry[] {
   if (query.trim() === '') return [...entries]
-  return entries.filter((e) => matchesQuery(query, e.word, ...e.meanings))
+  const phrase = squash(query)
+  if (phrase === '') return [...entries]
+  return entries.filter((e) => e.keys.some((k) => k.includes(phrase)))
 }

@@ -370,3 +370,11 @@ Cách làm và các bẫy gặp phải:
 - **Đổi chỗ nút ở tab Từ vựng:** hàng cố định ở đầu nay là ngôi sao yêu thích | kính lúp | ô gõ (trước là kính lúp | sao). Chỉ đổi thứ tự trong `Words.tsx`, không đổi hành vi.
 
 - **Ngôi sao ở màn Từ vựng của từng bài:** thêm nút sao ở đầu mỗi từ EN; dùng chung `Favorites.words` (qua `toggleWord`, `saveFavorites`) với tab Từ vựng, nên sao ở đâu cũng đồng bộ: màn này đọc lại từ localStorage khi mở, còn Home được dựng lại khi quay về nên tab Từ vựng thấy ngay. Phiên âm lùi 30 px cho thẳng với chữ. Bài học: một dữ liệu hiện ở hai màn thì lưu một nơi duy nhất và để mỗi màn đọc lại khi mở.
+
+## Tab Từ vựng chậm khi bấm sao và khi gõ tìm (đo và sửa)
+
+- **Yêu cầu:** bỏ dòng "6657 từ"; đo độ trễ khi tra từ và bấm yêu thích. Dòng đếm chỉ còn câu báo khi danh sách trống / không tìm thấy.
+- **Đo (bản build thật, Chrome không đầu, 390 px, giả lập CPU chậm gấp 4 lần):** bản đầu bấm sao mất **1–2 giây** ngay cả CPU thường. Nguyên nhân: mỗi lần bấm sao làm Home vẽ lại, và Home tạo mới danh sách bài đang mở, nên `collectVocab` gom lại 11.000 mục và sắp xếp (bằng `localeCompare`, chậm) mỗi lần.
+- **Sửa:** (1) Home dùng `useMemo` cho `openList` (một danh sách cho mỗi lần đổi danh mục/khoá, không phải mỗi lần vẽ); (2) `collectVocab` dùng một `Intl.Collator` và tính sẵn khoá tìm kiếm (`keys`) cho mỗi từ, nên lọc chỉ là `includes`; (3) mỗi thẻ từ là `memo` với hàm xử lý ổn định (`WordCard`), bấm sao chỉ vẽ lại thẻ đó; (4) `useDeferredValue` cho chữ gõ: ô gõ trả lời ngay, danh sách theo sau; (5) mỗi lần hiện 30 từ thay vì 50; (6) bấm sao ở Home dùng cập nhật dạng hàm để hàm xử lý không đổi.
+- **Kết quả (CPU chậm 4 lần):** bấm sao 70–100 ms → 35–65 ms; gõ một chữ 330–515 ms → 30–75 ms; xoá ô tìm 430 ms → 36 ms; CPU thường mọi thao tác ≈ một khung hình (33 ms). Chưa đo trên điện thoại thật.
+- **Bài học:** (a) đo trên **bản build**, không phải máy chủ phát triển: lần đo đầu của mình vô tình chạy trên máy chủ dev còn mở ở cổng cũ và số liệu lệch rất nhiều; luôn kiểm tra cổng đang chạy bản nào (tên file `assets/index-*.js`). (b) Danh sách lớn: gom dữ liệu một lần (`useMemo` với đầu vào ổn định), tính sẵn chuỗi tìm kiếm, `memo` cho thẻ, và trì hoãn việc vẽ danh sách khi gõ.

@@ -1,4 +1,4 @@
-import { useMemo, useState, type FormEvent, type ReactNode } from 'react'
+import { useCallback, useMemo, useState, type FormEvent, type ReactNode } from 'react'
 import { useKept } from '../hooks/useKept.ts'
 import { useLang } from '../hooks/useLang.ts'
 import { useCachedAudio } from '../hooks/useCachedAudio.ts'
@@ -108,12 +108,21 @@ export function Home({
     setFavorites(next)
     saveFavorites(next)
   }
+  const starWord = useCallback((word: string) => {
+    setFavorites((f) => {
+      const next = toggleWord(f, word)
+      saveFavorites(next)
+      return next
+    })
+  }, [])
   const [unlocked, setUnlocked] = useState<Set<string>>(loadUnlocked)
   // Download icons: the learner asks for a folder or a lesson, and its audio (with the background music) is fetched in the background.
+  // The lessons of the folders that are open: one list per catalog / unlock change, not one per render (the Từ vựng tab gathers 6,000+ words from it).
+  const openList = useMemo(() => (catalog ? openLessons(catalog.lessons, catalog.folders, unlocked) : []), [catalog, unlocked])
   const folderAudio = useMemo(() => {
-    const open = openLessons(catalog?.lessons ?? [], catalog?.folders ?? [], unlocked)
+    const open = openList
     return new Map(listFolders(open, catalog?.folders ?? []).map((f) => [f.name, lessonsInFolder(open, f.name).map((l) => assetUrl(l.audioUrl))]))
-  }, [catalog, unlocked])
+  }, [catalog, openList])
   const [wanted, setWanted] = useState<string[]>([]) // files asked for during this visit (they stay stored afterwards)
   const downloads = useDownloads(wanted)
   useOfflineMusic(wanted.length > 0 && downloads.status === 'done') // the music follows the lessons; tracks already stored are skipped
@@ -680,7 +689,7 @@ export function Home({
           <>
             {catalog === null && <p className="status">{m.home.loading}</p>}
             {catalog?.error && <p className="muted">{m.home.loadError}</p>}
-            {catalog && !catalog.error && <Words lessons={openLessons(catalog.lessons, catalog.folders, unlocked)} onOpenLesson={onListen} starred={favorites.words} onStar={(w) => changeFavorites(toggleWord(favorites, w))} />}
+            {catalog && !catalog.error && <Words lessons={openList} onOpenLesson={onListen} starred={favorites.words} onStar={starWord} />}
           </>
         )}
 

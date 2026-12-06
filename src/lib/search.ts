@@ -12,7 +12,7 @@ export const normalizeText = (text: string): string =>
     .toLowerCase()
 
 /** Normalized, with every run of spaces and punctuation (" - ", ":", "'") turned into one space. */
-const squash = (text: string): string => normalizeText(text).replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
+export const squash = (text: string): string => normalizeText(text).replace(/[^\p{L}\p{N}]+/gu, ' ').trim()
 
 /** True when the typed phrase appears, as it is, in at least one of `texts`. An empty query matches everything. */
 export function matchesQuery(query: string, ...texts: readonly string[]): boolean {

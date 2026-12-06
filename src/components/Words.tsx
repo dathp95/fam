@@ -1,11 +1,11 @@
-import { useEffect, useMemo, useState } from 'react'
+import { memo, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react'
 import { useLang } from '../hooks/useLang.ts'
 import { speak, stopSpeaking, ttsSupported } from '../lib/tts.ts'
-import { collectVocab, filterVocab } from '../lib/vocabIndex.ts'
+import { collectVocab, filterVocab, type WordEntry } from '../lib/vocabIndex.ts'
 import type { StaticLesson } from '../lib/types.ts'
 import { FavoriteIcon, InfoIcon, SearchIcon, SpeakerIcon, XIcon } from './icons.tsx'
 
-const PAGE = 50
+const PAGE = 30
 
 /** The Từ vựng tab: the words of every open lesson in one list, with a filter and the device voice reading a word aloud. */
 export function Words({ lessons, onOpenLesson, starred, onStar }: { lessons: StaticLesson[]; onOpenLesson: (lesson: StaticLesson) => void; starred: readonly string[]; onStar: (word: string) => void }) {
@@ -21,20 +21,39 @@ export function Words({ lessons, onOpenLesson, starred, onStar }: { lessons: Sta
   const [infoOpen, setInfoOpen] = useState<ReadonlySet<string>>(new Set())
   const entries = useMemo(() => collectVocab(lessons), [lessons])
   const starSet = useMemo(() => new Set(starred), [starred])
-  const found = useMemo(() => filterVocab(entries, query).filter((e) => !starOnly || starSet.has(e.word.toLowerCase())), [entries, query, starOnly, starSet])
+  // The box answers at once; the list follows when the phone has a moment (a letter may change all the cards).
+  const deferredQuery = useDeferredValue(query)
+  const found = useMemo(() => filterVocab(entries, deferredQuery).filter((e) => !starOnly || starSet.has(e.word.toLowerCase())), [entries, deferredQuery, starOnly, starSet])
   const canSpeak = ttsSupported()
 
   useEffect(() => stopSpeaking, [])
 
-  const say = (word: string) => {
-    if (speaking === word) {
+  // Stable handlers: a card is drawn again only when its own star, (i) or speaker changes, so a tap does not redraw the whole list.
+  const latest = useRef({ speaking, onStar, onOpenLesson, lessons })
+  useEffect(() => {
+    latest.current = { speaking, onStar, onOpenLesson, lessons }
+  })
+  const say = useCallback((word: string) => {
+    if (latest.current.speaking === word) {
       stopSpeaking()
       setSpeaking(null)
       return
     }
     setSpeaking(word)
     if (!speak(word, 'en-US', 1, () => setSpeaking((now) => (now === word ? null : now)))) setSpeaking(null)
-  }
+  }, [])
+  const toggleInfo = useCallback((word: string) => {
+    setInfoOpen((set) => {
+      const next = new Set(set)
+      if (!next.delete(word)) next.add(word)
+      return next
+    })
+  }, [])
+  const star = useCallback((word: string) => latest.current.onStar(word), [])
+  const openById = useCallback((id: string) => {
+    const lesson = latest.current.lessons.find((x) => x.id === id)
+    if (lesson) latest.current.onOpenLesson(lesson)
+  }, [])
 
   return (
     <div className="stack words">
@@ -90,70 +109,25 @@ export function Words({ lessons, onOpenLesson, starred, onStar }: { lessons: Sta
           </div>
         )}
       </div>
-      <p className="muted words-count" role="status">
-        {entries.length === 0 ? m.words.empty : found.length === 0 ? (starOnly && query === '' ? m.words.noStars : m.words.none) : m.words.count(found.length)}
-      </p>
+      {(entries.length === 0 || found.length === 0) && (
+        <p className="muted words-count" role="status">
+          {entries.length === 0 ? m.words.empty : starOnly && query === '' ? m.words.noStars : m.words.none}
+        </p>
+      )}
       <ul className="words-list">
         {found.slice(0, limit).map((e) => (
-          <li key={e.word.toLowerCase()} className="card words-item">
-            <div className="words-head">
-              <b className="words-word">{e.word}</b>
-              {e.ipa && <span className="muted words-ipa">{e.ipa}</span>}
-              {canSpeak && (
-                <button
-                  className="fav-mini words-say"
-                  aria-pressed={speaking === e.word}
-                  aria-label={m.words.say(e.word)}
-                  title={m.words.say(e.word)}
-                  onClick={() => say(e.word)}
-                >
-                  <SpeakerIcon size={18} />
-                </button>
-              )}
-              <button
-                className={`fav-mini words-info${canSpeak ? '' : ' alone'}`}
-                aria-expanded={infoOpen.has(e.word)}
-                aria-label={m.words.info(e.word)}
-                title={m.words.info(e.word)}
-                onClick={() =>
-                  setInfoOpen((set) => {
-                    const next = new Set(set)
-                    if (!next.delete(e.word)) next.add(e.word)
-                    return next
-                  })
-                }
-              >
-                <InfoIcon size={18} />
-              </button>
-              <button
-                className="fav-mini words-star"
-                aria-pressed={starSet.has(e.word.toLowerCase())}
-                aria-label={m.words.star(starSet.has(e.word.toLowerCase()), e.word)}
-                title={m.words.star(starSet.has(e.word.toLowerCase()), e.word)}
-                onClick={() => onStar(e.word)}
-              >
-                <FavoriteIcon size={18} filled={starSet.has(e.word.toLowerCase())} />
-              </button>
-            </div>
-            <p className="words-meaning">{e.meanings.join(' · ')}</p>
-            {e.examples.map((x, k) => (
-              <p key={k} className="muted words-example">
-                {x}
-              </p>
-            ))}
-            {infoOpen.has(e.word) && (
-            <p className="words-lessons">
-              {e.lessons.map((l) => {
-                const lesson = lessons.find((x) => x.id === l.id)
-                return lesson ? (
-                  <button key={l.id} className="btn link" onClick={() => onOpenLesson(lesson)}>
-                    {l.title}
-                  </button>
-                ) : null
-              })}
-            </p>
-            )}
-          </li>
+          <WordCard
+            key={e.word.toLowerCase()}
+            entry={e}
+            starred={starSet.has(e.word.toLowerCase())}
+            speaking={speaking === e.word}
+            infoOpen={infoOpen.has(e.word)}
+            canSpeak={canSpeak}
+            onSay={say}
+            onInfo={toggleInfo}
+            onStar={star}
+            onOpenLesson={openById}
+          />
         ))}
       </ul>
       {found.length > limit && (
@@ -164,3 +138,66 @@ export function Words({ lessons, onOpenLesson, starred, onStar }: { lessons: Sta
     </div>
   )
 }
+
+interface CardProps {
+  entry: WordEntry
+  starred: boolean
+  speaking: boolean
+  infoOpen: boolean
+  canSpeak: boolean
+  onSay: (word: string) => void
+  onInfo: (word: string) => void
+  onStar: (word: string) => void
+  onOpenLesson: (id: string) => void
+}
+
+/** One word of the list. Memoised: only the card whose star, (i) or speaker changed is drawn again. */
+const WordCard = memo(function WordCard({ entry: e, starred, speaking, infoOpen, canSpeak, onSay, onInfo, onStar, onOpenLesson }: CardProps) {
+  const { m } = useLang()
+  return (
+    <li className="card words-item">
+      <div className="words-head">
+        <b className="words-word">{e.word}</b>
+        {e.ipa && <span className="muted words-ipa">{e.ipa}</span>}
+        {canSpeak && (
+          <button className="fav-mini words-say" aria-pressed={speaking} aria-label={m.words.say(e.word)} title={m.words.say(e.word)} onClick={() => onSay(e.word)}>
+            <SpeakerIcon size={18} />
+          </button>
+        )}
+        <button
+          className={`fav-mini words-info${canSpeak ? '' : ' alone'}`}
+          aria-expanded={infoOpen}
+          aria-label={m.words.info(e.word)}
+          title={m.words.info(e.word)}
+          onClick={() => onInfo(e.word)}
+        >
+          <InfoIcon size={18} />
+        </button>
+        <button
+          className="fav-mini words-star"
+          aria-pressed={starred}
+          aria-label={m.words.star(starred, e.word)}
+          title={m.words.star(starred, e.word)}
+          onClick={() => onStar(e.word)}
+        >
+          <FavoriteIcon size={18} filled={starred} />
+        </button>
+      </div>
+      <p className="words-meaning">{e.meanings.join(' · ')}</p>
+      {e.examples.map((x, k) => (
+        <p key={k} className="muted words-example">
+          {x}
+        </p>
+      ))}
+      {infoOpen && (
+        <p className="words-lessons">
+          {e.lessons.map((l) => (
+            <button key={l.id} className="btn link" onClick={() => onOpenLesson(l.id)}>
+              {l.title}
+            </button>
+          ))}
+        </p>
+      )}
+    </li>
+  )
+})
