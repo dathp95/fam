@@ -397,6 +397,7 @@ File audio được chuyển vào inbox/lessons/done/, file của thư mục đ�
           }}
           onPosition={(id, seconds) => setProgress((p) => recordPosition(p, id, seconds))}
           onBack={goHome}
+          onDictate={(lesson) => void dictate(lesson)}
           theme={theme}
           onToggleTheme={toggle}
           celebrating={celebration !== null}

@@ -165,6 +165,7 @@ const vi = {
     home: 'Về trang chính',
   },
   listen: {
+    writing: 'Luyện chép chính tả bài này',
     openFailed: (title: string) => `Không mở được "${title}".`,
     prefsGroup: 'Phụ đề và hẹn giờ',
     back: 'Về danh sách',
@@ -520,6 +521,7 @@ const en: typeof vi = {
     home: 'Back to home',
   },
   listen: {
+    writing: 'Practise dictation of this lesson',
     openFailed: (title: string) => `Could not open "${title}".`,
     prefsGroup: 'Subtitles and sleep timer',
     back: 'Back to the list',

@@ -24,7 +24,7 @@ import { parseMusic, pickTrack, type MusicTrack } from '../lib/music.ts'
 import { shadowPauseMs, shadowStep } from '../lib/shadow.ts'
 import { availableSubLangs, subLabel, subShort, subText } from '../lib/subtitles.ts'
 import { FamLogo } from './brand/FamLogo.tsx'
-import { BackIcon, LineIcon } from './icons.tsx'
+import { BackIcon, LineIcon, PencilIcon } from './icons.tsx'
 import type { MediaLesson, PlaybackSource, StaticLesson, TimedSentence } from '../lib/types.ts'
 
 type LessonItem = StaticLesson | MediaLesson
@@ -44,6 +44,8 @@ interface Props {
   /** Where the learner is in a lesson (seconds); saved so it can be continued. */
   onPosition: (lessonId: string, seconds: number) => void
   onBack: () => void
+  /** Leave the player and practise writing (dictation) the lesson that is playing. */
+  onDictate: (lesson: StaticLesson | MediaLesson) => void
   /** Current theme and its switch (the top bar with the usual switch is hidden while listening). */
   theme: 'light' | 'dark'
   onToggleTheme: () => void
@@ -73,7 +75,7 @@ const inBackground = (): boolean => document.visibilityState === 'hidden'
 /** How long the caption of a F / A / M round stays before the lesson plays. */
 const CAPTION_MS = 3000
 
-export function Listen({ queue, index, source, startAt, resolveSource, onFinished, onPosition, onBack, theme, onToggleTheme, celebrating }: Props) {
+export function Listen({ queue, index, source, startAt, resolveSource, onFinished, onPosition, onBack, onDictate, theme, onToggleTheme, celebrating }: Props) {
   const { m: t } = useLang()
   const [prefs, setPrefs] = useState<ListenPrefs>(loadListenPrefs)
   // A list starts playing at once; a single lesson waits for the play button (browsers may block autoplay).
@@ -873,6 +875,9 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             {t.listen.position(pos + 1, queue.length)}
           </span>
         )}
+        <button className="btn icon writing-btn" aria-label={`${t.listen.writing}: ${lesson.title}`} title={t.listen.writing} onClick={() => onDictate(lesson)}>
+          <PencilIcon />
+        </button>
       </div>
 
       {queueError && (

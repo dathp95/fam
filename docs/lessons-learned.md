@@ -378,3 +378,10 @@ Cách làm và các bẫy gặp phải:
 - **Sửa:** (1) Home dùng `useMemo` cho `openList` (một danh sách cho mỗi lần đổi danh mục/khoá, không phải mỗi lần vẽ); (2) `collectVocab` dùng một `Intl.Collator` và tính sẵn khoá tìm kiếm (`keys`) cho mỗi từ, nên lọc chỉ là `includes`; (3) mỗi thẻ từ là `memo` với hàm xử lý ổn định (`WordCard`), bấm sao chỉ vẽ lại thẻ đó; (4) `useDeferredValue` cho chữ gõ: ô gõ trả lời ngay, danh sách theo sau; (5) mỗi lần hiện 30 từ thay vì 50; (6) bấm sao ở Home dùng cập nhật dạng hàm để hàm xử lý không đổi.
 - **Kết quả (CPU chậm 4 lần):** bấm sao 70–100 ms → 35–65 ms; gõ một chữ 330–515 ms → 30–75 ms; xoá ô tìm 430 ms → 36 ms; CPU thường mọi thao tác ≈ một khung hình (33 ms). Chưa đo trên điện thoại thật.
 - **Bài học:** (a) đo trên **bản build**, không phải máy chủ phát triển: lần đo đầu của mình vô tình chạy trên máy chủ dev còn mở ở cổng cũ và số liệu lệch rất nhiều; luôn kiểm tra cổng đang chạy bản nào (tên file `assets/index-*.js`). (b) Danh sách lớn: gom dữ liệu một lần (`useMemo` với đầu vào ổn định), tính sẵn chuỗi tìm kiếm, `memo` cho thẻ, và trì hoãn việc vẽ danh sách khi gõ.
+
+## Nút Chép chính tả ngay trong màn nghe
+
+- **Yêu cầu:** thêm biểu tượng Writing (bút) cạnh tên bài ở màn nghe, nghe xong bấm vào để luyện chép chính tả.
+- **Cách làm:** `Listen` nhận thêm prop `onDictate(lesson)`; nút bút (`.writing-btn`) nằm bên phải tên bài, gọi hàm `dictate` có sẵn của `App` (cùng đường với nút bút ở danh sách bài: tiếp tục chỗ dang dở nếu có, tính XP cả bài). Dùng bài đang phát (`current.lesson`), nên khi nghe nhiều bài liên tiếp thì chép đúng bài đang hiện. Nút luôn hiện, không cần nghe xong mới bấm.
+- **Kiểm:** bản build trong Chrome không đầu: màn nghe có nút bút, bấm thì mở màn luyện viết đúng bài ("Lesson 1: Welcome!"). Chưa thử iPhone. Thoát luyện viết thì về trang chủ (chưa quay lại màn nghe).
+- **Bài học:** tính năng đã có ở một màn thì dùng lại đúng hàm đó cho chỗ mới, để cùng một hành vi (tiếp tục, XP) ở mọi nơi.
