@@ -86,8 +86,8 @@ export function Practice({
   // The shortcut (default Alt+R, or one saved earlier) is no longer editable on this screen.
   const [shortcut] = useState(loadShortcut)
   const [menuOpen, setMenuOpen] = useState(false)
-  /** The English text in the empty space: off, the sentence being typed ("current"), or the one just finished ("previous"). */
-  const [enMode, setEnMode] = useState<'off' | 'current' | 'previous'>('off')
+  /** The sentences already done (English) are listed in the empty space. Never the sentence being typed. */
+  const [showDone, setShowDone] = useState(false)
   const enListRef = useRef<HTMLDivElement>(null)
 
   const n = lesson.sentences.length
@@ -171,7 +171,6 @@ export function Practice({
     stopAll()
     if (i + 1 < n) {
       onSave?.(t.scores)
-      setEnMode((mode) => (mode === 'off' ? 'off' : 'previous'))
       setI(i + 1)
       setShown(null)
       setSkipped(false)
@@ -259,7 +258,7 @@ export function Practice({
   useLayoutEffect(() => {
     const el = enListRef.current
     if (el) el.scrollTop = el.scrollHeight
-  }, [i, enMode, shown])
+  }, [i, showDone, shown])
 
   const hintLabel = m.practice.hint(HINT_PENALTY)
   const shortcutHint = m.practice.shortcut(formatShortcut(shortcut))
@@ -297,8 +296,7 @@ export function Practice({
         ))}
       </div>
     </div>
-    ) : enMode !== 'off' ? (
-    enMode === 'previous' && i > 0 ? (
+    ) : showDone && i > 0 ? (
       <div ref={enListRef} className="practice-en-list" role="list" aria-label={m.practice.previousEn}>
         {lesson.sentences.slice(0, i).map((s, k) => (
           <p key={k} role="listitem" className={k === i - 1 ? 'last' : undefined}>
@@ -306,11 +304,6 @@ export function Practice({
           </p>
         ))}
       </div>
-    ) : (
-      <p className="practice-en" aria-label={m.practice.showEn}>
-        {sentence.text}
-      </p>
-    )
     ) : null
 
   return (
@@ -392,10 +385,10 @@ export function Practice({
           </button>
           <button
             className="btn hint-btn icon sub-btn"
-            onClick={() => setEnMode((mode) => (mode === 'off' ? (i > 0 ? 'previous' : 'current') : mode === 'previous' ? 'current' : 'off'))}
-            aria-pressed={enMode !== 'off'}
-            aria-label={m.practice.showEn}
-            title={m.practice.showEn}
+            onClick={() => setShowDone((on) => !on)}
+            aria-pressed={showDone}
+            aria-label={m.practice.previousEn}
+            title={m.practice.previousEn}
           >
             <SubtitleIcon />
           </button>
