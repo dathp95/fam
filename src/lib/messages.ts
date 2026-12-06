@@ -163,6 +163,8 @@ const vi = {
     perfect: (a: number, b: number) => `${a}/${b} câu chính xác hoàn toàn.`,
     again: 'Luyện lại',
     home: 'Về trang chính',
+    listen: 'Nghe bài này',
+    vocab: 'Từ vựng của bài này',
   },
   listen: {
     writing: 'Luyện chép chính tả bài này',
@@ -519,6 +521,8 @@ const en: typeof vi = {
     perfect: (a: number, b: number) => `${a}/${b} sentences perfectly correct.`,
     again: 'Practise again',
     home: 'Back to home',
+    listen: 'Listen to this lesson',
+    vocab: 'Vocabulary of this lesson',
   },
   listen: {
     writing: 'Practise dictation of this lesson',

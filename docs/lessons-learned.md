@@ -385,3 +385,10 @@ Cách làm và các bẫy gặp phải:
 - **Cách làm:** `Listen` nhận thêm prop `onDictate(lesson)`; nút bút (`.writing-btn`) nằm bên phải tên bài, gọi hàm `dictate` có sẵn của `App` (cùng đường với nút bút ở danh sách bài: tiếp tục chỗ dang dở nếu có, tính XP cả bài). Dùng bài đang phát (`current.lesson`), nên khi nghe nhiều bài liên tiếp thì chép đúng bài đang hiện. Nút luôn hiện, không cần nghe xong mới bấm.
 - **Kiểm:** bản build trong Chrome không đầu: màn nghe có nút bút, bấm thì mở màn luyện viết đúng bài ("Lesson 1: Welcome!"). Chưa thử iPhone. Thoát luyện viết thì về trang chủ (chưa quay lại màn nghe).
 - **Bài học:** tính năng đã có ở một màn thì dùng lại đúng hàm đó cho chỗ mới, để cùng một hành vi (tiếp tục, XP) ở mọi nơi.
+
+## Màn kết quả luyện viết: bốn nút biểu tượng
+
+- **Yêu cầu:** màn "Hoàn thành bài học" thêm biểu tượng nghe và biểu tượng từ vựng (đưa về màn nghe và màn từ vựng của bài), và đổi "Luyện lại" / "Về trang chính" thành biểu tượng.
+- **Cách làm:** `Result` nhận `onListen` và `onVocab` (tuỳ chọn). Hàng nút (`.result-actions`, bốn nút đều nhau): làm lại (`UndoIcon`, nút chính) | nghe (`HeadphonesIcon`) | từ vựng (`BookIcon`) | trang chủ (`HomeIcon`, biểu tượng mới). `App` chỉ truyền `onListen` khi bài có âm thanh (không phải bài đọc bằng giọng máy `tts`), và `onVocab` khi bài có từ vựng, nên bài không có thì nút tự ẩn. Chữ chuyển thành `aria-label` và `title` (thêm `result.listen`, `result.vocab`).
+- **Kiểm:** bản build trong Chrome không đầu: chép hết bài bằng nút Bỏ qua tới màn kết quả; bài thử không có từ vựng nên chỉ có 3 nút (làm lại, nghe, trang chủ), bấm nút nghe mở màn nghe. Chưa chụp bài có từ vựng (4 nút) và chưa thử iPhone.
+- **Bài học:** nút điều hướng tới màn khác chỉ nên hiện khi màn đó có nội dung; chữ trong nút biểu tượng phải còn ở `aria-label` cho người đọc màn hình.

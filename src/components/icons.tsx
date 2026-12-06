@@ -19,6 +19,14 @@ export const BackIcon = ({ size }: IconProps) => (
   </LineIcon>
 )
 
+/** A house: back to the home page. */
+export const HomeIcon = ({ size }: IconProps) => (
+  <LineIcon size={size}>
+    <path d="m3 11 9-8 9 8" />
+    <path d="M5 10v10h5v-6h4v6h5V10" />
+  </LineIcon>
+)
+
 /** Headphones: listening. */
 export const HeadphonesIcon = ({ size }: IconProps) => (
   <LineIcon size={size}>

@@ -579,3 +579,6 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .card.vocab dt .ipa { padding-left: 30px; }
 /* Writing (dictation) button beside the lesson title on the listening screen */
 .listen-head .writing-btn { flex: none; width: 36px; min-width: 0; height: 36px; padding: 0; margin-top: -4px; }
+/* Result card: four icon buttons side by side */
+.result-actions { flex-wrap: nowrap; }
+.result-actions .btn.icon { flex: 1 1 0; }

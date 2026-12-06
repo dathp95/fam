@@ -431,6 +431,8 @@ File audio được chuyển vào inbox/lessons/done/, file của thư mục đ�
             setView({ name: 'practice', lesson: view.lesson, source: view.source, run: view.run + 1, plain: view.plain })
           }}
           onHome={goHome}
+          onListen={view.lesson.kind !== 'tts' ? () => void listen([view.lesson as StaticLesson | MediaLesson]) : undefined}
+          onVocab={view.lesson.kind !== 'tts' && (view.lesson.vocab?.length ?? 0) > 0 ? () => setView({ name: 'vocab', lesson: view.lesson as StaticLesson | MediaLesson }) : undefined}
         />
       )}
       {celebration && <CelebrationToast key={celebration.id} data={celebration} onDone={dismissCelebration} />}

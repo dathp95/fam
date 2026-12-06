@@ -1,14 +1,18 @@
 import { useLang } from '../hooks/useLang.ts'
 import { averageScore } from '../lib/diff.ts'
+import { BookIcon, HeadphonesIcon, HomeIcon, UndoIcon } from './icons.tsx'
 
 interface Props {
   scores: number[]
   gained: number
   onAgain: () => void
   onHome: () => void
+  /** Listen to the lesson / look through its vocabulary; absent when the lesson cannot (no audio file, no words). */
+  onListen?: () => void
+  onVocab?: () => void
 }
 
-export function Result({ scores, gained, onAgain, onHome }: Props) {
+export function Result({ scores, gained, onAgain, onHome, onListen, onVocab }: Props) {
   const { m } = useLang()
   const avg = averageScore(scores)
   const perfect = scores.filter((x) => x === 100).length
@@ -27,12 +31,22 @@ export function Result({ scores, gained, onAgain, onHome }: Props) {
           {m.result.perfect(perfect, scores.length)}
         </p>
 
-        <div className="row">
-          <button className="btn primary" onClick={onAgain}>
-            {m.result.again}
+        <div className="row result-actions">
+          <button className="btn primary icon" onClick={onAgain} aria-label={m.result.again} title={m.result.again}>
+            <UndoIcon />
           </button>
-          <button className="btn" onClick={onHome}>
-            {m.result.home}
+          {onListen && (
+            <button className="btn icon" onClick={onListen} aria-label={m.result.listen} title={m.result.listen}>
+              <HeadphonesIcon />
+            </button>
+          )}
+          {onVocab && (
+            <button className="btn icon" onClick={onVocab} aria-label={m.result.vocab} title={m.result.vocab}>
+              <BookIcon />
+            </button>
+          )}
+          <button className="btn icon" onClick={onHome} aria-label={m.result.home} title={m.result.home}>
+            <HomeIcon />
           </button>
         </div>
       </div>
