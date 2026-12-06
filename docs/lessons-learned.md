@@ -330,3 +330,9 @@ Cách làm và các bẫy gặp phải:
 - **Thêm để tránh lỗi:** khi tạm dừng mà thanh đang ẩn, cú chạm đánh thức thanh lại rơi xuống câu nằm dưới (thanh ẩn bằng `visibility`), làm câu đó phát luôn. Nên cú nhấp đầu tiên sau khi thanh ẩn (lúc tạm dừng) bị chặn ở pha capture (`swallowClickUntil`); cú chạm thứ hai mới bấm câu như bình thường. Khi đang phát vẫn giữ nguyên hành vi cũ.
 - **Kiểm:** Chrome không đầu: tạm dừng, 1 giây và 4 giây chưa ẩn, 5,8 giây đã ẩn cả hai thanh; chạm vào câu lúc ẩn: 0 lần bấm câu và thanh hiện lại; chạm lần hai: 1 lần bấm; không chạm thêm 5,6 giây thì lại ẩn. Chưa thử iPhone và chưa thử lại phần đang phát sau thay đổi này (logic chung không đổi).
 - **Bài học:** khi cho thanh tự ẩn ở trạng thái tạm dừng, phải tính đến cú chạm đánh thức rơi xuống phần tử bên dưới; hai yêu cầu về thời gian khác nhau của cùng một người (2 giây và 2,5 giây) nên hỏi lại hoặc nói rõ mình chọn con số nào.
+
+## Máy tính (laptop): khoảng cách giữa các dòng ở chế độ xem phim
+
+- **Yêu cầu:** trên laptop (ảnh người dùng, màn rộng ~1900 px) các dòng F / A / M còn sát nhau; cần giãn ra. Người dùng nhắc ghi lại: app cũng được dùng trên máy tính, không chỉ điện thoại.
+- **Cách sửa:** `.cinema-line` có khoảng đệm dọc `0.8em` cho điện thoại; thêm `@media (min-width: 900px) and (hover: hover)` đặt `1.25em`. Phần vừa khít chữ (`--cinema-scale`) và vị trí câu đang phát đo theo chiều cao thật nên tự theo, không cần sửa thêm.
+- **Bài học:** cỡ chữ bị chặn trên (42 px) còn màn thì rộng, nên trên máy tính khoảng cách tính theo `em` trông chặt hơn. Mỗi lần chỉnh giao diện phải nghĩ cả hai: điện thoại dọc/ngang và laptop; kiểm bằng ảnh chụp cả khung ~390 px và ~1900 px.
