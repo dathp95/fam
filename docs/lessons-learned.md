@@ -366,3 +366,5 @@ Cách làm và các bẫy gặp phải:
 - **Cách làm:** từ yêu thích nằm chung trong `Favorites.words` (chữ thường, tối đa 5.000), nên tự được lưu trong `fam.favorites` và tự vào bản sao lưu tiến độ; `toggleWord` bật/tắt. Hàng cố định ở đầu gồm kính lúp và nút sao lọc (đứng cạnh nhau, ô gõ mở ra bên phải). Lọc sao kết hợp với ô tìm; không có từ nào được gắn sao thì hiện câu hướng dẫn thay vì "không tìm thấy".
 - **Kiểm:** 1 test mới cho `toggleWord`, các test cũ cập nhật thêm `words: []`; Chrome không đầu: lọc khi chưa có sao hiện câu hướng dẫn, gắn sao lưu `{"words":["a bit"]}`, lọc ra 1 từ, ảnh chụp đủ loa | i | sao. Chưa thử iPhone.
 - **Bài học:** khi thêm trường vào kiểu dữ liệu đã lưu và sao lưu, cho trường đó luôn có mặt (mảng rỗng) và đọc được bản cũ không có nó, rồi sửa các test so sánh nguyên khối.
+
+- **Đổi chỗ nút ở tab Từ vựng:** hàng cố định ở đầu nay là ngôi sao yêu thích | kính lúp | ô gõ (trước là kính lúp | sao). Chỉ đổi thứ tự trong `Words.tsx`, không đổi hành vi.

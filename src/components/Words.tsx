@@ -41,6 +41,18 @@ export function Words({ lessons, onOpenLesson, starred, onStar }: { lessons: Sta
       <div className="words-search">
         <button
           className="btn chip icon-chip"
+          aria-pressed={starOnly}
+          aria-label={starOnly ? m.words.starOnAria : m.words.starOffAria}
+          title={starOnly ? m.tools.showAll : m.words.starOffAria}
+          onClick={() => {
+            setStarOnly(!starOnly)
+            setLimit(PAGE)
+          }}
+        >
+          <FavoriteIcon filled={starOnly} />
+        </button>
+        <button
+          className="btn chip icon-chip"
           aria-pressed={searchOpen}
           aria-expanded={searchOpen}
           aria-label={searchOpen ? m.tools.searchClose : m.tools.searchOpen}
@@ -52,18 +64,6 @@ export function Words({ lessons, onOpenLesson, starred, onStar }: { lessons: Sta
           }}
         >
           <SearchIcon />
-        </button>
-        <button
-          className="btn chip icon-chip"
-          aria-pressed={starOnly}
-          aria-label={starOnly ? m.words.starOnAria : m.words.starOffAria}
-          title={starOnly ? m.tools.showAll : m.words.starOffAria}
-          onClick={() => {
-            setStarOnly(!starOnly)
-            setLimit(PAGE)
-          }}
-        >
-          <FavoriteIcon filled={starOnly} />
         </button>
         {searchOpen && (
           <div className="searchbox">
