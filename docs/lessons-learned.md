@@ -359,3 +359,10 @@ Cách làm và các bẫy gặp phải:
 
 - **Chỉnh giao diện tab Từ vựng (đề xuất của người dùng):** (1) chỉ hiện biểu tượng kính lúp, bấm mới mở ô gõ; kéo xuống thì hàng kính lúp + ô gõ đứng yên ở đầu màn (`.words-search` dùng `position: sticky; top: 0` với nền che chữ cuộn bên dưới); đóng ô tìm thì xoá chữ đã gõ. (2) Mỗi từ có biểu tượng (i), bấm mới hiện danh sách các bài chứa từ (các bài xếp dọc, bấm để nghe); bỏ giới hạn 3 bài vì nay đã ẩn mặc định. Kiểm: Chrome không đầu, cuộn xuống 500 px thì hàng tìm kiếm ở y = 0. Bài học: danh sách dài thì công cụ tìm phải đứng yên; thông tin phụ (tên bài) nên ẩn sau một biểu tượng cho thẻ gọn.
 - **Lưu ý khi kiểm:** script chụp ảnh chạy từ thư mục dự án làm rơi `words.png` vào gốc dự án (đã chuyển đi, không commit); luôn ghi ảnh bằng đường dẫn tuyệt đối ngoài dự án.
+
+## Từ vựng yêu thích (ngôi sao) và bộ lọc yêu thích
+
+- **Yêu cầu:** mỗi từ có thêm ngôi sao sau biểu tượng loa và (i) (thứ tự loa | i | sao), và thêm nút lọc chỉ hiện từ yêu thích.
+- **Cách làm:** từ yêu thích nằm chung trong `Favorites.words` (chữ thường, tối đa 5.000), nên tự được lưu trong `fam.favorites` và tự vào bản sao lưu tiến độ; `toggleWord` bật/tắt. Hàng cố định ở đầu gồm kính lúp và nút sao lọc (đứng cạnh nhau, ô gõ mở ra bên phải). Lọc sao kết hợp với ô tìm; không có từ nào được gắn sao thì hiện câu hướng dẫn thay vì "không tìm thấy".
+- **Kiểm:** 1 test mới cho `toggleWord`, các test cũ cập nhật thêm `words: []`; Chrome không đầu: lọc khi chưa có sao hiện câu hướng dẫn, gắn sao lưu `{"words":["a bit"]}`, lọc ra 1 từ, ảnh chụp đủ loa | i | sao. Chưa thử iPhone.
+- **Bài học:** khi thêm trường vào kiểu dữ liệu đã lưu và sao lưu, cho trường đó luôn có mặt (mảng rỗng) và đọc được bản cũ không có nó, rồi sửa các test so sánh nguyên khối.

@@ -21,7 +21,7 @@ import type { Lesson, MediaLesson, StaticLesson } from '../lib/types.ts'
 import { matchesQuery } from '../lib/search.ts'
 import { Words } from './Words.tsx'
 import { loadVocabRead } from '../lib/vocabRead.ts'
-import { favoritesFirst, loadFavorites, saveFavorites, toggleFolder, toggleLesson, type Favorites } from '../lib/favorites.ts'
+import { favoritesFirst, loadFavorites, saveFavorites, toggleFolder, toggleLesson, toggleWord, type Favorites } from '../lib/favorites.ts'
 import { BackIcon, BookIcon, DownloadIcon, ChevronIcon, FavoriteIcon, InfoIcon, InProgressIcon, LinkIcon, SettingsIcon, SortIcon, SearchIcon, VisibilityIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PencilIcon, UnlockIcon } from './icons.tsx'
 
 interface Props {
@@ -680,7 +680,7 @@ export function Home({
           <>
             {catalog === null && <p className="status">{m.home.loading}</p>}
             {catalog?.error && <p className="muted">{m.home.loadError}</p>}
-            {catalog && !catalog.error && <Words lessons={openLessons(catalog.lessons, catalog.folders, unlocked)} onOpenLesson={onListen} />}
+            {catalog && !catalog.error && <Words lessons={openLessons(catalog.lessons, catalog.folders, unlocked)} onOpenLesson={onListen} starred={favorites.words} onStar={(w) => changeFavorites(toggleWord(favorites, w))} />}
           </>
         )}
 

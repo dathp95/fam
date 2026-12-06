@@ -3,22 +3,25 @@ import { useLang } from '../hooks/useLang.ts'
 import { speak, stopSpeaking, ttsSupported } from '../lib/tts.ts'
 import { collectVocab, filterVocab } from '../lib/vocabIndex.ts'
 import type { StaticLesson } from '../lib/types.ts'
-import { InfoIcon, SearchIcon, SpeakerIcon, XIcon } from './icons.tsx'
+import { FavoriteIcon, InfoIcon, SearchIcon, SpeakerIcon, XIcon } from './icons.tsx'
 
 const PAGE = 50
 
 /** The Từ vựng tab: the words of every open lesson in one list, with a filter and the device voice reading a word aloud. */
-export function Words({ lessons, onOpenLesson }: { lessons: StaticLesson[]; onOpenLesson: (lesson: StaticLesson) => void }) {
+export function Words({ lessons, onOpenLesson, starred, onStar }: { lessons: StaticLesson[]; onOpenLesson: (lesson: StaticLesson) => void; starred: readonly string[]; onStar: (word: string) => void }) {
   const { m } = useLang()
   const [query, setQuery] = useState('')
   const [limit, setLimit] = useState(PAGE)
   const [speaking, setSpeaking] = useState<string | null>(null)
   /** Only the magnifier shows until it is tapped; then the search box opens beside it. */
   const [searchOpen, setSearchOpen] = useState(false)
+  /** Only the starred words. */
+  const [starOnly, setStarOnly] = useState(false)
   /** Words whose lessons are shown (the (i) button of the card). */
   const [infoOpen, setInfoOpen] = useState<ReadonlySet<string>>(new Set())
   const entries = useMemo(() => collectVocab(lessons), [lessons])
-  const found = useMemo(() => filterVocab(entries, query), [entries, query])
+  const starSet = useMemo(() => new Set(starred), [starred])
+  const found = useMemo(() => filterVocab(entries, query).filter((e) => !starOnly || starSet.has(e.word.toLowerCase())), [entries, query, starOnly, starSet])
   const canSpeak = ttsSupported()
 
   useEffect(() => stopSpeaking, [])
@@ -50,6 +53,18 @@ export function Words({ lessons, onOpenLesson }: { lessons: StaticLesson[]; onOp
         >
           <SearchIcon />
         </button>
+        <button
+          className="btn chip icon-chip"
+          aria-pressed={starOnly}
+          aria-label={starOnly ? m.words.starOnAria : m.words.starOffAria}
+          title={starOnly ? m.tools.showAll : m.words.starOffAria}
+          onClick={() => {
+            setStarOnly(!starOnly)
+            setLimit(PAGE)
+          }}
+        >
+          <FavoriteIcon filled={starOnly} />
+        </button>
         {searchOpen && (
           <div className="searchbox">
             <SearchIcon size={18} />
@@ -76,7 +91,7 @@ export function Words({ lessons, onOpenLesson }: { lessons: StaticLesson[]; onOp
         )}
       </div>
       <p className="muted words-count" role="status">
-        {entries.length === 0 ? m.words.empty : found.length === 0 ? m.words.none : m.words.count(found.length)}
+        {entries.length === 0 ? m.words.empty : found.length === 0 ? (starOnly && query === '' ? m.words.noStars : m.words.none) : m.words.count(found.length)}
       </p>
       <ul className="words-list">
         {found.slice(0, limit).map((e) => (
@@ -109,6 +124,15 @@ export function Words({ lessons, onOpenLesson }: { lessons: StaticLesson[]; onOp
                 }
               >
                 <InfoIcon size={18} />
+              </button>
+              <button
+                className="fav-mini words-star"
+                aria-pressed={starSet.has(e.word.toLowerCase())}
+                aria-label={m.words.star(starSet.has(e.word.toLowerCase()), e.word)}
+                title={m.words.star(starSet.has(e.word.toLowerCase()), e.word)}
+                onClick={() => onStar(e.word)}
+              >
+                <FavoriteIcon size={18} filled={starSet.has(e.word.toLowerCase())} />
               </button>
             </div>
             <p className="words-meaning">{e.meanings.join(' · ')}</p>

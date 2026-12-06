@@ -574,3 +574,4 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .words-info:not(.alone) { margin-left: 0; }
 .words-info.alone { margin-left: auto; }
 .words-info[aria-expanded='true'] { color: var(--accent); }
+.words-star[aria-pressed='true'] { color: var(--xp); }

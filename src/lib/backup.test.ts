@@ -137,7 +137,7 @@ describe('parseBackup: sanitises the progress', () => {
 
 describe('backup extras (favourites, opened folders, listening options, dictations, theme)', () => {
   const extras = {
-    favorites: { folders: ['IELTS'], lessons: ['a', 'b'] },
+    favorites: { folders: ['IELTS'], lessons: ['a', 'b'], words: ['hello'] },
     unlockedFolders: ['Lubi'],
     listenPrefs: { showText: false, showSub: true, subLang: 'vi', rate: 1.5, shadowFactor: 2, repeat: 'all', shuffle: true },
     dictations: { a: { next: 2, scores: [80, 90], at: 5 } },
@@ -174,7 +174,7 @@ describe('backup extras (favourites, opened folders, listening options, dictatio
     )
     expect(r.ok).toBe(true)
     if (!r.ok) return
-    expect(r.extras?.favorites).toEqual({ folders: ['x'], lessons: [] })
+    expect(r.extras?.favorites).toEqual({ folders: ['x'], lessons: [], words: [] })
     expect(r.extras?.unlockedFolders).toEqual(['ok'])
     expect(r.extras?.listenPrefs?.rate).toBe(1)
     expect(r.extras?.listenPrefs?.repeat).toBe('off')
