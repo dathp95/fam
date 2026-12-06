@@ -204,6 +204,15 @@ export const LightbulbIcon = ({ size }: IconProps) => (
   </LineIcon>
 )
 
+/** A subtitle box with two text lines: show the English sentence. */
+export const SubtitleIcon = ({ size }: IconProps) => (
+  <LineIcon size={size}>
+    <rect x="3" y="5" width="18" height="14" rx="2.5" />
+    <path d="M7 10h6" />
+    <path d="M7 14h10" />
+  </LineIcon>
+)
+
 /** Three bars that dance: something is playing now (the animation is in the CSS, `.playing-bars`). */
 export const PlayingIcon = ({ size = 24 }: IconProps) => (
   <svg className="playing-bars" width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">

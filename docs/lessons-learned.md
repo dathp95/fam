@@ -336,3 +336,9 @@ Cách làm và các bẫy gặp phải:
 - **Yêu cầu:** trên laptop (ảnh người dùng, màn rộng ~1900 px) các dòng F / A / M còn sát nhau; cần giãn ra. Người dùng nhắc ghi lại: app cũng được dùng trên máy tính, không chỉ điện thoại.
 - **Cách sửa:** `.cinema-line` có khoảng đệm dọc `0.8em` cho điện thoại; thêm `@media (min-width: 900px) and (hover: hover)` đặt `1.25em`. Phần vừa khít chữ (`--cinema-scale`) và vị trí câu đang phát đo theo chiều cao thật nên tự theo, không cần sửa thêm.
 - **Bài học:** cỡ chữ bị chặn trên (42 px) còn màn thì rộng, nên trên máy tính khoảng cách tính theo `em` trông chặt hơn. Mỗi lần chỉnh giao diện phải nghĩ cả hai: điện thoại dọc/ngang và laptop; kiểm bằng ảnh chụp cả khung ~390 px và ~1900 px.
+
+## Luyện viết: biểu tượng phụ đề EN cạnh biểu tượng gợi ý
+
+- **Yêu cầu:** thêm nút "hiện câu tiếng Anh" đứng cạnh bóng đèn gợi ý (thứ tự: phụ đề | bóng đèn). Bấm thì đáp án EN hiện ở vùng trống phía trên; kiểm tra xong thì vùng đó hiện điểm và đáp án như cũ. Bấm Tiếp sang câu mới thì vùng đó hiện bản EN của câu trước. Mình hỏi lại một điều chưa rõ, người dùng chọn: **chỉ hiện khi nút đang bật**.
+- **Cách làm:** `enMode` = `off` | `current` | `previous`. Bấm nút: tắt ↔ `current` (đáp án câu đang làm). Bấm Tiếp khi đang bật thì chuyển sang `previous` (lưu `previousText`), giữ bật cho tới khi bấm lại. Vùng trống (`practice-stage`) ưu tiên kết quả sau khi kiểm tra, rồi mới tới dòng EN. Câu trước hiện nhạt hơn đáp án.
+- **Bài học:** yêu cầu có hai nghĩa ("hiện đáp án câu này" và "hiện câu trước") thì hỏi một câu để chốt trước khi viết, thay vì đoán.

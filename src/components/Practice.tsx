@@ -18,7 +18,7 @@ import { formatShortcut, loadShortcut, matchesShortcut } from '../lib/shortcut.t
 import type { Progress } from '../lib/progress.ts'
 import { speak, stopSpeaking } from '../lib/tts.ts'
 import type { Lesson, PlaybackSource } from '../lib/types.ts'
-import { ArrowRightIcon, CheckAllIcon, CheckIcon, LightbulbIcon, PlayIcon, PlayingIcon, SkipNextIcon, SpeakerIcon, UndoIcon } from './icons.tsx'
+import { ArrowRightIcon, CheckAllIcon, CheckIcon, LightbulbIcon, PlayIcon, PlayingIcon, SkipNextIcon, SpeakerIcon, SubtitleIcon, UndoIcon } from './icons.tsx'
 import { ProgressStats } from './ProgressStats.tsx'
 
 interface Props {
@@ -86,6 +86,9 @@ export function Practice({
   // The shortcut (default Alt+R, or one saved earlier) is no longer editable on this screen.
   const [shortcut] = useState(loadShortcut)
   const [menuOpen, setMenuOpen] = useState(false)
+  /** The English text in the empty space: off, the sentence being typed ("current"), or the one just finished ("previous"). */
+  const [enMode, setEnMode] = useState<'off' | 'current' | 'previous'>('off')
+  const [previousText, setPreviousText] = useState('')
 
   const n = lesson.sentences.length
   const sentence = lesson.sentences[i]
@@ -168,6 +171,8 @@ export function Practice({
     stopAll()
     if (i + 1 < n) {
       onSave?.(t.scores)
+      setPreviousText(sentence.text)
+      setEnMode((mode) => (mode === 'off' ? 'off' : 'previous'))
       setI(i + 1)
       setShown(null)
       setSkipped(false)
@@ -287,6 +292,10 @@ export function Practice({
         ))}
       </div>
     </div>
+    ) : enMode !== 'off' ? (
+    <p className={`practice-en${enMode === 'previous' ? ' previous' : ''}`} aria-label={enMode === 'previous' ? m.practice.previousEn : m.practice.showEn}>
+      {enMode === 'previous' ? previousText : sentence.text}
+    </p>
     ) : null
 
   return (
@@ -365,6 +374,15 @@ export function Practice({
             aria-label={m.practice.speedAria(speedLabel(speed))}
           >
             {speedLabel(speed)}
+          </button>
+          <button
+            className="btn hint-btn icon sub-btn"
+            onClick={() => setEnMode((mode) => (mode === 'off' ? 'current' : 'off'))}
+            aria-pressed={enMode !== 'off'}
+            aria-label={m.practice.showEn}
+            title={m.practice.showEn}
+          >
+            <SubtitleIcon />
           </button>
           <button
             className="btn hint-btn icon"

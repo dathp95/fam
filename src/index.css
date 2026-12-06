@@ -543,3 +543,10 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 @media (min-width: 900px) and (hover: hover) {
   .cinema-line { padding: 1.25em 0; }
 }
+
+/* Subtitle toggle beside the hint (pair on the right), and the English text shown in the empty stage */
+.practice .hint-btn.sub-btn { margin-left: auto; margin-right: -4px; }
+.practice .hint-btn.sub-btn + .hint-btn { margin-left: 0; }
+.practice .hint-btn.sub-btn[aria-pressed='true'] { color: var(--accent); }
+.practice-en { margin: 0; padding: 0 8px; text-align: center; font-size: 1.15rem; line-height: 1.5; font-weight: 600; color: var(--ink); overflow: auto; max-height: 100%; }
+.practice-en.previous { color: var(--muted); font-weight: 500; }
