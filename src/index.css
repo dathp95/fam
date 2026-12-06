@@ -554,3 +554,17 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .practice-en-list { width: 100%; max-height: 100%; overflow-y: auto; display: flex; flex-direction: column; gap: 0.6em; padding: 4px 8px; text-align: center; }
 .practice-en-list p { margin: 0; font-size: 1.05rem; line-height: 1.45; color: var(--muted); opacity: 0.7; }
 .practice-en-list p.last { opacity: 1; font-weight: 600; }
+
+/* Từ vựng tab: the filter, the count and one card per word */
+.words-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.words-item { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; }
+.words-head { display: flex; align-items: center; gap: 8px; }
+.words-word { font-size: 1.1rem; }
+.words-ipa { font-size: 14px; }
+.words-say { margin-left: auto; }
+.words-say[aria-pressed='true'] { color: var(--accent); }
+.words-item p { margin: 0; line-height: 1.4; }
+.words-example { font-size: 14px; font-style: italic; }
+.words-lessons { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; font-size: 13px; }
+.words-lessons .btn.link { min-height: 0; padding: 2px 0; font-size: 13px; }
+.words-count { margin: 0; font-size: 14px; }

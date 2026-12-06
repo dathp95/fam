@@ -19,6 +19,7 @@ import { PASS_SCORE, type LessonDone, type ListenInfo, type Progress } from '../
 import { LESSON_SOURCES, referenceOf, type LessonSourceId } from '../lib/sources.ts'
 import type { Lesson, MediaLesson, StaticLesson } from '../lib/types.ts'
 import { matchesQuery } from '../lib/search.ts'
+import { Words } from './Words.tsx'
 import { loadVocabRead } from '../lib/vocabRead.ts'
 import { favoritesFirst, loadFavorites, saveFavorites, toggleFolder, toggleLesson, type Favorites } from '../lib/favorites.ts'
 import { BackIcon, BookIcon, DownloadIcon, ChevronIcon, FavoriteIcon, InfoIcon, InProgressIcon, LinkIcon, SettingsIcon, SortIcon, SearchIcon, VisibilityIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PencilIcon, UnlockIcon } from './icons.tsx'
@@ -675,6 +676,14 @@ export function Home({
           </>
         )}
 
+        {tab === 'words' && (
+          <>
+            {catalog === null && <p className="status">{m.home.loading}</p>}
+            {catalog?.error && <p className="muted">{m.home.loadError}</p>}
+            {catalog && !catalog.error && <Words lessons={openLessons(catalog.lessons, catalog.folders, unlocked)} onOpenLesson={onListen} />}
+          </>
+        )}
+
         {tab === 'recent' && (
           <>
             {recent.length > 1 && (
@@ -1120,5 +1129,5 @@ function AttemptSquares({ scores }: { scores: number[] }) {
 
 /** The tab icons of the listening app (the full name is the tab's aria-label). */
 function TabIcon({ id }: { id: HomeTab }) {
-  return id === 'recent' ? <HistoryIcon /> : id === 'menu' ? <MenuIcon /> : <HeadphonesIcon />
+  return id === 'recent' ? <HistoryIcon /> : id === 'menu' ? <MenuIcon /> : id === 'words' ? <BookIcon /> : <HeadphonesIcon />
 }

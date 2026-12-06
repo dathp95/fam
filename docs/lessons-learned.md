@@ -348,3 +348,11 @@ Cách làm và các bẫy gặp phải:
 - **Sửa lần 2:** vào lại bài đang làm dở (câu 4/12) rồi bật phụ đề thì thấy đáp án câu đang gõ, người dùng muốn thấy các câu trước. Nguyên nhân: lần bấm đầu luôn vào chế độ `current`. Nay bấm theo vòng: tắt → các câu trước (nếu đã có câu trước) → đáp án câu đang gõ → tắt; ở câu đầu tiên: tắt → đáp án → tắt. Bài học: trạng thái bắt đầu của một nút phải đúng với cả lúc vào giữa chừng, không chỉ lúc làm từ câu đầu.
 
 - **Gỡ chế độ đáp án câu đang gõ:** người dùng nói nút phụ đề chỉ để xem các câu trước, không bao giờ để xem đáp án câu đang gõ (mình đã thêm bước đó vì hiểu nhầm yêu cầu đầu và còn giữ lại ở lần sửa 2). Nay chỉ còn bật/tắt (`showDone`): bật thì hiện các câu đã làm; ở câu đầu tiên chưa có câu nào nên vùng trống để trống. Bài học: khi người dùng mô tả hai trạng thái và tôi thêm trạng thái thứ ba "cho đủ", dễ làm lộ đáp án; chỉ làm đúng điều được nói.
+
+## Tab Từ vựng (tổng hợp từ vựng của các bài)
+
+- **Yêu cầu:** thêm một tab thứ tư (biểu tượng quyển sách) gom từ vựng của mọi bài đang mở, có thanh lọc để tìm và nút nghe phát âm từ.
+- **Cách làm:** `src/lib/vocabIndex.ts` (`collectVocab` gom theo từ, không phân biệt hoa thường; từ trùng ở nhiều bài thành một dòng, gộp nghĩa khác nhau, tối đa 2 ví dụ, danh sách bài chứa từ; `filterVocab` tìm theo từ hoặc nghĩa, bỏ dấu). `src/components/Words.tsx`: ô tìm, đếm, thẻ từng từ, hiện 50 từ một lần với nút "Hiện thêm" (khoảng 6.600 từ khác nhau), bấm tên bài thì vào nghe. Phát âm dùng giọng của máy (`speechSynthesis`, `en-US`) qua `lib/tts.ts`; không có giọng thì ẩn nút loa. Chỉ lấy từ của các thư mục đã mở.
+- **Sửa khi kiểm:** ban đầu ô tìm cũng khớp tên bài, nên gõ "routine" ra cả "balance" (vì bài của nó tên "Daily Routine"). Bỏ tên bài khỏi điều kiện tìm; có test.
+- **Kiểm:** Chrome không đầu 390×800: 6.657 từ, gõ "routine" còn 33 từ, ảnh chụp thẻ từ đẹp. Chưa thử nghe phát âm (không có loa trong môi trường kiểm) và chưa thử iPhone.
+- **Bài học:** ô tìm trong danh sách phải chỉ khớp những gì người dùng nghĩ mình đang tìm; kiểm bằng một từ thật trên dữ liệu thật mới thấy kết quả lạc.

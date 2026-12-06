@@ -4,7 +4,7 @@ import { groupStaticLessons } from './lessonGroups.ts'
 import type { ListenInfo } from './progress.ts'
 import type { StaticLesson } from './types.ts'
 
-export type HomeTab = 'learning' | 'lessons' | 'menu' | 'listen' | 'recent'
+export type HomeTab = 'learning' | 'lessons' | 'menu' | 'listen' | 'recent' | 'words'
 
 type TabDef = { id: HomeTab; label: string }
 
@@ -19,6 +19,7 @@ export const LISTEN_TABS: readonly TabDef[] = [
   { id: 'menu', label: 'Thư mục' },
   { id: 'listen', label: 'Nghe' },
   { id: 'recent', label: 'Gần đây' },
+  { id: 'words', label: 'Từ vựng' },
 ]
 
 export const tabsFor = (dictation: boolean): readonly TabDef[] => (dictation ? HOME_TABS : LISTEN_TABS)
