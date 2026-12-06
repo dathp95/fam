@@ -356,3 +356,6 @@ Cách làm và các bẫy gặp phải:
 - **Sửa khi kiểm:** ban đầu ô tìm cũng khớp tên bài, nên gõ "routine" ra cả "balance" (vì bài của nó tên "Daily Routine"). Bỏ tên bài khỏi điều kiện tìm; có test.
 - **Kiểm:** Chrome không đầu 390×800: 6.657 từ, gõ "routine" còn 33 từ, ảnh chụp thẻ từ đẹp. Chưa thử nghe phát âm (không có loa trong môi trường kiểm) và chưa thử iPhone.
 - **Bài học:** ô tìm trong danh sách phải chỉ khớp những gì người dùng nghĩ mình đang tìm; kiểm bằng một từ thật trên dữ liệu thật mới thấy kết quả lạc.
+
+- **Chỉnh giao diện tab Từ vựng (đề xuất của người dùng):** (1) chỉ hiện biểu tượng kính lúp, bấm mới mở ô gõ; kéo xuống thì hàng kính lúp + ô gõ đứng yên ở đầu màn (`.words-search` dùng `position: sticky; top: 0` với nền che chữ cuộn bên dưới); đóng ô tìm thì xoá chữ đã gõ. (2) Mỗi từ có biểu tượng (i), bấm mới hiện danh sách các bài chứa từ (các bài xếp dọc, bấm để nghe); bỏ giới hạn 3 bài vì nay đã ẩn mặc định. Kiểm: Chrome không đầu, cuộn xuống 500 px thì hàng tìm kiếm ở y = 0. Bài học: danh sách dài thì công cụ tìm phải đứng yên; thông tin phụ (tên bài) nên ẩn sau một biểu tượng cho thẻ gọn.
+- **Lưu ý khi kiểm:** script chụp ảnh chạy từ thư mục dự án làm rơi `words.png` vào gốc dự án (đã chuyển đi, không commit); luôn ghi ảnh bằng đường dẫn tuyệt đối ngoài dự án.

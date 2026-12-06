@@ -3,7 +3,7 @@ import { useLang } from '../hooks/useLang.ts'
 import { speak, stopSpeaking, ttsSupported } from '../lib/tts.ts'
 import { collectVocab, filterVocab } from '../lib/vocabIndex.ts'
 import type { StaticLesson } from '../lib/types.ts'
-import { SearchIcon, SpeakerIcon, XIcon } from './icons.tsx'
+import { InfoIcon, SearchIcon, SpeakerIcon, XIcon } from './icons.tsx'
 
 const PAGE = 50
 
@@ -13,6 +13,10 @@ export function Words({ lessons, onOpenLesson }: { lessons: StaticLesson[]; onOp
   const [query, setQuery] = useState('')
   const [limit, setLimit] = useState(PAGE)
   const [speaking, setSpeaking] = useState<string | null>(null)
+  /** Only the magnifier shows until it is tapped; then the search box opens beside it. */
+  const [searchOpen, setSearchOpen] = useState(false)
+  /** Words whose lessons are shown (the (i) button of the card). */
+  const [infoOpen, setInfoOpen] = useState<ReadonlySet<string>>(new Set())
   const entries = useMemo(() => collectVocab(lessons), [lessons])
   const found = useMemo(() => filterVocab(entries, query), [entries, query])
   const canSpeak = ttsSupported()
@@ -31,25 +35,44 @@ export function Words({ lessons, onOpenLesson }: { lessons: StaticLesson[]; onOp
 
   return (
     <div className="stack words">
-      <div className="searchbox">
-        <SearchIcon size={18} />
-        <input
-          type="search"
-          value={query}
-          onChange={(e) => {
-            setQuery(e.target.value)
+      <div className="words-search">
+        <button
+          className="btn chip icon-chip"
+          aria-pressed={searchOpen}
+          aria-expanded={searchOpen}
+          aria-label={searchOpen ? m.tools.searchClose : m.tools.searchOpen}
+          title={searchOpen ? m.tools.searchCloseTitle : m.tools.searchOpen}
+          onClick={() => {
+            setSearchOpen(!searchOpen)
+            setQuery('')
             setLimit(PAGE)
           }}
-          aria-label={m.words.searchLabel}
-          placeholder={m.words.searchPlaceholder}
-          autoComplete="off"
-          autoCapitalize="off"
-          spellCheck={false}
-        />
-        {query !== '' && (
-          <button type="button" className="fav-mini" aria-label={m.tools.searchClear} title={m.tools.searchClear} onClick={() => setQuery('')}>
-            <XIcon size={16} />
-          </button>
+        >
+          <SearchIcon />
+        </button>
+        {searchOpen && (
+          <div className="searchbox">
+            <SearchIcon size={18} />
+            <input
+              type="search"
+              autoFocus
+              value={query}
+              onChange={(e) => {
+                setQuery(e.target.value)
+                setLimit(PAGE)
+              }}
+              aria-label={m.words.searchLabel}
+              placeholder={m.words.searchPlaceholder}
+              autoComplete="off"
+              autoCapitalize="off"
+              spellCheck={false}
+            />
+            {query !== '' && (
+              <button type="button" className="fav-mini" aria-label={m.tools.searchClear} title={m.tools.searchClear} onClick={() => setQuery('')}>
+                <XIcon size={16} />
+              </button>
+            )}
+          </div>
         )}
       </div>
       <p className="muted words-count" role="status">
@@ -72,6 +95,21 @@ export function Words({ lessons, onOpenLesson }: { lessons: StaticLesson[]; onOp
                   <SpeakerIcon size={18} />
                 </button>
               )}
+              <button
+                className={`fav-mini words-info${canSpeak ? '' : ' alone'}`}
+                aria-expanded={infoOpen.has(e.word)}
+                aria-label={m.words.info(e.word)}
+                title={m.words.info(e.word)}
+                onClick={() =>
+                  setInfoOpen((set) => {
+                    const next = new Set(set)
+                    if (!next.delete(e.word)) next.add(e.word)
+                    return next
+                  })
+                }
+              >
+                <InfoIcon size={18} />
+              </button>
             </div>
             <p className="words-meaning">{e.meanings.join(' · ')}</p>
             {e.examples.map((x, k) => (
@@ -79,8 +117,9 @@ export function Words({ lessons, onOpenLesson }: { lessons: StaticLesson[]; onOp
                 {x}
               </p>
             ))}
+            {infoOpen.has(e.word) && (
             <p className="words-lessons">
-              {e.lessons.slice(0, 3).map((l) => {
+              {e.lessons.map((l) => {
                 const lesson = lessons.find((x) => x.id === l.id)
                 return lesson ? (
                   <button key={l.id} className="btn link" onClick={() => onOpenLesson(lesson)}>
@@ -88,8 +127,8 @@ export function Words({ lessons, onOpenLesson }: { lessons: StaticLesson[]; onOp
                   </button>
                 ) : null
               })}
-              {e.lessons.length > 3 && <span className="muted">{m.words.moreLessons(e.lessons.length - 3)}</span>}
             </p>
+            )}
           </li>
         ))}
       </ul>
