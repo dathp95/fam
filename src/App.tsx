@@ -380,7 +380,7 @@ File audio được chuyển vào inbox/lessons/done/, file của thư mục đ�
           onFolder={setHomeFolder}
         />
       )}
-      {view.name === 'vocab' && <Vocab lesson={view.lesson} onBack={goHome} onListen={() => void listen([view.lesson])} />}
+      {view.name === 'vocab' && <Vocab lesson={view.lesson} onBack={goHome} onListen={() => void listen([view.lesson])} onDictate={() => void dictate(view.lesson)} />}
       {view.name === 'listen' && (
         <Listen
           key={view.queue.map((l) => l.id).join('|')}

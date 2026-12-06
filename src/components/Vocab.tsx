@@ -3,14 +3,14 @@ import { useLang } from '../hooks/useLang.ts'
 import type { MediaLesson, StaticLesson } from '../lib/types.ts'
 import { loadVocabRead, saveVocabRead, withVocabRead } from '../lib/vocabRead.ts'
 import { loadFavorites, saveFavorites, toggleWord, type Favorites } from '../lib/favorites.ts'
-import { BackIcon, FavoriteIcon, HeadphonesIcon } from './icons.tsx'
+import { BackIcon, FavoriteIcon, HeadphonesIcon, PencilIcon } from './icons.tsx'
 
 /**
  * The vocabulary of a lesson on a screen of its own, to look through before listening. The headphones
  * button starts the lesson; back returns to the list. Scrolling to the end of the list marks the vocabulary
  * as read (the book button on the card turns green).
  */
-export function Vocab({ lesson, onBack, onListen }: { lesson: StaticLesson | MediaLesson; onBack: () => void; onListen: () => void }) {
+export function Vocab({ lesson, onBack, onListen, onDictate }: { lesson: StaticLesson | MediaLesson; onBack: () => void; onListen: () => void; onDictate: () => void }) {
   const { m } = useLang()
   const vocab = lesson.vocab ?? []
   // The same stars as the Từ vựng tab (Home reads them again when it comes back).
@@ -54,6 +54,9 @@ export function Vocab({ lesson, onBack, onListen }: { lesson: StaticLesson | Med
             {m.vocab.count(lesson.title, vocab.length)}
           </span>
         </div>
+        <button className="btn icon" onClick={onDictate} aria-label={`${m.listen.writing}: ${lesson.title}`} title={m.listen.writing}>
+          <PencilIcon />
+        </button>
         <button className="btn primary icon" onClick={onListen} aria-label={`${m.vocab.listen}: ${lesson.title}`} title={m.vocab.listen}>
           <HeadphonesIcon />
         </button>

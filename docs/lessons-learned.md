@@ -392,3 +392,5 @@ Cách làm và các bẫy gặp phải:
 - **Cách làm:** `Result` nhận `onListen` và `onVocab` (tuỳ chọn). Hàng nút (`.result-actions`, bốn nút đều nhau): làm lại (`UndoIcon`, nút chính) | nghe (`HeadphonesIcon`) | từ vựng (`BookIcon`) | trang chủ (`HomeIcon`, biểu tượng mới). `App` chỉ truyền `onListen` khi bài có âm thanh (không phải bài đọc bằng giọng máy `tts`), và `onVocab` khi bài có từ vựng, nên bài không có thì nút tự ẩn. Chữ chuyển thành `aria-label` và `title` (thêm `result.listen`, `result.vocab`).
 - **Kiểm:** bản build trong Chrome không đầu: chép hết bài bằng nút Bỏ qua tới màn kết quả; bài thử không có từ vựng nên chỉ có 3 nút (làm lại, nghe, trang chủ), bấm nút nghe mở màn nghe. Chưa chụp bài có từ vựng (4 nút) và chưa thử iPhone.
 - **Bài học:** nút điều hướng tới màn khác chỉ nên hiện khi màn đó có nội dung; chữ trong nút biểu tượng phải còn ở `aria-label` cho người đọc màn hình.
+
+- **Nút Writing ở màn Từ vựng của bài:** thêm nút bút (chép chính tả) đứng trước nút nghe ở đầu màn (Writing | Listening), dùng lại hàm `dictate` của `App` và chữ `listen.writing`. Bấm thì vào luyện viết đúng bài đang xem từ vựng.
