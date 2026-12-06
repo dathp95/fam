@@ -368,3 +368,5 @@ Cách làm và các bẫy gặp phải:
 - **Bài học:** khi thêm trường vào kiểu dữ liệu đã lưu và sao lưu, cho trường đó luôn có mặt (mảng rỗng) và đọc được bản cũ không có nó, rồi sửa các test so sánh nguyên khối.
 
 - **Đổi chỗ nút ở tab Từ vựng:** hàng cố định ở đầu nay là ngôi sao yêu thích | kính lúp | ô gõ (trước là kính lúp | sao). Chỉ đổi thứ tự trong `Words.tsx`, không đổi hành vi.
+
+- **Ngôi sao ở màn Từ vựng của từng bài:** thêm nút sao ở đầu mỗi từ EN; dùng chung `Favorites.words` (qua `toggleWord`, `saveFavorites`) với tab Từ vựng, nên sao ở đâu cũng đồng bộ: màn này đọc lại từ localStorage khi mở, còn Home được dựng lại khi quay về nên tab Từ vựng thấy ngay. Phiên âm lùi 30 px cho thẳng với chữ. Bài học: một dữ liệu hiện ở hai màn thì lưu một nơi duy nhất và để mỗi màn đọc lại khi mở.

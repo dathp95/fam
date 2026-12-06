@@ -1,8 +1,9 @@
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useLang } from '../hooks/useLang.ts'
 import type { MediaLesson, StaticLesson } from '../lib/types.ts'
 import { loadVocabRead, saveVocabRead, withVocabRead } from '../lib/vocabRead.ts'
-import { BackIcon, HeadphonesIcon } from './icons.tsx'
+import { loadFavorites, saveFavorites, toggleWord, type Favorites } from '../lib/favorites.ts'
+import { BackIcon, FavoriteIcon, HeadphonesIcon } from './icons.tsx'
 
 /**
  * The vocabulary of a lesson on a screen of its own, to look through before listening. The headphones
@@ -12,6 +13,13 @@ import { BackIcon, HeadphonesIcon } from './icons.tsx'
 export function Vocab({ lesson, onBack, onListen }: { lesson: StaticLesson | MediaLesson; onBack: () => void; onListen: () => void }) {
   const { m } = useLang()
   const vocab = lesson.vocab ?? []
+  // The same stars as the Từ vựng tab (Home reads them again when it comes back).
+  const [favorites, setFavorites] = useState<Favorites>(loadFavorites)
+  const star = (word: string) => {
+    const next = toggleWord(favorites, word)
+    setFavorites(next)
+    saveFavorites(next)
+  }
   const end = useRef<HTMLDivElement>(null)
   useEffect(() => {
     const el = end.current
@@ -56,7 +64,18 @@ export function Vocab({ lesson, onBack, onListen }: { lesson: StaticLesson | Med
           {vocab.map((v, i) => (
             <div key={i}>
               <dt>
-                {v.word}
+                <span className="vocab-wordrow">
+                  <button
+                    className="fav-mini"
+                    aria-pressed={favorites.words.includes(v.word.trim().toLowerCase())}
+                    aria-label={m.words.star(favorites.words.includes(v.word.trim().toLowerCase()), v.word)}
+                    title={m.words.star(favorites.words.includes(v.word.trim().toLowerCase()), v.word)}
+                    onClick={() => star(v.word)}
+                  >
+                    <FavoriteIcon size={18} filled={favorites.words.includes(v.word.trim().toLowerCase())} />
+                  </button>
+                  {v.word}
+                </span>
                 {v.ipa && <span className="ipa">{v.ipa}</span>}
               </dt>
               <dd>

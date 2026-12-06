@@ -575,3 +575,5 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .words-info.alone { margin-left: auto; }
 .words-info[aria-expanded='true'] { color: var(--accent); }
 .words-star[aria-pressed='true'] { color: var(--xp); }
+.card.vocab dt .vocab-wordrow { display: flex; align-items: center; gap: 6px; }
+.card.vocab dt .ipa { padding-left: 30px; }
