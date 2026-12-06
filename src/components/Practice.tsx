@@ -392,7 +392,7 @@ export function Practice({
           </button>
           <button
             className="btn hint-btn icon sub-btn"
-            onClick={() => setEnMode((mode) => (mode === 'off' ? 'current' : 'off'))}
+            onClick={() => setEnMode((mode) => (mode === 'off' ? (i > 0 ? 'previous' : 'current') : mode === 'previous' ? 'current' : 'off'))}
             aria-pressed={enMode !== 'off'}
             aria-label={m.practice.showEn}
             title={m.practice.showEn}

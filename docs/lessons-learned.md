@@ -344,3 +344,5 @@ Cách làm và các bẫy gặp phải:
 - **Bài học:** yêu cầu có hai nghĩa ("hiện đáp án câu này" và "hiện câu trước") thì hỏi một câu để chốt trước khi viết, thay vì đoán.
 
 - **Sửa lại (người dùng xem ảnh):** họ muốn hiện **tất cả các câu từ đầu tới câu vừa làm**, không chỉ câu trước. Mình đã hiểu thiếu chữ "các câu" ở yêu cầu đầu. Danh sách `practice-en-list` hiện các câu 1..i, câu mới nhất đậm nhất, tự cuộn xuống cuối; bỏ `previousText`. Bài học: câu "bản EN câu trước, cứ thế tiếp tục" có thể là dồn lại cả chuỗi, lần sau hỏi rõ "một câu hay cả danh sách".
+
+- **Sửa lần 2:** vào lại bài đang làm dở (câu 4/12) rồi bật phụ đề thì thấy đáp án câu đang gõ, người dùng muốn thấy các câu trước. Nguyên nhân: lần bấm đầu luôn vào chế độ `current`. Nay bấm theo vòng: tắt → các câu trước (nếu đã có câu trước) → đáp án câu đang gõ → tắt; ở câu đầu tiên: tắt → đáp án → tắt. Bài học: trạng thái bắt đầu của một nút phải đúng với cả lúc vào giữa chừng, không chỉ lúc làm từ câu đầu.
