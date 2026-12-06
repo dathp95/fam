@@ -88,7 +88,7 @@ export function Practice({
   const [menuOpen, setMenuOpen] = useState(false)
   /** The English text in the empty space: off, the sentence being typed ("current"), or the one just finished ("previous"). */
   const [enMode, setEnMode] = useState<'off' | 'current' | 'previous'>('off')
-  const [previousText, setPreviousText] = useState('')
+  const enListRef = useRef<HTMLDivElement>(null)
 
   const n = lesson.sentences.length
   const sentence = lesson.sentences[i]
@@ -171,7 +171,6 @@ export function Practice({
     stopAll()
     if (i + 1 < n) {
       onSave?.(t.scores)
-      setPreviousText(sentence.text)
       setEnMode((mode) => (mode === 'off' ? 'off' : 'previous'))
       setI(i + 1)
       setShown(null)
@@ -256,6 +255,12 @@ export function Practice({
     return () => document.removeEventListener('keydown', onKey)
   }, [menuOpen])
 
+  // The list of finished sentences stays scrolled to the newest one.
+  useLayoutEffect(() => {
+    const el = enListRef.current
+    if (el) el.scrollTop = el.scrollHeight
+  }, [i, enMode, shown])
+
   const hintLabel = m.practice.hint(HINT_PENALTY)
   const shortcutHint = m.practice.shortcut(formatShortcut(shortcut))
   const style = viewport
@@ -293,9 +298,19 @@ export function Practice({
       </div>
     </div>
     ) : enMode !== 'off' ? (
-    <p className={`practice-en${enMode === 'previous' ? ' previous' : ''}`} aria-label={enMode === 'previous' ? m.practice.previousEn : m.practice.showEn}>
-      {enMode === 'previous' ? previousText : sentence.text}
-    </p>
+    enMode === 'previous' && i > 0 ? (
+      <div ref={enListRef} className="practice-en-list" role="list" aria-label={m.practice.previousEn}>
+        {lesson.sentences.slice(0, i).map((s, k) => (
+          <p key={k} role="listitem" className={k === i - 1 ? 'last' : undefined}>
+            {s.text}
+          </p>
+        ))}
+      </div>
+    ) : (
+      <p className="practice-en" aria-label={m.practice.showEn}>
+        {sentence.text}
+      </p>
+    )
     ) : null
 
   return (

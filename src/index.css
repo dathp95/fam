@@ -549,4 +549,9 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .practice .hint-btn.sub-btn + .hint-btn { margin-left: 0; }
 .practice .hint-btn.sub-btn[aria-pressed='true'] { color: var(--accent); }
 .practice-en { margin: 0; padding: 0 8px; text-align: center; font-size: 1.15rem; line-height: 1.5; font-weight: 600; color: var(--ink); overflow: auto; max-height: 100%; }
-.practice-en.previous { color: var(--muted); font-weight: 500; }
+
+
+/* Finished sentences, from the first to the one just done; the newest is the brightest and the list stays scrolled to it */
+.practice-en-list { width: 100%; max-height: 100%; overflow-y: auto; display: flex; flex-direction: column; gap: 0.6em; padding: 4px 8px; text-align: center; }
+.practice-en-list p { margin: 0; font-size: 1.05rem; line-height: 1.45; color: var(--muted); opacity: 0.7; }
+.practice-en-list p.last { opacity: 1; font-weight: 600; }
