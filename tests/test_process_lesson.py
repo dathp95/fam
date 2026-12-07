@@ -456,6 +456,11 @@ class ValidateLessonTests(unittest.TestCase):
             with self.subTest(source=bad):
                 self.assertTrue(self.errors(source=bad))
 
+    def test_source_link_may_be_empty_but_must_be_a_string(self):
+        self.assertEqual(self.errors(source={"name": "a", "url": "", "license": "l"}), [])
+        self.assertTrue(self.errors(source={"name": "a", "license": "l"}))
+        self.assertTrue(self.errors(source={"name": "a", "url": None, "license": "l"}))
+
     def test_order_must_be_a_positive_integer(self):
         for bad in (0, -1, 1.5, "2", True):
             with self.subTest(order=bad):

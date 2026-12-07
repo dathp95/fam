@@ -80,9 +80,10 @@ export function parseStaticLesson(raw: unknown): ParseResult<StaticLesson> {
   if (!level) return fail(`level phải là ${LEVELS.join(' hoặc ')}.`)
   if (!isRecord(raw.source)) return fail('thiếu source.')
   const name = text(raw.source.name)
-  const url = text(raw.source.url)
+  // The link may be empty (a lesson whose source has no page, like a third party's subtitles); it must still be a string.
+  const url = typeof raw.source.url === 'string' ? raw.source.url.trim() : null
   const license = text(raw.source.license)
-  if (!name || !url || !license) return fail('source cần đủ name, url và license.')
+  if (!name || url === null || !license) return fail('source cần đủ name và license, url là chuỗi (có thể để trống).')
 
   let folder: string | undefined
   if (raw.folder !== undefined) {
