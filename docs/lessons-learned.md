@@ -477,3 +477,5 @@ Cách làm và các bẫy gặp phải:
 - **Bài học:** muốn thống kê theo chiều nào thì phải lưu chiều đó từ sớm; thêm trường vào `Progress` thì phải sửa mọi nơi dựng `Progress` trong test.
 
 - **Màu 2 kỹ năng (chỉnh lại):** trước là xanh trộn 45% với nền nên nhìn gần như xám, dễ nhầm với ô "Chưa rõ kỹ năng". Nay dùng biến `--day-2`: nền sáng `#7cc79c` (xanh lá nhạt rõ, đối lập với xanh đậm `#1F6B45` của 3 kỹ năng); nền tối `#3f9467` (vì ở nền tối màu 3 kỹ năng là xanh sáng `#7CC79C`, nên 2 kỹ năng phải là xanh đậm hơn). Đã chụp cả hai chế độ ở 390px.
+
+- **Màu theo dải mẫu của người dùng (xanh kiểu biểu đồ đóng góp):** 2 kỹ năng `--day-2` = `#86e3a5` (xanh lá nhạt), 3 kỹ năng `--day-3` = `#16a34a` (xanh lá đậm), 1 kỹ năng vẫn cam, chưa rõ vẫn xám. Nền tối đảo cho đúng thứ tự sáng dần: 2 kỹ năng `#2f9e5b`, 3 kỹ năng `#4ade80`. Màu 3 kỹ năng không còn dùng màu chủ đạo (`--accent`) của app. Đã chụp sáng và tối ở 390px.

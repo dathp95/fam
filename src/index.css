@@ -16,21 +16,21 @@
   --bad: #b3261e; --bad-bg: #fbe3e1; --extra: #6a5a8a;
   --display: 'Sora', system-ui, sans-serif; --body: 'Source Sans 3', system-ui, sans-serif;
   --kind-listen: #257de0; --kind-write: #f47230; --kind-vocab: #6a4ce2;
-  --day-2: #7cc79c; /* two skills: a clear light green (the full green is the dark one) */
+  --day-2: #86e3a5; --day-3: #16a34a; /* two and three skills: a light and a deep green, like a contribution graph */
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
     --bad: #ff8f86; --bad-bg: #43211f; --extra: #b7a6dc;
     --kind-listen: #338ced; --kind-write: #e76624; --kind-vocab: #9887ef;
-    --day-2: #3f9467; /* dark theme: the full green is the light one, so two skills are the darker */
+    --day-2: #2f9e5b; --day-3: #4ade80; /* dark theme: more skills = brighter */
     color-scheme: dark;
   }
 }
 :root[data-theme='dark'] {
   --bad: #ff8f86; --bad-bg: #43211f; --extra: #b7a6dc;
   --kind-listen: #338ced; --kind-write: #e76624; --kind-vocab: #9887ef;
-  --day-2: #3f9467;
+  --day-2: #2f9e5b; --day-3: #4ade80;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
@@ -586,7 +586,7 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .kind-vocab { background: var(--kind-vocab); }
 .day-strip { display: grid; grid-template-columns: repeat(30, 1fr); gap: 2px; }
 .day-strip i { display: block; height: 22px; border-radius: 3px; background: color-mix(in srgb, var(--ink) 10%, var(--card)); }
-.day-strip i.on, .day-legend i.on { background: var(--accent); }
+.day-strip i.on, .day-legend i.on { background: var(--day-3); }
 /* One skill: orange; two: light green; all three: the full green; an old day with no detail: neutral. */
 .day-strip i.s1, .day-legend i.s1 { background: var(--kind-write); }
 .day-strip i.s2, .day-legend i.s2 { background: var(--day-2); }
