@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { currentLesson, defaultTab, HOME_TABS, LISTEN_TABS, nextSort, orderedLessons, recentLessons, sortByLessonOrder, stepTab, tabsFor } from './homeTabs.ts'
+import { currentLesson, defaultTab, HOME_TABS, LISTEN_TABS, nextSort, orderedLessons, sortByLessonOrder, stepTab, tabsFor, unfinishedLessons } from './homeTabs.ts'
 import type { Level, StaticLesson } from './types.ts'
 
 const l = (id: string, level: Level, order?: number): StaticLesson => ({
@@ -78,22 +78,32 @@ describe('listening tabs', () => {
   })
 })
 
-describe('recentLessons', () => {
-  const lessons = [{ id: 'a' }, { id: 'b' }, { id: 'c' }, { id: 'd' }]
+describe('unfinishedLessons', () => {
+  const lessons = ['a', 'b', 'c', 'd', 'e'].map((id) => ({ id, sentences: [1, 2, 3] }))
   const listens = {
-    a: { count: 1, last: '2026-11-20T10:00:00.000Z' },
-    b: { count: 0, last: '2026-11-22T10:00:00.000Z', position: 30 },
-    c: { count: 3, last: '2026-11-21T10:00:00.000Z' },
-    gone: { count: 1, last: '2026-11-23T10:00:00.000Z' },
+    a: { count: 1, last: '2026-11-20T10:00:00.000Z' }, // finished: not listed
+    b: { count: 0, last: '2026-11-22T10:00:00.000Z', position: 30 }, // stopped part-way
+    c: { count: 3, last: '2026-11-21T10:00:00.000Z', position: 5 },
+    gone: { count: 0, last: '2026-11-23T10:00:00.000Z', position: 9 },
+  }
+  const at = (iso: string) => Date.parse(iso)
+  const dictations = {
+    d: { next: 1, scores: [80], at: at('2026-11-24T10:00:00.000Z') },
+    e: { next: 3, scores: [80, 90, 70], at: at('2026-11-25T10:00:00.000Z') }, // all sentences done: not unfinished
   }
 
-  it('lists listened lessons, newest first, skipping unknown ids and untouched lessons', () => {
-    expect(recentLessons(lessons, listens).map((l) => l.id)).toEqual(['b', 'c', 'a'])
+  it('lists listens and dictations stopped part-way, most recent first, skipping finished and unknown ids', () => {
+    expect(unfinishedLessons(lessons, listens, dictations).map((l) => l.id)).toEqual(['d', 'b', 'c'])
   })
 
-  it('is empty without listens and does not change the input', () => {
-    expect(recentLessons(lessons, {})).toEqual([])
-    expect(lessons.map((l) => l.id)).toEqual(['a', 'b', 'c', 'd'])
+  it('uses the later of the two when a lesson has both', () => {
+    const both = { b: { next: 1, scores: [60], at: at('2026-11-26T10:00:00.000Z') } }
+    expect(unfinishedLessons(lessons, listens, both).map((l) => l.id)).toEqual(['b', 'c'])
+  })
+
+  it('is empty without anything unfinished and does not change the input', () => {
+    expect(unfinishedLessons(lessons, { a: listens.a }, {})).toEqual([])
+    expect(lessons.map((l) => l.id)).toEqual(['a', 'b', 'c', 'd', 'e'])
   })
 })
 
@@ -123,10 +133,5 @@ describe('sorting by the place in the series', () => {
     expect(nextSort(null)).toBe('newest')
     expect(nextSort('newest')).toBe('oldest')
     expect(nextSort('oldest')).toBeNull()
-  })
-  it('recentLessons can list the least recently listened first', () => {
-    const listens = { a: { count: 1, last: '2026-01-02' }, b: { count: 1, last: '2026-01-03' }, c: { count: 1, last: '2026-01-01' } }
-    expect(recentLessons(L, listens as never, 'oldest').map((l) => l.id)).toEqual(['c', 'a', 'b'])
-    expect(recentLessons(L, listens as never).map((l) => l.id)).toEqual(['b', 'a', 'c'])
   })
 })

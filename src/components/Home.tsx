@@ -9,7 +9,7 @@ import { browserEnv } from '../lib/offline.ts'
 import { assetUrl } from '../lib/catalog.ts'
 import type { Messages } from '../lib/messages.ts'
 import type { LoadedCatalog } from '../lib/catalog.ts'
-import { currentLesson, defaultTab, nextSort, orderedLessons, recentLessons, sortByLessonOrder, stepTab, tabsFor, type HomeTab, type SortOrder } from '../lib/homeTabs.ts'
+import { currentLesson, defaultTab, nextSort, orderedLessons, sortByLessonOrder, stepTab, tabsFor, unfinishedLessons, type HomeTab, type SortOrder } from '../lib/homeTabs.ts'
 import { checkPassword, isClosed, unlockToken, listFolders, loadUnlocked, lessonsInFolder, openLessons, saveUnlocked } from '../lib/folders.ts'
 import { groupStaticLessons } from '../lib/lessonGroups.ts'
 import { formatDuration } from '../lib/listen.ts'
@@ -446,7 +446,8 @@ export function Home({
   const listenable: (StaticLesson | MediaLesson)[] = [...(dictation ? orderedLessons(catalog?.lessons ?? []) : levels.flatMap((g) => g.lessons)), ...shownMine]
   const canSearch = !dictation && catalog !== null && catalog.lessons.length > 3
   const listenSearch = searchUi(listenOpen, query, setListenOpen, setQuery, m.tools)
-  const recent = recentLessons<StaticLesson | MediaLesson>([...openLessons(catalog?.lessons ?? [], defs, unlocked), ...userLessons], progress.listens)
+  // The Gần đây tab: only what was left half-done (a listen or a dictation stopped part-way).
+  const recent = unfinishedLessons<StaticLesson | MediaLesson>([...openLessons(catalog?.lessons ?? [], defs, unlocked), ...userLessons], progress.listens, dictations)
   // The Nghe tab and the Gần đây tab each have their own selection, like their own search.
   const listenSelect = selectUi(listenable, selecting, setSelecting, selected, setSelected, onListenMany, m.tools)
   const recentSelect = selectUi(recent, recentSelecting, setRecentSelecting, recentSelected, setRecentSelected, onListenMany, m.tools)

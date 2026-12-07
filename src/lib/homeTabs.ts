@@ -1,5 +1,6 @@
 /** The three tabs of the Home screen, and which lesson "Đang học" shows. */
 
+import { resumeDictation, type Dictations } from './dictate.ts'
 import { groupStaticLessons } from './lessonGroups.ts'
 import type { ListenInfo } from './progress.ts'
 import type { StaticLesson } from './types.ts'
@@ -29,18 +30,28 @@ export const tabsFor = (dictation: boolean): readonly TabDef[] => (dictation ? H
 export const defaultTab = (dictation: boolean): HomeTab => (dictation ? tabsFor(dictation)[0].id : 'listen')
 
 /**
- * Lessons the learner has listened to (fully or partly), most recent first. Ids without a lesson in
+ * The lessons left unfinished, most recently touched first: a listen stopped part-way (a saved position) or a
+ * dictation stopped part-way (a saved next sentence). A lesson finished since drops out. Ids without a lesson in
  * `lessons` (e.g. a lesson that was removed) are skipped.
  */
-export function recentLessons<L extends { id: string }>(
+export function unfinishedLessons<L extends { id: string; sentences: readonly unknown[] }>(
   lessons: L[],
   listens: Record<string, ListenInfo>,
-  order: SortOrder = 'newest',
+  dictations: Dictations,
 ): L[] {
-  const sign = order === 'newest' ? 1 : -1
+  const touched = (l: L): number | null => {
+    const info = Object.hasOwn(listens, l.id) ? listens[l.id] : undefined
+    const listenAt = info?.position !== undefined ? Date.parse(info.last) || 0 : null
+    const dictation = resumeDictation(dictations, l.id, l.sentences.length)
+    const dictationAt = dictation ? dictation.at : null
+    if (listenAt === null) return dictationAt
+    return dictationAt === null ? listenAt : Math.max(listenAt, dictationAt)
+  }
   return lessons
-    .filter((l) => Object.hasOwn(listens, l.id) && listens[l.id].last !== '')
-    .sort((a, b) => sign * listens[b.id].last.localeCompare(listens[a.id].last))
+    .map((l) => ({ l, at: touched(l) }))
+    .filter((x): x is { l: L; at: number } => x.at !== null)
+    .sort((a, b) => b.at - a.at)
+    .map((x) => x.l)
 }
 
 /** Sort order of a lesson list: the newest (the last lesson) or the oldest (the first lesson) first. */

@@ -510,3 +510,10 @@ Cách làm và các bẫy gặp phải:
 - **Yêu cầu:** sắp lại thanh tab theo thứ tự Gần đây, Danh sách thư mục, Nghe, Từ vựng, Thành tích.
 - **Cách làm:** đổi thứ tự trong `LISTEN_TABS` (`homeTabs.ts`); phím mũi tên trái/phải (`stepTab`) tự theo thứ tự mới. Cập nhật hai test (`LISTEN_TABS` và `stepTab`). Kiểm trong trình duyệt: các tab theo đúng thứ tự mới. 474 test qua.
 - **Giữ nguyên:** tab mở mặc định vẫn là Nghe (`defaultTab`), nay nằm ở vị trí thứ ba; nếu muốn mở thẳng Gần đây thì đổi `defaultTab`.
+
+## Tab "Gần đây": chỉ hiện bài làm dở
+
+- **Yêu cầu:** tab Gần đây chỉ hiện bài đang nghe dở hoặc viết dở.
+- **Cách làm:** hàm mới `unfinishedLessons` (`homeTabs.ts`) thay `recentLessons`: một bài hiện nếu có vị trí nghe đã lưu (`listens[id].position`) hoặc chép chính tả dở (`resumeDictation`: câu kế tiếp chưa tới hết bài); bài làm xong (nghe hết thì vị trí bị xoá, viết hết thì trạng thái dở bị xoá) tự biến khỏi tab. Xếp theo lần chạm gần nhất, lấy thời điểm muộn hơn nếu bài vừa nghe dở vừa viết dở. Bỏ `recentLessons` cùng test cũ (kể cả chiều "cũ nhất trước" không còn dùng); viết test mới (nghe dở, viết dở, cả hai, đã xong, id lạ). Đổi câu "tab trống" và hai câu hướng dẫn (vi/en) cho khớp.
+- **Hệ quả:** bài nghe hết rồi không còn ở Gần đây; muốn xem lại bài đã nghe thì vào Thành tích > Nghe. Lối tắt "tiếp tục nghe/viết" vẫn là nút trên thẻ bài trong tab.
+- **Kiểm:** build, 474 test qua (`--pool=vmForks`). Chưa kiểm bằng mắt trong trình duyệt tab Gần đây với dữ liệu nghe dở/viết dở.
