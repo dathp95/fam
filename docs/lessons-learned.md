@@ -522,3 +522,5 @@ Cách làm và các bẫy gặp phải:
 - **Lưu ý:** chép chính tả dở lưu từ bản cũ không có thời điểm (`at` = 0) sẽ không hiện ở tab này; chúng vẫn tiếp tục được từ tab khác.
 
 - **Dải 30 ngày thành 3 hàng:** lưới 10 cột x 3 hàng, đọc từ trái sang phải, trên xuống dưới (ngày cũ nhất ở góc trên trái, hôm nay ở góc dưới phải), khoảng cách 6px, mỗi ô hình vuông nhờ `aspect-ratio: 1` (không đặt chiều cao cố định nên vuông ở mọi bề rộng màn hình), bo góc 5px. Đã chụp ở 390px. Lưu ý: mẫu `?demo=days` lặp mỗi 5 ngày nên trên lưới 10 cột các cột trông thẳng hàng; dữ liệu thật thì không.
+
+- **Dải 30 ngày về lại một hàng, chỉnh cho điện thoại:** 30 cột một hàng, ô vuông (`aspect-ratio: 1`, chiều cao theo chiều rộng, thay cho chiều cao cố định 22px làm ô trước đây thành hình chữ nhật hẹp); khoảng cách 2px ở điện thoại để ô to nhất có thể, 4px từ 640px trở lên cho thoáng; bo góc 2px. Đã chụp ở 390px (ô khoảng 9px) và 1000px (ô khoảng 20px). Giới hạn: một hàng 30 ô trên màn 390px không thể to hơn khoảng 9-10px; nếu cần to hơn thì phải chia hàng (đã thử 3 hàng, người dùng chọn quay lại một hàng).

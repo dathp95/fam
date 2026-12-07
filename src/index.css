@@ -583,9 +583,11 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .kind-listen { background: var(--kind-listen); }
 .kind-write { background: var(--kind-write); }
 .kind-vocab { background: var(--kind-vocab); }
-/* 30 days as 3 rows of 10, oldest first (top left) and today last (bottom right); every cell a square. */
-.day-strip { display: grid; grid-template-columns: repeat(10, 1fr); gap: 6px; }
-.day-strip i { display: block; aspect-ratio: 1; border-radius: 5px; background: color-mix(in srgb, var(--ink) 10%, var(--card)); }
+/* 30 days in one row, oldest first and today last; every cell a square (height follows width). A phone gets a small gap
+   so the squares stay as large as they can; a wide screen gets more air. */
+.day-strip { display: grid; grid-template-columns: repeat(30, 1fr); gap: 2px; }
+@media (min-width: 640px) { .day-strip { gap: 4px; } }
+.day-strip i { display: block; aspect-ratio: 1; border-radius: 2px; background: color-mix(in srgb, var(--ink) 10%, var(--card)); }
 /* A day with all three skills is the deep green, a day with any study a lighter green, no study is grey. */
 .day-strip i.all, .day-legend i.all { background: var(--day-all); }
 .day-strip i.some, .day-legend i.some { background: var(--day-some); }
