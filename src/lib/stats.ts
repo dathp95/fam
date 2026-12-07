@@ -1,6 +1,6 @@
 /** Numbers for the Thống kê section of the Thành tích tab, worked out from the saved progress. Pure. */
 
-import { dayString, effectiveStreak, levelOf, type Progress } from './progress.ts'
+import { dayString, effectiveStreak, levelOf, SKILL, type Progress } from './progress.ts'
 
 export interface Stats {
   xp: number
@@ -50,11 +50,21 @@ export function computeStats(p: Progress, vocabRead: ReadonlySet<string>, now: D
   }
 }
 
-/** The last `n` days, oldest first and today last, each marked when the learner was active that day. */
-export function recentDays(p: Pick<Progress, 'days'>, n: number, now: Date = new Date()): { day: string; active: boolean }[] {
+export interface DayCell {
+  day: string
+  active: boolean
+  /** How many of the three skills (listen, write, vocabulary) were practised; null for an active day from before skills were recorded. */
+  skills: number | null
+}
+
+/** The last `n` days, oldest first and today last, each with how many skills were practised that day. */
+export function recentDays(p: Pick<Progress, 'days'> & Partial<Pick<Progress, 'skills'>>, n: number, now: Date = new Date()): DayCell[] {
   const active = new Set(p.days)
   return Array.from({ length: n }, (_, i) => {
     const day = daysAgo(now, n - 1 - i)
-    return { day, active: active.has(day) }
+    const bits = p.skills?.[day] ?? 0
+    const count = [SKILL.listen, SKILL.write, SKILL.vocab].filter((b) => bits & b).length
+    const isActive = active.has(day) || bits > 0
+    return { day, active: isActive, skills: bits > 0 ? count : isActive ? null : 0 }
   })
 }

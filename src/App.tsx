@@ -29,6 +29,7 @@ import {
   LISTEN_XP,
   loadProgress,
   recordAnswer,
+  recordVocab,
   recordAttempt,
   recordDictationDone,
   recordLessonDone,
@@ -395,7 +396,7 @@ File audio được chuyển vào inbox/lessons/done/, file của thư mục đ�
           onFolder={setHomeFolder}
         />
       )}
-      {view.name === 'vocab' && <Vocab lesson={view.lesson} onBack={() => goBack(view.from)} onListen={() => void listen([view.lesson], view)} onDictate={() => void dictate(view.lesson, view)} />}
+      {view.name === 'vocab' && <Vocab lesson={view.lesson} onBack={() => goBack(view.from)} onListen={() => void listen([view.lesson], view)} onDictate={() => void dictate(view.lesson, view)} onRead={() => setProgress((p) => recordVocab(p))} />}
       {view.name === 'listen' && (
         <Listen
           key={view.queue.map((l) => l.id).join('|')}

@@ -10,6 +10,7 @@ const sample = (): Progress => ({
   lessonsDone: { 'voa-l01-welcome': { best: 92, at: 1700000000000 } },
   listens: {},
   days: ['2026-11-13', '2026-11-14'],
+  skills: {},
   history: { 'voa-l01-welcome': [40, 75, 92] },
 })
 
@@ -100,6 +101,7 @@ describe('parseBackup: sanitises the progress', () => {
       history: { l1: [50, 77] },
       listens: {},
       days: [],
+      skills: {},
     })
     expect('junk' in r.progress).toBe(false)
   })

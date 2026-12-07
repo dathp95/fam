@@ -55,6 +55,7 @@ const vi = {
     stats: 'Thống kê',
     chartLessons: 'Bài đã học theo loại',
     chartDays: '30 ngày gần đây',
+    legend: { 3: '3 kỹ năng', 2: '2 kỹ năng', 1: '1 kỹ năng', unknown: 'Chưa rõ kỹ năng' },
     statLabels: {
       level: 'Cấp độ',
       xp: 'Tổng XP',
@@ -445,6 +446,7 @@ const en: typeof vi = {
     stats: 'Stats',
     chartLessons: 'Lessons done by kind',
     chartDays: 'Last 30 days',
+    legend: { 3: 'All 3 skills', 2: '2 skills', 1: '1 skill', unknown: 'Skills not recorded' },
     statLabels: {
       level: 'Level',
       xp: 'Total XP',

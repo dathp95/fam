@@ -34,12 +34,13 @@ describe('computeStats', () => {
 
 describe('recentDays', () => {
   it('lists the last days oldest first, today last, and marks the active ones', () => {
-    const r = recentDays({ days: ['2026-12-05', '2026-12-07', '2026-01-01'] }, 4, NOW)
+    const r = recentDays({ days: ['2026-12-05', '2026-12-07', '2026-01-01'], skills: { '2026-12-07': 7, '2026-12-06': 3, '2026-12-04': 4 } }, 4, NOW)
     expect(r).toEqual([
-      { day: '2026-12-04', active: false },
-      { day: '2026-12-05', active: true },
-      { day: '2026-12-06', active: false },
-      { day: '2026-12-07', active: true },
+      { day: '2026-12-04', active: true, skills: 1 },
+      { day: '2026-12-05', active: true, skills: null }, // active before skills were recorded
+      { day: '2026-12-06', active: true, skills: 2 },
+      { day: '2026-12-07', active: true, skills: 3 },
     ])
+    expect(recentDays({ days: [], skills: {} }, 1, NOW)).toEqual([{ day: '2026-12-07', active: false, skills: 0 }])
   })
 })

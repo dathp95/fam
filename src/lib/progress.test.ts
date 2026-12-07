@@ -13,6 +13,8 @@ import {
   recordLessonDone,
   recordDictationDone,
   recordListen,
+  recordVocab,
+  SKILL,
   recordPosition,
   resumePosition,
   parseProgress,
@@ -28,6 +30,7 @@ const progress = (over: Partial<Progress> = {}): Progress => ({
   history: {},
   listens: {},
   days: [],
+  skills: {},
   ...over,
 })
 
@@ -54,7 +57,7 @@ describe('recordAnswer', () => {
 
   it('starts a streak at 1 for a first answer', () => {
     expect(recordAnswer(progress(), 7, day(10))).toEqual(
-      progress({ xp: 7, streak: 1, last: '2026-06-10', sentences: 1, days: ['2026-06-10'] }),
+      progress({ xp: 7, streak: 1, last: '2026-06-10', sentences: 1, days: ['2026-06-10'], skills: { '2026-06-10': 2 } }),
     )
   })
 
@@ -382,5 +385,29 @@ describe('streak days', () => {
     expect(effectiveStreak(p, at('2026-11-21T08:00:00'))).toBe(5)
     expect(effectiveStreak(p, at('2026-11-22T08:00:00'))).toBe(0)
     expect(effectiveStreak({ streak: 0, last: '' }, at('2026-11-22T08:00:00'))).toBe(0)
+  })
+})
+
+describe('skills of a day', () => {
+  const day = (d: number) => new Date(2026, 5, d, 12, 0, 0)
+
+  it('adds the bit of each kind of study to the day, once each', () => {
+    let p = recordListen(progress(), 'a', day(10))
+    p = recordListen(p, 'b', day(10))
+    expect(p.skills).toEqual({ '2026-06-10': SKILL.listen })
+    p = recordAnswer(p, 5, day(10))
+    p = recordVocab(p, day(10))
+    expect(p.skills).toEqual({ '2026-06-10': SKILL.listen | SKILL.write | SKILL.vocab })
+    expect(p.days).toEqual(['2026-06-10'])
+  })
+
+  it('vocabulary alone counts as studying: the day and the streak', () => {
+    const p = recordVocab(progress(), day(10))
+    expect(p).toMatchObject({ streak: 1, last: '2026-06-10', days: ['2026-06-10'], skills: { '2026-06-10': SKILL.vocab } })
+  })
+
+  it('reads old data without skills and drops bad entries', () => {
+    expect(parseProgress({ xp: 1 }).skills).toEqual({})
+    expect(parseProgress({ skills: { '2026-06-10': 3, '2026-06-11': 9, bad: 1, '2026-06-12': 'x' } }).skills).toEqual({ '2026-06-10': 3 })
   })
 })

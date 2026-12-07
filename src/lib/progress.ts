@@ -21,7 +21,12 @@ export interface Progress {
   listens: Record<string, ListenInfo>
   /** Every day (YYYY-MM-DD, local) with activity, oldest first: the streak calendar. */
   days: string[]
+  /** What was practised each day: a sum of SKILL bits (days from before this was recorded have no entry). */
+  skills: Record<string, number>
 }
+
+/** The three kinds of study a day can hold; `skills[day]` is the sum of the bits. */
+export const SKILL = { listen: 1, write: 2, vocab: 4 } as const
 
 export interface ListenInfo {
   /** Times the lesson was listened to the end. */
@@ -52,6 +57,7 @@ const emptyProgress = (): Progress => ({
   history: {},
   listens: {},
   days: [],
+  skills: {},
 })
 
 /** Local calendar day as YYYY-MM-DD. */
@@ -107,6 +113,21 @@ function parseDays(raw: unknown): string[] {
   return [...days].sort().slice(-DAYS_LIMIT)
 }
 
+/** Well-formed day -> skill bits entries only (bits 1-7), the last DAYS_LIMIT days kept. */
+function parseSkills(raw: unknown): Record<string, number> {
+  if (!isRecord(raw)) return {}
+  const days = Object.keys(raw)
+    .filter((d) => DAY_RE.test(d))
+    .sort()
+    .slice(-DAYS_LIMIT)
+  const out: Record<string, number> = {}
+  for (const d of days) {
+    const v = raw[d]
+    if (typeof v === 'number' && Number.isInteger(v) && v >= 1 && v <= 7) out[d] = v
+  }
+  return out
+}
+
 /** Days for data saved before the calendar existed: the run of `streak` days that ends on `last`. */
 function legacyDays(streak: number, last: string): string[] {
   if (!DAY_RE.test(last) || !(streak > 0)) return []
@@ -131,6 +152,7 @@ export function parseProgress(raw: unknown): Progress {
     history: parseHistory(raw.history),
     listens: parseListens(raw.listens),
     days: Array.isArray(raw.days) ? parseDays(raw.days) : legacyDays(Number(raw.streak) || 0, typeof raw.last === 'string' ? raw.last : ''),
+    skills: parseSkills(raw.skills),
   }
 }
 
@@ -153,8 +175,8 @@ export function saveProgress(p: Progress): void {
 export const levelOf = (xp: number) => Math.floor(xp / XP_PER_LEVEL) + 1
 export const xpIntoLevel = (xp: number) => xp % XP_PER_LEVEL
 
-/** Streak and last day after activity at `now`: +1 on a new consecutive day, 1 after a gap. */
-function touchDay(p: Progress, now: Date): Pick<Progress, 'streak' | 'last' | 'days'> {
+/** Streak and last day after activity at `now` (of kind `skill`): +1 on a new consecutive day, 1 after a gap. */
+function touchDay(p: Progress, now: Date, skill: number): Pick<Progress, 'streak' | 'last' | 'days' | 'skills'> {
   const today = dayString(now)
   let streak = p.streak
   if (p.last !== today) {
@@ -162,7 +184,9 @@ function touchDay(p: Progress, now: Date): Pick<Progress, 'streak' | 'last' | 'd
     streak = p.last === yesterday ? p.streak + 1 : 1
   }
   const days = p.days.includes(today) ? p.days : [...p.days, today].slice(-DAYS_LIMIT)
-  return { streak, last: today, days }
+  const skills = { ...p.skills, [today]: (p.skills[today] ?? 0) | skill }
+  for (const d of Object.keys(skills).sort().slice(0, -DAYS_LIMIT)) delete skills[d]
+  return { streak, last: today, days, skills }
 }
 
 /**
@@ -177,7 +201,7 @@ export function effectiveStreak(p: Pick<Progress, 'streak' | 'last'>, now: Date 
 
 /** Returns the updated progress after answering one sentence. Pure. */
 export function recordAnswer(p: Progress, xp: number, now = new Date()): Progress {
-  return { ...p, ...touchDay(p, now), xp: p.xp + xp, sentences: p.sentences + 1 }
+  return { ...p, ...touchDay(p, now, SKILL.write), xp: p.xp + xp, sentences: p.sentences + 1 }
 }
 
 /**
@@ -188,7 +212,7 @@ export function recordListen(p: Progress, lessonId: string, now = new Date(), xp
   const before = Object.hasOwn(p.listens, lessonId) ? p.listens[lessonId].count : 0
   return {
     ...p,
-    ...touchDay(p, now),
+    ...touchDay(p, now, SKILL.listen),
     xp: p.xp + xp,
     listens: { ...p.listens, [lessonId]: { count: before + 1, last: now.toISOString() } },
   }
@@ -200,7 +224,12 @@ export function recordListen(p: Progress, lessonId: string, now = new Date(), xp
  */
 export function recordDictationDone(p: Progress, lessonId: string, avgScore: number, xp: number, sentenceCount: number, now = new Date()): Progress {
   const done = recordLessonDone(recordAttempt(p, lessonId, avgScore), lessonId, avgScore, now)
-  return { ...done, ...touchDay(done, now), xp: done.xp + xp, sentences: done.sentences + sentenceCount }
+  return { ...done, ...touchDay(done, now, SKILL.write), xp: done.xp + xp, sentences: done.sentences + sentenceCount }
+}
+
+/** The vocabulary of a lesson was read to the end: counts as studying today (streak, day and the vocabulary skill). Pure. */
+export function recordVocab(p: Progress, now = new Date()): Progress {
+  return { ...p, ...touchDay(p, now, SKILL.vocab) }
 }
 
 /**

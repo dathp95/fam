@@ -10,7 +10,7 @@ import { BackIcon, FavoriteIcon, HeadphonesIcon, PencilIcon } from './icons.tsx'
  * button starts the lesson; back returns to the list. Scrolling to the end of the list marks the vocabulary
  * as read (the book button on the card turns green).
  */
-export function Vocab({ lesson, onBack, onListen, onDictate }: { lesson: StaticLesson | MediaLesson; onBack: () => void; onListen: () => void; onDictate: () => void }) {
+export function Vocab({ lesson, onBack, onListen, onDictate, onRead }: { lesson: StaticLesson | MediaLesson; onBack: () => void; onListen: () => void; onDictate: () => void; onRead?: () => void }) {
   const { m } = useLang()
   const vocab = lesson.vocab ?? []
   // The same stars as the Từ vựng tab (Home reads them again when it comes back).
@@ -21,6 +21,10 @@ export function Vocab({ lesson, onBack, onListen, onDictate }: { lesson: StaticL
     saveFavorites(next)
   }
   const end = useRef<HTMLDivElement>(null)
+  const onReadRef = useRef(onRead)
+  useEffect(() => {
+    onReadRef.current = onRead
+  })
   useEffect(() => {
     const el = end.current
     if (!el || vocab.length === 0) return
@@ -28,6 +32,7 @@ export function Vocab({ lesson, onBack, onListen, onDictate }: { lesson: StaticL
       const ids = loadVocabRead()
       const next = withVocabRead(ids, lesson.id)
       if (next !== ids) saveVocabRead(next)
+      onReadRef.current?.() // the vocabulary counts as studied today
     }
     if (typeof IntersectionObserver === 'undefined') {
       seen()

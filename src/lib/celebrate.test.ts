@@ -11,6 +11,7 @@ const base = (over: Partial<Progress> = {}): Progress => ({
   history: {},
   listens: {},
   days: [],
+  skills: {},
   ...over,
 })
 

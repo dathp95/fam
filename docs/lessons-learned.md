@@ -467,3 +467,11 @@ Cách làm và các bẫy gặp phải:
 - **Kiểm:** build, ảnh chụp 390px. Lưu ý: biểu tượng của Nghe, Viết, Từ vựng trùng biểu tượng trên thẻ bài nên dễ nhận ra.
 
 - **Căn đều bốn nút Thành tích:** hàng nút dùng `justify-content: space-between` (bỏ `flex-wrap`, vì bốn nút biểu tượng luôn vừa một hàng), nên khoảng cách giữa các nút bằng nhau và nút đầu, nút cuối chạm hai mép. Đã kiểm ảnh 390px.
+
+## Thống kê: màu ô ngày theo số kỹ năng đã học
+
+- **Yêu cầu:** trong dải 30 ngày, ngày học đủ 3 kỹ năng là xanh đậm, 2 kỹ năng xanh nhạt, 1 kỹ năng màu cam.
+- **Vấn đề:** app chỉ lưu danh sách ngày có học, không lưu học loại gì, nên không thể tô như vậy chỉ với dữ liệu cũ. Đã thêm `Progress.skills` (ngày -> tổng các bit: nghe 1, viết 2, từ vựng 4), ghi bởi `touchDay` trong `recordListen` (nghe), `recordAnswer` và `recordDictationDone` (viết) và hàm mới `recordVocab` (từ vựng, gọi khi cuộn hết danh sách từ vựng của bài, qua prop `onRead` của `Vocab`). Dữ liệu cũ và bản sao lưu cũ đọc bình thường (`skills` mặc định rỗng, mục hỏng bị bỏ); bản sao lưu mới có `skills` vì sao lưu đi qua `parseProgress`.
+- **Quyết định mình tự chọn:** (1) đọc hết từ vựng nay tính là ngày có học (giữ chuỗi ngày, vào số ngày học); trước đây không tính. (2) Các ngày học trước khi có tính năng này không biết kỹ năng, hiện màu xám trung tính và chú thích "Chưa rõ kỹ năng" (chỉ hiện khi có ngày như vậy), không đoán là 1 kỹ năng. (3) Màu cam của ô 1 kỹ năng giống màu cam của thanh Viết theo yêu cầu "màu cam"; có chú thích bên dưới nên không nhầm.
+- **Kiểm:** 473 test qua (thêm test cho bit kỹ năng, từ vựng đếm là ngày học, dữ liệu cũ/hỏng, `recentDays`); ảnh chụp 390px với dữ liệu giả cho đủ 4 màu; trong trình duyệt mở từ vựng một bài, `fam.prog` có `skills`. Chưa thử iPhone, chưa xem chế độ tối.
+- **Bài học:** muốn thống kê theo chiều nào thì phải lưu chiều đó từ sớm; thêm trường vào `Progress` thì phải sửa mọi nơi dựng `Progress` trong test.
