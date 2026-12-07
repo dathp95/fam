@@ -459,3 +459,9 @@ Cách làm và các bẫy gặp phải:
 - **Thanh dài** tỉ lệ theo loại nhiều nhất trong ba loại (không phải theo tổng số bài): lúc đầu mình tính theo tổng 279 bài, các thanh chỉ còn một chấm nhỏ nên đổi lại.
 - **Giới hạn:** app chỉ lưu danh sách ngày học chứ không lưu loại hoạt động từng ngày, nên dải ngày chỉ dùng một màu chung, chưa tách theo loại. Muốn tách phải lưu thêm dữ liệu theo ngày.
 - **Kiểm:** build, 470 test qua (`--pool=vmForks`); ảnh chụp 390px bản build với dữ liệu giả. Chưa xem lại ảnh sau khi đổi cách tính độ dài thanh, chưa thử chế độ tối trên máy thật.
+
+## Thành tích: bốn mục chỉ còn biểu tượng
+
+- **Yêu cầu:** bỏ tên, chỉ để biểu tượng ở Thống kê | Nghe | Viết | Từ vựng.
+- **Cách làm:** nút dùng lớp `icon-chip` (tròn, như các nút biểu tượng khác); tên chuyển sang `aria-label` và `title` để người đọc màn hình và gợi ý khi rê chuột vẫn có chữ. Bốn nút nay chỉ chiếm nửa hàng nên hàng không còn cần xuống dòng ở màn hẹp.
+- **Kiểm:** build, ảnh chụp 390px. Lưu ý: biểu tượng của Nghe, Viết, Từ vựng trùng biểu tượng trên thẻ bài nên dễ nhận ra.

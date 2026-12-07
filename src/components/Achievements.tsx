@@ -83,8 +83,8 @@ export function Achievements({
     <div className="stack ach">
       <div className="row ach-tabs" role="group" aria-label={m.tabs.achievements}>
         {sections.map((s) => (
-          <button key={s.id} className="btn chip" aria-pressed={section === s.id} onClick={() => setSection(s.id)}>
-            {s.icon} {s.label}
+          <button key={s.id} className="btn chip icon-chip" aria-pressed={section === s.id} aria-label={s.label} title={s.label} onClick={() => setSection(s.id)}>
+            {s.icon}
           </button>
         ))}
       </div>
