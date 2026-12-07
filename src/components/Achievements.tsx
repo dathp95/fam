@@ -106,23 +106,19 @@ export function Achievements({
           <h3>{m.ach.chartDays}</h3>
           <div className="day-strip" role="img" aria-label={`${m.ach.chartDays}: ${stats.last30}/30`}>
             {days.map((d) => (
-              <i key={d.day} className={d.active ? `on s${d.skills ?? 'x'}` : ''} title={d.day} />
+              <i key={d.day} className={d.active ? (d.skills === 3 ? 'on all' : 'on some') : ''} title={d.day} />
             ))}
           </div>
           <ul className="day-legend">
             <li>
               <i /> {m.ach.legend.none}
             </li>
-            {([3, 2, 1] as const).map((n) => (
-              <li key={n}>
-                <i className={`on s${n}`} /> {m.ach.legend[n]}
-              </li>
-            ))}
-            {days.some((d) => d.skills === null) && (
-              <li>
-                <i className="on sx" /> {m.ach.legend.unknown}
-              </li>
-            )}
+            <li>
+              <i className="on some" /> {m.ach.legend.some}
+            </li>
+            <li>
+              <i className="on all" /> {m.ach.legend.all}
+            </li>
           </ul>
         </section>
       )}

@@ -487,3 +487,9 @@ Cách làm và các bẫy gặp phải:
 - **Sửa:** thêm ô "Không học" vào chú thích; ô "Có học, chưa rõ kỹ năng" đổi sang **sọc chéo** để khác hẳn màu nền chứ không chỉ khác độ sáng. Chú thích nay có đủ năm trạng thái: không học, 3, 2, 1 kỹ năng, chưa rõ (ô chưa rõ vẫn chỉ hiện khi dải có ngày như vậy).
 - **Để người dùng tự thử:** thêm `?demo=days` vào địa chỉ thì dải 30 ngày hiện một tháng mẫu lặp đủ năm trạng thái theo thứ tự (không học, 1, 2, 3, chưa rõ) và chú thích đầy đủ, không đụng dữ liệu thật (`sampleDays`, có test). Đã chụp sáng và tối ở 390px.
 - **Bài học:** chú thích phải liệt kê mọi màu có trên biểu đồ, kể cả màu nền "không có gì"; hai trạng thái khác nghĩa không được chỉ khác nhau độ sáng của cùng một màu.
+
+## Dải 30 ngày: chỉ còn ba trạng thái
+
+- **Yêu cầu (thay cho bản năm trạng thái):** học đủ 3 kỹ năng là xanh, có học là cam, không học là xám.
+- **Cách làm:** ô có `skills === 3` là xanh (`--day-all`), mọi ngày có học còn lại (1 hay 2 kỹ năng, và ngày cũ chưa ghi kỹ năng) là cam (`--day-some`), ngày không học là nền xám. Bỏ màu xanh nhạt, ô sọc chéo và chú thích tương ứng; chú thích còn ba ô: Không học, Có học, Học đủ 3 kỹ năng. Nền tối dùng xanh sáng `#4ade80` và cam `#e76624`. Dữ liệu kỹ năng theo ngày vẫn được ghi như trước, nên sau này muốn chia lại nhiều bậc chỉ cần đổi cách tô. `?demo=days` vẫn dùng được (nay lặp xám, cam, cam, xanh, cam).
+- **Kiểm:** build, 474 test qua (`--pool=vmForks`); ảnh chụp sáng và tối ở 390px.
