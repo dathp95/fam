@@ -504,3 +504,9 @@ Cách làm và các bẫy gặp phải:
 - **Bài học:** khi người dùng đã chọn một quy ước màu (đậm = nhiều hơn) thì giữ nguyên ở mọi giao diện, đừng tự đảo theo suy luận riêng cho nền tối; nếu thấy khó nhìn thì hỏi hoặc điều chỉnh độ tương phản chứ không đổi thứ tự.
 
 - **Bốn nút của Thành tích: gần nhau, hình vuông:** bỏ căn đều hai mép (`space-between`), nay xếp sát từ bên trái với khoảng cách 8px (`gap`), mỗi nút 44x44px (đủ chạm) và bo góc nhẹ 10px thay vì tròn. Đã chụp ở 390px.
+
+## Thứ tự tab trang chủ: Gần đây | Thư mục | Nghe | Từ vựng | Thành tích
+
+- **Yêu cầu:** sắp lại thanh tab theo thứ tự Gần đây, Danh sách thư mục, Nghe, Từ vựng, Thành tích.
+- **Cách làm:** đổi thứ tự trong `LISTEN_TABS` (`homeTabs.ts`); phím mũi tên trái/phải (`stepTab`) tự theo thứ tự mới. Cập nhật hai test (`LISTEN_TABS` và `stepTab`). Kiểm trong trình duyệt: các tab theo đúng thứ tự mới. 474 test qua.
+- **Giữ nguyên:** tab mở mặc định vẫn là Nghe (`defaultTab`), nay nằm ở vị trí thứ ba; nếu muốn mở thẳng Gần đây thì đổi `defaultTab`.

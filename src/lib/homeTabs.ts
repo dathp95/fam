@@ -16,9 +16,9 @@ export const HOME_TABS: readonly TabDef[] = [
 
 /** Tabs of the listening app. */
 export const LISTEN_TABS: readonly TabDef[] = [
+  { id: 'recent', label: 'Gần đây' },
   { id: 'menu', label: 'Thư mục' },
   { id: 'listen', label: 'Nghe' },
-  { id: 'recent', label: 'Gần đây' },
   { id: 'words', label: 'Từ vựng' },
   { id: 'achievements', label: 'Thành tích' },
 ]
