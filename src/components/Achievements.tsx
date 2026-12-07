@@ -2,7 +2,7 @@ import { useMemo, type ReactNode } from 'react'
 import { useKept } from '../hooks/useKept.ts'
 import { useLang } from '../hooks/useLang.ts'
 import type { Progress } from '../lib/progress.ts'
-import { computeStats, recentDays } from '../lib/stats.ts'
+import { computeStats, recentDays, sampleDays } from '../lib/stats.ts'
 import type { MediaLesson, StaticLesson } from '../lib/types.ts'
 import { BookIcon, ChartIcon, CheckIcon, HeadphonesIcon, PencilIcon } from './icons.tsx'
 
@@ -61,7 +61,8 @@ export function Achievements({
     { id: 'vocab', label: m.ach.vocab, icon: <BookIcon size={18} /> },
   ]
   const stats = useMemo(() => computeStats(progress, vocabRead), [progress, vocabRead])
-  const days = useMemo(() => recentDays(progress, 30), [progress])
+  const demo = new URLSearchParams(window.location.search).get('demo') === 'days'
+  const days = useMemo(() => (demo ? sampleDays(30) : recentDays(progress, 30)), [progress, demo])
   // One colour per kind, always the same one (see --kind-* in index.css); the number is printed, so colour is never the only cue.
   const bars: { kind: 'listen' | 'write' | 'vocab'; label: string; value: number }[] = [
     { kind: 'listen', label: m.ach.listen, value: stats.lessonsHeard },
@@ -109,6 +110,9 @@ export function Achievements({
             ))}
           </div>
           <ul className="day-legend">
+            <li>
+              <i /> {m.ach.legend.none}
+            </li>
             {([3, 2, 1] as const).map((n) => (
               <li key={n}>
                 <i className={`on s${n}`} /> {m.ach.legend[n]}

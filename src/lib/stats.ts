@@ -57,6 +57,18 @@ export interface DayCell {
   skills: number | null
 }
 
+/**
+ * A made-up month showing every state in turn (no study, 1, 2, 3 skills, studied but not recorded), to check the
+ * colours and the legend by eye. The Thống kê section shows it instead of the real days when the address has `?demo=days`.
+ */
+export function sampleDays(n: number): DayCell[] {
+  const states: (number | null)[] = [0, 1, 2, 3, null]
+  return Array.from({ length: n }, (_, i) => {
+    const skills = states[i % states.length]
+    return { day: `demo-${i + 1}`, active: skills !== 0, skills }
+  })
+}
+
 /** The last `n` days, oldest first and today last, each with how many skills were practised that day. */
 export function recentDays(p: Pick<Progress, 'days'> & Partial<Pick<Progress, 'skills'>>, n: number, now: Date = new Date()): DayCell[] {
   const active = new Set(p.days)

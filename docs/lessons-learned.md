@@ -479,3 +479,11 @@ Cách làm và các bẫy gặp phải:
 - **Màu 2 kỹ năng (chỉnh lại):** trước là xanh trộn 45% với nền nên nhìn gần như xám, dễ nhầm với ô "Chưa rõ kỹ năng". Nay dùng biến `--day-2`: nền sáng `#7cc79c` (xanh lá nhạt rõ, đối lập với xanh đậm `#1F6B45` của 3 kỹ năng); nền tối `#3f9467` (vì ở nền tối màu 3 kỹ năng là xanh sáng `#7CC79C`, nên 2 kỹ năng phải là xanh đậm hơn). Đã chụp cả hai chế độ ở 390px.
 
 - **Màu theo dải mẫu của người dùng (xanh kiểu biểu đồ đóng góp):** 2 kỹ năng `--day-2` = `#86e3a5` (xanh lá nhạt), 3 kỹ năng `--day-3` = `#16a34a` (xanh lá đậm), 1 kỹ năng vẫn cam, chưa rõ vẫn xám. Nền tối đảo cho đúng thứ tự sáng dần: 2 kỹ năng `#2f9e5b`, 3 kỹ năng `#4ade80`. Màu 3 kỹ năng không còn dùng màu chủ đạo (`--accent`) của app. Đã chụp sáng và tối ở 390px.
+
+## Dải 30 ngày: chú thích thiếu ô "Không học" và ô "chưa rõ" dễ nhầm
+
+- **Lỗi người dùng thấy:** trên dải có hai độ xám (nhạt và đậm hơn) nhưng chú thích chỉ có một màu xám "Chưa rõ kỹ năng".
+- **Nguyên nhân:** ô xám nhạt là ngày không học (nền), vốn không có trong chú thích; ô xám đậm là ngày có học nhưng chưa ghi kỹ năng. Hai màu xám gần nhau nên nhìn như chỉ khác độ sáng.
+- **Sửa:** thêm ô "Không học" vào chú thích; ô "Có học, chưa rõ kỹ năng" đổi sang **sọc chéo** để khác hẳn màu nền chứ không chỉ khác độ sáng. Chú thích nay có đủ năm trạng thái: không học, 3, 2, 1 kỹ năng, chưa rõ (ô chưa rõ vẫn chỉ hiện khi dải có ngày như vậy).
+- **Để người dùng tự thử:** thêm `?demo=days` vào địa chỉ thì dải 30 ngày hiện một tháng mẫu lặp đủ năm trạng thái theo thứ tự (không học, 1, 2, 3, chưa rõ) và chú thích đầy đủ, không đụng dữ liệu thật (`sampleDays`, có test). Đã chụp sáng và tối ở 390px.
+- **Bài học:** chú thích phải liệt kê mọi màu có trên biểu đồ, kể cả màu nền "không có gì"; hai trạng thái khác nghĩa không được chỉ khác nhau độ sáng của cùng một màu.

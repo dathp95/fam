@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { parseProgress } from './progress.ts'
-import { computeStats, recentDays } from './stats.ts'
+import { computeStats, recentDays, sampleDays } from './stats.ts'
 
 const NOW = new Date(2026, 11, 7, 12)
 
@@ -42,5 +42,13 @@ describe('recentDays', () => {
       { day: '2026-12-07', active: true, skills: 3 },
     ])
     expect(recentDays({ days: [], skills: {} }, 1, NOW)).toEqual([{ day: '2026-12-07', active: false, skills: 0 }])
+  })
+})
+
+describe('sampleDays', () => {
+  it('shows every state in turn', () => {
+    const r = sampleDays(10)
+    expect(r.map((d) => d.skills)).toEqual([0, 1, 2, 3, null, 0, 1, 2, 3, null])
+    expect(r.map((d) => d.active)).toEqual([false, true, true, true, true, false, true, true, true, true])
   })
 })
