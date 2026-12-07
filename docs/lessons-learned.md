@@ -394,3 +394,10 @@ Cách làm và các bẫy gặp phải:
 - **Bài học:** nút điều hướng tới màn khác chỉ nên hiện khi màn đó có nội dung; chữ trong nút biểu tượng phải còn ở `aria-label` cho người đọc màn hình.
 
 - **Nút Writing ở màn Từ vựng của bài:** thêm nút bút (chép chính tả) đứng trước nút nghe ở đầu màn (Writing | Listening), dùng lại hàm `dictate` của `App` và chữ `listen.writing`. Bấm thì vào luyện viết đúng bài đang xem từ vựng.
+
+## F / A / M: chỉ hiện từng câu, bỏ chế độ 3 câu trôi
+
+- **Yêu cầu:** ở chế độ nghe F A M khi chỉ hiện sub EN, hiện từng câu một (bỏ kiểu 3 câu có câu trên và câu dưới mờ).
+- **Cách làm:** gỡ hẳn chế độ trôi (`flowing`, vòng thu nhỏ cho 3 câu, danh sách `.cinema-flow` trượt, các lớp `.cinema-line / .near / .far`, khoảng cách rộng hơn cho laptop vì chỉ dành cho kiểu cũ), thay vì để lại mã chết. Mọi tổ hợp EN / VN / EN+VN đều dùng chung một cách hiện: một câu ở giữa, vẫn tự thu nhỏ cho vừa khung.
+- **Kiểm:** bản build trong Chrome không đầu, F + chỉ EN: một dòng "Hi, are you Anna?" ở giữa, không có câu nào khác.
+- **Lỗi của mình khi làm:** xoá khối CSS bằng cách cắt tới dấu `}` đầu tiên làm sót một dấu `}` ngoài khối, bản build lỗi ("Invalid empty selector") nhưng 464 test vẫn qua vì test không dựng CSS. Mình suýt không thấy vì chỉ in dòng cuối của lệnh build. Bài học: sau mỗi lần xoá CSS phải chạy build và đọc dòng "built in"/"failed" chứ không chỉ chạy test; khi xoá một khối có `{ }` lồng nhau thì tìm dấu đóng đúng cấp.

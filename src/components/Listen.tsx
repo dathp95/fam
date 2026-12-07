@@ -769,29 +769,6 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       el.style.setProperty('--cinema-scale', String(scale))
     }
   }, [cinema, cinemaIdx, showEn, showVi, viewport, current.lesson, special, step])
-  // The flowing view (F / A / M with English subtitles): which sentence is in the middle.
-  const flowing = special !== 'none' && showEn && !showVi && sentences.length > 0
-  const flowIdx = Math.max(cinemaIdx, 0)
-  const viewportRef = useRef<HTMLDivElement>(null)
-  const flowRef = useRef<HTMLOListElement>(null)
-  useLayoutEffect(() => {
-    const box = textRef.current
-    const view = viewportRef.current
-    const list = flowRef.current
-    if (!flowing || !box || !view || !list) return
-    const lines = list.children
-    const row = (i: number) => lines[Math.min(Math.max(i, 0), lines.length - 1)] as HTMLElement
-    // Shrink until the previous, current and next sentences fit the space; then slide the list so the current one is centred.
-    let scale = 1
-    box.style.setProperty('--cinema-scale', '1')
-    const block = () => row(flowIdx + 1).offsetTop + row(flowIdx + 1).offsetHeight - row(flowIdx - 1).offsetTop
-    while (block() > view.clientHeight && scale > 0.4) {
-      scale = Math.round((scale - 0.05) * 100) / 100
-      box.style.setProperty('--cinema-scale', String(scale))
-    }
-    const now = row(flowIdx)
-    list.style.transform = `translateY(${Math.round(view.clientHeight / 2 - (now.offsetTop + now.offsetHeight / 2))}px)`
-  }, [flowing, flowIdx, showVi, viewport, current.lesson, special, step, sentences])
   const cinemaSub = stepView ? (subLang ?? subLangs[0] ?? null) : subLang
   const cinemaSentence = cinemaIdx >= 0 ? sentences[cinemaIdx] : undefined
 
@@ -954,27 +931,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             </div>
           )}
           <div className={`cinema-text${!showEn && showVi ? ' vi-only' : ''}`} ref={textRef}>
-            {flowing ? (
-              // F / A / M with English: the sentences drift past, the one playing in the middle, bright, with its neighbours dim.
-              <div className="cinema-viewport" ref={viewportRef}>
-                <ol className="cinema-flow" ref={flowRef}>
-                  {sentences.map((sent, i) => {
-                    const d = Math.abs(i - flowIdx)
-                    return (
-                      <li key={sent.id} className={`cinema-line${d === 0 ? ' now' : d === 1 ? ' near' : ' far'}`}>
-                        <p className="cinema-en">{sent.text}</p>
-                        {showVi && subText(sent, cinemaSub) && <p className="cinema-sub">{subText(sent, cinemaSub)}</p>}
-                      </li>
-                    )
-                  })}
-                </ol>
-              </div>
-            ) : (
-              <>
-                {cinemaSentence && showEn && <p className="cinema-en">{cinemaSentence.text}</p>}
-                {cinemaSentence && showVi && subText(cinemaSentence, cinemaSub) && <p className="cinema-sub">{subText(cinemaSentence, cinemaSub)}</p>}
-              </>
-            )}
+            {cinemaSentence && showEn && <p className="cinema-en">{cinemaSentence.text}</p>}
+            {cinemaSentence && showVi && subText(cinemaSentence, cinemaSub) && <p className="cinema-sub">{subText(cinemaSentence, cinemaSub)}</p>}
           </div>
           {!(showEn || (showVi && cinemaSub)) && (
             // Centred on the whole phone (not on the space between the bars), which fade away while it turns.
