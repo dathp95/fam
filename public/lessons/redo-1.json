@@ -3198,6 +3198,1062 @@
           "example": "Reading articles helps broaden my horizons."
         }
       ]
+    },
+    {
+      "id": "drawing-and-art-galleries",
+      "kind": "static",
+      "title": "Drawing and Art Galleries",
+      "langId": "en",
+      "createdAt": 1796613367076,
+      "audioUrl": "lessons/voa/drawing-and-art-galleries.mp3",
+      "duration": 118.44,
+      "sentences": [
+        {
+          "id": "drawing-and-art-galleries-1",
+          "text": "Did you learn to draw or paint when you were younger?",
+          "start": 0.0,
+          "end": 3.27,
+          "subs": {
+            "vi": "Bạn có học vẽ hay tô màu khi còn nhỏ không?"
+          }
+        },
+        {
+          "id": "drawing-and-art-galleries-2",
+          "text": "Not really. When I was a child, I learned basic drawing at school,",
+          "start": 4.37,
+          "end": 8.72,
+          "subs": {
+            "vi": "Không hẳn vậy. Khi còn nhỏ, tôi có học vẽ cơ bản ở trường,"
+          }
+        },
+        {
+          "id": "drawing-and-art-galleries-3",
+          "text": "but I did not really enjoy it because I was not good at drawing.",
+          "start": 9.19,
+          "end": 13.21,
+          "subs": {
+            "vi": "nhưng tôi không thực sự thích vì tôi không giỏi vẽ."
+          }
+        },
+        {
+          "id": "drawing-and-art-galleries-4",
+          "text": "Instead of drawing, I preferred playing outside with my friends",
+          "start": 13.99,
+          "end": 17.93,
+          "subs": {
+            "vi": "Thay vì vẽ vời, tôi thích chơi bên ngoài cùng bạn bè hơn"
+          }
+        },
+        {
+          "id": "drawing-and-art-galleries-5",
+          "text": "or taking part in active school games.",
+          "start": 18.41,
+          "end": 21.29,
+          "subs": {
+            "vi": "hoặc tham gia các trò chơi vận động ở trường."
+          }
+        },
+        {
+          "id": "drawing-and-art-galleries-6",
+          "text": "Overall, drawing was never my favorite hobby when I was young.",
+          "start": 22.08,
+          "end": 26.05,
+          "subs": {
+            "vi": "Nhìn chung, vẽ chưa bao giờ là sở thích của tôi khi còn nhỏ."
+          }
+        },
+        {
+          "id": "drawing-and-art-galleries-7",
+          "text": "Have you ever visited an art gallery?",
+          "start": 28.39,
+          "end": 31.18,
+          "subs": {
+            "vi": "Bạn đã bao giờ đến thăm một phòng trưng bày nghệ thuật chưa?"
+          }
+        },
+        {
+          "id": "drawing-and-art-galleries-8",
+          "text": "No, I have never visited an art gallery before.",
+          "start": 32.28,
+          "end": 35.69,
+          "subs": {
+            "vi": "Chưa, tôi chưa bao giờ đến thăm một phòng trưng bày nghệ thuật trước đây."
+          }
+        },
+        {
+          "id": "drawing-and-art-galleries-9",
+          "text": "Honestly, there are none near my house, and I usually have a busy schedule.",
+          "start": 36.48,
+          "end": 41.19,
+          "subs": {
+            "vi": "Thành thật mà nói, không có phòng trưng bày nào gần nhà tôi, và tôi thường có lịch trình bận rộn."
+          }
+        },
+        {
+          "id": "drawing-and-art-galleries-10",
+          "text": "In my free time, I prefer going for a walk in a park",
+          "start": 41.98,
+          "end": 45.53,
+          "subs": {
+            "vi": "Vào thời gian rảnh, tôi thích đi dạo ở công viên hơn"
+          }
+        },
+        {
+          "id": "drawing-and-art-galleries-11",
+          "text": "or working on a small personal project at home.",
+          "start": 46.01,
+          "end": 49.28,
+          "subs": {
+            "vi": "hoặc làm một dự án cá nhân nhỏ ở nhà."
+          }
+        },
+        {
+          "id": "drawing-and-art-galleries-12",
+          "text": "However, if I travel to a big city in the future, I might visit one.",
+          "start": 50.06,
+          "end": 54.7,
+          "subs": {
+            "vi": "Tuy nhiên, nếu sau này đi du lịch đến một thành phố lớn, có thể tôi sẽ ghé thăm một nơi."
+          }
+        },
+        {
+          "id": "drawing-and-art-galleries-13",
+          "text": "Do you like looking at drawings or paintings?",
+          "start": 57.05,
+          "end": 60.15,
+          "subs": {
+            "vi": "Bạn có thích ngắm nhìn các bức vẽ hay bức tranh không?"
+          }
+        },
+        {
+          "id": "drawing-and-art-galleries-14",
+          "text": "Yes, I sometimes enjoy looking at beautiful paintings, especially landscape pictures.",
+          "start": 61.25,
+          "end": 66.94,
+          "subs": {
+            "vi": "Có, thỉnh thoảng tôi thích ngắm những bức tranh đẹp, đặc biệt là tranh phong cảnh."
+          }
+        },
+        {
+          "id": "drawing-and-art-galleries-15",
+          "text": "When I see paintings of peaceful mountains or rivers,",
+          "start": 67.73,
+          "end": 71.26,
+          "subs": {
+            "vi": "Khi nhìn thấy những bức tranh về núi non hay sông ngòi yên bình,"
+          }
+        },
+        {
+          "id": "drawing-and-art-galleries-16",
+          "text": "they help me clear my mind and unwind after work.",
+          "start": 71.74,
+          "end": 75.27,
+          "subs": {
+            "vi": "chúng giúp tôi thư thái đầu óc và xả hơi sau giờ làm."
+          }
+        },
+        {
+          "id": "drawing-and-art-galleries-17",
+          "text": "I also like learning the stories behind famous artworks from different countries.",
+          "start": 76.06,
+          "end": 81.1,
+          "subs": {
+            "vi": "Tôi cũng thích tìm hiểu những câu chuyện đằng sau các tác phẩm nổi tiếng từ nhiều quốc gia."
+          }
+        },
+        {
+          "id": "drawing-and-art-galleries-18",
+          "text": "Overall, looking at nice art is a relaxing way to spend time.",
+          "start": 81.89,
+          "end": 86.26,
+          "subs": {
+            "vi": "Nhìn chung, ngắm nghệ thuật đẹp là một cách thư giãn để giết thời gian."
+          }
+        },
+        {
+          "id": "drawing-and-art-galleries-19",
+          "text": "Would you like to learn more about art in the future?",
+          "start": 88.61,
+          "end": 91.95,
+          "subs": {
+            "vi": "Bạn có muốn tìm hiểu thêm về nghệ thuật trong tương lai không?"
+          }
+        },
+        {
+          "id": "drawing-and-art-galleries-20",
+          "text": "Honestly, I would like to learn a little more about art history in the future.",
+          "start": 93.05,
+          "end": 97.57,
+          "subs": {
+            "vi": "Thành thật mà nói, tôi muốn tìm hiểu thêm một chút về lịch sử nghệ thuật trong tương lai."
+          }
+        },
+        {
+          "id": "drawing-and-art-galleries-21",
+          "text": "I do not want to learn how to paint,",
+          "start": 98.35,
+          "end": 100.85,
+          "subs": {
+            "vi": "Tôi không muốn học cách vẽ tranh,"
+          }
+        },
+        {
+          "id": "drawing-and-art-galleries-22",
+          "text": "but understanding different art styles can help me broaden my horizons.",
+          "start": 101.33,
+          "end": 105.97,
+          "subs": {
+            "vi": "nhưng việc hiểu các phong cách nghệ thuật khác nhau có thể giúp tôi mở rộng tầm nhìn."
+          }
+        },
+        {
+          "id": "drawing-and-art-galleries-23",
+          "text": "For example, when I travel to other countries, I can appreciate local culture better.",
+          "start": 106.75,
+          "end": 112.35,
+          "subs": {
+            "vi": "Ví dụ, khi đi du lịch đến các nước khác, tôi có thể trân trọng văn hóa địa phương hơn."
+          }
+        },
+        {
+          "id": "drawing-and-art-galleries-24",
+          "text": "Overall, learning about art is a great way to understand the world.",
+          "start": 113.14,
+          "end": 117.65,
+          "subs": {
+            "vi": "Nhìn chung, tìm hiểu về nghệ thuật là một cách tuyệt vời để hiểu thế giới."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM-Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "basic",
+          "meaning": "cơ bản",
+          "ipa": "/ˈbeɪ.sɪk/",
+          "example": "I learned basic drawing at school."
+        },
+        {
+          "word": "gallery",
+          "meaning": "phòng trưng bày",
+          "ipa": "/ˈɡæl.ɚ.i/",
+          "example": "I never visited an art gallery."
+        },
+        {
+          "word": "landscape",
+          "meaning": "phong cảnh",
+          "ipa": "/ˈlænd.skeɪp/",
+          "example": "I enjoy looking at landscape paintings."
+        },
+        {
+          "word": "peaceful",
+          "meaning": "yên bình",
+          "ipa": "/ˈpiːs.fəl/",
+          "example": "Peaceful paintings help me relax deeply."
+        },
+        {
+          "word": "artwork",
+          "meaning": "tác phẩm nghệ thuật",
+          "ipa": "/ˈɑːrt.wɝːk/",
+          "example": "I like stories behind famous artworks."
+        },
+        {
+          "word": "relaxing",
+          "meaning": "mang tính thư giãn",
+          "ipa": "/rɪˈlæk.sɪŋ/",
+          "example": "Looking at art is relaxing for me."
+        },
+        {
+          "word": "history",
+          "meaning": "lịch sử",
+          "ipa": "/ˈhɪs.tɚ.i/",
+          "example": "I want to learn art history."
+        },
+        {
+          "word": "style",
+          "meaning": "phong cách",
+          "ipa": "/staɪl/",
+          "example": "I learn about different art styles."
+        },
+        {
+          "word": "appreciate",
+          "meaning": "trân trọng, cảm nhận",
+          "ipa": "/əˈpriː.ʃi.eɪt/",
+          "example": "I can appreciate local culture better."
+        },
+        {
+          "word": "culture",
+          "meaning": "văn hóa",
+          "ipa": "/ˈkʌl.tʃɚ/",
+          "example": "Art helps me understand local culture."
+        },
+        {
+          "word": "take part in",
+          "meaning": "tham gia vào",
+          "ipa": "/teɪk pɑːrt ɪn/",
+          "example": "I took part in school games."
+        },
+        {
+          "word": "busy schedule",
+          "meaning": "lịch trình bận rộn",
+          "ipa": "/ˈbɪz.i ˈskedʒ.uːl/",
+          "example": "I have a very busy schedule."
+        },
+        {
+          "word": "in my free time",
+          "meaning": "vào thời gian rảnh của tôi",
+          "ipa": "/ɪn maɪ friː taɪm/",
+          "example": "I walk in my free time."
+        },
+        {
+          "word": "go for a walk",
+          "meaning": "đi dạo",
+          "ipa": "/ɡoʊ fɔːr ə wɑːk/",
+          "example": "I go for a walk daily."
+        },
+        {
+          "word": "personal project",
+          "meaning": "dự án cá nhân",
+          "ipa": "/ˈpɝː.sən.əl ˈprɑː.dʒekt/",
+          "example": "I work on my personal project."
+        },
+        {
+          "word": "clear my mind",
+          "meaning": "làm đầu óc thư thái",
+          "ipa": "/klɪr maɪ maɪnd/",
+          "example": "Peaceful paintings help me clear my mind."
+        },
+        {
+          "word": "unwind",
+          "meaning": "thư giãn, xả hơi",
+          "ipa": "/ʌnˈwaɪnd/",
+          "example": "Looking at art helps me unwind."
+        },
+        {
+          "word": "broaden my horizons",
+          "meaning": "mở rộng tầm nhìn của tôi",
+          "ipa": "/ˈbrɔː.dən maɪ həˈraɪ.zənz/",
+          "example": "Art helps me broaden my horizons."
+        }
+      ]
+    },
+    {
+      "id": "taking-photos",
+      "kind": "static",
+      "title": "Taking Photos",
+      "langId": "en",
+      "createdAt": 1796613486786,
+      "audioUrl": "lessons/voa/taking-photos.mp3",
+      "duration": 126.288,
+      "sentences": [
+        {
+          "id": "taking-photos-1",
+          "text": "How often do you take photos?",
+          "start": 0.0,
+          "end": 2.33,
+          "subs": {
+            "vi": "Bạn có thường xuyên chụp ảnh không?"
+          }
+        },
+        {
+          "id": "taking-photos-2",
+          "text": "Honestly, I do not take photos very often in my daily life.",
+          "start": 3.43,
+          "end": 7.61,
+          "subs": {
+            "vi": "Thành thật mà nói, tôi không chụp ảnh quá thường xuyên trong cuộc sống hằng ngày."
+          }
+        },
+        {
+          "id": "taking-photos-3",
+          "text": "I usually only take pictures on special occasions or when I travel with my family.",
+          "start": 8.4,
+          "end": 13.83,
+          "subs": {
+            "vi": "Tôi thường chỉ chụp ảnh vào những dịp đặc biệt hoặc khi đi du lịch cùng gia đình."
+          }
+        },
+        {
+          "id": "taking-photos-4",
+          "text": "For example, when we visit a new city or have a nice meal together,",
+          "start": 14.62,
+          "end": 18.7,
+          "subs": {
+            "vi": "Ví dụ, khi chúng tôi đến thăm một thành phố mới hoặc có một bữa ăn ngon cùng nhau,"
+          }
+        },
+        {
+          "id": "taking-photos-5",
+          "text": "I use my smartphone to capture those happy moments.",
+          "start": 19.18,
+          "end": 22.49,
+          "subs": {
+            "vi": "tôi dùng điện thoại thông minh để lưu giữ những khoảnh khắc vui vẻ đó."
+          }
+        },
+        {
+          "id": "taking-photos-6",
+          "text": "Overall, taking photos helps me keep good memories for the future.",
+          "start": 23.28,
+          "end": 27.56,
+          "subs": {
+            "vi": "Nhìn chung, việc chụp ảnh giúp tôi lưu giữ những kỷ niệm đẹp cho tương lai."
+          }
+        },
+        {
+          "id": "taking-photos-7",
+          "text": "Do you like taking photos of yourself?",
+          "start": 29.9,
+          "end": 32.55,
+          "subs": {
+            "vi": "Bạn có thích tự chụp ảnh bản thân không?"
+          }
+        },
+        {
+          "id": "taking-photos-8",
+          "text": "Not really. I rarely take selfies because I feel a bit shy in front of the camera.",
+          "start": 33.65,
+          "end": 38.69,
+          "subs": {
+            "vi": "Không hẳn vậy. Tôi hiếm khi chụp ảnh tự sướng vì tôi cảm thấy hơi ngại trước ống kính."
+          }
+        },
+        {
+          "id": "taking-photos-9",
+          "text": "Instead of taking photos of myself, I prefer taking pictures of beautiful views,",
+          "start": 39.48,
+          "end": 44.74,
+          "subs": {
+            "vi": "Thay vì chụp ảnh bản thân, tôi thích chụp những cảnh đẹp,"
+          }
+        },
+        {
+          "id": "taking-photos-10",
+          "text": "lively streets, or my wife and friends when we go out.",
+          "start": 45.22,
+          "end": 48.77,
+          "subs": {
+            "vi": "những con phố nhộn nhịp, hoặc chụp vợ và bạn bè khi chúng tôi đi chơi."
+          }
+        },
+        {
+          "id": "taking-photos-11",
+          "text": "However, I still join group photos on birthdays or family holidays.",
+          "start": 49.56,
+          "end": 54.56,
+          "subs": {
+            "vi": "Tuy nhiên, tôi vẫn tham gia chụp ảnh nhóm vào các dịp sinh nhật hoặc kỳ nghỉ gia đình."
+          }
+        },
+        {
+          "id": "taking-photos-12",
+          "text": "Overall, I enjoy being behind the camera much more than in front of it.",
+          "start": 55.34,
+          "end": 59.79,
+          "subs": {
+            "vi": "Nhìn chung, tôi thích đứng sau ống kính hơn nhiều so với đứng trước nó."
+          }
+        },
+        {
+          "id": "taking-photos-13",
+          "text": "Do you have a favourite family photo?",
+          "start": 62.14,
+          "end": 64.71,
+          "subs": {
+            "vi": "Bạn có bức ảnh gia đình yêu thích nào không?"
+          }
+        },
+        {
+          "id": "taking-photos-14",
+          "text": "Yes, my favorite family photo was taken during a trip to a national park.",
+          "start": 65.81,
+          "end": 70.64,
+          "subs": {
+            "vi": "Có, bức ảnh gia đình yêu thích của tôi được chụp trong chuyến đi tới một công viên quốc gia."
+          }
+        },
+        {
+          "id": "taking-photos-15",
+          "text": "In that picture, everyone is smiling happily together under the green trees.",
+          "start": 71.42,
+          "end": 76.23,
+          "subs": {
+            "vi": "Trong bức ảnh đó, mọi người đang mỉm cười hạnh phúc bên nhau dưới những tán cây xanh."
+          }
+        },
+        {
+          "id": "taking-photos-16",
+          "text": "Whenever I look at it on my phone, I remember the peaceful atmosphere",
+          "start": 77.02,
+          "end": 81.25,
+          "subs": {
+            "vi": "Mỗi khi nhìn lại nó trên điện thoại, tôi lại nhớ về bầu không khí yên bình"
+          }
+        },
+        {
+          "id": "taking-photos-17",
+          "text": "and the quality time we spent together during that holiday.",
+          "start": 81.72,
+          "end": 85.28,
+          "subs": {
+            "vi": "và khoảng thời gian chất lượng chúng tôi đã dành cho nhau trong kỳ nghỉ đó."
+          }
+        },
+        {
+          "id": "taking-photos-18",
+          "text": "Overall, it is a simple photo, but it is very meaningful to me.",
+          "start": 86.06,
+          "end": 90.32,
+          "subs": {
+            "vi": "Nhìn chung, đó là một bức ảnh đơn giản, nhưng nó rất có ý nghĩa với tôi."
+          }
+        },
+        {
+          "id": "taking-photos-19",
+          "text": "Would you like to learn how to take better photos?",
+          "start": 92.66,
+          "end": 96.1,
+          "subs": {
+            "vi": "Bạn có muốn học cách chụp ảnh đẹp hơn không?"
+          }
+        },
+        {
+          "id": "taking-photos-20",
+          "text": "Yes, I would love to learn how to take better photos in the future.",
+          "start": 97.2,
+          "end": 101.36,
+          "subs": {
+            "vi": "Có, tôi rất muốn học cách chụp ảnh đẹp hơn trong tương lai."
+          }
+        },
+        {
+          "id": "taking-photos-21",
+          "text": "I do not need an expensive camera, because a modern smartphone is already convenient.",
+          "start": 102.14,
+          "end": 107.5,
+          "subs": {
+            "vi": "Tôi không cần một chiếc máy ảnh đắt tiền, vì điện thoại hiện đại đã rất tiện lợi rồi."
+          }
+        },
+        {
+          "id": "taking-photos-22",
+          "text": "However, learning basic skills like lighting and angles can make my pictures look nicer.",
+          "start": 108.29,
+          "end": 114.13,
+          "subs": {
+            "vi": "Tuy nhiên, việc học các kỹ năng cơ bản như ánh sáng và góc chụp có thể giúp ảnh của tôi đẹp hơn."
+          }
+        },
+        {
+          "id": "taking-photos-23",
+          "text": "Then I can take better photos of my wife and our trips together.",
+          "start": 114.91,
+          "end": 118.9,
+          "subs": {
+            "vi": "Sau đó tôi có thể chụp những bức ảnh đẹp hơn cho vợ tôi và các chuyến đi của chúng tôi."
+          }
+        },
+        {
+          "id": "taking-photos-24",
+          "text": "Overall, photography is a useful skill that makes my daily life more enjoyable.",
+          "start": 119.69,
+          "end": 125.5,
+          "subs": {
+            "vi": "Nhìn chung, nhiếp ảnh là một kỹ năng hữu ích giúp cuộc sống hằng ngày của tôi thú vị hơn."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM-Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "capture",
+          "meaning": "nắm bắt, lưu giữ",
+          "ipa": "/ˈkæp.tʃɚ/",
+          "example": "I capture happy moments with phones."
+        },
+        {
+          "word": "moment",
+          "meaning": "khoảnh khắc",
+          "ipa": "/ˈmoʊ.mənt/",
+          "example": "Photos keep my happy family moments."
+        },
+        {
+          "word": "memory",
+          "meaning": "kỷ niệm, ký ức",
+          "ipa": "/ˈmem.ɚ.i/",
+          "example": "Photos help me keep good memories."
+        },
+        {
+          "word": "rarely",
+          "meaning": "hiếm khi",
+          "ipa": "/ˈrer.li/",
+          "example": "I rarely take selfies of myself."
+        },
+        {
+          "word": "selfie",
+          "meaning": "ảnh tự chụp (tự sướng)",
+          "ipa": "/ˈsel.fi/",
+          "example": "I rarely take selfies with phones."
+        },
+        {
+          "word": "shy",
+          "meaning": "ngại ngùng, rụt rè",
+          "ipa": "/ʃaɪ/",
+          "example": "I feel shy in front of cameras."
+        },
+        {
+          "word": "view",
+          "meaning": "cảnh đẹp, tầm nhìn",
+          "ipa": "/vjuː/",
+          "example": "I prefer taking photos of views."
+        },
+        {
+          "word": "lively",
+          "meaning": "sôi động, nhộn nhịp",
+          "ipa": "/ˈlaɪv.li/",
+          "example": "I take pictures of lively streets."
+        },
+        {
+          "word": "meaningful",
+          "meaning": "có ý nghĩa",
+          "ipa": "/ˈmiː.nɪŋ.fəl/",
+          "example": "That family photo is meaningful to me."
+        },
+        {
+          "word": "convenient",
+          "meaning": "tiện lợi",
+          "ipa": "/kənˈviː.njənt/",
+          "example": "My modern smartphone is very convenient."
+        },
+        {
+          "word": "lighting",
+          "meaning": "ánh sáng",
+          "ipa": "/ˈlaɪ.t̬ɪŋ/",
+          "example": "Good lighting makes my photos nicer."
+        },
+        {
+          "word": "angle",
+          "meaning": "góc chụp, góc độ",
+          "ipa": "/ˈæŋ.ɡəl/",
+          "example": "I want to learn camera angles."
+        },
+        {
+          "word": "photography",
+          "meaning": "nhiếp ảnh",
+          "ipa": "/fəˈtɑː.ɡrə.fi/",
+          "example": "Photography is a useful skill for me."
+        },
+        {
+          "word": "special occasions",
+          "meaning": "những dịp đặc biệt",
+          "ipa": "/ˈspeʃ.əl əˈkeɪ.ʒənz/",
+          "example": "I take photos on special occasions."
+        },
+        {
+          "word": "in front of",
+          "meaning": "ở phía trước",
+          "ipa": "/ɪn frʌnt ʌv/",
+          "example": "I feel shy in front of cameras."
+        },
+        {
+          "word": "national park",
+          "meaning": "công viên quốc gia",
+          "ipa": "/ˈnæʃ.ən.əl pɑːrk/",
+          "example": "My family visited a national park."
+        },
+        {
+          "word": "peaceful atmosphere",
+          "meaning": "bầu không khí yên bình",
+          "ipa": "/ˈpiːs.fəl ˈæt.mə.sfɪr/",
+          "example": "I remember the peaceful park atmosphere."
+        },
+        {
+          "word": "quality time",
+          "meaning": "thời gian chất lượng",
+          "ipa": "/ˈkwɑː.lə.t̬i taɪm/",
+          "example": "We spent quality time together there."
+        }
+      ]
+    },
+    {
+      "id": "daily-routine",
+      "kind": "static",
+      "title": "Daily Routine",
+      "langId": "en",
+      "createdAt": 1796613601794,
+      "audioUrl": "lessons/voa/daily-routine.mp3",
+      "duration": 117.552,
+      "sentences": [
+        {
+          "id": "daily-routine-1",
+          "text": "What do you usually do in the morning?",
+          "start": 0.0,
+          "end": 2.21,
+          "subs": {
+            "vi": "Bạn thường làm gì vào buổi sáng?"
+          }
+        },
+        {
+          "id": "daily-routine-2",
+          "text": "I usually wake up around six thirty in the morning on weekdays.",
+          "start": 3.31,
+          "end": 6.89,
+          "subs": {
+            "vi": "Tôi thường thức dậy khoảng sáu giờ rưỡi sáng vào các ngày trong tuần."
+          }
+        },
+        {
+          "id": "daily-routine-3",
+          "text": "First, I wash my face, brush my teeth, and drink a glass of warm water.",
+          "start": 7.68,
+          "end": 12.1,
+          "subs": {
+            "vi": "Đầu tiên, tôi rửa mặt, đánh răng và uống một cốc nước ấm."
+          }
+        },
+        {
+          "id": "daily-routine-4",
+          "text": "After that, I have a simple breakfast at home and check my daily schedule",
+          "start": 12.89,
+          "end": 16.97,
+          "subs": {
+            "vi": "Sau đó, tôi ăn sáng đơn giản ở nhà và kiểm tra lịch trình hằng ngày"
+          }
+        },
+        {
+          "id": "daily-routine-5",
+          "text": "to prepare for my important tasks at work.",
+          "start": 17.45,
+          "end": 20.29,
+          "subs": {
+            "vi": "để chuẩn bị cho những công việc quan trọng ở chỗ làm."
+          }
+        },
+        {
+          "id": "daily-routine-6",
+          "text": "Overall, a calm morning routine helps me feel energetic and stay on track.",
+          "start": 21.07,
+          "end": 25.71,
+          "subs": {
+            "vi": "Nhìn chung, một thói quen buổi sáng thư thái giúp tôi thấy tràn đầy năng lượng và đi đúng hướng."
+          }
+        },
+        {
+          "id": "daily-routine-7",
+          "text": "Do you prefer to go to bed early or late?",
+          "start": 28.06,
+          "end": 30.75,
+          "subs": {
+            "vi": "Bạn thích đi ngủ sớm hay đi ngủ muộn hơn?"
+          }
+        },
+        {
+          "id": "daily-routine-8",
+          "text": "Honestly, I prefer to go to bed early whenever I can.",
+          "start": 31.85,
+          "end": 35.26,
+          "subs": {
+            "vi": "Thành thật mà nói, tôi thích đi ngủ sớm bất cứ khi nào có thể."
+          }
+        },
+        {
+          "id": "daily-routine-9",
+          "text": "After a long and busy day at work, I often feel tired,",
+          "start": 36.05,
+          "end": 39.49,
+          "subs": {
+            "vi": "Sau một ngày dài và bận rộn ở chỗ làm, tôi thường cảm thấy mệt mỏi,"
+          }
+        },
+        {
+          "id": "daily-routine-10",
+          "text": "so sleeping early helps me recharge my batteries for the next day.",
+          "start": 39.96,
+          "end": 43.95,
+          "subs": {
+            "vi": "vì vậy ngủ sớm giúp tôi nạp lại năng lượng cho ngày hôm sau."
+          }
+        },
+        {
+          "id": "daily-routine-11",
+          "text": "When I do not get enough sleep, I feel exhausted and under pressure at work.",
+          "start": 44.74,
+          "end": 48.97,
+          "subs": {
+            "vi": "Khi tôi không ngủ đủ giấc, tôi cảm thấy kiệt sức và chịu áp lực khi làm việc."
+          }
+        },
+        {
+          "id": "daily-routine-12",
+          "text": "Overall, going to bed early is good for my health and daily productivity.",
+          "start": 49.75,
+          "end": 54.03,
+          "subs": {
+            "vi": "Nhìn chung, đi ngủ sớm rất tốt cho sức khỏe và năng suất hằng ngày của tôi."
+          }
+        },
+        {
+          "id": "daily-routine-13",
+          "text": "Do you like to do the same things every weekend?",
+          "start": 56.38,
+          "end": 59.26,
+          "subs": {
+            "vi": "Bạn có thích làm những việc giống nhau vào mỗi cuối tuần không?"
+          }
+        },
+        {
+          "id": "daily-routine-14",
+          "text": "Not really. On weekdays, my schedule is quite fixed, so I want something different on weekends.",
+          "start": 60.36,
+          "end": 65.86,
+          "subs": {
+            "vi": "Không hẳn vậy. Vào các ngày trong tuần, lịch trình của tôi khá cố định, nên tôi muốn điều gì đó khác biệt vào cuối tuần."
+          }
+        },
+        {
+          "id": "daily-routine-15",
+          "text": "For example, on Saturday or Sunday, I like going to the traditional market with my wife,",
+          "start": 66.65,
+          "end": 71.84,
+          "subs": {
+            "vi": "Ví dụ, vào thứ Bảy hoặc Chủ nhật, tôi thích đi chợ truyền thống cùng vợ,"
+          }
+        },
+        {
+          "id": "daily-routine-16",
+          "text": "going for a walk in the park, or working on a small personal project.",
+          "start": 72.31,
+          "end": 76.52,
+          "subs": {
+            "vi": "đi dạo trong công viên, hoặc làm một dự án cá nhân nhỏ."
+          }
+        },
+        {
+          "id": "daily-routine-17",
+          "text": "Sometimes we also stay at home and have a quiet dinner together.",
+          "start": 77.3,
+          "end": 81.05,
+          "subs": {
+            "vi": "Thỉnh thoảng chúng tôi cũng ở nhà và ăn một bữa tối yên tĩnh cùng nhau."
+          }
+        },
+        {
+          "id": "daily-routine-18",
+          "text": "Overall, doing different activities on weekends helps me unwind and refresh my mind.",
+          "start": 81.84,
+          "end": 87.17,
+          "subs": {
+            "vi": "Nhìn chung, làm các hoạt động khác nhau vào cuối tuần giúp tôi thư giãn và làm mới đầu óc."
+          }
+        },
+        {
+          "id": "daily-routine-19",
+          "text": "Is your daily routine going to change in the future?",
+          "start": 89.52,
+          "end": 92.57,
+          "subs": {
+            "vi": "Thói quen hằng ngày của bạn có thay đổi trong tương lai không?"
+          }
+        },
+        {
+          "id": "daily-routine-20",
+          "text": "Yes, I think my daily routine will definitely change in the future.",
+          "start": 93.67,
+          "end": 97.73,
+          "subs": {
+            "vi": "Có, tôi nghĩ thói quen hằng ngày của tôi chắc chắn sẽ thay đổi trong tương lai."
+          }
+        },
+        {
+          "id": "daily-routine-21",
+          "text": "For example, when we have children later, my wife and I will have more responsibilities.",
+          "start": 98.52,
+          "end": 103.54,
+          "subs": {
+            "vi": "Ví dụ, khi sau này chúng tôi có con, vợ chồng tôi sẽ có nhiều trách nhiệm hơn."
+          }
+        },
+        {
+          "id": "daily-routine-22",
+          "text": "I will probably need to wake up earlier and manage my time even more carefully",
+          "start": 104.33,
+          "end": 108.92,
+          "subs": {
+            "vi": "Có lẽ tôi sẽ cần thức dậy sớm hơn và quản lý thời gian cẩn thận hơn nữa"
+          }
+        },
+        {
+          "id": "daily-routine-23",
+          "text": "to take good care of our family.",
+          "start": 109.39,
+          "end": 111.82,
+          "subs": {
+            "vi": "để chăm sóc tốt cho gia đình mình."
+          }
+        },
+        {
+          "id": "daily-routine-24",
+          "text": "Overall, I hope I can build good habits now to be ready for the future.",
+          "start": 112.61,
+          "end": 116.77,
+          "subs": {
+            "vi": "Nhìn chung, tôi hy vọng mình có thể xây dựng những thói quen tốt ngay bây giờ để sẵn sàng cho tương lai."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM-Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "routine",
+          "meaning": "thói quen hằng ngày",
+          "ipa": "/ruːˈtiːn/",
+          "example": "My morning routine is very calm."
+        },
+        {
+          "word": "weekday",
+          "meaning": "ngày trong tuần",
+          "ipa": "/ˈwiːk.deɪ/",
+          "example": "I wake up early on weekdays."
+        },
+        {
+          "word": "energetic",
+          "meaning": "tràn đầy năng lượng",
+          "ipa": "/ˌen.ɚˈdʒet̬.ɪk/",
+          "example": "A good breakfast makes me energetic."
+        },
+        {
+          "word": "exhausted",
+          "meaning": "kiệt sức",
+          "ipa": "/ɪɡˈzɑːs.tɪd/",
+          "example": "I feel exhausted without enough sleep."
+        },
+        {
+          "word": "productivity",
+          "meaning": "năng suất",
+          "ipa": "/ˌproʊ.dʌkˈtɪv.ə.t̬i/",
+          "example": "Early sleep improves my daily productivity."
+        },
+        {
+          "word": "fixed",
+          "meaning": "cố định",
+          "ipa": "/fɪkst/",
+          "example": "My weekday schedule is quite fixed."
+        },
+        {
+          "word": "activity",
+          "meaning": "hoạt động",
+          "ipa": "/ækˈtɪv.ə.t̬i/",
+          "example": "I enjoy different activities on weekends."
+        },
+        {
+          "word": "definitely",
+          "meaning": "chắc chắn",
+          "ipa": "/ˈdef.ən.ət.li/",
+          "example": "My daily routine will definitely change."
+        },
+        {
+          "word": "responsibility",
+          "meaning": "trách nhiệm",
+          "ipa": "/rɪˌspɑːn.səˈbɪl.ə.t̬i/",
+          "example": "I will have more family responsibilities."
+        },
+        {
+          "word": "carefully",
+          "meaning": "một cách cẩn thận",
+          "ipa": "/ˈker.fəl.i/",
+          "example": "I manage my daily time carefully."
+        },
+        {
+          "word": "stay on track",
+          "meaning": "đi đúng hướng, đúng tiến độ",
+          "ipa": "/steɪ ɑːn træk/",
+          "example": "Morning plans help me stay on track."
+        },
+        {
+          "word": "go to bed early",
+          "meaning": "đi ngủ sớm",
+          "ipa": "/ɡoʊ tuː bed ˈɝː.li/",
+          "example": "I prefer to go to bed early."
+        },
+        {
+          "word": "after a long and busy day",
+          "meaning": "sau một ngày dài và bận rộn",
+          "ipa": "/ˈæf.tɚ ə lɔːŋ ænd ˈbɪz.i deɪ/",
+          "example": "I rest after a long busy day."
+        },
+        {
+          "word": "recharge my batteries",
+          "meaning": "nạp lại năng lượng của tôi",
+          "ipa": "/ˌriːˈtʃɑːrdʒ maɪ ˈbæt̬.ɚ.iz/",
+          "example": "Sleeping early helps me recharge my batteries."
+        },
+        {
+          "word": "get enough sleep",
+          "meaning": "ngủ đủ giấc",
+          "ipa": "/ɡet ɪˈnʌf sliːp/",
+          "example": "I try to get enough sleep daily."
+        },
+        {
+          "word": "under pressure",
+          "meaning": "chịu áp lực",
+          "ipa": "/ˈʌn.dɚ ˈpreʃ.ɚ/",
+          "example": "I feel under pressure without enough sleep."
+        },
+        {
+          "word": "traditional market",
+          "meaning": "chợ truyền thống",
+          "ipa": "/trəˈdɪʃ.ən.əl ˈmɑːr.kɪt/",
+          "example": "I visit a traditional market weekends."
+        },
+        {
+          "word": "personal project",
+          "meaning": "dự án cá nhân",
+          "ipa": "/ˈpɝː.sən.əl ˈprɑː.dʒekt/",
+          "example": "I work on my personal project."
+        },
+        {
+          "word": "have a quiet dinner",
+          "meaning": "ăn tối yên tĩnh",
+          "ipa": "/hæv ə ˈkwaɪ.ət ˈdɪn.ɚ/",
+          "example": "We have a quiet dinner together."
+        },
+        {
+          "word": "refresh my mind",
+          "meaning": "làm mới đầu óc",
+          "ipa": "/rɪˈfreʃ maɪ maɪnd/",
+          "example": "Weekend activities help me refresh my mind."
+        },
+        {
+          "word": "take good care of",
+          "meaning": "chăm sóc tốt cho",
+          "ipa": "/teɪk ɡʊd ker ʌv/",
+          "example": "I take good care of my family."
+        },
+        {
+          "word": "build good habits",
+          "meaning": "xây dựng thói quen tốt",
+          "ipa": "/bɪld ɡʊd ˈhæb.ɪts/",
+          "example": "I build good habits for my future."
+        }
+      ]
     }
   ]
 }
