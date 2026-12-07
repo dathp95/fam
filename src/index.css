@@ -568,7 +568,7 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .result-actions .btn.icon { flex: 1 1 0; }
 
 /* Thành tích tab: three sections and one row per finished lesson */
-.ach-tabs { flex-wrap: wrap; }
+.ach-tabs { justify-content: space-between; }
 .ach-tabs .btn.chip { display: inline-flex; align-items: center; gap: 6px; }
 .chart { display: flex; flex-direction: column; gap: 10px; padding: 14px; }
 .chart h3 { margin: 0; font-size: 14px; color: var(--muted); }

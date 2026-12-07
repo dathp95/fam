@@ -465,3 +465,5 @@ Cách làm và các bẫy gặp phải:
 - **Yêu cầu:** bỏ tên, chỉ để biểu tượng ở Thống kê | Nghe | Viết | Từ vựng.
 - **Cách làm:** nút dùng lớp `icon-chip` (tròn, như các nút biểu tượng khác); tên chuyển sang `aria-label` và `title` để người đọc màn hình và gợi ý khi rê chuột vẫn có chữ. Bốn nút nay chỉ chiếm nửa hàng nên hàng không còn cần xuống dòng ở màn hẹp.
 - **Kiểm:** build, ảnh chụp 390px. Lưu ý: biểu tượng của Nghe, Viết, Từ vựng trùng biểu tượng trên thẻ bài nên dễ nhận ra.
+
+- **Căn đều bốn nút Thành tích:** hàng nút dùng `justify-content: space-between` (bỏ `flex-wrap`, vì bốn nút biểu tượng luôn vừa một hàng), nên khoảng cách giữa các nút bằng nhau và nút đầu, nút cuối chạm hai mép. Đã kiểm ảnh 390px.
