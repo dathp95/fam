@@ -335,6 +335,15 @@ export const ChevronIcon = ({ size, down = false }: IconProps & { down?: boolean
   </LineIcon>
 )
 
+export const ChartIcon = ({ size }: IconProps) => (
+  <LineIcon size={size}>
+    <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+    <path d="M18 17V9" />
+    <path d="M13 17V5" />
+    <path d="M8 17v-3" />
+  </LineIcon>
+)
+
 export const TrophyIcon = ({ size }: IconProps) => (
   <LineIcon size={size}>
     <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />

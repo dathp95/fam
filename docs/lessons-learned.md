@@ -443,3 +443,11 @@ Cách làm và các bẫy gặp phải:
   - Không đổi: nút ngôi nhà ở thanh trên, Streak, About, Guide, Donate (về About nếu mở từ About), Mới/Review vẫn về trang chủ. Nút bút trên màn nghe vẫn về trang chủ khi thoát (về màn nghe sẽ phát lại từ đầu).
 - **Kiểm:** bản build trong Chrome không đầu: Thành tích > Nghe > mở bài > Back → vẫn tab Thành tích, mục Nghe; mục Từ vựng > mở từ vựng > Back → vẫn mục Từ vựng; tab Từ vựng cuộn 500px, mở thẻ (i), bấm bài → nghe (cuộn 0) → Back → cuộn 500, thẻ (i) còn mở. Build, oxlint và 466 test qua (`--pool=vmForks`). Chưa thử từ màn kết quả trong trình duyệt (chưa chép hết một bài) và chưa thử iPhone (cử chỉ vuốt Back của hệ điều hành/nút Back của trình duyệt không đi qua các nút này, vì app chưa dùng lịch sử trình duyệt).
 - **Bài học:** mọi màn con mà người dùng quay lại bằng Back phải giữ trạng thái giao diện của màn cha; mỗi khi thêm trạng thái cục bộ vào một tab (mục, bộ lọc, ô tìm) dùng `useKept` ngay từ đầu. Màn mở từ nhiều nơi cần biết nơi mở nó (`from`) chứ không mặc định về trang chủ.
+
+## Thành tích: mục "Thống kê"
+
+- **Yêu cầu:** thêm một mục hiển thị thống kê trong tab Thành tích (mục thứ tư sau Từ vựng | Nghe | Viết).
+- **Quyết định:** người dùng chưa nói rõ số liệu nào, nên mình chọn những gì app đã lưu sẵn, không thêm dữ liệu mới: Thói quen (cấp độ, tổng XP, chuỗi ngày, số ngày học trong 7 và 30 ngày gần nhất, tổng số ngày học), Nghe (bài đã nghe, tổng lượt nghe), Từ vựng (bài đã đọc từ vựng), Viết (bài đạt điểm, lượt viết xong, điểm viết trung bình = trung bình điểm cao nhất mỗi bài, câu đã gõ).
+- **Cách làm:** hàm thuần `computeStats` (`src/lib/stats.ts`, 3 test: người mới, đếm ngày 7/30 có cả hôm nay, cộng dồn nghe/viết) và mục `stats` trong `Achievements.tsx` (các ô số theo nhóm, lưới 2 cột), biểu tượng `ChartIcon`, chữ `ach.stats / statLabels / group` vi/en. Hàng chip của Thành tích cho phép xuống dòng (`flex-wrap`) khi màn hẹp.
+- **Kiểm:** build, 469 test qua (`--pool=vmForks`); bản build trong Chrome không đầu 390px: 4 chip vừa một hàng, 13 ô số. Chưa thử iPhone.
+- **Giới hạn:** "Bài đã đọc từ vựng" đếm theo `fam.vocab.read` (id), có thể gồm bài đã bị xoá khỏi catalog; chưa có biểu đồ theo thời gian vì app chỉ lưu danh sách ngày học, không lưu XP theo ngày.
