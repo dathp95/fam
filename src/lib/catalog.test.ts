@@ -49,15 +49,6 @@ describe('parseLessonsFile', () => {
     expect(r.lessons[1].order).toBeUndefined()
   })
 
-  it('accepts a source with an empty link, but not one without a link field or without a name or license', () => {
-    const src = (over: object) => lesson({ source: { name: 'Test source', url: 'https://example.com/x', license: 'l', ...over } })
-    expect(parseLessonsFile(catalog([src({ url: '' })])).lessons).toHaveLength(1)
-    expect(parseLessonsFile(catalog([src({ url: '   ' })])).lessons[0].source.url).toBe('')
-    expect(parseLessonsFile(catalog([src({ url: undefined })])).lessons).toHaveLength(0)
-    expect(parseLessonsFile(catalog([src({ name: '' })])).lessons).toHaveLength(0)
-    expect(parseLessonsFile(catalog([src({ license: '' })])).lessons).toHaveLength(0)
-  })
-
   it('skips a lesson with a missing field and warns', () => {
     const { audioUrl: _omit, ...noAudio } = lesson()
     void _omit

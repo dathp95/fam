@@ -578,9 +578,8 @@ def validate_lesson(lesson: dict[str, Any], levels: tuple[str, ...] = DEFAULT_LE
     if lesson.get("level") not in levels:
         errors.append(f"level phải là {' hoặc '.join(levels)}.")
     source = lesson.get("source")
-    # url có thể để trống (nguồn không có trang bài); vẫn phải là chuỗi
-    if not isinstance(source, dict) or not all(_text(source.get(k)) for k in ("name", "license")) or not isinstance(source.get("url"), str):
-        errors.append("source cần đủ name và license, url là chuỗi (có thể để trống).")
+    if not isinstance(source, dict) or not all(_text(source.get(k)) for k in ("name", "url", "license")):
+        errors.append("source cần đủ name, url và license.")
     if "folder" in lesson and clean_folder_name(lesson["folder"]) is None:
         errors.append(f"folder phải là tên thư mục từ 1 đến {MAX_FOLDER_NAME} ký tự.")
     if "vocab" in lesson:
