@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from 'react'
+import { useMemo, useState, type ReactNode } from 'react'
 import { useLang } from '../hooks/useLang.ts'
 import type { Progress } from '../lib/progress.ts'
 import type { MediaLesson, StaticLesson } from '../lib/types.ts'
@@ -11,7 +11,7 @@ const day = (t: number): string => (Number.isFinite(t) && t > 0 ? new Date(t).to
 
 /** The Thành tích tab: the lessons the learner has finished, by kind (vocabulary read, listened to the end, dictation passed). */
 export function Achievements({
-  lessons,
+  lessons: all,
   progress,
   vocabRead,
   onVocab,
@@ -27,6 +27,8 @@ export function Achievements({
 }) {
   const { m } = useLang()
   const [section, setSection] = useState<Section>('vocab')
+  // One row per lesson id: progress is kept by id, so a repeated id would draw the same lesson twice (and share one React key).
+  const lessons = useMemo(() => [...new Map(all.map((l) => [l.id, l])).values()], [all])
 
   const rows: { lesson: Lesson; meta: string }[] =
     section === 'vocab'

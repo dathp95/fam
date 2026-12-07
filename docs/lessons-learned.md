@@ -424,3 +424,10 @@ Cách làm và các bẫy gặp phải:
 - **Kiểm:** bản build trong Chrome không đầu với dữ liệu giả cho một bài thật: cả ba mục hiện đúng bài, số lần nghe, điểm, số từ. Chưa thử iPhone.
 - **Giới hạn:** mục Từ vựng chưa có ngày vì `vocab.read` chỉ lưu id, không lưu thời điểm.
 - **Môi trường:** lần chạy này `vitest run` mặc định báo "Cannot read properties of undefined (reading 'config')" ở cả 42 file, kể cả khi bỏ hết thay đổi của mình (không phải lỗi mã); `--pool=vmForks` chạy bình thường (466 test qua). Chưa rõ nguyên nhân gốc.
+
+## Thành tích: bài lặp và dòng "Điểm cao nhất" lọt vào mục Nghe
+
+- **Lỗi người dùng thấy:** mục Nghe có 3 dòng "Lesson 1: Welcome!", dòng đầu hiện "Điểm cao nhất 98" (thông tin của mục Viết) thay vì số lần nghe và ngày.
+- **Nguyên nhân (suy ra, chưa tái hiện được):** danh sách bài ghép bài có sẵn với bài của người dùng; nếu một id xuất hiện hai lần thì cùng một bài hiện hai lần và hai dòng dùng chung `key` của React, nên khi đổi mục React tái dùng dòng cũ và còn sót chữ của mục trước. Catalog có sẵn không có id trùng, nên trùng nhiều khả năng đến từ bài của người dùng.
+- **Cách sửa:** gộp theo id trước khi dựng danh sách (mỗi bài một dòng). Build và 466 test qua.
+- **Bài học:** `key` phải là duy nhất; khi ghép hai nguồn danh sách thì gộp theo id trước. Nếu còn thấy ba dòng trùng thì ba bài đó có id khác nhau (cùng tên), cần xem lại dữ liệu bài.
