@@ -1,4 +1,5 @@
-import { useMemo, useState, type ReactNode } from 'react'
+import { useMemo, type ReactNode } from 'react'
+import { useKept } from '../hooks/useKept.ts'
 import { useLang } from '../hooks/useLang.ts'
 import type { Progress } from '../lib/progress.ts'
 import type { MediaLesson, StaticLesson } from '../lib/types.ts'
@@ -26,7 +27,8 @@ export function Achievements({
   onDictate: (lesson: Lesson) => void
 }) {
   const { m } = useLang()
-  const [section, setSection] = useState<Section>('vocab')
+  // Kept: Back from a lesson opened here returns to the same section.
+  const [section, setSection] = useKept<Section>('ach.section', 'vocab')
   // One row per lesson id: progress is kept by id, so a repeated id would draw the same lesson twice (and share one React key).
   const lessons = useMemo(() => [...new Map(all.map((l) => [l.id, l])).values()], [all])
 

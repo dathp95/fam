@@ -431,3 +431,15 @@ Cách làm và các bẫy gặp phải:
 - **Nguyên nhân (suy ra, chưa tái hiện được):** danh sách bài ghép bài có sẵn với bài của người dùng; nếu một id xuất hiện hai lần thì cùng một bài hiện hai lần và hai dòng dùng chung `key` của React, nên khi đổi mục React tái dùng dòng cũ và còn sót chữ của mục trước. Catalog có sẵn không có id trùng, nên trùng nhiều khả năng đến từ bài của người dùng.
 - **Cách sửa:** gộp theo id trước khi dựng danh sách (mỗi bài một dòng). Build và 466 test qua.
 - **Bài học:** `key` phải là duy nhất; khi ghép hai nguồn danh sách thì gộp theo id trước. Nếu còn thấy ba dòng trùng thì ba bài đó có id khác nhau (cùng tên), cần xem lại dữ liệu bài.
+
+## Nút Back: về đúng chỗ đã rời (tab, mục, danh sách, vị trí cuộn)
+
+- **Lỗi người dùng thấy:** ở tab Thành tích, mục Nghe, bấm vào một bài nghe rồi bấm Back thì về tab Thành tích nhưng mục nhảy về "Từ vựng".
+- **Nguyên nhân:** Home bị gỡ khỏi màn hình khi mở bài, nên mọi `useState` bên trong mất (mục đang chọn, ô tìm, bộ lọc sao, các thẻ (i) đã mở, số từ đã hiện). Tab và thư mục thì đã được giữ ở `App`, nên chỉ phần bên trong tab bị đặt lại. Ngoài ra mọi màn đều về đầu trang, và Back luôn về trang chủ dù màn được mở từ nơi khác.
+- **Rà lại toàn bộ hành vi Back và sửa:**
+  - Mục của Thành tích và ô tìm, bộ lọc sao, thẻ (i), "hiện thêm" của tab Từ vựng dùng `useKept` (giữ trong lượt dùng, tải lại trang thì về mặc định), như các bộ lọc của tab Nghe đã làm.
+  - Vị trí cuộn của trang chủ được nhớ khi rời và khôi phục khi quay về; màn khác vẫn bắt đầu từ đầu. Chỉ ghi lại khi danh sách trang chủ còn trên màn hình, vì khi gỡ nó trang co lại và trình duyệt tự cuộn, nếu ghi lúc đó sẽ lưu sai.
+  - Back quay về màn mà bài được mở từ đó: màn Từ vựng của bài mở từ màn kết quả → Back về màn kết quả; nghe hoặc viết mở từ màn từ vựng → Back về màn từ vựng; nghe mở từ màn kết quả → Back về màn kết quả. Làm bằng trường `from` (tuỳ chọn) trên các màn vocab, listen, practice, result và hàm `goBack`; không có `from` thì về trang chủ như cũ. Nút "Trang chủ" biểu tượng vẫn về thẳng trang chủ.
+  - Không đổi: nút ngôi nhà ở thanh trên, Streak, About, Guide, Donate (về About nếu mở từ About), Mới/Review vẫn về trang chủ. Nút bút trên màn nghe vẫn về trang chủ khi thoát (về màn nghe sẽ phát lại từ đầu).
+- **Kiểm:** bản build trong Chrome không đầu: Thành tích > Nghe > mở bài > Back → vẫn tab Thành tích, mục Nghe; mục Từ vựng > mở từ vựng > Back → vẫn mục Từ vựng; tab Từ vựng cuộn 500px, mở thẻ (i), bấm bài → nghe (cuộn 0) → Back → cuộn 500, thẻ (i) còn mở. Build, oxlint và 466 test qua (`--pool=vmForks`). Chưa thử từ màn kết quả trong trình duyệt (chưa chép hết một bài) và chưa thử iPhone (cử chỉ vuốt Back của hệ điều hành/nút Back của trình duyệt không đi qua các nút này, vì app chưa dùng lịch sử trình duyệt).
+- **Bài học:** mọi màn con mà người dùng quay lại bằng Back phải giữ trạng thái giao diện của màn cha; mỗi khi thêm trạng thái cục bộ vào một tab (mục, bộ lọc, ô tìm) dùng `useKept` ngay từ đầu. Màn mở từ nhiều nơi cần biết nơi mở nó (`from`) chứ không mặc định về trang chủ.

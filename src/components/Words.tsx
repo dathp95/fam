@@ -1,4 +1,5 @@
 import { memo, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react'
+import { useKept } from '../hooks/useKept.ts'
 import { useLang } from '../hooks/useLang.ts'
 import { speak, stopSpeaking, ttsSupported } from '../lib/tts.ts'
 import { collectVocab, filterVocab, type WordEntry } from '../lib/vocabIndex.ts'
@@ -10,15 +11,16 @@ const PAGE = 30
 /** The Từ vựng tab: the words of every open lesson in one list, with a filter and the device voice reading a word aloud. */
 export function Words({ lessons, onOpenLesson, starred, onStar }: { lessons: StaticLesson[]; onOpenLesson: (lesson: StaticLesson) => void; starred: readonly string[]; onStar: (word: string) => void }) {
   const { m } = useLang()
-  const [query, setQuery] = useState('')
-  const [limit, setLimit] = useState(PAGE)
+  // The search, filter and open (i) cards are kept: Back from a lesson opened here finds the list as it was left.
+  const [query, setQuery] = useKept('words.query', '')
+  const [limit, setLimit] = useKept('words.limit', PAGE)
   const [speaking, setSpeaking] = useState<string | null>(null)
   /** Only the magnifier shows until it is tapped; then the search box opens beside it. */
-  const [searchOpen, setSearchOpen] = useState(false)
+  const [searchOpen, setSearchOpen] = useKept('words.searchOpen', false)
   /** Only the starred words. */
-  const [starOnly, setStarOnly] = useState(false)
+  const [starOnly, setStarOnly] = useKept('words.starOnly', false)
   /** Words whose lessons are shown (the (i) button of the card). */
-  const [infoOpen, setInfoOpen] = useState<ReadonlySet<string>>(new Set())
+  const [infoOpen, setInfoOpen] = useKept<ReadonlySet<string>>('words.infoOpen', new Set())
   const entries = useMemo(() => collectVocab(lessons), [lessons])
   const starSet = useMemo(() => new Set(starred), [starred])
   // The box answers at once; the list follows when the phone has a moment (a letter may change all the cards).
@@ -48,7 +50,7 @@ export function Words({ lessons, onOpenLesson, starred, onStar }: { lessons: Sta
       if (!next.delete(word)) next.add(word)
       return next
     })
-  }, [])
+  }, [setInfoOpen])
   const star = useCallback((word: string) => latest.current.onStar(word), [])
   const openById = useCallback((id: string) => {
     const lesson = latest.current.lessons.find((x) => x.id === id)

@@ -47,10 +47,10 @@ type View =
   | { name: 'about' }
   | { name: 'guide' }
   | { name: 'streak' }
-  | { name: 'vocab'; lesson: StaticLesson | MediaLesson }
+  | { name: 'vocab'; lesson: StaticLesson | MediaLesson; from?: View }
   | { name: 'donate'; from: 'home' | 'about' }
   | { name: 'review'; draft: Draft }
-  | { name: 'listen'; queue: (StaticLesson | MediaLesson)[]; index: number; source: PlaybackSource; startAt: number }
+  | { name: 'listen'; queue: (StaticLesson | MediaLesson)[]; index: number; source: PlaybackSource; startAt: number; from?: View }
   | {
       name: 'practice'
       lesson: Lesson
@@ -59,6 +59,8 @@ type View =
       /** Dictation started from the listening list: XP for the whole lesson, can be continued. */
       plain?: boolean
       resume?: { next: number; scores: number[] } | null
+      /** The screen the Back button returns to (home when absent). */
+      from?: View
     }
   | {
       name: 'result'
@@ -68,6 +70,7 @@ type View =
       scores: number[]
       gained: number
       plain?: boolean
+      from?: View
     }
 
 export default function App() {
@@ -125,12 +128,24 @@ export default function App() {
     saveDictations(dictations)
   }, [dictations])
 
-  // A new screen always starts at the top (iOS may leave the page scrolled after the keyboard closes).
+  // A new screen starts at the top (iOS may leave the page scrolled after the keyboard closes); coming back to
+  // home returns to the place the learner left (the list they were reading).
+  const homeScroll = useRef(0)
   useEffect(() => {
-    window.scrollTo(0, 0)
+    const onScroll = () => {
+      // Only while the home list is on screen: leaving it shrinks the page and the browser scrolls by itself.
+      if (document.getElementById('home-panel')) homeScroll.current = window.scrollY
+    }
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
+  useEffect(() => {
+    window.scrollTo(0, view.name === 'home' ? homeScroll.current : 0)
   }, [view.name])
 
   const goHome = () => setView({ name: 'home' })
+  /** Back: the screen this one was opened from (a result, a vocabulary list), else home. */
+  const goBack = (from?: View) => setView(from ?? { name: 'home' })
 
   /** Resolve where audio comes from: nothing (TTS), a URL (static) or a stored Blob (media). */
   async function loadSource(lesson: Lesson): Promise<PlaybackSource | undefined> {
@@ -163,22 +178,22 @@ export default function App() {
   }
 
   /** Dictation from the listening list: continues where an unfinished one stopped. */
-  async function dictate(lesson: StaticLesson | MediaLesson) {
+  async function dictate(lesson: StaticLesson | MediaLesson, from?: View) {
     setMessage('')
     const source = await loadSource(lesson)
     if (source === undefined) return
-    setView({ name: 'practice', lesson, source, run: 0, plain: true, resume: resumeDictation(dictations, lesson.id, lesson.sentences.length) })
+    setView({ name: 'practice', lesson, source, run: 0, plain: true, resume: resumeDictation(dictations, lesson.id, lesson.sentences.length), from })
   }
 
   /** Listening: open the player for a lesson. */
-  async function listen(lessons: (StaticLesson | MediaLesson)[]) {
+  async function listen(lessons: (StaticLesson | MediaLesson)[], from?: View) {
     if (lessons.length === 0) return
     setMessage('')
     const source = await loadSource(lessons[0])
     if (source === undefined) return
     // A single lesson continues where it stopped; a list starts each lesson from the beginning.
     const startAt = lessons.length === 1 ? resumePosition(progress, lessons[0].id) : 0
-    setView({ name: 'listen', queue: lessons, index: 0, source, startAt })
+    setView({ name: 'listen', queue: lessons, index: 0, source, startAt, from })
   }
 
   async function edit(lesson: MediaLesson) {
@@ -311,7 +326,7 @@ File audio ﾄ柁ｰ盻｣c chuy盻ハ vﾃo inbox/lessons/done/, file c盻ｧa thﾆｰ m盻･c ﾄ柁
               }
             : undefined
         }
-        onQuit={goHome}
+        onQuit={() => goBack(view.from)}
         onFinish={(scores) => {
           const avg = averageScore(scores)
           const gained = dictationXp(avg)
@@ -330,7 +345,7 @@ File audio ﾄ柁ｰ盻｣c chuy盻ハ vﾃo inbox/lessons/done/, file c盻ｧa thﾆｰ m盻･c ﾄ柁
         source={view.source}
         progress={progress}
         onAnswered={onAnswered}
-        onQuit={goHome}
+        onQuit={() => goBack(view.from)}
         onFinish={(scores, gained) => {
           // Even if recording the score fails, still show the result screen.
           try {
@@ -380,7 +395,7 @@ File audio ﾄ柁ｰ盻｣c chuy盻ハ vﾃo inbox/lessons/done/, file c盻ｧa thﾆｰ m盻･c ﾄ柁
           onFolder={setHomeFolder}
         />
       )}
-      {view.name === 'vocab' && <Vocab lesson={view.lesson} onBack={goHome} onListen={() => void listen([view.lesson])} onDictate={() => void dictate(view.lesson)} />}
+      {view.name === 'vocab' && <Vocab lesson={view.lesson} onBack={() => goBack(view.from)} onListen={() => void listen([view.lesson], view)} onDictate={() => void dictate(view.lesson, view)} />}
       {view.name === 'listen' && (
         <Listen
           key={view.queue.map((l) => l.id).join('|')}
@@ -396,7 +411,7 @@ File audio ﾄ柁ｰ盻｣c chuy盻ハ vﾃo inbox/lessons/done/, file c盻ｧa thﾆｰ m盻･c ﾄ柁
             setCelebration(buildCelebration(before, after, id, Date.now(), Math.random()))
           }}
           onPosition={(id, seconds) => setProgress((p) => recordPosition(p, id, seconds))}
-          onBack={goHome}
+          onBack={() => goBack(view.from)}
           onDictate={(lesson) => void dictate(lesson)}
           theme={theme}
           onToggleTheme={toggle}
@@ -428,11 +443,11 @@ File audio ﾄ柁ｰ盻｣c chuy盻ハ vﾃo inbox/lessons/done/, file c盻ｧa thﾆｰ m盻･c ﾄ柁
           scores={view.scores}
           gained={view.gained}
           onAgain={() => {
-            setView({ name: 'practice', lesson: view.lesson, source: view.source, run: view.run + 1, plain: view.plain })
+            setView({ name: 'practice', lesson: view.lesson, source: view.source, run: view.run + 1, plain: view.plain, from: view.from })
           }}
           onHome={goHome}
-          onListen={view.lesson.kind !== 'tts' ? () => void listen([view.lesson as StaticLesson | MediaLesson]) : undefined}
-          onVocab={view.lesson.kind !== 'tts' && (view.lesson.vocab?.length ?? 0) > 0 ? () => setView({ name: 'vocab', lesson: view.lesson as StaticLesson | MediaLesson }) : undefined}
+          onListen={view.lesson.kind !== 'tts' ? () => void listen([view.lesson as StaticLesson | MediaLesson], view) : undefined}
+          onVocab={view.lesson.kind !== 'tts' && (view.lesson.vocab?.length ?? 0) > 0 ? () => setView({ name: 'vocab', lesson: view.lesson as StaticLesson | MediaLesson, from: view }) : undefined}
         />
       )}
       {celebration && <CelebrationToast key={celebration.id} data={celebration} onDone={dismissCelebration} />}
