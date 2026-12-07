@@ -502,3 +502,5 @@ Cách làm và các bẫy gặp phải:
 - **Nguyên nhân:** mình đảo màu ở nền tối với suy nghĩ "học nhiều hơn thì sáng hơn" (trên nền tối thì sáng = nổi bật), nhưng người dùng đọc "đậm" theo màu xanh đậm ở mọi nền.
 - **Sửa:** bỏ hai bộ màu riêng của nền tối; `--day-all: #16a34a` (đậm) và `--day-some: #86e3a5` (nhạt) dùng chung cho cả hai nền, nên đủ 3 kỹ năng luôn là xanh đậm hơn. Đã chụp lại nền tối ở 390px: ô đủ 3 kỹ năng đậm, ô có học nhạt, vẫn tách rõ khỏi nền xám.
 - **Bài học:** khi người dùng đã chọn một quy ước màu (đậm = nhiều hơn) thì giữ nguyên ở mọi giao diện, đừng tự đảo theo suy luận riêng cho nền tối; nếu thấy khó nhìn thì hỏi hoặc điều chỉnh độ tương phản chứ không đổi thứ tự.
+
+- **Bốn nút của Thành tích: gần nhau, hình vuông:** bỏ căn đều hai mép (`space-between`), nay xếp sát từ bên trái với khoảng cách 8px (`gap`), mỗi nút 44x44px (đủ chạm) và bo góc nhẹ 10px thay vì tròn. Đã chụp ở 390px.
