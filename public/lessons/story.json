@@ -1,0 +1,307 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "the-legend-of-chung-cake-and-day-cake-part-1",
+      "kind": "static",
+      "title": "The Legend of Chung Cake and Day Cake - Part 1",
+      "langId": "en",
+      "createdAt": 1796639873077,
+      "audioUrl": "lessons/voa/the-legend-of-chung-cake-and-day-cake-part-1.mp3",
+      "duration": 69.384,
+      "sentences": [
+        {
+          "id": "the-legend-of-chung-cake-and-day-cake-part-1-1",
+          "text": "Once upon a time, a wise king ruled over the peaceful land of Vietnam.",
+          "start": 0.0,
+          "end": 5.15,
+          "subs": {
+            "vi": "Ngày xửa ngày xưa, một vị vua thông thái trị vì vùng đất Việt Nam thanh bình."
+          }
+        },
+        {
+          "id": "the-legend-of-chung-cake-and-day-cake-part-1-2",
+          "text": "Now, the old king felt very tired and weak.",
+          "start": 6.24,
+          "end": 9.73,
+          "subs": {
+            "vi": "Bây giờ, vị vua già cảm thấy rất mệt mỏi và yếu ớt."
+          }
+        },
+        {
+          "id": "the-legend-of-chung-cake-and-day-cake-part-1-3",
+          "text": "He wanted to choose a good son to become the next king.",
+          "start": 10.83,
+          "end": 14.58,
+          "subs": {
+            "vi": "Ông muốn chọn một người con trai tốt để trở thành vị vua tiếp theo."
+          }
+        },
+        {
+          "id": "the-legend-of-chung-cake-and-day-cake-part-1-4",
+          "text": "The king had twenty smart and strong princes.",
+          "start": 15.68,
+          "end": 19.08,
+          "subs": {
+            "vi": "Nhà vua có hai mươi hoàng tử thông minh và khỏe mạnh."
+          }
+        },
+        {
+          "id": "the-legend-of-chung-cake-and-day-cake-part-1-5",
+          "text": "One sunny morning, he called all his sons to the grand castle.",
+          "start": 20.17,
+          "end": 24.5,
+          "subs": {
+            "vi": "Một buổi sáng nắng đẹp, ông gọi tất cả các con trai đến lâu đài nguy nga."
+          }
+        },
+        {
+          "id": "the-legend-of-chung-cake-and-day-cake-part-1-6",
+          "text": "The king spoke slowly and clearly to the young men.",
+          "start": 25.6,
+          "end": 29.21,
+          "subs": {
+            "vi": "Nhà vua nói chậm rãi và rõ ràng với các chàng trai trẻ."
+          }
+        },
+        {
+          "id": "the-legend-of-chung-cake-and-day-cake-part-1-7",
+          "text": "Next month is our important Tet holiday.",
+          "start": 30.31,
+          "end": 33.68,
+          "subs": {
+            "vi": "Tháng tới là ngày lễ Tết quan trọng của chúng ta."
+          }
+        },
+        {
+          "id": "the-legend-of-chung-cake-and-day-cake-part-1-8",
+          "text": "Each prince must bring a special dish for our ancestors.",
+          "start": 34.78,
+          "end": 38.62,
+          "subs": {
+            "vi": "Mỗi hoàng tử phải mang một món ăn đặc biệt để dâng lên tổ tiên."
+          }
+        },
+        {
+          "id": "the-legend-of-chung-cake-and-day-cake-part-1-9",
+          "text": "The food does not need to be expensive or rare.",
+          "start": 39.72,
+          "end": 43.26,
+          "subs": {
+            "vi": "Món ăn không cần phải đắt đỏ hay quý hiếm."
+          }
+        },
+        {
+          "id": "the-legend-of-chung-cake-and-day-cake-part-1-10",
+          "text": "However, it must show a kind heart and deep respect.",
+          "start": 44.36,
+          "end": 48.21,
+          "subs": {
+            "vi": "Tuy nhiên, nó phải thể hiện một tấm lòng nhân hậu và sự kính trọng sâu sắc."
+          }
+        },
+        {
+          "id": "the-legend-of-chung-cake-and-day-cake-part-1-11",
+          "text": "Whoever brings the best dish will happily take my throne.",
+          "start": 49.31,
+          "end": 53.35,
+          "subs": {
+            "vi": "Bất cứ ai mang đến món ăn ngon nhất sẽ vui vẻ nhận lấy ngai vàng của ta."
+          }
+        },
+        {
+          "id": "the-legend-of-chung-cake-and-day-cake-part-1-12",
+          "text": "The princes listened carefully and bowed respectfully to their father.",
+          "start": 54.45,
+          "end": 59.09,
+          "subs": {
+            "vi": "Các hoàng tử chăm chú lắng nghe và cúi đầu kính cẩn trước cha mình."
+          }
+        },
+        {
+          "id": "the-legend-of-chung-cake-and-day-cake-part-1-13",
+          "text": "Then, they quickly left the castle to prepare their gifts.",
+          "start": 60.19,
+          "end": 63.96,
+          "subs": {
+            "vi": "Sau đó, họ nhanh chóng rời khỏi lâu đài để chuẩn bị lễ vật."
+          }
+        },
+        {
+          "id": "the-legend-of-chung-cake-and-day-cake-part-1-14",
+          "text": "Everyone wanted to win the great contest.",
+          "start": 65.06,
+          "end": 68.29,
+          "subs": {
+            "vi": "Ai cũng muốn giành chiến thắng trong cuộc thi lớn này."
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Story",
+      "vocab": [
+        {
+          "word": "wise",
+          "meaning": "thông thái, khôn ngoan",
+          "ipa": "/waɪz/",
+          "example": "A wise king ruled the land."
+        },
+        {
+          "word": "rule",
+          "meaning": "trị vì, cai trị",
+          "ipa": "/ruːl/",
+          "example": "The king ruled over the country."
+        },
+        {
+          "word": "peaceful",
+          "meaning": "thanh bình, yên bình",
+          "ipa": "/ˈpiːsfl/",
+          "example": "They lived in a peaceful land."
+        },
+        {
+          "word": "weak",
+          "meaning": "yếu ớt",
+          "ipa": "/wiːk/",
+          "example": "The old king felt very weak."
+        },
+        {
+          "word": "prince",
+          "meaning": "hoàng tử",
+          "ipa": "/prɪns/",
+          "example": "The king had twenty smart princes."
+        },
+        {
+          "word": "grand",
+          "meaning": "nguy nga, tráng lệ",
+          "ipa": "/ɡrænd/",
+          "example": "They came to the grand castle."
+        },
+        {
+          "word": "castle",
+          "meaning": "lâu đài",
+          "ipa": "/ˈkɑːsl/",
+          "example": "The king lived in a castle."
+        },
+        {
+          "word": "slowly",
+          "meaning": "một cách chậm rãi",
+          "ipa": "/ˈsləʊli/",
+          "example": "The old king spoke very slowly."
+        },
+        {
+          "word": "clearly",
+          "meaning": "một cách rõ ràng",
+          "ipa": "/ˈklɪəli/",
+          "example": "He spoke clearly to his sons."
+        },
+        {
+          "word": "important",
+          "meaning": "quan trọng",
+          "ipa": "/ɪmˈpɔːtnt/",
+          "example": "Tet is an important holiday."
+        },
+        {
+          "word": "special",
+          "meaning": "đặc biệt",
+          "ipa": "/ˈspeʃl/",
+          "example": "Each prince brought a special dish."
+        },
+        {
+          "word": "dish",
+          "meaning": "món ăn",
+          "ipa": "/dɪʃ/",
+          "example": "He cooked a very delicious dish."
+        },
+        {
+          "word": "ancestor",
+          "meaning": "tổ tiên",
+          "ipa": "/ˈænsestə(r)/",
+          "example": "They made food for their ancestors."
+        },
+        {
+          "word": "expensive",
+          "meaning": "đắt đỏ",
+          "ipa": "/ɪkˈspensɪv/",
+          "example": "The food was not expensive."
+        },
+        {
+          "word": "rare",
+          "meaning": "quý hiếm",
+          "ipa": "/reə(r)/",
+          "example": "They looked for rare forest food."
+        },
+        {
+          "word": "respect",
+          "meaning": "sự kính trọng",
+          "ipa": "/rɪˈspekt/",
+          "example": "The dish showed deep respect."
+        },
+        {
+          "word": "throne",
+          "meaning": "ngai vàng",
+          "ipa": "/θrəʊn/",
+          "example": "The best son took the throne."
+        },
+        {
+          "word": "carefully",
+          "meaning": "một cách cẩn thận, chăm chú",
+          "ipa": "/ˈkeəfəli/",
+          "example": "The young princes listened very carefully."
+        },
+        {
+          "word": "bow",
+          "meaning": "cúi đầu, cúi chào",
+          "ipa": "/baʊ/",
+          "example": "They bowed to their old father."
+        },
+        {
+          "word": "contest",
+          "meaning": "cuộc thi",
+          "ipa": "/ˈkɒntest/",
+          "example": "Everyone wanted to win the contest."
+        },
+        {
+          "word": "once upon a time",
+          "meaning": "ngày xửa ngày xưa",
+          "ipa": "/wʌns əˈpɒn ə taɪm/",
+          "example": "Once upon a time, a king lived."
+        },
+        {
+          "word": "next month",
+          "meaning": "tháng tới",
+          "ipa": "/nekst mʌnθ/",
+          "example": "Next month is our big holiday."
+        },
+        {
+          "word": "kind heart",
+          "meaning": "tấm lòng nhân hậu",
+          "ipa": "/kaɪnd hɑːt/",
+          "example": "The prince had a kind heart."
+        },
+        {
+          "word": "deep respect",
+          "meaning": "sự kính trọng sâu sắc",
+          "ipa": "/diːp rɪˈspekt/",
+          "example": "He showed deep respect for ancestors."
+        },
+        {
+          "word": "bow respectfully",
+          "meaning": "cúi đầu kính cẩn",
+          "ipa": "/baʊ rɪˈspektfəli/",
+          "example": "The sons bowed respectfully to him."
+        },
+        {
+          "word": "leave quickly",
+          "meaning": "rời đi nhanh chóng",
+          "ipa": "/liːv ˈkwɪkli/",
+          "example": "They left the castle very quickly."
+        }
+      ]
+    }
+  ]
+}
