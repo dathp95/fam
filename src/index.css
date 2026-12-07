@@ -16,21 +16,19 @@
   --bad: #b3261e; --bad-bg: #fbe3e1; --extra: #6a5a8a;
   --display: 'Sora', system-ui, sans-serif; --body: 'Source Sans 3', system-ui, sans-serif;
   --kind-listen: #257de0; --kind-write: #f47230; --kind-vocab: #6a4ce2;
-  --day-all: #16a34a; --day-some: #86e3a5;
+  --day-all: #16a34a; --day-some: #86e3a5; /* the same on both themes: all three skills is always the deeper green */
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
     --bad: #ff8f86; --bad-bg: #43211f; --extra: #b7a6dc;
     --kind-listen: #338ced; --kind-write: #e76624; --kind-vocab: #9887ef;
-    --day-all: #4ade80; --day-some: #2f9e5b;
     color-scheme: dark;
   }
 }
 :root[data-theme='dark'] {
   --bad: #ff8f86; --bad-bg: #43211f; --extra: #b7a6dc;
   --kind-listen: #338ced; --kind-write: #e76624; --kind-vocab: #9887ef;
-  --day-all: #4ade80; --day-some: #2f9e5b;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }

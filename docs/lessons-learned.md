@@ -495,3 +495,10 @@ Cách làm và các bẫy gặp phải:
 - **Kiểm:** build, 474 test qua (`--pool=vmForks`); ảnh chụp sáng và tối ở 390px.
 
 - **Dải 30 ngày, gam xanh:** ngày "Có học" đổi từ cam sang xanh nhạt hơn ngày "Học đủ 3 kỹ năng". Nền sáng: có học `#86e3a5`, đủ 3 `#16a34a`; nền tối (đảo cho sáng dần theo mức): có học `#2f9e5b`, đủ 3 `#4ade80`. Đã chụp cả hai nền ở 390px. Lưu ý: ở nền sáng ô xám (không học) và xanh nhạt (có học) vẫn tách được nhờ sắc xanh, nhưng nếu thấy khó phân biệt có thể làm xám đậm hơn hoặc xanh nhạt đậm hơn một chút.
+
+## Nền tối: màu "Học đủ 3 kỹ năng" phải đậm hơn "Có học"
+
+- **Lỗi người dùng thấy:** ở nền tối, ô học đủ 3 kỹ năng (`#4ade80`, xanh sáng) lại **nhạt/sáng hơn** ô có học (`#2f9e5b`), ngược với nền sáng và ngược ý người dùng (đủ 3 kỹ năng phải là xanh đậm hơn).
+- **Nguyên nhân:** mình đảo màu ở nền tối với suy nghĩ "học nhiều hơn thì sáng hơn" (trên nền tối thì sáng = nổi bật), nhưng người dùng đọc "đậm" theo màu xanh đậm ở mọi nền.
+- **Sửa:** bỏ hai bộ màu riêng của nền tối; `--day-all: #16a34a` (đậm) và `--day-some: #86e3a5` (nhạt) dùng chung cho cả hai nền, nên đủ 3 kỹ năng luôn là xanh đậm hơn. Đã chụp lại nền tối ở 390px: ô đủ 3 kỹ năng đậm, ô có học nhạt, vẫn tách rõ khỏi nền xám.
+- **Bài học:** khi người dùng đã chọn một quy ước màu (đậm = nhiều hơn) thì giữ nguyên ở mọi giao diện, đừng tự đảo theo suy luận riêng cho nền tối; nếu thấy khó nhìn thì hỏi hoặc điều chỉnh độ tương phản chứ không đổi thứ tự.
