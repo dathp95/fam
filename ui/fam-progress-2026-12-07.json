@@ -1,0 +1,372 @@
+{
+  "app": "fam",
+  "kind": "progress",
+  "version": 1,
+  "exportedAt": "2026-12-07T07:27:17.151Z",
+  "progress": {
+    "xp": 5726,
+    "streak": 9,
+    "last": "2026-12-07",
+    "sentences": 12,
+    "lessonsDone": {
+      "voa-l01-welcome": {
+        "best": 86,
+        "at": 1796230877681
+      }
+    },
+    "history": {
+      "voa-l01-welcome": [
+        86
+      ]
+    },
+    "listens": {
+      "a2-01-becky-daily-routine": {
+        "count": 25,
+        "last": "2026-12-06T10:42:20.821Z"
+      },
+      "voa-l01-welcome": {
+        "count": 11,
+        "last": "2026-12-06T05:29:26.219Z",
+        "position": 2.461983361895315
+      },
+      "r2-politeness": {
+        "count": 8,
+        "last": "2026-12-07T06:10:03.237Z"
+      },
+      "r1-recycling": {
+        "count": 8,
+        "last": "2026-12-07T06:07:38.351Z"
+      },
+      "a2-using-a-computer": {
+        "count": 12,
+        "last": "2026-12-06T11:11:32.506Z"
+      },
+      "a2-emotions-feelings": {
+        "count": 10,
+        "last": "2026-12-06T11:15:58.466Z",
+        "position": 44.99538484768248
+      },
+      "s1-how-ev-batteries-work": {
+        "count": 5,
+        "last": "2026-11-30T14:24:28.477Z"
+      },
+      "a2-11-food-and-meals": {
+        "count": 10,
+        "last": "2026-12-05T11:01:57.163Z"
+      },
+      "a2-12-school-subjects": {
+        "count": 6,
+        "last": "2026-12-05T06:12:23.747Z",
+        "position": 137.3552320625523
+      },
+      "improve-vocabulary-a1-3-minute-story-clothes": {
+        "count": 14,
+        "last": "2026-12-06T10:48:20.523Z"
+      },
+      "improve-vocabulary-a1-3-minute-story-weather-and-seasons": {
+        "count": 13,
+        "last": "2026-12-06T10:50:59.412Z"
+      },
+      "a1-places-in-my-city": {
+        "count": 19,
+        "last": "2026-12-06T10:45:19.672Z"
+      },
+      "a2-stories-from-my-childhood": {
+        "count": 13,
+        "last": "2026-12-06T10:55:23.422Z"
+      },
+      "a2-housing-and-furniture": {
+        "count": 10,
+        "last": "2026-12-05T16:05:58.330Z"
+      },
+      "a2-health-wellness": {
+        "count": 7,
+        "last": "2026-12-05T16:06:16.401Z"
+      },
+      "a2-travelling-tips": {
+        "count": 9,
+        "last": "2026-12-05T10:58:45.739Z"
+      },
+      "a2-13-a-day-at-the-office": {
+        "count": 5,
+        "last": "2026-12-03T14:56:26.519Z",
+        "position": 128.50720903808062
+      },
+      "a2-14-summer-vacation": {
+        "count": 2,
+        "last": "2026-12-02T15:44:23.324Z"
+      },
+      "cam-19-test-1-part-4-the-ceide-fields-neolithic-site": {
+        "count": 0,
+        "last": "2026-12-01T15:20:04.036Z"
+      },
+      "cam-19-test-1-part-1-school-visits-to-a-nature-park": {
+        "count": 5,
+        "last": "2026-12-06T07:47:24.307Z"
+      },
+      "a2-15-coffee-history-use": {
+        "count": 1,
+        "last": "2026-12-02T15:40:00.034Z"
+      },
+      "p7-tips-to-peel-taro-without-itching": {
+        "count": 1,
+        "last": "2026-12-02T09:59:22.813Z",
+        "position": 179.31959724770024
+      },
+      "cam-19-test-1-part-2-twinning-association-and-farley-house": {
+        "count": 0,
+        "last": "2026-12-03T17:18:35.056Z",
+        "position": 71.73215407674951
+      },
+      "voa-l02-hello-im-anna": {
+        "count": 4,
+        "last": "2026-12-05T12:17:34.492Z"
+      },
+      "p20-vietnam-welcomes-belarusian-president-for-official-visit": {
+        "count": 2,
+        "last": "2026-12-02T16:42:22.829Z"
+      },
+      "p19-nato-divided-over-shooting-down-russian-missiles-in-ukraine": {
+        "count": 1,
+        "last": "2026-12-02T15:24:16.681Z",
+        "position": 92.9323064244451
+      },
+      "a2-17-freetime": {
+        "count": 1,
+        "last": "2026-12-02T15:34:20.603Z"
+      },
+      "a2-16-chocolate": {
+        "count": 1,
+        "last": "2026-12-02T15:37:10.273Z"
+      },
+      "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng": {
+        "count": 1,
+        "last": "2026-12-04T08:48:50.090Z",
+        "position": 18.86478476307023
+      },
+      "conversation-1-photocopying-documents-at-another-branch": {
+        "count": 12,
+        "last": "2026-12-04T13:31:00.716Z",
+        "position": 14.80574091054658
+      },
+      "conversation-2-temporary-production-manager-replacement": {
+        "count": 3,
+        "last": "2026-12-04T14:51:38.248Z",
+        "position": 3.365506008084362
+      },
+      "conversation-3-dropping-off-signed-documents-for-a-client": {
+        "count": 3,
+        "last": "2026-12-04T13:14:18.624Z"
+      },
+      "conversation-4-checking-on-an-emergency-dental-insurance-claim": {
+        "count": 3,
+        "last": "2026-12-04T13:14:53.829Z"
+      },
+      "conversation-5-delayed-expedited-computer-delivery": {
+        "count": 3,
+        "last": "2026-12-03T15:50:47.416Z"
+      },
+      "conversation-6-long-airport-check-in-line-and-priority-boarding": {
+        "count": 2,
+        "last": "2026-12-04T13:33:11.901Z",
+        "position": 4.594933783446842
+      },
+      "conversation-7-invitation-to-a-minimalist-design-workshop": {
+        "count": 2,
+        "last": "2026-12-03T15:52:25.405Z"
+      },
+      "conversation-8-rescheduling-a-doctor-s-appointment": {
+        "count": 2,
+        "last": "2026-12-03T15:53:10.357Z"
+      },
+      "conversation-9-returning-tight-dress-shoes-by-mail": {
+        "count": 2,
+        "last": "2026-12-04T05:54:52.033Z",
+        "position": 25.83460891809236
+      },
+      "conversation-10-reporting-a-tear-in-a-rental-car-seat": {
+        "count": 1,
+        "last": "2026-12-03T13:26:02.607Z"
+      },
+      "short-talk-1-heavy-snowfall-traffic-report": {
+        "count": 2,
+        "last": "2026-12-04T06:32:55.889Z"
+      },
+      "p1-palau-deep-seawater-farming": {
+        "count": 1,
+        "last": "2026-12-03T15:59:51.972Z"
+      },
+      "p3-green-standards-and-export-order-costs": {
+        "count": 0,
+        "last": "2026-12-03T16:32:03.108Z",
+        "position": 4.4573108696357835
+      },
+      "short-talk-2-country-fair-door-prizes-and-raffle": {
+        "count": 1,
+        "last": "2026-12-05T12:09:25.585Z"
+      },
+      "short-talk-50-giant-deals-annual-autumn-furniture-sale-and-hospital-worker-warranty-offer": {
+        "count": 0,
+        "last": "2026-12-04T13:33:24.468Z",
+        "position": 1.2611211404317715
+      },
+      "p18-china-may-have-tested-orbital-space-weapons": {
+        "count": 0,
+        "last": "2026-12-04T16:27:20.876Z",
+        "position": 141.63537821989524
+      },
+      "how-touchscreens-work-the-history-and-layered-structure": {
+        "count": 2,
+        "last": "2026-12-05T12:30:30.083Z"
+      },
+      "how-touchscreens-work-capacitive-technology-and-finger-coordinates": {
+        "count": 1,
+        "last": "2026-12-05T12:45:31.835Z",
+        "position": 29.225580011402432
+      },
+      "why-smartphone-companies-release-new-phones-every-year-history-and-market-competition": {
+        "count": 4,
+        "last": "2026-12-05T15:16:50.486Z"
+      },
+      "why-smartphone-companies-release-new-phones-every-year-business-strategy-and-buying-advice": {
+        "count": 2,
+        "last": "2026-12-05T15:25:00.275Z"
+      },
+      "voa-03-i-am-here": {
+        "count": 1,
+        "last": "2026-12-05T12:19:51.433Z"
+      },
+      "voa-l04-what-is-it": {
+        "count": 1,
+        "last": "2026-12-05T12:21:43.342Z"
+      },
+      "voa-l05-where-are-you": {
+        "count": 1,
+        "last": "2026-12-05T12:22:58.723Z"
+      },
+      "voa-l06-where-is-the-gym": {
+        "count": 1,
+        "last": "2026-12-05T12:25:06.762Z"
+      },
+      "car-aerodynamics-drag-downforce-and-streamlined-shapes": {
+        "count": 1,
+        "last": "2026-12-05T15:29:49.002Z"
+      },
+      "car-aerodynamics-wind-tunnels-electric-vehicles-and-daily-driving": {
+        "count": 1,
+        "last": "2026-12-05T15:34:52.461Z"
+      },
+      "stranded-vs-solid-wire-structure-flexibility-and-strength": {
+        "count": 0,
+        "last": "2026-12-05T15:35:02.809Z",
+        "position": 1.96708448948345
+      },
+      "cam-19-test-2-part-1-joining-a-guitar-group": {
+        "count": 1,
+        "last": "2026-12-06T07:53:34.335Z"
+      },
+      "finding-and-losing-things": {
+        "count": 6,
+        "last": "2026-12-07T06:12:05.573Z"
+      }
+    },
+    "days": [
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-07"
+    ]
+  },
+  "extras": {
+    "favorites": {
+      "folders": [],
+      "lessons": [
+        "a2-01-becky-daily-routine",
+        "a1-places-in-my-city"
+      ],
+      "words": [
+        "democratic",
+        "demolish",
+        "demonstration",
+        "keep the environment clean",
+        "pick up the rubbish",
+        "make useful things",
+        "apologize when i make a mistake",
+        "say please and thank you",
+        "make a good impression",
+        "get along well with others",
+        "feel comfortable working with someone",
+        "show respect to others",
+        "build good relationships"
+      ]
+    },
+    "unlockedFolders": [
+      "redo 1::9c08a8beafcb7c47e9bf72c5d41452dc67ead2dd2c20c649cf61c31e86e744a0",
+      "redo 1::b58dbe1199e7f8d26162ec739f139ba088dce1be57330aad24e3c75e53357d66"
+    ],
+    "listenPrefs": {
+      "showText": true,
+      "showSub": false,
+      "subLang": "vi",
+      "rate": 1,
+      "shadowFactor": 1.5,
+      "repeat": "all",
+      "shuffle": false
+    },
+    "dictations": {
+      "a2-using-a-computer": {
+        "next": 3,
+        "scores": [
+          0,
+          0,
+          0
+        ],
+        "at": 1795951114458
+      },
+      "a1-places-in-my-city": {
+        "next": 15,
+        "scores": [
+          100,
+          89,
+          100,
+          100,
+          89,
+          100,
+          90,
+          100,
+          86,
+          67,
+          75,
+          60,
+          63,
+          82,
+          80
+        ],
+        "at": 1796276918501
+      },
+      "voa-l01-welcome": {
+        "next": 1,
+        "scores": [
+          100
+        ],
+        "at": 1796525337720
+      }
+    },
+    "vocabRead": [
+      "a1-places-in-my-city",
+      "a2-01-becky-daily-routine",
+      "conversation-1-photocopying-documents-at-another-branch",
+      "conversation-3-dropping-off-signed-documents-for-a-client",
+      "p18-china-may-have-tested-orbital-space-weapons",
+      "r1-recycling",
+      "r2-politeness"
+    ],
+    "uiLang": "vi",
+    "theme": "dark"
+  }
+}
