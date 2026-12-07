@@ -563,3 +563,11 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 /* Result card: four icon buttons side by side */
 .result-actions { flex-wrap: nowrap; }
 .result-actions .btn.icon { flex: 1 1 0; }
+
+/* Thành tích tab: three sections and one row per finished lesson */
+.ach-tabs .btn.chip { display: inline-flex; align-items: center; gap: 6px; }
+.ach-count { margin: 0; font-size: 14px; }
+.ach-row { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 14px; text-align: left; cursor: pointer; color: inherit; font: inherit; }
+.ach-title { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.ach-title .muted { font-size: 13px; }
+.ach-row > svg { flex: none; color: var(--ok); }

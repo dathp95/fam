@@ -60,7 +60,7 @@ describe('stepTab', () => {
 
 describe('listening tabs', () => {
   it('are Thư mục, Nghe and Gần đây, opening on Nghe', () => {
-    expect(LISTEN_TABS.map((t) => t.label)).toEqual(['Thư mục', 'Nghe', 'Gần đây', 'Từ vựng'])
+    expect(LISTEN_TABS.map((t) => t.label)).toEqual(['Thư mục', 'Nghe', 'Gần đây', 'Từ vựng', 'Thành tích'])
     expect(tabsFor(false)).toBe(LISTEN_TABS)
     expect(tabsFor(true)).toBe(HOME_TABS)
     expect(defaultTab(false)).toBe('listen')
@@ -70,8 +70,9 @@ describe('listening tabs', () => {
   it('stepTab wraps inside the given tabs', () => {
     expect(stepTab('listen', 1, LISTEN_TABS)).toBe('recent')
     expect(stepTab('recent', 1, LISTEN_TABS)).toBe('words')
-    expect(stepTab('words', 1, LISTEN_TABS)).toBe('menu')
-    expect(stepTab('menu', -1, LISTEN_TABS)).toBe('words')
+    expect(stepTab('words', 1, LISTEN_TABS)).toBe('achievements')
+    expect(stepTab('achievements', 1, LISTEN_TABS)).toBe('menu')
+    expect(stepTab('menu', -1, LISTEN_TABS)).toBe('achievements')
     expect(stepTab('listen', -1, LISTEN_TABS)).toBe('menu')
   })
 })

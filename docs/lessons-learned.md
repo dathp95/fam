@@ -415,3 +415,12 @@ Cách làm và các bẫy gặp phải:
 - **Vấn đề kèm theo:** nút sắp xếp mới/cũ (`sortByLessonOrder`) dựa vào **số trong tiêu đề** để biết thứ tự; bỏ tiêu đề thì thứ tự sẽ thành theo bảng chữ cái. Cách xử lý: gán `order` = số cũ (1..20) cho từng bài Podcast, và `sortByLessonOrder` dùng `order` khi **mọi** bài trong danh sách đều có `order`, ngược lại vẫn dùng số trong tiêu đề (điều kiện "mọi bài" để so sánh nhất quán). Việc này còn sửa luôn việc "P2 đứng đầu" trong danh sách mặc định: bài P2 có `order: 9` lẻ loi nên được xếp trước các bài chưa có `order`; nay cả 20 bài có `order` 1..20 nên xếp đúng P1, P2, P3…
 - **Kiểm:** thêm test cho sắp xếp theo `order` (cả trường hợp có một bài thiếu `order`); xem danh sách trong bản build.
 - **Bài học:** trước khi xoá một phần của tiêu đề, tìm xem có chỗ nào đang dùng nó làm khoá sắp xếp. Các thư mục khác (IELTS, TOEIC, A2) cũng có vài bài mang `order` lẻ loi (ví dụ IELTS bài đầu `order: 9`) làm bài đó nổi lên đầu danh sách; nên rà lại khi có dịp.
+
+## Tab "Thành tích": bài đã học theo ba mục Từ vựng | Nghe | Viết
+
+- **Yêu cầu:** thêm tab Thành tích (biểu tượng cúp, đứng sau tab Từ vựng) với ba mục nhỏ, mỗi mục liệt kê các bài đã học hoặc đã làm.
+- **Quyết định (đã hỏi người dùng):** Từ vựng = bài đã đọc hết từ vựng (`fam.vocab.read`); Nghe = bài đã nghe hết ít nhất 1 lần (`listens[id].count > 0`, mới nhất trước, hiện số lần và ngày); Viết = bài chép chính tả đã đạt điểm (`lessonsDone`, hiện điểm cao nhất và ngày). Bấm một bài mở đúng màn tương ứng (từ vựng / nghe / chép chính tả).
+- **Cách làm:** `Achievements.tsx` (mới) nhận danh sách bài đang mở (`openList` và bài của người dùng), `progress` và tập `vocabRead`; không tạo dữ liệu mới. Thêm `TrophyIcon`, chữ `ach.*` và `tabs.achievements` (vi/en), tab `achievements` trong `LISTEN_TABS` (test `homeTabs` và `stepTab` cập nhật).
+- **Kiểm:** bản build trong Chrome không đầu với dữ liệu giả cho một bài thật: cả ba mục hiện đúng bài, số lần nghe, điểm, số từ. Chưa thử iPhone.
+- **Giới hạn:** mục Từ vựng chưa có ngày vì `vocab.read` chỉ lưu id, không lưu thời điểm.
+- **Môi trường:** lần chạy này `vitest run` mặc định báo "Cannot read properties of undefined (reading 'config')" ở cả 42 file, kể cả khi bỏ hết thay đổi của mình (không phải lỗi mã); `--pool=vmForks` chạy bình thường (466 test qua). Chưa rõ nguyên nhân gốc.

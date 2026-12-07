@@ -20,9 +20,10 @@ import { LESSON_SOURCES, referenceOf, type LessonSourceId } from '../lib/sources
 import type { Lesson, MediaLesson, StaticLesson } from '../lib/types.ts'
 import { matchesQuery } from '../lib/search.ts'
 import { Words } from './Words.tsx'
+import { Achievements } from './Achievements.tsx'
 import { loadVocabRead } from '../lib/vocabRead.ts'
 import { favoritesFirst, loadFavorites, saveFavorites, toggleFolder, toggleLesson, toggleWord, type Favorites } from '../lib/favorites.ts'
-import { BackIcon, BookIcon, DownloadIcon, ChevronIcon, FavoriteIcon, InfoIcon, InProgressIcon, LinkIcon, SettingsIcon, SortIcon, SearchIcon, VisibilityIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PencilIcon, UnlockIcon } from './icons.tsx'
+import { BackIcon, BookIcon, DownloadIcon, ChevronIcon, FavoriteIcon, InfoIcon, InProgressIcon, LinkIcon, SettingsIcon, SortIcon, SearchIcon, VisibilityIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PencilIcon, TrophyIcon, UnlockIcon } from './icons.tsx'
 
 interface Props {
   progress: Progress
@@ -693,6 +694,16 @@ export function Home({
           </>
         )}
 
+        {tab === 'achievements' && (
+          <>
+            {catalog === null && <p className="status">{m.home.loading}</p>}
+            {catalog?.error && <p className="muted">{m.home.loadError}</p>}
+            {catalog && !catalog.error && (
+              <Achievements lessons={[...openList, ...userLessons]} progress={progress} vocabRead={vocabRead} onVocab={onVocab} onListen={onListen} onDictate={onDictate} />
+            )}
+          </>
+        )}
+
         {tab === 'recent' && (
           <>
             {recent.length > 1 && (
@@ -1138,5 +1149,5 @@ function AttemptSquares({ scores }: { scores: number[] }) {
 
 /** The tab icons of the listening app (the full name is the tab's aria-label). */
 function TabIcon({ id }: { id: HomeTab }) {
-  return id === 'recent' ? <HistoryIcon /> : id === 'menu' ? <MenuIcon /> : id === 'words' ? <BookIcon /> : <HeadphonesIcon />
+  return id === 'recent' ? <HistoryIcon /> : id === 'menu' ? <MenuIcon /> : id === 'words' ? <BookIcon /> : id === 'achievements' ? <TrophyIcon /> : <HeadphonesIcon />
 }
