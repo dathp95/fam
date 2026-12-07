@@ -493,3 +493,5 @@ Cách làm và các bẫy gặp phải:
 - **Yêu cầu (thay cho bản năm trạng thái):** học đủ 3 kỹ năng là xanh, có học là cam, không học là xám.
 - **Cách làm:** ô có `skills === 3` là xanh (`--day-all`), mọi ngày có học còn lại (1 hay 2 kỹ năng, và ngày cũ chưa ghi kỹ năng) là cam (`--day-some`), ngày không học là nền xám. Bỏ màu xanh nhạt, ô sọc chéo và chú thích tương ứng; chú thích còn ba ô: Không học, Có học, Học đủ 3 kỹ năng. Nền tối dùng xanh sáng `#4ade80` và cam `#e76624`. Dữ liệu kỹ năng theo ngày vẫn được ghi như trước, nên sau này muốn chia lại nhiều bậc chỉ cần đổi cách tô. `?demo=days` vẫn dùng được (nay lặp xám, cam, cam, xanh, cam).
 - **Kiểm:** build, 474 test qua (`--pool=vmForks`); ảnh chụp sáng và tối ở 390px.
+
+- **Dải 30 ngày, gam xanh:** ngày "Có học" đổi từ cam sang xanh nhạt hơn ngày "Học đủ 3 kỹ năng". Nền sáng: có học `#86e3a5`, đủ 3 `#16a34a`; nền tối (đảo cho sáng dần theo mức): có học `#2f9e5b`, đủ 3 `#4ade80`. Đã chụp cả hai nền ở 390px. Lưu ý: ở nền sáng ô xám (không học) và xanh nhạt (có học) vẫn tách được nhờ sắc xanh, nhưng nếu thấy khó phân biệt có thể làm xám đậm hơn hoặc xanh nhạt đậm hơn một chút.

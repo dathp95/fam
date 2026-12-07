@@ -16,21 +16,21 @@
   --bad: #b3261e; --bad-bg: #fbe3e1; --extra: #6a5a8a;
   --display: 'Sora', system-ui, sans-serif; --body: 'Source Sans 3', system-ui, sans-serif;
   --kind-listen: #257de0; --kind-write: #f47230; --kind-vocab: #6a4ce2;
-  --day-all: #16a34a; --day-some: #f47230;
+  --day-all: #16a34a; --day-some: #86e3a5;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
     --bad: #ff8f86; --bad-bg: #43211f; --extra: #b7a6dc;
     --kind-listen: #338ced; --kind-write: #e76624; --kind-vocab: #9887ef;
-    --day-all: #4ade80; --day-some: #e76624;
+    --day-all: #4ade80; --day-some: #2f9e5b;
     color-scheme: dark;
   }
 }
 :root[data-theme='dark'] {
   --bad: #ff8f86; --bad-bg: #43211f; --extra: #b7a6dc;
   --kind-listen: #338ced; --kind-write: #e76624; --kind-vocab: #9887ef;
-  --day-all: #4ade80; --day-some: #e76624;
+  --day-all: #4ade80; --day-some: #2f9e5b;
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
@@ -586,7 +586,7 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 .kind-vocab { background: var(--kind-vocab); }
 .day-strip { display: grid; grid-template-columns: repeat(30, 1fr); gap: 2px; }
 .day-strip i { display: block; height: 22px; border-radius: 3px; background: color-mix(in srgb, var(--ink) 10%, var(--card)); }
-/* A day with all three skills is green, a day with any study is orange, no study is grey. */
+/* A day with all three skills is the deep green, a day with any study a lighter green, no study is grey. */
 .day-strip i.all, .day-legend i.all { background: var(--day-all); }
 .day-strip i.some, .day-legend i.some { background: var(--day-some); }
 .day-legend { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 12px; color: var(--muted); }
