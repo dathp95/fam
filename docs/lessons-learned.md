@@ -401,3 +401,10 @@ Cách làm và các bẫy gặp phải:
 - **Cách làm:** gỡ hẳn chế độ trôi (`flowing`, vòng thu nhỏ cho 3 câu, danh sách `.cinema-flow` trượt, các lớp `.cinema-line / .near / .far`, khoảng cách rộng hơn cho laptop vì chỉ dành cho kiểu cũ), thay vì để lại mã chết. Mọi tổ hợp EN / VN / EN+VN đều dùng chung một cách hiện: một câu ở giữa, vẫn tự thu nhỏ cho vừa khung.
 - **Kiểm:** bản build trong Chrome không đầu, F + chỉ EN: một dòng "Hi, are you Anna?" ở giữa, không có câu nào khác.
 - **Lỗi của mình khi làm:** xoá khối CSS bằng cách cắt tới dấu `}` đầu tiên làm sót một dấu `}` ngoài khối, bản build lỗi ("Invalid empty selector") nhưng 464 test vẫn qua vì test không dựng CSS. Mình suýt không thấy vì chỉ in dòng cuối của lệnh build. Bài học: sau mỗi lần xoá CSS phải chạy build và đọc dòng "built in"/"failed" chứ không chỉ chạy test; khi xoá một khối có `{ }` lồng nhau thì tìm dấu đóng đúng cấp.
+
+## Một phím tắt "Nghe lại" thống nhất: bấm Alt
+
+- **Lỗi / yêu cầu:** gợi ý của nút nghe lại lúc hiện "Shift+F1", lúc "Alt+R". Nguyên nhân: phím tắt từng sửa được và lưu trong `localStorage` (`fam.shortcut`), máy nào đã đổi thì hiện phím đã lưu, máy khác hiện mặc định Alt+R. Người dùng muốn một phím chung trên máy tính: bấm Alt thì nghe lại.
+- **Cách làm:** bỏ hẳn `shortcut.ts` (phím tuỳ chỉnh và dữ liệu đã lưu); thay bằng `altTap.ts`: "bấm Alt một mình" tính khi nhả Alt mà giữa chừng không có phím nào khác, không có cú nhấp chuột/chạm, cửa sổ không mất tiêu điểm và không giữ Ctrl/Shift/Meta. Nên Alt+Tab, Alt+R, Alt+← không làm phát lại. Chọn lúc nhả (không phải lúc nhấn) để không phát nhầm khi dùng tổ hợp Alt; `preventDefault` để trình duyệt không nhảy vào thanh menu. Gợi ý nút luôn là "Phím tắt: Alt" cho mọi máy (cả khi giá trị cũ còn trong máy).
+- **Kiểm:** 5 test cho `createAltTap`; bản build trong Chrome không đầu (gửi phím thật): bấm Alt → phát 1 lần, Alt+R → không phát thêm; gợi ý "Shortcut: Alt". Chưa thử trên Mac (phím Option) và trình duyệt Firefox/Safari.
+- **Bài học:** một tuỳ chọn đã bị gỡ khỏi giao diện nhưng giá trị lưu cũ vẫn có tác dụng sẽ làm các máy khác nhau; khi gỡ tính năng cấu hình thì bỏ luôn đường đọc giá trị cũ.

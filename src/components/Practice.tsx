@@ -14,7 +14,7 @@ import {
   type Speed,
   type Tally,
 } from '../lib/practice.ts'
-import { formatShortcut, loadShortcut, matchesShortcut } from '../lib/shortcut.ts'
+import { createAltTap, SHORTCUT_LABEL } from '../lib/altTap.ts'
 import type { Progress } from '../lib/progress.ts'
 import { speak, stopSpeaking } from '../lib/tts.ts'
 import type { Lesson, PlaybackSource } from '../lib/types.ts'
@@ -83,8 +83,6 @@ export function Practice({
   /** "Bỏ qua" was pressed: the sentence (and its subtitle) is shown and "Tiếp" goes on. */
   const [skipped, setSkipped] = useState(false)
   const [speed, setSpeed] = useState<Speed>(1)
-  // The shortcut (default Alt+R, or one saved earlier) is no longer editable on this screen.
-  const [shortcut] = useState(loadShortcut)
   const [menuOpen, setMenuOpen] = useState(false)
   /** The sentences already done (English) are listed in the empty space. Never the sentence being typed. */
   const [showDone, setShowDone] = useState(false)
@@ -202,15 +200,27 @@ export function Practice({
     playRef.current = play
     replayRef.current = replay
   })
+  // On a computer, tapping Alt on its own plays the sentence again (one shortcut for everyone).
   useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      if (e.repeat || !matchesShortcut(e, shortcut)) return
-      e.preventDefault()
+    const tap = createAltTap()
+    const onDown = (e: KeyboardEvent) => tap.down(e)
+    const onUp = (e: KeyboardEvent) => {
+      if (!tap.up(e)) return
+      e.preventDefault() // keeps the browser from moving focus to its menu bar
       replayRef.current()
     }
-    document.addEventListener('keydown', onKey)
-    return () => document.removeEventListener('keydown', onKey)
-  }, [shortcut])
+    const cancel = () => tap.cancel()
+    document.addEventListener('keydown', onDown)
+    document.addEventListener('keyup', onUp)
+    document.addEventListener('pointerdown', cancel)
+    window.addEventListener('blur', cancel)
+    return () => {
+      document.removeEventListener('keydown', onDown)
+      document.removeEventListener('keyup', onUp)
+      document.removeEventListener('pointerdown', cancel)
+      window.removeEventListener('blur', cancel)
+    }
+  }, [])
 
   // Auto-play each new sentence after "Tiếp" (not on the very first one: the
   // browser may block audio before any interaction, and StrictMode re-runs effects).
@@ -261,7 +271,7 @@ export function Practice({
   }, [i, showDone, shown])
 
   const hintLabel = m.practice.hint(HINT_PENALTY)
-  const shortcutHint = m.practice.shortcut(formatShortcut(shortcut))
+  const shortcutHint = m.practice.shortcut(SHORTCUT_LABEL)
   const style = viewport
     ? ({ '--vvh': `${viewport.height}px`, '--vv-top': `${viewport.top}px` } as CSSProperties)
     : undefined
