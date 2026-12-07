@@ -4254,6 +4254,5294 @@
           "example": "I build good habits for my future."
         }
       ]
+    },
+    {
+      "id": "lost-and-found",
+      "kind": "static",
+      "title": "Lost and Found",
+      "langId": "en",
+      "createdAt": 1796652308244,
+      "audioUrl": "lessons/voa/lost-and-found.mp3",
+      "duration": 129.744,
+      "sentences": [
+        {
+          "id": "lost-and-found-1",
+          "text": "Have you ever lost things?",
+          "start": 0.0,
+          "end": 1.93,
+          "subs": {
+            "vi": "Bạn đã bao giờ làm mất đồ chưa?"
+          }
+        },
+        {
+          "id": "lost-and-found-2",
+          "text": "Yes, I have lost things a few times, especially when I am in a rush.",
+          "start": 3.02,
+          "end": 7.61,
+          "subs": {
+            "vi": "Rồi, tôi đã làm mất đồ vài lần, đặc biệt là khi tôi đang vội."
+          }
+        },
+        {
+          "id": "lost-and-found-3",
+          "text": "For example, last year I lost my wallet after a long and busy day at work.",
+          "start": 8.4,
+          "end": 13.61,
+          "subs": {
+            "vi": "Ví dụ, năm ngoái tôi làm mất ví sau một ngày dài và bận rộn ở chỗ làm."
+          }
+        },
+        {
+          "id": "lost-and-found-4",
+          "text": "I forgot it at a small coffee shop and did not notice for an hour.",
+          "start": 14.4,
+          "end": 18.63,
+          "subs": {
+            "vi": "Tôi để quên nó ở một quán cà phê nhỏ và một tiếng sau mới nhận ra."
+          }
+        },
+        {
+          "id": "lost-and-found-5",
+          "text": "Luckily, a kind stranger found it and gave it to the staff.",
+          "start": 19.42,
+          "end": 23.45,
+          "subs": {
+            "vi": "May mắn thay, một người lạ tốt bụng đã nhặt được và đưa cho nhân viên."
+          }
+        },
+        {
+          "id": "lost-and-found-6",
+          "text": "Overall, that experience taught me to check my pockets before I leave.",
+          "start": 24.24,
+          "end": 28.76,
+          "subs": {
+            "vi": "Nhìn chung, trải nghiệm đó dạy tôi kiểm tra túi trước khi rời đi."
+          }
+        },
+        {
+          "id": "lost-and-found-7",
+          "text": "Have you ever lost your keys?",
+          "start": 31.1,
+          "end": 33.15,
+          "subs": {
+            "vi": "Bạn đã bao giờ làm mất chìa khóa chưa?"
+          }
+        },
+        {
+          "id": "lost-and-found-8",
+          "text": "Honestly, I have not lost my keys many times, but it happened once.",
+          "start": 34.25,
+          "end": 38.77,
+          "subs": {
+            "vi": "Thành thật mà nói, tôi không làm mất chìa khóa nhiều lần, nhưng có một lần."
+          }
+        },
+        {
+          "id": "lost-and-found-9",
+          "text": "One morning I was in a rush, so I put them down somewhere strange.",
+          "start": 39.55,
+          "end": 43.97,
+          "subs": {
+            "vi": "Một buổi sáng tôi đang vội, nên tôi để chúng ở một chỗ lạ."
+          }
+        },
+        {
+          "id": "lost-and-found-10",
+          "text": "I looked for them everywhere for about twenty minutes and felt under pressure.",
+          "start": 44.76,
+          "end": 49.13,
+          "subs": {
+            "vi": "Tôi tìm khắp nơi khoảng hai mươi phút và cảm thấy chịu áp lực."
+          }
+        },
+        {
+          "id": "lost-and-found-11",
+          "text": "Finally, I found them in my jacket pocket.",
+          "start": 49.92,
+          "end": 53.07,
+          "subs": {
+            "vi": "Cuối cùng, tôi thấy chúng trong túi áo khoác."
+          }
+        },
+        {
+          "id": "lost-and-found-12",
+          "text": "Overall, now I keep my keys in the same place to stay on track.",
+          "start": 53.86,
+          "end": 58.35,
+          "subs": {
+            "vi": "Nhìn chung, giờ tôi để chìa khóa ở cùng một chỗ để mọi thứ đi đúng hướng."
+          }
+        },
+        {
+          "id": "lost-and-found-13",
+          "text": "Will you post on social media if you lose your item?",
+          "start": 60.7,
+          "end": 63.94,
+          "subs": {
+            "vi": "Bạn có đăng lên mạng xã hội nếu làm mất đồ không?"
+          }
+        },
+        {
+          "id": "lost-and-found-14",
+          "text": "Yes, I would definitely post on social media to look for a lost item.",
+          "start": 65.04,
+          "end": 69.99,
+          "subs": {
+            "vi": "Có, tôi chắc chắn sẽ đăng lên mạng xã hội để tìm món đồ bị mất."
+          }
+        },
+        {
+          "id": "lost-and-found-15",
+          "text": "For example, I could share a clear photo in a local group.",
+          "start": 70.78,
+          "end": 74.6,
+          "subs": {
+            "vi": "Ví dụ, tôi có thể chia sẻ một bức ảnh rõ trong một nhóm địa phương."
+          }
+        },
+        {
+          "id": "lost-and-found-16",
+          "text": "That way, many people in my area could see it.",
+          "start": 75.38,
+          "end": 78.46,
+          "subs": {
+            "vi": "Như vậy, nhiều người trong khu vực của tôi có thể nhìn thấy."
+          }
+        },
+        {
+          "id": "lost-and-found-17",
+          "text": "This helps me save a lot of time and reach more people quickly.",
+          "start": 79.25,
+          "end": 83.48,
+          "subs": {
+            "vi": "Điều này giúp tôi tiết kiệm rất nhiều thời gian và tiếp cận nhiều người nhanh hơn."
+          }
+        },
+        {
+          "id": "lost-and-found-18",
+          "text": "However, I would also contact the place first, such as a shop or a station.",
+          "start": 84.26,
+          "end": 89.17,
+          "subs": {
+            "vi": "Tuy nhiên, tôi cũng sẽ liên hệ nơi đó trước, như một cửa hàng hoặc một nhà ga."
+          }
+        },
+        {
+          "id": "lost-and-found-19",
+          "text": "Overall, social media is a useful tool, but it is not my only choice.",
+          "start": 89.95,
+          "end": 95.12,
+          "subs": {
+            "vi": "Nhìn chung, mạng xã hội là một công cụ hữu ích, nhưng không phải lựa chọn duy nhất của tôi."
+          }
+        },
+        {
+          "id": "lost-and-found-20",
+          "text": "Do you report to the police when finding something lost by others? Why?",
+          "start": 97.46,
+          "end": 101.65,
+          "subs": {
+            "vi": "Bạn có báo công an khi nhặt được đồ người khác đánh mất không? Tại sao?"
+          }
+        },
+        {
+          "id": "lost-and-found-21",
+          "text": "Yes, if I found something valuable, I would try to return it to the owner.",
+          "start": 102.74,
+          "end": 107.55,
+          "subs": {
+            "vi": "Có, nếu nhặt được thứ có giá trị, tôi sẽ cố gắng trả lại cho chủ nhân."
+          }
+        },
+        {
+          "id": "lost-and-found-22",
+          "text": "For example, I would wait nearby for a few minutes in case the owner calls.",
+          "start": 108.34,
+          "end": 112.93,
+          "subs": {
+            "vi": "Ví dụ, tôi sẽ chờ ở gần đó vài phút phòng khi chủ nhân gọi."
+          }
+        },
+        {
+          "id": "lost-and-found-23",
+          "text": "If nobody called, I would give it to the police or a security guard.",
+          "start": 113.71,
+          "end": 118.25,
+          "subs": {
+            "vi": "Nếu không ai gọi, tôi sẽ đưa nó cho công an hoặc bảo vệ."
+          }
+        },
+        {
+          "id": "lost-and-found-24",
+          "text": "I think this is the safest way because the owner can get it back safely.",
+          "start": 119.04,
+          "end": 123.85,
+          "subs": {
+            "vi": "Tôi nghĩ đây là cách an toàn nhất vì chủ nhân có thể nhận lại đồ an toàn."
+          }
+        },
+        {
+          "id": "lost-and-found-25",
+          "text": "Overall, we should be responsible for the community and help others.",
+          "start": 124.63,
+          "end": 128.96,
+          "subs": {
+            "vi": "Nhìn chung, chúng ta nên có trách nhiệm với cộng đồng và giúp đỡ người khác."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM-Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "wallet",
+          "meaning": "cái ví",
+          "ipa": "/ˈwɑː.lɪt/",
+          "example": "I lost my wallet once."
+        },
+        {
+          "word": "notice",
+          "meaning": "nhận ra, để ý",
+          "ipa": "/ˈnoʊ.t̬ɪs/",
+          "example": "I did not notice it."
+        },
+        {
+          "word": "kind",
+          "meaning": "tốt bụng",
+          "ipa": "/kaɪnd/",
+          "example": "A kind person helped me."
+        },
+        {
+          "word": "stranger",
+          "meaning": "người lạ",
+          "ipa": "/ˈstreɪn.dʒɚ/",
+          "example": "A stranger found my wallet."
+        },
+        {
+          "word": "staff",
+          "meaning": "nhân viên",
+          "ipa": "/stæf/",
+          "example": "I asked the staff nicely."
+        },
+        {
+          "word": "luckily",
+          "meaning": "may mắn thay",
+          "ipa": "/ˈlʌk.əl.i/",
+          "example": "Luckily, I found my keys."
+        },
+        {
+          "word": "strange",
+          "meaning": "lạ, kỳ lạ",
+          "ipa": "/streɪndʒ/",
+          "example": "I put it somewhere strange."
+        },
+        {
+          "word": "pocket",
+          "meaning": "túi (áo, quần)",
+          "ipa": "/ˈpɑː.kɪt/",
+          "example": "I checked my jacket pocket."
+        },
+        {
+          "word": "jacket",
+          "meaning": "áo khoác",
+          "ipa": "/ˈdʒæk.ɪt/",
+          "example": "I left my jacket there."
+        },
+        {
+          "word": "everywhere",
+          "meaning": "khắp nơi",
+          "ipa": "/ˈev.ri.wer/",
+          "example": "I looked everywhere for it."
+        },
+        {
+          "word": "definitely",
+          "meaning": "chắc chắn",
+          "ipa": "/ˈdef.ən.ət.li/",
+          "example": "I would definitely post it."
+        },
+        {
+          "word": "share",
+          "meaning": "chia sẻ",
+          "ipa": "/ʃer/",
+          "example": "I share photos with friends."
+        },
+        {
+          "word": "local",
+          "meaning": "địa phương",
+          "ipa": "/ˈloʊ.kəl/",
+          "example": "I joined a local group."
+        },
+        {
+          "word": "reach",
+          "meaning": "tiếp cận",
+          "ipa": "/riːtʃ/",
+          "example": "I can reach many people."
+        },
+        {
+          "word": "contact",
+          "meaning": "liên hệ",
+          "ipa": "/ˈkɑːn.tækt/",
+          "example": "I contact the shop first."
+        },
+        {
+          "word": "valuable",
+          "meaning": "có giá trị",
+          "ipa": "/ˈvæl.ju.ə.bəl/",
+          "example": "I found a valuable phone."
+        },
+        {
+          "word": "owner",
+          "meaning": "chủ nhân",
+          "ipa": "/ˈoʊ.nɚ/",
+          "example": "I want to find the owner."
+        },
+        {
+          "word": "nearby",
+          "meaning": "ở gần đây",
+          "ipa": "/ˌnɪrˈbaɪ/",
+          "example": "I asked a guard nearby."
+        },
+        {
+          "word": "responsible",
+          "meaning": "có trách nhiệm",
+          "ipa": "/rɪˈspɑːn.sə.bəl/",
+          "example": "I feel responsible for others."
+        },
+        {
+          "word": "community",
+          "meaning": "cộng đồng",
+          "ipa": "/kəˈmjuː.nə.t̬i/",
+          "example": "I help my local community."
+        },
+        {
+          "word": "in a rush",
+          "meaning": "đang vội vã",
+          "ipa": "/ɪn ə rʌʃ/",
+          "example": "I was in a rush."
+        },
+        {
+          "word": "look for",
+          "meaning": "tìm kiếm",
+          "ipa": "/lʊk fɔːr/",
+          "example": "I look for my keys."
+        },
+        {
+          "word": "put down",
+          "meaning": "đặt xuống, để xuống",
+          "ipa": "/pʊt daʊn/",
+          "example": "I put my keys down."
+        },
+        {
+          "word": "save a lot of time",
+          "meaning": "tiết kiệm nhiều thời gian",
+          "ipa": "/seɪv ə lɑːt əv taɪm/",
+          "example": "I save a lot of time."
+        },
+        {
+          "word": "social media",
+          "meaning": "mạng xã hội",
+          "ipa": "/ˈsoʊ.ʃəl ˈmiː.di.ə/",
+          "example": "I use social media daily."
+        },
+        {
+          "word": "security guard",
+          "meaning": "nhân viên bảo vệ",
+          "ipa": "/səˈkjʊr.ə.t̬i ɡɑːrd/",
+          "example": "I called a security guard."
+        },
+        {
+          "word": "return ... to the owner",
+          "meaning": "trả lại cho chủ",
+          "ipa": "/rɪˈtɜːrn tuː ði ˈoʊ.nɚ/",
+          "example": "I returned it to the owner."
+        },
+        {
+          "word": "in case",
+          "meaning": "phòng khi",
+          "ipa": "/ɪn keɪs/",
+          "example": "I wait in case they call."
+        }
+      ]
+    },
+    {
+      "id": "collecting-things",
+      "kind": "static",
+      "title": "Collecting Things",
+      "langId": "en",
+      "createdAt": 1796652368668,
+      "audioUrl": "lessons/voa/collecting-things.mp3",
+      "duration": 106.752,
+      "sentences": [
+        {
+          "id": "collecting-things-1",
+          "text": "Do you collect things?",
+          "start": 0.0,
+          "end": 1.88,
+          "subs": {
+            "vi": "Bạn có sưu tầm đồ vật không?"
+          }
+        },
+        {
+          "id": "collecting-things-2",
+          "text": "Honestly, I do not collect things in a serious way.",
+          "start": 2.98,
+          "end": 6.17,
+          "subs": {
+            "vi": "Thành thật mà nói, tôi không sưu tầm đồ vật một cách nghiêm túc."
+          }
+        },
+        {
+          "id": "collecting-things-3",
+          "text": "But I keep small parts from my personal projects.",
+          "start": 6.96,
+          "end": 10.11,
+          "subs": {
+            "vi": "Nhưng tôi giữ lại những linh kiện nhỏ từ các dự án cá nhân của mình."
+          }
+        },
+        {
+          "id": "collecting-things-4",
+          "text": "For example, I have a box of old cables and tiny sensors.",
+          "start": 10.9,
+          "end": 14.74,
+          "subs": {
+            "vi": "Ví dụ, tôi có một cái hộp đựng dây cáp cũ và các cảm biến nhỏ."
+          }
+        },
+        {
+          "id": "collecting-things-5",
+          "text": "I enjoy looking at them because they remind me of my projects.",
+          "start": 15.53,
+          "end": 19.54,
+          "subs": {
+            "vi": "Tôi thích ngắm chúng vì chúng gợi nhớ những dự án của tôi."
+          }
+        },
+        {
+          "id": "collecting-things-6",
+          "text": "Overall, it is a simple hobby, and it does not cost much.",
+          "start": 20.33,
+          "end": 24.08,
+          "subs": {
+            "vi": "Nhìn chung, đó là một sở thích đơn giản và không tốn nhiều tiền."
+          }
+        },
+        {
+          "id": "collecting-things-7",
+          "text": "Are there any things you have kept from your childhood?",
+          "start": 26.42,
+          "end": 29.55,
+          "subs": {
+            "vi": "Bạn có giữ món đồ nào từ thời thơ ấu không?"
+          }
+        },
+        {
+          "id": "collecting-things-8",
+          "text": "Yes, I still keep a small toy car from my childhood.",
+          "start": 30.65,
+          "end": 34.13,
+          "subs": {
+            "vi": "Có, tôi vẫn giữ một chiếc xe đồ chơi nhỏ từ thời thơ ấu."
+          }
+        },
+        {
+          "id": "collecting-things-9",
+          "text": "It is old and a little broken, but I love it.",
+          "start": 34.92,
+          "end": 37.59,
+          "subs": {
+            "vi": "Nó cũ và hơi hỏng một chút, nhưng tôi rất thích nó."
+          }
+        },
+        {
+          "id": "collecting-things-10",
+          "text": "For example, it reminds me of the happy days I played with my friends.",
+          "start": 38.38,
+          "end": 42.51,
+          "subs": {
+            "vi": "Ví dụ, nó nhắc tôi về những ngày vui tôi chơi với bạn bè."
+          }
+        },
+        {
+          "id": "collecting-things-11",
+          "text": "Maybe that is why I enjoy working with cars today.",
+          "start": 43.3,
+          "end": 46.57,
+          "subs": {
+            "vi": "Có lẽ đó là lý do hôm nay tôi thích làm việc với xe ô tô."
+          }
+        },
+        {
+          "id": "collecting-things-12",
+          "text": "Overall, it is a small thing, but it means a lot to me.",
+          "start": 47.35,
+          "end": 50.79,
+          "subs": {
+            "vi": "Nhìn chung, nó là một món đồ nhỏ, nhưng có ý nghĩa rất lớn với tôi."
+          }
+        },
+        {
+          "id": "collecting-things-13",
+          "text": "Would you keep old things for a long time? Why?",
+          "start": 53.14,
+          "end": 56.57,
+          "subs": {
+            "vi": "Bạn có giữ đồ cũ trong thời gian dài không? Tại sao?"
+          }
+        },
+        {
+          "id": "collecting-things-14",
+          "text": "It depends on the thing.",
+          "start": 57.67,
+          "end": 59.48,
+          "subs": {
+            "vi": "Còn tùy vào món đồ."
+          }
+        },
+        {
+          "id": "collecting-things-15",
+          "text": "I would keep old things if they have special memories.",
+          "start": 60.26,
+          "end": 63.27,
+          "subs": {
+            "vi": "Tôi sẽ giữ đồ cũ nếu chúng mang kỷ niệm đặc biệt."
+          }
+        },
+        {
+          "id": "collecting-things-16",
+          "text": "For example, I keep the first book I bought with my own money.",
+          "start": 64.06,
+          "end": 67.69,
+          "subs": {
+            "vi": "Ví dụ, tôi giữ cuốn sách đầu tiên tôi mua bằng tiền của mình."
+          }
+        },
+        {
+          "id": "collecting-things-17",
+          "text": "However, I throw away things that I never use.",
+          "start": 68.47,
+          "end": 71.57,
+          "subs": {
+            "vi": "Tuy nhiên, tôi vứt đi những thứ mà tôi không bao giờ dùng."
+          }
+        },
+        {
+          "id": "collecting-things-18",
+          "text": "That way, my room stays clean, and I feel more relaxed.",
+          "start": 72.36,
+          "end": 75.92,
+          "subs": {
+            "vi": "Như vậy, phòng tôi luôn sạch sẽ và tôi cảm thấy thoải mái hơn."
+          }
+        },
+        {
+          "id": "collecting-things-19",
+          "text": "Overall, I only keep things that are useful or meaningful.",
+          "start": 76.7,
+          "end": 80.29,
+          "subs": {
+            "vi": "Nhìn chung, tôi chỉ giữ những thứ hữu ích hoặc có ý nghĩa."
+          }
+        },
+        {
+          "id": "collecting-things-20",
+          "text": "Where do you usually keep things you read?",
+          "start": 82.63,
+          "end": 85.3,
+          "subs": {
+            "vi": "Bạn thường cất những thứ mình đọc ở đâu?"
+          }
+        },
+        {
+          "id": "collecting-things-21",
+          "text": "I usually keep paper books on a small shelf at home.",
+          "start": 86.4,
+          "end": 89.55,
+          "subs": {
+            "vi": "Tôi thường cất sách giấy trên một cái kệ nhỏ ở nhà."
+          }
+        },
+        {
+          "id": "collecting-things-22",
+          "text": "I like books about history, culture and religion.",
+          "start": 90.34,
+          "end": 93.44,
+          "subs": {
+            "vi": "Tôi thích sách về lịch sử, văn hóa và tôn giáo."
+          }
+        },
+        {
+          "id": "collecting-things-23",
+          "text": "As for articles, I save them on my phone.",
+          "start": 94.22,
+          "end": 96.99,
+          "subs": {
+            "vi": "Còn các bài báo, tôi lưu trên điện thoại."
+          }
+        },
+        {
+          "id": "collecting-things-24",
+          "text": "That way, I can read them anytime, even on a bus.",
+          "start": 97.78,
+          "end": 100.97,
+          "subs": {
+            "vi": "Như vậy, tôi có thể đọc chúng bất cứ lúc nào, kể cả trên xe buýt."
+          }
+        },
+        {
+          "id": "collecting-things-25",
+          "text": "Overall, I keep paper books at home and digital things on my phone.",
+          "start": 101.76,
+          "end": 105.97,
+          "subs": {
+            "vi": "Nhìn chung, tôi để sách giấy ở nhà và đồ số trong điện thoại."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM-Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "collect",
+          "meaning": "sưu tầm",
+          "ipa": "/kəˈlekt/",
+          "example": "I collect small things."
+        },
+        {
+          "word": "hobby",
+          "meaning": "sở thích",
+          "ipa": "/ˈhɑː.bi/",
+          "example": "I have a simple hobby."
+        },
+        {
+          "word": "cable",
+          "meaning": "dây cáp",
+          "ipa": "/ˈkeɪ.bəl/",
+          "example": "I keep an old cable."
+        },
+        {
+          "word": "sensor",
+          "meaning": "cảm biến",
+          "ipa": "/ˈsen.sɚ/",
+          "example": "I bought a tiny sensor."
+        },
+        {
+          "word": "tiny",
+          "meaning": "rất nhỏ",
+          "ipa": "/ˈtaɪ.ni/",
+          "example": "I found a tiny part."
+        },
+        {
+          "word": "childhood",
+          "meaning": "thời thơ ấu",
+          "ipa": "/ˈtʃaɪld.hʊd/",
+          "example": "I miss my childhood."
+        },
+        {
+          "word": "toy",
+          "meaning": "đồ chơi",
+          "ipa": "/tɔɪ/",
+          "example": "I kept my old toy."
+        },
+        {
+          "word": "broken",
+          "meaning": "hỏng, vỡ",
+          "ipa": "/ˈbroʊ.kən/",
+          "example": "My toy is a little broken."
+        },
+        {
+          "word": "memory",
+          "meaning": "kỷ niệm, ký ức",
+          "ipa": "/ˈmem.ɚ.i/",
+          "example": "I have good memories."
+        },
+        {
+          "word": "remind",
+          "meaning": "nhắc nhớ",
+          "ipa": "/rɪˈmaɪnd/",
+          "example": "It reminds me of home."
+        },
+        {
+          "word": "special",
+          "meaning": "đặc biệt",
+          "ipa": "/ˈspeʃ.əl/",
+          "example": "I have a special book."
+        },
+        {
+          "word": "useful",
+          "meaning": "hữu ích",
+          "ipa": "/ˈjuːs.fəl/",
+          "example": "I keep useful things."
+        },
+        {
+          "word": "meaningful",
+          "meaning": "có ý nghĩa",
+          "ipa": "/ˈmiː.nɪŋ.fəl/",
+          "example": "I want meaningful gifts."
+        },
+        {
+          "word": "relaxed",
+          "meaning": "thoải mái",
+          "ipa": "/rɪˈlækst/",
+          "example": "I feel relaxed at home."
+        },
+        {
+          "word": "shelf",
+          "meaning": "cái kệ",
+          "ipa": "/ʃelf/",
+          "example": "I have a small shelf."
+        },
+        {
+          "word": "history",
+          "meaning": "lịch sử",
+          "ipa": "/ˈhɪs.t̬ɚ.i/",
+          "example": "I enjoy history books."
+        },
+        {
+          "word": "culture",
+          "meaning": "văn hóa",
+          "ipa": "/ˈkʌl.tʃɚ/",
+          "example": "I read about culture."
+        },
+        {
+          "word": "article",
+          "meaning": "bài báo",
+          "ipa": "/ˈɑːr.t̬ɪ.kəl/",
+          "example": "I save every good article."
+        },
+        {
+          "word": "anytime",
+          "meaning": "bất cứ lúc nào",
+          "ipa": "/ˈen.i.taɪm/",
+          "example": "I can read anytime."
+        },
+        {
+          "word": "digital",
+          "meaning": "kỹ thuật số",
+          "ipa": "/ˈdɪdʒ.ə.t̬əl/",
+          "example": "I keep digital notes."
+        },
+        {
+          "word": "keep ... in a box",
+          "meaning": "cất trong hộp",
+          "ipa": "/kiːp ɪn ə bɑːks/",
+          "example": "I keep cables in a box."
+        },
+        {
+          "word": "remind ... of",
+          "meaning": "gợi nhớ về",
+          "ipa": "/rɪˈmaɪnd əv/",
+          "example": "It reminds me of school."
+        },
+        {
+          "word": "mean a lot to",
+          "meaning": "rất ý nghĩa với",
+          "ipa": "/miːn ə lɑːt tuː/",
+          "example": "It means a lot to me."
+        },
+        {
+          "word": "it depends on",
+          "meaning": "còn tùy vào",
+          "ipa": "/ɪt dɪˈpendz ɑːn/",
+          "example": "It depends on the price."
+        },
+        {
+          "word": "throw away",
+          "meaning": "vứt đi",
+          "ipa": "/θroʊ əˈweɪ/",
+          "example": "I throw away old paper."
+        },
+        {
+          "word": "stay clean",
+          "meaning": "giữ sạch sẽ",
+          "ipa": "/steɪ kliːn/",
+          "example": "I want it to stay clean."
+        },
+        {
+          "word": "save ... on my phone",
+          "meaning": "lưu trên điện thoại",
+          "ipa": "/seɪv ɑːn maɪ foʊn/",
+          "example": "I save notes on my phone."
+        },
+        {
+          "word": "as for",
+          "meaning": "còn về",
+          "ipa": "/æz fɔːr/",
+          "example": "As for me, I stay home."
+        }
+      ]
+    },
+    {
+      "id": "computer-tablets",
+      "kind": "static",
+      "title": "Computer Tablets",
+      "langId": "en",
+      "createdAt": 1796652445946,
+      "audioUrl": "lessons/voa/computer-tablets.mp3",
+      "duration": 133.728,
+      "sentences": [
+        {
+          "id": "computer-tablets-1",
+          "text": "When was the first time you used a computer or tablet?",
+          "start": 0.0,
+          "end": 3.85,
+          "subs": {
+            "vi": "Lần đầu tiên bạn dùng máy tính hoặc máy tính bảng là khi nào?"
+          }
+        },
+        {
+          "id": "computer-tablets-2",
+          "text": "I think I first used a computer when I was about twelve.",
+          "start": 4.94,
+          "end": 8.98,
+          "subs": {
+            "vi": "Tôi nghĩ lần đầu tôi dùng máy tính là khi tôi khoảng mười hai tuổi."
+          }
+        },
+        {
+          "id": "computer-tablets-3",
+          "text": "It was in a small computer room at my school.",
+          "start": 9.77,
+          "end": 13.01,
+          "subs": {
+            "vi": "Đó là trong một phòng máy tính nhỏ ở trường tôi."
+          }
+        },
+        {
+          "id": "computer-tablets-4",
+          "text": "At that time, I only played simple games and typed a few words.",
+          "start": 13.8,
+          "end": 18.41,
+          "subs": {
+            "vi": "Lúc đó, tôi chỉ chơi vài trò chơi đơn giản và gõ vài từ."
+          }
+        },
+        {
+          "id": "computer-tablets-5",
+          "text": "Honestly, I was excited because everything felt new to me.",
+          "start": 19.2,
+          "end": 23.67,
+          "subs": {
+            "vi": "Thành thật mà nói, tôi rất hào hứng vì mọi thứ đều mới với tôi."
+          }
+        },
+        {
+          "id": "computer-tablets-6",
+          "text": "Overall, that day started my interest in technology.",
+          "start": 24.46,
+          "end": 28.59,
+          "subs": {
+            "vi": "Nhìn chung, ngày đó đã mở ra niềm yêu thích công nghệ của tôi."
+          }
+        },
+        {
+          "id": "computer-tablets-7",
+          "text": "Would you like to use a computer or tablet?",
+          "start": 30.94,
+          "end": 34.16,
+          "subs": {
+            "vi": "Bạn có muốn dùng máy tính hoặc máy tính bảng không?"
+          }
+        },
+        {
+          "id": "computer-tablets-8",
+          "text": "Yes, I would like to use both, but for different things.",
+          "start": 35.26,
+          "end": 38.93,
+          "subs": {
+            "vi": "Có, tôi muốn dùng cả hai, nhưng cho những việc khác nhau."
+          }
+        },
+        {
+          "id": "computer-tablets-9",
+          "text": "I use a computer for work and my personal projects.",
+          "start": 39.72,
+          "end": 43.61,
+          "subs": {
+            "vi": "Tôi dùng máy tính cho công việc và các dự án cá nhân."
+          }
+        },
+        {
+          "id": "computer-tablets-10",
+          "text": "For example, I write small programs and test my ideas on it.",
+          "start": 44.4,
+          "end": 49.11,
+          "subs": {
+            "vi": "Ví dụ, tôi viết các chương trình nhỏ và thử ý tưởng của mình trên đó."
+          }
+        },
+        {
+          "id": "computer-tablets-11",
+          "text": "I prefer a tablet for reading because it is light and easy to carry.",
+          "start": 49.9,
+          "end": 54.77,
+          "subs": {
+            "vi": "Tôi thích máy tính bảng để đọc vì nó nhẹ và dễ mang theo."
+          }
+        },
+        {
+          "id": "computer-tablets-12",
+          "text": "Overall, they make my life simpler and save me a lot of time.",
+          "start": 55.56,
+          "end": 60.03,
+          "subs": {
+            "vi": "Nhìn chung, chúng giúp cuộc sống của tôi đơn giản hơn và tiết kiệm nhiều thời gian."
+          }
+        },
+        {
+          "id": "computer-tablets-13",
+          "text": "In what conditions would you use a computer or tablet?",
+          "start": 62.38,
+          "end": 66.2,
+          "subs": {
+            "vi": "Trong những điều kiện nào bạn sẽ dùng máy tính hoặc máy tính bảng?"
+          }
+        },
+        {
+          "id": "computer-tablets-14",
+          "text": "I would use a computer when I need to focus on my work.",
+          "start": 67.3,
+          "end": 71.5,
+          "subs": {
+            "vi": "Tôi sẽ dùng máy tính khi cần tập trung vào công việc."
+          }
+        },
+        {
+          "id": "computer-tablets-15",
+          "text": "It is best to sit at a desk in a quiet room.",
+          "start": 72.29,
+          "end": 75.75,
+          "subs": {
+            "vi": "Tốt nhất là ngồi ở bàn trong một căn phòng yên tĩnh."
+          }
+        },
+        {
+          "id": "computer-tablets-16",
+          "text": "For example, I do that in the evening after I finish dinner with my wife.",
+          "start": 76.54,
+          "end": 81.68,
+          "subs": {
+            "vi": "Ví dụ, tôi làm vậy vào buổi tối sau khi ăn tối với vợ."
+          }
+        },
+        {
+          "id": "computer-tablets-17",
+          "text": "On the other hand, I would use a tablet when I want to relax.",
+          "start": 82.46,
+          "end": 86.72,
+          "subs": {
+            "vi": "Ngược lại, tôi sẽ dùng máy tính bảng khi muốn thư giãn."
+          }
+        },
+        {
+          "id": "computer-tablets-18",
+          "text": "I read articles or watch short videos on it.",
+          "start": 87.5,
+          "end": 91.09,
+          "subs": {
+            "vi": "Tôi đọc bài báo hoặc xem video ngắn trên đó."
+          }
+        },
+        {
+          "id": "computer-tablets-19",
+          "text": "Overall, I choose the device that fits the situation.",
+          "start": 91.87,
+          "end": 96.2,
+          "subs": {
+            "vi": "Nhìn chung, tôi chọn thiết bị phù hợp với tình huống."
+          }
+        },
+        {
+          "id": "computer-tablets-20",
+          "text": "In what conditions would it be difficult for you to use a computer or tablet?",
+          "start": 98.54,
+          "end": 103.3,
+          "subs": {
+            "vi": "Trong những điều kiện nào bạn sẽ khó dùng máy tính hoặc máy tính bảng?"
+          }
+        },
+        {
+          "id": "computer-tablets-21",
+          "text": "It would be difficult when I am very tired.",
+          "start": 104.4,
+          "end": 107.79,
+          "subs": {
+            "vi": "Sẽ khó khi tôi rất mệt."
+          }
+        },
+        {
+          "id": "computer-tablets-22",
+          "text": "After a long and busy day, my eyes feel sore.",
+          "start": 108.58,
+          "end": 112.16,
+          "subs": {
+            "vi": "Sau một ngày dài và bận rộn, mắt tôi thấy mỏi."
+          }
+        },
+        {
+          "id": "computer-tablets-23",
+          "text": "In that case, I take a short break and walk in the park near my house.",
+          "start": 112.94,
+          "end": 117.89,
+          "subs": {
+            "vi": "Trong trường hợp đó, tôi nghỉ một chút và đi dạo ở công viên gần nhà."
+          }
+        },
+        {
+          "id": "computer-tablets-24",
+          "text": "It is also hard to use them in a crowded place.",
+          "start": 118.68,
+          "end": 122.24,
+          "subs": {
+            "vi": "Cũng khó dùng chúng ở nơi đông người."
+          }
+        },
+        {
+          "id": "computer-tablets-25",
+          "text": "For example, the screen is hard to read in strong sunlight.",
+          "start": 123.02,
+          "end": 127.35,
+          "subs": {
+            "vi": "Ví dụ, màn hình khó đọc dưới ánh nắng mạnh."
+          }
+        },
+        {
+          "id": "computer-tablets-26",
+          "text": "Overall, I need a calm place and enough battery to use them well.",
+          "start": 128.14,
+          "end": 132.94,
+          "subs": {
+            "vi": "Nhìn chung, tôi cần một nơi yên tĩnh và đủ pin để dùng chúng tốt."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM-Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "tablet",
+          "meaning": "máy tính bảng",
+          "ipa": "/ˈtæb.lət/",
+          "example": "I read on my tablet."
+        },
+        {
+          "word": "device",
+          "meaning": "thiết bị",
+          "ipa": "/dɪˈvaɪs/",
+          "example": "I need a new device."
+        },
+        {
+          "word": "excited",
+          "meaning": "hào hứng",
+          "ipa": "/ɪkˈsaɪ.t̬ɪd/",
+          "example": "I felt excited that day."
+        },
+        {
+          "word": "technology",
+          "meaning": "công nghệ",
+          "ipa": "/tekˈnɑː.lə.dʒi/",
+          "example": "I love new technology."
+        },
+        {
+          "word": "interest",
+          "meaning": "niềm yêu thích",
+          "ipa": "/ˈɪn.trɪst/",
+          "example": "I have an interest in cars."
+        },
+        {
+          "word": "program",
+          "meaning": "chương trình",
+          "ipa": "/ˈproʊ.ɡræm/",
+          "example": "I write a small program."
+        },
+        {
+          "word": "prefer",
+          "meaning": "thích hơn",
+          "ipa": "/prɪˈfɜːr/",
+          "example": "I prefer a quiet room."
+        },
+        {
+          "word": "light",
+          "meaning": "nhẹ",
+          "ipa": "/laɪt/",
+          "example": "My tablet is very light."
+        },
+        {
+          "word": "carry",
+          "meaning": "mang theo",
+          "ipa": "/ˈker.i/",
+          "example": "I carry it every day."
+        },
+        {
+          "word": "simple",
+          "meaning": "đơn giản",
+          "ipa": "/ˈsɪm.pəl/",
+          "example": "I like a simple desk."
+        },
+        {
+          "word": "focus",
+          "meaning": "tập trung",
+          "ipa": "/ˈfoʊ.kəs/",
+          "example": "I focus on my work."
+        },
+        {
+          "word": "quiet",
+          "meaning": "yên tĩnh",
+          "ipa": "/ˈkwaɪ.ət/",
+          "example": "I need a quiet room."
+        },
+        {
+          "word": "relax",
+          "meaning": "thư giãn",
+          "ipa": "/rɪˈlæks/",
+          "example": "I relax with short videos."
+        },
+        {
+          "word": "situation",
+          "meaning": "tình huống",
+          "ipa": "/ˌsɪtʃ.uˈeɪ.ʃən/",
+          "example": "I check the situation first."
+        },
+        {
+          "word": "sore",
+          "meaning": "đau, mỏi",
+          "ipa": "/sɔːr/",
+          "example": "My eyes feel sore."
+        },
+        {
+          "word": "break",
+          "meaning": "giờ nghỉ",
+          "ipa": "/breɪk/",
+          "example": "I take a short break."
+        },
+        {
+          "word": "crowded",
+          "meaning": "đông đúc",
+          "ipa": "/ˈkraʊ.dɪd/",
+          "example": "I avoid crowded places."
+        },
+        {
+          "word": "screen",
+          "meaning": "màn hình",
+          "ipa": "/skriːn/",
+          "example": "I look at the screen."
+        },
+        {
+          "word": "sunlight",
+          "meaning": "ánh nắng",
+          "ipa": "/ˈsʌn.laɪt/",
+          "example": "I sit away from sunlight."
+        },
+        {
+          "word": "battery",
+          "meaning": "pin",
+          "ipa": "/ˈbæt̬.ɚ.i/",
+          "example": "I check my battery often."
+        },
+        {
+          "word": "for the first time",
+          "meaning": "lần đầu tiên",
+          "ipa": "/fɔːr ðə fɜːrst taɪm/",
+          "example": "I felt nervous the first time."
+        },
+        {
+          "word": "at that time",
+          "meaning": "vào lúc đó",
+          "ipa": "/æt ðæt taɪm/",
+          "example": "I was young at that time."
+        },
+        {
+          "word": "save a lot of time",
+          "meaning": "tiết kiệm nhiều thời gian",
+          "ipa": "/seɪv ə lɑːt əv taɪm/",
+          "example": "I save a lot of time."
+        },
+        {
+          "word": "on the other hand",
+          "meaning": "mặt khác",
+          "ipa": "/ɑːn ði ˈʌð.ɚ hænd/",
+          "example": "On the other hand, I relax."
+        },
+        {
+          "word": "easy to carry",
+          "meaning": "dễ mang theo",
+          "ipa": "/ˈiː.zi tuː ˈker.i/",
+          "example": "My tablet is easy to carry."
+        },
+        {
+          "word": "in that case",
+          "meaning": "trong trường hợp đó",
+          "ipa": "/ɪn ðæt keɪs/",
+          "example": "I rest in that case."
+        },
+        {
+          "word": "take a short break",
+          "meaning": "nghỉ một chút",
+          "ipa": "/teɪk ə ʃɔːrt breɪk/",
+          "example": "I take a short break."
+        },
+        {
+          "word": "fit the situation",
+          "meaning": "phù hợp tình huống",
+          "ipa": "/fɪt ðə ˌsɪtʃ.uˈeɪ.ʃən/",
+          "example": "I choose what fits the situation."
+        }
+      ]
+    },
+    {
+      "id": "tidiness",
+      "kind": "static",
+      "title": "Tidiness",
+      "langId": "en",
+      "createdAt": 1796652530075,
+      "audioUrl": "lessons/voa/tidiness.mp3",
+      "duration": 102.696,
+      "sentences": [
+        {
+          "id": "tidiness-1",
+          "text": "Were you a tidy person when you were a child?",
+          "start": 0.0,
+          "end": 3.05,
+          "subs": {
+            "vi": "Hồi nhỏ bạn có phải người gọn gàng không?"
+          }
+        },
+        {
+          "id": "tidiness-2",
+          "text": "Honestly, not really.",
+          "start": 4.15,
+          "end": 6.08,
+          "subs": {
+            "vi": "Thành thật mà nói, không hẳn."
+          }
+        },
+        {
+          "id": "tidiness-3",
+          "text": "I often left my toys on the floor after I played.",
+          "start": 6.86,
+          "end": 10.45,
+          "subs": {
+            "vi": "Tôi thường để đồ chơi trên sàn sau khi chơi xong."
+          }
+        },
+        {
+          "id": "tidiness-4",
+          "text": "My mother asked me to clean up every evening.",
+          "start": 11.23,
+          "end": 14.33,
+          "subs": {
+            "vi": "Mẹ tôi bảo tôi dọn dẹp mỗi tối."
+          }
+        },
+        {
+          "id": "tidiness-5",
+          "text": "Sometimes I did it, but sometimes I was too lazy.",
+          "start": 15.12,
+          "end": 18.87,
+          "subs": {
+            "vi": "Đôi khi tôi làm, nhưng đôi khi tôi quá lười."
+          }
+        },
+        {
+          "id": "tidiness-6",
+          "text": "Overall, I was a little messy kid.",
+          "start": 19.66,
+          "end": 22.35,
+          "subs": {
+            "vi": "Nhìn chung, tôi là một đứa trẻ hơi bừa bộn."
+          }
+        },
+        {
+          "id": "tidiness-7",
+          "text": "Do you think it is possible for people to be tidy all the time?",
+          "start": 24.7,
+          "end": 28.76,
+          "subs": {
+            "vi": "Bạn có nghĩ mọi người có thể gọn gàng mọi lúc không?"
+          }
+        },
+        {
+          "id": "tidiness-8",
+          "text": "I do not think so.",
+          "start": 29.86,
+          "end": 31.47,
+          "subs": {
+            "vi": "Tôi không nghĩ vậy."
+          }
+        },
+        {
+          "id": "tidiness-9",
+          "text": "Life is busy, so we get tired and forget small things.",
+          "start": 32.26,
+          "end": 36.37,
+          "subs": {
+            "vi": "Cuộc sống bận rộn, nên chúng ta mệt và quên những việc nhỏ."
+          }
+        },
+        {
+          "id": "tidiness-10",
+          "text": "For example, after a long day, I just put my bag on a chair.",
+          "start": 37.15,
+          "end": 41.43,
+          "subs": {
+            "vi": "Ví dụ, sau một ngày dài, tôi chỉ đặt túi lên ghế."
+          }
+        },
+        {
+          "id": "tidiness-11",
+          "text": "However, we can build small habits to stay organized.",
+          "start": 42.22,
+          "end": 45.75,
+          "subs": {
+            "vi": "Tuy nhiên, chúng ta có thể tạo thói quen nhỏ để luôn ngăn nắp."
+          }
+        },
+        {
+          "id": "tidiness-12",
+          "text": "Overall, being tidy all the time is hard, but most of the time is possible.",
+          "start": 46.54,
+          "end": 51.65,
+          "subs": {
+            "vi": "Nhìn chung, gọn gàng mọi lúc là khó, nhưng phần lớn thời gian thì có thể."
+          }
+        },
+        {
+          "id": "tidiness-13",
+          "text": "Did you keep your room tidy as a child?",
+          "start": 54.0,
+          "end": 57.01,
+          "subs": {
+            "vi": "Hồi nhỏ bạn có giữ phòng gọn gàng không?"
+          }
+        },
+        {
+          "id": "tidiness-14",
+          "text": "No, not often.",
+          "start": 58.1,
+          "end": 59.65,
+          "subs": {
+            "vi": "Không, không thường xuyên."
+          }
+        },
+        {
+          "id": "tidiness-15",
+          "text": "My desk always had books and toys everywhere.",
+          "start": 60.43,
+          "end": 63.68,
+          "subs": {
+            "vi": "Bàn của tôi lúc nào cũng có sách và đồ chơi khắp nơi."
+          }
+        },
+        {
+          "id": "tidiness-16",
+          "text": "But I could find my things, so I did not worry.",
+          "start": 64.46,
+          "end": 67.76,
+          "subs": {
+            "vi": "Nhưng tôi vẫn tìm được đồ của mình, nên tôi không lo."
+          }
+        },
+        {
+          "id": "tidiness-17",
+          "text": "I only cleaned fast when guests came to my house.",
+          "start": 68.54,
+          "end": 72.17,
+          "subs": {
+            "vi": "Tôi chỉ dọn nhanh khi có khách đến nhà."
+          }
+        },
+        {
+          "id": "tidiness-18",
+          "text": "Overall, my room was messy, but it felt comfortable.",
+          "start": 72.96,
+          "end": 76.66,
+          "subs": {
+            "vi": "Nhìn chung, phòng tôi bừa bộn, nhưng cảm thấy thoải mái."
+          }
+        },
+        {
+          "id": "tidiness-19",
+          "text": "Do you like to keep things tidy?",
+          "start": 79.01,
+          "end": 81.51,
+          "subs": {
+            "vi": "Bạn có thích giữ mọi thứ gọn gàng không?"
+          }
+        },
+        {
+          "id": "tidiness-20",
+          "text": "Yes, I do now.",
+          "start": 82.61,
+          "end": 84.32,
+          "subs": {
+            "vi": "Có, bây giờ thì có."
+          }
+        },
+        {
+          "id": "tidiness-21",
+          "text": "A clean desk helps me focus on my work.",
+          "start": 85.1,
+          "end": 88.35,
+          "subs": {
+            "vi": "Một cái bàn sạch giúp tôi tập trung vào công việc."
+          }
+        },
+        {
+          "id": "tidiness-22",
+          "text": "For example, I keep cables in a box and keys in the same place.",
+          "start": 89.14,
+          "end": 93.7,
+          "subs": {
+            "vi": "Ví dụ, tôi để dây cáp trong hộp và chìa khóa ở cùng một chỗ."
+          }
+        },
+        {
+          "id": "tidiness-23",
+          "text": "That way, I do not waste time looking for things.",
+          "start": 94.49,
+          "end": 97.66,
+          "subs": {
+            "vi": "Như vậy, tôi không lãng phí thời gian tìm đồ."
+          }
+        },
+        {
+          "id": "tidiness-24",
+          "text": "Overall, I feel more relaxed in a tidy room.",
+          "start": 98.45,
+          "end": 101.91,
+          "subs": {
+            "vi": "Nhìn chung, tôi cảm thấy thoải mái hơn trong một căn phòng gọn gàng."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM-Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "tidy",
+          "meaning": "gọn gàng",
+          "ipa": "/ˈtaɪ.di/",
+          "example": "I keep my desk tidy."
+        },
+        {
+          "word": "messy",
+          "meaning": "bừa bộn",
+          "ipa": "/ˈmes.i/",
+          "example": "My room was messy."
+        },
+        {
+          "word": "lazy",
+          "meaning": "lười",
+          "ipa": "/ˈleɪ.zi/",
+          "example": "I felt lazy that day."
+        },
+        {
+          "word": "floor",
+          "meaning": "sàn nhà",
+          "ipa": "/flɔːr/",
+          "example": "I left it on the floor."
+        },
+        {
+          "word": "habit",
+          "meaning": "thói quen",
+          "ipa": "/ˈhæb.ɪt/",
+          "example": "I have a good habit."
+        },
+        {
+          "word": "organized",
+          "meaning": "ngăn nắp",
+          "ipa": "/ˈɔːr.ɡə.naɪzd/",
+          "example": "I try to stay organized."
+        },
+        {
+          "word": "forget",
+          "meaning": "quên",
+          "ipa": "/fərˈɡet/",
+          "example": "I forget small things."
+        },
+        {
+          "word": "comfortable",
+          "meaning": "thoải mái",
+          "ipa": "/ˈkʌm.fɚ.t̬ə.bəl/",
+          "example": "My room feels comfortable."
+        },
+        {
+          "word": "guest",
+          "meaning": "khách",
+          "ipa": "/ɡest/",
+          "example": "A guest came to my house."
+        },
+        {
+          "word": "worry",
+          "meaning": "lo lắng",
+          "ipa": "/ˈwɜːr.i/",
+          "example": "I do not worry much."
+        },
+        {
+          "word": "desk",
+          "meaning": "bàn làm việc",
+          "ipa": "/desk/",
+          "example": "I clean my desk daily."
+        },
+        {
+          "word": "focus",
+          "meaning": "tập trung",
+          "ipa": "/ˈfoʊ.kəs/",
+          "example": "I focus on my work."
+        },
+        {
+          "word": "waste",
+          "meaning": "lãng phí",
+          "ipa": "/weɪst/",
+          "example": "I do not waste time."
+        },
+        {
+          "word": "cable",
+          "meaning": "dây cáp",
+          "ipa": "/ˈkeɪ.bəl/",
+          "example": "I keep a cable here."
+        },
+        {
+          "word": "chair",
+          "meaning": "cái ghế",
+          "ipa": "/tʃer/",
+          "example": "I sat on a chair."
+        },
+        {
+          "word": "shelf",
+          "meaning": "cái kệ",
+          "ipa": "/ʃelf/",
+          "example": "I put books on a shelf."
+        },
+        {
+          "word": "drawer",
+          "meaning": "ngăn kéo",
+          "ipa": "/drɔːr/",
+          "example": "I keep keys in a drawer."
+        },
+        {
+          "word": "evening",
+          "meaning": "buổi tối",
+          "ipa": "/ˈiːv.nɪŋ/",
+          "example": "I clean up this evening."
+        },
+        {
+          "word": "mess",
+          "meaning": "sự bừa bộn",
+          "ipa": "/mes/",
+          "example": "I hate the mess."
+        },
+        {
+          "word": "relaxed",
+          "meaning": "thoải mái, thư thả",
+          "ipa": "/rɪˈlækst/",
+          "example": "I feel relaxed at home."
+        },
+        {
+          "word": "leave ... on the floor",
+          "meaning": "để trên sàn",
+          "ipa": "/liːv ɑːn ðə flɔːr/",
+          "example": "I left toys on the floor."
+        },
+        {
+          "word": "clean up",
+          "meaning": "dọn dẹp",
+          "ipa": "/kliːn ʌp/",
+          "example": "I clean up my room."
+        },
+        {
+          "word": "be too lazy to",
+          "meaning": "quá lười để",
+          "ipa": "/bi tuː ˈleɪ.zi tuː/",
+          "example": "I was too lazy to move."
+        },
+        {
+          "word": "in the same place",
+          "meaning": "ở cùng một chỗ",
+          "ipa": "/ɪn ðə seɪm pleɪs/",
+          "example": "I keep keys there."
+        },
+        {
+          "word": "build a habit",
+          "meaning": "tạo thói quen",
+          "ipa": "/bɪld ə ˈhæb.ɪt/",
+          "example": "I build a good habit."
+        },
+        {
+          "word": "stay organized",
+          "meaning": "giữ ngăn nắp",
+          "ipa": "/steɪ ˈɔːr.ɡə.naɪzd/",
+          "example": "I try to stay organized."
+        },
+        {
+          "word": "look for",
+          "meaning": "tìm kiếm",
+          "ipa": "/lʊk fɔːr/",
+          "example": "I look for my keys."
+        },
+        {
+          "word": "most of the time",
+          "meaning": "phần lớn thời gian",
+          "ipa": "/moʊst əv ðə taɪm/",
+          "example": "I am tidy most days."
+        }
+      ]
+    },
+    {
+      "id": "opportunities",
+      "kind": "static",
+      "title": "Opportunities",
+      "langId": "en",
+      "createdAt": 1796652650817,
+      "audioUrl": "lessons/voa/opportunities.mp3",
+      "duration": 98.832,
+      "sentences": [
+        {
+          "id": "opportunities-1",
+          "text": "Did you have any opportunities to take part in new activities as a child?",
+          "start": 0.0,
+          "end": 4.16,
+          "subs": {
+            "vi": "Hồi nhỏ bạn có cơ hội tham gia các hoạt động mới không?"
+          }
+        },
+        {
+          "id": "opportunities-2",
+          "text": "Yes, I had a few chances when I was a child.",
+          "start": 5.26,
+          "end": 8.29,
+          "subs": {
+            "vi": "Có, tôi có vài cơ hội khi còn trẻ."
+          }
+        },
+        {
+          "id": "opportunities-3",
+          "text": "For example, at school I joined a small computer club.",
+          "start": 9.07,
+          "end": 12.51,
+          "subs": {
+            "vi": "Ví dụ, ở trường tôi tham gia một câu lạc bộ máy tính nhỏ."
+          }
+        },
+        {
+          "id": "opportunities-4",
+          "text": "We made simple programs together after class.",
+          "start": 13.3,
+          "end": 16.33,
+          "subs": {
+            "vi": "Chúng tôi cùng làm các chương trình đơn giản sau giờ học."
+          }
+        },
+        {
+          "id": "opportunities-5",
+          "text": "It was fun, and I learned a lot from my friends.",
+          "start": 17.11,
+          "end": 20.17,
+          "subs": {
+            "vi": "Điều đó rất vui, và tôi học được nhiều từ bạn bè."
+          }
+        },
+        {
+          "id": "opportunities-6",
+          "text": "Overall, it gave me a good start in technology.",
+          "start": 20.95,
+          "end": 24.15,
+          "subs": {
+            "vi": "Nhìn chung, nó cho tôi một khởi đầu tốt trong công nghệ."
+          }
+        },
+        {
+          "id": "opportunities-7",
+          "text": "Do you often get new opportunities?",
+          "start": 26.5,
+          "end": 28.81,
+          "subs": {
+            "vi": "Bạn có thường nhận được cơ hội mới không?"
+          }
+        },
+        {
+          "id": "opportunities-8",
+          "text": "Yes, I get some from time to time.",
+          "start": 29.9,
+          "end": 32.36,
+          "subs": {
+            "vi": "Có, thỉnh thoảng tôi nhận được một vài cơ hội."
+          }
+        },
+        {
+          "id": "opportunities-9",
+          "text": "For example, at work my manager sometimes asks me to test a new system.",
+          "start": 33.14,
+          "end": 37.61,
+          "subs": {
+            "vi": "Ví dụ, ở chỗ làm, quản lý thỉnh thoảng nhờ tôi kiểm thử một hệ thống mới."
+          }
+        },
+        {
+          "id": "opportunities-10",
+          "text": "It is a chance to learn new skills.",
+          "start": 38.4,
+          "end": 40.73,
+          "subs": {
+            "vi": "Đó là cơ hội để học kỹ năng mới."
+          }
+        },
+        {
+          "id": "opportunities-11",
+          "text": "However, big chances do not come every month.",
+          "start": 41.52,
+          "end": 44.57,
+          "subs": {
+            "vi": "Tuy nhiên, những cơ hội lớn không đến mỗi tháng."
+          }
+        },
+        {
+          "id": "opportunities-12",
+          "text": "Overall, I get a few good chances every year.",
+          "start": 45.36,
+          "end": 48.58,
+          "subs": {
+            "vi": "Nhìn chung, mỗi năm tôi có vài cơ hội tốt."
+          }
+        },
+        {
+          "id": "opportunities-13",
+          "text": "Do you like taking on new opportunities?",
+          "start": 50.93,
+          "end": 53.48,
+          "subs": {
+            "vi": "Bạn có thích đón nhận cơ hội mới không?"
+          }
+        },
+        {
+          "id": "opportunities-14",
+          "text": "Yes, if they are not too risky.",
+          "start": 54.58,
+          "end": 56.86,
+          "subs": {
+            "vi": "Có, nếu chúng không quá rủi ro."
+          }
+        },
+        {
+          "id": "opportunities-15",
+          "text": "I like to start with small projects first.",
+          "start": 57.65,
+          "end": 60.37,
+          "subs": {
+            "vi": "Tôi thích bắt đầu với những dự án nhỏ trước."
+          }
+        },
+        {
+          "id": "opportunities-16",
+          "text": "For example, my wife and I are planning to study in Canada.",
+          "start": 61.15,
+          "end": 64.85,
+          "subs": {
+            "vi": "Ví dụ, vợ chồng tôi đang lên kế hoạch du học ở Canada."
+          }
+        },
+        {
+          "id": "opportunities-17",
+          "text": "It is a big step, but I feel excited about it.",
+          "start": 65.64,
+          "end": 68.62,
+          "subs": {
+            "vi": "Đó là một bước lớn, nhưng tôi thấy hào hứng."
+          }
+        },
+        {
+          "id": "opportunities-18",
+          "text": "Overall, I take a chance after I think carefully.",
+          "start": 69.41,
+          "end": 72.63,
+          "subs": {
+            "vi": "Nhìn chung, tôi nắm lấy cơ hội sau khi suy nghĩ cẩn thận."
+          }
+        },
+        {
+          "id": "opportunities-19",
+          "text": "Should people try as many different things as they can?",
+          "start": 74.98,
+          "end": 78.05,
+          "subs": {
+            "vi": "Mọi người có nên thử càng nhiều thứ khác nhau càng tốt không?"
+          }
+        },
+        {
+          "id": "opportunities-20",
+          "text": "Yes, to some extent.",
+          "start": 79.15,
+          "end": 81.13,
+          "subs": {
+            "vi": "Có, ở một mức độ nào đó."
+          }
+        },
+        {
+          "id": "opportunities-21",
+          "text": "Trying new things helps us find what we really like.",
+          "start": 81.91,
+          "end": 84.89,
+          "subs": {
+            "vi": "Thử những điều mới giúp chúng ta tìm ra điều mình thật sự thích."
+          }
+        },
+        {
+          "id": "opportunities-22",
+          "text": "For example, I do not like drawing, but I enjoy small projects.",
+          "start": 85.68,
+          "end": 89.86,
+          "subs": {
+            "vi": "Ví dụ, tôi không thích vẽ, nhưng tôi thích các dự án nhỏ."
+          }
+        },
+        {
+          "id": "opportunities-23",
+          "text": "However, doing too much can make us tired.",
+          "start": 90.65,
+          "end": 93.44,
+          "subs": {
+            "vi": "Tuy nhiên, làm quá nhiều có thể khiến chúng ta mệt."
+          }
+        },
+        {
+          "id": "opportunities-24",
+          "text": "Overall, people should try many things, then focus on a few.",
+          "start": 94.22,
+          "end": 98.05,
+          "subs": {
+            "vi": "Nhìn chung, mọi người nên thử nhiều thứ, rồi tập trung vào một vài thứ."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM-Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "opportunity",
+          "meaning": "cơ hội",
+          "ipa": "/ˌɑː.pɚˈtuː.nə.t̬i/",
+          "example": "I got a good opportunity."
+        },
+        {
+          "word": "chance",
+          "meaning": "cơ hội, dịp",
+          "ipa": "/tʃæns/",
+          "example": "I have a small chance."
+        },
+        {
+          "word": "activity",
+          "meaning": "hoạt động",
+          "ipa": "/ækˈtɪv.ə.t̬i/",
+          "example": "I joined a new activity."
+        },
+        {
+          "word": "club",
+          "meaning": "câu lạc bộ",
+          "ipa": "/klʌb/",
+          "example": "I joined a computer club."
+        },
+        {
+          "word": "simple",
+          "meaning": "đơn giản",
+          "ipa": "/ˈsɪm.pəl/",
+          "example": "I wrote a simple program."
+        },
+        {
+          "word": "together",
+          "meaning": "cùng nhau",
+          "ipa": "/təˈɡeð.ɚ/",
+          "example": "We worked together after class."
+        },
+        {
+          "word": "skill",
+          "meaning": "kỹ năng",
+          "ipa": "/skɪl/",
+          "example": "I want a new skill."
+        },
+        {
+          "word": "manager",
+          "meaning": "quản lý",
+          "ipa": "/ˈmæn.ə.dʒɚ/",
+          "example": "My manager helped me."
+        },
+        {
+          "word": "system",
+          "meaning": "hệ thống",
+          "ipa": "/ˈsɪs.təm/",
+          "example": "I test a new system."
+        },
+        {
+          "word": "risky",
+          "meaning": "rủi ro",
+          "ipa": "/ˈrɪs.ki/",
+          "example": "It sounds a little risky."
+        },
+        {
+          "word": "project",
+          "meaning": "dự án",
+          "ipa": "/ˈprɑː.dʒekt/",
+          "example": "I started a small project."
+        },
+        {
+          "word": "plan",
+          "meaning": "lên kế hoạch",
+          "ipa": "/plæn/",
+          "example": "I plan to study abroad."
+        },
+        {
+          "word": "step",
+          "meaning": "bước",
+          "ipa": "/step/",
+          "example": "It is a big step."
+        },
+        {
+          "word": "carefully",
+          "meaning": "cẩn thận",
+          "ipa": "/ˈker.fəl.i/",
+          "example": "I think carefully first."
+        },
+        {
+          "word": "excited",
+          "meaning": "hào hứng",
+          "ipa": "/ɪkˈsaɪ.t̬ɪd/",
+          "example": "I feel excited today."
+        },
+        {
+          "word": "extent",
+          "meaning": "mức độ",
+          "ipa": "/ɪkˈstent/",
+          "example": "I agree to some extent."
+        },
+        {
+          "word": "focus",
+          "meaning": "tập trung",
+          "ipa": "/ˈfoʊ.kəs/",
+          "example": "I focus on one thing."
+        },
+        {
+          "word": "tired",
+          "meaning": "mệt",
+          "ipa": "/ˈtaɪrd/",
+          "example": "I feel tired today."
+        },
+        {
+          "word": "experience",
+          "meaning": "trải nghiệm",
+          "ipa": "/ɪkˈspɪr.i.əns/",
+          "example": "I enjoy new experiences."
+        },
+        {
+          "word": "learn",
+          "meaning": "học",
+          "ipa": "/lɜːrn/",
+          "example": "I learn from my friends."
+        },
+        {
+          "word": "take part in",
+          "meaning": "tham gia",
+          "ipa": "/teɪk pɑːrt ɪn/",
+          "example": "I take part in clubs."
+        },
+        {
+          "word": "from time to time",
+          "meaning": "thỉnh thoảng",
+          "ipa": "/frʌm taɪm tuː taɪm/",
+          "example": "I rest from time to time."
+        },
+        {
+          "word": "take on",
+          "meaning": "đảm nhận",
+          "ipa": "/teɪk ɑːn/",
+          "example": "I take on new tasks."
+        },
+        {
+          "word": "a good start",
+          "meaning": "khởi đầu tốt",
+          "ipa": "/ə ɡʊd stɑːrt/",
+          "example": "It was a good start."
+        },
+        {
+          "word": "to some extent",
+          "meaning": "ở một mức độ nào đó",
+          "ipa": "/tuː sʌm ɪkˈstent/",
+          "example": "I agree to some extent."
+        },
+        {
+          "word": "take a chance",
+          "meaning": "nắm lấy cơ hội",
+          "ipa": "/teɪk ə tʃæns/",
+          "example": "I take a chance sometimes."
+        },
+        {
+          "word": "a big step",
+          "meaning": "một bước lớn",
+          "ipa": "/ə bɪɡ step/",
+          "example": "It is a big step."
+        },
+        {
+          "word": "find out",
+          "meaning": "tìm ra",
+          "ipa": "/faɪnd aʊt/",
+          "example": "I find out what I like."
+        }
+      ]
+    },
+    {
+      "id": "traveling",
+      "kind": "static",
+      "title": "Traveling",
+      "langId": "en",
+      "createdAt": 1796652724570,
+      "audioUrl": "lessons/voa/traveling.mp3",
+      "duration": 105.024,
+      "sentences": [
+        {
+          "id": "traveling-1",
+          "text": "Did you have a long journey with your family as a child?",
+          "start": 0.0,
+          "end": 3.82,
+          "subs": {
+            "vi": "Hồi nhỏ bạn có chuyến đi dài cùng gia đình không?"
+          }
+        },
+        {
+          "id": "traveling-2",
+          "text": "Yes, I did, when I was a child.",
+          "start": 4.92,
+          "end": 7.23,
+          "subs": {
+            "vi": "Có, hồi nhỏ tôi đã có."
+          }
+        },
+        {
+          "id": "traveling-3",
+          "text": "My family took a long trip to a national park by coach.",
+          "start": 8.02,
+          "end": 11.62,
+          "subs": {
+            "vi": "Gia đình tôi đi một chuyến dài đến một công viên quốc gia bằng xe khách."
+          }
+        },
+        {
+          "id": "traveling-4",
+          "text": "It took about five hours, so I felt sleepy.",
+          "start": 12.41,
+          "end": 15.37,
+          "subs": {
+            "vi": "Chuyến đi mất khoảng năm tiếng, nên tôi thấy buồn ngủ."
+          }
+        },
+        {
+          "id": "traveling-5",
+          "text": "But I enjoyed watching the road and the green fields.",
+          "start": 16.15,
+          "end": 19.59,
+          "subs": {
+            "vi": "Nhưng tôi thích ngắm con đường và những cánh đồng xanh."
+          }
+        },
+        {
+          "id": "traveling-6",
+          "text": "Overall, it was a happy memory with my family.",
+          "start": 20.38,
+          "end": 23.57,
+          "subs": {
+            "vi": "Nhìn chung, đó là một kỷ niệm vui cùng gia đình."
+          }
+        },
+        {
+          "id": "traveling-7",
+          "text": "What transport do you often use when traveling?",
+          "start": 25.92,
+          "end": 29.45,
+          "subs": {
+            "vi": "Bạn thường dùng phương tiện nào khi đi du lịch?"
+          }
+        },
+        {
+          "id": "traveling-8",
+          "text": "It depends on the trip.",
+          "start": 30.55,
+          "end": 32.09,
+          "subs": {
+            "vi": "Còn tùy vào chuyến đi."
+          }
+        },
+        {
+          "id": "traveling-9",
+          "text": "For short trips, I often go by car.",
+          "start": 32.88,
+          "end": 35.6,
+          "subs": {
+            "vi": "Với chuyến ngắn, tôi thường đi bằng ô tô."
+          }
+        },
+        {
+          "id": "traveling-10",
+          "text": "For long trips, I prefer a bus or a train.",
+          "start": 36.38,
+          "end": 39.37,
+          "subs": {
+            "vi": "Với chuyến dài, tôi thích xe buýt hoặc tàu hỏa hơn."
+          }
+        },
+        {
+          "id": "traveling-11",
+          "text": "That way, I can relax and read articles on my phone.",
+          "start": 40.15,
+          "end": 43.78,
+          "subs": {
+            "vi": "Như vậy, tôi có thể thư giãn và đọc bài báo trên điện thoại."
+          }
+        },
+        {
+          "id": "traveling-12",
+          "text": "Overall, I choose the cheapest and most comfortable way.",
+          "start": 44.57,
+          "end": 48.25,
+          "subs": {
+            "vi": "Nhìn chung, tôi chọn cách rẻ nhất và thoải mái nhất."
+          }
+        },
+        {
+          "id": "traveling-13",
+          "text": "Do you prefer to sit by the window when traveling?",
+          "start": 50.59,
+          "end": 54.08,
+          "subs": {
+            "vi": "Bạn có thích ngồi cạnh cửa sổ khi đi không?"
+          }
+        },
+        {
+          "id": "traveling-14",
+          "text": "Yes, I always choose a seat by the window.",
+          "start": 55.18,
+          "end": 58.06,
+          "subs": {
+            "vi": "Có, tôi luôn chọn chỗ ngồi cạnh cửa sổ."
+          }
+        },
+        {
+          "id": "traveling-15",
+          "text": "I like to enjoy the view and take photos.",
+          "start": 58.85,
+          "end": 61.71,
+          "subs": {
+            "vi": "Tôi thích ngắm cảnh và chụp ảnh."
+          }
+        },
+        {
+          "id": "traveling-16",
+          "text": "For example, it helps me relax after a long day.",
+          "start": 62.5,
+          "end": 65.89,
+          "subs": {
+            "vi": "Ví dụ, nó giúp tôi thư giãn sau một ngày dài."
+          }
+        },
+        {
+          "id": "traveling-17",
+          "text": "Also, I can take photos of beautiful places on the road.",
+          "start": 66.67,
+          "end": 70.71,
+          "subs": {
+            "vi": "Ngoài ra, tôi có thể chụp ảnh những nơi đẹp trên đường."
+          }
+        },
+        {
+          "id": "traveling-18",
+          "text": "Overall, a window seat makes the trip more enjoyable.",
+          "start": 71.5,
+          "end": 75.05,
+          "subs": {
+            "vi": "Nhìn chung, chỗ ngồi cạnh cửa sổ làm chuyến đi thú vị hơn."
+          }
+        },
+        {
+          "id": "traveling-19",
+          "text": "Do you often ride a bicycle?",
+          "start": 77.4,
+          "end": 80.07,
+          "subs": {
+            "vi": "Bạn có thường đi xe đạp không?"
+          }
+        },
+        {
+          "id": "traveling-20",
+          "text": "Not often these days.",
+          "start": 81.17,
+          "end": 82.78,
+          "subs": {
+            "vi": "Dạo này không thường xuyên."
+          }
+        },
+        {
+          "id": "traveling-21",
+          "text": "When I was a child, I rode a bicycle to school every day.",
+          "start": 83.57,
+          "end": 87.58,
+          "subs": {
+            "vi": "Hồi nhỏ, tôi đạp xe đến trường mỗi ngày."
+          }
+        },
+        {
+          "id": "traveling-22",
+          "text": "I also invited my friends to ride around our neighborhood.",
+          "start": 88.37,
+          "end": 92.19,
+          "subs": {
+            "vi": "Tôi cũng rủ bạn bè đạp xe quanh xóm."
+          }
+        },
+        {
+          "id": "traveling-23",
+          "text": "Now I only ride on weekends.",
+          "start": 92.98,
+          "end": 95.12,
+          "subs": {
+            "vi": "Bây giờ tôi chỉ đạp vào cuối tuần."
+          }
+        },
+        {
+          "id": "traveling-24",
+          "text": "For example, I ride slowly in the park near my house.",
+          "start": 95.9,
+          "end": 99.68,
+          "subs": {
+            "vi": "Ví dụ, tôi đạp chậm trong công viên gần nhà."
+          }
+        },
+        {
+          "id": "traveling-25",
+          "text": "Overall, it is a simple way to stay healthy and relax.",
+          "start": 100.46,
+          "end": 104.24,
+          "subs": {
+            "vi": "Nhìn chung, đó là cách đơn giản để khỏe mạnh và thư giãn."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM-Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "journey",
+          "meaning": "chuyến đi dài",
+          "ipa": "/ˈdʒɝː.ni/",
+          "example": "I enjoyed the long journey."
+        },
+        {
+          "word": "trip",
+          "meaning": "chuyến đi",
+          "ipa": "/trɪp/",
+          "example": "I planned a short trip."
+        },
+        {
+          "word": "coach",
+          "meaning": "xe khách",
+          "ipa": "/koʊtʃ/",
+          "example": "I took a coach home."
+        },
+        {
+          "word": "national park",
+          "meaning": "công viên quốc gia",
+          "ipa": "/ˌnæʃ.ən.əl ˈpɑːrk/",
+          "example": "I visited a national park."
+        },
+        {
+          "word": "sleepy",
+          "meaning": "buồn ngủ",
+          "ipa": "/ˈsliː.pi/",
+          "example": "I felt sleepy on the bus."
+        },
+        {
+          "word": "field",
+          "meaning": "cánh đồng",
+          "ipa": "/fiːld/",
+          "example": "I saw green fields outside."
+        },
+        {
+          "word": "transport",
+          "meaning": "phương tiện giao thông",
+          "ipa": "/ˈtræn.spɔːrt/",
+          "example": "I use public transport daily."
+        },
+        {
+          "word": "cheap",
+          "meaning": "rẻ",
+          "ipa": "/tʃiːp/",
+          "example": "I choose a cheap ticket."
+        },
+        {
+          "word": "comfortable",
+          "meaning": "thoải mái",
+          "ipa": "/ˈkʌm.fɚ.t̬ə.bəl/",
+          "example": "I want a comfortable seat."
+        },
+        {
+          "word": "ticket",
+          "meaning": "vé",
+          "ipa": "/ˈtɪk.ɪt/",
+          "example": "I bought a train ticket."
+        },
+        {
+          "word": "seat",
+          "meaning": "chỗ ngồi",
+          "ipa": "/siːt/",
+          "example": "I found a good seat."
+        },
+        {
+          "word": "window",
+          "meaning": "cửa sổ",
+          "ipa": "/ˈwɪn.doʊ/",
+          "example": "I sit by the window."
+        },
+        {
+          "word": "street",
+          "meaning": "đường phố",
+          "ipa": "/striːt/",
+          "example": "I watch the street outside."
+        },
+        {
+          "word": "photo",
+          "meaning": "bức ảnh",
+          "ipa": "/ˈfoʊ.t̬oʊ/",
+          "example": "I took a photo today."
+        },
+        {
+          "word": "enjoyable",
+          "meaning": "thú vị",
+          "ipa": "/ɪnˈdʒɔɪ.ə.bəl/",
+          "example": "My trip was enjoyable."
+        },
+        {
+          "word": "bicycle",
+          "meaning": "xe đạp",
+          "ipa": "/ˈbaɪ.sɪ.kəl/",
+          "example": "I ride a bicycle sometimes."
+        },
+        {
+          "word": "weekend",
+          "meaning": "cuối tuần",
+          "ipa": "/ˈwiːkˌend/",
+          "example": "I rest on weekends."
+        },
+        {
+          "word": "slowly",
+          "meaning": "chậm rãi",
+          "ipa": "/ˈsloʊ.li/",
+          "example": "I ride slowly here."
+        },
+        {
+          "word": "healthy",
+          "meaning": "khỏe mạnh",
+          "ipa": "/ˈhel.θi/",
+          "example": "I want to stay healthy."
+        },
+        {
+          "word": "neighborhood",
+          "meaning": "khu xóm",
+          "ipa": "/ˈneɪ.bɚ.hʊd/",
+          "example": "I ride around my neighborhood."
+        },
+        {
+          "word": "take a trip",
+          "meaning": "đi một chuyến",
+          "ipa": "/teɪk ə trɪp/",
+          "example": "I took a trip last year."
+        },
+        {
+          "word": "by coach",
+          "meaning": "bằng xe khách",
+          "ipa": "/baɪ koʊtʃ/",
+          "example": "I went there by coach."
+        },
+        {
+          "word": "it depends on",
+          "meaning": "còn tùy vào",
+          "ipa": "/ɪt dɪˈpendz ɑːn/",
+          "example": "It depends on the weather."
+        },
+        {
+          "word": "by the window",
+          "meaning": "cạnh cửa sổ",
+          "ipa": "/baɪ ðə ˈwɪn.doʊ/",
+          "example": "I like sitting by the window."
+        },
+        {
+          "word": "take photos",
+          "meaning": "chụp ảnh",
+          "ipa": "/teɪk ˈfoʊ.t̬oʊz/",
+          "example": "I take photos of views."
+        },
+        {
+          "word": "ride a bicycle",
+          "meaning": "đạp xe",
+          "ipa": "/raɪd ə ˈbaɪ.sɪ.kəl/",
+          "example": "I ride a bicycle sometimes."
+        },
+        {
+          "word": "these days",
+          "meaning": "dạo này",
+          "ipa": "/ðiːz deɪz/",
+          "example": "I am busy these days."
+        },
+        {
+          "word": "stay healthy",
+          "meaning": "giữ sức khỏe",
+          "ipa": "/steɪ ˈhel.θi/",
+          "example": "I walk to stay healthy."
+        }
+      ]
+    },
+    {
+      "id": "advertisement",
+      "kind": "static",
+      "title": "Advertisement",
+      "langId": "en",
+      "createdAt": 1796652787970,
+      "audioUrl": "lessons/voa/advertisement.mp3",
+      "duration": 95.856,
+      "sentences": [
+        {
+          "id": "advertisement-1",
+          "text": "Do you often see advertisements when you are on your phone or computer?",
+          "start": 0.0,
+          "end": 3.89,
+          "subs": {
+            "vi": "Bạn có thường thấy quảng cáo khi dùng điện thoại hoặc máy tính không?"
+          }
+        },
+        {
+          "id": "advertisement-2",
+          "text": "Yes, I see them almost every day.",
+          "start": 4.99,
+          "end": 7.54,
+          "subs": {
+            "vi": "Có, tôi thấy chúng gần như mỗi ngày."
+          }
+        },
+        {
+          "id": "advertisement-3",
+          "text": "For example, ads often appear when I watch short videos.",
+          "start": 8.33,
+          "end": 11.89,
+          "subs": {
+            "vi": "Ví dụ, quảng cáo thường hiện ra khi tôi xem video ngắn."
+          }
+        },
+        {
+          "id": "advertisement-4",
+          "text": "They also show up when I read articles on my phone.",
+          "start": 12.67,
+          "end": 16.04,
+          "subs": {
+            "vi": "Chúng cũng hiện ra khi tôi đọc bài báo trên điện thoại."
+          }
+        },
+        {
+          "id": "advertisement-5",
+          "text": "Honestly, I find them a little annoying, so I skip them.",
+          "start": 16.82,
+          "end": 20.09,
+          "subs": {
+            "vi": "Thành thật mà nói, tôi thấy chúng hơi phiền, nên tôi bỏ qua."
+          }
+        },
+        {
+          "id": "advertisement-6",
+          "text": "Overall, it is hard to avoid ads online.",
+          "start": 20.88,
+          "end": 23.98,
+          "subs": {
+            "vi": "Nhìn chung, khó tránh quảng cáo trên mạng."
+          }
+        },
+        {
+          "id": "advertisement-7",
+          "text": "Do you see a lot of advertising on trains or other transport?",
+          "start": 26.33,
+          "end": 30.05,
+          "subs": {
+            "vi": "Bạn có thấy nhiều quảng cáo trên tàu hoặc các phương tiện khác không?"
+          }
+        },
+        {
+          "id": "advertisement-8",
+          "text": "Yes, I do.",
+          "start": 31.15,
+          "end": 32.62,
+          "subs": {
+            "vi": "Có, tôi thấy."
+          }
+        },
+        {
+          "id": "advertisement-9",
+          "text": "There are big posters in stations and on buses.",
+          "start": 33.41,
+          "end": 36.56,
+          "subs": {
+            "vi": "Có những tấm áp phích lớn ở nhà ga và trên xe buýt."
+          }
+        },
+        {
+          "id": "advertisement-10",
+          "text": "Sometimes I look at them when I feel bored.",
+          "start": 37.34,
+          "end": 40.21,
+          "subs": {
+            "vi": "Đôi khi tôi nhìn chúng khi thấy chán."
+          }
+        },
+        {
+          "id": "advertisement-11",
+          "text": "That way, the time on the road feels shorter.",
+          "start": 40.99,
+          "end": 43.78,
+          "subs": {
+            "vi": "Như vậy, thời gian trên đường thấy ngắn hơn."
+          }
+        },
+        {
+          "id": "advertisement-12",
+          "text": "Overall, they are everywhere, but I do not mind them.",
+          "start": 44.57,
+          "end": 47.69,
+          "subs": {
+            "vi": "Nhìn chung, chúng ở khắp nơi, nhưng tôi không bận tâm."
+          }
+        },
+        {
+          "id": "advertisement-13",
+          "text": "Do you like advertisements?",
+          "start": 50.04,
+          "end": 52.16,
+          "subs": {
+            "vi": "Bạn có thích quảng cáo không?"
+          }
+        },
+        {
+          "id": "advertisement-14",
+          "text": "Not really.",
+          "start": 53.26,
+          "end": 54.7,
+          "subs": {
+            "vi": "Không hẳn."
+          }
+        },
+        {
+          "id": "advertisement-15",
+          "text": "Many ads are too loud and take a lot of my time.",
+          "start": 55.49,
+          "end": 58.66,
+          "subs": {
+            "vi": "Nhiều quảng cáo quá ồn và mất nhiều thời gian của tôi."
+          }
+        },
+        {
+          "id": "advertisement-16",
+          "text": "However, some ads are useful.",
+          "start": 59.45,
+          "end": 61.71,
+          "subs": {
+            "vi": "Tuy nhiên, một số quảng cáo hữu ích."
+          }
+        },
+        {
+          "id": "advertisement-17",
+          "text": "For example, they can show me a new product I need.",
+          "start": 62.5,
+          "end": 65.6,
+          "subs": {
+            "vi": "Ví dụ, chúng có thể cho tôi thấy một sản phẩm mới mà tôi cần."
+          }
+        },
+        {
+          "id": "advertisement-18",
+          "text": "Overall, I like a few good ads, but not most of them.",
+          "start": 66.38,
+          "end": 69.73,
+          "subs": {
+            "vi": "Nhìn chung, tôi thích một vài quảng cáo hay, nhưng không phải phần lớn."
+          }
+        },
+        {
+          "id": "advertisement-19",
+          "text": "What kind of advertising do you like?",
+          "start": 72.07,
+          "end": 74.48,
+          "subs": {
+            "vi": "Bạn thích loại quảng cáo nào?"
+          }
+        },
+        {
+          "id": "advertisement-20",
+          "text": "I like ads that are short, honest and simple.",
+          "start": 75.58,
+          "end": 78.53,
+          "subs": {
+            "vi": "Tôi thích quảng cáo ngắn, trung thực và đơn giản."
+          }
+        },
+        {
+          "id": "advertisement-21",
+          "text": "For example, I enjoy a funny video that lasts ten seconds.",
+          "start": 79.32,
+          "end": 83.14,
+          "subs": {
+            "vi": "Ví dụ, tôi thích một video vui kéo dài mười giây."
+          }
+        },
+        {
+          "id": "advertisement-22",
+          "text": "I also like ads about technology or books.",
+          "start": 83.93,
+          "end": 87.03,
+          "subs": {
+            "vi": "Tôi cũng thích quảng cáo về công nghệ hoặc sách."
+          }
+        },
+        {
+          "id": "advertisement-23",
+          "text": "They match my interests, so I do not skip them.",
+          "start": 87.82,
+          "end": 90.73,
+          "subs": {
+            "vi": "Chúng hợp với sở thích của tôi, nên tôi không bỏ qua."
+          }
+        },
+        {
+          "id": "advertisement-24",
+          "text": "Overall, a good ad tells the truth and respects my time.",
+          "start": 91.51,
+          "end": 95.07,
+          "subs": {
+            "vi": "Nhìn chung, một quảng cáo hay nói sự thật và tôn trọng thời gian của tôi."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM-Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "advertisement",
+          "meaning": "quảng cáo",
+          "ipa": "/ˌæd.vɚˈtaɪz.mənt/",
+          "example": "I saw an advertisement today."
+        },
+        {
+          "word": "appear",
+          "meaning": "xuất hiện",
+          "ipa": "/əˈpɪr/",
+          "example": "Ads appear on my screen."
+        },
+        {
+          "word": "annoying",
+          "meaning": "gây khó chịu",
+          "ipa": "/əˈnɔɪ.ɪŋ/",
+          "example": "The noise is annoying."
+        },
+        {
+          "word": "skip",
+          "meaning": "bỏ qua",
+          "ipa": "/skɪp/",
+          "example": "I skip every long ad."
+        },
+        {
+          "word": "avoid",
+          "meaning": "tránh",
+          "ipa": "/əˈvɔɪd/",
+          "example": "I avoid noisy places."
+        },
+        {
+          "word": "online",
+          "meaning": "trên mạng",
+          "ipa": "/ˌɑːnˈlaɪn/",
+          "example": "I read news online."
+        },
+        {
+          "word": "poster",
+          "meaning": "áp phích",
+          "ipa": "/ˈpoʊ.stɚ/",
+          "example": "I saw a big poster."
+        },
+        {
+          "word": "station",
+          "meaning": "nhà ga",
+          "ipa": "/ˈsteɪ.ʃən/",
+          "example": "I waited at the station."
+        },
+        {
+          "word": "bored",
+          "meaning": "chán",
+          "ipa": "/bɔːrd/",
+          "example": "I felt bored there."
+        },
+        {
+          "word": "everywhere",
+          "meaning": "khắp nơi",
+          "ipa": "/ˈev.ri.wer/",
+          "example": "I see ads everywhere."
+        },
+        {
+          "word": "mind",
+          "meaning": "bận tâm",
+          "ipa": "/maɪnd/",
+          "example": "I do not mind it."
+        },
+        {
+          "word": "loud",
+          "meaning": "ồn ào",
+          "ipa": "/laʊd/",
+          "example": "The ad was too loud."
+        },
+        {
+          "word": "useful",
+          "meaning": "hữu ích",
+          "ipa": "/ˈjuːs.fəl/",
+          "example": "I found a useful ad."
+        },
+        {
+          "word": "product",
+          "meaning": "sản phẩm",
+          "ipa": "/ˈprɑː.dʌkt/",
+          "example": "I need a new product."
+        },
+        {
+          "word": "honest",
+          "meaning": "trung thực",
+          "ipa": "/ˈɑː.nɪst/",
+          "example": "I like honest people."
+        },
+        {
+          "word": "funny",
+          "meaning": "hài hước",
+          "ipa": "/ˈfʌn.i/",
+          "example": "I watched a funny video."
+        },
+        {
+          "word": "second",
+          "meaning": "giây",
+          "ipa": "/ˈsek.ənd/",
+          "example": "I waited ten seconds."
+        },
+        {
+          "word": "interest",
+          "meaning": "sở thích",
+          "ipa": "/ˈɪn.trɪst/",
+          "example": "I share this interest."
+        },
+        {
+          "word": "truth",
+          "meaning": "sự thật",
+          "ipa": "/truːθ/",
+          "example": "I tell the truth."
+        },
+        {
+          "word": "respect",
+          "meaning": "tôn trọng",
+          "ipa": "/rɪˈspekt/",
+          "example": "I respect your time."
+        },
+        {
+          "word": "show up",
+          "meaning": "hiện ra",
+          "ipa": "/ʃoʊ ʌp/",
+          "example": "Ads show up on screen."
+        },
+        {
+          "word": "almost every day",
+          "meaning": "gần như mỗi ngày",
+          "ipa": "/ˈɑːl.moʊst ˈev.ri deɪ/",
+          "example": "I read almost every day."
+        },
+        {
+          "word": "a little annoying",
+          "meaning": "hơi phiền",
+          "ipa": "/ə ˈlɪt̬.əl əˈnɔɪ.ɪŋ/",
+          "example": "It is a little annoying."
+        },
+        {
+          "word": "take a lot of time",
+          "meaning": "mất nhiều thời gian",
+          "ipa": "/teɪk ə lɑːt əv taɪm/",
+          "example": "It takes a lot of time."
+        },
+        {
+          "word": "not really",
+          "meaning": "không hẳn",
+          "ipa": "/nɑːt ˈrɪə.li/",
+          "example": "Do you like it? Not really."
+        },
+        {
+          "word": "match my interests",
+          "meaning": "hợp sở thích của tôi",
+          "ipa": "/mætʃ maɪ ˈɪn.trɪsts/",
+          "example": "It matches my interests."
+        },
+        {
+          "word": "tell the truth",
+          "meaning": "nói sự thật",
+          "ipa": "/tel ðə truːθ/",
+          "example": "I always tell the truth."
+        },
+        {
+          "word": "respect my time",
+          "meaning": "tôn trọng thời gian của tôi",
+          "ipa": "/rɪˈspekt maɪ taɪm/",
+          "example": "They respect my time."
+        }
+      ]
+    },
+    {
+      "id": "tiredness",
+      "kind": "static",
+      "title": "Tiredness",
+      "langId": "en",
+      "createdAt": 1796652860005,
+      "audioUrl": "lessons/voa/tiredness.mp3",
+      "duration": 99.792,
+      "sentences": [
+        {
+          "id": "tiredness-1",
+          "text": "Do you often feel tired?",
+          "start": 0.0,
+          "end": 2.05,
+          "subs": {
+            "vi": "Bạn có thường cảm thấy mệt không?"
+          }
+        },
+        {
+          "id": "tiredness-2",
+          "text": "Yes, I feel tired quite often, especially on weekdays.",
+          "start": 3.14,
+          "end": 7.35,
+          "subs": {
+            "vi": "Có, tôi khá thường cảm thấy mệt, đặc biệt là các ngày trong tuần."
+          }
+        },
+        {
+          "id": "tiredness-3",
+          "text": "My work is busy, especially when I have a project or a deadline.",
+          "start": 8.14,
+          "end": 12.73,
+          "subs": {
+            "vi": "Công việc của tôi bận, đặc biệt khi tôi có dự án hoặc hạn chót."
+          }
+        },
+        {
+          "id": "tiredness-4",
+          "text": "But on weekends, I usually feel better.",
+          "start": 13.51,
+          "end": 16.61,
+          "subs": {
+            "vi": "Nhưng vào cuối tuần, tôi thường thấy khỏe hơn."
+          }
+        },
+        {
+          "id": "tiredness-5",
+          "text": "Overall, I am a little tired, but it is normal.",
+          "start": 17.4,
+          "end": 20.86,
+          "subs": {
+            "vi": "Nhìn chung, tôi hơi mệt, nhưng điều đó là bình thường."
+          }
+        },
+        {
+          "id": "tiredness-6",
+          "text": "When would you feel tired?",
+          "start": 23.21,
+          "end": 25.21,
+          "subs": {
+            "vi": "Khi nào bạn cảm thấy mệt?"
+          }
+        },
+        {
+          "id": "tiredness-7",
+          "text": "I usually feel tired after a long and busy day.",
+          "start": 26.3,
+          "end": 30.05,
+          "subs": {
+            "vi": "Tôi thường thấy mệt sau một ngày dài và bận rộn."
+          }
+        },
+        {
+          "id": "tiredness-8",
+          "text": "For example, when I sit at my desk for too long, my eyes feel sore.",
+          "start": 30.84,
+          "end": 35.43,
+          "subs": {
+            "vi": "Ví dụ, khi tôi ngồi ở bàn quá lâu, mắt tôi thấy mỏi."
+          }
+        },
+        {
+          "id": "tiredness-9",
+          "text": "I also feel tired when I go to bed late.",
+          "start": 36.22,
+          "end": 39.44,
+          "subs": {
+            "vi": "Tôi cũng thấy mệt khi đi ngủ muộn."
+          }
+        },
+        {
+          "id": "tiredness-10",
+          "text": "In that case, I cannot focus well the next morning.",
+          "start": 40.22,
+          "end": 43.76,
+          "subs": {
+            "vi": "Trong trường hợp đó, sáng hôm sau tôi không thể tập trung tốt."
+          }
+        },
+        {
+          "id": "tiredness-11",
+          "text": "Overall, long hours and little sleep make me tired.",
+          "start": 44.54,
+          "end": 48.41,
+          "subs": {
+            "vi": "Nhìn chung, làm việc nhiều giờ và ngủ ít khiến tôi mệt."
+          }
+        },
+        {
+          "id": "tiredness-12",
+          "text": "What do you do when you feel tired?",
+          "start": 50.76,
+          "end": 52.93,
+          "subs": {
+            "vi": "Bạn làm gì khi cảm thấy mệt?"
+          }
+        },
+        {
+          "id": "tiredness-13",
+          "text": "First, I take a short break.",
+          "start": 54.02,
+          "end": 56.26,
+          "subs": {
+            "vi": "Đầu tiên, tôi nghỉ một chút."
+          }
+        },
+        {
+          "id": "tiredness-14",
+          "text": "I listen to music or watch a few short videos.",
+          "start": 57.05,
+          "end": 60.51,
+          "subs": {
+            "vi": "Tôi nghe nhạc hoặc xem vài video ngắn."
+          }
+        },
+        {
+          "id": "tiredness-15",
+          "text": "If I have time, I walk in the park near my house.",
+          "start": 61.3,
+          "end": 64.78,
+          "subs": {
+            "vi": "Nếu có thời gian, tôi đi dạo ở công viên gần nhà."
+          }
+        },
+        {
+          "id": "tiredness-16",
+          "text": "The fresh air helps me feel better.",
+          "start": 65.57,
+          "end": 68.24,
+          "subs": {
+            "vi": "Không khí trong lành giúp tôi thấy khá hơn."
+          }
+        },
+        {
+          "id": "tiredness-17",
+          "text": "Overall, small breaks give me energy, and I try to sleep early.",
+          "start": 69.02,
+          "end": 73.57,
+          "subs": {
+            "vi": "Nhìn chung, những lần nghỉ nhỏ cho tôi năng lượng, và tôi cố đi ngủ sớm."
+          }
+        },
+        {
+          "id": "tiredness-18",
+          "text": "When you feel tired, do you still go out with your friends?",
+          "start": 75.91,
+          "end": 79.06,
+          "subs": {
+            "vi": "Khi mệt, bạn có còn đi chơi với bạn bè không?"
+          }
+        },
+        {
+          "id": "tiredness-19",
+          "text": "Usually, no.",
+          "start": 80.16,
+          "end": 81.75,
+          "subs": {
+            "vi": "Thường thì không."
+          }
+        },
+        {
+          "id": "tiredness-20",
+          "text": "I prefer to stay at home and rest.",
+          "start": 82.54,
+          "end": 85.06,
+          "subs": {
+            "vi": "Tôi thích ở nhà và nghỉ ngơi hơn."
+          }
+        },
+        {
+          "id": "tiredness-21",
+          "text": "At home, I talk and share my feelings with my wife.",
+          "start": 85.85,
+          "end": 89.6,
+          "subs": {
+            "vi": "Ở nhà, tôi trò chuyện và tâm sự với vợ."
+          }
+        },
+        {
+          "id": "tiredness-22",
+          "text": "Then I go to bed early or read a book before sleeping.",
+          "start": 90.38,
+          "end": 93.99,
+          "subs": {
+            "vi": "Sau đó tôi đi ngủ sớm hoặc đọc sách trước khi ngủ."
+          }
+        },
+        {
+          "id": "tiredness-23",
+          "text": "Overall, I listen to my body and choose what is best for me.",
+          "start": 94.78,
+          "end": 99.01,
+          "subs": {
+            "vi": "Nhìn chung, tôi lắng nghe cơ thể và chọn điều tốt nhất cho mình."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM-Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "tired",
+          "meaning": "mệt",
+          "ipa": "/ˈtaɪrd/",
+          "example": "I feel tired today."
+        },
+        {
+          "word": "weekday",
+          "meaning": "ngày trong tuần",
+          "ipa": "/ˈwiːk.deɪ/",
+          "example": "I work hard on weekdays."
+        },
+        {
+          "word": "normal",
+          "meaning": "bình thường",
+          "ipa": "/ˈnɔːr.məl/",
+          "example": "It is normal for me."
+        },
+        {
+          "word": "sore",
+          "meaning": "đau, mỏi",
+          "ipa": "/sɔːr/",
+          "example": "My eyes feel sore."
+        },
+        {
+          "word": "late",
+          "meaning": "muộn",
+          "ipa": "/leɪt/",
+          "example": "I went to bed late."
+        },
+        {
+          "word": "focus",
+          "meaning": "tập trung",
+          "ipa": "/ˈfoʊ.kəs/",
+          "example": "I cannot focus now."
+        },
+        {
+          "word": "deadline",
+          "meaning": "hạn chót",
+          "ipa": "/ˈded.laɪn/",
+          "example": "I have a deadline soon."
+        },
+        {
+          "word": "sleep",
+          "meaning": "giấc ngủ, ngủ",
+          "ipa": "/sliːp/",
+          "example": "I need more sleep."
+        },
+        {
+          "word": "energy",
+          "meaning": "năng lượng",
+          "ipa": "/ˈen.ɚ.dʒi/",
+          "example": "I have little energy today."
+        },
+        {
+          "word": "break",
+          "meaning": "giờ nghỉ",
+          "ipa": "/breɪk/",
+          "example": "I take a break."
+        },
+        {
+          "word": "music",
+          "meaning": "âm nhạc",
+          "ipa": "/ˈmjuː.zɪk/",
+          "example": "I listen to music."
+        },
+        {
+          "word": "fresh",
+          "meaning": "trong lành, tươi",
+          "ipa": "/freʃ/",
+          "example": "I like fresh air."
+        },
+        {
+          "word": "air",
+          "meaning": "không khí",
+          "ipa": "/er/",
+          "example": "I need some air."
+        },
+        {
+          "word": "rest",
+          "meaning": "nghỉ ngơi",
+          "ipa": "/rest/",
+          "example": "I rest at home."
+        },
+        {
+          "word": "feelings",
+          "meaning": "cảm xúc",
+          "ipa": "/ˈfiː.lɪŋz/",
+          "example": "I share my feelings."
+        },
+        {
+          "word": "wife",
+          "meaning": "vợ",
+          "ipa": "/waɪf/",
+          "example": "My wife listens to me."
+        },
+        {
+          "word": "body",
+          "meaning": "cơ thể",
+          "ipa": "/ˈbɑː.di/",
+          "example": "I listen to my body."
+        },
+        {
+          "word": "busy",
+          "meaning": "bận rộn",
+          "ipa": "/ˈbɪz.i/",
+          "example": "I had a busy day."
+        },
+        {
+          "word": "early",
+          "meaning": "sớm",
+          "ipa": "/ˈɜːr.li/",
+          "example": "I go to bed early."
+        },
+        {
+          "word": "better",
+          "meaning": "tốt hơn, khá hơn",
+          "ipa": "/ˈbet̬.ɚ/",
+          "example": "I feel better now."
+        },
+        {
+          "word": "after a long day",
+          "meaning": "sau một ngày dài",
+          "ipa": "/ˈæf.tɚ ə lɔːŋ deɪ/",
+          "example": "I rest after a long day."
+        },
+        {
+          "word": "go to bed late",
+          "meaning": "đi ngủ muộn",
+          "ipa": "/ɡoʊ tuː bed leɪt/",
+          "example": "I often go to bed late."
+        },
+        {
+          "word": "in that case",
+          "meaning": "trong trường hợp đó",
+          "ipa": "/ɪn ðæt keɪs/",
+          "example": "I rest in that case."
+        },
+        {
+          "word": "take a short break",
+          "meaning": "nghỉ một chút",
+          "ipa": "/teɪk ə ʃɔːrt breɪk/",
+          "example": "I take a short break."
+        },
+        {
+          "word": "feel better",
+          "meaning": "thấy khá hơn",
+          "ipa": "/fiːl ˈbet̬.ɚ/",
+          "example": "I feel better after walking."
+        },
+        {
+          "word": "stay at home",
+          "meaning": "ở nhà",
+          "ipa": "/steɪ æt hoʊm/",
+          "example": "I stay at home today."
+        },
+        {
+          "word": "talk with my wife",
+          "meaning": "trò chuyện với vợ",
+          "ipa": "/tɔːk wɪð maɪ waɪf/",
+          "example": "I talk with my wife."
+        },
+        {
+          "word": "listen to my body",
+          "meaning": "lắng nghe cơ thể",
+          "ipa": "/ˈlɪs.ən tuː maɪ ˈbɑː.di/",
+          "example": "I listen to my body."
+        }
+      ]
+    },
+    {
+      "id": "friends",
+      "kind": "static",
+      "title": "Friends",
+      "langId": "en",
+      "createdAt": 1796652931924,
+      "audioUrl": "lessons/voa/friends.mp3",
+      "duration": 104.616,
+      "sentences": [
+        {
+          "id": "friends-1",
+          "text": "Do you have a friend you have known for a long time?",
+          "start": 0.0,
+          "end": 2.65,
+          "subs": {
+            "vi": "Bạn có người bạn nào quen biết lâu năm không?"
+          }
+        },
+        {
+          "id": "friends-2",
+          "text": "Yes, I do.",
+          "start": 3.74,
+          "end": 5.57,
+          "subs": {
+            "vi": "Có, tôi có."
+          }
+        },
+        {
+          "id": "friends-3",
+          "text": "I have a friend from high school.",
+          "start": 6.36,
+          "end": 8.84,
+          "subs": {
+            "vi": "Tôi có một người bạn từ thời cấp 3."
+          }
+        },
+        {
+          "id": "friends-4",
+          "text": "We met in a computer class in the computer room.",
+          "start": 9.62,
+          "end": 13.04,
+          "subs": {
+            "vi": "Chúng tôi quen nhau qua lớp tin học trong phòng máy tính."
+          }
+        },
+        {
+          "id": "friends-5",
+          "text": "We have known each other for many years.",
+          "start": 13.82,
+          "end": 16.54,
+          "subs": {
+            "vi": "Chúng tôi quen nhau nhiều năm rồi."
+          }
+        },
+        {
+          "id": "friends-6",
+          "text": "We share our difficulties and help each other.",
+          "start": 17.33,
+          "end": 20.36,
+          "subs": {
+            "vi": "Chúng tôi chia sẻ khó khăn và giúp đỡ nhau."
+          }
+        },
+        {
+          "id": "friends-7",
+          "text": "Overall, he is like a brother to me.",
+          "start": 21.14,
+          "end": 23.93,
+          "subs": {
+            "vi": "Nhìn chung, anh ấy như anh em của tôi."
+          }
+        },
+        {
+          "id": "friends-8",
+          "text": "How important are friends to you?",
+          "start": 26.28,
+          "end": 28.25,
+          "subs": {
+            "vi": "Bạn bè quan trọng với bạn như thế nào?"
+          }
+        },
+        {
+          "id": "friends-9",
+          "text": "Friends are very important to me.",
+          "start": 29.35,
+          "end": 32.02,
+          "subs": {
+            "vi": "Bạn bè rất quan trọng với tôi."
+          }
+        },
+        {
+          "id": "friends-10",
+          "text": "They listen to me when I feel tired or stressed.",
+          "start": 32.81,
+          "end": 36.27,
+          "subs": {
+            "vi": "Họ lắng nghe tôi khi tôi mệt hoặc căng thẳng."
+          }
+        },
+        {
+          "id": "friends-11",
+          "text": "For example, they give me honest advice about my work.",
+          "start": 37.06,
+          "end": 40.93,
+          "subs": {
+            "vi": "Ví dụ, họ cho tôi lời khuyên trung thực về công việc."
+          }
+        },
+        {
+          "id": "friends-12",
+          "text": "Also, spending time with them makes me feel happy.",
+          "start": 41.71,
+          "end": 45.32,
+          "subs": {
+            "vi": "Ngoài ra, dành thời gian với họ khiến tôi thấy vui."
+          }
+        },
+        {
+          "id": "friends-13",
+          "text": "Overall, good friends make my life more meaningful.",
+          "start": 46.1,
+          "end": 49.64,
+          "subs": {
+            "vi": "Nhìn chung, những người bạn tốt làm cuộc sống của tôi có ý nghĩa hơn."
+          }
+        },
+        {
+          "id": "friends-14",
+          "text": "Do you prefer to spend time with one friend or with a group of friends?",
+          "start": 51.98,
+          "end": 55.93,
+          "subs": {
+            "vi": "Bạn thích dành thời gian với một người bạn hay một nhóm bạn?"
+          }
+        },
+        {
+          "id": "friends-15",
+          "text": "Honestly, I prefer one or two close friends.",
+          "start": 57.02,
+          "end": 60.39,
+          "subs": {
+            "vi": "Thành thật mà nói, tôi thích một hoặc hai người bạn thân hơn."
+          }
+        },
+        {
+          "id": "friends-16",
+          "text": "It is easier to talk about real things.",
+          "start": 61.18,
+          "end": 64.23,
+          "subs": {
+            "vi": "Dễ nói về những chuyện thật hơn."
+          }
+        },
+        {
+          "id": "friends-17",
+          "text": "A group is fun, but it can be noisy.",
+          "start": 65.02,
+          "end": 67.88,
+          "subs": {
+            "vi": "Một nhóm thì vui, nhưng có thể ồn."
+          }
+        },
+        {
+          "id": "friends-18",
+          "text": "For example, in a big group, I cannot hear everyone clearly.",
+          "start": 68.66,
+          "end": 72.89,
+          "subs": {
+            "vi": "Ví dụ, trong một nhóm lớn, tôi không thể nghe rõ mọi người."
+          }
+        },
+        {
+          "id": "friends-19",
+          "text": "Overall, I enjoy a small and quiet meeting.",
+          "start": 73.68,
+          "end": 77.09,
+          "subs": {
+            "vi": "Nhìn chung, tôi thích một buổi gặp nhỏ và yên tĩnh."
+          }
+        },
+        {
+          "id": "friends-20",
+          "text": "What do you usually do with your friends?",
+          "start": 79.44,
+          "end": 81.65,
+          "subs": {
+            "vi": "Bạn thường làm gì với bạn bè?"
+          }
+        },
+        {
+          "id": "friends-21",
+          "text": "We usually go to a coffee shop and chat.",
+          "start": 82.75,
+          "end": 85.85,
+          "subs": {
+            "vi": "Chúng tôi thường đến quán cà phê và trò chuyện."
+          }
+        },
+        {
+          "id": "friends-22",
+          "text": "We talk about work, technology and our small projects.",
+          "start": 86.64,
+          "end": 90.61,
+          "subs": {
+            "vi": "Chúng tôi nói về công việc, công nghệ và các dự án nhỏ của mình."
+          }
+        },
+        {
+          "id": "friends-23",
+          "text": "Sometimes, we ride bicycles in the park near my house.",
+          "start": 91.39,
+          "end": 95.31,
+          "subs": {
+            "vi": "Đôi khi, chúng tôi đạp xe trong công viên gần nhà tôi."
+          }
+        },
+        {
+          "id": "friends-24",
+          "text": "That way, we relax and stay healthy together.",
+          "start": 96.1,
+          "end": 99.2,
+          "subs": {
+            "vi": "Như vậy, chúng tôi thư giãn và khỏe mạnh cùng nhau."
+          }
+        },
+        {
+          "id": "friends-25",
+          "text": "Overall, our activities are simple, but we enjoy them.",
+          "start": 99.98,
+          "end": 103.83,
+          "subs": {
+            "vi": "Nhìn chung, các hoạt động của chúng tôi đơn giản, nhưng chúng tôi thích chúng."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM-Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "friend",
+          "meaning": "bạn",
+          "ipa": "/frend/",
+          "example": "I called my friend."
+        },
+        {
+          "word": "class",
+          "meaning": "lớp học",
+          "ipa": "/klæs/",
+          "example": "I joined a computer class."
+        },
+        {
+          "word": "brother",
+          "meaning": "anh em trai",
+          "ipa": "/ˈbrʌð.ɚ/",
+          "example": "He is like my brother."
+        },
+        {
+          "word": "important",
+          "meaning": "quan trọng",
+          "ipa": "/ɪmˈpɔːr.tənt/",
+          "example": "Friends are important to me."
+        },
+        {
+          "word": "stressed",
+          "meaning": "căng thẳng",
+          "ipa": "/strest/",
+          "example": "I feel stressed today."
+        },
+        {
+          "word": "honest",
+          "meaning": "trung thực",
+          "ipa": "/ˈɑː.nɪst/",
+          "example": "I give honest advice."
+        },
+        {
+          "word": "advice",
+          "meaning": "lời khuyên",
+          "ipa": "/ədˈvaɪs/",
+          "example": "I need your advice."
+        },
+        {
+          "word": "difficulty",
+          "meaning": "khó khăn",
+          "ipa": "/ˈdɪf.ɪ.kəl.ti/",
+          "example": "I share my difficulty."
+        },
+        {
+          "word": "meaningful",
+          "meaning": "có ý nghĩa",
+          "ipa": "/ˈmiː.nɪŋ.fəl/",
+          "example": "I want a meaningful life."
+        },
+        {
+          "word": "close",
+          "meaning": "thân thiết",
+          "ipa": "/kloʊs/",
+          "example": "I have a close friend."
+        },
+        {
+          "word": "noisy",
+          "meaning": "ồn ào",
+          "ipa": "/ˈnɔɪ.zi/",
+          "example": "The shop is noisy."
+        },
+        {
+          "word": "clearly",
+          "meaning": "rõ ràng",
+          "ipa": "/ˈklɪr.li/",
+          "example": "I cannot hear clearly."
+        },
+        {
+          "word": "meeting",
+          "meaning": "buổi gặp",
+          "ipa": "/ˈmiː.t̬ɪŋ/",
+          "example": "I enjoy a small meeting."
+        },
+        {
+          "word": "chat",
+          "meaning": "trò chuyện",
+          "ipa": "/tʃæt/",
+          "example": "I chat with friends."
+        },
+        {
+          "word": "technology",
+          "meaning": "công nghệ",
+          "ipa": "/tekˈnɑː.lə.dʒi/",
+          "example": "I talk about technology."
+        },
+        {
+          "word": "project",
+          "meaning": "dự án",
+          "ipa": "/ˈprɑː.dʒekt/",
+          "example": "I share my small project."
+        },
+        {
+          "word": "bicycle",
+          "meaning": "xe đạp",
+          "ipa": "/ˈbaɪ.sɪ.kəl/",
+          "example": "I ride a bicycle."
+        },
+        {
+          "word": "park",
+          "meaning": "công viên",
+          "ipa": "/pɑːrk/",
+          "example": "I walk in the park."
+        },
+        {
+          "word": "healthy",
+          "meaning": "khỏe mạnh",
+          "ipa": "/ˈhel.θi/",
+          "example": "I want to stay healthy."
+        },
+        {
+          "word": "quiet",
+          "meaning": "yên tĩnh",
+          "ipa": "/ˈkwaɪ.ət/",
+          "example": "I like a quiet place."
+        },
+        {
+          "word": "for a long time",
+          "meaning": "trong thời gian dài",
+          "ipa": "/fɔːr ə lɔːŋ taɪm/",
+          "example": "I have known him long."
+        },
+        {
+          "word": "like a brother",
+          "meaning": "như anh em",
+          "ipa": "/laɪk ə ˈbrʌð.ɚ/",
+          "example": "He is like a brother."
+        },
+        {
+          "word": "for many years",
+          "meaning": "nhiều năm",
+          "ipa": "/fɔːr ˈmen.i jɪrz/",
+          "example": "I know him for many years."
+        },
+        {
+          "word": "listen to me",
+          "meaning": "lắng nghe tôi",
+          "ipa": "/ˈlɪs.ən tuː miː/",
+          "example": "Please listen to me."
+        },
+        {
+          "word": "spend time with",
+          "meaning": "dành thời gian với",
+          "ipa": "/spend taɪm wɪð/",
+          "example": "I spend time with friends."
+        },
+        {
+          "word": "a group of friends",
+          "meaning": "một nhóm bạn",
+          "ipa": "/ə ɡruːp əv frendz/",
+          "example": "I met a group of friends."
+        },
+        {
+          "word": "go to a coffee shop",
+          "meaning": "đến quán cà phê",
+          "ipa": "/ɡoʊ tuː ə ˈkɑː.fi ʃɑːp/",
+          "example": "I go to a coffee shop."
+        },
+        {
+          "word": "stay healthy",
+          "meaning": "giữ sức khỏe",
+          "ipa": "/steɪ ˈhel.θi/",
+          "example": "I walk to stay healthy."
+        }
+      ]
+    },
+    {
+      "id": "feeling-bored",
+      "kind": "static",
+      "title": "Feeling Bored",
+      "langId": "en",
+      "createdAt": 1796653107640,
+      "audioUrl": "lessons/voa/feeling-bored.mp3",
+      "duration": 96.072,
+      "sentences": [
+        {
+          "id": "feeling-bored-1",
+          "text": "Do you often feel bored?",
+          "start": 0.0,
+          "end": 1.81,
+          "subs": {
+            "vi": "Bạn có thường cảm thấy chán không?"
+          }
+        },
+        {
+          "id": "feeling-bored-2",
+          "text": "Not often, but it happens sometimes.",
+          "start": 2.9,
+          "end": 5.48,
+          "subs": {
+            "vi": "Không thường xuyên, nhưng đôi khi có."
+          }
+        },
+        {
+          "id": "feeling-bored-3",
+          "text": "I usually have many things to do, so I stay busy.",
+          "start": 6.26,
+          "end": 9.58,
+          "subs": {
+            "vi": "Tôi thường có nhiều việc để làm, nên tôi luôn bận."
+          }
+        },
+        {
+          "id": "feeling-bored-4",
+          "text": "But when I have no plan, I can feel a little bored.",
+          "start": 10.37,
+          "end": 13.54,
+          "subs": {
+            "vi": "Nhưng khi không có kế hoạch, tôi có thể thấy hơi chán."
+          }
+        },
+        {
+          "id": "feeling-bored-5",
+          "text": "Overall, I like to keep my day simple but useful.",
+          "start": 14.33,
+          "end": 17.65,
+          "subs": {
+            "vi": "Nhìn chung, tôi thích giữ ngày của mình đơn giản nhưng hữu ích."
+          }
+        },
+        {
+          "id": "feeling-bored-6",
+          "text": "When would you feel bored?",
+          "start": 19.99,
+          "end": 21.7,
+          "subs": {
+            "vi": "Khi nào bạn cảm thấy chán?"
+          }
+        },
+        {
+          "id": "feeling-bored-7",
+          "text": "I feel bored when I wait for a long time.",
+          "start": 22.8,
+          "end": 25.57,
+          "subs": {
+            "vi": "Tôi thấy chán khi phải chờ lâu."
+          }
+        },
+        {
+          "id": "feeling-bored-8",
+          "text": "For example, I get bored on a long bus ride with nothing to read.",
+          "start": 26.35,
+          "end": 30.39,
+          "subs": {
+            "vi": "Ví dụ, tôi thấy chán trên chuyến xe buýt dài mà không có gì để đọc."
+          }
+        },
+        {
+          "id": "feeling-bored-9",
+          "text": "I also feel bored when I do the same task again and again.",
+          "start": 31.18,
+          "end": 34.95,
+          "subs": {
+            "vi": "Tôi cũng thấy chán khi làm cùng một việc lặp đi lặp lại."
+          }
+        },
+        {
+          "id": "feeling-bored-10",
+          "text": "In that case, I lose energy and cannot focus well.",
+          "start": 35.74,
+          "end": 39.05,
+          "subs": {
+            "vi": "Trong trường hợp đó, tôi mất năng lượng và không thể tập trung tốt."
+          }
+        },
+        {
+          "id": "feeling-bored-11",
+          "text": "Overall, waiting and repeating make me bored.",
+          "start": 39.84,
+          "end": 42.99,
+          "subs": {
+            "vi": "Nhìn chung, chờ đợi và lặp lại khiến tôi chán."
+          }
+        },
+        {
+          "id": "feeling-bored-12",
+          "text": "What do you do when you feel bored?",
+          "start": 45.34,
+          "end": 47.33,
+          "subs": {
+            "vi": "Bạn làm gì khi cảm thấy chán?"
+          }
+        },
+        {
+          "id": "feeling-bored-13",
+          "text": "First, I try to do something small.",
+          "start": 48.43,
+          "end": 50.96,
+          "subs": {
+            "vi": "Đầu tiên, tôi cố làm một việc nhỏ."
+          }
+        },
+        {
+          "id": "feeling-bored-14",
+          "text": "I read an article on my phone or listen to music.",
+          "start": 51.74,
+          "end": 54.99,
+          "subs": {
+            "vi": "Tôi đọc một bài báo trên điện thoại hoặc nghe nhạc."
+          }
+        },
+        {
+          "id": "feeling-bored-15",
+          "text": "Sometimes I watch a few short videos, but not too long.",
+          "start": 55.78,
+          "end": 59.24,
+          "subs": {
+            "vi": "Đôi khi tôi xem vài video ngắn, nhưng không quá lâu."
+          }
+        },
+        {
+          "id": "feeling-bored-16",
+          "text": "If I have time, I work on my small projects or walk in the park.",
+          "start": 60.02,
+          "end": 64.09,
+          "subs": {
+            "vi": "Nếu có thời gian, tôi làm các dự án nhỏ hoặc đi dạo ở công viên."
+          }
+        },
+        {
+          "id": "feeling-bored-17",
+          "text": "Overall, I turn boring time into useful time.",
+          "start": 64.87,
+          "end": 68.33,
+          "subs": {
+            "vi": "Nhìn chung, tôi biến thời gian chán thành thời gian hữu ích."
+          }
+        },
+        {
+          "id": "feeling-bored-18",
+          "text": "Do you think childhood is boring or adulthood is boring?",
+          "start": 70.68,
+          "end": 74.12,
+          "subs": {
+            "vi": "Bạn nghĩ tuổi thơ chán hay tuổi trưởng thành chán?"
+          }
+        },
+        {
+          "id": "feeling-bored-19",
+          "text": "Honestly, I think adulthood is more boring.",
+          "start": 75.22,
+          "end": 78.1,
+          "subs": {
+            "vi": "Thành thật mà nói, tôi nghĩ tuổi trưởng thành chán hơn."
+          }
+        },
+        {
+          "id": "feeling-bored-20",
+          "text": "As a child, I played with my friends and everything felt new.",
+          "start": 78.89,
+          "end": 82.49,
+          "subs": {
+            "vi": "Hồi nhỏ, tôi chơi với bạn bè và mọi thứ đều mới."
+          }
+        },
+        {
+          "id": "feeling-bored-21",
+          "text": "As an adult, I have a routine, and many days feel the same.",
+          "start": 83.28,
+          "end": 86.93,
+          "subs": {
+            "vi": "Khi lớn, tôi có thói quen cố định, và nhiều ngày giống nhau."
+          }
+        },
+        {
+          "id": "feeling-bored-22",
+          "text": "However, adults have more freedom to choose their own activities.",
+          "start": 87.72,
+          "end": 91.59,
+          "subs": {
+            "vi": "Tuy nhiên, người lớn có nhiều tự do hơn để chọn hoạt động của mình."
+          }
+        },
+        {
+          "id": "feeling-bored-23",
+          "text": "Overall, both have good and bad sides.",
+          "start": 92.38,
+          "end": 95.29,
+          "subs": {
+            "vi": "Nhìn chung, cả hai đều có mặt tốt và mặt xấu."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM-Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "bored",
+          "meaning": "chán",
+          "ipa": "/bɔːrd/",
+          "example": "I feel bored today."
+        },
+        {
+          "word": "boring",
+          "meaning": "nhàm chán",
+          "ipa": "/ˈbɔːr.ɪŋ/",
+          "example": "The movie was boring."
+        },
+        {
+          "word": "wait",
+          "meaning": "chờ đợi",
+          "ipa": "/weɪt/",
+          "example": "I wait for the bus."
+        },
+        {
+          "word": "plan",
+          "meaning": "kế hoạch",
+          "ipa": "/plæn/",
+          "example": "I have no plan today."
+        },
+        {
+          "word": "repeat",
+          "meaning": "lặp lại",
+          "ipa": "/rɪˈpiːt/",
+          "example": "I repeat the same task."
+        },
+        {
+          "word": "task",
+          "meaning": "nhiệm vụ",
+          "ipa": "/tæk/",
+          "example": "I finish one small task."
+        },
+        {
+          "word": "energy",
+          "meaning": "năng lượng",
+          "ipa": "/ˈen.ɚ.dʒi/",
+          "example": "I lose energy quickly."
+        },
+        {
+          "word": "article",
+          "meaning": "bài báo",
+          "ipa": "/ˈɑːr.t̬ɪ.kəl/",
+          "example": "I read one article."
+        },
+        {
+          "word": "music",
+          "meaning": "âm nhạc",
+          "ipa": "/ˈmjuː.zɪk/",
+          "example": "I listen to music."
+        },
+        {
+          "word": "useful",
+          "meaning": "hữu ích",
+          "ipa": "/ˈjuːs.fəl/",
+          "example": "I want a useful day."
+        },
+        {
+          "word": "simple",
+          "meaning": "đơn giản",
+          "ipa": "/ˈsɪm.pəl/",
+          "example": "I like a simple day."
+        },
+        {
+          "word": "childhood",
+          "meaning": "thời thơ ấu",
+          "ipa": "/ˈtʃaɪld.hʊd/",
+          "example": "I miss my childhood."
+        },
+        {
+          "word": "adulthood",
+          "meaning": "tuổi trưởng thành",
+          "ipa": "/əˈdʌlt.hʊd/",
+          "example": "I enjoy my adulthood."
+        },
+        {
+          "word": "routine",
+          "meaning": "thói quen hằng ngày",
+          "ipa": "/ruːˈtiːn/",
+          "example": "I follow a daily routine."
+        },
+        {
+          "word": "freedom",
+          "meaning": "sự tự do",
+          "ipa": "/ˈfriː.dəm/",
+          "example": "I enjoy my freedom."
+        },
+        {
+          "word": "choose",
+          "meaning": "chọn",
+          "ipa": "/tʃuːz/",
+          "example": "I choose my own plan."
+        },
+        {
+          "word": "project",
+          "meaning": "dự án",
+          "ipa": "/ˈprɑː.dʒekt/",
+          "example": "I start a small project."
+        },
+        {
+          "word": "video",
+          "meaning": "video",
+          "ipa": "/ˈvɪd.i.oʊ/",
+          "example": "I watch a short video."
+        },
+        {
+          "word": "park",
+          "meaning": "công viên",
+          "ipa": "/pɑːrk/",
+          "example": "I walk in the park."
+        },
+        {
+          "word": "side",
+          "meaning": "mặt, khía cạnh",
+          "ipa": "/saɪd/",
+          "example": "I see both sides."
+        },
+        {
+          "word": "feel bored",
+          "meaning": "thấy chán",
+          "ipa": "/fiːl bɔːrd/",
+          "example": "I feel bored on buses."
+        },
+        {
+          "word": "again and again",
+          "meaning": "lặp đi lặp lại",
+          "ipa": "/əˈɡen ən əˈɡen/",
+          "example": "I check it again and again."
+        },
+        {
+          "word": "lose energy",
+          "meaning": "mất năng lượng",
+          "ipa": "/luːz ˈen.ɚ.dʒi/",
+          "example": "I lose energy at night."
+        },
+        {
+          "word": "a long bus ride",
+          "meaning": "chuyến xe buýt dài",
+          "ipa": "/ə lɔːŋ bʌs raɪd/",
+          "example": "I took a long bus ride."
+        },
+        {
+          "word": "do something small",
+          "meaning": "làm việc nhỏ",
+          "ipa": "/duː ˈsʌm.θɪŋ smɔːl/",
+          "example": "I do something small first."
+        },
+        {
+          "word": "many days feel the same",
+          "meaning": "nhiều ngày giống nhau",
+          "ipa": "/ˈmen.i deɪz fiːl ðə seɪm/",
+          "example": "Many days feel the same."
+        },
+        {
+          "word": "more freedom to",
+          "meaning": "nhiều tự do hơn để",
+          "ipa": "/mɔːr ˈfriː.dəm tuː/",
+          "example": "I have more freedom to choose."
+        },
+        {
+          "word": "both sides",
+          "meaning": "cả hai mặt",
+          "ipa": "/boʊθ saɪdz/",
+          "example": "I see both sides."
+        }
+      ]
+    },
+    {
+      "id": "name",
+      "kind": "static",
+      "title": "Name",
+      "langId": "en",
+      "createdAt": 1796653183725,
+      "audioUrl": "lessons/voa/name.mp3",
+      "duration": 101.88,
+      "sentences": [
+        {
+          "id": "name-1",
+          "text": "Do you often forget people's names?",
+          "start": 0.0,
+          "end": 3.01,
+          "subs": {
+            "vi": "Bạn có thường quên tên người khác không?"
+          }
+        },
+        {
+          "id": "name-2",
+          "text": "Yes, I forget names quite often.",
+          "start": 4.1,
+          "end": 6.46,
+          "subs": {
+            "vi": "Có, tôi khá hay quên tên."
+          }
+        },
+        {
+          "id": "name-3",
+          "text": "I can remember a face, but the name is difficult.",
+          "start": 7.25,
+          "end": 10.49,
+          "subs": {
+            "vi": "Tôi nhớ được khuôn mặt, nhưng tên thì khó."
+          }
+        },
+        {
+          "id": "name-4",
+          "text": "For example, I meet someone at a party and forget the name in five minutes.",
+          "start": 11.28,
+          "end": 15.87,
+          "subs": {
+            "vi": "Ví dụ, tôi gặp ai đó ở một bữa tiệc và quên tên sau năm phút."
+          }
+        },
+        {
+          "id": "name-5",
+          "text": "It feels embarrassing, so I smile and talk about something else.",
+          "start": 16.66,
+          "end": 20.57,
+          "subs": {
+            "vi": "Điều đó thấy ngại, nên tôi mỉm cười và nói sang chuyện khác."
+          }
+        },
+        {
+          "id": "name-6",
+          "text": "Overall, I am not good with names.",
+          "start": 21.36,
+          "end": 23.81,
+          "subs": {
+            "vi": "Nhìn chung, tôi không giỏi nhớ tên."
+          }
+        },
+        {
+          "id": "name-7",
+          "text": "Is it easier for you to remember people's names?",
+          "start": 26.16,
+          "end": 29.84,
+          "subs": {
+            "vi": "Bạn có thấy dễ nhớ tên người khác hơn không?"
+          }
+        },
+        {
+          "id": "name-8",
+          "text": "It is easier when I use a name many times.",
+          "start": 30.94,
+          "end": 33.92,
+          "subs": {
+            "vi": "Sẽ dễ hơn khi tôi dùng một cái tên nhiều lần."
+          }
+        },
+        {
+          "id": "name-9",
+          "text": "Also, it is easier if the person is important to me.",
+          "start": 34.7,
+          "end": 38.09,
+          "subs": {
+            "vi": "Ngoài ra, sẽ dễ hơn nếu người đó quan trọng với tôi."
+          }
+        },
+        {
+          "id": "name-10",
+          "text": "For example, I remember my friends and coworkers well.",
+          "start": 38.88,
+          "end": 42.44,
+          "subs": {
+            "vi": "Ví dụ, tôi nhớ bạn bè và đồng nghiệp rất rõ."
+          }
+        },
+        {
+          "id": "name-11",
+          "text": "However, names of people I meet only once are hard.",
+          "start": 43.22,
+          "end": 46.71,
+          "subs": {
+            "vi": "Tuy nhiên, tên những người tôi chỉ gặp một lần thì khó."
+          }
+        },
+        {
+          "id": "name-12",
+          "text": "Overall, it depends on how often I see them.",
+          "start": 47.5,
+          "end": 50.57,
+          "subs": {
+            "vi": "Nhìn chung, còn tùy tôi gặp họ thường xuyên thế nào."
+          }
+        },
+        {
+          "id": "name-13",
+          "text": "How do you remember people's names?",
+          "start": 52.92,
+          "end": 55.88,
+          "subs": {
+            "vi": "Bạn nhớ tên người khác bằng cách nào?"
+          }
+        },
+        {
+          "id": "name-14",
+          "text": "First, I repeat the name when I meet the person.",
+          "start": 56.98,
+          "end": 60.03,
+          "subs": {
+            "vi": "Đầu tiên, tôi nhắc lại tên khi gặp người đó."
+          }
+        },
+        {
+          "id": "name-15",
+          "text": "For example, I say, nice to meet you, and the name.",
+          "start": 60.82,
+          "end": 64.11,
+          "subs": {
+            "vi": "Ví dụ, tôi nói, rất vui được gặp bạn, và gọi tên."
+          }
+        },
+        {
+          "id": "name-16",
+          "text": "Then I connect the name with something about the person.",
+          "start": 64.9,
+          "end": 68.12,
+          "subs": {
+            "vi": "Sau đó tôi nối cái tên với một điều gì đó về người ấy."
+          }
+        },
+        {
+          "id": "name-17",
+          "text": "After the meeting, I write the name in a note on my phone.",
+          "start": 68.9,
+          "end": 72.32,
+          "subs": {
+            "vi": "Sau buổi gặp, tôi ghi tên vào ghi chú trên điện thoại."
+          }
+        },
+        {
+          "id": "name-18",
+          "text": "Overall, repeating and writing help me a lot.",
+          "start": 73.1,
+          "end": 76.18,
+          "subs": {
+            "vi": "Nhìn chung, nhắc lại và ghi chép giúp tôi rất nhiều."
+          }
+        },
+        {
+          "id": "name-19",
+          "text": "How do you feel when people forget your name?",
+          "start": 78.53,
+          "end": 81.8,
+          "subs": {
+            "vi": "Bạn cảm thấy thế nào khi người khác quên tên bạn?"
+          }
+        },
+        {
+          "id": "name-20",
+          "text": "Honestly, I do not mind much.",
+          "start": 82.9,
+          "end": 85.13,
+          "subs": {
+            "vi": "Thành thật mà nói, tôi không bận tâm nhiều."
+          }
+        },
+        {
+          "id": "name-21",
+          "text": "I understand because I also forget names.",
+          "start": 85.92,
+          "end": 89.0,
+          "subs": {
+            "vi": "Tôi hiểu vì tôi cũng quên tên."
+          }
+        },
+        {
+          "id": "name-22",
+          "text": "However, I feel a little sad if a close friend forgets my name.",
+          "start": 89.78,
+          "end": 93.8,
+          "subs": {
+            "vi": "Tuy nhiên, tôi thấy hơi buồn nếu một người bạn thân quên tên tôi."
+          }
+        },
+        {
+          "id": "name-23",
+          "text": "In that case, I just smile and say my name again.",
+          "start": 94.58,
+          "end": 97.88,
+          "subs": {
+            "vi": "Trong trường hợp đó, tôi chỉ mỉm cười và nói lại tên mình."
+          }
+        },
+        {
+          "id": "name-24",
+          "text": "Overall, I stay calm and kind.",
+          "start": 98.66,
+          "end": 101.09,
+          "subs": {
+            "vi": "Nhìn chung, tôi giữ bình tĩnh và tử tế."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM-Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "name",
+          "meaning": "tên",
+          "ipa": "/neɪm/",
+          "example": "I forget his name."
+        },
+        {
+          "word": "face",
+          "meaning": "khuôn mặt",
+          "ipa": "/feɪs/",
+          "example": "I remember her face."
+        },
+        {
+          "word": "difficult",
+          "meaning": "khó",
+          "ipa": "/ˈdɪf.ɪ.kəlt/",
+          "example": "Names are difficult for me."
+        },
+        {
+          "word": "party",
+          "meaning": "bữa tiệc",
+          "ipa": "/ˈpɑːr.t̬i/",
+          "example": "I went to a party."
+        },
+        {
+          "word": "minute",
+          "meaning": "phút",
+          "ipa": "/ˈmɪn.ɪt/",
+          "example": "I waited five minutes."
+        },
+        {
+          "word": "embarrassing",
+          "meaning": "ngại ngùng",
+          "ipa": "/ɪmˈber.ə.sɪŋ/",
+          "example": "It feels embarrassing to me."
+        },
+        {
+          "word": "smile",
+          "meaning": "mỉm cười",
+          "ipa": "/smaɪl/",
+          "example": "I smile and wave."
+        },
+        {
+          "word": "important",
+          "meaning": "quan trọng",
+          "ipa": "/ɪmˈpɔːr.tənt/",
+          "example": "My family is important."
+        },
+        {
+          "word": "coworker",
+          "meaning": "đồng nghiệp",
+          "ipa": "/ˈkoʊˌwɜːr.kɚ/",
+          "example": "I like my coworker."
+        },
+        {
+          "word": "connect",
+          "meaning": "kết nối, liên kết",
+          "ipa": "/kəˈnekt/",
+          "example": "I connect names with faces."
+        },
+        {
+          "word": "repeat",
+          "meaning": "nhắc lại",
+          "ipa": "/rɪˈpiːt/",
+          "example": "I repeat his name."
+        },
+        {
+          "word": "note",
+          "meaning": "ghi chú",
+          "ipa": "/noʊt/",
+          "example": "I write a note."
+        },
+        {
+          "word": "phone",
+          "meaning": "điện thoại",
+          "ipa": "/foʊn/",
+          "example": "I use my phone."
+        },
+        {
+          "word": "understand",
+          "meaning": "hiểu",
+          "ipa": "/ˌʌn.dɚˈstænd/",
+          "example": "I understand your feeling."
+        },
+        {
+          "word": "sad",
+          "meaning": "buồn",
+          "ipa": "/sæd/",
+          "example": "I feel a little sad."
+        },
+        {
+          "word": "calm",
+          "meaning": "bình tĩnh",
+          "ipa": "/kɑːm/",
+          "example": "I stay calm today."
+        },
+        {
+          "word": "kind",
+          "meaning": "tử tế",
+          "ipa": "/kaɪnd/",
+          "example": "He is very kind."
+        },
+        {
+          "word": "meeting",
+          "meaning": "buổi gặp",
+          "ipa": "/ˈmiː.t̬ɪŋ/",
+          "example": "I left the meeting."
+        },
+        {
+          "word": "remember",
+          "meaning": "nhớ",
+          "ipa": "/rɪˈmem.bɚ/",
+          "example": "I remember her name."
+        },
+        {
+          "word": "forget",
+          "meaning": "quên",
+          "ipa": "/fərˈɡet/",
+          "example": "I forget names often."
+        },
+        {
+          "word": "be good with",
+          "meaning": "giỏi về",
+          "ipa": "/bi ɡʊd wɪð/",
+          "example": "I am good with numbers."
+        },
+        {
+          "word": "meet someone",
+          "meaning": "gặp ai đó",
+          "ipa": "/miːt ˈsʌm.wʌn/",
+          "example": "I meet someone new."
+        },
+        {
+          "word": "nice to meet you",
+          "meaning": "rất vui được gặp bạn",
+          "ipa": "/naɪs tuː miːt juː/",
+          "example": "I say nice to meet you."
+        },
+        {
+          "word": "connect ... with",
+          "meaning": "liên kết ... với",
+          "ipa": "/kəˈnekt wɪð/",
+          "example": "I connect names with faces."
+        },
+        {
+          "word": "write ... in a note",
+          "meaning": "ghi vào ghi chú",
+          "ipa": "/raɪt ɪn ə noʊt/",
+          "example": "I write it in a note."
+        },
+        {
+          "word": "do not mind much",
+          "meaning": "không bận tâm nhiều",
+          "ipa": "/duː nɑːt maɪnd mʌtʃ/",
+          "example": "I do not mind much."
+        },
+        {
+          "word": "say my name again",
+          "meaning": "nói lại tên tôi",
+          "ipa": "/seɪ maɪ neɪm əˈɡen/",
+          "example": "I say my name again."
+        },
+        {
+          "word": "it depends on",
+          "meaning": "còn tùy vào",
+          "ipa": "/ɪt dɪˈpendz ɑːn/",
+          "example": "It depends on the day."
+        }
+      ]
+    },
+    {
+      "id": "fruit-and-vegetables",
+      "kind": "static",
+      "title": "Fruit and Vegetables",
+      "langId": "en",
+      "createdAt": 1796653250503,
+      "audioUrl": "lessons/voa/fruit-and-vegetables.mp3",
+      "duration": 109.08,
+      "sentences": [
+        {
+          "id": "fruit-and-vegetables-1",
+          "text": "How often do you eat fruit and vegetables?",
+          "start": 0.0,
+          "end": 2.65,
+          "subs": {
+            "vi": "Bạn có thường ăn trái cây và rau không?"
+          }
+        },
+        {
+          "id": "fruit-and-vegetables-2",
+          "text": "I eat vegetables almost every day.",
+          "start": 3.74,
+          "end": 6.8,
+          "subs": {
+            "vi": "Tôi ăn rau gần như mỗi ngày."
+          }
+        },
+        {
+          "id": "fruit-and-vegetables-3",
+          "text": "For example, I have them with lunch and dinner.",
+          "start": 7.58,
+          "end": 10.76,
+          "subs": {
+            "vi": "Ví dụ, tôi ăn chúng vào bữa trưa và bữa tối."
+          }
+        },
+        {
+          "id": "fruit-and-vegetables-4",
+          "text": "I eat fruit after dinner, usually an apple or a banana.",
+          "start": 11.54,
+          "end": 15.49,
+          "subs": {
+            "vi": "Tôi ăn trái cây sau bữa tối, thường là táo hoặc chuối."
+          }
+        },
+        {
+          "id": "fruit-and-vegetables-5",
+          "text": "My wife likes fresh and clean food, so we eat healthy.",
+          "start": 16.27,
+          "end": 19.97,
+          "subs": {
+            "vi": "Vợ tôi thích đồ ăn tươi và sạch, nên chúng tôi ăn lành mạnh."
+          }
+        },
+        {
+          "id": "fruit-and-vegetables-6",
+          "text": "Overall, they are a normal part of my daily meals.",
+          "start": 20.76,
+          "end": 24.44,
+          "subs": {
+            "vi": "Nhìn chung, chúng là một phần bình thường trong bữa ăn hằng ngày của tôi."
+          }
+        },
+        {
+          "id": "fruit-and-vegetables-7",
+          "text": "Where do you usually buy fruit and vegetables?",
+          "start": 26.78,
+          "end": 29.62,
+          "subs": {
+            "vi": "Bạn thường mua trái cây và rau ở đâu?"
+          }
+        },
+        {
+          "id": "fruit-and-vegetables-8",
+          "text": "I usually buy them at a local market near my house.",
+          "start": 30.72,
+          "end": 34.59,
+          "subs": {
+            "vi": "Tôi thường mua ở một chợ địa phương gần nhà."
+          }
+        },
+        {
+          "id": "fruit-and-vegetables-9",
+          "text": "It is cheap, so I buy most of my food there.",
+          "start": 35.38,
+          "end": 38.67,
+          "subs": {
+            "vi": "Nó rẻ, nên tôi mua phần lớn đồ ăn ở đó."
+          }
+        },
+        {
+          "id": "fruit-and-vegetables-10",
+          "text": "I buy some things at a supermarket because it is clean and safe.",
+          "start": 39.46,
+          "end": 43.81,
+          "subs": {
+            "vi": "Tôi mua một số thứ ở siêu thị vì nó sạch sẽ và đảm bảo."
+          }
+        },
+        {
+          "id": "fruit-and-vegetables-11",
+          "text": "That way, I can save money and still feel safe.",
+          "start": 44.59,
+          "end": 48.1,
+          "subs": {
+            "vi": "Như vậy, tôi tiết kiệm được tiền mà vẫn thấy yên tâm."
+          }
+        },
+        {
+          "id": "fruit-and-vegetables-12",
+          "text": "Overall, I choose the market for price and the supermarket for safety.",
+          "start": 48.89,
+          "end": 53.62,
+          "subs": {
+            "vi": "Nhìn chung, tôi chọn chợ vì giá và siêu thị vì sự an toàn."
+          }
+        },
+        {
+          "id": "fruit-and-vegetables-13",
+          "text": "Were there any kinds of fruit and vegetables you disliked as a child?",
+          "start": 55.97,
+          "end": 60.22,
+          "subs": {
+            "vi": "Hồi nhỏ bạn có loại trái cây hay rau nào không thích không?"
+          }
+        },
+        {
+          "id": "fruit-and-vegetables-14",
+          "text": "Yes, I disliked carrots as a child.",
+          "start": 61.32,
+          "end": 64.3,
+          "subs": {
+            "vi": "Có, hồi nhỏ tôi không thích cà rốt."
+          }
+        },
+        {
+          "id": "fruit-and-vegetables-15",
+          "text": "They tasted plain and boring to me.",
+          "start": 65.09,
+          "end": 67.97,
+          "subs": {
+            "vi": "Chúng nhạt nhẽo và chán với tôi."
+          }
+        },
+        {
+          "id": "fruit-and-vegetables-16",
+          "text": "My mother said they were good for my eyes and health.",
+          "start": 68.76,
+          "end": 72.13,
+          "subs": {
+            "vi": "Mẹ tôi nói chúng tốt cho mắt và sức khỏe."
+          }
+        },
+        {
+          "id": "fruit-and-vegetables-17",
+          "text": "So I ate them, even when I did not like them.",
+          "start": 72.91,
+          "end": 76.23,
+          "subs": {
+            "vi": "Vì vậy tôi vẫn ăn, dù không thích."
+          }
+        },
+        {
+          "id": "fruit-and-vegetables-18",
+          "text": "Overall, I did not like plain tastes when I was young.",
+          "start": 77.02,
+          "end": 80.72,
+          "subs": {
+            "vi": "Nhìn chung, hồi nhỏ tôi không thích vị nhạt."
+          }
+        },
+        {
+          "id": "fruit-and-vegetables-19",
+          "text": "What kind of fruits and vegetables do you dislike?",
+          "start": 83.06,
+          "end": 86.12,
+          "subs": {
+            "vi": "Bạn không thích loại trái cây và rau nào?"
+          }
+        },
+        {
+          "id": "fruit-and-vegetables-20",
+          "text": "Now I can eat most fruits and vegetables.",
+          "start": 87.22,
+          "end": 90.41,
+          "subs": {
+            "vi": "Bây giờ tôi ăn được hầu hết các loại trái cây và rau."
+          }
+        },
+        {
+          "id": "fruit-and-vegetables-21",
+          "text": "But there are only a few things I cannot eat.",
+          "start": 91.2,
+          "end": 94.42,
+          "subs": {
+            "vi": "Nhưng chỉ có vài thứ tôi không ăn được."
+          }
+        },
+        {
+          "id": "fruit-and-vegetables-22",
+          "text": "I cannot eat very sour fruit by itself.",
+          "start": 95.21,
+          "end": 98.48,
+          "subs": {
+            "vi": "Tôi không ăn được trái cây quá chua nếu để nguyên."
+          }
+        },
+        {
+          "id": "fruit-and-vegetables-23",
+          "text": "For example, I eat green mango with chili salt.",
+          "start": 99.26,
+          "end": 102.97,
+          "subs": {
+            "vi": "Ví dụ, tôi ăn xoài xanh với muối ớt."
+          }
+        },
+        {
+          "id": "fruit-and-vegetables-24",
+          "text": "Overall, I dislike only a few things, and they are easy to avoid.",
+          "start": 103.75,
+          "end": 108.29,
+          "subs": {
+            "vi": "Nhìn chung, tôi chỉ không thích vài thứ, và dễ tránh."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM-Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "vegetable",
+          "meaning": "rau",
+          "ipa": "/ˈvedʒ.tə.bəl/",
+          "example": "I eat every vegetable."
+        },
+        {
+          "word": "fruit",
+          "meaning": "trái cây",
+          "ipa": "/fruːt/",
+          "example": "I eat fruit daily."
+        },
+        {
+          "word": "banana",
+          "meaning": "chuối",
+          "ipa": "/bəˈnæn.ə/",
+          "example": "I like a banana."
+        },
+        {
+          "word": "apple",
+          "meaning": "táo",
+          "ipa": "/ˈæp.əl/",
+          "example": "I eat an apple."
+        },
+        {
+          "word": "fresh",
+          "meaning": "tươi",
+          "ipa": "/freʃ/",
+          "example": "I buy fresh food."
+        },
+        {
+          "word": "healthy",
+          "meaning": "lành mạnh",
+          "ipa": "/ˈhel.θi/",
+          "example": "I choose healthy food."
+        },
+        {
+          "word": "market",
+          "meaning": "chợ",
+          "ipa": "/ˈmɑːr.kɪt/",
+          "example": "I go to the market."
+        },
+        {
+          "word": "supermarket",
+          "meaning": "siêu thị",
+          "ipa": "/ˈsuː.pɚˌmɑːr.kɪt/",
+          "example": "I visit a supermarket."
+        },
+        {
+          "word": "price",
+          "meaning": "giá",
+          "ipa": "/praɪs/",
+          "example": "The price is good."
+        },
+        {
+          "word": "cheap",
+          "meaning": "rẻ",
+          "ipa": "/tʃiːp/",
+          "example": "The price is cheap."
+        },
+        {
+          "word": "taste",
+          "meaning": "vị",
+          "ipa": "/teɪst/",
+          "example": "I like this taste."
+        },
+        {
+          "word": "carrot",
+          "meaning": "cà rốt",
+          "ipa": "/ˈker.ət/",
+          "example": "I ate a carrot."
+        },
+        {
+          "word": "sour",
+          "meaning": "chua",
+          "ipa": "/saʊr/",
+          "example": "I avoid sour fruit."
+        },
+        {
+          "word": "salt",
+          "meaning": "muối",
+          "ipa": "/sɔːlt/",
+          "example": "I add some salt."
+        },
+        {
+          "word": "easy",
+          "meaning": "dễ",
+          "ipa": "/ˈiː.zi/",
+          "example": "It is easy to avoid."
+        },
+        {
+          "word": "chili",
+          "meaning": "ớt",
+          "ipa": "/ˈtʃɪl.i/",
+          "example": "I like a little chili."
+        },
+        {
+          "word": "mango",
+          "meaning": "xoài",
+          "ipa": "/ˈmæŋ.ɡoʊ/",
+          "example": "I like green mango."
+        },
+        {
+          "word": "chili salt",
+          "meaning": "muối ớt",
+          "ipa": "/ˈtʃɪl.i sɔːlt/",
+          "example": "I add chili salt."
+        },
+        {
+          "word": "plain",
+          "meaning": "nhạt nhẽo",
+          "ipa": "/pleɪn/",
+          "example": "The soup tastes plain."
+        },
+        {
+          "word": "clean",
+          "meaning": "sạch sẽ",
+          "ipa": "/kliːn/",
+          "example": "I want clean food."
+        },
+        {
+          "word": "almost every day",
+          "meaning": "gần như mỗi ngày",
+          "ipa": "/ˈɑːl.moʊst ˈev.ri deɪ/",
+          "example": "I eat it almost every day."
+        },
+        {
+          "word": "after dinner",
+          "meaning": "sau bữa tối",
+          "ipa": "/ˈæf.tɚ ˈdɪn.ɚ/",
+          "example": "I eat fruit after dinner."
+        },
+        {
+          "word": "a local market",
+          "meaning": "chợ địa phương",
+          "ipa": "/ə ˈloʊ.kəl ˈmɑːr.kɪt/",
+          "example": "I shop at a local market."
+        },
+        {
+          "word": "save money",
+          "meaning": "tiết kiệm tiền",
+          "ipa": "/seɪv ˈmʌn.i/",
+          "example": "I save money here."
+        },
+        {
+          "word": "good for my health",
+          "meaning": "tốt cho sức khỏe",
+          "ipa": "/ɡʊd fɔːr maɪ helθ/",
+          "example": "It is good for my health."
+        },
+        {
+          "word": "good for my eyes",
+          "meaning": "tốt cho mắt",
+          "ipa": "/ɡʊd fɔːr maɪ aɪz/",
+          "example": "It is good for my eyes."
+        },
+        {
+          "word": "a few things",
+          "meaning": "vài thứ",
+          "ipa": "/ə fjuː θɪŋz/",
+          "example": "I dislike a few things."
+        },
+        {
+          "word": "a part of",
+          "meaning": "một phần của",
+          "ipa": "/ə pɑːrt əv/",
+          "example": "I am a part of it."
+        }
+      ]
+    },
+    {
+      "id": "secondary-school",
+      "kind": "static",
+      "title": "Secondary School",
+      "langId": "en",
+      "createdAt": 1796653306375,
+      "audioUrl": "lessons/voa/secondary-school.mp3",
+      "duration": 100.8,
+      "sentences": [
+        {
+          "id": "secondary-school-1",
+          "text": "Do you remember your first day at secondary school?",
+          "start": 0.0,
+          "end": 3.01,
+          "subs": {
+            "vi": "Bạn có nhớ ngày đầu tiên ở trường cấp 2 không?"
+          }
+        },
+        {
+          "id": "secondary-school-2",
+          "text": "Yes, I remember it quite clearly.",
+          "start": 4.1,
+          "end": 6.49,
+          "subs": {
+            "vi": "Có, tôi nhớ khá rõ."
+          }
+        },
+        {
+          "id": "secondary-school-3",
+          "text": "I was nervous because I did not know many people.",
+          "start": 7.27,
+          "end": 10.35,
+          "subs": {
+            "vi": "Tôi lo lắng vì không biết nhiều người."
+          }
+        },
+        {
+          "id": "secondary-school-4",
+          "text": "My mother took me to school, and I looked for my new classroom.",
+          "start": 11.14,
+          "end": 14.62,
+          "subs": {
+            "vi": "Mẹ đưa tôi đến trường, và tôi đi tìm lớp học mới."
+          }
+        },
+        {
+          "id": "secondary-school-5",
+          "text": "Luckily, a friendly classmate sat next to me and talked to me.",
+          "start": 15.41,
+          "end": 18.87,
+          "subs": {
+            "vi": "May mắn thay, một bạn cùng lớp thân thiện ngồi cạnh và nói chuyện với tôi."
+          }
+        },
+        {
+          "id": "secondary-school-6",
+          "text": "Overall, it was a little scary, but it ended well.",
+          "start": 19.66,
+          "end": 22.66,
+          "subs": {
+            "vi": "Nhìn chung, hơi đáng sợ, nhưng kết thúc tốt đẹp."
+          }
+        },
+        {
+          "id": "secondary-school-7",
+          "text": "What was your favorite subject at secondary school?",
+          "start": 25.01,
+          "end": 28.04,
+          "subs": {
+            "vi": "Môn học yêu thích của bạn ở trường cấp 2 là gì?"
+          }
+        },
+        {
+          "id": "secondary-school-8",
+          "text": "My favorite subject was computer science.",
+          "start": 29.14,
+          "end": 32.07,
+          "subs": {
+            "vi": "Môn học yêu thích của tôi là tin học."
+          }
+        },
+        {
+          "id": "secondary-school-9",
+          "text": "I loved the computer room and the simple programs we wrote.",
+          "start": 32.86,
+          "end": 36.44,
+          "subs": {
+            "vi": "Tôi thích phòng máy tính và những chương trình đơn giản chúng tôi viết."
+          }
+        },
+        {
+          "id": "secondary-school-10",
+          "text": "I also liked math because it was clear and logical.",
+          "start": 37.22,
+          "end": 40.61,
+          "subs": {
+            "vi": "Tôi cũng thích toán vì nó rõ ràng và logic."
+          }
+        },
+        {
+          "id": "secondary-school-11",
+          "text": "That way, I felt confident when I solved a problem.",
+          "start": 41.4,
+          "end": 44.6,
+          "subs": {
+            "vi": "Như vậy, tôi cảm thấy tự tin khi giải được một bài."
+          }
+        },
+        {
+          "id": "secondary-school-12",
+          "text": "Overall, these subjects match my job today.",
+          "start": 45.38,
+          "end": 48.46,
+          "subs": {
+            "vi": "Nhìn chung, những môn này hợp với công việc của tôi hiện nay."
+          }
+        },
+        {
+          "id": "secondary-school-13",
+          "text": "Were there any subjects that you found difficult at secondary school?",
+          "start": 50.81,
+          "end": 54.51,
+          "subs": {
+            "vi": "Có môn học nào bạn thấy khó ở trường cấp 2 không?"
+          }
+        },
+        {
+          "id": "secondary-school-14",
+          "text": "Yes, literature was difficult for me.",
+          "start": 55.61,
+          "end": 58.23,
+          "subs": {
+            "vi": "Có, môn văn khó với tôi."
+          }
+        },
+        {
+          "id": "secondary-school-15",
+          "text": "I had to write long essays, and I did not have many ideas.",
+          "start": 59.02,
+          "end": 62.67,
+          "subs": {
+            "vi": "Tôi phải viết bài luận dài, và tôi không có nhiều ý tưởng."
+          }
+        },
+        {
+          "id": "secondary-school-16",
+          "text": "Also, I was not good at drawing in art class.",
+          "start": 63.46,
+          "end": 66.37,
+          "subs": {
+            "vi": "Ngoài ra, tôi không giỏi vẽ trong giờ mỹ thuật."
+          }
+        },
+        {
+          "id": "secondary-school-17",
+          "text": "However, I tried my best and asked my friends for help.",
+          "start": 67.15,
+          "end": 70.45,
+          "subs": {
+            "vi": "Tuy nhiên, tôi cố gắng hết sức và nhờ bạn bè giúp đỡ."
+          }
+        },
+        {
+          "id": "secondary-school-18",
+          "text": "Overall, I learned that practice makes things easier.",
+          "start": 71.23,
+          "end": 74.38,
+          "subs": {
+            "vi": "Nhìn chung, tôi học được rằng luyện tập làm mọi việc dễ hơn."
+          }
+        },
+        {
+          "id": "secondary-school-19",
+          "text": "Is there anything you missed about your secondary school?",
+          "start": 76.73,
+          "end": 79.88,
+          "subs": {
+            "vi": "Bạn có nhớ điều gì về trường cấp 2 không?"
+          }
+        },
+        {
+          "id": "secondary-school-20",
+          "text": "Yes, I miss my friends the most.",
+          "start": 80.98,
+          "end": 83.33,
+          "subs": {
+            "vi": "Có, tôi nhớ bạn bè nhất."
+          }
+        },
+        {
+          "id": "secondary-school-21",
+          "text": "After class, we played games and rode bicycles around the neighborhood.",
+          "start": 84.12,
+          "end": 88.13,
+          "subs": {
+            "vi": "Sau giờ học, chúng tôi chơi trò chơi và đạp xe quanh xóm."
+          }
+        },
+        {
+          "id": "secondary-school-22",
+          "text": "I also miss the free time, because I had no homework.",
+          "start": 88.92,
+          "end": 92.19,
+          "subs": {
+            "vi": "Tôi cũng nhớ thời gian rảnh, vì khi đó tôi không có bài tập về nhà."
+          }
+        },
+        {
+          "id": "secondary-school-23",
+          "text": "Sometimes I feel a little sad when I look at old photos.",
+          "start": 92.98,
+          "end": 96.44,
+          "subs": {
+            "vi": "Đôi khi tôi thấy hơi buồn khi nhìn ảnh cũ."
+          }
+        },
+        {
+          "id": "secondary-school-24",
+          "text": "Overall, those were simple and happy days.",
+          "start": 97.22,
+          "end": 100.01,
+          "subs": {
+            "vi": "Nhìn chung, đó là những ngày đơn giản và hạnh phúc."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM-Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "secondary",
+          "meaning": "trung học cơ sở",
+          "ipa": "/ˈsek.ən.der.i/",
+          "example": "I loved secondary school."
+        },
+        {
+          "word": "nervous",
+          "meaning": "lo lắng",
+          "ipa": "/ˈnɝː.vəs/",
+          "example": "I felt nervous that day."
+        },
+        {
+          "word": "classroom",
+          "meaning": "lớp học",
+          "ipa": "/ˈklæs.ruːm/",
+          "example": "I found my classroom."
+        },
+        {
+          "word": "classmate",
+          "meaning": "bạn cùng lớp",
+          "ipa": "/ˈklæs.meɪt/",
+          "example": "I met a new classmate."
+        },
+        {
+          "word": "friendly",
+          "meaning": "thân thiện",
+          "ipa": "/ˈfrend.li/",
+          "example": "My classmate was friendly."
+        },
+        {
+          "word": "scary",
+          "meaning": "đáng sợ",
+          "ipa": "/ˈsker.i/",
+          "example": "The test looked scary."
+        },
+        {
+          "word": "subject",
+          "meaning": "môn học",
+          "ipa": "/ˈsʌb.dʒekt/",
+          "example": "I liked every subject."
+        },
+        {
+          "word": "computer science",
+          "meaning": "tin học",
+          "ipa": "/kəmˈpjuː.t̬ɚ ˈsaɪ.əns/",
+          "example": "I loved computer science."
+        },
+        {
+          "word": "math",
+          "meaning": "toán",
+          "ipa": "/mæθ/",
+          "example": "I enjoy math problems."
+        },
+        {
+          "word": "logical",
+          "meaning": "logic",
+          "ipa": "/ˈlɑː.dʒɪ.kəl/",
+          "example": "I like logical problems."
+        },
+        {
+          "word": "confident",
+          "meaning": "tự tin",
+          "ipa": "/ˈkɑːn.fə.dənt/",
+          "example": "I felt confident today."
+        },
+        {
+          "word": "literature",
+          "meaning": "môn văn",
+          "ipa": "/ˈlɪt̬.ɚ.ə.tʃɚ/",
+          "example": "I found literature difficult."
+        },
+        {
+          "word": "essay",
+          "meaning": "bài luận",
+          "ipa": "/ˈes.eɪ/",
+          "example": "I wrote a long essay."
+        },
+        {
+          "word": "practice",
+          "meaning": "luyện tập",
+          "ipa": "/ˈpræk.tɪs/",
+          "example": "I need more practice."
+        },
+        {
+          "word": "idea",
+          "meaning": "ý tưởng",
+          "ipa": "/aɪˈdiː/",
+          "example": "I have a good idea."
+        },
+        {
+          "word": "neighborhood",
+          "meaning": "khu xóm",
+          "ipa": "/ˈneɪ.bɚ.hʊd/",
+          "example": "I rode around the neighborhood."
+        },
+        {
+          "word": "photo",
+          "meaning": "bức ảnh",
+          "ipa": "/ˈfoʊ.t̬oʊ/",
+          "example": "I found an old photo."
+        },
+        {
+          "word": "homework",
+          "meaning": "bài tập về nhà",
+          "ipa": "/ˈhoʊm.wɝːk/",
+          "example": "I did my homework."
+        },
+        {
+          "word": "free time",
+          "meaning": "thời gian rảnh",
+          "ipa": "/friː taɪm/",
+          "example": "I had lots of free time."
+        },
+        {
+          "word": "miss",
+          "meaning": "nhớ",
+          "ipa": "/mɪs/",
+          "example": "I miss my school."
+        },
+        {
+          "word": "first day",
+          "meaning": "ngày đầu tiên",
+          "ipa": "/fɜːrst deɪ/",
+          "example": "I remember my first day."
+        },
+        {
+          "word": "next to me",
+          "meaning": "ngồi cạnh tôi",
+          "ipa": "/nekst tuː miː/",
+          "example": "She sat next to me."
+        },
+        {
+          "word": "be good at",
+          "meaning": "giỏi về",
+          "ipa": "/bi ɡʊd æt/",
+          "example": "I am good at math."
+        },
+        {
+          "word": "try my best",
+          "meaning": "cố gắng hết sức",
+          "ipa": "/traɪ maɪ best/",
+          "example": "I try my best."
+        },
+        {
+          "word": "ask for help",
+          "meaning": "nhờ giúp đỡ",
+          "ipa": "/æsk fɔːr help/",
+          "example": "I ask for help."
+        },
+        {
+          "word": "practice makes it easier",
+          "meaning": "luyện tập làm dễ hơn",
+          "ipa": "/ˈpræk.tɪs meɪks ɪt ˈiː.zi.ɚ/",
+          "example": "Practice makes it easier."
+        },
+        {
+          "word": "miss the most",
+          "meaning": "nhớ nhất",
+          "ipa": "/mɪs ðə moʊst/",
+          "example": "I miss my friends most."
+        },
+        {
+          "word": "happy days",
+          "meaning": "những ngày hạnh phúc",
+          "ipa": "/ˈhæp.i deɪz/",
+          "example": "Those were happy days."
+        }
+      ]
     }
   ]
 }
