@@ -29,21 +29,28 @@ export const tabsFor = (dictation: boolean): readonly TabDef[] => (dictation ? H
 /** The tab Home opens on. */
 export const defaultTab = (dictation: boolean): HomeTab => (dictation ? tabsFor(dictation)[0].id : 'listen')
 
+/** How long a half-done listen or dictation stays in the Gần đây tab: after this it is not shown any more. */
+export const RECENT_DAYS = 2
+const RECENT_MS = RECENT_DAYS * 864e5
+
 /**
  * The lessons left unfinished, most recently touched first: a listen stopped part-way (a saved position) or a
- * dictation stopped part-way (a saved next sentence). A lesson finished since drops out. Ids without a lesson in
- * `lessons` (e.g. a lesson that was removed) are skipped.
+ * dictation stopped part-way (a saved next sentence), each touched within the last RECENT_DAYS days (the saved
+ * position or sentence itself is kept, so the lesson still continues from the other tabs). A lesson finished
+ * since drops out. Ids without a lesson in `lessons` (e.g. a lesson that was removed) are skipped.
  */
 export function unfinishedLessons<L extends { id: string; sentences: readonly unknown[] }>(
   lessons: L[],
   listens: Record<string, ListenInfo>,
   dictations: Dictations,
+  now: number = Date.now(),
 ): L[] {
+  const fresh = (at: number | null): number | null => (at !== null && now - at <= RECENT_MS ? at : null)
   const touched = (l: L): number | null => {
     const info = Object.hasOwn(listens, l.id) ? listens[l.id] : undefined
-    const listenAt = info?.position !== undefined ? Date.parse(info.last) || 0 : null
+    const listenAt = fresh(info?.position !== undefined ? Date.parse(info.last) || 0 : null)
     const dictation = resumeDictation(dictations, l.id, l.sentences.length)
-    const dictationAt = dictation ? dictation.at : null
+    const dictationAt = fresh(dictation ? dictation.at : null)
     if (listenAt === null) return dictationAt
     return dictationAt === null ? listenAt : Math.max(listenAt, dictationAt)
   }

@@ -79,31 +79,41 @@ describe('listening tabs', () => {
 })
 
 describe('unfinishedLessons', () => {
-  const lessons = ['a', 'b', 'c', 'd', 'e'].map((id) => ({ id, sentences: [1, 2, 3] }))
-  const listens = {
-    a: { count: 1, last: '2026-11-20T10:00:00.000Z' }, // finished: not listed
-    b: { count: 0, last: '2026-11-22T10:00:00.000Z', position: 30 }, // stopped part-way
-    c: { count: 3, last: '2026-11-21T10:00:00.000Z', position: 5 },
-    gone: { count: 0, last: '2026-11-23T10:00:00.000Z', position: 9 },
-  }
+  const lessons = ['a', 'b', 'c', 'd', 'e', 'f'].map((id) => ({ id, sentences: [1, 2, 3] }))
   const at = (iso: string) => Date.parse(iso)
+  const now = at('2026-11-26T09:00:00.000Z')
+  const listens = {
+    a: { count: 1, last: '2026-11-25T10:00:00.000Z' }, // finished: not listed
+    b: { count: 0, last: '2026-11-25T10:00:00.000Z', position: 30 }, // stopped part-way, yesterday
+    c: { count: 3, last: '2026-11-24T10:00:00.000Z', position: 5 }, // 47 hours ago: still shown
+    f: { count: 0, last: '2026-11-24T08:00:00.000Z', position: 5 }, // 49 hours ago: gone
+    gone: { count: 0, last: '2026-11-25T11:00:00.000Z', position: 9 },
+  }
   const dictations = {
-    d: { next: 1, scores: [80], at: at('2026-11-24T10:00:00.000Z') },
-    e: { next: 3, scores: [80, 90, 70], at: at('2026-11-25T10:00:00.000Z') }, // all sentences done: not unfinished
+    d: { next: 1, scores: [80], at: at('2026-11-25T20:00:00.000Z') },
+    e: { next: 3, scores: [80, 90, 70], at: at('2026-11-25T21:00:00.000Z') }, // all sentences done: not unfinished
   }
 
   it('lists listens and dictations stopped part-way, most recent first, skipping finished and unknown ids', () => {
-    expect(unfinishedLessons(lessons, listens, dictations).map((l) => l.id)).toEqual(['d', 'b', 'c'])
+    expect(unfinishedLessons(lessons, listens, dictations, now).map((l) => l.id)).toEqual(['d', 'b', 'c'])
+  })
+
+  it('drops a listen or a dictation not touched for more than two days, each kind on its own', () => {
+    expect(unfinishedLessons(lessons, listens, dictations, now).map((l) => l.id)).not.toContain('f')
+    expect(unfinishedLessons(lessons, listens, dictations, at('2026-11-27T21:00:00.000Z'))).toEqual([])
+    // An old listen with a fresh dictation stays: the dictation keeps it.
+    const mixed = { f: { next: 1, scores: [70], at: at('2026-11-26T08:00:00.000Z') } }
+    expect(unfinishedLessons(lessons, listens, mixed, now).map((l) => l.id)).toEqual(['f', 'b', 'c'])
   })
 
   it('uses the later of the two when a lesson has both', () => {
-    const both = { b: { next: 1, scores: [60], at: at('2026-11-26T10:00:00.000Z') } }
-    expect(unfinishedLessons(lessons, listens, both).map((l) => l.id)).toEqual(['b', 'c'])
+    const both = { b: { next: 1, scores: [60], at: at('2026-11-26T08:00:00.000Z') } }
+    expect(unfinishedLessons(lessons, listens, both, now).map((l) => l.id)).toEqual(['b', 'c'])
   })
 
   it('is empty without anything unfinished and does not change the input', () => {
-    expect(unfinishedLessons(lessons, { a: listens.a }, {})).toEqual([])
-    expect(lessons.map((l) => l.id)).toEqual(['a', 'b', 'c', 'd', 'e'])
+    expect(unfinishedLessons(lessons, { a: listens.a }, {}, now)).toEqual([])
+    expect(lessons.map((l) => l.id)).toEqual(['a', 'b', 'c', 'd', 'e', 'f'])
   })
 })
 
