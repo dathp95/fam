@@ -48,10 +48,12 @@ export type SortOrder = 'newest' | 'oldest'
 /**
  * The lessons by their place in the series: the numbers in the title count as numbers ("Lesson P2" before
  * "Lesson P10"), not by the day the lesson was added or edited. `oldest` puts the first lesson first,
- * `newest` the last one. The input is not changed.
+ * `newest` the last one. When every lesson of the list has an explicit `order` (a series whose titles carry no
+ * number, like the podcasts), that position is used instead. The input is not changed.
  */
-export function sortByLessonOrder<L extends { title: string }>(lessons: readonly L[], order: SortOrder): L[] {
+export function sortByLessonOrder<L extends { title: string; order?: number }>(lessons: readonly L[], order: SortOrder): L[] {
   const sign = order === 'newest' ? -1 : 1
+  if (lessons.length > 0 && lessons.every((l) => l.order !== undefined)) return lessons.toSorted((a, b) => sign * ((a.order ?? 0) - (b.order ?? 0)))
   return lessons.toSorted((a, b) => sign * a.title.localeCompare(b.title, 'en', { numeric: true, sensitivity: 'base' }))
 }
 

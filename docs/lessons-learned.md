@@ -408,3 +408,10 @@ Cách làm và các bẫy gặp phải:
 - **Cách làm:** bỏ hẳn `shortcut.ts` (phím tuỳ chỉnh và dữ liệu đã lưu); thay bằng `altTap.ts`: "bấm Alt một mình" tính khi nhả Alt mà giữa chừng không có phím nào khác, không có cú nhấp chuột/chạm, cửa sổ không mất tiêu điểm và không giữ Ctrl/Shift/Meta. Nên Alt+Tab, Alt+R, Alt+← không làm phát lại. Chọn lúc nhả (không phải lúc nhấn) để không phát nhầm khi dùng tổ hợp Alt; `preventDefault` để trình duyệt không nhảy vào thanh menu. Gợi ý nút luôn là "Phím tắt: Alt" cho mọi máy (cả khi giá trị cũ còn trong máy).
 - **Kiểm:** 5 test cho `createAltTap`; bản build trong Chrome không đầu (gửi phím thật): bấm Alt → phát 1 lần, Alt+R → không phát thêm; gợi ý "Shortcut: Alt". Chưa thử trên Mac (phím Option) và trình duyệt Firefox/Safari.
 - **Bài học:** một tuỳ chọn đã bị gỡ khỏi giao diện nhưng giá trị lưu cũ vẫn có tác dụng sẽ làm các máy khác nhau; khi gỡ tính năng cấu hình thì bỏ luôn đường đọc giá trị cũ.
+
+## Bỏ "Lesson P1 :" … khỏi tiêu đề bài ở thư mục Podcast
+
+- **Yêu cầu:** bỏ phần "Lesson P1 :", "Lesson P2 :"… trong tên 20 bài Podcast (`public/lessons/podcast.json`), chỉ còn tên bài.
+- **Vấn đề kèm theo:** nút sắp xếp mới/cũ (`sortByLessonOrder`) dựa vào **số trong tiêu đề** để biết thứ tự; bỏ tiêu đề thì thứ tự sẽ thành theo bảng chữ cái. Cách xử lý: gán `order` = số cũ (1..20) cho từng bài Podcast, và `sortByLessonOrder` dùng `order` khi **mọi** bài trong danh sách đều có `order`, ngược lại vẫn dùng số trong tiêu đề (điều kiện "mọi bài" để so sánh nhất quán). Việc này còn sửa luôn việc "P2 đứng đầu" trong danh sách mặc định: bài P2 có `order: 9` lẻ loi nên được xếp trước các bài chưa có `order`; nay cả 20 bài có `order` 1..20 nên xếp đúng P1, P2, P3…
+- **Kiểm:** thêm test cho sắp xếp theo `order` (cả trường hợp có một bài thiếu `order`); xem danh sách trong bản build.
+- **Bài học:** trước khi xoá một phần của tiêu đề, tìm xem có chỗ nào đang dùng nó làm khoá sắp xếp. Các thư mục khác (IELTS, TOEIC, A2) cũng có vài bài mang `order` lẻ loi (ví dụ IELTS bài đầu `order: 9`) làm bài đó nổi lên đầu danh sách; nên rà lại khi có dịp.

@@ -106,6 +106,17 @@ describe('sorting by the place in the series', () => {
     expect(sortByLessonOrder(L, 'newest').map((l) => l.id)).toEqual(['b', 'a', 'c'])
     expect(L.map((l) => l.id)).toEqual(['a', 'b', 'c'])
   })
+  it('uses the explicit order when every lesson has one (titles without a number)', () => {
+    const P = [
+      { id: 'x', title: 'Zebra', order: 2 },
+      { id: 'y', title: 'Apple', order: 3 },
+      { id: 'z', title: 'Mango', order: 1 },
+    ]
+    expect(sortByLessonOrder(P, 'oldest').map((l) => l.id)).toEqual(['z', 'x', 'y'])
+    expect(sortByLessonOrder(P, 'newest').map((l) => l.id)).toEqual(['y', 'x', 'z'])
+    // one lesson without an order: back to the titles
+    expect(sortByLessonOrder([...P, { id: 'w', title: 'Berry' }], 'oldest').map((l) => l.id)).toEqual(['y', 'w', 'z', 'x'])
+  })
   it('the sort button goes default -> newest -> oldest -> default', () => {
     expect(nextSort(null)).toBe('newest')
     expect(nextSort('newest')).toBe('oldest')

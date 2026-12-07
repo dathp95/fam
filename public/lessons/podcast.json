@@ -4,7 +4,7 @@
     {
       "id": "p1-palau-deep-seawater-farming",
       "kind": "static",
-      "title": "Lesson P1 : Palau Deep Seawater Farming",
+      "title": "Palau Deep Seawater Farming",
       "langId": "en",
       "createdAt": 1796093539079,
       "audioUrl": "lessons/voa/p1-palau-deep-seawater-farming.mp3",
@@ -709,12 +709,13 @@
           "ipa": "/pəˈsɪfɪk ˈəʊʃn/",
           "example": "This small island is in the Pacific Ocean"
         }
-      ]
+      ],
+      "order": 1
     },
     {
       "id": "p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng",
       "kind": "static",
-      "title": "Lesson P2 : DDN company",
+      "title": "DDN company",
       "langId": "en",
       "createdAt": 1796186171912,
       "audioUrl": "lessons/voa/p2-ddn-hai-m-i-t-m-n-m-ch-m-t-c-n-s-ng.mp3",
@@ -1141,7 +1142,7 @@
         "url": "https://forbes.vn/cong-ty-28-tuoi-huong-loi-tu-con-sot-ai",
         "license": "Chỉ để tham khảo, không phải public domain"
       },
-      "order": 9,
+      "order": 2,
       "folder": "Podcast",
       "vocab": [
         {
@@ -1419,7 +1420,7 @@
     {
       "id": "p3-green-standards-and-export-order-costs",
       "kind": "static",
-      "title": "Lesson P3 : Green Standards and Export Order Costs",
+      "title": "Green Standards and Export Order Costs",
       "langId": "en",
       "createdAt": 1796196728135,
       "audioUrl": "lessons/voa/p3-green-standards-and-export-order-costs.mp3",
@@ -1968,12 +1969,13 @@
           "ipa": "/ˈprɑː.fɪt ˈmɑːr.dʒɪnz/",
           "example": "Early movers secure stable orders and better profit margins."
         }
-      ]
+      ],
+      "order": 3
     },
     {
       "id": "p4-how-warren-buffett-divided-his-inheritance",
       "kind": "static",
-      "title": "Lesson P4 : How Warren Buffett Divided His Inheritance",
+      "title": "How Warren Buffett Divided His Inheritance",
       "langId": "en",
       "createdAt": 1796199275250,
       "audioUrl": "lessons/voa/p4-how-warren-buffett-divided-his-inheritance.mp3",
@@ -2528,12 +2530,13 @@
           "ipa": "/ˈloʊ.kəl iˈkɑː.nə.mi/",
           "example": "Peter and his wife support local economies today."
         }
-      ]
+      ],
+      "order": 4
     },
     {
       "id": "p5-warren-buffett-two-wives-and-unusual-love",
       "kind": "static",
-      "title": "Lesson P5 : Warren Buffett Two Wives and Unusual Love",
+      "title": "Warren Buffett Two Wives and Unusual Love",
       "langId": "en",
       "createdAt": 1796199988971,
       "audioUrl": "lessons/voa/p5-warren-buffett-two-wives-and-unusual-love.mp3",
@@ -3070,12 +3073,13 @@
           "ipa": "/ˈmjuː.tʃu.əl ˌʌn.dɚˈstæn.dɪŋ/",
           "example": "Kindness and mutual understanding kept his family united."
         }
-      ]
+      ],
+      "order": 5
     },
     {
       "id": "p6-russian-mother-four-years-in-nha-trang",
       "kind": "static",
-      "title": "Lesson P6 : Russian Mother Four Years in Nha Trang",
+      "title": "Russian Mother Four Years in Nha Trang",
       "langId": "en",
       "createdAt": 1796200621748,
       "audioUrl": "lessons/voa/p6-russian-mother-four-years-in-nha-trang.mp3",
@@ -3618,12 +3622,13 @@
           "ipa": "/ˈhaɪ skuːl/",
           "example": "Their daughter can finish high school in Vietnam."
         }
-      ]
+      ],
+      "order": 6
     },
     {
       "id": "p7-tips-to-peel-taro-without-itching",
       "kind": "static",
-      "title": "Lesson P7 : Tips to Peel Taro Without Itching",
+      "title": "Tips to Peel Taro Without Itching",
       "langId": "en",
       "createdAt": 1796200959973,
       "audioUrl": "lessons/voa/p7-tips-to-peel-taro-without-itching.mp3",
@@ -4160,12 +4165,13 @@
           "ipa": "/miːl ˌprep.əˈreɪ.ʃən/",
           "example": "Proper protection keeps hands healthy during meal preparation."
         }
-      ]
+      ],
+      "order": 7
     },
     {
       "id": "p8-keeping-homes-dry-during-rain-and-pollution",
       "kind": "static",
-      "title": "Lesson P8 : Keeping Homes Dry During Rain and Pollution",
+      "title": "Keeping Homes Dry During Rain and Pollution",
       "langId": "en",
       "createdAt": 1796201076025,
       "audioUrl": "lessons/voa/p8-keeping-homes-dry-during-rain-and-pollution.mp3",
@@ -4708,12 +4714,13 @@
           "ipa": "/ˈkrɑː.nɪk ˈɪl.nəs/",
           "example": "People with chronic illnesses need annual flu shots."
         }
-      ]
+      ],
+      "order": 8
     },
     {
       "id": "p9-why-fresh-orange-juice-turns-bitter",
       "kind": "static",
-      "title": "Lesson P9 : Why Fresh Orange Juice Turns Bitter",
+      "title": "Why Fresh Orange Juice Turns Bitter",
       "langId": "en",
       "createdAt": 1796201212923,
       "audioUrl": "lessons/voa/p9-why-fresh-orange-juice-turns-bitter.mp3",
@@ -5214,12 +5221,13 @@
           "ipa": "/waɪt pɪθ/",
           "example": "Seeds and white pith hold many bitter compounds."
         }
-      ]
+      ],
+      "order": 9
     },
     {
       "id": "p10-many-japanese-people-skip-daily-bathing",
       "kind": "static",
-      "title": "Lesson P10 : Many Japanese People Skip Daily Bathing",
+      "title": "Many Japanese People Skip Daily Bathing",
       "langId": "en",
       "createdAt": 1796201322648,
       "audioUrl": "lessons/voa/p10-many-japanese-people-skip-daily-bathing.mp3",
@@ -5756,12 +5764,13 @@
           "ipa": "/skɪn ɪnˈfek.ʃən/",
           "example": "Proper hygiene lowers the risk of skin infections."
         }
-      ]
+      ],
+      "order": 10
     },
     {
       "id": "p11-wooden-or-plastic-cutting-boards-which-is-safer",
       "kind": "static",
-      "title": "Lesson P11 : Wooden or Plastic Cutting Boards Which Is Safer",
+      "title": "Wooden or Plastic Cutting Boards Which Is Safer",
       "langId": "en",
       "createdAt": 1796201556867,
       "audioUrl": "lessons/voa/p11-wooden-or-plastic-cutting-boards-which-is-safer.mp3",
@@ -6298,12 +6307,13 @@
           "ipa": "/ˈmɪn.ɚ.əl ɔɪl/",
           "example": "Rub food-grade mineral oil onto wooden boards."
         }
-      ]
+      ],
+      "order": 11
     },
     {
       "id": "p12-vietnam-cheapest-electric-car-launches-this-weekend",
       "kind": "static",
-      "title": "Lesson P12 : Vietnam Cheapest Electric Car Launches This Weekend",
+      "title": "Vietnam Cheapest Electric Car Launches This Weekend",
       "langId": "en",
       "createdAt": 1796201671174,
       "audioUrl": "lessons/voa/p12-vietnam-cheapest-electric-car-launches-this-weekend.mp3",
@@ -6798,12 +6808,13 @@
           "ipa": "/əˈpɑːrt.mənt ˈrez.ɪ.dənt/",
           "example": "Simple charging solutions help apartment residents own cars."
         }
-      ]
+      ],
+      "order": 12
     },
     {
       "id": "p13-chinese-electric-car-parks-and-swaps-battery-in-ninety-nine-seconds",
       "kind": "static",
-      "title": "Lesson P13 : Chinese Electric Car Parks and Swaps Battery in Ninety-Nine Seconds",
+      "title": "Chinese Electric Car Parks and Swaps Battery in Ninety-Nine Seconds",
       "langId": "en",
       "createdAt": 1796201773788,
       "audioUrl": "lessons/voa/p13-chinese-electric-car-parks-and-swaps-battery-in-ninety-nine-seconds.mp3",
@@ -7307,12 +7318,13 @@
           "ipa": "/ˌsɑː.lɪdˈsteɪt ˈbæt̬.ɚ.i/",
           "example": "Dongfeng plans to introduce a solid-state battery version."
         }
-      ]
+      ],
+      "order": 13
     },
     {
       "id": "p14-icaur-v27-extended-range-electric-suv-assembled-in-vietnam",
       "kind": "static",
-      "title": "Lesson P14 : iCaur V27 Extended Range Electric SUV Assembled in Vietnam",
+      "title": "iCaur V27 Extended Range Electric SUV Assembled in Vietnam",
       "langId": "en",
       "createdAt": 1796202047007,
       "audioUrl": "lessons/voa/p14-icaur-v27-extended-range-electric-suv-assembled-in-vietnam.mp3",
@@ -7825,12 +7837,13 @@
           "ipa": "/ˈblaɪnd.spɑːt əˈlɝːt/",
           "example": "Blind-spot alerts help protect families on city streets."
         }
-      ]
+      ],
+      "order": 14
     },
     {
       "id": "p15-honda-wn-seven-electric-motorcycle-debuts-in-southeast-asia",
       "kind": "static",
-      "title": "Lesson P15 : Honda WN Seven Electric Motorcycle Debuts in Southeast Asia",
+      "title": "Honda WN Seven Electric Motorcycle Debuts in Southeast Asia",
       "langId": "en",
       "createdAt": 1796202283499,
       "audioUrl": "lessons/voa/p15-honda-wn-seven-electric-motorcycle-debuts-in-southeast-asia.mp3",
@@ -8355,12 +8368,13 @@
           "ipa": "/daɪˈrekt ˈkɝː.ənt/",
           "example": "The bike supports fast direct current charging stations."
         }
-      ]
+      ],
+      "order": 15
     },
     {
       "id": "p16-europeans-struggle-to-cope-amid-rising-prices",
       "kind": "static",
-      "title": "Lesson P16 : Europeans Struggle to Cope Amid Rising Prices",
+      "title": "Europeans Struggle to Cope Amid Rising Prices",
       "langId": "en",
       "createdAt": 1796202435952,
       "audioUrl": "lessons/voa/p16-europeans-struggle-to-cope-amid-rising-prices.mp3",
@@ -8885,12 +8899,13 @@
           "ipa": "/faɪˈnæn.ʃəl ˌɪn.sɪˈkjʊr.ə.t̬i/",
           "example": "Constant financial insecurity makes workers feel worried daily."
         }
-      ]
+      ],
+      "order": 16
     },
     {
       "id": "p17-xi-jinping-and-kim-jong-un-share-tea-in-beijing",
       "kind": "static",
-      "title": "Lesson P17 : Xi Jinping and Kim Jong Un Share Tea in Beijing",
+      "title": "Xi Jinping and Kim Jong Un Share Tea in Beijing",
       "langId": "en",
       "createdAt": 1796202560733,
       "audioUrl": "lessons/voa/p17-xi-jinping-and-kim-jong-un-share-tea-in-beijing.mp3",
@@ -9336,12 +9351,13 @@
           "meaning": "theo dõi sát",
           "ipa": "/ˈkloʊs.li wɑːtʃ/"
         }
-      ]
+      ],
+      "order": 17
     },
     {
       "id": "p18-china-may-have-tested-orbital-space-weapons",
       "kind": "static",
-      "title": "Lesson P18 : China May Have Tested Orbital Space Weapons",
+      "title": "China May Have Tested Orbital Space Weapons",
       "langId": "en",
       "createdAt": 1796202662253,
       "audioUrl": "lessons/voa/p18-china-may-have-tested-orbital-space-weapons.mp3",
@@ -9854,12 +9870,13 @@
           "ipa": "/ˈɑːrmz reɪs/",
           "example": "Preventing an orbital arms race remains vital."
         }
-      ]
+      ],
+      "order": 18
     },
     {
       "id": "p19-nato-divided-over-shooting-down-russian-missiles-in-ukraine",
       "kind": "static",
-      "title": "Lesson P19 : NATO Divided Over Shooting Down Russian Missiles in Ukraine",
+      "title": "NATO Divided Over Shooting Down Russian Missiles in Ukraine",
       "langId": "en",
       "createdAt": 1796202769822,
       "audioUrl": "lessons/voa/p19-nato-divided-over-shooting-down-russian-missiles-in-ukraine.mp3",
@@ -10372,12 +10389,13 @@
           "ipa": "/droʊn/",
           "example": "Allied radars detected nineteen drones entering skies."
         }
-      ]
+      ],
+      "order": 19
     },
     {
       "id": "p20-vietnam-welcomes-belarusian-president-for-official-visit",
       "kind": "static",
-      "title": "Lesson P20 : Vietnam Welcomes Belarusian President for Official Visit",
+      "title": "Vietnam Welcomes Belarusian President for Official Visit",
       "langId": "en",
       "createdAt": 1796202863735,
       "audioUrl": "lessons/voa/p20-vietnam-welcomes-belarusian-president-for-official-visit.mp3",
@@ -10902,7 +10920,8 @@
           "ipa": "/pəˈlɪt̬.ɪ.kəl trʌst/",
           "example": "Regular visits build deep political trust between nations."
         }
-      ]
+      ],
+      "order": 20
     }
   ]
 }
