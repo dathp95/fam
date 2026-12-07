@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { parseProgress } from './progress.ts'
-import { computeStats } from './stats.ts'
+import { computeStats, recentDays } from './stats.ts'
 
 const NOW = new Date(2026, 11, 7, 12)
 
@@ -29,5 +29,17 @@ describe('computeStats', () => {
     }
     const s = computeStats(p, new Set(['a', 'x']), NOW)
     expect(s).toMatchObject({ xp: 250, level: 3, sentences: 40, lessonsHeard: 2, listens: 4, vocabRead: 2, lessonsWritten: 2, attempts: 3, averageBest: 86 })
+  })
+})
+
+describe('recentDays', () => {
+  it('lists the last days oldest first, today last, and marks the active ones', () => {
+    const r = recentDays({ days: ['2026-12-05', '2026-12-07', '2026-01-01'] }, 4, NOW)
+    expect(r).toEqual([
+      { day: '2026-12-04', active: false },
+      { day: '2026-12-05', active: true },
+      { day: '2026-12-06', active: false },
+      { day: '2026-12-07', active: true },
+    ])
   })
 })

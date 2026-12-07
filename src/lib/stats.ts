@@ -49,3 +49,12 @@ export function computeStats(p: Progress, vocabRead: ReadonlySet<string>, now: D
     averageBest: best.length === 0 ? 0 : Math.round(best.reduce((a, b) => a + b, 0) / best.length),
   }
 }
+
+/** The last `n` days, oldest first and today last, each marked when the learner was active that day. */
+export function recentDays(p: Pick<Progress, 'days'>, n: number, now: Date = new Date()): { day: string; active: boolean }[] {
+  const active = new Set(p.days)
+  return Array.from({ length: n }, (_, i) => {
+    const day = daysAgo(now, n - 1 - i)
+    return { day, active: active.has(day) }
+  })
+}

@@ -451,3 +451,11 @@ Cách làm và các bẫy gặp phải:
 - **Cách làm:** hàm thuần `computeStats` (`src/lib/stats.ts`, 3 test: người mới, đếm ngày 7/30 có cả hôm nay, cộng dồn nghe/viết) và mục `stats` trong `Achievements.tsx` (các ô số theo nhóm, lưới 2 cột), biểu tượng `ChartIcon`, chữ `ach.stats / statLabels / group` vi/en. Hàng chip của Thành tích cho phép xuống dòng (`flex-wrap`) khi màn hẹp.
 - **Kiểm:** build, 469 test qua (`--pool=vmForks`); bản build trong Chrome không đầu 390px: 4 chip vừa một hàng, 13 ô số. Chưa thử iPhone.
 - **Giới hạn:** "Bài đã đọc từ vựng" đếm theo `fam.vocab.read` (id), có thể gồm bài đã bị xoá khỏi catalog; chưa có biểu đồ theo thời gian vì app chỉ lưu danh sách ngày học, không lưu XP theo ngày.
+
+## Thành tích: đổi thứ tự mục và thêm biểu đồ trong Thống kê
+
+- **Yêu cầu:** thứ tự mục thành Thống kê | Nghe | Viết | Từ vựng; trong Thống kê dựng biểu đồ dễ nhìn, mỗi loại một màu.
+- **Cách làm:** Thống kê là mục mở đầu (mặc định). Biểu đồ gồm (1) ba thanh ngang "Bài đã học theo loại" (Nghe, Viết, Từ vựng), mỗi loại một màu cố định `--kind-listen` xanh dương, `--kind-write` cam, `--kind-vocab` tím, bộ sáng và bộ tối riêng; số lượng in ngay cạnh thanh nên màu không phải dấu hiệu duy nhất; (2) dải 30 ngày gần đây, mỗi ô một ngày, ô đậm là ngày có học (`recentDays`, có test). Màu chọn theo skill dataviz và chạy `validate_palette.js`: cả hai bộ qua mọi kiểm tra (khoảng cách mù màu >= 25); riêng cam trên nền sáng 2,88:1 (dưới 3:1) nên bắt buộc có nhãn số hiển thị, đã có.
+- **Thanh dài** tỉ lệ theo loại nhiều nhất trong ba loại (không phải theo tổng số bài): lúc đầu mình tính theo tổng 279 bài, các thanh chỉ còn một chấm nhỏ nên đổi lại.
+- **Giới hạn:** app chỉ lưu danh sách ngày học chứ không lưu loại hoạt động từng ngày, nên dải ngày chỉ dùng một màu chung, chưa tách theo loại. Muốn tách phải lưu thêm dữ liệu theo ngày.
+- **Kiểm:** build, 470 test qua (`--pool=vmForks`); ảnh chụp 390px bản build với dữ liệu giả. Chưa xem lại ảnh sau khi đổi cách tính độ dài thanh, chưa thử chế độ tối trên máy thật.

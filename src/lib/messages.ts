@@ -53,6 +53,8 @@ const vi = {
     listen: 'Nghe',
     write: 'Viết',
     stats: 'Thống kê',
+    chartLessons: 'Bài đã học theo loại',
+    chartDays: '30 ngày gần đây',
     statLabels: {
       level: 'Cấp độ',
       xp: 'Tổng XP',
@@ -441,6 +443,8 @@ const en: typeof vi = {
     listen: 'Listen',
     write: 'Write',
     stats: 'Stats',
+    chartLessons: 'Lessons done by kind',
+    chartDays: 'Last 30 days',
     statLabels: {
       level: 'Level',
       xp: 'Total XP',

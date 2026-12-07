@@ -2,7 +2,7 @@ import { useMemo, type ReactNode } from 'react'
 import { useKept } from '../hooks/useKept.ts'
 import { useLang } from '../hooks/useLang.ts'
 import type { Progress } from '../lib/progress.ts'
-import { computeStats } from '../lib/stats.ts'
+import { computeStats, recentDays } from '../lib/stats.ts'
 import type { MediaLesson, StaticLesson } from '../lib/types.ts'
 import { BookIcon, ChartIcon, CheckIcon, HeadphonesIcon, PencilIcon } from './icons.tsx'
 
@@ -29,7 +29,7 @@ export function Achievements({
 }) {
   const { m } = useLang()
   // Kept: Back from a lesson opened here returns to the same section.
-  const [section, setSection] = useKept<Section>('ach.section', 'vocab')
+  const [section, setSection] = useKept<Section>('ach.section', 'stats')
   // One row per lesson id: progress is kept by id, so a repeated id would draw the same lesson twice (and share one React key).
   const lessons = useMemo(() => [...new Map(all.map((l) => [l.id, l])).values()], [all])
 
@@ -55,12 +55,21 @@ export function Achievements({
             })
 
   const sections: { id: Section; label: string; icon: ReactNode }[] = [
-    { id: 'vocab', label: m.ach.vocab, icon: <BookIcon size={18} /> },
+    { id: 'stats', label: m.ach.stats, icon: <ChartIcon size={18} /> },
     { id: 'listen', label: m.ach.listen, icon: <HeadphonesIcon size={18} /> },
     { id: 'write', label: m.ach.write, icon: <PencilIcon size={18} /> },
-    { id: 'stats', label: m.ach.stats, icon: <ChartIcon size={18} /> },
+    { id: 'vocab', label: m.ach.vocab, icon: <BookIcon size={18} /> },
   ]
   const stats = useMemo(() => computeStats(progress, vocabRead), [progress, vocabRead])
+  const days = useMemo(() => recentDays(progress, 30), [progress])
+  // One colour per kind, always the same one (see --kind-* in index.css); the number is printed, so colour is never the only cue.
+  const bars: { kind: 'listen' | 'write' | 'vocab'; label: string; value: number }[] = [
+    { kind: 'listen', label: m.ach.listen, value: stats.lessonsHeard },
+    { kind: 'write', label: m.ach.write, value: stats.lessonsWritten },
+    { kind: 'vocab', label: m.ach.vocab, value: stats.vocabRead },
+  ]
+  // Bars are scaled to the longest of the three, so a few lessons among hundreds still show as a readable bar.
+  const longest = Math.max(...bars.map((b) => b.value), 1)
   const L = m.ach.statLabels
   const groups: { title: string; tiles: [string, string | number][] }[] = [
     { title: m.ach.group.habit, tiles: [[L.level, stats.level], [L.xp, stats.xp], [L.streak, stats.streak], [L.last7, `${stats.last7}/7`], [L.last30, `${stats.last30}/30`], [L.activeDays, stats.activeDays]] },
@@ -79,6 +88,28 @@ export function Achievements({
           </button>
         ))}
       </div>
+      {section === 'stats' && (
+        <section className="card chart" aria-label={m.ach.chartLessons}>
+          <h3>{m.ach.chartLessons}</h3>
+          <ul className="bars">
+            {bars.map((b) => (
+              <li key={b.kind} className="bar-row">
+                <span className="bar-label">{b.label}</span>
+                <span className="bar-track" role="img" aria-label={`${b.label}: ${b.value}`}>
+                  <i className={`bar-fill kind-${b.kind}`} style={{ width: `${b.value === 0 ? 0 : Math.max(3, (b.value / longest) * 100)}%` }} />
+                </span>
+                <b className="bar-value">{b.value}</b>
+              </li>
+            ))}
+          </ul>
+          <h3>{m.ach.chartDays}</h3>
+          <div className="day-strip" role="img" aria-label={`${m.ach.chartDays}: ${stats.last30}/30`}>
+            {days.map((d) => (
+              <i key={d.day} className={d.active ? 'on' : ''} title={d.day} />
+            ))}
+          </div>
+        </section>
+      )}
       {section === 'stats' &&
         groups.map((g) => (
           <section key={g.title} className="stats-group" aria-label={g.title}>
