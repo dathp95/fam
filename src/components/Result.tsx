@@ -7,12 +7,14 @@ interface Props {
   gained: number
   onAgain: () => void
   onHome: () => void
+  /** Name of the folder the Home button goes to (the folder of the lesson); absent: it goes to the home screen. */
+  homeFolder?: string
   /** Listen to the lesson / look through its vocabulary; absent when the lesson cannot (no audio file, no words). */
   onListen?: () => void
   onVocab?: () => void
 }
 
-export function Result({ scores, gained, onAgain, onHome, onListen, onVocab }: Props) {
+export function Result({ scores, gained, onAgain, onHome, homeFolder, onListen, onVocab }: Props) {
   const { m } = useLang()
   const avg = averageScore(scores)
   const perfect = scores.filter((x) => x === 100).length
@@ -45,7 +47,7 @@ export function Result({ scores, gained, onAgain, onHome, onListen, onVocab }: P
               <BookIcon />
             </button>
           )}
-          <button className="btn icon" onClick={onHome} aria-label={m.result.home} title={m.result.home}>
+          <button className="btn icon" onClick={onHome} aria-label={homeFolder ? m.result.folder(homeFolder) : m.result.home} title={homeFolder ? m.result.folder(homeFolder) : m.result.home}>
             <HomeIcon />
           </button>
         </div>

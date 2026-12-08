@@ -16,7 +16,7 @@ import { TopBar } from './components/TopBar.tsx'
 import { useLang } from './hooks/useLang.ts'
 import { useTheme } from './hooks/useTheme.ts'
 import { deleteCatalogLesson, setFolderHidden, setFolderPassword, swapFolders } from './lib/adminPublish.ts'
-import { cleanFolderName } from './lib/folders.ts'
+import { cleanFolderName, folderOf } from './lib/folders.ts'
 import { assetUrl, loadCatalog, type LoadedCatalog } from './lib/catalog.ts'
 import { buildCelebration, type Celebration } from './lib/celebrate.ts'
 import { dictationXp, forgetDictation, loadDictations, recordDictation, resumeDictation, saveDictations, type Dictations } from './lib/dictate.ts'
@@ -145,6 +145,16 @@ export default function App() {
   }, [view.name])
 
   const goHome = () => setView({ name: 'home' })
+  /** The folder a lesson lives in (a catalog lesson only): the Home button of the result goes there. */
+  const folderOfLesson = (lesson: Lesson): string | undefined => (lesson.kind === 'static' ? folderOf(lesson) : undefined)
+  /** Open the listening list of that folder (as tapping the folder in the Folders tab does); no folder: the home screen as it was. */
+  const goToFolder = (name: string | undefined) => {
+    if (name !== undefined) {
+      setHomeFolder(name)
+      setHomeTab('listen')
+    }
+    goHome()
+  }
   /** Back: the screen this one was opened from (a result, a vocabulary list), else home. */
   const goBack = (from?: View) => setView(from ?? { name: 'home' })
 
@@ -446,7 +456,8 @@ File audio được chuyển vào inbox/lessons/done/, file của thư mục đ�
           onAgain={() => {
             setView({ name: 'practice', lesson: view.lesson, source: view.source, run: view.run + 1, plain: view.plain, from: view.from })
           }}
-          onHome={goHome}
+          onHome={() => goToFolder(folderOfLesson(view.lesson))}
+          homeFolder={folderOfLesson(view.lesson)}
           onListen={view.lesson.kind !== 'tts' ? () => void listen([view.lesson as StaticLesson | MediaLesson], view) : undefined}
           onVocab={view.lesson.kind !== 'tts' && (view.lesson.vocab?.length ?? 0) > 0 ? () => setView({ name: 'vocab', lesson: view.lesson as StaticLesson | MediaLesson, from: view }) : undefined}
         />

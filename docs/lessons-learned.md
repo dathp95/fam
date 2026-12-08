@@ -536,3 +536,10 @@ Cách làm và các bẫy gặp phải:
 - **Yêu cầu:** thanh cuộn của danh sách câu đã làm (màn viết) trông thô; muốn không hiện sẵn nhưng khi chạm vào thì vẫn lăn hoặc kéo được.
 - **Cách làm (chỉ CSS, `.practice-en-list`):** `scrollbar-width: thin` với `scrollbar-color` trong suốt; khi rê chuột vào, có tiêu điểm bên trong hoặc đang giữ (`:hover`, `:focus-within`, `:active`) thì thanh hiện mảnh, màu mực nhạt 32%. Có phương án dự phòng `::-webkit-scrollbar` cho trình duyệt chưa hỗ trợ `scrollbar-color`. Danh sách vẫn lăn bằng bánh xe, cảm ứng và kéo mọi lúc; trên điện thoại thanh cuộn hệ điều hành vốn tự ẩn.
 - **Kiểm:** bản build trong Chrome không đầu (535px, màn viết với 20 câu đã làm): chưa rê chuột thì không thấy thanh, rê vào danh sách thì hiện thanh mảnh. Chưa thử Safari, Firefox, iPhone. Lưu ý: Chrome trên máy tính vẫn vẽ hai mũi tên nhỏ ở hai đầu thanh khi nó hiện.
+
+## Màn kết quả: nút ngôi nhà về thư mục chứa bài
+
+- **Yêu cầu:** nút ngôi nhà ở màn "Hoàn thành bài học" bấm vào thì về thư mục chứa bài đó, không về trang chủ nữa.
+- **Cách làm:** `App` có `goToFolder(name)`: đặt thư mục (`setHomeFolder`) và chuyển sang tab Nghe, giống bấm vào thư mục trong tab Thư mục, rồi về Home; thư mục lấy từ `folderOf(lesson)` (thư mục của bài hoặc cấp độ nếu bài không có thư mục). Chỉ bài có sẵn (`kind: static`) có thư mục; bài từ file của người dùng và bài đọc bằng giọng máy không có, nên nút vẫn về trang chủ như cũ. `Result` nhận prop `homeFolder`; chữ của nút (`aria-label`, `title`) thành "Về thư mục <tên>" khi có thư mục, ngược lại vẫn "Về trang chính". Biểu tượng ngôi nhà giữ nguyên.
+- **Kiểm:** bản build trong Chrome không đầu: chép bài A2 tới hết (bỏ qua câu cuối), màn kết quả hiện nút "Về thư mục A2"; bấm vào thì sang tab Nghe với bộ lọc thư mục A2 (nút quay lại ghi "Thư mục A2, về menu"). 475 test qua (chưa viết test riêng cho điều hướng vì nó nằm trong `App`, kiểm bằng trình duyệt). Chưa thử bài trong thư mục có mật khẩu, bài của người dùng, và iPhone.
+- **Các nút khác của màn kết quả** (làm lại, nghe, từ vựng) và nút quay lại của các màn khác không đổi; nút `onQuit` của màn viết vẫn về trang chủ (hoặc màn đã mở bài từ đó).
