@@ -900,6 +900,1935 @@
           "example": "Lang Lieu became the new king."
         }
       ]
+    },
+    {
+      "id": "the-legend-of-giong-part-1",
+      "kind": "static",
+      "title": "The Legend of Giong - Part 1",
+      "langId": "en",
+      "createdAt": 1796702112760,
+      "audioUrl": "lessons/voa/the-legend-of-giong-part-1.mp3",
+      "duration": 63.6,
+      "sentences": [
+        {
+          "id": "the-legend-of-giong-part-1-1",
+          "text": "Once upon a time, there was a quiet village.",
+          "start": 0.0,
+          "end": 3.37,
+          "subs": {
+            "vi": "Ngày xửa ngày xưa, có một ngôi làng yên tĩnh."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-1-2",
+          "text": "A kind old couple lived there happily.",
+          "start": 4.47,
+          "end": 7.55,
+          "subs": {
+            "vi": "Một cặp vợ chồng già hiền lành sống ở đó rất hạnh phúc."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-1-3",
+          "text": "However, they felt sad because they had no child.",
+          "start": 8.65,
+          "end": 12.42,
+          "subs": {
+            "vi": "Tuy nhiên, họ buồn vì không có con."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-1-4",
+          "text": "One sunny day, the old woman walked in the field.",
+          "start": 13.52,
+          "end": 17.32,
+          "subs": {
+            "vi": "Một ngày nắng đẹp, bà lão đi dạo ngoài đồng."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-1-5",
+          "text": "She saw a huge footprint on the ground!",
+          "start": 18.42,
+          "end": 21.36,
+          "subs": {
+            "vi": "Bà nhìn thấy một vết chân khổng lồ trên mặt đất!"
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-1-6",
+          "text": "She felt curious and put her foot inside.",
+          "start": 22.46,
+          "end": 25.68,
+          "subs": {
+            "vi": "Bà tò mò và đặt chân mình vào trong đó."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-1-7",
+          "text": "Soon, she was going to have a baby.",
+          "start": 26.78,
+          "end": 29.64,
+          "subs": {
+            "vi": "Chẳng bao lâu, bà sắp có em bé."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-1-8",
+          "text": "Sadly, the kind old man became very sick.",
+          "start": 30.74,
+          "end": 34.3,
+          "subs": {
+            "vi": "Buồn thay, ông lão hiền lành bị ốm rất nặng."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-1-9",
+          "text": "He died before the baby arrived.",
+          "start": 35.4,
+          "end": 38.17,
+          "subs": {
+            "vi": "Ông qua đời trước khi em bé chào đời."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-1-10",
+          "text": "Twelve months later, a baby boy was born.",
+          "start": 39.27,
+          "end": 42.76,
+          "subs": {
+            "vi": "Mười hai tháng sau, một cậu bé được sinh ra."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-1-11",
+          "text": "What a strange and special baby!",
+          "start": 43.86,
+          "end": 46.48,
+          "subs": {
+            "vi": "Thật là một em bé kỳ lạ và đặc biệt!"
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-1-12",
+          "text": "The mother named her son Giong.",
+          "start": 47.58,
+          "end": 49.72,
+          "subs": {
+            "vi": "Người mẹ đặt tên con trai là Gióng."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-1-13",
+          "text": "Giong grew bigger, but he never spoke or smiled.",
+          "start": 50.82,
+          "end": 54.41,
+          "subs": {
+            "vi": "Gióng lớn lên, nhưng cậu không nói và cũng không cười."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-1-14",
+          "text": "He could not even walk for three years.",
+          "start": 55.51,
+          "end": 58.39,
+          "subs": {
+            "vi": "Cậu thậm chí không biết đi suốt ba năm."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-1-15",
+          "text": "His poor mother felt worried every day.",
+          "start": 59.49,
+          "end": 62.5,
+          "subs": {
+            "vi": "Người mẹ đáng thương lo lắng mỗi ngày."
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Story",
+      "vocab": [
+        {
+          "word": "quiet",
+          "meaning": "yên tĩnh",
+          "ipa": "/ˈkwaɪət/",
+          "example": "There was a quiet village."
+        },
+        {
+          "word": "couple",
+          "meaning": "cặp vợ chồng",
+          "ipa": "/ˈkʌpl/",
+          "example": "A kind old couple lived there."
+        },
+        {
+          "word": "happily",
+          "meaning": "một cách hạnh phúc",
+          "ipa": "/ˈhæpɪli/",
+          "example": "They lived there very happily."
+        },
+        {
+          "word": "child",
+          "meaning": "đứa con",
+          "ipa": "/tʃaɪld/",
+          "example": "They had no child at home."
+        },
+        {
+          "word": "field",
+          "meaning": "cánh đồng",
+          "ipa": "/fiːld/",
+          "example": "The woman walked in the field."
+        },
+        {
+          "word": "huge",
+          "meaning": "khổng lồ",
+          "ipa": "/hjuːdʒ/",
+          "example": "She saw a huge footprint."
+        },
+        {
+          "word": "footprint",
+          "meaning": "vết chân",
+          "ipa": "/ˈfʊtprɪnt/",
+          "example": "The footprint was on the ground."
+        },
+        {
+          "word": "curious",
+          "meaning": "tò mò",
+          "ipa": "/ˈkjʊəriəs/",
+          "example": "She felt curious about it."
+        },
+        {
+          "word": "sadly",
+          "meaning": "buồn thay",
+          "ipa": "/ˈsædli/",
+          "example": "Sadly, the old man became sick."
+        },
+        {
+          "word": "sick",
+          "meaning": "ốm, bệnh",
+          "ipa": "/sɪk/",
+          "example": "The kind old man became sick."
+        },
+        {
+          "word": "arrive",
+          "meaning": "đến, chào đời",
+          "ipa": "/əˈraɪv/",
+          "example": "He died before the baby arrived."
+        },
+        {
+          "word": "strange",
+          "meaning": "kỳ lạ",
+          "ipa": "/streɪndʒ/",
+          "example": "What a strange baby he was!"
+        },
+        {
+          "word": "special",
+          "meaning": "đặc biệt",
+          "ipa": "/ˈspeʃl/",
+          "example": "He was a special baby boy."
+        },
+        {
+          "word": "born",
+          "meaning": "được sinh ra",
+          "ipa": "/bɔːn/",
+          "example": "A baby boy was born."
+        },
+        {
+          "word": "name",
+          "meaning": "đặt tên",
+          "ipa": "/neɪm/",
+          "example": "The mother named her son Giong."
+        },
+        {
+          "word": "grow",
+          "meaning": "lớn lên",
+          "ipa": "/ɡrəʊ/",
+          "example": "Giong grew bigger every month."
+        },
+        {
+          "word": "spoke",
+          "meaning": "đã nói (quá khứ của speak)",
+          "ipa": "/spəʊk/",
+          "example": "Giong never spoke to anyone."
+        },
+        {
+          "word": "smile",
+          "meaning": "mỉm cười",
+          "ipa": "/smaɪl/",
+          "example": "The baby could not smile yet."
+        },
+        {
+          "word": "walk",
+          "meaning": "đi bộ",
+          "ipa": "/wɔːk/",
+          "example": "He could not walk for years."
+        },
+        {
+          "word": "worried",
+          "meaning": "lo lắng",
+          "ipa": "/ˈwʌrid/",
+          "example": "His mother felt worried every day."
+        },
+        {
+          "word": "once upon a time",
+          "meaning": "ngày xửa ngày xưa",
+          "ipa": "/wʌns əˈpɒn ə taɪm/",
+          "example": "Once upon a time, a village stood."
+        },
+        {
+          "word": "a kind old couple",
+          "meaning": "cặp vợ chồng già hiền lành",
+          "ipa": "/ə kaɪnd əʊld ˈkʌpl/",
+          "example": "A kind old couple lived there."
+        },
+        {
+          "word": "have a baby",
+          "meaning": "có em bé",
+          "ipa": "/hæv ə ˈbeɪbi/",
+          "example": "She was going to have a baby."
+        },
+        {
+          "word": "twelve months later",
+          "meaning": "mười hai tháng sau",
+          "ipa": "/twelv mʌnθs ˈleɪtə(r)/",
+          "example": "Twelve months later, a boy was born."
+        },
+        {
+          "word": "grow bigger",
+          "meaning": "lớn hơn",
+          "ipa": "/ɡrəʊ ˈbɪɡə(r)/",
+          "example": "Giong grew bigger each year."
+        },
+        {
+          "word": "every day",
+          "meaning": "mỗi ngày",
+          "ipa": "/ˈevri deɪ/",
+          "example": "His mother felt worried every day."
+        }
+      ]
+    },
+    {
+      "id": "the-legend-of-giong-part-2",
+      "kind": "static",
+      "title": "The Legend of Giong - Part 2",
+      "langId": "en",
+      "createdAt": 1796702188328,
+      "audioUrl": "lessons/voa/the-legend-of-giong-part-2.mp3",
+      "duration": 78.6,
+      "sentences": [
+        {
+          "id": "the-legend-of-giong-part-2-1",
+          "text": "One day, wicked enemies attacked the country.",
+          "start": 0.0,
+          "end": 4.06,
+          "subs": {
+            "vi": "Một ngày nọ, kẻ thù độc ác tấn công đất nước."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-2-2",
+          "text": "Their cruel leader wanted to take the land.",
+          "start": 5.16,
+          "end": 8.72,
+          "subs": {
+            "vi": "Tên thủ lĩnh tàn nhẫn của chúng muốn chiếm đất đai."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-2-3",
+          "text": "The brave king felt very worried.",
+          "start": 9.82,
+          "end": 13.07,
+          "subs": {
+            "vi": "Nhà vua dũng cảm cảm thấy rất lo lắng."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-2-4",
+          "text": "He sent a messenger to find a hero.",
+          "start": 14.17,
+          "end": 17.66,
+          "subs": {
+            "vi": "Ngài cử một sứ giả đi tìm anh hùng."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-2-5",
+          "text": "The messenger shouted loudly through Giong's village.",
+          "start": 18.76,
+          "end": 23.2,
+          "subs": {
+            "vi": "Sứ giả rao lớn khắp làng của Gióng."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-2-6",
+          "text": "Suddenly, little Giong sat up and spoke!",
+          "start": 24.3,
+          "end": 27.77,
+          "subs": {
+            "vi": "Bỗng nhiên, cậu bé Gióng ngồi dậy và cất tiếng nói!"
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-2-7",
+          "text": "Giong politely asked his mother to call the messenger.",
+          "start": 28.87,
+          "end": 33.46,
+          "subs": {
+            "vi": "Gióng lễ phép nhờ mẹ mời sứ giả vào."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-2-8",
+          "text": "He asked for an iron horse, armor, and a rod.",
+          "start": 34.56,
+          "end": 39.82,
+          "subs": {
+            "vi": "Cậu xin một con ngựa sắt, một bộ giáp và một cây roi."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-2-9",
+          "text": "The messenger hurried back and told the king.",
+          "start": 40.92,
+          "end": 44.99,
+          "subs": {
+            "vi": "Sứ giả vội vã quay về và tâu với nhà vua."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-2-10",
+          "text": "The king happily ordered the best blacksmiths to work.",
+          "start": 46.08,
+          "end": 50.84,
+          "subs": {
+            "vi": "Nhà vua vui vẻ ra lệnh cho những thợ rèn giỏi nhất làm việc."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-2-11",
+          "text": "Meanwhile, Giong ate rice and grew very quickly.",
+          "start": 51.94,
+          "end": 56.75,
+          "subs": {
+            "vi": "Trong lúc đó, Gióng ăn cơm và lớn rất nhanh."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-2-12",
+          "text": "What a huge appetite he had!",
+          "start": 57.85,
+          "end": 60.52,
+          "subs": {
+            "vi": "Cậu ăn khỏe làm sao!"
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-2-13",
+          "text": "Soon, he became a tall and strong young man.",
+          "start": 61.62,
+          "end": 66.09,
+          "subs": {
+            "vi": "Chẳng bao lâu, cậu trở thành chàng trai cao lớn và khỏe mạnh."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-2-14",
+          "text": "The kind villagers shared their rice with him gladly.",
+          "start": 67.19,
+          "end": 71.95,
+          "subs": {
+            "vi": "Những người dân làng tốt bụng vui lòng chia sẻ gạo với cậu."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-2-15",
+          "text": "Everyone in the village felt proud and hopeful.",
+          "start": 73.05,
+          "end": 77.5,
+          "subs": {
+            "vi": "Mọi người trong làng đều tự hào và đầy hy vọng."
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Story",
+      "vocab": [
+        {
+          "word": "wicked",
+          "meaning": "độc ác",
+          "ipa": "/ˈwɪkɪd/",
+          "example": "Wicked enemies attacked the country."
+        },
+        {
+          "word": "enemy",
+          "meaning": "kẻ thù",
+          "ipa": "/ˈenəmi/",
+          "example": "The enemies wanted to take land."
+        },
+        {
+          "word": "attack",
+          "meaning": "tấn công",
+          "ipa": "/əˈtæk/",
+          "example": "Wicked enemies attacked the country."
+        },
+        {
+          "word": "cruel",
+          "meaning": "tàn nhẫn",
+          "ipa": "/ˈkruːəl/",
+          "example": "Their cruel leader wanted the land."
+        },
+        {
+          "word": "leader",
+          "meaning": "thủ lĩnh",
+          "ipa": "/ˈliːdə(r)/",
+          "example": "The leader wanted to take land."
+        },
+        {
+          "word": "brave",
+          "meaning": "dũng cảm",
+          "ipa": "/breɪv/",
+          "example": "The brave king felt worried."
+        },
+        {
+          "word": "messenger",
+          "meaning": "sứ giả",
+          "ipa": "/ˈmesɪndʒə(r)/",
+          "example": "The messenger shouted through the village."
+        },
+        {
+          "word": "hero",
+          "meaning": "anh hùng",
+          "ipa": "/ˈhɪərəʊ/",
+          "example": "The king wanted to find a hero."
+        },
+        {
+          "word": "shout",
+          "meaning": "la lớn, rao",
+          "ipa": "/ʃaʊt/",
+          "example": "The messenger shouted through the village."
+        },
+        {
+          "word": "loudly",
+          "meaning": "một cách lớn tiếng",
+          "ipa": "/ˈlaʊdli/",
+          "example": "He shouted loudly through the village."
+        },
+        {
+          "word": "suddenly",
+          "meaning": "bỗng nhiên",
+          "ipa": "/ˈsʌdənli/",
+          "example": "Suddenly, little Giong sat up."
+        },
+        {
+          "word": "politely",
+          "meaning": "một cách lễ phép",
+          "ipa": "/pəˈlaɪtli/",
+          "example": "Giong politely asked his mother."
+        },
+        {
+          "word": "iron",
+          "meaning": "sắt",
+          "ipa": "/ˈaɪən/",
+          "example": "He asked for an iron horse."
+        },
+        {
+          "word": "armor",
+          "meaning": "áo giáp",
+          "ipa": "/ˈɑːmə(r)/",
+          "example": "He asked for iron armor too."
+        },
+        {
+          "word": "rod",
+          "meaning": "cây roi, cây gậy",
+          "ipa": "/rɒd/",
+          "example": "Giong wanted an iron rod."
+        },
+        {
+          "word": "blacksmith",
+          "meaning": "thợ rèn",
+          "ipa": "/ˈblæksmɪθ/",
+          "example": "The blacksmiths worked very hard."
+        },
+        {
+          "word": "appetite",
+          "meaning": "sự thèm ăn",
+          "ipa": "/ˈæpɪtaɪt/",
+          "example": "He had a huge appetite."
+        },
+        {
+          "word": "villager",
+          "meaning": "dân làng",
+          "ipa": "/ˈvɪlɪdʒə(r)/",
+          "example": "The kind villagers shared their rice."
+        },
+        {
+          "word": "hopeful",
+          "meaning": "đầy hy vọng",
+          "ipa": "/ˈhəʊpfl/",
+          "example": "Everyone felt proud and hopeful."
+        },
+        {
+          "word": "proud",
+          "meaning": "tự hào",
+          "ipa": "/praʊd/",
+          "example": "The villagers felt very proud."
+        },
+        {
+          "word": "send a messenger",
+          "meaning": "cử sứ giả",
+          "ipa": "/send ə ˈmesɪndʒə(r)/",
+          "example": "He sent a messenger to the village."
+        },
+        {
+          "word": "sit up",
+          "meaning": "ngồi dậy",
+          "ipa": "/sɪt ʌp/",
+          "example": "Little Giong sat up and spoke."
+        },
+        {
+          "word": "iron horse",
+          "meaning": "ngựa sắt",
+          "ipa": "/ˈaɪən hɔːs/",
+          "example": "He asked for an iron horse."
+        },
+        {
+          "word": "grow quickly",
+          "meaning": "lớn nhanh",
+          "ipa": "/ɡrəʊ ˈkwɪkli/",
+          "example": "Giong ate rice and grew quickly."
+        },
+        {
+          "word": "huge appetite",
+          "meaning": "sức ăn khổng lồ",
+          "ipa": "/hjuːdʒ ˈæpɪtaɪt/",
+          "example": "What a huge appetite he had!"
+        },
+        {
+          "word": "share with",
+          "meaning": "chia sẻ với",
+          "ipa": "/ʃeə(r) wɪð/",
+          "example": "The villagers shared rice with him."
+        }
+      ]
+    },
+    {
+      "id": "the-legend-of-giong-part-3",
+      "kind": "static",
+      "title": "The Legend of Giong - Part 3",
+      "langId": "en",
+      "createdAt": 1796702247619,
+      "audioUrl": "lessons/voa/the-legend-of-giong-part-3.mp3",
+      "duration": 77.784,
+      "sentences": [
+        {
+          "id": "the-legend-of-giong-part-3-1",
+          "text": "At last, the enemies reached the foot of a mountain.",
+          "start": 0.0,
+          "end": 3.56,
+          "subs": {
+            "vi": "Cuối cùng, kẻ thù đã đến chân một ngọn núi."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-3-2",
+          "text": "Giong stood up and put on his shiny armor.",
+          "start": 4.66,
+          "end": 7.88,
+          "subs": {
+            "vi": "Gióng đứng dậy và mặc bộ giáp sáng loáng."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-3-3",
+          "text": "He jumped onto the iron horse bravely.",
+          "start": 8.98,
+          "end": 12.09,
+          "subs": {
+            "vi": "Cậu dũng cảm nhảy lên con ngựa sắt."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-3-4",
+          "text": "The horse breathed fire and ran into battle!",
+          "start": 13.18,
+          "end": 16.5,
+          "subs": {
+            "vi": "Con ngựa phun lửa và lao vào trận chiến!"
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-3-5",
+          "text": "Giong fought the enemies with his iron rod.",
+          "start": 17.6,
+          "end": 20.75,
+          "subs": {
+            "vi": "Gióng chiến đấu với kẻ thù bằng cây roi sắt."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-3-6",
+          "text": "Suddenly, the rod broke into pieces.",
+          "start": 21.85,
+          "end": 24.84,
+          "subs": {
+            "vi": "Bỗng nhiên, cây roi gãy thành nhiều mảnh."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-3-7",
+          "text": "Giong quickly pulled up bamboo trees instead.",
+          "start": 25.94,
+          "end": 29.33,
+          "subs": {
+            "vi": "Gióng nhanh chóng nhổ những cây tre lên để thay thế."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-3-8",
+          "text": "He swung them hard and beat the enemies.",
+          "start": 30.43,
+          "end": 33.53,
+          "subs": {
+            "vi": "Cậu vung chúng thật mạnh và đánh bại kẻ thù."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-3-9",
+          "text": "The scared enemies ran away in all directions.",
+          "start": 34.63,
+          "end": 38.31,
+          "subs": {
+            "vi": "Những kẻ thù hoảng sợ chạy tán loạn khắp nơi."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-3-10",
+          "text": "Hooray, the country was safe again!",
+          "start": 39.41,
+          "end": 42.42,
+          "subs": {
+            "vi": "Hoan hô, đất nước lại bình yên!"
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-3-11",
+          "text": "First, Giong bowed to his dear mother.",
+          "start": 43.51,
+          "end": 46.47,
+          "subs": {
+            "vi": "Trước tiên, Gióng cúi lạy người mẹ thân yêu."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-3-12",
+          "text": "Then, he and his horse flew up to the sky.",
+          "start": 47.57,
+          "end": 50.77,
+          "subs": {
+            "vi": "Sau đó, cậu cùng con ngựa bay lên trời."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-3-13",
+          "text": "The grateful king built a temple in his village.",
+          "start": 51.87,
+          "end": 55.26,
+          "subs": {
+            "vi": "Nhà vua biết ơn đã xây một ngôi đền ở làng của cậu."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-3-14",
+          "text": "People remember brave Giong with great love.",
+          "start": 56.36,
+          "end": 59.73,
+          "subs": {
+            "vi": "Mọi người nhớ mãi Gióng dũng cảm với tình yêu thương lớn."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-3-15",
+          "text": "A brave heart can protect a whole country.",
+          "start": 60.83,
+          "end": 64.1,
+          "subs": {
+            "vi": "Một trái tim dũng cảm có thể bảo vệ cả đất nước."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-3-16",
+          "text": "Great things happen when everyone works together!",
+          "start": 65.2,
+          "end": 68.52,
+          "subs": {
+            "vi": "Điều tuyệt vời xảy ra khi mọi người cùng nhau làm việc!"
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-3-17",
+          "text": "Be strong, but stay humble and kind.",
+          "start": 69.62,
+          "end": 72.67,
+          "subs": {
+            "vi": "Hãy mạnh mẽ, nhưng luôn khiêm tốn và tốt bụng."
+          }
+        },
+        {
+          "id": "the-legend-of-giong-part-3-18",
+          "text": "Always love and thank your parents.",
+          "start": 73.77,
+          "end": 76.69,
+          "subs": {
+            "vi": "Hãy luôn yêu thương và biết ơn cha mẹ."
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Story",
+      "vocab": [
+        {
+          "word": "mountain",
+          "meaning": "ngọn núi",
+          "ipa": "/ˈmaʊntn/",
+          "example": "The enemies reached a mountain."
+        },
+        {
+          "word": "shiny",
+          "meaning": "sáng loáng",
+          "ipa": "/ˈʃaɪni/",
+          "example": "Giong put on shiny armor."
+        },
+        {
+          "word": "bravely",
+          "meaning": "một cách dũng cảm",
+          "ipa": "/ˈbreɪvli/",
+          "example": "He jumped onto the horse bravely."
+        },
+        {
+          "word": "breathe",
+          "meaning": "thở, phun (lửa)",
+          "ipa": "/briːð/",
+          "example": "The horse breathed fire and ran."
+        },
+        {
+          "word": "battle",
+          "meaning": "trận chiến",
+          "ipa": "/ˈbætl/",
+          "example": "The horse ran into battle."
+        },
+        {
+          "word": "fight",
+          "meaning": "chiến đấu",
+          "ipa": "/faɪt/",
+          "example": "Giong fought the enemies bravely."
+        },
+        {
+          "word": "pieces",
+          "meaning": "các mảnh",
+          "ipa": "/ˈpiːsɪz/",
+          "example": "The rod broke into pieces."
+        },
+        {
+          "word": "bamboo",
+          "meaning": "cây tre",
+          "ipa": "/bæmˈbuː/",
+          "example": "Giong pulled up bamboo trees."
+        },
+        {
+          "word": "swing",
+          "meaning": "vung",
+          "ipa": "/swɪŋ/",
+          "example": "He swung the bamboo very hard."
+        },
+        {
+          "word": "scared",
+          "meaning": "hoảng sợ",
+          "ipa": "/skeəd/",
+          "example": "The scared enemies ran away."
+        },
+        {
+          "word": "safe",
+          "meaning": "an toàn, bình yên",
+          "ipa": "/seɪf/",
+          "example": "The country was safe again."
+        },
+        {
+          "word": "bow",
+          "meaning": "cúi lạy",
+          "ipa": "/baʊ/",
+          "example": "Giong bowed to his dear mother."
+        },
+        {
+          "word": "dear",
+          "meaning": "thân yêu",
+          "ipa": "/dɪə(r)/",
+          "example": "He loved his dear mother."
+        },
+        {
+          "word": "grateful",
+          "meaning": "biết ơn",
+          "ipa": "/ˈɡreɪtfl/",
+          "example": "The grateful king built a temple."
+        },
+        {
+          "word": "temple",
+          "meaning": "ngôi đền",
+          "ipa": "/ˈtempl/",
+          "example": "The king built a temple."
+        },
+        {
+          "word": "remember",
+          "meaning": "nhớ, ghi nhớ",
+          "ipa": "/rɪˈmembə(r)/",
+          "example": "People remember brave Giong with love."
+        },
+        {
+          "word": "protect",
+          "meaning": "bảo vệ",
+          "ipa": "/prəˈtekt/",
+          "example": "A brave heart can protect everyone."
+        },
+        {
+          "word": "humble",
+          "meaning": "khiêm tốn",
+          "ipa": "/ˈhʌmbl/",
+          "example": "Be strong, but stay humble."
+        },
+        {
+          "word": "together",
+          "meaning": "cùng nhau",
+          "ipa": "/təˈɡeðə(r)/",
+          "example": "Everyone works together to win."
+        },
+        {
+          "word": "parents",
+          "meaning": "cha mẹ",
+          "ipa": "/ˈpeərənts/",
+          "example": "Always love and thank your parents."
+        },
+        {
+          "word": "at last",
+          "meaning": "cuối cùng",
+          "ipa": "/æt lɑːst/",
+          "example": "At last, the enemies reached us."
+        },
+        {
+          "word": "put on",
+          "meaning": "mặc vào",
+          "ipa": "/pʊt ɒn/",
+          "example": "Giong put on his armor."
+        },
+        {
+          "word": "run away",
+          "meaning": "chạy trốn",
+          "ipa": "/rʌn əˈweɪ/",
+          "example": "The scared enemies ran away."
+        },
+        {
+          "word": "fly up to the sky",
+          "meaning": "bay lên trời",
+          "ipa": "/flaɪ ʌp tuː ðə skaɪ/",
+          "example": "He and his horse flew up."
+        },
+        {
+          "word": "work together",
+          "meaning": "cùng nhau làm việc",
+          "ipa": "/wɜːk təˈɡeðə(r)/",
+          "example": "Everyone works together to win."
+        },
+        {
+          "word": "stay humble",
+          "meaning": "luôn khiêm tốn",
+          "ipa": "/steɪ ˈhʌmbl/",
+          "example": "Be strong, but stay humble."
+        }
+      ]
+    },
+    {
+      "id": "the-legend-of-the-dragon-and-the-fairy-part-1",
+      "kind": "static",
+      "title": "The Legend of the Dragon and the Fairy - Part 1",
+      "langId": "en",
+      "createdAt": 1796702350745,
+      "audioUrl": "lessons/voa/the-legend-of-the-dragon-and-the-fairy-part-1.mp3",
+      "duration": 63.24,
+      "sentences": [
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-1-1",
+          "text": "Long ago, a powerful dragon lord lived in the sea.",
+          "start": 0.0,
+          "end": 3.8,
+          "subs": {
+            "vi": "Ngày xưa, một vị thần rồng đầy quyền năng sống dưới biển."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-1-2",
+          "text": "His name was Lac Long Quan.",
+          "start": 4.9,
+          "end": 7.67,
+          "subs": {
+            "vi": "Tên của ngài là Lạc Long Quân."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-1-3",
+          "text": "He was very strong and kind.",
+          "start": 8.77,
+          "end": 11.53,
+          "subs": {
+            "vi": "Ngài rất mạnh mẽ và nhân hậu."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-1-4",
+          "text": "He could do many wonderful magic things.",
+          "start": 12.63,
+          "end": 15.98,
+          "subs": {
+            "vi": "Ngài có thể làm nhiều phép màu kỳ diệu."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-1-5",
+          "text": "Most days, he swam deep in the water.",
+          "start": 17.08,
+          "end": 20.25,
+          "subs": {
+            "vi": "Phần lớn các ngày, ngài bơi sâu dưới nước."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-1-6",
+          "text": "Sometimes, he came up to the land.",
+          "start": 21.35,
+          "end": 24.14,
+          "subs": {
+            "vi": "Thỉnh thoảng, ngài lên đất liền."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-1-7",
+          "text": "One day, he saw people suffering badly.",
+          "start": 25.24,
+          "end": 28.4,
+          "subs": {
+            "vi": "Một ngày nọ, ngài thấy dân chúng khổ sở vô cùng."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-1-8",
+          "text": "Wicked monsters hurt them and scared them.",
+          "start": 29.49,
+          "end": 32.69,
+          "subs": {
+            "vi": "Những yêu quái độc ác làm hại và dọa nạt họ."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-1-9",
+          "text": "The brave dragon lord felt sad and angry.",
+          "start": 33.79,
+          "end": 37.19,
+          "subs": {
+            "vi": "Vị thần rồng dũng cảm cảm thấy buồn và giận dữ."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-1-10",
+          "text": "He fought the monsters with his great power!",
+          "start": 38.29,
+          "end": 41.56,
+          "subs": {
+            "vi": "Ngài chiến đấu với yêu quái bằng sức mạnh to lớn!"
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-1-11",
+          "text": "Soon, the monsters ran away in fear.",
+          "start": 42.66,
+          "end": 45.83,
+          "subs": {
+            "vi": "Chẳng bao lâu, yêu quái sợ hãi bỏ chạy."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-1-12",
+          "text": "The people felt safe and happy again.",
+          "start": 46.93,
+          "end": 49.89,
+          "subs": {
+            "vi": "Dân chúng lại cảm thấy an toàn và vui vẻ."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-1-13",
+          "text": "Then, he taught them to grow rice.",
+          "start": 50.99,
+          "end": 53.85,
+          "subs": {
+            "vi": "Sau đó, ngài dạy họ trồng lúa."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-1-14",
+          "text": "He also taught them to raise animals.",
+          "start": 54.95,
+          "end": 58.13,
+          "subs": {
+            "vi": "Ngài cũng dạy họ nuôi động vật."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-1-15",
+          "text": "How thankful all the people felt!",
+          "start": 59.23,
+          "end": 62.14,
+          "subs": {
+            "vi": "Tất cả mọi người biết ơn biết bao!"
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Story",
+      "vocab": [
+        {
+          "word": "dragon",
+          "meaning": "con rồng",
+          "ipa": "/ˈdræɡən/",
+          "example": "A powerful dragon lord lived there."
+        },
+        {
+          "word": "lord",
+          "meaning": "vị thần, chúa tể",
+          "ipa": "/lɔːd/",
+          "example": "The dragon lord lived in the sea."
+        },
+        {
+          "word": "powerful",
+          "meaning": "đầy quyền năng",
+          "ipa": "/ˈpaʊəfl/",
+          "example": "He was a powerful dragon lord."
+        },
+        {
+          "word": "magic",
+          "meaning": "phép màu",
+          "ipa": "/ˈmædʒɪk/",
+          "example": "He could do wonderful magic things."
+        },
+        {
+          "word": "wonderful",
+          "meaning": "kỳ diệu",
+          "ipa": "/ˈwʌndəfl/",
+          "example": "He did many wonderful magic things."
+        },
+        {
+          "word": "swim",
+          "meaning": "bơi",
+          "ipa": "/swɪm/",
+          "example": "He swam deep in the water."
+        },
+        {
+          "word": "deep",
+          "meaning": "sâu",
+          "ipa": "/diːp/",
+          "example": "He swam deep in the sea."
+        },
+        {
+          "word": "sometimes",
+          "meaning": "thỉnh thoảng",
+          "ipa": "/ˈsʌmtaɪmz/",
+          "example": "Sometimes, he came up to land."
+        },
+        {
+          "word": "land",
+          "meaning": "đất liền",
+          "ipa": "/lænd/",
+          "example": "He came up to the land."
+        },
+        {
+          "word": "badly",
+          "meaning": "tệ hại, nặng nề",
+          "ipa": "/ˈbædli/",
+          "example": "He saw people suffering badly."
+        },
+        {
+          "word": "monster",
+          "meaning": "yêu quái",
+          "ipa": "/ˈmɒnstə(r)/",
+          "example": "Wicked monsters hurt the people."
+        },
+        {
+          "word": "hurt",
+          "meaning": "làm hại, làm đau",
+          "ipa": "/hɜːt/",
+          "example": "The monsters hurt and scared them."
+        },
+        {
+          "word": "angry",
+          "meaning": "giận dữ",
+          "ipa": "/ˈæŋɡri/",
+          "example": "The brave lord felt sad and angry."
+        },
+        {
+          "word": "brave",
+          "meaning": "dũng cảm",
+          "ipa": "/breɪv/",
+          "example": "The brave dragon lord felt angry."
+        },
+        {
+          "word": "power",
+          "meaning": "sức mạnh",
+          "ipa": "/ˈpaʊə(r)/",
+          "example": "He fought with his great power."
+        },
+        {
+          "word": "fear",
+          "meaning": "nỗi sợ",
+          "ipa": "/fɪə(r)/",
+          "example": "The monsters ran away in fear."
+        },
+        {
+          "word": "safe",
+          "meaning": "an toàn",
+          "ipa": "/seɪf/",
+          "example": "The people felt safe and happy."
+        },
+        {
+          "word": "taught",
+          "meaning": "đã dạy",
+          "ipa": "/tɔːt/",
+          "example": "He taught them to grow rice."
+        },
+        {
+          "word": "raise",
+          "meaning": "nuôi",
+          "ipa": "/reɪz/",
+          "example": "He taught them to raise animals."
+        },
+        {
+          "word": "thankful",
+          "meaning": "biết ơn",
+          "ipa": "/ˈθæŋkfl/",
+          "example": "All the people felt very thankful."
+        },
+        {
+          "word": "long ago",
+          "meaning": "ngày xưa",
+          "ipa": "/lɒŋ əˈɡəʊ/",
+          "example": "Long ago, a dragon lord lived."
+        },
+        {
+          "word": "dragon lord",
+          "meaning": "thần rồng",
+          "ipa": "/ˈdræɡən lɔːd/",
+          "example": "The dragon lord lived in the sea."
+        },
+        {
+          "word": "come up to the land",
+          "meaning": "lên đất liền",
+          "ipa": "/kʌm ʌp tuː ðə lænd/",
+          "example": "Sometimes, he came up to the land."
+        },
+        {
+          "word": "run away in fear",
+          "meaning": "sợ hãi bỏ chạy",
+          "ipa": "/rʌn əˈweɪ ɪn fɪə(r)/",
+          "example": "The monsters ran away in fear."
+        },
+        {
+          "word": "grow rice",
+          "meaning": "trồng lúa",
+          "ipa": "/ɡrəʊ raɪs/",
+          "example": "He taught them to grow rice."
+        },
+        {
+          "word": "raise animals",
+          "meaning": "nuôi động vật",
+          "ipa": "/reɪz ˈænɪmlz/",
+          "example": "He also taught them to raise animals."
+        }
+      ]
+    },
+    {
+      "id": "the-legend-of-the-dragon-and-the-fairy-part-2",
+      "kind": "static",
+      "title": "The Legend of the Dragon and the Fairy - Part 2",
+      "langId": "en",
+      "createdAt": 1796702405898,
+      "audioUrl": "lessons/voa/the-legend-of-the-dragon-and-the-fairy-part-2.mp3",
+      "duration": 56.52,
+      "sentences": [
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-2-1",
+          "text": "In the north, a gentle fairy named Au Co lived.",
+          "start": 0.0,
+          "end": 3.25,
+          "subs": {
+            "vi": "Ở phương bắc, có một nàng tiên hiền dịu tên là Âu Cơ."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-2-2",
+          "text": "She lived high in the cold mountains.",
+          "start": 4.35,
+          "end": 6.83,
+          "subs": {
+            "vi": "Nàng sống trên những ngọn núi cao lạnh giá."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-2-3",
+          "text": "One day, she heard about the beautiful land.",
+          "start": 7.93,
+          "end": 10.77,
+          "subs": {
+            "vi": "Một ngày nọ, nàng nghe về vùng đất xinh đẹp."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-2-4",
+          "text": "She wanted to see its sweet flowers.",
+          "start": 11.87,
+          "end": 14.23,
+          "subs": {
+            "vi": "Nàng muốn ngắm những bông hoa thơm ngọt của nơi ấy."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-2-5",
+          "text": "So, she traveled down to the green land.",
+          "start": 15.33,
+          "end": 18.14,
+          "subs": {
+            "vi": "Vì vậy, nàng đi xuống vùng đất xanh tươi."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-2-6",
+          "text": "There, she met the kind dragon lord.",
+          "start": 19.24,
+          "end": 21.53,
+          "subs": {
+            "vi": "Ở đó, nàng gặp vị thần rồng nhân hậu."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-2-7",
+          "text": "They liked each other very much!",
+          "start": 22.63,
+          "end": 24.87,
+          "subs": {
+            "vi": "Họ rất yêu quý nhau!"
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-2-8",
+          "text": "Soon, they fell in love and got married.",
+          "start": 25.97,
+          "end": 28.57,
+          "subs": {
+            "vi": "Chẳng bao lâu, họ yêu nhau và nên vợ nên chồng."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-2-9",
+          "text": "They lived happily in a big palace.",
+          "start": 29.67,
+          "end": 31.98,
+          "subs": {
+            "vi": "Họ sống hạnh phúc trong một cung điện lớn."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-2-10",
+          "text": "After some time, Au Co had a strange bag.",
+          "start": 33.08,
+          "end": 36.25,
+          "subs": {
+            "vi": "Một thời gian sau, Âu Cơ sinh ra một chiếc bọc kỳ lạ."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-2-11",
+          "text": "It was a large bag with one hundred eggs!",
+          "start": 37.35,
+          "end": 40.07,
+          "subs": {
+            "vi": "Đó là một chiếc bọc lớn có một trăm quả trứng!"
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-2-12",
+          "text": "Soon, every egg opened by itself.",
+          "start": 41.17,
+          "end": 43.84,
+          "subs": {
+            "vi": "Chẳng bao lâu, mỗi quả trứng tự nở ra."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-2-13",
+          "text": "Out came one hundred healthy baby boys!",
+          "start": 44.94,
+          "end": 47.64,
+          "subs": {
+            "vi": "Một trăm cậu bé khỏe mạnh chui ra!"
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-2-14",
+          "text": "The boys grew up fast and were handsome.",
+          "start": 48.74,
+          "end": 51.43,
+          "subs": {
+            "vi": "Các cậu bé lớn nhanh và rất khôi ngô."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-2-15",
+          "text": "Their parents felt amazed and very proud.",
+          "start": 52.53,
+          "end": 55.42,
+          "subs": {
+            "vi": "Cha mẹ cảm thấy ngạc nhiên và rất tự hào."
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Story",
+      "vocab": [
+        {
+          "word": "gentle",
+          "meaning": "hiền dịu",
+          "ipa": "/ˈdʒentl/",
+          "example": "A gentle fairy lived in the north."
+        },
+        {
+          "word": "fairy",
+          "meaning": "nàng tiên",
+          "ipa": "/ˈfeəri/",
+          "example": "The fairy named Au Co lived there."
+        },
+        {
+          "word": "mountain",
+          "meaning": "ngọn núi",
+          "ipa": "/ˈmaʊntn/",
+          "example": "She lived in the cold mountains."
+        },
+        {
+          "word": "beautiful",
+          "meaning": "xinh đẹp",
+          "ipa": "/ˈbjuːtɪfl/",
+          "example": "She heard about the beautiful land."
+        },
+        {
+          "word": "sweet",
+          "meaning": "thơm ngọt",
+          "ipa": "/swiːt/",
+          "example": "She wanted to see sweet flowers."
+        },
+        {
+          "word": "flower",
+          "meaning": "bông hoa",
+          "ipa": "/ˈflaʊə(r)/",
+          "example": "The land had many sweet flowers."
+        },
+        {
+          "word": "travel",
+          "meaning": "đi xa, du hành",
+          "ipa": "/ˈtrævl/",
+          "example": "She traveled down to the green land."
+        },
+        {
+          "word": "meet",
+          "meaning": "gặp",
+          "ipa": "/miːt/",
+          "example": "There, she met the dragon lord."
+        },
+        {
+          "word": "palace",
+          "meaning": "cung điện",
+          "ipa": "/ˈpælɪs/",
+          "example": "They lived in a big palace."
+        },
+        {
+          "word": "happily",
+          "meaning": "hạnh phúc",
+          "ipa": "/ˈhæpɪli/",
+          "example": "They lived happily in a palace."
+        },
+        {
+          "word": "strange",
+          "meaning": "kỳ lạ",
+          "ipa": "/streɪndʒ/",
+          "example": "Au Co had a strange bag."
+        },
+        {
+          "word": "bag",
+          "meaning": "cái bọc, cái túi",
+          "ipa": "/bæɡ/",
+          "example": "It was a large bag with eggs."
+        },
+        {
+          "word": "egg",
+          "meaning": "quả trứng",
+          "ipa": "/eɡ/",
+          "example": "Every egg opened by itself."
+        },
+        {
+          "word": "hundred",
+          "meaning": "một trăm",
+          "ipa": "/ˈhʌndrəd/",
+          "example": "The bag had one hundred eggs."
+        },
+        {
+          "word": "open",
+          "meaning": "mở ra, nở ra",
+          "ipa": "/ˈəʊpən/",
+          "example": "Every egg opened by itself."
+        },
+        {
+          "word": "healthy",
+          "meaning": "khỏe mạnh",
+          "ipa": "/ˈhelθi/",
+          "example": "Out came healthy baby boys."
+        },
+        {
+          "word": "handsome",
+          "meaning": "khôi ngô",
+          "ipa": "/ˈhænsəm/",
+          "example": "The boys were tall and handsome."
+        },
+        {
+          "word": "amazed",
+          "meaning": "ngạc nhiên",
+          "ipa": "/əˈmeɪzd/",
+          "example": "Their parents felt amazed and proud."
+        },
+        {
+          "word": "proud",
+          "meaning": "tự hào",
+          "ipa": "/praʊd/",
+          "example": "Their parents felt very proud."
+        },
+        {
+          "word": "parents",
+          "meaning": "cha mẹ",
+          "ipa": "/ˈpeərənts/",
+          "example": "Their parents felt amazed and proud."
+        },
+        {
+          "word": "fall in love",
+          "meaning": "yêu nhau",
+          "ipa": "/fɔːl ɪn lʌv/",
+          "example": "Soon, they fell in love."
+        },
+        {
+          "word": "get married",
+          "meaning": "kết hôn",
+          "ipa": "/ɡet ˈmærid/",
+          "example": "They fell in love and got married."
+        },
+        {
+          "word": "one hundred eggs",
+          "meaning": "một trăm quả trứng",
+          "ipa": "/wʌn ˈhʌndrəd eɡz/",
+          "example": "The bag had one hundred eggs."
+        },
+        {
+          "word": "baby boys",
+          "meaning": "các bé trai",
+          "ipa": "/ˈbeɪbi bɔɪz/",
+          "example": "Out came one hundred baby boys."
+        },
+        {
+          "word": "grow up fast",
+          "meaning": "lớn nhanh",
+          "ipa": "/ɡrəʊ ʌp fɑːst/",
+          "example": "The boys grew up fast."
+        },
+        {
+          "word": "like each other",
+          "meaning": "quý mến nhau",
+          "ipa": "/laɪk iːtʃ ˈʌðə(r)/",
+          "example": "They liked each other very much."
+        }
+      ]
+    },
+    {
+      "id": "the-legend-of-the-dragon-and-the-fairy-part-3",
+      "kind": "static",
+      "title": "The Legend of the Dragon and the Fairy - Part 3",
+      "langId": "en",
+      "createdAt": 1796702483947,
+      "audioUrl": "lessons/voa/the-legend-of-the-dragon-and-the-fairy-part-3.mp3",
+      "duration": 84.864,
+      "sentences": [
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-3-1",
+          "text": "However, the dragon lord loved the water.",
+          "start": 0.0,
+          "end": 3.82,
+          "subs": {
+            "vi": "Tuy nhiên, vị thần rồng yêu dòng nước."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-3-2",
+          "text": "He missed his home in the sea.",
+          "start": 4.92,
+          "end": 7.59,
+          "subs": {
+            "vi": "Ngài nhớ ngôi nhà của mình dưới biển."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-3-3",
+          "text": "Au Co felt lonely and very sad.",
+          "start": 8.69,
+          "end": 12.11,
+          "subs": {
+            "vi": "Âu Cơ cảm thấy cô đơn và rất buồn."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-3-4",
+          "text": "She called her husband back to the land.",
+          "start": 13.21,
+          "end": 16.36,
+          "subs": {
+            "vi": "Nàng gọi chồng trở về đất liền."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-3-5",
+          "text": "He gently said they were very different.",
+          "start": 17.46,
+          "end": 20.78,
+          "subs": {
+            "vi": "Ngài nhẹ nhàng nói họ rất khác nhau."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-3-6",
+          "text": "Living together for a long time is hard.",
+          "start": 21.88,
+          "end": 25.46,
+          "subs": {
+            "vi": "Sống cùng nhau lâu dài thật khó khăn."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-3-7",
+          "text": "So, they made a kind plan together.",
+          "start": 26.56,
+          "end": 29.45,
+          "subs": {
+            "vi": "Vì vậy, họ cùng nhau lập một kế hoạch tốt đẹp."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-3-8",
+          "text": "Each parent took fifty children away.",
+          "start": 30.55,
+          "end": 33.62,
+          "subs": {
+            "vi": "Mỗi người đưa năm mươi người con đi."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-3-9",
+          "text": "The dragon lord led his sons to the sea.",
+          "start": 34.72,
+          "end": 38.33,
+          "subs": {
+            "vi": "Thần rồng dẫn các con trai xuống biển."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-3-10",
+          "text": "Au Co led her sons up the mountains.",
+          "start": 39.43,
+          "end": 42.8,
+          "subs": {
+            "vi": "Âu Cơ dẫn các con trai lên núi cao."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-3-11",
+          "text": "They promised to help each other always!",
+          "start": 43.9,
+          "end": 46.88,
+          "subs": {
+            "vi": "Họ hứa sẽ luôn giúp đỡ lẫn nhau!"
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-3-12",
+          "text": "The oldest son became the first king.",
+          "start": 47.98,
+          "end": 51.25,
+          "subs": {
+            "vi": "Người con cả trở thành vị vua đầu tiên."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-3-13",
+          "text": "He was called King Hung and ruled Van Lang.",
+          "start": 52.35,
+          "end": 56.05,
+          "subs": {
+            "vi": "Ngài được gọi là Hùng Vương và trị vì nước Văn Lang."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-3-14",
+          "text": "What a great beginning for Vietnam!",
+          "start": 57.15,
+          "end": 59.94,
+          "subs": {
+            "vi": "Thật là một khởi đầu tuyệt vời cho nước Việt!"
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-3-15",
+          "text": "Vietnamese people are children of the Dragon and Fairy.",
+          "start": 61.04,
+          "end": 65.8,
+          "subs": {
+            "vi": "Người Việt là con cháu của Rồng và Tiên."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-3-16",
+          "text": "Family love stays strong even when apart.",
+          "start": 66.9,
+          "end": 70.61,
+          "subs": {
+            "vi": "Tình thân vẫn bền chặt dù ở xa nhau."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-3-17",
+          "text": "Always help each other in hard times!",
+          "start": 71.7,
+          "end": 75.12,
+          "subs": {
+            "vi": "Hãy luôn giúp đỡ nhau trong lúc khó khăn!"
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-3-18",
+          "text": "Be proud of your country and its roots.",
+          "start": 76.22,
+          "end": 79.49,
+          "subs": {
+            "vi": "Hãy tự hào về đất nước và cội nguồn của mình."
+          }
+        },
+        {
+          "id": "the-legend-of-the-dragon-and-the-fairy-part-3-19",
+          "text": "Work together to build a peaceful land.",
+          "start": 80.59,
+          "end": 83.77,
+          "subs": {
+            "vi": "Hãy cùng nhau xây dựng một đất nước bình yên."
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Story",
+      "vocab": [
+        {
+          "word": "miss",
+          "meaning": "nhớ",
+          "ipa": "/mɪs/",
+          "example": "He missed his home in the sea."
+        },
+        {
+          "word": "lonely",
+          "meaning": "cô đơn",
+          "ipa": "/ˈləʊnli/",
+          "example": "Au Co felt lonely and sad."
+        },
+        {
+          "word": "husband",
+          "meaning": "chồng",
+          "ipa": "/ˈhʌzbənd/",
+          "example": "She called her husband back."
+        },
+        {
+          "word": "different",
+          "meaning": "khác nhau",
+          "ipa": "/ˈdɪfrənt/",
+          "example": "They were very different from each other."
+        },
+        {
+          "word": "gently",
+          "meaning": "nhẹ nhàng",
+          "ipa": "/ˈdʒentli/",
+          "example": "He gently said they were different."
+        },
+        {
+          "word": "plan",
+          "meaning": "kế hoạch",
+          "ipa": "/plæn/",
+          "example": "They made a kind plan together."
+        },
+        {
+          "word": "fifty",
+          "meaning": "năm mươi",
+          "ipa": "/ˈfɪfti/",
+          "example": "Each parent took fifty children away."
+        },
+        {
+          "word": "lead",
+          "meaning": "dẫn, dẫn dắt",
+          "ipa": "/liːd/",
+          "example": "Au Co led her sons up."
+        },
+        {
+          "word": "promise",
+          "meaning": "hứa",
+          "ipa": "/ˈprɒmɪs/",
+          "example": "They promised to help each other."
+        },
+        {
+          "word": "oldest",
+          "meaning": "lớn tuổi nhất",
+          "ipa": "/ˈəʊldɪst/",
+          "example": "The oldest son became the king."
+        },
+        {
+          "word": "king",
+          "meaning": "vua",
+          "ipa": "/kɪŋ/",
+          "example": "The oldest son became the first king."
+        },
+        {
+          "word": "rule",
+          "meaning": "trị vì",
+          "ipa": "/ruːl/",
+          "example": "He ruled the land of Van Lang."
+        },
+        {
+          "word": "beginning",
+          "meaning": "khởi đầu",
+          "ipa": "/bɪˈɡɪnɪŋ/",
+          "example": "What a great beginning for Vietnam!"
+        },
+        {
+          "word": "apart",
+          "meaning": "xa nhau",
+          "ipa": "/əˈpɑːt/",
+          "example": "Family love stays strong when apart."
+        },
+        {
+          "word": "strong",
+          "meaning": "bền chặt, mạnh mẽ",
+          "ipa": "/strɒŋ/",
+          "example": "Family love stays strong forever."
+        },
+        {
+          "word": "country",
+          "meaning": "đất nước",
+          "ipa": "/ˈkʌntri/",
+          "example": "Be proud of your country."
+        },
+        {
+          "word": "roots",
+          "meaning": "cội nguồn",
+          "ipa": "/ruːts/",
+          "example": "Be proud of your country and roots."
+        },
+        {
+          "word": "peaceful",
+          "meaning": "bình yên",
+          "ipa": "/ˈpiːsfl/",
+          "example": "Work together to build a peaceful land."
+        },
+        {
+          "word": "together",
+          "meaning": "cùng nhau",
+          "ipa": "/təˈɡeðə(r)/",
+          "example": "They made a kind plan together."
+        },
+        {
+          "word": "hard",
+          "meaning": "khó khăn",
+          "ipa": "/hɑːd/",
+          "example": "Living together for long is hard."
+        },
+        {
+          "word": "call back",
+          "meaning": "gọi về",
+          "ipa": "/kɔːl bæk/",
+          "example": "She called her husband back."
+        },
+        {
+          "word": "each other",
+          "meaning": "lẫn nhau",
+          "ipa": "/iːtʃ ˈʌðə(r)/",
+          "example": "They promised to help each other."
+        },
+        {
+          "word": "help each other",
+          "meaning": "giúp đỡ nhau",
+          "ipa": "/help iːtʃ ˈʌðə(r)/",
+          "example": "Always help each other in hard times."
+        },
+        {
+          "word": "the first king",
+          "meaning": "vị vua đầu tiên",
+          "ipa": "/ðə fɜːst kɪŋ/",
+          "example": "The oldest son became the first king."
+        },
+        {
+          "word": "be proud of",
+          "meaning": "tự hào về",
+          "ipa": "/bi praʊd ɒv/",
+          "example": "Be proud of your country and roots."
+        },
+        {
+          "word": "work together",
+          "meaning": "cùng nhau làm việc",
+          "ipa": "/wɜːk təˈɡeðə(r)/",
+          "example": "Work together to build a peaceful land."
+        }
+      ]
     }
   ]
 }
