@@ -2829,6 +2829,966 @@
           "example": "Work together to build a peaceful land."
         }
       ]
+    },
+    {
+      "id": "the-legend-of-sword-lake-part-1",
+      "kind": "static",
+      "title": "The Legend of Sword Lake - Part 1",
+      "langId": "en",
+      "createdAt": 1796724532020,
+      "audioUrl": "lessons/voa/the-legend-of-sword-lake-part-1.mp3",
+      "duration": 64.464,
+      "sentences": [
+        {
+          "id": "the-legend-of-sword-lake-part-1-1",
+          "text": "Long ago, the Ming army invaded our country.",
+          "start": 0.0,
+          "end": 3.73,
+          "subs": {
+            "vi": "Ngày xưa, quân Minh xâm lược đất nước ta."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-1-2",
+          "text": "The cruel soldiers hurt and robbed the people.",
+          "start": 4.83,
+          "end": 8.22,
+          "subs": {
+            "vi": "Những tên lính tàn ác làm hại và cướp bóc dân lành."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-1-3",
+          "text": "How sad and angry the poor people felt!",
+          "start": 9.32,
+          "end": 12.76,
+          "subs": {
+            "vi": "Người dân nghèo khổ buồn và giận biết bao!"
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-1-4",
+          "text": "Le Loi led a brave army against them.",
+          "start": 13.86,
+          "end": 16.77,
+          "subs": {
+            "vi": "Lê Lợi dẫn một đội quân dũng cảm chống lại chúng."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-1-5",
+          "text": "However, his soldiers had weak, simple weapons.",
+          "start": 17.87,
+          "end": 21.55,
+          "subs": {
+            "vi": "Tuy nhiên, binh lính của ông chỉ có vũ khí thô sơ, yếu ớt."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-1-6",
+          "text": "They lost many battles and felt worried.",
+          "start": 22.65,
+          "end": 25.78,
+          "subs": {
+            "vi": "Họ thua nhiều trận và cảm thấy lo lắng."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-1-7",
+          "text": "The Dragon King watched from the sky.",
+          "start": 26.88,
+          "end": 29.72,
+          "subs": {
+            "vi": "Đức Long Quân dõi nhìn từ trên trời."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-1-8",
+          "text": "He saw their great love for the country.",
+          "start": 30.81,
+          "end": 33.56,
+          "subs": {
+            "vi": "Ngài thấy tình yêu nước lớn lao của họ."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-1-9",
+          "text": "So, he decided to lend them a magic sword!",
+          "start": 34.66,
+          "end": 38.19,
+          "subs": {
+            "vi": "Vì vậy, ngài quyết định cho họ mượn một thanh gươm thần!"
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-1-10",
+          "text": "Meanwhile, a fisherman named Le Than went fishing.",
+          "start": 39.29,
+          "end": 42.95,
+          "subs": {
+            "vi": "Trong lúc đó, một người đánh cá tên là Lê Thận đi đánh cá."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-1-11",
+          "text": "He pulled up his net three times.",
+          "start": 44.05,
+          "end": 46.77,
+          "subs": {
+            "vi": "Ông kéo lưới lên ba lần."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-1-12",
+          "text": "Each time, an old blade was inside!",
+          "start": 47.87,
+          "end": 50.97,
+          "subs": {
+            "vi": "Lần nào cũng có một lưỡi gươm cũ trong lưới!"
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-1-13",
+          "text": "Le Than felt confused but kept it at home.",
+          "start": 52.07,
+          "end": 55.44,
+          "subs": {
+            "vi": "Lê Thận thấy bối rối nhưng vẫn mang nó về nhà."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-1-14",
+          "text": "He thought it was just a plain blade.",
+          "start": 56.54,
+          "end": 59.09,
+          "subs": {
+            "vi": "Ông nghĩ đó chỉ là một lưỡi gươm bình thường."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-1-15",
+          "text": "Later, he joined Le Loi's brave army.",
+          "start": 60.19,
+          "end": 63.37,
+          "subs": {
+            "vi": "Sau đó, ông gia nhập đội quân dũng cảm của Lê Lợi."
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Story",
+      "vocab": [
+        {
+          "word": "invade",
+          "meaning": "xâm lược",
+          "ipa": "/ɪnˈveɪd/",
+          "example": "The Ming army invaded our country."
+        },
+        {
+          "word": "army",
+          "meaning": "đội quân",
+          "ipa": "/ˈɑːmi/",
+          "example": "Le Loi led a brave army."
+        },
+        {
+          "word": "cruel",
+          "meaning": "tàn ác",
+          "ipa": "/ˈkruːəl/",
+          "example": "The cruel soldiers hurt the people."
+        },
+        {
+          "word": "rob",
+          "meaning": "cướp bóc",
+          "ipa": "/rɒb/",
+          "example": "The soldiers robbed the poor people."
+        },
+        {
+          "word": "angry",
+          "meaning": "giận dữ",
+          "ipa": "/ˈæŋɡri/",
+          "example": "The poor people felt sad and angry."
+        },
+        {
+          "word": "weak",
+          "meaning": "yếu ớt",
+          "ipa": "/wiːk/",
+          "example": "His soldiers had weak weapons."
+        },
+        {
+          "word": "weapon",
+          "meaning": "vũ khí",
+          "ipa": "/ˈwepən/",
+          "example": "The soldiers had simple weapons."
+        },
+        {
+          "word": "battle",
+          "meaning": "trận đánh",
+          "ipa": "/ˈbætl/",
+          "example": "They lost many battles."
+        },
+        {
+          "word": "worried",
+          "meaning": "lo lắng",
+          "ipa": "/ˈwʌrid/",
+          "example": "The soldiers felt worried after battles."
+        },
+        {
+          "word": "watch",
+          "meaning": "dõi nhìn",
+          "ipa": "/wɒtʃ/",
+          "example": "The Dragon King watched from the sky."
+        },
+        {
+          "word": "lend",
+          "meaning": "cho mượn",
+          "ipa": "/lend/",
+          "example": "He decided to lend them a sword."
+        },
+        {
+          "word": "magic",
+          "meaning": "thần kỳ, phép màu",
+          "ipa": "/ˈmædʒɪk/",
+          "example": "He lent them a magic sword."
+        },
+        {
+          "word": "sword",
+          "meaning": "thanh gươm",
+          "ipa": "/sɔːd/",
+          "example": "The Dragon King lent a sword."
+        },
+        {
+          "word": "fisherman",
+          "meaning": "người đánh cá",
+          "ipa": "/ˈfɪʃəmən/",
+          "example": "A fisherman named Le Than went fishing."
+        },
+        {
+          "word": "net",
+          "meaning": "cái lưới",
+          "ipa": "/net/",
+          "example": "He pulled up his net."
+        },
+        {
+          "word": "blade",
+          "meaning": "lưỡi gươm",
+          "ipa": "/bleɪd/",
+          "example": "An old blade was inside."
+        },
+        {
+          "word": "confused",
+          "meaning": "bối rối",
+          "ipa": "/kənˈfjuːzd/",
+          "example": "Le Than felt confused but kept it."
+        },
+        {
+          "word": "plain",
+          "meaning": "bình thường",
+          "ipa": "/pleɪn/",
+          "example": "He thought it was a plain blade."
+        },
+        {
+          "word": "join",
+          "meaning": "gia nhập",
+          "ipa": "/dʒɔɪn/",
+          "example": "Later, he joined Le Loi's army."
+        },
+        {
+          "word": "country",
+          "meaning": "đất nước",
+          "ipa": "/ˈkʌntri/",
+          "example": "They loved their country very much."
+        },
+        {
+          "word": "long ago",
+          "meaning": "ngày xưa",
+          "ipa": "/lɒŋ əˈɡəʊ/",
+          "example": "Long ago, enemies invaded our country."
+        },
+        {
+          "word": "magic sword",
+          "meaning": "gươm thần",
+          "ipa": "/ˈmædʒɪk sɔːd/",
+          "example": "He decided to lend a magic sword."
+        },
+        {
+          "word": "lead an army",
+          "meaning": "dẫn một đội quân",
+          "ipa": "/liːd ən ˈɑːmi/",
+          "example": "Le Loi led a brave army."
+        },
+        {
+          "word": "pull up a net",
+          "meaning": "kéo lưới lên",
+          "ipa": "/pʊl ʌp ə net/",
+          "example": "He pulled up his net three times."
+        },
+        {
+          "word": "three times",
+          "meaning": "ba lần",
+          "ipa": "/θriː taɪmz/",
+          "example": "He pulled up the net three times."
+        },
+        {
+          "word": "join the army",
+          "meaning": "gia nhập quân đội",
+          "ipa": "/dʒɔɪn ði ˈɑːmi/",
+          "example": "Le Than joined the brave army."
+        }
+      ]
+    },
+    {
+      "id": "the-legend-of-sword-lake-part-2",
+      "kind": "static",
+      "title": "The Legend of Sword Lake - Part 2",
+      "langId": "en",
+      "createdAt": 1796724592458,
+      "audioUrl": "lessons/voa/the-legend-of-sword-lake-part-2.mp3",
+      "duration": 64.056,
+      "sentences": [
+        {
+          "id": "the-legend-of-sword-lake-part-2-1",
+          "text": "One day, Le Loi visited Le Than's house.",
+          "start": 0.0,
+          "end": 3.2,
+          "subs": {
+            "vi": "Một ngày nọ, Lê Lợi đến thăm nhà Lê Thận."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-2-2",
+          "text": "Suddenly, the old blade began to glow!",
+          "start": 4.3,
+          "end": 7.43,
+          "subs": {
+            "vi": "Bỗng nhiên, lưỡi gươm cũ bắt đầu phát sáng!"
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-2-3",
+          "text": "Two special words were carved on it.",
+          "start": 8.53,
+          "end": 11.41,
+          "subs": {
+            "vi": "Hai chữ đặc biệt được khắc trên đó."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-2-4",
+          "text": "Still, nobody thought it was a treasure.",
+          "start": 12.51,
+          "end": 15.33,
+          "subs": {
+            "vi": "Tuy vậy, không ai nghĩ đó là báu vật."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-2-5",
+          "text": "Later, the army lost another big battle.",
+          "start": 16.43,
+          "end": 19.68,
+          "subs": {
+            "vi": "Sau đó, quân đội lại thua một trận lớn."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-2-6",
+          "text": "Enemy soldiers chased Le Loi into the forest.",
+          "start": 20.78,
+          "end": 24.53,
+          "subs": {
+            "vi": "Lính địch đuổi theo Lê Lợi vào rừng."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-2-7",
+          "text": "He ran fast and felt tired and afraid.",
+          "start": 25.63,
+          "end": 29.12,
+          "subs": {
+            "vi": "Ông chạy nhanh, cảm thấy mệt và sợ hãi."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-2-8",
+          "text": "Then, he saw something shiny in a tree!",
+          "start": 30.21,
+          "end": 33.22,
+          "subs": {
+            "vi": "Rồi ông thấy một vật sáng lấp lánh trên cây!"
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-2-9",
+          "text": "It was a beautiful handle with shiny jewels.",
+          "start": 34.32,
+          "end": 37.71,
+          "subs": {
+            "vi": "Đó là một chuôi gươm đẹp nạm ngọc sáng."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-2-10",
+          "text": "Le Loi picked up the handle carefully.",
+          "start": 38.81,
+          "end": 41.61,
+          "subs": {
+            "vi": "Lê Lợi cẩn thận nhặt chuôi gươm lên."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-2-11",
+          "text": "Later, he put the blade and handle together.",
+          "start": 42.7,
+          "end": 46.1,
+          "subs": {
+            "vi": "Sau đó, ông ghép lưỡi gươm với chuôi gươm."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-2-12",
+          "text": "The two parts fit together perfectly!",
+          "start": 47.2,
+          "end": 50.06,
+          "subs": {
+            "vi": "Hai phần vừa khít với nhau hoàn hảo!"
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-2-13",
+          "text": "The sword shone bright and became very sharp.",
+          "start": 51.16,
+          "end": 54.67,
+          "subs": {
+            "vi": "Thanh gươm sáng rực và trở nên rất sắc bén."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-2-14",
+          "text": "Everyone believed it was a gift from heaven.",
+          "start": 55.77,
+          "end": 58.92,
+          "subs": {
+            "vi": "Mọi người tin đó là món quà từ trời."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-2-15",
+          "text": "They felt amazed and full of hope.",
+          "start": 60.02,
+          "end": 62.96,
+          "subs": {
+            "vi": "Họ cảm thấy kinh ngạc và đầy hy vọng."
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Story",
+      "vocab": [
+        {
+          "word": "suddenly",
+          "meaning": "bỗng nhiên",
+          "ipa": "/ˈsʌdənli/",
+          "example": "Suddenly, the old blade began to glow."
+        },
+        {
+          "word": "glow",
+          "meaning": "phát sáng",
+          "ipa": "/ɡləʊ/",
+          "example": "The old blade began to glow."
+        },
+        {
+          "word": "carved",
+          "meaning": "được khắc",
+          "ipa": "/kɑːvd/",
+          "example": "Two words were carved on it."
+        },
+        {
+          "word": "treasure",
+          "meaning": "báu vật",
+          "ipa": "/ˈtreʒə(r)/",
+          "example": "Nobody thought it was a treasure."
+        },
+        {
+          "word": "chase",
+          "meaning": "đuổi theo",
+          "ipa": "/tʃeɪs/",
+          "example": "Enemy soldiers chased Le Loi away."
+        },
+        {
+          "word": "forest",
+          "meaning": "khu rừng",
+          "ipa": "/ˈfɒrɪst/",
+          "example": "Le Loi ran into the forest."
+        },
+        {
+          "word": "afraid",
+          "meaning": "sợ hãi",
+          "ipa": "/əˈfreɪd/",
+          "example": "He felt tired and afraid."
+        },
+        {
+          "word": "tired",
+          "meaning": "mệt mỏi",
+          "ipa": "/ˈtaɪəd/",
+          "example": "Le Loi felt very tired."
+        },
+        {
+          "word": "shiny",
+          "meaning": "sáng lấp lánh",
+          "ipa": "/ˈʃaɪni/",
+          "example": "He saw something shiny in a tree."
+        },
+        {
+          "word": "handle",
+          "meaning": "chuôi gươm, cán",
+          "ipa": "/ˈhændl/",
+          "example": "It was a beautiful sword handle."
+        },
+        {
+          "word": "jewel",
+          "meaning": "viên ngọc",
+          "ipa": "/ˈdʒuːəl/",
+          "example": "The handle had shiny jewels."
+        },
+        {
+          "word": "carefully",
+          "meaning": "một cách cẩn thận",
+          "ipa": "/ˈkeəfəli/",
+          "example": "Le Loi picked it up carefully."
+        },
+        {
+          "word": "together",
+          "meaning": "cùng nhau, ghép lại",
+          "ipa": "/təˈɡeðə(r)/",
+          "example": "He put the two parts together."
+        },
+        {
+          "word": "perfectly",
+          "meaning": "một cách hoàn hảo",
+          "ipa": "/ˈpɜːfɪktli/",
+          "example": "The two parts fit together perfectly."
+        },
+        {
+          "word": "sharp",
+          "meaning": "sắc bén",
+          "ipa": "/ʃɑːp/",
+          "example": "The sword became very sharp."
+        },
+        {
+          "word": "believe",
+          "meaning": "tin",
+          "ipa": "/bɪˈliːv/",
+          "example": "Everyone believed it was a gift."
+        },
+        {
+          "word": "gift",
+          "meaning": "món quà",
+          "ipa": "/ɡɪft/",
+          "example": "It was a gift from heaven."
+        },
+        {
+          "word": "heaven",
+          "meaning": "trời",
+          "ipa": "/ˈhevn/",
+          "example": "The sword was from heaven."
+        },
+        {
+          "word": "amazed",
+          "meaning": "kinh ngạc",
+          "ipa": "/əˈmeɪzd/",
+          "example": "They felt amazed and full of hope."
+        },
+        {
+          "word": "hope",
+          "meaning": "hy vọng",
+          "ipa": "/həʊp/",
+          "example": "The soldiers felt full of hope."
+        },
+        {
+          "word": "begin to glow",
+          "meaning": "bắt đầu phát sáng",
+          "ipa": "/bɪˈɡɪn tuː ɡləʊ/",
+          "example": "The old blade began to glow."
+        },
+        {
+          "word": "chase into the forest",
+          "meaning": "đuổi vào rừng",
+          "ipa": "/tʃeɪs ˈɪntuː ðə ˈfɒrɪst/",
+          "example": "Soldiers chased Le Loi into the forest."
+        },
+        {
+          "word": "pick up",
+          "meaning": "nhặt lên",
+          "ipa": "/pɪk ʌp/",
+          "example": "Le Loi picked up the handle."
+        },
+        {
+          "word": "put together",
+          "meaning": "ghép lại",
+          "ipa": "/pʊt təˈɡeðə(r)/",
+          "example": "He put the blade and handle together."
+        },
+        {
+          "word": "fit together",
+          "meaning": "vừa khít",
+          "ipa": "/fɪt təˈɡeðə(r)/",
+          "example": "The two parts fit together perfectly."
+        },
+        {
+          "word": "a gift from heaven",
+          "meaning": "món quà từ trời",
+          "ipa": "/ə ɡɪft frɒm ˈhevn/",
+          "example": "Everyone believed it was a gift from heaven."
+        }
+      ]
+    },
+    {
+      "id": "the-legend-of-sword-lake-part-3",
+      "kind": "static",
+      "title": "The Legend of Sword Lake - Part 3",
+      "langId": "en",
+      "createdAt": 1796724628600,
+      "audioUrl": "lessons/voa/the-legend-of-sword-lake-part-3.mp3",
+      "duration": 76.104,
+      "sentences": [
+        {
+          "id": "the-legend-of-sword-lake-part-3-1",
+          "text": "With the magic sword, the army grew strong.",
+          "start": 0.0,
+          "end": 3.27,
+          "subs": {
+            "vi": "Nhờ thanh gươm thần, đội quân trở nên mạnh mẽ."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-3-2",
+          "text": "They won battle after battle bravely.",
+          "start": 4.37,
+          "end": 7.47,
+          "subs": {
+            "vi": "Họ dũng cảm thắng hết trận này đến trận khác."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-3-3",
+          "text": "At last, the Ming army ran back north.",
+          "start": 8.57,
+          "end": 11.65,
+          "subs": {
+            "vi": "Cuối cùng, quân Minh phải rút về phương bắc."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-3-4",
+          "text": "The country was free and peaceful again!",
+          "start": 12.75,
+          "end": 15.88,
+          "subs": {
+            "vi": "Đất nước lại độc lập và bình yên!"
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-3-5",
+          "text": "Le Loi became the wise new king.",
+          "start": 16.98,
+          "end": 19.65,
+          "subs": {
+            "vi": "Lê Lợi trở thành vị vua mới thông thái."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-3-6",
+          "text": "The people cheered and celebrated with joy.",
+          "start": 20.75,
+          "end": 24.19,
+          "subs": {
+            "vi": "Dân chúng reo hò và ăn mừng trong niềm vui."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-3-7",
+          "text": "One year later, the king rode a boat.",
+          "start": 25.29,
+          "end": 28.39,
+          "subs": {
+            "vi": "Một năm sau, nhà vua đi thuyền."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-3-8",
+          "text": "He sailed slowly across a quiet lake.",
+          "start": 29.49,
+          "end": 32.62,
+          "subs": {
+            "vi": "Ngài chèo chậm rãi qua một hồ nước yên tĩnh."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-3-9",
+          "text": "Suddenly, a giant golden turtle appeared!",
+          "start": 33.72,
+          "end": 37.16,
+          "subs": {
+            "vi": "Bỗng nhiên, một con rùa vàng khổng lồ xuất hiện!"
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-3-10",
+          "text": "The Dragon King sent the turtle for the sword.",
+          "start": 38.26,
+          "end": 41.74,
+          "subs": {
+            "vi": "Đức Long Quân sai rùa đến đòi lại thanh gươm."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-3-11",
+          "text": "The grateful king gave the sword back.",
+          "start": 42.84,
+          "end": 45.85,
+          "subs": {
+            "vi": "Nhà vua biết ơn và trả lại thanh gươm."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-3-12",
+          "text": "The sword flew into the turtle's mouth.",
+          "start": 46.95,
+          "end": 49.77,
+          "subs": {
+            "vi": "Thanh gươm bay vào miệng rùa."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-3-13",
+          "text": "Then, the turtle dived deep into the water.",
+          "start": 50.86,
+          "end": 54.3,
+          "subs": {
+            "vi": "Sau đó, rùa lặn sâu xuống nước."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-3-14",
+          "text": "Today, people call that lake Sword Lake.",
+          "start": 55.4,
+          "end": 58.34,
+          "subs": {
+            "vi": "Ngày nay, người ta gọi hồ ấy là Hồ Gươm."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-3-15",
+          "text": "Love for your country gives great strength.",
+          "start": 59.44,
+          "end": 62.61,
+          "subs": {
+            "vi": "Tình yêu đất nước mang lại sức mạnh to lớn."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-3-16",
+          "text": "Use power for peace, not for pride.",
+          "start": 63.71,
+          "end": 66.6,
+          "subs": {
+            "vi": "Hãy dùng sức mạnh để giữ hòa bình, không phải để kiêu ngạo."
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-3-17",
+          "text": "Always return what you borrow with thanks!",
+          "start": 67.7,
+          "end": 70.95,
+          "subs": {
+            "vi": "Hãy luôn trả lại thứ mình mượn kèm lời cảm ơn!"
+          }
+        },
+        {
+          "id": "the-legend-of-sword-lake-part-3-18",
+          "text": "Be brave, but stay kind and wise.",
+          "start": 72.05,
+          "end": 75.01,
+          "subs": {
+            "vi": "Hãy dũng cảm, nhưng luôn tốt bụng và thông thái."
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Story",
+      "vocab": [
+        {
+          "word": "free",
+          "meaning": "tự do, độc lập",
+          "ipa": "/friː/",
+          "example": "The country was free again."
+        },
+        {
+          "word": "peaceful",
+          "meaning": "bình yên",
+          "ipa": "/ˈpiːsfl/",
+          "example": "The country was peaceful again."
+        },
+        {
+          "word": "cheer",
+          "meaning": "reo hò",
+          "ipa": "/tʃɪə(r)/",
+          "example": "The people cheered with joy."
+        },
+        {
+          "word": "celebrate",
+          "meaning": "ăn mừng",
+          "ipa": "/ˈselɪbreɪt/",
+          "example": "The people celebrated with great joy."
+        },
+        {
+          "word": "joy",
+          "meaning": "niềm vui",
+          "ipa": "/dʒɔɪ/",
+          "example": "They celebrated with great joy."
+        },
+        {
+          "word": "sail",
+          "meaning": "đi thuyền",
+          "ipa": "/seɪl/",
+          "example": "The king sailed across the lake."
+        },
+        {
+          "word": "quiet",
+          "meaning": "yên tĩnh",
+          "ipa": "/ˈkwaɪət/",
+          "example": "He sailed across a quiet lake."
+        },
+        {
+          "word": "lake",
+          "meaning": "cái hồ",
+          "ipa": "/leɪk/",
+          "example": "The king rode a boat on the lake."
+        },
+        {
+          "word": "giant",
+          "meaning": "khổng lồ",
+          "ipa": "/ˈdʒaɪənt/",
+          "example": "A giant turtle came out."
+        },
+        {
+          "word": "golden",
+          "meaning": "màu vàng, bằng vàng",
+          "ipa": "/ˈɡəʊldən/",
+          "example": "A golden turtle appeared suddenly."
+        },
+        {
+          "word": "turtle",
+          "meaning": "con rùa",
+          "ipa": "/ˈtɜːtl/",
+          "example": "The turtle came for the sword."
+        },
+        {
+          "word": "appear",
+          "meaning": "xuất hiện",
+          "ipa": "/əˈpɪə(r)/",
+          "example": "A turtle appeared in the lake."
+        },
+        {
+          "word": "grateful",
+          "meaning": "biết ơn",
+          "ipa": "/ˈɡreɪtfl/",
+          "example": "The grateful king gave the sword back."
+        },
+        {
+          "word": "dive",
+          "meaning": "lặn",
+          "ipa": "/daɪv/",
+          "example": "The turtle dived into the water."
+        },
+        {
+          "word": "mouth",
+          "meaning": "cái miệng",
+          "ipa": "/maʊθ/",
+          "example": "The sword flew into its mouth."
+        },
+        {
+          "word": "strength",
+          "meaning": "sức mạnh",
+          "ipa": "/streŋθ/",
+          "example": "Love for country gives great strength."
+        },
+        {
+          "word": "pride",
+          "meaning": "sự kiêu ngạo",
+          "ipa": "/praɪd/",
+          "example": "Use power for peace, not pride."
+        },
+        {
+          "word": "borrow",
+          "meaning": "mượn",
+          "ipa": "/ˈbɒrəʊ/",
+          "example": "Always return what you borrow."
+        },
+        {
+          "word": "wise",
+          "meaning": "thông thái",
+          "ipa": "/waɪz/",
+          "example": "Le Loi became a wise king."
+        },
+        {
+          "word": "return",
+          "meaning": "trả lại",
+          "ipa": "/rɪˈtɜːn/",
+          "example": "Always return what you borrow."
+        },
+        {
+          "word": "at last",
+          "meaning": "cuối cùng",
+          "ipa": "/æt lɑːst/",
+          "example": "At last, the Ming army left."
+        },
+        {
+          "word": "battle after battle",
+          "meaning": "hết trận này đến trận khác",
+          "ipa": "/ˈbætl ˈɑːftə(r) ˈbætl/",
+          "example": "They won battle after battle bravely."
+        },
+        {
+          "word": "run back north",
+          "meaning": "chạy về phương bắc",
+          "ipa": "/rʌn bæk nɔːθ/",
+          "example": "The Ming army ran back north."
+        },
+        {
+          "word": "give back",
+          "meaning": "trả lại",
+          "ipa": "/ɡɪv bæk/",
+          "example": "The king gave the sword back."
+        },
+        {
+          "word": "dive deep",
+          "meaning": "lặn sâu",
+          "ipa": "/daɪv diːp/",
+          "example": "The turtle dived deep into water."
+        },
+        {
+          "word": "Sword Lake",
+          "meaning": "Hồ Gươm",
+          "ipa": "/sɔːd leɪk/",
+          "example": "People call that lake Sword Lake."
+        }
+      ]
     }
   ]
 }
