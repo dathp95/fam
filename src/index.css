@@ -537,6 +537,15 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 
 /* Finished sentences, from the first to the one just done; the newest is the brightest and the list stays scrolled to it */
 .practice-en-list { width: 100%; max-height: 100%; overflow-y: auto; display: flex; flex-direction: column; gap: 0.6em; padding: 4px 8px; text-align: center; }
+/* A quiet scrollbar: invisible until the pointer is over the list (or it has focus / is being dragged), then a thin
+   soft thumb; the list scrolls by wheel, touch or drag the whole time. */
+.practice-en-list { scrollbar-width: thin; scrollbar-color: transparent transparent; }
+.practice-en-list:hover, .practice-en-list:focus-within, .practice-en-list:active { scrollbar-color: color-mix(in srgb, var(--ink) 32%, transparent) transparent; }
+@supports not (scrollbar-color: auto) {
+  .practice-en-list::-webkit-scrollbar { width: 6px; }
+  .practice-en-list::-webkit-scrollbar-thumb { background: transparent; border-radius: 3px; }
+  .practice-en-list:hover::-webkit-scrollbar-thumb, .practice-en-list:active::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--ink) 32%, transparent); }
+}
 .practice-en-list p { margin: 0; font-size: 1.05rem; line-height: 1.45; color: var(--muted); opacity: 0.7; }
 .practice-en-list p.last { opacity: 1; font-weight: 600; }
 

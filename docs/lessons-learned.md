@@ -530,3 +530,9 @@ Cách làm và các bẫy gặp phải:
 - **Diễn biến:** mình đã để trống `source.url` của 147 bài ngoài A1 và nới kiểm tra để cho phép url trống. Người dùng nói url là "link ra bài phát mp3", bắt buộc là đúng và không sửa nữa, nên mình hoàn tác (`git revert`): dữ liệu 147 bài và kiểm tra `name/url/license` bắt buộc về như cũ (TS và `process_lesson.py`). Build và test qua sau khi hoàn tác.
 - **Điểm cần nhớ:** theo code, đường dẫn mp3 là `audioUrl` (đó mới là thứ phát âm thanh), còn `source.url` chỉ là trang nguồn hiển thị/ghi công (và là liên kết tham khảo trên thẻ bài khi tên nguồn là "Nguồn tham khảo"). Khi để trống url, cả chín file vẫn nạp đủ bài nên âm thanh không bị ảnh hưởng; nhưng người dùng quyết giữ url bắt buộc thì làm theo, và nếu muốn bỏ link VOA khỏi các bài ngoài A1 thì phải thay bằng một địa chỉ khác (không để trống) hoặc nới lại kiểm tra.
 - **Bài học:** trước khi đổi một trường dữ liệu mà người dùng gọi tên theo ý riêng ("url"), hỏi rõ trường đó dùng để làm gì với họ; mình đã làm luôn rồi mới biết họ hiểu nó là link phát âm thanh.
+
+## Màn viết: thanh cuộn danh sách câu tiếng Anh kín đáo
+
+- **Yêu cầu:** thanh cuộn của danh sách câu đã làm (màn viết) trông thô; muốn không hiện sẵn nhưng khi chạm vào thì vẫn lăn hoặc kéo được.
+- **Cách làm (chỉ CSS, `.practice-en-list`):** `scrollbar-width: thin` với `scrollbar-color` trong suốt; khi rê chuột vào, có tiêu điểm bên trong hoặc đang giữ (`:hover`, `:focus-within`, `:active`) thì thanh hiện mảnh, màu mực nhạt 32%. Có phương án dự phòng `::-webkit-scrollbar` cho trình duyệt chưa hỗ trợ `scrollbar-color`. Danh sách vẫn lăn bằng bánh xe, cảm ứng và kéo mọi lúc; trên điện thoại thanh cuộn hệ điều hành vốn tự ẩn.
+- **Kiểm:** bản build trong Chrome không đầu (535px, màn viết với 20 câu đã làm): chưa rê chuột thì không thấy thanh, rê vào danh sách thì hiện thanh mảnh. Chưa thử Safari, Firefox, iPhone. Lưu ý: Chrome trên máy tính vẫn vẽ hai mũi tên nhỏ ở hai đầu thanh khi nó hiện.
