@@ -295,8 +295,10 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       if (!next) return
       const ready = prefetched.current?.id === next.id ? prefetched.current.source : null
       prefetched.current = null
-      // Screen off: start the next lesson's audio right now, inside the "ended" event (see handOff).
-      if (inBackground()) {
+      // Start the next lesson's audio right now, inside the "ended" event (see handOff), unless a caption has to come first
+      // (cinema, not in the background). Not only when the page reports itself hidden: iOS can keep saying "visible" for a
+      // locked screen while audio plays, and then anything that waits (a timer, a caption) never runs.
+      if (inBackground() || !captioned) {
         if (ready) handOff(ready)
         else if (next.kind === 'static') handOff(assetUrl(next.audioUrl))
       }
@@ -333,14 +335,10 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     const endLesson = () => {
       const step = afterEnd(queue.length, pos, repeat)
       if (step.kind === 'stop') return
-      // Let the learner enjoy the celebration first; the effect below carries on when it is gone. A listen counted
-      // a moment ago has its card on the way even if `celebrating` is not true yet: wait for the next render too.
-      // With the screen off nobody sees the card, and a page that is not playing is suspended by iOS within seconds:
-      // carry on at once, or the next lesson never starts.
-      if (!inBackground() && (celebrating || finished.current)) {
-        pendingStep.current = step
-        setRenders((n) => n + 1)
-      } else run(step)
+      // Carry on at once, even while the "well done" card is showing (it floats over the screen): a page that is not
+      // playing is suspended by iOS within seconds of the screen going off, and iOS does not always say the page is hidden
+      // then, so waiting for the card to go (a timer) could leave the list stopped after its first lesson.
+      run(step)
     }
     queueHandlers.current = {
       // The audio reached its end. In shadow mode the last sentence still gets its pause first.
