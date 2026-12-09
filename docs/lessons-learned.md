@@ -558,3 +558,9 @@ Cách làm và các bẫy gặp phải:
 - **Cách sửa:** hết bài thì sang bài kế **ngay**, không chờ thẻ chúc mừng (thẻ nổi lên trên và tự tắt), và bài kế được bắt đầu ngay trong sự kiện kết thúc (`handOff`) dù trang báo hiện hay ẩn; chỉ khi cinema cần hiện tiêu đề trước thì mới chờ. Chế độ shadow vẫn có khoảng dừng để nói theo (chưa đổi).
 - **Quy tắc:** đừng giả định tín hiệu "màn hình tắt" luôn đến. Với luồng nền, đường **mặc định** phải là không chờ gì cả; việc chờ chỉ dành cho phần trang trí và phải là ngoại lệ.
 - **Kiểm:** không giả lập "hidden": 3 lần chuyển bài liền, bài sau phát lại trong vòng 1,5 giây kể từ lúc bài trước hết (trước đây phải chờ thẻ). Chưa thử trên iPhone thật.
+
+## Phụ đề VN của chế độ xem phim dùng màu vàng thương hiệu
+
+- **Yêu cầu:** sub VN trong chế độ xem phim bỏ màu xanh lá, dùng màu vàng của FAM.
+- **Cách làm:** `.cinema-sub` đổi từ `--accent` (xanh) sang `--fam-accent` (vàng `#F2A81D` ở nền sáng, `#F5B82E` ở nền tối), chữ đậm hơn một nấc (600) để dễ đọc. Chỉ đổi dòng phụ đề; các chỗ khác của chế độ xem phim giữ nguyên.
+- **Lưu ý:** vàng trên nền kem sáng có độ tương phản thấp (khoảng 1,9:1), trên nền tối thì rõ. Nếu khó đọc ở theme sáng, thử một vàng đậm hơn riêng cho theme sáng.
