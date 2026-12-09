@@ -26,6 +26,14 @@
       "file": "story.json"
     },
     {
+      "name": "AES Automotive",
+      "file": "aes-automotive.json",
+      "lock": {
+        "salt": "662d9f39727a1dad",
+        "hash": "d72baa829ef80ca28a13c176fb2f3fd1af0056db40acc9ce100544ccfc33981c"
+      }
+    },
+    {
       "name": "Podcast",
       "file": "podcast.json"
     },
