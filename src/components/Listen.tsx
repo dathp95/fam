@@ -259,14 +259,48 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     finished.current = false
   }, [current])
 
+  /**
+   * The audio of the lesson that follows, read into memory while this one plays. With the screen off the next lesson must
+   * start inside the "ended" event (see handOff), and a file still to be fetched (or read from storage, for a lesson the
+   * learner added) leaves the page silent long enough for the phone to suspend it: the list then stops after one lesson.
+   */
+  const prefetched = useRef<{ id: string; source: PlaybackSource } | null>(null)
+  const resolveRef = useRef(resolveSource)
+  useEffect(() => {
+    resolveRef.current = resolveSource
+  }, [resolveSource])
+  useEffect(() => {
+    const step = afterEnd(queue.length, pos, repeat)
+    const next = step.kind === 'goto' ? queue[order[step.pos]] : undefined
+    if (!next || prefetched.current?.id === next.id) return
+    prefetched.current = null
+    let stale = false
+    void (async () => {
+      try {
+        const source = next.kind === 'static' ? await (await fetch(assetUrl(next.audioUrl))).blob() : await resolveRef.current(next)
+        if (!stale && source) prefetched.current = { id: next.id, source }
+      } catch {
+        // No luck (offline, a failed read): the next lesson is loaded the usual way when its turn comes.
+      }
+    })()
+    return () => {
+      stale = true
+    }
+  }, [queue, order, pos, repeat])
+
   /** Move to the lesson at `newPos` in the play order and start it. */
   const goToPos = useCallback(
     async (newPos: number, newOrder: number[], captioned = false) => {
       const next = queue[newOrder[newPos]]
       if (!next) return
+      const ready = prefetched.current?.id === next.id ? prefetched.current.source : null
+      prefetched.current = null
       // Screen off: start the next lesson's audio right now, inside the "ended" event (see handOff).
-      if (inBackground() && next.kind === 'static') handOff(assetUrl(next.audioUrl))
-      const src = await resolveSource(next)
+      if (inBackground()) {
+        if (ready) handOff(ready)
+        else if (next.kind === 'static') handOff(assetUrl(next.audioUrl))
+      }
+      const src = ready ?? (await resolveSource(next))
       if (src === undefined) {
         setQueueError(t.listen.openFailed(next.title))
         return

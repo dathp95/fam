@@ -45,8 +45,8 @@ export function useListenPlayer(source: PlaybackSource, { rate, startAt, autoPla
   const pendingSeek = useRef<number | null>(null)
   const played = useRef(false)
   const shownRef = useRef(-1)
-  /** The URL of a next lesson that handOff() already put in the element, until the source effect catches up. */
-  const handedOff = useRef<string | null>(null)
+  /** The next lesson that handOff() already put in the element (and the URL it plays), until the source effect catches up. */
+  const handedOff = useRef<{ source: string | Blob; url: string } | null>(null)
 
   useEffect(() => {
     rateRef.current = rate
@@ -191,8 +191,9 @@ export function useListenPlayer(source: PlaybackSource, { rate, startAt, autoPla
     played.current = false
     sourceRef.current = source
     const isBlob = typeof source !== 'string'
-    const url = isBlob ? URL.createObjectURL(source) : source
-    if (handedOff.current !== null && handedOff.current === url) {
+    const handed = handedOff.current !== null && handedOff.current.source === source ? handedOff.current : null
+    const url = handed ? handed.url : isBlob ? URL.createObjectURL(source) : source
+    if (handed) {
       // handOff() started this audio already (inside the "ended" event): do not load it again, which would
       // restart it. If the metadata arrived before this effect ran, catch up with it.
       handedOff.current = null
@@ -209,6 +210,7 @@ export function useListenPlayer(source: PlaybackSource, { rate, startAt, autoPla
       // The element already plays the next lesson (handOff): leave it alone.
       if (handedOff.current !== null) {
         played.current = false
+        if (isBlob) URL.revokeObjectURL(url) // the element has moved on to the next lesson's URL
         return
       }
       // When the whole screen closes the element effect (declared first) has already saved and cleared the
@@ -223,16 +225,17 @@ export function useListenPlayer(source: PlaybackSource, { rate, startAt, autoPla
   }, [source, attempt])
 
   /**
-   * Start another lesson (a URL) from inside the "ended" event, before React has rendered it. The iPhone
+   * Start another lesson (a URL, or a Blob that is already in memory) from inside the "ended" event, before React has rendered it. The iPhone
    * suspends a page whose audio has stopped, so with the screen off the next lesson must begin in the same
    * breath as the last one ends: a render, then loading, then play() comes too late and the lock screen
    * shows a clock running over silence. The source effect then adopts what is already playing.
    */
-  const handOff = useCallback((url: string) => {
+  const handOff = useCallback((next: string | Blob) => {
     const el = elRef.current
     if (!el) return
-    handedOff.current = url
-    sourceRef.current = url
+    const url = typeof next === 'string' ? next : URL.createObjectURL(next)
+    handedOff.current = { source: next, url }
+    sourceRef.current = next
     startRef.current = 0
     pendingSeek.current = null
     autoPlayRef.current = true
