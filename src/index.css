@@ -406,6 +406,8 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 /* Admin: move a folder up or down */
 .folder-move { display: inline-flex; flex-direction: column; flex: none; }
 .folder-move .fav-mini { height: 20px; }
+.lesson-move { display: inline-flex; flex-direction: column; flex: none; }
+.lesson-move .fav-mini { height: 20px; }
 .folder-move .fav-mini:disabled { opacity: 0.25; cursor: default; }
 
 /* Listening card: the title takes the whole width on top, the details and the buttons sit under it */

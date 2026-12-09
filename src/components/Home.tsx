@@ -64,6 +64,8 @@ interface Props {
   onSetFolderHidden?: (name: string, hidden: boolean) => Promise<string | null>
   /** Admin only: swap the places of two folders in the list. Resolves to an error message, or null when done. */
   onSwapFolders?: (name: string, other: string) => Promise<string | null>
+  /** Admin only: put a lesson at the top or the bottom of its folder. */
+  onMoveStatic?: (lesson: StaticLesson, to: 'top' | 'bottom') => void
   tab: HomeTab
   onTab: (tab: HomeTab) => void
   /** The folder opened from the Menu tab (null = none); kept by the app so that coming back from a lesson returns to it. */
@@ -96,6 +98,7 @@ export function Home({
   onSetFolderPassword,
   onSetFolderHidden,
   onSwapFolders,
+  onMoveStatic,
   tab: requestedTab,
   onTab,
   folder: folderFilter,
@@ -343,6 +346,7 @@ export function Home({
         offline={downloadStatus([assetUrl(l.audioUrl)], l.title, 16)}
         onEdit={onEditStatic && (() => onEditStatic(l))}
         onDelete={onDeleteStatic && (() => onDeleteStatic(l))}
+        onMove={onMoveStatic && ((to) => onMoveStatic(l, to))}
       />
     )
   // The lesson to continue (missing while the catalog loads).
@@ -915,6 +919,7 @@ function ListenCard({
   vocabRead = false,
   onEdit,
   onDelete,
+  onMove,
   favorite = false,
   onFavorite,
   offline = null,
@@ -939,6 +944,8 @@ function ListenCard({
   vocabRead?: boolean
   onEdit?: () => void
   onDelete?: () => void
+  /** Admin only: put the lesson at the top or the bottom of its folder. */
+  onMove?: (to: 'top' | 'bottom') => void
   favorite?: boolean
   onFavorite?: () => void
   /** Download state of the lesson's audio (download button, progress circle or green circle), before the title, beside the star. */
@@ -1051,6 +1058,16 @@ function ListenCard({
           <button className="btn" onClick={onDelete}>
             Xóa
           </button>
+        )}
+        {onMove && (
+          <span className="lesson-move">
+            <button className="fav-mini" aria-label={`Đưa bài lên đầu thư mục: ${l.title}`} title="Lên đầu thư mục" onClick={() => onMove('top')}>
+              <ChevronIcon size={16} />
+            </button>
+            <button className="fav-mini" aria-label={`Đưa bài xuống cuối thư mục: ${l.title}`} title="Xuống cuối thư mục" onClick={() => onMove('bottom')}>
+              <ChevronIcon size={16} down />
+            </button>
+          </span>
         )}
         {vocab.length > 0 && onVocab && (
           <button

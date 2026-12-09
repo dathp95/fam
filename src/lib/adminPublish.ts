@@ -77,6 +77,27 @@ export async function deleteCatalogLesson(
   }
 }
 
+export type MoveResult = { ok: true } | { ok: false; error: string }
+
+/** Move a lesson to the top or the bottom of its folder (or one step up / down): the dev server runs `process_lesson.py --move-lesson`. Never throws. */
+export async function moveCatalogLesson(
+  id: string,
+  to: 'top' | 'bottom' | 'up' | 'down',
+  fetchFn: typeof fetch = fetch,
+  base: string = import.meta.env.BASE_URL,
+): Promise<MoveResult> {
+  const url = `${base.endsWith('/') ? base : base + '/'}__admin/move-lesson`
+  try {
+    const res = await fetchFn(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id, to }) })
+    const data: unknown = await res.json().catch(() => null)
+    const answer = typeof data === 'object' && data !== null ? (data as { ok?: unknown; error?: unknown }) : {}
+    if (res.ok && answer.ok === true) return { ok: true }
+    return { ok: false, error: typeof answer.error === 'string' && answer.error ? answer.error : `Không đổi được chỗ của bài (HTTP ${res.status}).` }
+  } catch {
+    return { ok: false, error: 'Không gọi được máy chủ dev. Hãy chạy bằng npm run dev (không phải bản build).' }
+  }
+}
+
 export type UploadResult = { ok: true } | { ok: false; error: string }
 
 /** Send the lesson's audio to the dev server, which saves it as inbox/lessons/<id>.mp3. Never throws. */

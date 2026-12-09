@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest'
-import { deleteCatalogLesson, publishLesson, uploadLessonAudio, setFolderPassword } from './adminPublish.ts'
+import { deleteCatalogLesson, moveCatalogLesson, publishLesson, uploadLessonAudio, setFolderPassword } from './adminPublish.ts'
 import type { StaticLesson } from './types.ts'
 
 const lesson: StaticLesson = {
@@ -74,6 +74,20 @@ describe('publishLesson', () => {
   it('does not report success for an ok answer without an id', async () => {
     const r = await publishLesson(lesson, false, reply(200, { ok: true }) as unknown as typeof fetch, '/')
     expect(r.ok).toBe(false)
+  })
+})
+
+describe('moveCatalogLesson', () => {
+  it('POSTs {id, to} to <base>__admin/move-lesson', async () => {
+    const fetchFn = reply(200, { ok: true, id: 'a-1', action: 'moved' })
+    expect(await moveCatalogLesson('a-1', 'top', fetchFn as unknown as typeof fetch, '/fam')).toEqual({ ok: true })
+    const [url, init] = fetchFn.mock.calls[0] as unknown as [string, RequestInit]
+    expect(url).toBe('/fam/__admin/move-lesson')
+    expect(JSON.parse(init.body as string)).toEqual({ id: 'a-1', to: 'top' })
+  })
+  it('returns the script error and survives a network error', async () => {
+    expect(await moveCatalogLesson('x', 'bottom', reply(400, { ok: false, error: 'Không có bài.' }) as unknown as typeof fetch, '/')).toEqual({ ok: false, error: 'Không có bài.' })
+    expect((await moveCatalogLesson('x', 'up', (() => Promise.reject(new Error('down'))) as unknown as typeof fetch, '/')).ok).toBe(false)
   })
 })
 

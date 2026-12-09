@@ -6,7 +6,9 @@ import {
   MAX_BODY_BYTES,
   parseLastJsonLine,
   deleteArgs,
+  moveArgs,
   parseDeleteBody,
+  parseMoveBody,
   parsePublishBody,
   pythonCandidates,
   scriptArgs,
@@ -127,6 +129,25 @@ describe('adminPublish plugin', () => {
     const plugin = adminPublish()
     expect(plugin.apply).toBe('serve')
     expect(plugin.name).toBe('fam-admin-publish')
+  })
+})
+
+describe('parseMoveBody', () => {
+  const json = 'application/json'
+  it('accepts a safe id and a target', () => {
+    for (const to of ['top', 'bottom', 'up', 'down'] as const) {
+      expect(parseMoveBody(json, JSON.stringify({ id: 'aes-1-1-x', to }))).toEqual({ ok: true, id: 'aes-1-1-x', to })
+    }
+  })
+  it('rejects a wrong type, a bad id, a bad target and odd bodies', () => {
+    expect(parseMoveBody('text/plain', '{}')).toMatchObject({ ok: false, status: 415 })
+    expect(parseMoveBody(json, 'nope')).toMatchObject({ ok: false, status: 400 })
+    expect(parseMoveBody(json, JSON.stringify({ id: '--x', to: 'top' }))).toMatchObject({ ok: false, status: 400 })
+    expect(parseMoveBody(json, JSON.stringify({ id: 'a-1', to: 'middle' }))).toMatchObject({ ok: false, status: 400 })
+    expect(parseMoveBody(json, '[]')).toMatchObject({ ok: false, status: 400 })
+  })
+  it('builds fixed arguments', () => {
+    expect(moveArgs({ command: 'py', prefix: ['-3'] }, 'a-1', 'top')).toEqual(['-3', 'process_lesson.py', '--move-lesson=a-1', '--to=top'])
   })
 })
 

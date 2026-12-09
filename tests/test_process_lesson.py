@@ -1545,6 +1545,64 @@ class DeleteLessonTests(AudioFixture):
         self.assertTrue((self.converted / "voa-l90-a.mp3").exists())
 
 
+class MoveLessonTests(AudioFixture):
+    def setUp(self):
+        super().setUp()
+        lessons = [{"id": f"x-{n}", "title": f"X {n}", "level": "A2", "folder": "AES"} for n in (1, 2, 3, 4)]
+        lessons.insert(2, {"id": "other", "title": "Other", "level": "A2", "folder": "Story"})
+        self.catalog_path.write_text(pl.dump_catalog({"version": 1, "lessons": lessons}), encoding="utf-8")
+
+    def move(self, lesson_id, to, **kw):
+        import contextlib
+        import io
+
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            code = pl.run_move(self.ctx(**kw), lesson_id, to)
+        return code, json.loads(buf.getvalue().strip().splitlines()[-1])
+
+    def ids(self):
+        return [x["id"] for x in self.catalog()["lessons"]]
+
+    def test_to_the_top_and_bottom_of_its_folder_only(self):
+        code, result = self.move("x-3", "top")
+        self.assertEqual((code, result["action"]), (0, "moved"))
+        self.assertEqual(self.ids(), ["x-3", "x-1", "other", "x-2", "x-4"])
+        self.move("x-3", "bottom")
+        self.assertEqual(self.ids(), ["x-1", "x-2", "other", "x-4", "x-3"])
+
+    def test_one_step_up_and_down(self):
+        self.move("x-2", "up")
+        self.assertEqual(self.ids(), ["x-2", "x-1", "other", "x-3", "x-4"])
+        self.move("x-2", "down")
+        self.assertEqual(self.ids(), ["x-1", "x-2", "other", "x-3", "x-4"])
+
+    def test_already_there_changes_nothing(self):
+        before = self.catalog_path.read_bytes()
+        code, result = self.move("x-1", "top")
+        self.assertEqual((code, result["action"]), (0, "unchanged"))
+        self.assertEqual(self.catalog_path.read_bytes(), before)
+
+    def test_orders_are_renumbered_when_the_group_has_them(self):
+        lessons = [{"id": f"y-{n}", "title": f"Y {n}", "level": "A2", "folder": "S", "order": n} for n in (1, 2, 3)]
+        self.catalog_path.write_text(pl.dump_catalog({"version": 1, "lessons": lessons}), encoding="utf-8")
+        self.move("y-3", "top")
+        self.assertEqual([(x["id"], x["order"]) for x in self.catalog()["lessons"]], [("y-3", 1), ("y-1", 2), ("y-2", 3)])
+
+    def test_unknown_and_bad_input_are_errors_and_nothing_is_written(self):
+        before = self.catalog_path.read_bytes()
+        self.assertEqual(self.move("nope", "top")[0], 1)
+        self.assertEqual(self.move("../x", "top")[0], 1)
+        self.assertEqual(self.move("x-2", "sideways")[0], 1)
+        self.assertEqual(self.catalog_path.read_bytes(), before)
+
+    def test_dry_run_writes_nothing(self):
+        before = self.catalog_path.read_bytes()
+        code, result = self.move("x-3", "top", dry_run=True)
+        self.assertEqual((code, result["action"]), (0, "dry"))
+        self.assertEqual(self.catalog_path.read_bytes(), before)
+
+
 class SubsValidationTests(unittest.TestCase):
     def errors(self, **sentence_over):
         lesson = good_lesson()

@@ -1445,6 +1445,53 @@ def delete_lesson(lesson_id: str, ctx: Context) -> dict[str, Any]:
     return {"id": lesson_id, "action": "deleted", "audio": audio_url or ""}
 
 
+MOVE_TARGETS = ("top", "bottom", "up", "down")
+
+
+def move_lesson(lesson_id: str, to: str, ctx: Context) -> dict[str, Any]:
+    """Đổi chỗ một bài trong thư mục của nó: lên đầu, xuống cuối, hoặc một bước lên / xuống.
+
+    Thứ tự hiện trong app là thứ tự trong danh mục, tính trong cùng thư mục và cùng cấp độ (app gom bài theo cấp độ); nếu
+    nhóm đó có bài mang "order" thì "order" của cả nhóm được đánh lại 1..n theo thứ tự mới (app ưu tiên "order").
+    Trả về {"id", "action": "moved" | "unchanged" | "dry", "folder"}; ném LessonError khi lỗi.
+    """
+    check_id(lesson_id)
+    if to not in MOVE_TARGETS:
+        raise LessonError(f'"to" phải là một trong {", ".join(MOVE_TARGETS)}.')
+    catalog = load_catalog(ctx.catalog_path)
+    lessons = list(catalog["lessons"])
+    at = next((i for i, x in enumerate(lessons) if isinstance(x, dict) and x.get("id") == lesson_id), None)
+    if at is None:
+        raise LessonError(f'Không có bài "{lesson_id}" trong danh mục.')
+    target = lessons[at]
+    folder = folder_of(target)
+    same = [i for i, x in enumerate(lessons) if isinstance(x, dict) and folder_of(x).casefold() == folder.casefold() and x.get("level") == target.get("level")]
+    members = [lessons[i] for i in same]
+    pos = members.index(target)
+    rest = [x for x in members if x is not target]
+    if to == "top":
+        new = [target, *rest]
+    elif to == "bottom":
+        new = [*rest, target]
+    else:
+        k = pos - 1 if to == "up" else pos + 1
+        k = min(max(k, 0), len(members) - 1)
+        new = list(rest)
+        new.insert(k, target)
+    if new == members:
+        return {"id": lesson_id, "action": "unchanged", "folder": folder}
+    if any("order" in x for x in new):
+        new = [{**x, "order": n} for n, x in enumerate(new, 1)]
+    for i, x in zip(same, new):
+        lessons[i] = x
+    if ctx.dry_run:
+        ctx.out(f"[CHẠY THỬ] Chuyển bài {lesson_id} ({to}) trong thư mục {folder} (chưa ghi gì).")
+        return {"id": lesson_id, "action": "dry", "folder": folder}
+    write_catalog(ctx.catalog_path, {**catalog, "lessons": lessons})
+    ctx.out(f"Đã chuyển bài {lesson_id} ({to}) trong thư mục {folder} (bản sao lưu: .bak).")
+    return {"id": lesson_id, "action": "moved", "folder": folder}
+
+
 def lock_hash(salt: str, password: str) -> str:
     """sha256 hex của salt + mật khẩu (UTF-8); giống hashPassword trong src/lib/folders.ts."""
     return hashlib.sha256((salt + password).encode("utf-8")).hexdigest()
@@ -1568,6 +1615,18 @@ def run_delete(ctx: Context, lesson_id: str) -> int:
     return code
 
 
+def run_move(ctx: Context, lesson_id: str, to: str) -> int:
+    """--move-lesson: nhật ký ra ctx.out (stderr); dòng cuối của stdout là JSON kết quả."""
+    try:
+        payload: dict[str, Any] = {"ok": True, **move_lesson(lesson_id, to, ctx)}
+        code = 0
+    except LessonError as e:
+        ctx.out(f"LỖI: {e}")
+        payload, code = {"ok": False, "error": str(e)}, 1
+    print(json.dumps(payload, ensure_ascii=True), flush=True)
+    return code
+
+
 NEXT_STEPS = "Nghe thử từng câu; sửa mốc thời gian trong public/lessons/index.json nếu lệch; chạy npm run build và npm test."
 
 
@@ -1626,6 +1685,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--audio-only", action="store_true", help="chỉ chuyển audio inbox/lessons -> public/lessons/voa (không cần .txt)")
     parser.add_argument("--import-json", metavar="FILE", help='nhận một bài đã xuất từ màn Review ("-" = stdin) và thêm vào index.json')
     parser.add_argument("--delete-lesson", metavar="ID", help="bỏ bài có mã này khỏi index.json (mp3 được chuyển vào inbox/lessons/done/, không xóa hẳn)")
+    parser.add_argument("--move-lesson", metavar="ID", help="đổi chỗ bài có mã này trong thư mục của nó (kèm --to top|bottom|up|down)")
+    parser.add_argument("--to", choices=MOVE_TARGETS, help="chỗ đến của --move-lesson")
     parser.add_argument("--set-folder", metavar="FILE", help='đặt/bỏ mật khẩu thư mục từ JSON {"name", "password"} ("-" = stdin; password null = bỏ)')
     parser.add_argument("--split-catalog", action="store_true", help="chuyển danh mục sang dạng mỗi thư mục một file JSON (tên file lấy theo tên thư mục)")
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parent, help=argparse.SUPPRESS)
@@ -1638,10 +1699,13 @@ def main(argv: list[str] | None = None) -> int:
         parser.error("--delete-lesson không dùng cùng --audio-only hoặc --import-json.")
     if args.set_folder is not None and (args.audio_only or args.import_json is not None or args.delete_lesson is not None):
         parser.error("--set-folder không dùng cùng các chế độ khác.")
+    if args.move_lesson is not None and (args.to is None or args.audio_only or args.import_json is not None or args.delete_lesson is not None or args.set_folder is not None):
+        parser.error("--move-lesson cần --to và không dùng cùng các chế độ khác.")
     root: Path = args.root.resolve()
+    moving = args.move_lesson is not None
     deleting = args.delete_lesson is not None
     setting_folder = args.set_folder is not None
-    importing = args.import_json is not None or deleting or setting_folder
+    importing = args.import_json is not None or deleting or setting_folder or moving
     ctx = Context(
         root=root,
         catalog_path=(args.catalog or root / "public" / "lessons" / "index.json").resolve(),
@@ -1659,6 +1723,8 @@ def main(argv: list[str] | None = None) -> int:
         return run_split_catalog(ctx)
     if setting_folder:
         return run_set_folder(ctx, args.set_folder)
+    if moving:
+        return run_move(ctx, args.move_lesson, args.to)
     if deleting:
         return run_delete(ctx, args.delete_lesson)
     if importing:

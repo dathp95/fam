@@ -15,7 +15,7 @@ import { SiteFooter } from './components/SiteFooter.tsx'
 import { TopBar } from './components/TopBar.tsx'
 import { useLang } from './hooks/useLang.ts'
 import { useTheme } from './hooks/useTheme.ts'
-import { deleteCatalogLesson, setFolderHidden, setFolderPassword, swapFolders } from './lib/adminPublish.ts'
+import { deleteCatalogLesson, moveCatalogLesson, setFolderHidden, setFolderPassword, swapFolders } from './lib/adminPublish.ts'
 import { cleanFolderName, folderOf } from './lib/folders.ts'
 import { assetUrl, loadCatalog, type LoadedCatalog } from './lib/catalog.ts'
 import { buildCelebration, type Celebration } from './lib/celebrate.ts'
@@ -254,6 +254,17 @@ File audio được chuyển vào inbox/lessons/done/, file của thư mục đ�
     setCatalog(c)
   }
 
+  /** Admin only: move a catalog lesson to the top or bottom of its folder, then reload the catalog. */
+  async function moveStatic(lesson: StaticLesson, to: 'top' | 'bottom') {
+    setMessage('')
+    const r = await moveCatalogLesson(lesson.id, to)
+    if (!r.ok) {
+      setMessage(r.error)
+      return
+    }
+    setCatalog(await loadCatalog())
+  }
+
   /** Admin only: add a folder (and its password, when given) to index.json, then reload the catalog. Returns an error message or null. */
   async function createFolder(name: string, password: string): Promise<string | null> {
     const clean = cleanFolderName(name)
@@ -397,6 +408,7 @@ File audio được chuyển vào inbox/lessons/done/, file của thư mục đ�
           onCreateFolder={import.meta.env.DEV && hasAdminAccess(window.location.search) ? createFolder : undefined}
           onSetFolderPassword={import.meta.env.DEV && hasAdminParam(window.location.search) ? changeFolderPassword : undefined}
           onSetFolderHidden={import.meta.env.DEV && hasAdminParam(window.location.search) ? changeFolderHidden : undefined}
+          onMoveStatic={import.meta.env.DEV && hasAdminAccess(window.location.search) ? moveStatic : undefined}
           onSwapFolders={import.meta.env.DEV && hasAdminAccess(window.location.search) ? swapFolderPlaces : undefined}
           onDelete={remove}
           onNew={() => setView({ name: 'new' })}

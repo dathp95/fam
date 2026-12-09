@@ -19,6 +19,7 @@ export const PUBLISH_PATH = '/__admin/publish-lesson'
 export const DELETE_PATH = '/__admin/delete-lesson'
 export const AUDIO_PATH = '/__admin/upload-audio'
 export const FOLDER_PATH = '/__admin/set-folder'
+export const MOVE_PATH = '/__admin/move-lesson'
 export const MAX_AUDIO_BYTES = 200 * 1024 * 1024
 export const MAX_BODY_BYTES = 1024 * 1024
 const PYTHON_TIMEOUT_MS = 120_000
@@ -103,6 +104,33 @@ export function parseDeleteBody(contentType: string | undefined, raw: string): D
     return { ok: false, status: 400, error: 'Cần {id} là mã bài hợp lệ (chữ thường, số, dấu gạch ngang).' }
   }
   return { ok: true, id }
+}
+
+export type MoveTarget = 'top' | 'bottom' | 'up' | 'down'
+export type MoveBody = { ok: true; id: string; to: MoveTarget } | { ok: false; status: number; error: string }
+
+/** Validate {id, to}: a safe lesson id and where it goes inside its folder. */
+export function parseMoveBody(contentType: string | undefined, raw: string): MoveBody {
+  if (!/^application\/json\s*(;|$)/i.test(contentType ?? '')) {
+    return { ok: false, status: 415, error: 'Content-Type phải là application/json.' }
+  }
+  if (Buffer.byteLength(raw, 'utf8') > MAX_BODY_BYTES) {
+    return { ok: false, status: 413, error: 'Nội dung quá lớn (tối đa 1 MB).' }
+  }
+  let data: unknown
+  try {
+    data = JSON.parse(raw)
+  } catch {
+    return { ok: false, status: 400, error: 'Nội dung không phải JSON hợp lệ.' }
+  }
+  const rec = typeof data === 'object' && data !== null && !Array.isArray(data) ? (data as Record<string, unknown>) : {}
+  if (typeof rec.id !== 'string' || !SAFE_ID.test(rec.id)) {
+    return { ok: false, status: 400, error: 'Cần {id} là mã bài hợp lệ (chữ thường, số, dấu gạch ngang).' }
+  }
+  if (rec.to !== 'top' && rec.to !== 'bottom' && rec.to !== 'up' && rec.to !== 'down') {
+    return { ok: false, status: 400, error: '"to" phải là top, bottom, up hoặc down.' }
+  }
+  return { ok: true, id: rec.id, to: rec.to }
 }
 
 export type FolderBody =
@@ -204,6 +232,13 @@ export const scriptArgs = (candidate: PythonCommand, force: boolean): string[] =
 
 export const folderArgs = (candidate: PythonCommand): string[] => [...candidate.prefix, 'process_lesson.py', '--set-folder', '-']
 
+export const moveArgs = (candidate: PythonCommand, id: string, to: MoveTarget): string[] => [
+  ...candidate.prefix,
+  'process_lesson.py',
+  `--move-lesson=${id}`,
+  `--to=${to}`,
+]
+
 export const deleteArgs = (candidate: PythonCommand, id: string): string[] => [
   ...candidate.prefix,
   'process_lesson.py',
@@ -298,7 +333,8 @@ export function adminPublish(): Plugin {
         const isDelete = pathname.endsWith(DELETE_PATH)
         const isAudio = pathname.endsWith(AUDIO_PATH)
         const isFolder = pathname.endsWith(FOLDER_PATH)
-        if (!isPublish && !isDelete && !isAudio && !isFolder) return next()
+        const isMove = pathname.endsWith(MOVE_PATH)
+        if (!isPublish && !isDelete && !isAudio && !isFolder && !isMove) return next()
 
         if (!isLoopbackAddress(req.socket.remoteAddress) || !isAllowedOrigin(req.headers.origin, req.headers.host)) {
           return send(res, 403, { ok: false, error: 'Chỉ nhận yêu cầu từ chính máy này.' })
@@ -330,6 +366,10 @@ export function adminPublish(): Plugin {
           if (!parsed.ok) return send(res, parsed.status, { ok: false, error: parsed.error })
           input = JSON.stringify({ name: parsed.name, password: parsed.password, hidden: parsed.hidden, swap_with: parsed.swapWith })
           makeArgs = folderArgs
+        } else if (isMove) {
+          const parsed = parseMoveBody(req.headers['content-type'], body.text)
+          if (!parsed.ok) return send(res, parsed.status, { ok: false, error: parsed.error })
+          makeArgs = (c) => moveArgs(c, parsed.id, parsed.to)
         } else if (isDelete) {
           const parsed = parseDeleteBody(req.headers['content-type'], body.text)
           if (!parsed.ok) return send(res, parsed.status, { ok: false, error: parsed.error })

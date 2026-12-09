@@ -564,3 +564,10 @@ Cách làm và các bẫy gặp phải:
 - **Yêu cầu:** sub VN trong chế độ xem phim bỏ màu xanh lá, dùng màu vàng của FAM.
 - **Cách làm:** `.cinema-sub` đổi từ `--accent` (xanh) sang `--fam-accent` (vàng `#F2A81D` ở nền sáng, `#F5B82E` ở nền tối), chữ đậm hơn một nấc (600) để dễ đọc. Chỉ đổi dòng phụ đề; các chỗ khác của chế độ xem phim giữ nguyên.
 - **Lưu ý:** vàng trên nền kem sáng có độ tương phản thấp (khoảng 1,9:1), trên nền tối thì rõ. Nếu khó đọc ở theme sáng, thử một vàng đậm hơn riêng cho theme sáng.
+
+## Admin: đưa bài lên đầu / xuống cuối thư mục (chỉ `npm run dev` + `?admin=`)
+
+- **Yêu cầu:** bài AES 1.1 nằm cuối thư mục AES Automotive (do thứ tự trong file); cần nút để admin đưa một bài lên đầu hoặc xuống cuối, giống nút lên/xuống của thư mục.
+- **Cách làm:** thứ tự bài trong app là thứ tự trong danh mục (app gom theo cấp độ, rồi theo `order` nếu có). Thêm `process_lesson.py --move-lesson=ID --to=top|bottom|up|down` (hàm `move_lesson`): chỉ đổi chỗ trong cùng thư mục và cùng cấp độ; nếu nhóm có `order` thì đánh lại 1..n theo thứ tự mới (nếu không, `order` cũ sẽ thắng thứ tự mới); ghi qua `write_catalog` như các thao tác khác (có `.bak`). Cầu nối dev `/__admin/move-lesson` (`parseMoveBody`, `moveArgs`), `moveCatalogLesson` ở client, và hai nút mũi tên (lên đầu, xuống cuối) trên thẻ bài của danh sách Nghe, chỉ hiện khi `import.meta.env.DEV && hasAdminAccess`. Bài AES 1.1 đã được đưa lên đầu bằng chính lệnh này.
+- **Quy tắc:** thêm thao tác admin mới thì đi cùng đường cũ (script Python là nơi duy nhất ghi dữ liệu; cầu nối chỉ kiểm tra đầu vào và chạy lệnh cố định), và nghĩ xem thứ tự hiển thị còn do trường nào quyết định (ở đây là `order`) để không bị nó ghi đè.
+- **Kiểm:** 6 test Python (đầu, cuối, một bước, đã ở đúng chỗ, đánh lại `order`, lỗi và chạy thử), test cầu nối và client, 480 test Vitest, 208 test Python; trong trình duyệt với dev server: 8 nút hiện ra, bấm "xuống cuối" rồi "lên đầu" thì danh sách đổi đúng và về như cũ.
