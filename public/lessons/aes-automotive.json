@@ -12543,6 +12543,4841 @@
           "example": "HARA means hazard analysis and risk assessment."
         }
       ]
+    },
+    {
+      "id": "aes-3-4-asil",
+      "kind": "static",
+      "title": "AES 3.4 : ASIL",
+      "langId": "en",
+      "createdAt": 1796824775449,
+      "audioUrl": "lessons/voa/aes-3-4-asil.mp3",
+      "duration": 231.576,
+      "sentences": [
+        {
+          "id": "aes-3-4-asil-1",
+          "text": "In the last lesson, we learned that HARA gives a safety level.",
+          "start": 0.0,
+          "end": 3.7,
+          "subs": {
+            "vi": "Trong bài trước, chúng ta học rằng HARA cho ra một mức an toàn."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-2",
+          "text": "Today we learn this level, called ASIL.",
+          "start": 4.49,
+          "end": 7.06,
+          "subs": {
+            "vi": "Hôm nay chúng ta học mức này, gọi là ASIL."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-3",
+          "text": "ASIL means Automotive Safety Integrity Level.",
+          "start": 7.85,
+          "end": 11.05,
+          "subs": {
+            "vi": "ASIL nghĩa là Automotive Safety Integrity Level, tức mức toàn vẹn an toàn ô tô."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-4",
+          "text": "ISO 26262 asks, how strict must the rules be?",
+          "start": 13.39,
+          "end": 19.06,
+          "subs": {
+            "vi": "ISO 26262 hỏi: các quy tắc phải chặt chẽ đến mức nào?"
+          }
+        },
+        {
+          "id": "aes-3-4-asil-5",
+          "text": "Not every function needs the same effort.",
+          "start": 20.16,
+          "end": 22.9,
+          "subs": {
+            "vi": "Không phải chức năng nào cũng cần cùng một mức nỗ lực."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-6",
+          "text": "A radio fault is not as dangerous as a brake fault.",
+          "start": 23.69,
+          "end": 27.15,
+          "subs": {
+            "vi": "Lỗi radio không nguy hiểm bằng lỗi phanh."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-7",
+          "text": "If all functions had the strictest rules, the cost would be too high.",
+          "start": 27.94,
+          "end": 32.02,
+          "subs": {
+            "vi": "Nếu mọi chức năng có quy tắc chặt nhất, chi phí sẽ quá cao."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-8",
+          "text": "If all functions had weak rules, people could be hurt.",
+          "start": 32.81,
+          "end": 36.17,
+          "subs": {
+            "vi": "Nếu mọi chức năng có quy tắc yếu, con người có thể bị thương."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-9",
+          "text": "So we need levels.",
+          "start": 36.96,
+          "end": 38.72,
+          "subs": {
+            "vi": "Vì vậy chúng ta cần các mức."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-10",
+          "text": "The idea comes from IEC 61508, which uses SIL levels.",
+          "start": 39.5,
+          "end": 45.87,
+          "subs": {
+            "vi": "Ý tưởng này đến từ IEC 61508, chuẩn dùng các mức SIL."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-11",
+          "text": "ISO 26262 made its own levels for cars.",
+          "start": 46.66,
+          "end": 52.04,
+          "subs": {
+            "vi": "ISO 26262 làm các mức riêng cho xe."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-12",
+          "text": "There are five levels.",
+          "start": 52.82,
+          "end": 54.75,
+          "subs": {
+            "vi": "Có 5 mức."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-13",
+          "text": "QM means quality management.",
+          "start": 55.54,
+          "end": 58.01,
+          "subs": {
+            "vi": "QM nghĩa là quản lý chất lượng."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-14",
+          "text": "For QM, normal quality work is enough.",
+          "start": 58.8,
+          "end": 61.69,
+          "subs": {
+            "vi": "Với QM, công việc chất lượng bình thường là đủ."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-15",
+          "text": "Then there are ASIL A, B, C, and D.",
+          "start": 62.47,
+          "end": 65.14,
+          "subs": {
+            "vi": "Sau đó có ASIL A, B, C và D."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-16",
+          "text": "A is the lowest level.",
+          "start": 65.93,
+          "end": 67.85,
+          "subs": {
+            "vi": "A là mức thấp nhất."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-17",
+          "text": "D is the highest level.",
+          "start": 68.64,
+          "end": 70.78,
+          "subs": {
+            "vi": "D là mức cao nhất."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-18",
+          "text": "How do we choose the level?",
+          "start": 73.13,
+          "end": 75.17,
+          "subs": {
+            "vi": "Làm sao chọn mức?"
+          }
+        },
+        {
+          "id": "aes-3-4-asil-19",
+          "text": "In HARA, the team looks at three things.",
+          "start": 76.27,
+          "end": 78.92,
+          "subs": {
+            "vi": "Trong HARA, nhóm xem xét 3 điều."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-20",
+          "text": "The first is severity.",
+          "start": 79.7,
+          "end": 81.82,
+          "subs": {
+            "vi": "Điều đầu tiên là mức nghiêm trọng (severity)."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-21",
+          "text": "It asks, how badly can a person be hurt?",
+          "start": 84.17,
+          "end": 87.17,
+          "subs": {
+            "vi": "Nó hỏi: một người có thể bị thương nặng đến đâu?"
+          }
+        },
+        {
+          "id": "aes-3-4-asil-22",
+          "text": "The second is exposure.",
+          "start": 88.27,
+          "end": 90.37,
+          "subs": {
+            "vi": "Điều thứ hai là mức độ gặp phải (exposure)."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-23",
+          "text": "It asks, how often is the car in this situation?",
+          "start": 92.71,
+          "end": 96.17,
+          "subs": {
+            "vi": "Nó hỏi: xe ở trong tình huống này thường xuyên đến mức nào?"
+          }
+        },
+        {
+          "id": "aes-3-4-asil-24",
+          "text": "The third is controllability.",
+          "start": 97.27,
+          "end": 99.63,
+          "subs": {
+            "vi": "Điều thứ ba là khả năng kiểm soát (controllability)."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-25",
+          "text": "It asks, can the driver control the danger?",
+          "start": 101.98,
+          "end": 105.13,
+          "subs": {
+            "vi": "Nó hỏi: tài xế có kiểm soát được nguy hiểm không?"
+          }
+        },
+        {
+          "id": "aes-3-4-asil-26",
+          "text": "For example, driving fast on a highway is a risky situation.",
+          "start": 106.22,
+          "end": 110.31,
+          "subs": {
+            "vi": "Ví dụ, chạy nhanh trên đường cao tốc là một tình huống rủi ro."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-27",
+          "text": "If the brakes fail there, the injury can be severe, and the driver has little control.",
+          "start": 111.1,
+          "end": 116.17,
+          "subs": {
+            "vi": "Nếu phanh hỏng ở đó, thương tích có thể nặng, và tài xế gần như không kiểm soát được."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-28",
+          "text": "So the level can be high.",
+          "start": 116.95,
+          "end": 118.93,
+          "subs": {
+            "vi": "Vì vậy mức có thể cao."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-29",
+          "text": "If the situation is rare, or the driver can easily control it, the level is lower.",
+          "start": 119.71,
+          "end": 125.07,
+          "subs": {
+            "vi": "Nếu tình huống hiếm, hoặc tài xế dễ kiểm soát, mức sẽ thấp hơn."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-30",
+          "text": "The team puts the three values into a table.",
+          "start": 125.86,
+          "end": 128.67,
+          "subs": {
+            "vi": "Nhóm đưa 3 giá trị vào một bảng."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-31",
+          "text": "The table gives the ASIL for each hazard.",
+          "start": 129.46,
+          "end": 132.1,
+          "subs": {
+            "vi": "Bảng cho ra ASIL cho từng mối nguy."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-32",
+          "text": "The ASIL then goes to the safety goal.",
+          "start": 132.89,
+          "end": 135.39,
+          "subs": {
+            "vi": "ASIL sau đó đi vào mục tiêu an toàn."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-33",
+          "text": "A higher ASIL means more work.",
+          "start": 136.18,
+          "end": 138.53,
+          "subs": {
+            "vi": "ASIL cao hơn nghĩa là nhiều việc hơn."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-34",
+          "text": "The team needs stronger reviews and more tests.",
+          "start": 139.32,
+          "end": 142.25,
+          "subs": {
+            "vi": "Nhóm cần các buổi review mạnh hơn và nhiều test hơn."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-35",
+          "text": "It needs better test coverage and more safety analysis.",
+          "start": 143.04,
+          "end": 146.65,
+          "subs": {
+            "vi": "Nhóm cần độ phủ test tốt hơn và nhiều phân tích an toàn hơn."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-36",
+          "text": "For hardware, it needs strong fault detection.",
+          "start": 147.43,
+          "end": 150.32,
+          "subs": {
+            "vi": "Với phần cứng, cần khả năng phát hiện lỗi mạnh."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-37",
+          "text": "Some checks must be done by people independent from the developer.",
+          "start": 151.1,
+          "end": 155.02,
+          "subs": {
+            "vi": "Một số kiểm tra phải do những người độc lập với người phát triển thực hiện."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-38",
+          "text": "There is also ASIL decomposition.",
+          "start": 155.81,
+          "end": 158.21,
+          "subs": {
+            "vi": "Cũng có việc chia nhỏ ASIL (ASIL decomposition)."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-39",
+          "text": "One high-level requirement can be split between two independent parts.",
+          "start": 159.0,
+          "end": 163.52,
+          "subs": {
+            "vi": "Một yêu cầu cấp cao có thể được chia cho 2 phần độc lập."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-40",
+          "text": "Each part can then have a lower ASIL.",
+          "start": 164.3,
+          "end": 166.85,
+          "subs": {
+            "vi": "Mỗi phần khi đó có thể có ASIL thấp hơn."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-41",
+          "text": "This can reduce cost, but the parts must be truly independent.",
+          "start": 167.64,
+          "end": 171.65,
+          "subs": {
+            "vi": "Cách này có thể giảm chi phí, nhưng các phần phải thật sự độc lập."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-42",
+          "text": "What are the good points?",
+          "start": 174.0,
+          "end": 175.81,
+          "subs": {
+            "vi": "Những điểm mạnh là gì?"
+          }
+        },
+        {
+          "id": "aes-3-4-asil-43",
+          "text": "It puts effort where the risk is highest.",
+          "start": 176.9,
+          "end": 179.48,
+          "subs": {
+            "vi": "Nó đặt nỗ lực vào nơi rủi ro cao nhất."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-44",
+          "text": "It gives a clear and common language for safety.",
+          "start": 180.26,
+          "end": 183.29,
+          "subs": {
+            "vi": "Nó cho một ngôn ngữ chung và rõ ràng về an toàn."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-45",
+          "text": "What are the weak points?",
+          "start": 185.64,
+          "end": 187.49,
+          "subs": {
+            "vi": "Những điểm yếu là gì?"
+          }
+        },
+        {
+          "id": "aes-3-4-asil-46",
+          "text": "The rating needs expert judgment, so two teams may choose different levels.",
+          "start": 188.59,
+          "end": 193.3,
+          "subs": {
+            "vi": "Việc xếp mức cần phán đoán của chuyên gia, nên 2 nhóm có thể chọn mức khác nhau."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-47",
+          "text": "Higher levels are expensive.",
+          "start": 194.09,
+          "end": 196.3,
+          "subs": {
+            "vi": "Các mức cao rất tốn kém."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-48",
+          "text": "ASIL only covers risk from faults, not from attacks.",
+          "start": 197.09,
+          "end": 200.69,
+          "subs": {
+            "vi": "ASIL chỉ xét rủi ro từ lỗi, không xét từ tấn công."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-49",
+          "text": "ASIL is used by carmakers and suppliers.",
+          "start": 201.48,
+          "end": 204.39,
+          "subs": {
+            "vi": "ASIL được các hãng xe và nhà cung cấp dùng."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-50",
+          "text": "Other industries have similar levels.",
+          "start": 205.18,
+          "end": 207.7,
+          "subs": {
+            "vi": "Các ngành khác có các mức tương tự."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-51",
+          "text": "Railways and factories use SIL.",
+          "start": 208.49,
+          "end": 211.23,
+          "subs": {
+            "vi": "Đường sắt và nhà máy dùng SIL."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-52",
+          "text": "Aircraft software uses DAL.",
+          "start": 212.02,
+          "end": 214.66,
+          "subs": {
+            "vi": "Phần mềm máy bay dùng DAL."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-53",
+          "text": "So ASIL fixed the problem of the same strict rules for everything.",
+          "start": 215.45,
+          "end": 219.1,
+          "subs": {
+            "vi": "Vậy ASIL đã sửa vấn đề áp dụng cùng một quy tắc chặt cho mọi thứ."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-54",
+          "text": "But a hacker can attack a car even when there is no fault.",
+          "start": 219.89,
+          "end": 223.4,
+          "subs": {
+            "vi": "Nhưng hacker có thể tấn công xe ngay cả khi không có lỗi."
+          }
+        },
+        {
+          "id": "aes-3-4-asil-55",
+          "text": "In the next lesson, we will learn about ISO/SAE 21434.",
+          "start": 224.18,
+          "end": 230.79,
+          "subs": {
+            "vi": "Trong bài tiếp theo, chúng ta sẽ học về ISO/SAE 21434."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "AES Automotive",
+      "vocab": [
+        {
+          "word": "integrity",
+          "meaning": "sự toàn vẹn",
+          "ipa": "/ɪnˈteɡ.rə.t̬i/",
+          "example": "ASIL means safety integrity level."
+        },
+        {
+          "word": "level",
+          "meaning": "mức",
+          "ipa": "/ˈlev.əl/",
+          "example": "HARA gives a safety level."
+        },
+        {
+          "word": "strict",
+          "meaning": "chặt chẽ",
+          "ipa": "/strɪkt/",
+          "example": "How strict must the rules be?"
+        },
+        {
+          "word": "effort",
+          "meaning": "nỗ lực",
+          "ipa": "/ˈef.ɚt/",
+          "example": "Not every function needs equal effort."
+        },
+        {
+          "word": "function",
+          "meaning": "chức năng",
+          "ipa": "/ˈfʌŋk.ʃən/",
+          "example": "A radio is a low-risk function."
+        },
+        {
+          "word": "cost",
+          "meaning": "chi phí",
+          "ipa": "/kɑːst/",
+          "example": "The cost would be too high."
+        },
+        {
+          "word": "severity",
+          "meaning": "mức nghiêm trọng",
+          "ipa": "/səˈver.ə.t̬i/",
+          "example": "Severity asks how badly people are hurt."
+        },
+        {
+          "word": "exposure",
+          "meaning": "mức độ gặp phải",
+          "ipa": "/ɪkˈspoʊ.ʒɚ/",
+          "example": "Exposure asks how often it happens."
+        },
+        {
+          "word": "controllability",
+          "meaning": "khả năng kiểm soát",
+          "ipa": "/kənˌtroʊ.ləˈbɪl.ə.t̬i/",
+          "example": "Controllability asks about the driver."
+        },
+        {
+          "word": "injury",
+          "meaning": "thương tích",
+          "ipa": "/ˈɪn.dʒɚ.i/",
+          "example": "The injury can be severe."
+        },
+        {
+          "word": "rare",
+          "meaning": "hiếm",
+          "ipa": "/rer/",
+          "example": "The situation is rare."
+        },
+        {
+          "word": "highway",
+          "meaning": "đường cao tốc",
+          "ipa": "/ˈhaɪ.weɪ/",
+          "example": "Driving fast on a highway is risky."
+        },
+        {
+          "word": "table",
+          "meaning": "bảng",
+          "ipa": "/ˈteɪ.bəl/",
+          "example": "The table gives the ASIL."
+        },
+        {
+          "word": "review",
+          "meaning": "buổi xem xét",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Higher ASIL needs stronger reviews."
+        },
+        {
+          "word": "coverage",
+          "meaning": "độ phủ",
+          "ipa": "/ˈkʌv.ɚ.ɪdʒ/",
+          "example": "It needs better test coverage."
+        },
+        {
+          "word": "detection",
+          "meaning": "sự phát hiện",
+          "ipa": "/dɪˈtek.ʃən/",
+          "example": "Hardware needs fault detection."
+        },
+        {
+          "word": "independent",
+          "meaning": "độc lập",
+          "ipa": "/ˌɪn.dɪˈpen.dənt/",
+          "example": "Some checks need independent people."
+        },
+        {
+          "word": "decomposition",
+          "meaning": "sự chia nhỏ",
+          "ipa": "/ˌdiː.kɑːm.pəˈzɪʃ.ən/",
+          "example": "ASIL decomposition splits a requirement."
+        },
+        {
+          "word": "split",
+          "meaning": "chia",
+          "ipa": "/splɪt/",
+          "example": "Split the requirement into two parts."
+        },
+        {
+          "word": "judgment",
+          "meaning": "phán đoán",
+          "ipa": "/ˈdʒʌdʒ.mənt/",
+          "example": "The rating needs expert judgment."
+        },
+        {
+          "word": "expert",
+          "meaning": "chuyên gia",
+          "ipa": "/ˈek.spɝːt/",
+          "example": "An expert chooses the level."
+        },
+        {
+          "word": "attack",
+          "meaning": "tấn công",
+          "ipa": "/əˈtæk/",
+          "example": "ASIL does not cover attacks."
+        },
+        {
+          "word": "hacker",
+          "meaning": "hacker",
+          "ipa": "/ˈhæk.ɚ/",
+          "example": "A hacker can attack a car."
+        },
+        {
+          "word": "factory",
+          "meaning": "nhà máy",
+          "ipa": "/ˈfæk.tɚ.i/",
+          "example": "Factories use SIL."
+        },
+        {
+          "word": "aircraft",
+          "meaning": "máy bay",
+          "ipa": "/ˈer.kræft/",
+          "example": "Aircraft software uses DAL."
+        },
+        {
+          "word": "lowest",
+          "meaning": "thấp nhất",
+          "ipa": "/ˈloʊ.əst/",
+          "example": "A is the lowest level."
+        },
+        {
+          "word": "quality management",
+          "meaning": "quản lý chất lượng",
+          "ipa": "/ˈkwɑː.lə.t̬i ˈmæn.ɪdʒ.mənt/",
+          "example": "QM means quality management."
+        },
+        {
+          "word": "hurt",
+          "meaning": "bị thương",
+          "ipa": "/hɝːt/",
+          "example": "People could be hurt."
+        }
+      ]
+    },
+    {
+      "id": "aes-3-5-iso-sae-21434",
+      "kind": "static",
+      "title": "AES 3.5 : ISO/SAE 21434",
+      "langId": "en",
+      "createdAt": 1796824971246,
+      "audioUrl": "lessons/voa/aes-3-5-iso-sae-21434.mp3",
+      "duration": 251.952,
+      "sentences": [
+        {
+          "id": "aes-3-5-iso-sae-21434-1",
+          "text": "In the last lesson, we learned that ASIL covers risk from faults.",
+          "start": 0.0,
+          "end": 4.37,
+          "subs": {
+            "vi": "Trong bài trước, chúng ta học rằng ASIL xét rủi ro từ lỗi."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-2",
+          "text": "But a car can also be attacked by a hacker.",
+          "start": 5.16,
+          "end": 8.33,
+          "subs": {
+            "vi": "Nhưng một chiếc xe cũng có thể bị hacker tấn công."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-3",
+          "text": "A hacker does not need a fault.",
+          "start": 9.12,
+          "end": 11.5,
+          "subs": {
+            "vi": "Hacker không cần có lỗi."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-4",
+          "text": "He can use a weak point in the software or the network.",
+          "start": 12.29,
+          "end": 16.04,
+          "subs": {
+            "vi": "Anh ta có thể dùng một điểm yếu trong phần mềm hoặc mạng."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-5",
+          "text": "ISO/SAE 21434 is the standard for car cybersecurity.",
+          "start": 16.82,
+          "end": 24.89,
+          "subs": {
+            "vi": "ISO/SAE 21434 là chuẩn cho an ninh mạng của xe."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-6",
+          "text": "Its title is Road vehicles, cybersecurity engineering.",
+          "start": 25.68,
+          "end": 30.08,
+          "subs": {
+            "vi": "Tiêu đề của nó là Phương tiện đường bộ, kỹ thuật an ninh mạng."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-7",
+          "text": "It was published in 2021.",
+          "start": 30.86,
+          "end": 33.77,
+          "subs": {
+            "vi": "Nó được công bố năm 2021."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-8",
+          "text": "ISO and SAE wrote it together.",
+          "start": 34.56,
+          "end": 37.47,
+          "subs": {
+            "vi": "ISO và SAE cùng viết nó."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-9",
+          "text": "Before that, the industry used a guide called SAE J3061.",
+          "start": 38.26,
+          "end": 44.21,
+          "subs": {
+            "vi": "Trước đó, ngành dùng một tài liệu hướng dẫn tên SAE J3061."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-10",
+          "text": "It was a guide, not a full standard.",
+          "start": 45.0,
+          "end": 47.69,
+          "subs": {
+            "vi": "Đó là một hướng dẫn, không phải một chuẩn đầy đủ."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-11",
+          "text": "Cars became connected to the internet, phones, and charging stations.",
+          "start": 48.48,
+          "end": 53.5,
+          "subs": {
+            "vi": "Xe ngày càng kết nối với internet, điện thoại và trạm sạc."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-12",
+          "text": "So the risk of attacks grew.",
+          "start": 54.29,
+          "end": 56.41,
+          "subs": {
+            "vi": "Vì vậy rủi ro bị tấn công tăng lên."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-13",
+          "text": "The industry wanted a common method, like ISO 26262 for safety.",
+          "start": 57.19,
+          "end": 64.57,
+          "subs": {
+            "vi": "Ngành muốn có một phương pháp chung, giống như ISO 26262 cho an toàn."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-14",
+          "text": "The standard covers the whole life of a car.",
+          "start": 65.35,
+          "end": 68.53,
+          "subs": {
+            "vi": "Chuẩn bao gồm toàn bộ vòng đời của xe."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-15",
+          "text": "It starts with concept and development.",
+          "start": 69.31,
+          "end": 72.17,
+          "subs": {
+            "vi": "Nó bắt đầu từ khái niệm và phát triển."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-16",
+          "text": "Then it covers production and operation.",
+          "start": 72.96,
+          "end": 75.92,
+          "subs": {
+            "vi": "Sau đó nó bao gồm sản xuất và vận hành."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-17",
+          "text": "It also covers maintenance and the end of life.",
+          "start": 76.7,
+          "end": 80.26,
+          "subs": {
+            "vi": "Nó cũng bao gồm bảo trì và giai đoạn cuối vòng đời."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-18",
+          "text": "The standard works at two levels.",
+          "start": 81.05,
+          "end": 83.5,
+          "subs": {
+            "vi": "Chuẩn làm việc ở 2 cấp."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-19",
+          "text": "The first level is the company.",
+          "start": 84.29,
+          "end": 86.74,
+          "subs": {
+            "vi": "Cấp thứ nhất là công ty."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-20",
+          "text": "The company needs rules, people, and a management system for cybersecurity.",
+          "start": 87.53,
+          "end": 92.93,
+          "subs": {
+            "vi": "Công ty cần có quy tắc, con người và một hệ thống quản lý cho an ninh mạng."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-21",
+          "text": "The second level is the project.",
+          "start": 93.72,
+          "end": 96.15,
+          "subs": {
+            "vi": "Cấp thứ hai là dự án."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-22",
+          "text": "Each project needs its own cybersecurity work.",
+          "start": 96.94,
+          "end": 100.78,
+          "subs": {
+            "vi": "Mỗi dự án cần công việc an ninh mạng riêng."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-23",
+          "text": "The key method is called TARA.",
+          "start": 101.57,
+          "end": 104.0,
+          "subs": {
+            "vi": "Phương pháp chính gọi là TARA."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-24",
+          "text": "TARA means threat analysis and risk assessment.",
+          "start": 104.78,
+          "end": 108.29,
+          "subs": {
+            "vi": "TARA nghĩa là phân tích mối đe dọa và đánh giá rủi ro."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-25",
+          "text": "It looks like HARA, but for attacks.",
+          "start": 109.08,
+          "end": 111.82,
+          "subs": {
+            "vi": "Nó giống HARA, nhưng dành cho tấn công."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-26",
+          "text": "First, the team lists the assets.",
+          "start": 112.61,
+          "end": 115.04,
+          "subs": {
+            "vi": "Đầu tiên, nhóm liệt kê các tài sản."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-27",
+          "text": "An asset is something that must be protected, such as software, keys, or data.",
+          "start": 115.82,
+          "end": 121.21,
+          "subs": {
+            "vi": "Tài sản là thứ phải được bảo vệ, như phần mềm, khóa hoặc dữ liệu."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-28",
+          "text": "Then the team finds threats, such as unauthorized access or changed software.",
+          "start": 121.99,
+          "end": 127.57,
+          "subs": {
+            "vi": "Sau đó nhóm tìm các mối đe dọa, như truy cập trái phép hoặc phần mềm bị thay đổi."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-29",
+          "text": "Then it checks how bad the damage can be.",
+          "start": 128.35,
+          "end": 131.31,
+          "subs": {
+            "vi": "Sau đó nhóm kiểm tra thiệt hại có thể nặng đến đâu."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-30",
+          "text": "It also checks how easy the attack is.",
+          "start": 132.1,
+          "end": 135.01,
+          "subs": {
+            "vi": "Nhóm cũng kiểm tra cuộc tấn công dễ đến mức nào."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-31",
+          "text": "The result is a risk level.",
+          "start": 135.79,
+          "end": 138.08,
+          "subs": {
+            "vi": "Kết quả là một mức rủi ro."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-32",
+          "text": "Then the team writes cybersecurity goals.",
+          "start": 138.86,
+          "end": 141.92,
+          "subs": {
+            "vi": "Sau đó nhóm viết các mục tiêu an ninh mạng."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-33",
+          "text": "Next come cybersecurity requirements, design, and tests.",
+          "start": 142.7,
+          "end": 147.17,
+          "subs": {
+            "vi": "Tiếp theo là yêu cầu, thiết kế và test về an ninh mạng."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-34",
+          "text": "The team can use methods like penetration testing and fuzz testing.",
+          "start": 147.96,
+          "end": 152.72,
+          "subs": {
+            "vi": "Nhóm có thể dùng các phương pháp như penetration test và fuzz test."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-35",
+          "text": "The standard has a level called CAL.",
+          "start": 153.5,
+          "end": 156.37,
+          "subs": {
+            "vi": "Chuẩn có một mức gọi là CAL."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-36",
+          "text": "CAL means cybersecurity assurance level.",
+          "start": 157.15,
+          "end": 160.81,
+          "subs": {
+            "vi": "CAL nghĩa là mức đảm bảo an ninh mạng."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-37",
+          "text": "It helps to decide how much effort a project needs.",
+          "start": 161.59,
+          "end": 165.34,
+          "subs": {
+            "vi": "Nó giúp quyết định một dự án cần bao nhiêu nỗ lực."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-38",
+          "text": "The standard also talks about suppliers.",
+          "start": 166.13,
+          "end": 169.3,
+          "subs": {
+            "vi": "Chuẩn cũng nói về nhà cung cấp."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-39",
+          "text": "The carmaker and the supplier must agree who does which work.",
+          "start": 170.09,
+          "end": 174.37,
+          "subs": {
+            "vi": "Hãng xe và nhà cung cấp phải thống nhất ai làm việc gì."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-40",
+          "text": "After the car is sold, the work does not stop.",
+          "start": 175.15,
+          "end": 178.66,
+          "subs": {
+            "vi": "Sau khi xe được bán, công việc không dừng lại."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-41",
+          "text": "The team must watch new threats and fix software when needed.",
+          "start": 179.45,
+          "end": 183.65,
+          "subs": {
+            "vi": "Nhóm phải theo dõi các mối đe dọa mới và sửa phần mềm khi cần."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-42",
+          "text": "What are the good points?",
+          "start": 186.0,
+          "end": 187.52,
+          "subs": {
+            "vi": "Những điểm mạnh là gì?"
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-43",
+          "text": "It gives a common language between carmakers and suppliers.",
+          "start": 188.62,
+          "end": 192.77,
+          "subs": {
+            "vi": "Nó cho một ngôn ngữ chung giữa hãng xe và nhà cung cấp."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-44",
+          "text": "It starts security early in the design.",
+          "start": 193.56,
+          "end": 196.61,
+          "subs": {
+            "vi": "Nó đưa an ninh vào ngay từ giai đoạn thiết kế đầu tiên."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-45",
+          "text": "What are the weak points?",
+          "start": 198.96,
+          "end": 200.5,
+          "subs": {
+            "vi": "Những điểm yếu là gì?"
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-46",
+          "text": "It needs a lot of work and documents.",
+          "start": 201.6,
+          "end": 204.49,
+          "subs": {
+            "vi": "Nó cần rất nhiều công việc và tài liệu."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-47",
+          "text": "It is a process standard, so it does not say which technical protection to use.",
+          "start": 205.27,
+          "end": 210.75,
+          "subs": {
+            "vi": "Nó là chuẩn về quy trình, nên không nói dùng biện pháp bảo vệ kỹ thuật nào."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-48",
+          "text": "A good process cannot promise a car without attacks.",
+          "start": 211.54,
+          "end": 215.19,
+          "subs": {
+            "vi": "Một quy trình tốt không thể hứa một chiếc xe không bị tấn công."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-49",
+          "text": "Carmakers and suppliers use this standard.",
+          "start": 215.98,
+          "end": 219.03,
+          "subs": {
+            "vi": "Hãng xe và nhà cung cấp dùng chuẩn này."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-50",
+          "text": "In factories and industry, a similar family is IEC 62443.",
+          "start": 219.82,
+          "end": 227.0,
+          "subs": {
+            "vi": "Trong nhà máy và công nghiệp, một họ chuẩn tương tự là IEC 62443."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-51",
+          "text": "So ISO/SAE 21434 fixed the problem of no common method for car cybersecurity.",
+          "start": 227.78,
+          "end": 237.65,
+          "subs": {
+            "vi": "Vậy ISO/SAE 21434 đã sửa vấn đề không có phương pháp chung cho an ninh mạng xe."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-52",
+          "text": "But a standard is a choice.",
+          "start": 238.44,
+          "end": 240.63,
+          "subs": {
+            "vi": "Nhưng một chuẩn là một lựa chọn."
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-53",
+          "text": "Who forces companies to do it?",
+          "start": 242.98,
+          "end": 245.0,
+          "subs": {
+            "vi": "Ai bắt các công ty phải làm?"
+          }
+        },
+        {
+          "id": "aes-3-5-iso-sae-21434-54",
+          "text": "In the next lesson, we will learn about UN R155.",
+          "start": 246.1,
+          "end": 251.17,
+          "subs": {
+            "vi": "Trong bài tiếp theo, chúng ta sẽ học về UN R155."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "AES Automotive",
+      "vocab": [
+        {
+          "word": "cybersecurity",
+          "meaning": "an ninh mạng",
+          "ipa": "/ˌsaɪ.bɚ.sɪˈkjʊr.ə.t̬i/",
+          "example": "The standard is about cybersecurity."
+        },
+        {
+          "word": "hacker",
+          "meaning": "hacker",
+          "ipa": "/ˈhæk.ɚ/",
+          "example": "A hacker can attack a car."
+        },
+        {
+          "word": "weak point",
+          "meaning": "điểm yếu",
+          "ipa": "/wiːk pɔɪnt/",
+          "example": "He uses a weak point in the software."
+        },
+        {
+          "word": "publish",
+          "meaning": "công bố",
+          "ipa": "/ˈpʌb.lɪʃ/",
+          "example": "It was published in 2021."
+        },
+        {
+          "word": "guide",
+          "meaning": "tài liệu hướng dẫn",
+          "ipa": "/ɡaɪd/",
+          "example": "SAE J3061 was a guide."
+        },
+        {
+          "word": "connected",
+          "meaning": "được kết nối",
+          "ipa": "/kəˈnek.tɪd/",
+          "example": "Cars are connected to the internet."
+        },
+        {
+          "word": "charging station",
+          "meaning": "trạm sạc",
+          "ipa": "/ˈtʃɑːr.dʒɪŋ ˈsteɪ.ʃən/",
+          "example": "Cars connect to charging stations."
+        },
+        {
+          "word": "attack",
+          "meaning": "tấn công",
+          "ipa": "/əˈtæk/",
+          "example": "The risk of attacks grew."
+        },
+        {
+          "word": "life",
+          "meaning": "vòng đời",
+          "ipa": "/laɪf/",
+          "example": "The standard covers the whole life."
+        },
+        {
+          "word": "production",
+          "meaning": "sản xuất",
+          "ipa": "/prəˈdʌk.ʃən/",
+          "example": "Then it covers production."
+        },
+        {
+          "word": "maintenance",
+          "meaning": "bảo trì",
+          "ipa": "/ˈmeɪn.tən.əns/",
+          "example": "It also covers maintenance."
+        },
+        {
+          "word": "management system",
+          "meaning": "hệ thống quản lý",
+          "ipa": "/ˈmæn.ɪdʒ.mənt ˈsɪs.təm/",
+          "example": "The company needs a management system."
+        },
+        {
+          "word": "threat",
+          "meaning": "mối đe dọa",
+          "ipa": "/θret/",
+          "example": "The team finds the threats."
+        },
+        {
+          "word": "asset",
+          "meaning": "tài sản",
+          "ipa": "/ˈæs.et/",
+          "example": "An asset must be protected."
+        },
+        {
+          "word": "unauthorized",
+          "meaning": "trái phép",
+          "ipa": "/ʌnˈɔː.θə.raɪzd/",
+          "example": "Unauthorized access is a threat."
+        },
+        {
+          "word": "damage",
+          "meaning": "thiệt hại",
+          "ipa": "/ˈdæm.ɪdʒ/",
+          "example": "The team checks the damage."
+        },
+        {
+          "word": "risk level",
+          "meaning": "mức rủi ro",
+          "ipa": "/rɪsk ˈlev.əl/",
+          "example": "The result is a risk level."
+        },
+        {
+          "word": "goal",
+          "meaning": "mục tiêu",
+          "ipa": "/ɡoʊl/",
+          "example": "The team writes cybersecurity goals."
+        },
+        {
+          "word": "penetration test",
+          "meaning": "test xâm nhập",
+          "ipa": "/ˌpen.əˈtreɪ.ʃən test/",
+          "example": "They use penetration test."
+        },
+        {
+          "word": "fuzz test",
+          "meaning": "test fuzz",
+          "ipa": "/fʌz test/",
+          "example": "Fuzz test sends strange data."
+        },
+        {
+          "word": "assurance",
+          "meaning": "sự đảm bảo",
+          "ipa": "/əˈʃʊr.əns/",
+          "example": "CAL means assurance level."
+        },
+        {
+          "word": "supplier",
+          "meaning": "nhà cung cấp",
+          "ipa": "/səˈplaɪ.ɚ/",
+          "example": "The supplier shares the work."
+        },
+        {
+          "word": "agree",
+          "meaning": "thống nhất",
+          "ipa": "/əˈɡriː/",
+          "example": "They must agree who does what."
+        },
+        {
+          "word": "watch",
+          "meaning": "theo dõi",
+          "ipa": "/wɑːtʃ/",
+          "example": "The team must watch new threats."
+        },
+        {
+          "word": "promise",
+          "meaning": "hứa, đảm bảo",
+          "ipa": "/ˈprɑː.mɪs/",
+          "example": "A process cannot promise safety."
+        },
+        {
+          "word": "force",
+          "meaning": "bắt buộc",
+          "ipa": "/fɔːrs/",
+          "example": "Who forces companies to do it?"
+        },
+        {
+          "word": "threat analysis and risk assessment",
+          "meaning": "phân tích mối đe dọa và đánh giá rủi ro",
+          "ipa": "/θret əˈnæl.ə.sɪs ənd rɪsk əˈses.mənt/",
+          "example": "TARA means threat analysis and risk assessment."
+        }
+      ]
+    },
+    {
+      "id": "aes-3-6-un-r155",
+      "kind": "static",
+      "title": "AES 3.6 : UN R155",
+      "langId": "en",
+      "createdAt": 1796825173343,
+      "audioUrl": "lessons/voa/aes-3-6-un-r155.mp3",
+      "duration": 246.504,
+      "sentences": [
+        {
+          "id": "aes-3-6-un-r155-1",
+          "text": "In the last lesson, we learned ISO/SAE 21434.",
+          "start": 0.0,
+          "end": 5.86,
+          "subs": {
+            "vi": "Trong bài trước, chúng ta học ISO/SAE 21434."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-2",
+          "text": "It is a good method for car cybersecurity.",
+          "start": 6.65,
+          "end": 9.61,
+          "subs": {
+            "vi": "Nó là một phương pháp tốt cho an ninh mạng xe."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-3",
+          "text": "But a standard is a choice.",
+          "start": 10.39,
+          "end": 12.29,
+          "subs": {
+            "vi": "Nhưng một chuẩn là một lựa chọn."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-4",
+          "text": "A company can follow it or not.",
+          "start": 13.08,
+          "end": 15.29,
+          "subs": {
+            "vi": "Một công ty có thể làm theo hoặc không."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-5",
+          "text": "So who forces carmakers to protect their cars?",
+          "start": 17.64,
+          "end": 21.27,
+          "subs": {
+            "vi": "Vậy ai bắt các hãng xe phải bảo vệ xe của họ?"
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-6",
+          "text": "In many countries, the answer is UN R155.",
+          "start": 22.37,
+          "end": 26.5,
+          "subs": {
+            "vi": "Ở nhiều nước, câu trả lời là UN R155."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-7",
+          "text": "UN R155 is a regulation, not only a standard.",
+          "start": 27.29,
+          "end": 32.02,
+          "subs": {
+            "vi": "UN R155 là một quy định (regulation), không chỉ là một chuẩn."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-8",
+          "text": "Its full name is Cyber security and cyber security management system.",
+          "start": 32.81,
+          "end": 37.52,
+          "subs": {
+            "vi": "Tên đầy đủ của nó là An ninh mạng và hệ thống quản lý an ninh mạng."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-9",
+          "text": "It was made by a United Nations group for vehicle rules, called WP.29.",
+          "start": 38.3,
+          "end": 44.0,
+          "subs": {
+            "vi": "Nó được làm bởi một nhóm của Liên Hợp Quốc về quy tắc xe, gọi là WP.29."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-10",
+          "text": "It was adopted in 2020.",
+          "start": 44.78,
+          "end": 47.26,
+          "subs": {
+            "vi": "Nó được thông qua năm 2020."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-11",
+          "text": "It started to apply in 2021.",
+          "start": 48.05,
+          "end": 51.01,
+          "subs": {
+            "vi": "Nó bắt đầu được áp dụng năm 2021."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-12",
+          "text": "Before that, each country had no common rule for car cybersecurity.",
+          "start": 51.79,
+          "end": 56.41,
+          "subs": {
+            "vi": "Trước đó, mỗi nước không có quy tắc chung cho an ninh mạng xe."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-13",
+          "text": "At the same time, cars were getting more connected.",
+          "start": 57.19,
+          "end": 60.41,
+          "subs": {
+            "vi": "Cùng lúc, xe ngày càng kết nối nhiều hơn."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-14",
+          "text": "Attacks on cars were shown in public.",
+          "start": 61.2,
+          "end": 63.65,
+          "subs": {
+            "vi": "Các vụ tấn công xe đã được trình diễn công khai."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-15",
+          "text": "So regulators decided to act.",
+          "start": 64.44,
+          "end": 66.75,
+          "subs": {
+            "vi": "Vì vậy các cơ quan quản lý quyết định hành động."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-16",
+          "text": "The rule works with type approval.",
+          "start": 67.54,
+          "end": 69.63,
+          "subs": {
+            "vi": "Quy định hoạt động cùng với phê duyệt kiểu loại (type approval)."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-17",
+          "text": "Type approval means a car type must get permission before it can be sold.",
+          "start": 70.42,
+          "end": 75.01,
+          "subs": {
+            "vi": "Phê duyệt kiểu loại nghĩa là một kiểu xe phải được cấp phép trước khi được bán."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-18",
+          "text": "Without the permission, the carmaker cannot sell that car.",
+          "start": 75.79,
+          "end": 79.21,
+          "subs": {
+            "vi": "Không có giấy phép, hãng xe không thể bán kiểu xe đó."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-19",
+          "text": "The rule has two main parts.",
+          "start": 79.99,
+          "end": 82.01,
+          "subs": {
+            "vi": "Quy định có 2 phần chính."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-20",
+          "text": "The first part is for the company.",
+          "start": 82.8,
+          "end": 85.04,
+          "subs": {
+            "vi": "Phần thứ nhất dành cho công ty."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-21",
+          "text": "The carmaker must have a cyber security management system, called CSMS.",
+          "start": 85.82,
+          "end": 90.65,
+          "subs": {
+            "vi": "Hãng xe phải có một hệ thống quản lý an ninh mạng, gọi là CSMS."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-22",
+          "text": "An authority checks it, and gives a certificate.",
+          "start": 91.44,
+          "end": 94.33,
+          "subs": {
+            "vi": "Một cơ quan có thẩm quyền kiểm tra nó và cấp chứng chỉ."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-23",
+          "text": "The second part is for the vehicle.",
+          "start": 95.11,
+          "end": 97.42,
+          "subs": {
+            "vi": "Phần thứ hai dành cho xe."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-24",
+          "text": "The car type must also be approved for cybersecurity.",
+          "start": 98.21,
+          "end": 101.91,
+          "subs": {
+            "vi": "Kiểu xe cũng phải được phê duyệt về an ninh mạng."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-25",
+          "text": "The carmaker must show that it found the risks.",
+          "start": 102.7,
+          "end": 105.44,
+          "subs": {
+            "vi": "Hãng xe phải chứng minh rằng đã tìm ra các rủi ro."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-26",
+          "text": "It must show that it has protections for the car.",
+          "start": 106.22,
+          "end": 109.06,
+          "subs": {
+            "vi": "Hãng phải chứng minh rằng đã có các biện pháp bảo vệ cho xe."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-27",
+          "text": "The rule has a list of known threats and ways to reduce them.",
+          "start": 109.85,
+          "end": 113.43,
+          "subs": {
+            "vi": "Quy định có một danh sách các mối đe dọa đã biết và cách giảm chúng."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-28",
+          "text": "Examples are attacks on the backend server, on communication, and on updates.",
+          "start": 114.22,
+          "end": 119.17,
+          "subs": {
+            "vi": "Ví dụ là các tấn công vào máy chủ phía sau, vào giao tiếp và vào các bản cập nhật."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-29",
+          "text": "The carmaker must also watch the car after it is sold.",
+          "start": 119.95,
+          "end": 123.61,
+          "subs": {
+            "vi": "Hãng xe cũng phải theo dõi xe sau khi bán."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-30",
+          "text": "It must detect attacks and respond to them.",
+          "start": 124.39,
+          "end": 127.13,
+          "subs": {
+            "vi": "Hãng phải phát hiện các cuộc tấn công và phản ứng với chúng."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-31",
+          "text": "It must also manage its suppliers.",
+          "start": 127.92,
+          "end": 130.4,
+          "subs": {
+            "vi": "Hãng cũng phải quản lý các nhà cung cấp của mình."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-32",
+          "text": "The rule says what to achieve, not how to do it.",
+          "start": 131.18,
+          "end": 134.09,
+          "subs": {
+            "vi": "Quy định nói phải đạt điều gì, không nói làm bằng cách nào."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-33",
+          "text": "Many companies use ISO/SAE 21434 to show they follow the rule.",
+          "start": 134.88,
+          "end": 142.13,
+          "subs": {
+            "vi": "Nhiều công ty dùng ISO/SAE 21434 để chứng minh họ tuân theo quy định."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-34",
+          "text": "So the standard is the method, and the regulation is the law.",
+          "start": 142.92,
+          "end": 146.79,
+          "subs": {
+            "vi": "Vì vậy chuẩn là phương pháp, còn quy định là luật."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-35",
+          "text": "There is a sister rule called UN R156.",
+          "start": 147.58,
+          "end": 151.33,
+          "subs": {
+            "vi": "Có một quy định chị em tên UN R156."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-36",
+          "text": "It is about software updates.",
+          "start": 152.11,
+          "end": 154.16,
+          "subs": {
+            "vi": "Nó nói về cập nhật phần mềm."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-37",
+          "text": "It asks for a software update management system.",
+          "start": 154.94,
+          "end": 158.02,
+          "subs": {
+            "vi": "Nó yêu cầu một hệ thống quản lý cập nhật phần mềm."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-38",
+          "text": "In the time line, new car types needed approval from July 2022.",
+          "start": 158.81,
+          "end": 163.97,
+          "subs": {
+            "vi": "Về mốc thời gian, các kiểu xe mới cần được phê duyệt từ tháng 7 năm 2022."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-39",
+          "text": "All new cars in these markets needed it from July 2024.",
+          "start": 164.76,
+          "end": 169.49,
+          "subs": {
+            "vi": "Tất cả xe mới ở các thị trường này cần nó từ tháng 7 năm 2024."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-40",
+          "text": "The rule applies in the countries that accept these UN rules.",
+          "start": 170.28,
+          "end": 173.96,
+          "subs": {
+            "vi": "Quy định áp dụng ở các nước chấp nhận các quy tắc UN này."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-41",
+          "text": "Examples are the European Union, Japan, and South Korea.",
+          "start": 174.74,
+          "end": 178.76,
+          "subs": {
+            "vi": "Ví dụ là Liên minh châu Âu, Nhật Bản và Hàn Quốc."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-42",
+          "text": "What are the good points?",
+          "start": 181.1,
+          "end": 182.93,
+          "subs": {
+            "vi": "Những điểm mạnh là gì?"
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-43",
+          "text": "It makes cybersecurity a must, not a choice.",
+          "start": 184.03,
+          "end": 186.97,
+          "subs": {
+            "vi": "Nó biến an ninh mạng thành bắt buộc, không còn là lựa chọn."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-44",
+          "text": "It gives all carmakers the same minimum level.",
+          "start": 187.75,
+          "end": 190.73,
+          "subs": {
+            "vi": "Nó cho tất cả hãng xe cùng một mức tối thiểu."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-45",
+          "text": "It protects drivers and the public.",
+          "start": 191.52,
+          "end": 193.83,
+          "subs": {
+            "vi": "Nó bảo vệ tài xế và cộng đồng."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-46",
+          "text": "What are the weak points?",
+          "start": 196.18,
+          "end": 198.01,
+          "subs": {
+            "vi": "Những điểm yếu là gì?"
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-47",
+          "text": "It is a lot of work for suppliers and small companies.",
+          "start": 199.1,
+          "end": 202.37,
+          "subs": {
+            "vi": "Nó là rất nhiều việc cho nhà cung cấp và các công ty nhỏ."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-48",
+          "text": "It does not tell exactly which technical protection to use.",
+          "start": 203.16,
+          "end": 206.98,
+          "subs": {
+            "vi": "Nó không nói chính xác dùng biện pháp bảo vệ kỹ thuật nào."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-49",
+          "text": "It checks the process and the evidence, so it cannot promise a car is safe from all attacks.",
+          "start": 207.77,
+          "end": 213.39,
+          "subs": {
+            "vi": "Nó kiểm tra quy trình và bằng chứng, nên không thể hứa một chiếc xe an toàn trước mọi cuộc tấn công."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-50",
+          "text": "Canada and the United States do not use this type approval system.",
+          "start": 214.18,
+          "end": 218.43,
+          "subs": {
+            "vi": "Canada và Hoa Kỳ không dùng hệ thống phê duyệt kiểu loại này."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-51",
+          "text": "They have their own rules.",
+          "start": 219.22,
+          "end": 220.93,
+          "subs": {
+            "vi": "Họ có quy tắc riêng."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-52",
+          "text": "But carmakers that sell in many regions often follow R155 for all their cars.",
+          "start": 221.71,
+          "end": 228.05,
+          "subs": {
+            "vi": "Nhưng các hãng xe bán ở nhiều khu vực thường làm theo R155 cho tất cả xe của họ."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-53",
+          "text": "So UN R155 fixed the problem of cybersecurity being only a choice.",
+          "start": 228.84,
+          "end": 234.99,
+          "subs": {
+            "vi": "Vậy UN R155 đã sửa vấn đề an ninh mạng chỉ là một lựa chọn."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-54",
+          "text": "This is the end of group three.",
+          "start": 235.78,
+          "end": 237.8,
+          "subs": {
+            "vi": "Đây là bài cuối của nhóm 3."
+          }
+        },
+        {
+          "id": "aes-3-6-un-r155-55",
+          "text": "In the next group, we will learn about EV charging, starting with SAE J1772.",
+          "start": 238.58,
+          "end": 245.72,
+          "subs": {
+            "vi": "Trong nhóm tiếp theo, chúng ta sẽ học về sạc xe điện, bắt đầu với SAE J1772."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "AES Automotive",
+      "vocab": [
+        {
+          "word": "regulation",
+          "meaning": "quy định",
+          "ipa": "/ˌreɡ.jəˈleɪ.ʃən/",
+          "example": "UN R155 is a regulation."
+        },
+        {
+          "word": "force",
+          "meaning": "bắt buộc",
+          "ipa": "/fɔːrs/",
+          "example": "Who forces carmakers to protect cars?"
+        },
+        {
+          "word": "United Nations",
+          "meaning": "Liên Hợp Quốc",
+          "ipa": "/juːˈnaɪ.t̬ɪd ˈneɪ.ʃənz/",
+          "example": "A United Nations group made it."
+        },
+        {
+          "word": "adopt",
+          "meaning": "thông qua",
+          "ipa": "/əˈdɑːpt/",
+          "example": "It was adopted in 2020."
+        },
+        {
+          "word": "apply",
+          "meaning": "áp dụng",
+          "ipa": "/əˈplaɪ/",
+          "example": "It started to apply in 2021."
+        },
+        {
+          "word": "regulator",
+          "meaning": "cơ quan quản lý",
+          "ipa": "/ˈreɡ.jə.leɪ.t̬ɚ/",
+          "example": "Regulators decided to act."
+        },
+        {
+          "word": "type approval",
+          "meaning": "phê duyệt kiểu loại",
+          "ipa": "/taɪp əˈpruː.vəl/",
+          "example": "Type approval gives permission to sell."
+        },
+        {
+          "word": "permission",
+          "meaning": "giấy phép",
+          "ipa": "/pɚˈmɪʃ.ən/",
+          "example": "A car needs permission to be sold."
+        },
+        {
+          "word": "certificate",
+          "meaning": "chứng chỉ",
+          "ipa": "/sɚˈtɪf.ɪ.kət/",
+          "example": "The authority gives a certificate."
+        },
+        {
+          "word": "authority",
+          "meaning": "cơ quan có thẩm quyền",
+          "ipa": "/əˈθɔːr.ə.t̬i/",
+          "example": "An authority checks the system."
+        },
+        {
+          "word": "protection",
+          "meaning": "biện pháp bảo vệ",
+          "ipa": "/prəˈtek.ʃən/",
+          "example": "The car needs protections."
+        },
+        {
+          "word": "backend",
+          "meaning": "phía sau (máy chủ)",
+          "ipa": "/ˈbæk.end/",
+          "example": "Attacks on the backend server."
+        },
+        {
+          "word": "server",
+          "meaning": "máy chủ",
+          "ipa": "/ˈsɝː.vɚ/",
+          "example": "The server sends updates."
+        },
+        {
+          "word": "update",
+          "meaning": "bản cập nhật",
+          "ipa": "/ˈʌp.deɪt/",
+          "example": "Attacks on updates are a threat."
+        },
+        {
+          "word": "detect",
+          "meaning": "phát hiện",
+          "ipa": "/dɪˈtekt/",
+          "example": "The carmaker must detect attacks."
+        },
+        {
+          "word": "respond",
+          "meaning": "phản ứng",
+          "ipa": "/rɪˈspɑːnd/",
+          "example": "It must respond to them."
+        },
+        {
+          "word": "achieve",
+          "meaning": "đạt được",
+          "ipa": "/əˈtʃiːv/",
+          "example": "The rule says what to achieve."
+        },
+        {
+          "word": "sister",
+          "meaning": "chị em",
+          "ipa": "/ˈsɪs.tɚ/",
+          "example": "R156 is a sister rule."
+        },
+        {
+          "word": "software update",
+          "meaning": "cập nhật phần mềm",
+          "ipa": "/ˈsɔːft.wer ˈʌp.deɪt/",
+          "example": "R156 is about software updates."
+        },
+        {
+          "word": "minimum",
+          "meaning": "tối thiểu",
+          "ipa": "/ˈmɪn.ə.məm/",
+          "example": "It gives the same minimum level."
+        },
+        {
+          "word": "public",
+          "meaning": "cộng đồng",
+          "ipa": "/ˈpʌb.lɪk/",
+          "example": "It protects the public."
+        },
+        {
+          "word": "evidence",
+          "meaning": "bằng chứng",
+          "ipa": "/ˈev.ə.dəns/",
+          "example": "It checks the evidence."
+        },
+        {
+          "word": "region",
+          "meaning": "khu vực",
+          "ipa": "/ˈriː.dʒən/",
+          "example": "Carmakers sell in many regions."
+        },
+        {
+          "word": "market",
+          "meaning": "thị trường",
+          "ipa": "/ˈmɑːr.kɪt/",
+          "example": "New cars in these markets need it."
+        },
+        {
+          "word": "Japan",
+          "meaning": "Nhật Bản",
+          "ipa": "/dʒəˈpæn/",
+          "example": "Japan accepts these UN rules."
+        },
+        {
+          "word": "must",
+          "meaning": "bắt buộc phải",
+          "ipa": "/mʌst/",
+          "example": "Cybersecurity is a must."
+        },
+        {
+          "word": "choice",
+          "meaning": "lựa chọn",
+          "ipa": "/tʃɔɪs/",
+          "example": "A standard is a choice."
+        },
+        {
+          "word": "cyber security management system",
+          "meaning": "hệ thống quản lý an ninh mạng",
+          "ipa": "/ˈsaɪ.bɚ sɪˈkjʊr.ə.t̬i ˈmæn.ɪdʒ.mənt ˈsɪs.təm/",
+          "example": "CSMS means cyber security management system."
+        }
+      ]
+    },
+    {
+      "id": "aes-4-1-sae-j1772",
+      "kind": "static",
+      "title": "AES 4.1 : SAE J1772",
+      "langId": "en",
+      "createdAt": 1796825406498,
+      "audioUrl": "lessons/voa/aes-4-1-sae-j1772.mp3",
+      "duration": 263.04,
+      "sentences": [
+        {
+          "id": "aes-4-1-sae-j1772-1",
+          "text": "In group three, we learned about process, safety, and cybersecurity.",
+          "start": 0.0,
+          "end": 4.9,
+          "subs": {
+            "vi": "Trong nhóm 3, chúng ta đã học về quy trình, an toàn và an ninh mạng."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-2",
+          "text": "Now we start group four, EV charging.",
+          "start": 5.69,
+          "end": 8.98,
+          "subs": {
+            "vi": "Bây giờ chúng ta bắt đầu nhóm 4, sạc xe điện."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-3",
+          "text": "Electric cars from VinFast, BYD, and Tesla all need to charge.",
+          "start": 9.77,
+          "end": 14.86,
+          "subs": {
+            "vi": "Xe điện của VinFast, BYD và Tesla đều cần sạc."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-4",
+          "text": "But they do not always use the same plug.",
+          "start": 15.65,
+          "end": 18.61,
+          "subs": {
+            "vi": "Nhưng chúng không phải lúc nào cũng dùng cùng một loại đầu sạc."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-5",
+          "text": "The plug depends on the car and the region.",
+          "start": 19.39,
+          "end": 22.4,
+          "subs": {
+            "vi": "Đầu sạc phụ thuộc vào xe và khu vực."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-6",
+          "text": "First, we learn SAE J1772.",
+          "start": 23.18,
+          "end": 28.25,
+          "subs": {
+            "vi": "Đầu tiên, chúng ta học SAE J1772."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-7",
+          "text": "It is a standard for AC charging, mainly in North America.",
+          "start": 29.04,
+          "end": 33.77,
+          "subs": {
+            "vi": "Nó là một chuẩn cho sạc AC, chủ yếu ở Bắc Mỹ."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-8",
+          "text": "It was first published in the early two thousands.",
+          "start": 34.56,
+          "end": 37.83,
+          "subs": {
+            "vi": "Nó được công bố lần đầu vào đầu những năm 2000."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-9",
+          "text": "SAE updated it several times.",
+          "start": 38.62,
+          "end": 41.5,
+          "subs": {
+            "vi": "SAE đã cập nhật nó nhiều lần."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-10",
+          "text": "Before that, early electric cars used different plugs.",
+          "start": 42.29,
+          "end": 46.28,
+          "subs": {
+            "vi": "Trước đó, các xe điện đời đầu dùng các đầu sạc khác nhau."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-11",
+          "text": "Drivers could not charge easily at different stations.",
+          "start": 47.06,
+          "end": 50.81,
+          "subs": {
+            "vi": "Tài xế không thể sạc dễ dàng ở các trạm khác nhau."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-12",
+          "text": "So the industry wanted one common plug.",
+          "start": 51.6,
+          "end": 54.68,
+          "subs": {
+            "vi": "Vì vậy ngành muốn có một đầu sạc chung."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-13",
+          "text": "J1772 is also called the Type 1 plug.",
+          "start": 55.46,
+          "end": 60.97,
+          "subs": {
+            "vi": "J1772 còn được gọi là đầu sạc Type 1."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-14",
+          "text": "The plug has five pins.",
+          "start": 61.75,
+          "end": 63.77,
+          "subs": {
+            "vi": "Đầu sạc có 5 chân."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-15",
+          "text": "Two pins carry AC power.",
+          "start": 64.56,
+          "end": 66.99,
+          "subs": {
+            "vi": "2 chân mang điện AC."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-16",
+          "text": "One pin is the ground, for protection.",
+          "start": 67.78,
+          "end": 70.71,
+          "subs": {
+            "vi": "1 chân là dây đất, để bảo vệ."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-17",
+          "text": "Two small pins are for control.",
+          "start": 71.5,
+          "end": 74.05,
+          "subs": {
+            "vi": "2 chân nhỏ dùng để điều khiển."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-18",
+          "text": "They are called the control pilot and the proximity pilot.",
+          "start": 74.83,
+          "end": 78.82,
+          "subs": {
+            "vi": "Chúng gọi là control pilot và proximity pilot."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-19",
+          "text": "The proximity pilot tells the car that the plug is connected.",
+          "start": 79.61,
+          "end": 83.79,
+          "subs": {
+            "vi": "Proximity pilot báo cho xe biết đầu sạc đã được cắm."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-20",
+          "text": "It also helps to stop the car from driving away while it is plugged in.",
+          "start": 84.58,
+          "end": 89.45,
+          "subs": {
+            "vi": "Nó cũng giúp ngăn xe chạy đi khi vẫn đang cắm sạc."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-21",
+          "text": "The control pilot is a signal between the charger and the car.",
+          "start": 90.24,
+          "end": 94.73,
+          "subs": {
+            "vi": "Control pilot là một tín hiệu giữa bộ sạc và xe."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-22",
+          "text": "It uses a square wave at one kilohertz.",
+          "start": 95.52,
+          "end": 98.57,
+          "subs": {
+            "vi": "Nó dùng sóng vuông 1 kHz."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-23",
+          "text": "The width of the pulse tells the car the maximum current.",
+          "start": 99.36,
+          "end": 103.11,
+          "subs": {
+            "vi": "Độ rộng của xung báo cho xe dòng điện tối đa."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-24",
+          "text": "The car sends back its state, such as connected or ready to charge.",
+          "start": 103.9,
+          "end": 108.7,
+          "subs": {
+            "vi": "Xe gửi lại trạng thái của nó, như đã kết nối hoặc sẵn sàng sạc."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-25",
+          "text": "So J1772 has simple communication, but no digital messages.",
+          "start": 109.49,
+          "end": 116.84,
+          "subs": {
+            "vi": "Vì vậy J1772 có giao tiếp đơn giản, nhưng không có bản tin số."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-26",
+          "text": "The charger and the car do a handshake before power starts.",
+          "start": 117.62,
+          "end": 121.85,
+          "subs": {
+            "vi": "Bộ sạc và xe bắt tay với nhau trước khi cấp điện."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-27",
+          "text": "This is a safety step.",
+          "start": 122.64,
+          "end": 124.47,
+          "subs": {
+            "vi": "Đây là một bước an toàn."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-28",
+          "text": "Power starts only when the handshake is correct.",
+          "start": 125.26,
+          "end": 128.55,
+          "subs": {
+            "vi": "Điện chỉ bắt đầu khi bắt tay đúng."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-29",
+          "text": "There are two main AC levels.",
+          "start": 129.34,
+          "end": 131.77,
+          "subs": {
+            "vi": "Có 2 mức AC chính."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-30",
+          "text": "Level one uses one hundred twenty volts, mostly at home.",
+          "start": 132.55,
+          "end": 136.97,
+          "subs": {
+            "vi": "Mức 1 dùng 120 V, chủ yếu ở nhà."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-31",
+          "text": "Level two uses two hundred forty volts.",
+          "start": 137.76,
+          "end": 141.15,
+          "subs": {
+            "vi": "Mức 2 dùng 240 V."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-32",
+          "text": "The standard allows up to eighty amps at level two.",
+          "start": 141.94,
+          "end": 145.59,
+          "subs": {
+            "vi": "Chuẩn cho phép đến 80 A ở mức 2."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-33",
+          "text": "That is about nineteen kilowatts.",
+          "start": 146.38,
+          "end": 149.0,
+          "subs": {
+            "vi": "Đó là khoảng 19 kW."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-34",
+          "text": "Real home chargers are often smaller than this.",
+          "start": 149.78,
+          "end": 153.34,
+          "subs": {
+            "vi": "Bộ sạc tại nhà thực tế thường nhỏ hơn mức này."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-35",
+          "text": "The car has an onboard charger.",
+          "start": 154.13,
+          "end": 156.73,
+          "subs": {
+            "vi": "Xe có một bộ sạc trên xe (onboard charger)."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-36",
+          "text": "It changes AC to DC for the battery.",
+          "start": 157.51,
+          "end": 160.78,
+          "subs": {
+            "vi": "Nó đổi AC thành DC cho pin."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-37",
+          "text": "So the AC charging speed also depends on this onboard charger.",
+          "start": 161.57,
+          "end": 166.57,
+          "subs": {
+            "vi": "Vì vậy tốc độ sạc AC cũng phụ thuộc vào bộ sạc này."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-38",
+          "text": "What are the good points?",
+          "start": 168.91,
+          "end": 170.55,
+          "subs": {
+            "vi": "Những điểm mạnh là gì?"
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-39",
+          "text": "It is simple, safe, and cheap.",
+          "start": 171.65,
+          "end": 173.93,
+          "subs": {
+            "vi": "Nó đơn giản, an toàn và rẻ."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-40",
+          "text": "Many cars and chargers use it.",
+          "start": 174.72,
+          "end": 177.41,
+          "subs": {
+            "vi": "Nhiều xe và bộ sạc dùng nó."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-41",
+          "text": "What are the weak points?",
+          "start": 179.76,
+          "end": 181.42,
+          "subs": {
+            "vi": "Những điểm yếu là gì?"
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-42",
+          "text": "It is single-phase, so the power is limited.",
+          "start": 182.52,
+          "end": 185.86,
+          "subs": {
+            "vi": "Nó là một pha, nên công suất bị giới hạn."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-43",
+          "text": "It cannot do fast DC charging alone.",
+          "start": 186.65,
+          "end": 189.99,
+          "subs": {
+            "vi": "Một mình nó không thể sạc nhanh DC."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-44",
+          "text": "The communication is very simple.",
+          "start": 190.78,
+          "end": 193.52,
+          "subs": {
+            "vi": "Giao tiếp rất đơn giản."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-45",
+          "text": "Other regions use other AC plugs.",
+          "start": 194.3,
+          "end": 197.45,
+          "subs": {
+            "vi": "Các khu vực khác dùng các đầu sạc AC khác."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-46",
+          "text": "Europe uses the Type 2 plug, with three-phase AC.",
+          "start": 198.24,
+          "end": 202.4,
+          "subs": {
+            "vi": "Châu Âu dùng đầu sạc Type 2, với AC ba pha."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-47",
+          "text": "China uses the GB/T plug.",
+          "start": 203.18,
+          "end": 206.29,
+          "subs": {
+            "vi": "Trung Quốc dùng đầu sạc GB/T."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-48",
+          "text": "Japan also uses a Type 1 plug for AC.",
+          "start": 207.07,
+          "end": 210.73,
+          "subs": {
+            "vi": "Nhật Bản cũng dùng đầu sạc Type 1 cho AC."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-49",
+          "text": "VinFast cars in Vietnam, Indonesia, India, and the Philippines use CCS2, so their AC plug is Type 2.",
+          "start": 211.51,
+          "end": 220.61,
+          "subs": {
+            "vi": "Xe VinFast ở Việt Nam, Indonesia, Ấn Độ và Philippines dùng CCS2, nên đầu sạc AC của chúng là Type 2."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-50",
+          "text": "VinFast cars sold in North America use J1772 for AC charging.",
+          "start": 221.4,
+          "end": 229.47,
+          "subs": {
+            "vi": "Xe VinFast bán ở Bắc Mỹ dùng J1772 để sạc AC."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-51",
+          "text": "BYD cars in China use GB/T, so the plug is different.",
+          "start": 230.26,
+          "end": 235.81,
+          "subs": {
+            "vi": "Xe BYD ở Trung Quốc dùng GB/T, nên đầu sạc khác."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-52",
+          "text": "Tesla cars in North America use their own plug, and an adapter can connect them to J1772.",
+          "start": 236.59,
+          "end": 245.81,
+          "subs": {
+            "vi": "Xe Tesla ở Bắc Mỹ dùng đầu sạc riêng, và một bộ chuyển đổi có thể nối chúng với J1772."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-53",
+          "text": "So J1772 fixed the problem of many different AC plugs.",
+          "start": 246.6,
+          "end": 253.57,
+          "subs": {
+            "vi": "Vậy J1772 đã sửa vấn đề có quá nhiều đầu sạc AC khác nhau."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-54",
+          "text": "But AC charging is too slow for long trips.",
+          "start": 254.35,
+          "end": 257.93,
+          "subs": {
+            "vi": "Nhưng sạc AC quá chậm cho các chuyến đi dài."
+          }
+        },
+        {
+          "id": "aes-4-1-sae-j1772-55",
+          "text": "In the next lesson, we will learn about CCS.",
+          "start": 258.72,
+          "end": 262.25,
+          "subs": {
+            "vi": "Trong bài tiếp theo, chúng ta sẽ học về CCS."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "AES Automotive",
+      "vocab": [
+        {
+          "word": "charging",
+          "meaning": "sạc",
+          "ipa": "/ˈtʃɑːr.dʒɪŋ/",
+          "example": "EV charging is group four."
+        },
+        {
+          "word": "plug",
+          "meaning": "đầu sạc, phích cắm",
+          "ipa": "/plʌɡ/",
+          "example": "Cars do not use the same plug."
+        },
+        {
+          "word": "region",
+          "meaning": "khu vực",
+          "ipa": "/ˈriː.dʒən/",
+          "example": "The plug depends on the region."
+        },
+        {
+          "word": "common",
+          "meaning": "chung",
+          "ipa": "/ˈkɑː.mən/",
+          "example": "The industry wanted a common plug."
+        },
+        {
+          "word": "pin",
+          "meaning": "chân cắm",
+          "ipa": "/pɪn/",
+          "example": "The plug has five pins."
+        },
+        {
+          "word": "ground",
+          "meaning": "dây đất",
+          "ipa": "/ɡraʊnd/",
+          "example": "One pin is the ground."
+        },
+        {
+          "word": "protection",
+          "meaning": "sự bảo vệ",
+          "ipa": "/prəˈtek.ʃən/",
+          "example": "The ground pin is for protection."
+        },
+        {
+          "word": "control pilot",
+          "meaning": "tín hiệu điều khiển",
+          "ipa": "/kənˈtroʊl ˈpaɪ.lət/",
+          "example": "The control pilot sends a signal."
+        },
+        {
+          "word": "proximity pilot",
+          "meaning": "tín hiệu nhận biết cắm",
+          "ipa": "/prɑːkˈsɪm.ə.t̬i ˈpaɪ.lət/",
+          "example": "The proximity pilot shows the plug is connected."
+        },
+        {
+          "word": "square wave",
+          "meaning": "sóng vuông",
+          "ipa": "/skwer weɪv/",
+          "example": "It uses a square wave."
+        },
+        {
+          "word": "pulse",
+          "meaning": "xung",
+          "ipa": "/pʌls/",
+          "example": "The pulse width shows the current."
+        },
+        {
+          "word": "maximum",
+          "meaning": "tối đa",
+          "ipa": "/ˈmæk.sə.məm/",
+          "example": "The car gets the maximum current."
+        },
+        {
+          "word": "current",
+          "meaning": "dòng điện",
+          "ipa": "/ˈkɝː.ənt/",
+          "example": "The signal tells the current."
+        },
+        {
+          "word": "handshake",
+          "meaning": "bắt tay",
+          "ipa": "/ˈhænd.ʃeɪk/",
+          "example": "The car and charger do a handshake."
+        },
+        {
+          "word": "level",
+          "meaning": "mức",
+          "ipa": "/ˈlev.əl/",
+          "example": "Level two uses higher voltage."
+        },
+        {
+          "word": "onboard charger",
+          "meaning": "bộ sạc trên xe",
+          "ipa": "/ˈɑːn.bɔːrd ˈtʃɑːr.dʒɚ/",
+          "example": "The onboard charger changes AC to DC."
+        },
+        {
+          "word": "battery",
+          "meaning": "pin",
+          "ipa": "/ˈbæt̬.ɚ.i/",
+          "example": "DC power goes to the battery."
+        },
+        {
+          "word": "simple",
+          "meaning": "đơn giản",
+          "ipa": "/ˈsɪm.pəl/",
+          "example": "The communication is simple."
+        },
+        {
+          "word": "safe",
+          "meaning": "an toàn",
+          "ipa": "/seɪf/",
+          "example": "J1772 is simple and safe."
+        },
+        {
+          "word": "cheap",
+          "meaning": "rẻ",
+          "ipa": "/tʃiːp/",
+          "example": "It is cheap to build."
+        },
+        {
+          "word": "limited",
+          "meaning": "bị giới hạn",
+          "ipa": "/ˈlɪm.ɪ.t̬ɪd/",
+          "example": "The power is limited."
+        },
+        {
+          "word": "single-phase",
+          "meaning": "một pha",
+          "ipa": "/ˈsɪŋ.ɡəl feɪz/",
+          "example": "J1772 is single-phase."
+        },
+        {
+          "word": "three-phase",
+          "meaning": "ba pha",
+          "ipa": "/ˈθriː feɪz/",
+          "example": "Europe uses three-phase AC."
+        },
+        {
+          "word": "adapter",
+          "meaning": "bộ chuyển đổi",
+          "ipa": "/əˈdæp.tɚ/",
+          "example": "An adapter connects the plugs."
+        },
+        {
+          "word": "long trip",
+          "meaning": "chuyến đi dài",
+          "ipa": "/lɔːŋ trɪp/",
+          "example": "AC is too slow for long trips."
+        },
+        {
+          "word": "mainly",
+          "meaning": "chủ yếu",
+          "ipa": "/ˈmeɪn.li/",
+          "example": "It is used mainly in North America."
+        },
+        {
+          "word": "digital message",
+          "meaning": "bản tin số",
+          "ipa": "/ˈdɪdʒ.ɪ.t̬əl ˈmes.ɪdʒ/",
+          "example": "J1772 has no digital messages."
+        }
+      ]
+    },
+    {
+      "id": "aes-4-2-ccs",
+      "kind": "static",
+      "title": "AES 4.2 : CCS",
+      "langId": "en",
+      "createdAt": 1796825614661,
+      "audioUrl": "lessons/voa/aes-4-2-ccs.mp3",
+      "duration": 293.424,
+      "sentences": [
+        {
+          "id": "aes-4-2-ccs-1",
+          "text": "In the last lesson, we learned that J1772 is simple, but AC charging is slow.",
+          "start": 0.0,
+          "end": 8.29,
+          "subs": {
+            "vi": "Trong bài trước, chúng ta học rằng J1772 đơn giản, nhưng sạc AC chậm."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-2",
+          "text": "For long trips, drivers need DC fast charging.",
+          "start": 9.07,
+          "end": 13.01,
+          "subs": {
+            "vi": "Cho các chuyến đi dài, tài xế cần sạc nhanh DC."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-3",
+          "text": "In DC charging, the charger gives DC power directly to the battery.",
+          "start": 13.8,
+          "end": 19.21,
+          "subs": {
+            "vi": "Trong sạc DC, bộ sạc cấp điện DC trực tiếp cho pin."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-4",
+          "text": "The car does not use its onboard charger.",
+          "start": 19.99,
+          "end": 23.26,
+          "subs": {
+            "vi": "Xe không dùng bộ sạc trên xe."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-5",
+          "text": "So the power can be much higher.",
+          "start": 24.05,
+          "end": 26.36,
+          "subs": {
+            "vi": "Vì vậy công suất có thể cao hơn rất nhiều."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-6",
+          "text": "CCS means Combined Charging System.",
+          "start": 27.14,
+          "end": 30.53,
+          "subs": {
+            "vi": "CCS nghĩa là Combined Charging System, hệ thống sạc kết hợp."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-7",
+          "text": "It puts AC and DC charging in one inlet.",
+          "start": 31.32,
+          "end": 35.0,
+          "subs": {
+            "vi": "Nó đặt sạc AC và DC trong một cổng."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-8",
+          "text": "The idea is simple.",
+          "start": 35.78,
+          "end": 37.71,
+          "subs": {
+            "vi": "Ý tưởng rất đơn giản."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-9",
+          "text": "Add two big DC pins under the AC plug.",
+          "start": 38.5,
+          "end": 41.98,
+          "subs": {
+            "vi": "Thêm 2 chân DC lớn bên dưới đầu sạc AC."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-10",
+          "text": "CCS1 adds two DC pins to the J1772 plug.",
+          "start": 42.77,
+          "end": 49.71,
+          "subs": {
+            "vi": "CCS1 thêm 2 chân DC vào đầu sạc J1772."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-11",
+          "text": "CCS2 adds two DC pins to the Type 2 plug.",
+          "start": 50.5,
+          "end": 55.23,
+          "subs": {
+            "vi": "CCS2 thêm 2 chân DC vào đầu sạc Type 2."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-12",
+          "text": "CCS1 is used in North America.",
+          "start": 56.02,
+          "end": 59.48,
+          "subs": {
+            "vi": "CCS1 được dùng ở Bắc Mỹ."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-13",
+          "text": "CCS2 is used in Europe and in many other regions.",
+          "start": 60.26,
+          "end": 64.76,
+          "subs": {
+            "vi": "CCS2 được dùng ở châu Âu và nhiều khu vực khác."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-14",
+          "text": "Carmakers from Germany and the United States worked on it in the early twenty-tens.",
+          "start": 65.54,
+          "end": 71.12,
+          "subs": {
+            "vi": "Các hãng xe từ Đức và Hoa Kỳ đã cùng làm nó vào đầu những năm 2010."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-15",
+          "text": "Later, an association called CharIN was created to support it.",
+          "start": 71.9,
+          "end": 76.88,
+          "subs": {
+            "vi": "Sau đó, một hiệp hội tên CharIN được thành lập để hỗ trợ nó."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-16",
+          "text": "BYD joined CharIN in two thousand eighteen.",
+          "start": 77.66,
+          "end": 81.32,
+          "subs": {
+            "vi": "BYD gia nhập CharIN năm 2018."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-17",
+          "text": "There were other DC systems before and beside CCS.",
+          "start": 82.1,
+          "end": 86.33,
+          "subs": {
+            "vi": "Đã có các hệ thống DC khác trước và bên cạnh CCS."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-18",
+          "text": "CHAdeMO came from Japan.",
+          "start": 87.12,
+          "end": 90.03,
+          "subs": {
+            "vi": "CHAdeMO đến từ Nhật Bản."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-19",
+          "text": "GB/T is the Chinese standard.",
+          "start": 90.82,
+          "end": 94.28,
+          "subs": {
+            "vi": "GB/T là chuẩn của Trung Quốc."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-20",
+          "text": "Both of them use CAN bus to talk with the charger.",
+          "start": 95.06,
+          "end": 98.79,
+          "subs": {
+            "vi": "Cả hai đều dùng CAN bus để nói chuyện với bộ sạc."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-21",
+          "text": "This connects to what we learned in group one.",
+          "start": 99.58,
+          "end": 102.56,
+          "subs": {
+            "vi": "Điều này liên quan đến những gì chúng ta đã học ở nhóm 1."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-22",
+          "text": "CCS uses a different way.",
+          "start": 103.34,
+          "end": 106.23,
+          "subs": {
+            "vi": "CCS dùng một cách khác."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-23",
+          "text": "It uses power line communication on the control pilot wire.",
+          "start": 107.02,
+          "end": 111.7,
+          "subs": {
+            "vi": "Nó dùng truyền thông qua đường dây điện (power line communication) trên dây control pilot."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-24",
+          "text": "The digital signal rides on the same wire as the control pilot.",
+          "start": 112.49,
+          "end": 117.22,
+          "subs": {
+            "vi": "Tín hiệu số đi trên cùng dây với control pilot."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-25",
+          "text": "It sends messages with internet protocols.",
+          "start": 118.01,
+          "end": 121.47,
+          "subs": {
+            "vi": "Nó gửi các bản tin bằng các giao thức internet."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-26",
+          "text": "So the car and the charger can exchange much more data.",
+          "start": 122.26,
+          "end": 126.39,
+          "subs": {
+            "vi": "Vì vậy xe và bộ sạc có thể trao đổi nhiều dữ liệu hơn rất nhiều."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-27",
+          "text": "The first protocol was DIN 70121.",
+          "start": 127.18,
+          "end": 132.41,
+          "subs": {
+            "vi": "Giao thức đầu tiên là DIN 70121."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-28",
+          "text": "Later came ISO 15118, which we will learn in lesson four.",
+          "start": 133.2,
+          "end": 139.54,
+          "subs": {
+            "vi": "Sau đó là ISO 15118, chúng ta sẽ học ở bài 4."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-29",
+          "text": "A CCS charging session has several steps.",
+          "start": 140.33,
+          "end": 143.79,
+          "subs": {
+            "vi": "Một phiên sạc CCS có nhiều bước."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-30",
+          "text": "First, the plug is connected, and the handshake is done.",
+          "start": 144.58,
+          "end": 148.47,
+          "subs": {
+            "vi": "Đầu tiên, đầu sạc được cắm, và bắt tay được thực hiện."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-31",
+          "text": "Second, the car and the charger talk, and agree on the voltage and current.",
+          "start": 149.26,
+          "end": 154.28,
+          "subs": {
+            "vi": "Thứ hai, xe và bộ sạc nói chuyện, và thống nhất điện áp và dòng điện."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-32",
+          "text": "Third, the charger checks the insulation, to be sure there is no leak.",
+          "start": 155.06,
+          "end": 159.82,
+          "subs": {
+            "vi": "Thứ ba, bộ sạc kiểm tra cách điện, để chắc chắn không có rò rỉ."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-33",
+          "text": "Fourth, the charger closes its contactors, and the power starts.",
+          "start": 160.61,
+          "end": 165.22,
+          "subs": {
+            "vi": "Thứ tư, bộ sạc đóng các contactor, và điện bắt đầu chạy."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-34",
+          "text": "During charging, the car keeps asking for the current it needs.",
+          "start": 166.01,
+          "end": 170.36,
+          "subs": {
+            "vi": "Trong khi sạc, xe liên tục yêu cầu dòng điện nó cần."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-35",
+          "text": "This is needed because the battery changes while it charges.",
+          "start": 171.14,
+          "end": 175.57,
+          "subs": {
+            "vi": "Điều này cần thiết vì pin thay đổi trong khi sạc."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-36",
+          "text": "At the end, the car asks to stop.",
+          "start": 176.35,
+          "end": 178.83,
+          "subs": {
+            "vi": "Ở cuối, xe yêu cầu dừng."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-37",
+          "text": "The charger lowers the current before it opens the contactors.",
+          "start": 179.62,
+          "end": 184.04,
+          "subs": {
+            "vi": "Bộ sạc giảm dòng điện trước khi mở các contactor."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-38",
+          "text": "CCS chargers often give up to three hundred fifty kilowatts.",
+          "start": 184.82,
+          "end": 189.65,
+          "subs": {
+            "vi": "Bộ sạc CCS thường cho đến 350 kW."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-39",
+          "text": "Newer designs go higher.",
+          "start": 190.44,
+          "end": 192.73,
+          "subs": {
+            "vi": "Các thiết kế mới hơn còn cao hơn."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-40",
+          "text": "What are the good points?",
+          "start": 195.07,
+          "end": 196.66,
+          "subs": {
+            "vi": "Những điểm mạnh là gì?"
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-41",
+          "text": "One inlet works for both AC and DC.",
+          "start": 197.76,
+          "end": 201.15,
+          "subs": {
+            "vi": "Một cổng dùng được cho cả AC và DC."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-42",
+          "text": "It is an open standard, used by many carmakers.",
+          "start": 201.94,
+          "end": 205.83,
+          "subs": {
+            "vi": "Nó là chuẩn mở, được nhiều hãng xe dùng."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-43",
+          "text": "It has digital communication, so it can support automatic payment.",
+          "start": 206.62,
+          "end": 211.52,
+          "subs": {
+            "vi": "Nó có giao tiếp số, nên có thể hỗ trợ thanh toán tự động."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-44",
+          "text": "What are the weak points?",
+          "start": 213.86,
+          "end": 215.45,
+          "subs": {
+            "vi": "Những điểm yếu là gì?"
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-45",
+          "text": "The connector is big and heavy.",
+          "start": 216.55,
+          "end": 218.86,
+          "subs": {
+            "vi": "Đầu sạc to và nặng."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-46",
+          "text": "The cable is stiff, and the latch can break.",
+          "start": 219.65,
+          "end": 222.77,
+          "subs": {
+            "vi": "Dây cáp cứng, và chốt khóa có thể hỏng."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-47",
+          "text": "There are two versions, CCS1 and CCS2.",
+          "start": 223.56,
+          "end": 227.79,
+          "subs": {
+            "vi": "Có 2 phiên bản, CCS1 và CCS2."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-48",
+          "text": "So cars are different in each region.",
+          "start": 228.58,
+          "end": 231.51,
+          "subs": {
+            "vi": "Vì vậy xe khác nhau ở mỗi khu vực."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-49",
+          "text": "VinFast cars in Vietnam, Indonesia, India, and the Philippines use CCS2.",
+          "start": 232.3,
+          "end": 238.71,
+          "subs": {
+            "vi": "Xe VinFast ở Việt Nam, Indonesia, Ấn Độ và Philippines dùng CCS2."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-50",
+          "text": "In North America, VinFast sells the VF 8 and VF 9.",
+          "start": 239.5,
+          "end": 244.28,
+          "subs": {
+            "vi": "Ở Bắc Mỹ, VinFast bán VF 8 và VF 9."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-51",
+          "text": "They are made for the CCS1 network, and work with Electrify America.",
+          "start": 245.06,
+          "end": 250.61,
+          "subs": {
+            "vi": "Chúng được làm cho mạng CCS1, và hoạt động với Electrify America."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-52",
+          "text": "In Europe, Tesla and BYD cars use CCS2.",
+          "start": 251.4,
+          "end": 255.58,
+          "subs": {
+            "vi": "Ở châu Âu, xe Tesla và BYD dùng CCS2."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-53",
+          "text": "BYD announced Flash Charging for Europe, with CCS2 connectors.",
+          "start": 256.37,
+          "end": 261.75,
+          "subs": {
+            "vi": "BYD công bố Flash Charging cho châu Âu, với đầu sạc CCS2."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-54",
+          "text": "BYD says it can reach up to fifteen hundred kilowatts.",
+          "start": 262.54,
+          "end": 266.84,
+          "subs": {
+            "vi": "BYD nói nó có thể đạt đến 1500 kW."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-55",
+          "text": "BYD also says other brands can use these chargers.",
+          "start": 267.62,
+          "end": 272.0,
+          "subs": {
+            "vi": "BYD cũng nói các hãng khác có thể dùng các bộ sạc này."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-56",
+          "text": "But the full speed is only for cars with the newest BYD battery.",
+          "start": 272.78,
+          "end": 277.64,
+          "subs": {
+            "vi": "Nhưng tốc độ tối đa chỉ dành cho xe có pin BYD mới nhất."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-57",
+          "text": "So CCS fixed the problem of slow AC charging and many plugs.",
+          "start": 278.42,
+          "end": 283.61,
+          "subs": {
+            "vi": "Vậy CCS đã sửa vấn đề sạc AC chậm và nhiều đầu sạc."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-58",
+          "text": "But the connector is bulky, and Tesla offered a smaller plug.",
+          "start": 284.4,
+          "end": 288.61,
+          "subs": {
+            "vi": "Nhưng đầu sạc to cồng kềnh, và Tesla đưa ra một đầu sạc nhỏ hơn."
+          }
+        },
+        {
+          "id": "aes-4-2-ccs-59",
+          "text": "In the next lesson, we will learn about NACS.",
+          "start": 289.39,
+          "end": 292.64,
+          "subs": {
+            "vi": "Trong bài tiếp theo, chúng ta sẽ học về NACS."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "AES Automotive",
+      "vocab": [
+        {
+          "word": "fast charging",
+          "meaning": "sạc nhanh",
+          "ipa": "/fæst ˈtʃɑːr.dʒɪŋ/",
+          "example": "Long trips need fast charging."
+        },
+        {
+          "word": "directly",
+          "meaning": "trực tiếp",
+          "ipa": "/dɪˈrekt.li/",
+          "example": "DC goes directly to the battery."
+        },
+        {
+          "word": "combined",
+          "meaning": "kết hợp",
+          "ipa": "/kəmˈbaɪnd/",
+          "example": "CCS means Combined Charging System."
+        },
+        {
+          "word": "inlet",
+          "meaning": "cổng sạc trên xe",
+          "ipa": "/ˈɪn.let/",
+          "example": "AC and DC use one inlet."
+        },
+        {
+          "word": "association",
+          "meaning": "hiệp hội",
+          "ipa": "/əˌsoʊ.siˈeɪ.ʃən/",
+          "example": "CharIN is an association."
+        },
+        {
+          "word": "join",
+          "meaning": "gia nhập",
+          "ipa": "/dʒɔɪn/",
+          "example": "BYD joined CharIN."
+        },
+        {
+          "word": "power line",
+          "meaning": "đường dây điện",
+          "ipa": "/ˈpaʊ.ɚ laɪn/",
+          "example": "CCS uses power line communication."
+        },
+        {
+          "word": "protocol",
+          "meaning": "giao thức",
+          "ipa": "/ˈproʊ.t̬ə.kɑːl/",
+          "example": "It uses internet protocols."
+        },
+        {
+          "word": "exchange",
+          "meaning": "trao đổi",
+          "ipa": "/ɪksˈtʃeɪndʒ/",
+          "example": "They exchange more data."
+        },
+        {
+          "word": "agree",
+          "meaning": "thống nhất",
+          "ipa": "/əˈɡriː/",
+          "example": "They agree on the voltage."
+        },
+        {
+          "word": "voltage",
+          "meaning": "điện áp",
+          "ipa": "/ˈvoʊl.tɪdʒ/",
+          "example": "The charger sets the voltage."
+        },
+        {
+          "word": "insulation",
+          "meaning": "cách điện",
+          "ipa": "/ˌɪn.səˈleɪ.ʃən/",
+          "example": "The charger checks the insulation."
+        },
+        {
+          "word": "leak",
+          "meaning": "rò rỉ",
+          "ipa": "/liːk/",
+          "example": "It checks that there is no leak."
+        },
+        {
+          "word": "contactor",
+          "meaning": "contactor",
+          "ipa": "/ˈkɑːn.tæk.tɚ/",
+          "example": "The charger closes the contactors."
+        },
+        {
+          "word": "session",
+          "meaning": "phiên (sạc)",
+          "ipa": "/ˈseʃ.ən/",
+          "example": "A charging session has steps."
+        },
+        {
+          "word": "step",
+          "meaning": "bước",
+          "ipa": "/step/",
+          "example": "There are several steps."
+        },
+        {
+          "word": "open standard",
+          "meaning": "chuẩn mở",
+          "ipa": "/ˈoʊ.pən ˈstæn.dɚd/",
+          "example": "CCS is an open standard."
+        },
+        {
+          "word": "payment",
+          "meaning": "thanh toán",
+          "ipa": "/ˈpeɪ.mənt/",
+          "example": "It supports automatic payment."
+        },
+        {
+          "word": "heavy",
+          "meaning": "nặng",
+          "ipa": "/ˈhev.i/",
+          "example": "The connector is heavy."
+        },
+        {
+          "word": "stiff",
+          "meaning": "cứng",
+          "ipa": "/stɪf/",
+          "example": "The cable is stiff."
+        },
+        {
+          "word": "latch",
+          "meaning": "chốt khóa",
+          "ipa": "/lætʃ/",
+          "example": "The latch can break."
+        },
+        {
+          "word": "bulky",
+          "meaning": "cồng kềnh",
+          "ipa": "/ˈbʌl.ki/",
+          "example": "The connector is bulky."
+        },
+        {
+          "word": "version",
+          "meaning": "phiên bản",
+          "ipa": "/ˈvɝː.ʒən/",
+          "example": "There are two versions."
+        },
+        {
+          "word": "network",
+          "meaning": "mạng lưới",
+          "ipa": "/ˈnet.wɝːk/",
+          "example": "VinFast works with a charging network."
+        },
+        {
+          "word": "announce",
+          "meaning": "công bố",
+          "ipa": "/əˈnaʊns/",
+          "example": "BYD announced Flash Charging."
+        },
+        {
+          "word": "kilowatt",
+          "meaning": "kilowatt",
+          "ipa": "/ˈkɪl.ə.wɑːt/",
+          "example": "It gives up to three hundred fifty kilowatts."
+        },
+        {
+          "word": "newest",
+          "meaning": "mới nhất",
+          "ipa": "/ˈnuː.ɪst/",
+          "example": "Only the newest battery gets full speed."
+        }
+      ]
+    },
+    {
+      "id": "aes-4-3-nacs",
+      "kind": "static",
+      "title": "AES 4.3 : NACS",
+      "langId": "en",
+      "createdAt": 1796825762927,
+      "audioUrl": "lessons/voa/aes-4-3-nacs.mp3",
+      "duration": 237.792,
+      "sentences": [
+        {
+          "id": "aes-4-3-nacs-1",
+          "text": "In the last lesson, we learned about CCS.",
+          "start": 0.0,
+          "end": 3.22,
+          "subs": {
+            "vi": "Trong bài trước, chúng ta đã học về CCS."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-2",
+          "text": "It works well, but the connector is big and heavy.",
+          "start": 4.01,
+          "end": 7.06,
+          "subs": {
+            "vi": "Nó hoạt động tốt, nhưng đầu sạc to và nặng."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-3",
+          "text": "Tesla took a different way.",
+          "start": 7.85,
+          "end": 9.94,
+          "subs": {
+            "vi": "Tesla đi một hướng khác."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-4",
+          "text": "Tesla made its own small charging connector for its cars.",
+          "start": 10.73,
+          "end": 14.43,
+          "subs": {
+            "vi": "Tesla làm một đầu sạc nhỏ riêng cho xe của họ."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-5",
+          "text": "Tesla says it has more than ten years of use.",
+          "start": 15.22,
+          "end": 18.27,
+          "subs": {
+            "vi": "Tesla nói nó đã có hơn 10 năm sử dụng."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-6",
+          "text": "For a long time, only Tesla cars used it.",
+          "start": 19.06,
+          "end": 22.25,
+          "subs": {
+            "vi": "Trong một thời gian dài, chỉ xe Tesla dùng nó."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-7",
+          "text": "In November two thousand twenty-two, Tesla opened the design.",
+          "start": 23.04,
+          "end": 27.17,
+          "subs": {
+            "vi": "Vào tháng 11 năm 2022, Tesla mở thiết kế."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-8",
+          "text": "It invited other carmakers and charging companies to use it.",
+          "start": 27.96,
+          "end": 32.0,
+          "subs": {
+            "vi": "Họ mời các hãng xe và công ty sạc khác dùng nó."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-9",
+          "text": "Tesla named it NACS.",
+          "start": 32.78,
+          "end": 34.78,
+          "subs": {
+            "vi": "Tesla đặt tên nó là NACS."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-10",
+          "text": "NACS means North American Charging System.",
+          "start": 35.57,
+          "end": 38.69,
+          "subs": {
+            "vi": "NACS nghĩa là North American Charging System, hệ thống sạc Bắc Mỹ."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-11",
+          "text": "Then SAE worked on it and made it a standard.",
+          "start": 39.48,
+          "end": 42.61,
+          "subs": {
+            "vi": "Sau đó SAE làm việc với nó và biến nó thành một chuẩn."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-12",
+          "text": "Its number is SAE J3400.",
+          "start": 43.39,
+          "end": 47.0,
+          "subs": {
+            "vi": "Số của nó là SAE J3400."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-13",
+          "text": "The standard came in steps during two thousand twenty-three and two thousand twenty-four.",
+          "start": 47.78,
+          "end": 53.0,
+          "subs": {
+            "vi": "Chuẩn ra đời theo từng bước trong năm 2023 và năm 2024."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-14",
+          "text": "Why did this happen?",
+          "start": 55.34,
+          "end": 57.15,
+          "subs": {
+            "vi": "Tại sao điều này xảy ra?"
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-15",
+          "text": "Tesla already had a very large Supercharger network in North America.",
+          "start": 58.25,
+          "end": 62.62,
+          "subs": {
+            "vi": "Tesla đã có mạng Supercharger rất lớn ở Bắc Mỹ."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-16",
+          "text": "Many drivers liked the simple Tesla charging experience.",
+          "start": 63.41,
+          "end": 67.21,
+          "subs": {
+            "vi": "Nhiều tài xế thích trải nghiệm sạc đơn giản của Tesla."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-17",
+          "text": "Other carmakers wanted access to this network.",
+          "start": 67.99,
+          "end": 71.12,
+          "subs": {
+            "vi": "Các hãng xe khác muốn truy cập mạng này."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-18",
+          "text": "Governments also wanted charging to be easy for all drivers.",
+          "start": 71.9,
+          "end": 76.01,
+          "subs": {
+            "vi": "Chính phủ cũng muốn việc sạc dễ dàng cho mọi tài xế."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-19",
+          "text": "How is NACS different from CCS?",
+          "start": 78.36,
+          "end": 80.96,
+          "subs": {
+            "vi": "NACS khác CCS như thế nào?"
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-20",
+          "text": "NACS has one small connector for both AC and DC charging.",
+          "start": 82.06,
+          "end": 86.31,
+          "subs": {
+            "vi": "NACS có một đầu sạc nhỏ cho cả sạc AC và DC."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-21",
+          "text": "It uses the same two power pins for AC and for DC.",
+          "start": 87.1,
+          "end": 91.11,
+          "subs": {
+            "vi": "Nó dùng cùng 2 chân điện cho AC và cho DC."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-22",
+          "text": "It also has a ground pin and two small signal pins.",
+          "start": 91.9,
+          "end": 95.48,
+          "subs": {
+            "vi": "Nó cũng có một chân đất và 2 chân tín hiệu nhỏ."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-23",
+          "text": "These signal pins are like the control pilot and the proximity pilot in J1772.",
+          "start": 96.26,
+          "end": 103.69,
+          "subs": {
+            "vi": "Các chân tín hiệu này giống control pilot và proximity pilot trong J1772."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-24",
+          "text": "Tesla says the connector is about half the size of CCS.",
+          "start": 104.47,
+          "end": 108.53,
+          "subs": {
+            "vi": "Tesla nói đầu sạc có kích thước bằng khoảng một nửa CCS."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-25",
+          "text": "Tesla also says it can support up to one megawatt of DC power.",
+          "start": 109.32,
+          "end": 113.74,
+          "subs": {
+            "vi": "Tesla cũng nói nó có thể hỗ trợ đến 1 MW công suất DC."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-26",
+          "text": "The connector is slim and light.",
+          "start": 114.53,
+          "end": 117.05,
+          "subs": {
+            "vi": "Đầu sạc mỏng và nhẹ."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-27",
+          "text": "It is easy to plug in with one hand.",
+          "start": 117.84,
+          "end": 120.56,
+          "subs": {
+            "vi": "Nó dễ cắm bằng một tay."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-28",
+          "text": "NACS describes the plug and the electrical interface.",
+          "start": 121.34,
+          "end": 125.02,
+          "subs": {
+            "vi": "NACS mô tả đầu sạc và giao diện điện."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-29",
+          "text": "The plug shape is separate from the communication messages.",
+          "start": 125.81,
+          "end": 129.46,
+          "subs": {
+            "vi": "Hình dạng đầu sạc tách biệt với các bản tin giao tiếp."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-30",
+          "text": "So the standard can work with open communication rules.",
+          "start": 130.25,
+          "end": 133.93,
+          "subs": {
+            "vi": "Vì vậy chuẩn có thể làm việc với các quy tắc giao tiếp mở."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-31",
+          "text": "What are the good points?",
+          "start": 136.27,
+          "end": 138.03,
+          "subs": {
+            "vi": "Những điểm mạnh là gì?"
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-32",
+          "text": "It is small, light, and easy to use.",
+          "start": 139.13,
+          "end": 141.82,
+          "subs": {
+            "vi": "Nó nhỏ, nhẹ và dễ dùng."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-33",
+          "text": "It has one connector for AC and DC.",
+          "start": 142.61,
+          "end": 145.66,
+          "subs": {
+            "vi": "Nó có một đầu sạc cho cả AC và DC."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-34",
+          "text": "It gives access to a very large charging network.",
+          "start": 146.45,
+          "end": 149.77,
+          "subs": {
+            "vi": "Nó cho truy cập vào một mạng sạc rất lớn."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-35",
+          "text": "What are the weak points?",
+          "start": 152.11,
+          "end": 153.89,
+          "subs": {
+            "vi": "Những điểm yếu là gì?"
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-36",
+          "text": "Cars with CCS1 need an adapter to use it.",
+          "start": 154.99,
+          "end": 158.55,
+          "subs": {
+            "vi": "Xe có CCS1 cần một bộ chuyển đổi để dùng nó."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-37",
+          "text": "Fewer other-brand chargers use it than CCS, for now.",
+          "start": 159.34,
+          "end": 163.33,
+          "subs": {
+            "vi": "Hiện tại, số bộ sạc của hãng khác dùng nó còn ít hơn CCS."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-38",
+          "text": "The world is split.",
+          "start": 164.11,
+          "end": 166.06,
+          "subs": {
+            "vi": "Thế giới bị chia ra."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-39",
+          "text": "Tesla cars in Europe use CCS2.",
+          "start": 166.85,
+          "end": 169.97,
+          "subs": {
+            "vi": "Xe Tesla ở châu Âu dùng CCS2."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-40",
+          "text": "Tesla cars in China use GB/T.",
+          "start": 170.76,
+          "end": 174.15,
+          "subs": {
+            "vi": "Xe Tesla ở Trung Quốc dùng GB/T."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-41",
+          "text": "So NACS is mainly a North American choice.",
+          "start": 174.94,
+          "end": 178.06,
+          "subs": {
+            "vi": "Vì vậy NACS chủ yếu là lựa chọn của Bắc Mỹ."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-42",
+          "text": "Canada has no law that fixes one charging standard.",
+          "start": 178.85,
+          "end": 182.38,
+          "subs": {
+            "vi": "Canada không có luật cố định một chuẩn sạc."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-43",
+          "text": "But the market is moving toward NACS.",
+          "start": 183.17,
+          "end": 185.91,
+          "subs": {
+            "vi": "Nhưng thị trường đang chuyển sang NACS."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-44",
+          "text": "Many carmakers announced they would add NACS ports, or use adapters.",
+          "start": 186.7,
+          "end": 190.83,
+          "subs": {
+            "vi": "Nhiều hãng xe công bố sẽ thêm cổng NACS, hoặc dùng bộ chuyển đổi."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-45",
+          "text": "VinFast cars in North America are made for CCS1.",
+          "start": 191.62,
+          "end": 195.8,
+          "subs": {
+            "vi": "Xe VinFast ở Bắc Mỹ được làm cho CCS1."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-46",
+          "text": "So they need an adapter or a new port to use these chargers.",
+          "start": 196.58,
+          "end": 200.48,
+          "subs": {
+            "vi": "Vì vậy chúng cần một bộ chuyển đổi hoặc một cổng mới để dùng các bộ sạc này."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-47",
+          "text": "Please check with the maker for the latest status.",
+          "start": 201.26,
+          "end": 204.41,
+          "subs": {
+            "vi": "Hãy kiểm tra với nhà sản xuất để biết tình trạng mới nhất."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-48",
+          "text": "BYD cars in China use GB/T, which is different from North America.",
+          "start": 205.2,
+          "end": 210.68,
+          "subs": {
+            "vi": "Xe BYD ở Trung Quốc dùng GB/T, khác với Bắc Mỹ."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-49",
+          "text": "BYD says it plans a fast charging network in Canada, with CCS connectors for other brands.",
+          "start": 211.46,
+          "end": 217.73,
+          "subs": {
+            "vi": "BYD nói họ có kế hoạch cho một mạng sạc nhanh ở Canada, với đầu sạc CCS cho các hãng khác."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-50",
+          "text": "So NACS fixed the problem of a heavy plug and a limited network.",
+          "start": 218.52,
+          "end": 222.65,
+          "subs": {
+            "vi": "Vậy NACS đã sửa vấn đề đầu sạc nặng và mạng lưới hạn chế."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-51",
+          "text": "But the plug is only hardware.",
+          "start": 223.44,
+          "end": 225.85,
+          "subs": {
+            "vi": "Nhưng đầu sạc chỉ là phần cứng."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-52",
+          "text": "Cars and chargers must also talk, identify each other, and pay.",
+          "start": 226.63,
+          "end": 231.13,
+          "subs": {
+            "vi": "Xe và bộ sạc còn phải nói chuyện, nhận diện nhau và thanh toán."
+          }
+        },
+        {
+          "id": "aes-4-3-nacs-53",
+          "text": "In the next lesson, we will learn about ISO 15118.",
+          "start": 231.91,
+          "end": 237.01,
+          "subs": {
+            "vi": "Trong bài tiếp theo, chúng ta sẽ học về ISO 15118."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "AES Automotive",
+      "vocab": [
+        {
+          "word": "connector",
+          "meaning": "đầu nối",
+          "ipa": "/kəˈnek.tɚ/",
+          "example": "Tesla made a small connector."
+        },
+        {
+          "word": "open",
+          "meaning": "mở (công khai)",
+          "ipa": "/ˈoʊ.pən/",
+          "example": "Tesla opened the design."
+        },
+        {
+          "word": "invite",
+          "meaning": "mời",
+          "ipa": "/ɪnˈvaɪt/",
+          "example": "Tesla invited other carmakers."
+        },
+        {
+          "word": "North American",
+          "meaning": "thuộc Bắc Mỹ",
+          "ipa": "/nɔːrθ əˈmer.ɪ.kən/",
+          "example": "NACS means North American Charging System."
+        },
+        {
+          "word": "standard",
+          "meaning": "chuẩn",
+          "ipa": "/ˈstæn.dɚd/",
+          "example": "SAE made it a standard."
+        },
+        {
+          "word": "in steps",
+          "meaning": "theo từng bước",
+          "ipa": "/ɪn steps/",
+          "example": "The standard came in steps."
+        },
+        {
+          "word": "Supercharger",
+          "meaning": "trạm Supercharger",
+          "ipa": "/ˈsuː.pɚˌtʃɑːr.dʒɚ/",
+          "example": "Tesla has a large Supercharger network."
+        },
+        {
+          "word": "experience",
+          "meaning": "trải nghiệm",
+          "ipa": "/ɪkˈspɪr.i.əns/",
+          "example": "Drivers liked the simple experience."
+        },
+        {
+          "word": "access",
+          "meaning": "quyền truy cập",
+          "ipa": "/ˈæk.ses/",
+          "example": "Carmakers wanted access to the network."
+        },
+        {
+          "word": "government",
+          "meaning": "chính phủ",
+          "ipa": "/ˈɡʌv.ɚn.mənt/",
+          "example": "Governments want easy charging."
+        },
+        {
+          "word": "signal",
+          "meaning": "tín hiệu",
+          "ipa": "/ˈsɪɡ.nəl/",
+          "example": "It has two signal pins."
+        },
+        {
+          "word": "slim",
+          "meaning": "mỏng",
+          "ipa": "/slɪm/",
+          "example": "The connector is slim."
+        },
+        {
+          "word": "light",
+          "meaning": "nhẹ",
+          "ipa": "/laɪt/",
+          "example": "It is slim and light."
+        },
+        {
+          "word": "megawatt",
+          "meaning": "megawatt",
+          "ipa": "/ˈmeɡ.ə.wɑːt/",
+          "example": "Tesla says it can support one megawatt."
+        },
+        {
+          "word": "one hand",
+          "meaning": "một tay",
+          "ipa": "/wʌn hænd/",
+          "example": "It is easy to plug in with one hand."
+        },
+        {
+          "word": "electrical",
+          "meaning": "thuộc điện",
+          "ipa": "/ɪˈlek.trɪ.kəl/",
+          "example": "NACS is an electrical interface."
+        },
+        {
+          "word": "interface",
+          "meaning": "giao diện",
+          "ipa": "/ˈɪn.t̬ɚ.feɪs/",
+          "example": "It describes the electrical interface."
+        },
+        {
+          "word": "separate",
+          "meaning": "tách biệt",
+          "ipa": "/ˈsep.ɚ.ət/",
+          "example": "The plug is separate from messages."
+        },
+        {
+          "word": "adapter",
+          "meaning": "bộ chuyển đổi",
+          "ipa": "/əˈdæp.tɚ/",
+          "example": "Cars with CCS1 need an adapter."
+        },
+        {
+          "word": "split",
+          "meaning": "bị chia ra",
+          "ipa": "/splɪt/",
+          "example": "The world is split."
+        },
+        {
+          "word": "law",
+          "meaning": "luật",
+          "ipa": "/lɔː/",
+          "example": "Canada has no charging law."
+        },
+        {
+          "word": "market",
+          "meaning": "thị trường",
+          "ipa": "/ˈmɑːr.kɪt/",
+          "example": "The market is moving to NACS."
+        },
+        {
+          "word": "port",
+          "meaning": "cổng",
+          "ipa": "/pɔːrt/",
+          "example": "Carmakers will add NACS ports."
+        },
+        {
+          "word": "latest",
+          "meaning": "mới nhất",
+          "ipa": "/ˈleɪ.t̬ɪst/",
+          "example": "Check the latest status."
+        },
+        {
+          "word": "status",
+          "meaning": "tình trạng",
+          "ipa": "/ˈsteɪ.t̬əs/",
+          "example": "Please check the status."
+        },
+        {
+          "word": "hardware",
+          "meaning": "phần cứng",
+          "ipa": "/ˈhɑːrd.wer/",
+          "example": "The plug is only hardware."
+        },
+        {
+          "word": "identify",
+          "meaning": "nhận diện",
+          "ipa": "/aɪˈden.t̬ə.faɪ/",
+          "example": "Cars and chargers must identify each other."
+        },
+        {
+          "word": "half",
+          "meaning": "một nửa",
+          "ipa": "/hæf/",
+          "example": "It is half the size of CCS."
+        }
+      ]
+    },
+    {
+      "id": "aes-4-4-iso-15118",
+      "kind": "static",
+      "title": "AES 4.4 : ISO 15118",
+      "langId": "en",
+      "createdAt": 1796825955039,
+      "audioUrl": "lessons/voa/aes-4-4-iso-15118.mp3",
+      "duration": 319.992,
+      "sentences": [
+        {
+          "id": "aes-4-4-iso-15118-1",
+          "text": "In the last lessons, we learned about charging plugs.",
+          "start": 0.0,
+          "end": 3.87,
+          "subs": {
+            "vi": "Trong các bài trước, chúng ta đã học về các đầu sạc."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-2",
+          "text": "J1772, CCS, and NACS describe the plug and the power.",
+          "start": 4.66,
+          "end": 12.08,
+          "subs": {
+            "vi": "J1772, CCS và NACS mô tả đầu sạc và điện năng."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-3",
+          "text": "But the car and the charger also need to talk.",
+          "start": 12.86,
+          "end": 16.42,
+          "subs": {
+            "vi": "Nhưng xe và bộ sạc cũng cần nói chuyện với nhau."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-4",
+          "text": "They must agree on power, check each other, and handle payment.",
+          "start": 17.21,
+          "end": 21.44,
+          "subs": {
+            "vi": "Chúng phải thống nhất công suất, kiểm tra lẫn nhau và xử lý thanh toán."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-5",
+          "text": "ISO 15118 is the standard for this talk.",
+          "start": 22.22,
+          "end": 27.75,
+          "subs": {
+            "vi": "ISO 15118 là chuẩn cho việc nói chuyện này."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-6",
+          "text": "Its title is Road vehicles, vehicle to grid communication interface.",
+          "start": 28.54,
+          "end": 34.01,
+          "subs": {
+            "vi": "Tiêu đề của nó là Phương tiện đường bộ, giao diện giao tiếp giữa xe và lưới điện."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-7",
+          "text": "Before it, drivers often used a card or a phone app to start charging.",
+          "start": 34.8,
+          "end": 39.89,
+          "subs": {
+            "vi": "Trước đó, tài xế thường dùng một thẻ hoặc một ứng dụng điện thoại để bắt đầu sạc."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-8",
+          "text": "This was slow and not always easy.",
+          "start": 40.68,
+          "end": 43.66,
+          "subs": {
+            "vi": "Cách này chậm và không phải lúc nào cũng dễ."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-9",
+          "text": "An early protocol, DIN 70121, did only basic communication for DC charging.",
+          "start": 44.45,
+          "end": 52.88,
+          "subs": {
+            "vi": "Một giao thức đời đầu, DIN 70121, chỉ làm giao tiếp cơ bản cho sạc DC."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-10",
+          "text": "So the industry made ISO 15118, with ISO and IEC working together.",
+          "start": 53.66,
+          "end": 61.64,
+          "subs": {
+            "vi": "Vì vậy ngành đã làm ISO 15118, với ISO và IEC cùng làm việc."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-11",
+          "text": "The second part, ISO 15118-2, was published in two thousand fourteen.",
+          "start": 62.42,
+          "end": 70.16,
+          "subs": {
+            "vi": "Phần thứ hai, ISO 15118-2, được công bố năm 2014."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-12",
+          "text": "A newer part, ISO 15118-20, was published in two thousand twenty-two.",
+          "start": 70.94,
+          "end": 78.8,
+          "subs": {
+            "vi": "Một phần mới hơn, ISO 15118-20, được công bố năm 2022."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-13",
+          "text": "The newer part adds more functions.",
+          "start": 79.58,
+          "end": 82.45,
+          "subs": {
+            "vi": "Phần mới hơn thêm nhiều chức năng."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-14",
+          "text": "The talk is between two sides.",
+          "start": 83.23,
+          "end": 86.0,
+          "subs": {
+            "vi": "Việc nói chuyện diễn ra giữa 2 bên."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-15",
+          "text": "In the car, it is called the EVCC.",
+          "start": 86.78,
+          "end": 89.41,
+          "subs": {
+            "vi": "Trong xe, nó gọi là EVCC."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-16",
+          "text": "In the charger, it is called the SECC.",
+          "start": 90.19,
+          "end": 93.1,
+          "subs": {
+            "vi": "Trong bộ sạc, nó gọi là SECC."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-17",
+          "text": "They use ideas from the internet.",
+          "start": 93.89,
+          "end": 96.68,
+          "subs": {
+            "vi": "Chúng dùng các ý tưởng từ internet."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-18",
+          "text": "They use IPv6, TCP, and TLS.",
+          "start": 97.46,
+          "end": 101.17,
+          "subs": {
+            "vi": "Chúng dùng IPv6, TCP và TLS."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-19",
+          "text": "You know a similar idea from group two.",
+          "start": 101.95,
+          "end": 105.05,
+          "subs": {
+            "vi": "Bạn biết một ý tưởng tương tự từ nhóm 2."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-20",
+          "text": "DoIP also uses Ethernet and IP for diagnostics.",
+          "start": 105.84,
+          "end": 110.86,
+          "subs": {
+            "vi": "DoIP cũng dùng Ethernet và IP cho chẩn đoán."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-21",
+          "text": "In CCS, the data goes over power line communication on the control pilot wire.",
+          "start": 111.65,
+          "end": 118.23,
+          "subs": {
+            "vi": "Trong CCS, dữ liệu đi qua truyền thông đường dây điện trên dây control pilot."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-22",
+          "text": "The car and the charger first find each other.",
+          "start": 119.02,
+          "end": 122.48,
+          "subs": {
+            "vi": "Xe và bộ sạc đầu tiên tìm thấy nhau."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-23",
+          "text": "Then they set up a secure connection.",
+          "start": 123.26,
+          "end": 126.2,
+          "subs": {
+            "vi": "Sau đó chúng thiết lập một kết nối an toàn."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-24",
+          "text": "Then they exchange messages.",
+          "start": 126.98,
+          "end": 129.56,
+          "subs": {
+            "vi": "Sau đó chúng trao đổi các bản tin."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-25",
+          "text": "A session has clear steps.",
+          "start": 130.34,
+          "end": 132.73,
+          "subs": {
+            "vi": "Một phiên có các bước rõ ràng."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-26",
+          "text": "First, they identify each other and choose how to pay.",
+          "start": 133.51,
+          "end": 137.5,
+          "subs": {
+            "vi": "Đầu tiên, chúng nhận diện nhau và chọn cách thanh toán."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-27",
+          "text": "Second, the car says how much energy it needs.",
+          "start": 138.29,
+          "end": 142.01,
+          "subs": {
+            "vi": "Thứ hai, xe nói nó cần bao nhiêu năng lượng."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-28",
+          "text": "It also says its maximum voltage and current.",
+          "start": 142.8,
+          "end": 146.57,
+          "subs": {
+            "vi": "Nó cũng nói điện áp và dòng điện tối đa của nó."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-29",
+          "text": "The charger answers with its own limits.",
+          "start": 147.36,
+          "end": 150.44,
+          "subs": {
+            "vi": "Bộ sạc trả lời bằng các giới hạn của nó."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-30",
+          "text": "Third, they do a cable check.",
+          "start": 151.22,
+          "end": 153.56,
+          "subs": {
+            "vi": "Thứ ba, chúng kiểm tra cáp."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-31",
+          "text": "Then they do a pre-charge, to match the voltage before the contactors close.",
+          "start": 154.34,
+          "end": 159.61,
+          "subs": {
+            "vi": "Sau đó chúng làm pre-charge, để cân bằng điện áp trước khi các contactor đóng."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-32",
+          "text": "Then the power starts, and the car asks for current again and again.",
+          "start": 160.39,
+          "end": 164.91,
+          "subs": {
+            "vi": "Sau đó điện bắt đầu chạy, và xe yêu cầu dòng điện lặp đi lặp lại."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-33",
+          "text": "At the end, they stop, and the charger checks the contactors.",
+          "start": 165.7,
+          "end": 169.88,
+          "subs": {
+            "vi": "Ở cuối, chúng dừng, và bộ sạc kiểm tra các contactor."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-34",
+          "text": "The most famous function is Plug and Charge.",
+          "start": 170.66,
+          "end": 174.34,
+          "subs": {
+            "vi": "Chức năng nổi tiếng nhất là Plug and Charge."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-35",
+          "text": "The driver plugs in the cable and does nothing else.",
+          "start": 175.13,
+          "end": 178.83,
+          "subs": {
+            "vi": "Tài xế cắm cáp và không làm gì thêm."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-36",
+          "text": "The car shows its identity with a digital certificate.",
+          "start": 179.62,
+          "end": 183.85,
+          "subs": {
+            "vi": "Xe cho thấy danh tính của nó bằng một chứng chỉ số."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-37",
+          "text": "The charger checks it, and charging starts.",
+          "start": 184.63,
+          "end": 188.0,
+          "subs": {
+            "vi": "Bộ sạc kiểm tra nó, và việc sạc bắt đầu."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-38",
+          "text": "The payment is done automatically.",
+          "start": 188.78,
+          "end": 191.79,
+          "subs": {
+            "vi": "Việc thanh toán được làm tự động."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-39",
+          "text": "Security is very important here.",
+          "start": 192.58,
+          "end": 195.58,
+          "subs": {
+            "vi": "An ninh rất quan trọng ở đây."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-40",
+          "text": "It uses certificates and a chain of trust.",
+          "start": 196.37,
+          "end": 199.73,
+          "subs": {
+            "vi": "Nó dùng chứng chỉ và một chuỗi tin cậy."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-41",
+          "text": "It is the same idea as in ISO/SAE 21434 and UN R155.",
+          "start": 200.52,
+          "end": 210.61,
+          "subs": {
+            "vi": "Đây là cùng ý tưởng như trong ISO/SAE 21434 và UN R155."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-42",
+          "text": "A weak certificate system can be attacked.",
+          "start": 211.39,
+          "end": 214.64,
+          "subs": {
+            "vi": "Một hệ thống chứng chỉ yếu có thể bị tấn công."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-43",
+          "text": "The newer part, ISO 15118-20, also supports two-way charging.",
+          "start": 215.42,
+          "end": 222.89,
+          "subs": {
+            "vi": "Phần mới hơn, ISO 15118-20, cũng hỗ trợ sạc hai chiều."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-44",
+          "text": "The car can give energy back to the grid or to a home.",
+          "start": 223.68,
+          "end": 227.79,
+          "subs": {
+            "vi": "Xe có thể trả năng lượng lại cho lưới điện hoặc cho một ngôi nhà."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-45",
+          "text": "This is called V2G or V2H.",
+          "start": 228.58,
+          "end": 232.01,
+          "subs": {
+            "vi": "Việc này gọi là V2G hoặc V2H."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-46",
+          "text": "It also has stronger security rules.",
+          "start": 232.8,
+          "end": 235.93,
+          "subs": {
+            "vi": "Nó cũng có các quy tắc an ninh mạnh hơn."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-47",
+          "text": "What are the good points?",
+          "start": 238.27,
+          "end": 240.01,
+          "subs": {
+            "vi": "Những điểm mạnh là gì?"
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-48",
+          "text": "Charging is automatic and easy.",
+          "start": 241.1,
+          "end": 244.21,
+          "subs": {
+            "vi": "Việc sạc tự động và dễ dàng."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-49",
+          "text": "It is secure, and works with smart charging.",
+          "start": 244.99,
+          "end": 248.31,
+          "subs": {
+            "vi": "Nó an toàn, và làm việc với sạc thông minh."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-50",
+          "text": "It can help the power grid.",
+          "start": 249.1,
+          "end": 251.19,
+          "subs": {
+            "vi": "Nó có thể giúp lưới điện."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-51",
+          "text": "What are the weak points?",
+          "start": 253.54,
+          "end": 255.27,
+          "subs": {
+            "vi": "Những điểm yếu là gì?"
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-52",
+          "text": "It is complex, and needs good certificate management.",
+          "start": 256.37,
+          "end": 260.14,
+          "subs": {
+            "vi": "Nó phức tạp, và cần quản lý chứng chỉ tốt."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-53",
+          "text": "Cars and chargers may support different versions.",
+          "start": 260.93,
+          "end": 264.75,
+          "subs": {
+            "vi": "Xe và bộ sạc có thể hỗ trợ các phiên bản khác nhau."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-54",
+          "text": "This needs many compatibility tests.",
+          "start": 265.54,
+          "end": 268.81,
+          "subs": {
+            "vi": "Điều này cần nhiều test tương thích."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-55",
+          "text": "Plug and Charge is not yet on every station.",
+          "start": 269.59,
+          "end": 273.41,
+          "subs": {
+            "vi": "Plug and Charge chưa có ở mọi trạm."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-56",
+          "text": "VinFast announced Plug and Charge for the VF 8 and VF 9 with Electrify America.",
+          "start": 274.2,
+          "end": 281.21,
+          "subs": {
+            "vi": "VinFast đã công bố Plug and Charge cho VF 8 và VF 9 với Electrify America."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-57",
+          "text": "Tesla also starts charging and billing automatically in its own network.",
+          "start": 282.0,
+          "end": 287.24,
+          "subs": {
+            "vi": "Tesla cũng bắt đầu sạc và tính tiền tự động trong mạng riêng của họ."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-58",
+          "text": "For open networks, BYD and other brands also need to support these standards.",
+          "start": 288.02,
+          "end": 293.93,
+          "subs": {
+            "vi": "Với các mạng mở, BYD và các hãng khác cũng cần hỗ trợ các chuẩn này."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-59",
+          "text": "So ISO 15118 fixed the problem of cars and chargers that only share a plug.",
+          "start": 294.72,
+          "end": 303.01,
+          "subs": {
+            "vi": "Vậy ISO 15118 đã sửa vấn đề xe và bộ sạc chỉ chung một đầu sạc."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-60",
+          "text": "Now they can also share identity, payment, and energy plans.",
+          "start": 303.79,
+          "end": 308.57,
+          "subs": {
+            "vi": "Bây giờ chúng cũng có thể chia sẻ danh tính, thanh toán và kế hoạch năng lượng."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-61",
+          "text": "This is the end of the AES Automotive series.",
+          "start": 309.36,
+          "end": 313.52,
+          "subs": {
+            "vi": "Đây là bài cuối của loạt AES Automotive."
+          }
+        },
+        {
+          "id": "aes-4-4-iso-15118-62",
+          "text": "You learned networks, diagnostics, process and safety, and charging.",
+          "start": 314.3,
+          "end": 319.21,
+          "subs": {
+            "vi": "Bạn đã học mạng, chẩn đoán, quy trình và an toàn, và sạc xe."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "AES Automotive",
+      "vocab": [
+        {
+          "word": "communication",
+          "meaning": "giao tiếp",
+          "ipa": "/kəˌmjuː.nəˈkeɪ.ʃən/",
+          "example": "The car needs communication with the charger."
+        },
+        {
+          "word": "grid",
+          "meaning": "lưới điện",
+          "ipa": "/ɡrɪd/",
+          "example": "Vehicle to grid means car to power grid."
+        },
+        {
+          "word": "payment",
+          "meaning": "thanh toán",
+          "ipa": "/ˈpeɪ.mənt/",
+          "example": "They handle payment."
+        },
+        {
+          "word": "app",
+          "meaning": "ứng dụng",
+          "ipa": "/æp/",
+          "example": "Drivers used a phone app."
+        },
+        {
+          "word": "basic",
+          "meaning": "cơ bản",
+          "ipa": "/ˈbeɪ.sɪk/",
+          "example": "DIN 70121 did basic communication."
+        },
+        {
+          "word": "function",
+          "meaning": "chức năng",
+          "ipa": "/ˈfʌŋk.ʃən/",
+          "example": "The newer part adds functions."
+        },
+        {
+          "word": "secure",
+          "meaning": "an toàn (bảo mật)",
+          "ipa": "/sɪˈkjʊr/",
+          "example": "They set up a secure connection."
+        },
+        {
+          "word": "connection",
+          "meaning": "kết nối",
+          "ipa": "/kəˈnek.ʃən/",
+          "example": "They set up a connection."
+        },
+        {
+          "word": "identify",
+          "meaning": "nhận diện",
+          "ipa": "/aɪˈden.t̬ə.faɪ/",
+          "example": "They identify each other."
+        },
+        {
+          "word": "energy",
+          "meaning": "năng lượng",
+          "ipa": "/ˈen.ɚ.dʒi/",
+          "example": "The car says how much energy it needs."
+        },
+        {
+          "word": "limit",
+          "meaning": "giới hạn",
+          "ipa": "/ˈlɪm.ɪt/",
+          "example": "The charger answers with its limits."
+        },
+        {
+          "word": "cable check",
+          "meaning": "kiểm tra cáp",
+          "ipa": "/ˈkeɪ.bəl tʃek/",
+          "example": "They do a cable check."
+        },
+        {
+          "word": "pre-charge",
+          "meaning": "sạc sơ bộ",
+          "ipa": "/priː tʃɑːrdʒ/",
+          "example": "Pre-charge matches the voltage."
+        },
+        {
+          "word": "identity",
+          "meaning": "danh tính",
+          "ipa": "/aɪˈden.t̬ə.t̬i/",
+          "example": "The car shows its identity."
+        },
+        {
+          "word": "certificate",
+          "meaning": "chứng chỉ",
+          "ipa": "/sɚˈtɪf.ɪ.kət/",
+          "example": "A digital certificate proves identity."
+        },
+        {
+          "word": "automatically",
+          "meaning": "tự động",
+          "ipa": "/ˌɔː.t̬əˈmæt̬.ɪ.kəl.i/",
+          "example": "Payment is done automatically."
+        },
+        {
+          "word": "chain of trust",
+          "meaning": "chuỗi tin cậy",
+          "ipa": "/tʃeɪn əv trʌst/",
+          "example": "It uses a chain of trust."
+        },
+        {
+          "word": "two-way",
+          "meaning": "hai chiều",
+          "ipa": "/ˌtuː ˈweɪ/",
+          "example": "It supports two-way charging."
+        },
+        {
+          "word": "give back",
+          "meaning": "trả lại",
+          "ipa": "/ɡɪv bæk/",
+          "example": "The car can give energy back."
+        },
+        {
+          "word": "smart charging",
+          "meaning": "sạc thông minh",
+          "ipa": "/smɑːrt ˈtʃɑːr.dʒɪŋ/",
+          "example": "It works with smart charging."
+        },
+        {
+          "word": "complex",
+          "meaning": "phức tạp",
+          "ipa": "/kəmˈpleks/",
+          "example": "The system is complex."
+        },
+        {
+          "word": "management",
+          "meaning": "quản lý",
+          "ipa": "/ˈmæn.ɪdʒ.mənt/",
+          "example": "It needs good certificate management."
+        },
+        {
+          "word": "compatibility",
+          "meaning": "sự tương thích",
+          "ipa": "/kəmˌpæt̬.əˈbɪl.ə.t̬i/",
+          "example": "It needs compatibility tests."
+        },
+        {
+          "word": "support",
+          "meaning": "hỗ trợ",
+          "ipa": "/səˈpɔːrt/",
+          "example": "The car must support the standard."
+        },
+        {
+          "word": "billing",
+          "meaning": "tính tiền",
+          "ipa": "/ˈbɪl.ɪŋ/",
+          "example": "Tesla does billing automatically."
+        },
+        {
+          "word": "attack",
+          "meaning": "tấn công",
+          "ipa": "/əˈtæk/",
+          "example": "A weak system can be attacked."
+        },
+        {
+          "word": "version",
+          "meaning": "phiên bản",
+          "ipa": "/ˈvɝː.ʒən/",
+          "example": "Cars may support different versions."
+        },
+        {
+          "word": "Plug and Charge",
+          "meaning": "Plug and Charge (cắm là sạc)",
+          "ipa": "/plʌɡ ənd tʃɑːrdʒ/",
+          "example": "Plug and Charge starts charging by itself."
+        }
+      ]
     }
   ]
 }
