@@ -576,3 +576,10 @@ Cách làm và các bẫy gặp phải:
 
 - **Yêu cầu:** vừa mở app, trang chủ phải ở tab danh mục thư mục (menu), không phải tab Nghe.
 - **Sửa:** `defaultTab` trong `src/lib/homeTabs.ts` trả `'menu'` khi tắt chế độ chép chính tả; test cập nhật theo.
+
+## Tắt thẻ "chấm điểm" (celebration) để danh sách nghe không dừng khi tắt màn hình
+
+- **Hiện tượng:** chọn danh sách, nghe hết bài 1 rồi tắt màn hình thì vẫn dừng (iPhone, thỉnh thoảng).
+- **Nguyên nhân nghi ngờ còn lại:** thẻ "well done" nổi trên màn hình và chế độ shadow vẫn chờ thẻ này biến mất (bằng timer) rồi mới sang bài; iOS treo trang trước khi timer chạy.
+- **Sửa:** bỏ hẳn thẻ celebration (XP/streak vẫn được ghi), bài kế tiếp chạy ngay, kể cả sau lần dừng cuối của shadow. Bỏ prop `celebrating`. Đã bỏ khỏi App, giữ lại `Celebration.tsx` / `celebrate.ts` để bật lại nếu cần.
+- **Bài học:** không để bước chuyển bài phụ thuộc vào hiệu ứng giao diện hay timer.

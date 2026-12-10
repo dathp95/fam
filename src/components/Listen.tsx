@@ -50,7 +50,6 @@ interface Props {
   theme: 'light' | 'dark'
   onToggleTheme: () => void
   /** The "well done" card is on screen: what comes after the end of a lesson waits until it is gone. */
-  celebrating: boolean
 }
 
 interface Current {
@@ -75,7 +74,7 @@ const inBackground = (): boolean => document.visibilityState === 'hidden'
 /** How long the caption of a F / A / M round stays before the lesson plays. */
 const CAPTION_MS = 3000
 
-export function Listen({ queue, index, source, startAt, resolveSource, onFinished, onPosition, onBack, onDictate, theme, onToggleTheme, celebrating }: Props) {
+export function Listen({ queue, index, source, startAt, resolveSource, onFinished, onPosition, onBack, onDictate, theme, onToggleTheme }: Props) {
   const { m: t } = useLang()
   const [prefs, setPrefs] = useState<ListenPrefs>(loadListenPrefs)
   // A list starts playing at once; a single lesson waits for the play button (browsers may block autoplay).
@@ -100,7 +99,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   const shadowOn = useRef(false)
   const shadowCur = useRef(-1)
   const waitTimer = useRef(0)
-  /** Only to render again after something was left in a ref (a step waiting for the celebration to go). */
+  /** Only to render again after something was left in a ref (a step waiting to run). */
   const [, setRenders] = useState(0)
   const shadowApi = useRef<{ begin: (i: number) => void; finish: (i: number) => void }>({ begin: () => {}, finish: () => {} })
   const cancelWait = useCallback(() => {
@@ -142,7 +141,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   )
   // Latest queue handlers for the audio's "ended" event and the lock screen.
   const queueHandlers = useRef({ onEnded: () => {}, goStep: (_dir: 1 | -1) => {} })
-  /** What to do once the celebration is gone: replay the lesson or move on to the next one. */
+  /** What to do after the last shadow pause: replay the lesson or move on to the next one. */
   const pendingStep = useRef<AfterEnd | null>(null)
   const onEnded = useCallback(() => queueHandlers.current.onEnded(), [])
   const player = useListenPlayer(current.source, { rate: prefs.rate, startAt: current.startAt, autoPlay: current.autoPlay, onSave: save, onEnded })
@@ -371,8 +370,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
         void goToPos(to, order, hasSteps(special) || cinema)
       },
     }
-    // The celebration just ended while the lesson had already finished: carry on now.
-    if ((!celebrating || inBackground()) && pendingStep.current) {
+    // The last shadow pause of the lesson is over: carry on now.
+    if (pendingStep.current) {
       const step = pendingStep.current
       pendingStep.current = null
       run(step)
@@ -507,10 +506,12 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     } else {
       shadowCur.current = -1
       finishLesson(true) // only now: the last sentence has been said
-      // The "well done" card shows now (same tick), so the next step (repeat, next lesson) waits until it is gone:
-      // the effect below runs it once `celebrating` is false again. Playing at once would start under the card.
+      // The next step (repeat, next lesson) runs in the render that follows, with nothing to wait for.
       const step = afterEnd(queue.length, pos, repeat)
-      if (step.kind !== 'stop') pendingStep.current = step
+      if (step.kind !== 'stop') {
+        pendingStep.current = step
+        setRenders((n) => n + 1)
+      }
     }
   }
   useEffect(() => {
@@ -521,7 +522,6 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     const onHide = () => {
       if (document.visibilityState !== 'hidden') return
       if (waitTimer.current) shadowApi.current.finish(shadowCur.current)
-      setRenders((n) => n + 1) // runs a step that was waiting for the celebration card
     }
     document.addEventListener('visibilitychange', onHide)
     return () => document.removeEventListener('visibilitychange', onHide)

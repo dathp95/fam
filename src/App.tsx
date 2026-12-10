@@ -1,7 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { About } from './components/About.tsx'
 import { Guide } from './components/Guide.tsx'
-import { CelebrationToast } from './components/Celebration.tsx'
 import { Donate } from './components/Donate.tsx'
 import { Home } from './components/Home.tsx'
 import { Vocab } from './components/Vocab.tsx'
@@ -18,7 +17,6 @@ import { useTheme } from './hooks/useTheme.ts'
 import { deleteCatalogLesson, moveCatalogLesson, setFolderHidden, setFolderPassword, swapFolders } from './lib/adminPublish.ts'
 import { cleanFolderName, folderOf } from './lib/folders.ts'
 import { assetUrl, loadCatalog, type LoadedCatalog } from './lib/catalog.ts'
-import { buildCelebration, type Celebration } from './lib/celebrate.ts'
 import { dictationXp, forgetDictation, loadDictations, recordDictation, resumeDictation, saveDictations, type Dictations } from './lib/dictate.ts'
 import { averageScore } from './lib/diff.ts'
 import { SHADOW_XP } from './lib/shadow.ts'
@@ -87,13 +85,6 @@ export default function App() {
   const [homeTab, setHomeTab] = useState<HomeTab>(defaultTab(DICTATION_ENABLED))
   // The folder open in the listening list, kept while a lesson is open so "back" returns to it.
   const [homeFolder, setHomeFolder] = useState<string | null>(null)
-  const [celebration, setCelebration] = useState<Celebration | null>(null)
-  const dismissCelebration = useCallback(() => setCelebration(null), [])
-  // The latest progress, for handlers that run from effects (a finished listen).
-  const progressRef = useRef(progress)
-  useEffect(() => {
-    progressRef.current = progress
-  })
 
   const refresh = useCallback(async () => {
     try {
@@ -428,17 +419,14 @@ File audio được chuyển vào inbox/lessons/done/, file của thư mục đ�
           startAt={view.startAt}
           resolveSource={loadSource}
           onFinished={(id, shadowed) => {
-            const before = progressRef.current
-            const after = recordListen(before, id, new Date(), shadowed ? SHADOW_XP : LISTEN_XP)
-            setProgress(after)
-            setCelebration(buildCelebration(before, after, id, Date.now(), Math.random()))
+            // No "well done" card any more: it floated over the screen and the next lesson used to wait for it.
+            setProgress((p) => recordListen(p, id, new Date(), shadowed ? SHADOW_XP : LISTEN_XP))
           }}
           onPosition={(id, seconds) => setProgress((p) => recordPosition(p, id, seconds))}
           onBack={() => goBack(view.from)}
           onDictate={(lesson) => void dictate(lesson)}
           theme={theme}
           onToggleTheme={toggle}
-          celebrating={celebration !== null}
         />
       )}
       {view.name === 'streak' && <Streak progress={progress} onBack={goHome} />}
@@ -474,7 +462,6 @@ File audio được chuyển vào inbox/lessons/done/, file của thư mục đ�
           onVocab={view.lesson.kind !== 'tts' && (view.lesson.vocab?.length ?? 0) > 0 ? () => setView({ name: 'vocab', lesson: view.lesson as StaticLesson | MediaLesson, from: view }) : undefined}
         />
       )}
-      {celebration && <CelebrationToast key={celebration.id} data={celebration} onDone={dismissCelebration} />}
       {/* The footer would sit below the control bar and push it up at the end of the list. */}
       {view.name !== 'listen' && (
         <SiteFooter
