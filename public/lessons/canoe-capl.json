@@ -1,0 +1,2431 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "capl-1-1-hello-capl",
+      "kind": "static",
+      "title": "CAPL 1.1 : Hello CAPL",
+      "langId": "en",
+      "createdAt": 1796912670311,
+      "audioUrl": "lessons/voa/capl-1-1-hello-capl.mp3",
+      "duration": 165.984,
+      "sentences": [
+        {
+          "id": "capl-1-1-hello-capl-1",
+          "text": "CAPL is a small programming language.",
+          "start": 0.0,
+          "end": 2.57,
+          "subs": {
+            "vi": "CAPL là một ngôn ngữ lập trình nhỏ."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-2",
+          "text": "It is made by Vector.",
+          "start": 3.36,
+          "end": 5.14,
+          "subs": {
+            "vi": "Nó do Vector tạo ra."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-3",
+          "text": "CAPL means communication access programming language.",
+          "start": 5.93,
+          "end": 9.51,
+          "subs": {
+            "vi": "CAPL nghĩa là ngôn ngữ lập trình truy cập giao tiếp."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-4",
+          "text": "Engineers use CAPL in CANoe and CANalyzer.",
+          "start": 10.3,
+          "end": 14.07,
+          "subs": {
+            "vi": "Kỹ sư dùng CAPL trong CANoe và CANalyzer."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-5",
+          "text": "With CAPL, we can read messages on the bus.",
+          "start": 14.86,
+          "end": 17.77,
+          "subs": {
+            "vi": "Với CAPL, chúng ta có thể đọc các thông điệp trên bus."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-6",
+          "text": "We can also send messages and test an ECU.",
+          "start": 18.55,
+          "end": 22.04,
+          "subs": {
+            "vi": "Chúng ta cũng có thể gửi thông điệp và kiểm thử một ECU."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-7",
+          "text": "CAPL is event-based.",
+          "start": 22.82,
+          "end": 24.63,
+          "subs": {
+            "vi": "CAPL chạy theo sự kiện."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-8",
+          "text": "This means the code runs when something happens.",
+          "start": 25.42,
+          "end": 28.25,
+          "subs": {
+            "vi": "Điều này nghĩa là code chạy khi có chuyện xảy ra."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-9",
+          "text": "An event can be a key press, a timer, or a new message.",
+          "start": 29.04,
+          "end": 32.53,
+          "subs": {
+            "vi": "Một sự kiện có thể là bấm phím, một bộ đếm giờ, hoặc một thông điệp mới."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-10",
+          "text": "Each event has its own block of code.",
+          "start": 33.31,
+          "end": 35.86,
+          "subs": {
+            "vi": "Mỗi sự kiện có khối code riêng."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-11",
+          "text": "A block starts with the word on.",
+          "start": 36.65,
+          "end": 38.74,
+          "subs": {
+            "vi": "Một khối bắt đầu bằng từ on."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-12",
+          "text": "For example, the start event runs once when the measurement starts.",
+          "start": 39.53,
+          "end": 43.25,
+          "subs": {
+            "vi": "Ví dụ, sự kiện bắt đầu chạy một lần khi phép đo bắt đầu."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-13",
+          "text": "The stop measurement event runs once when the measurement stops.",
+          "start": 44.04,
+          "end": 47.74,
+          "subs": {
+            "vi": "Sự kiện dừng đo chạy một lần khi phép đo dừng."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-14",
+          "text": "In CANoe, a measurement is one run of the test.",
+          "start": 48.53,
+          "end": 51.68,
+          "subs": {
+            "vi": "Trong CANoe, một phép đo là một lần chạy bài kiểm thử."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-15",
+          "text": "You press Start to begin and Stop to end.",
+          "start": 52.46,
+          "end": 55.01,
+          "subs": {
+            "vi": "Bạn bấm Start để bắt đầu và Stop để kết thúc."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-16",
+          "text": "To print a text, we use the write function.",
+          "start": 55.8,
+          "end": 58.54,
+          "subs": {
+            "vi": "Để in một đoạn chữ, chúng ta dùng hàm write."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-17",
+          "text": "The text appears in the Write window.",
+          "start": 59.33,
+          "end": 61.64,
+          "subs": {
+            "vi": "Chữ này hiện ra trong cửa sổ Write."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-18",
+          "text": "Here is our first program.",
+          "start": 62.42,
+          "end": 64.35,
+          "subs": {
+            "vi": "Đây là chương trình đầu tiên của chúng ta."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-19",
+          "text": "In the start event, it writes the text, Hello from CAPL.",
+          "start": 65.14,
+          "end": 68.6,
+          "subs": {
+            "vi": "Trong sự kiện bắt đầu, nó viết dòng chữ: Hello from CAPL."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-20",
+          "text": "In the stop measurement event, it writes, Measurement stopped.",
+          "start": 69.38,
+          "end": 72.77,
+          "subs": {
+            "vi": "Trong sự kiện dừng đo, nó viết: Measurement stopped."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-21",
+          "text": "Now let us see how to run it.",
+          "start": 73.56,
+          "end": 75.49,
+          "subs": {
+            "vi": "Bây giờ hãy xem cách chạy nó."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-22",
+          "text": "First, create a node in the simulation setup.",
+          "start": 76.27,
+          "end": 79.25,
+          "subs": {
+            "vi": "Đầu tiên, tạo một node trong phần thiết lập mô phỏng."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-23",
+          "text": "A node is a simulated ECU.",
+          "start": 80.04,
+          "end": 82.49,
+          "subs": {
+            "vi": "Một node là một ECU mô phỏng."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-24",
+          "text": "Second, attach a CAPL file to the node.",
+          "start": 83.28,
+          "end": 86.09,
+          "subs": {
+            "vi": "Thứ hai, gắn một file CAPL vào node."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-25",
+          "text": "Third, press compile and check that there are no errors.",
+          "start": 86.88,
+          "end": 90.22,
+          "subs": {
+            "vi": "Thứ ba, bấm biên dịch và kiểm tra là không có lỗi."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-26",
+          "text": "Then press Start in the main window and open the Write window.",
+          "start": 91.01,
+          "end": 94.66,
+          "subs": {
+            "vi": "Sau đó bấm Start ở cửa sổ chính và mở cửa sổ Write."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-27",
+          "text": "You will see the text, Hello from CAPL.",
+          "start": 95.45,
+          "end": 98.02,
+          "subs": {
+            "vi": "Bạn sẽ thấy dòng chữ: Hello from CAPL."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-28",
+          "text": "After you press Stop, you will see the second text.",
+          "start": 98.81,
+          "end": 101.84,
+          "subs": {
+            "vi": "Sau khi bấm Stop, bạn sẽ thấy dòng chữ thứ hai."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-29",
+          "text": "Always practice on a simulated bus.",
+          "start": 102.62,
+          "end": 105.27,
+          "subs": {
+            "vi": "Hãy luôn luyện tập trên bus mô phỏng."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-30",
+          "text": "Never send frames to a real car by mistake.",
+          "start": 106.06,
+          "end": 109.16,
+          "subs": {
+            "vi": "Đừng bao giờ gửi khung lên xe thật do nhầm lẫn."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-31",
+          "text": "Now a quick review.",
+          "start": 109.94,
+          "end": 111.56,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-32",
+          "text": "Question one: what does CAPL do?",
+          "start": 113.9,
+          "end": 116.31,
+          "subs": {
+            "vi": "Câu hỏi một: CAPL làm được gì?"
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-33",
+          "text": "it lets us read, send, and test messages in CANoe.",
+          "start": 117.41,
+          "end": 121.23,
+          "subs": {
+            "vi": "nó cho phép chúng ta đọc, gửi và kiểm thử thông điệp trong CANoe."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-34",
+          "text": "Question two: when does the start event run?",
+          "start": 123.58,
+          "end": 126.37,
+          "subs": {
+            "vi": "Câu hỏi hai: sự kiện bắt đầu chạy khi nào?"
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-35",
+          "text": "it runs once, when the measurement starts.",
+          "start": 127.46,
+          "end": 130.01,
+          "subs": {
+            "vi": "nó chạy một lần, khi phép đo bắt đầu."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-36",
+          "text": "Question three: which function prints a text?",
+          "start": 132.36,
+          "end": 135.2,
+          "subs": {
+            "vi": "Câu hỏi ba: hàm nào in một đoạn chữ?"
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-37",
+          "text": "the write function prints a text in the Write window.",
+          "start": 136.3,
+          "end": 139.28,
+          "subs": {
+            "vi": "hàm write in chữ ra cửa sổ Write."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-38",
+          "text": "Question four: what must we do before we press Start?",
+          "start": 141.62,
+          "end": 144.97,
+          "subs": {
+            "vi": "Câu hỏi bốn: chúng ta phải làm gì trước khi bấm Start?"
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-39",
+          "text": "we press compile and check that there are no errors.",
+          "start": 146.06,
+          "end": 149.12,
+          "subs": {
+            "vi": "chúng ta bấm biên dịch và kiểm tra là không có lỗi."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-40",
+          "text": "Question five: why do we practice on a simulated bus?",
+          "start": 151.46,
+          "end": 155.21,
+          "subs": {
+            "vi": "Câu hỏi năm: tại sao chúng ta luyện tập trên bus mô phỏng?"
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-41",
+          "text": "because a frame sent to a real car by mistake can cause problems.",
+          "start": 156.31,
+          "end": 160.66,
+          "subs": {
+            "vi": "vì một khung gửi nhầm lên xe thật có thể gây ra vấn đề."
+          }
+        },
+        {
+          "id": "capl-1-1-hello-capl-42",
+          "text": "In the next lesson, we will learn about variables and key events.",
+          "start": 161.45,
+          "end": 165.2,
+          "subs": {
+            "vi": "Trong bài tiếp theo, chúng ta sẽ học về biến và sự kiện phím."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "CANoe-CAPL",
+      "vocab": [
+        {
+          "word": "programming language",
+          "meaning": "ngôn ngữ lập trình",
+          "ipa": "/ˈproʊ.ɡræm.ɪŋ ˈlæŋ.ɡwɪdʒ/",
+          "example": "CAPL is a programming language."
+        },
+        {
+          "word": "engineer",
+          "meaning": "kỹ sư",
+          "ipa": "/ˌen.dʒɪˈnɪr/",
+          "example": "Engineers use CAPL."
+        },
+        {
+          "word": "read",
+          "meaning": "đọc",
+          "ipa": "/riːd/",
+          "example": "We can read messages."
+        },
+        {
+          "word": "send",
+          "meaning": "gửi",
+          "ipa": "/send/",
+          "example": "We can send messages."
+        },
+        {
+          "word": "test",
+          "meaning": "kiểm thử",
+          "ipa": "/test/",
+          "example": "We test an ECU."
+        },
+        {
+          "word": "event",
+          "meaning": "sự kiện",
+          "ipa": "/ɪˈvent/",
+          "example": "CAPL is event-based."
+        },
+        {
+          "word": "event-based",
+          "meaning": "chạy theo sự kiện",
+          "ipa": "/ɪˈvent beɪst/",
+          "example": "CAPL is event-based."
+        },
+        {
+          "word": "happen",
+          "meaning": "xảy ra",
+          "ipa": "/ˈhæp.ən/",
+          "example": "The code runs when something happens."
+        },
+        {
+          "word": "key press",
+          "meaning": "lần bấm phím",
+          "ipa": "/kiː pres/",
+          "example": "An event can be a key press."
+        },
+        {
+          "word": "timer",
+          "meaning": "bộ đếm giờ",
+          "ipa": "/ˈtaɪ.mɚ/",
+          "example": "A timer can be an event."
+        },
+        {
+          "word": "block",
+          "meaning": "khối",
+          "ipa": "/blɑːk/",
+          "example": "Each event has a block of code."
+        },
+        {
+          "word": "measurement",
+          "meaning": "phép đo (một lần chạy trong CANoe)",
+          "ipa": "/ˈmeʒ.ɚ.mənt/",
+          "example": "The measurement starts."
+        },
+        {
+          "word": "start",
+          "meaning": "bắt đầu",
+          "ipa": "/stɑːrt/",
+          "example": "Press Start to begin."
+        },
+        {
+          "word": "stop",
+          "meaning": "dừng",
+          "ipa": "/stɑːp/",
+          "example": "Press Stop to end."
+        },
+        {
+          "word": "write function",
+          "meaning": "hàm write (in chữ)",
+          "ipa": "/raɪt ˈfʌŋk.ʃən/",
+          "example": "We use the write function to print."
+        },
+        {
+          "word": "window",
+          "meaning": "cửa sổ",
+          "ipa": "/ˈwɪn.doʊ/",
+          "example": "The text appears in the Write window."
+        },
+        {
+          "word": "program",
+          "meaning": "chương trình",
+          "ipa": "/ˈproʊ.ɡræm/",
+          "example": "Here is our first program."
+        },
+        {
+          "word": "node",
+          "meaning": "node (ECU mô phỏng)",
+          "ipa": "/noʊd/",
+          "example": "A node is a simulated ECU."
+        },
+        {
+          "word": "simulated",
+          "meaning": "được mô phỏng",
+          "ipa": "/ˈsɪm.jə.leɪ.t̬ɪd/",
+          "example": "Use a simulated bus."
+        },
+        {
+          "word": "attach",
+          "meaning": "gắn",
+          "ipa": "/əˈtætʃ/",
+          "example": "Attach a CAPL file to the node."
+        },
+        {
+          "word": "compile",
+          "meaning": "biên dịch",
+          "ipa": "/kəmˈpaɪl/",
+          "example": "Press compile first."
+        },
+        {
+          "word": "error",
+          "meaning": "lỗi",
+          "ipa": "/ˈer.ɚ/",
+          "example": "Check that there are no errors."
+        },
+        {
+          "word": "by mistake",
+          "meaning": "do nhầm lẫn",
+          "ipa": "/baɪ mɪˈsteɪk/",
+          "example": "Never send frames by mistake."
+        },
+        {
+          "word": "for example",
+          "meaning": "ví dụ",
+          "ipa": "/fɔːr ɪɡˈzæm.pəl/",
+          "example": "For example, the start event."
+        },
+        {
+          "word": "communication access programming language",
+          "meaning": "ngôn ngữ lập trình truy cập giao tiếp",
+          "ipa": "/kəˌmjuː.nɪˈkeɪ.ʃən ˈæk.ses ˈproʊ.ɡræm.ɪŋ ˈlæŋ.ɡwɪdʒ/",
+          "example": "CAPL means communication access programming language."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        },
+        {
+          "word": "question",
+          "meaning": "câu hỏi",
+          "ipa": "/ˈkwes.tʃən/",
+          "example": "Question one: what does CAPL do?"
+        },
+        {
+          "word": "answer",
+          "meaning": "câu trả lời",
+          "ipa": "/ˈæn.sɚ/",
+          "example": "Answer: it runs once."
+        }
+      ]
+    },
+    {
+      "id": "capl-1-2-variables-and-key-events",
+      "kind": "static",
+      "title": "CAPL 1.2 : Variables and Key Events",
+      "langId": "en",
+      "createdAt": 1796912802071,
+      "audioUrl": "lessons/voa/capl-1-2-variables-and-key-events.mp3",
+      "duration": 182.136,
+      "sentences": [
+        {
+          "id": "capl-1-2-variables-and-key-events-1",
+          "text": "In the last lesson, we printed a text.",
+          "start": 0.0,
+          "end": 2.6,
+          "subs": {
+            "vi": "Trong bài trước, chúng ta đã in một đoạn chữ."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-2",
+          "text": "Now we will count key presses.",
+          "start": 3.38,
+          "end": 5.53,
+          "subs": {
+            "vi": "Bây giờ chúng ta sẽ đếm số lần bấm phím."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-3",
+          "text": "For this, we need a variable.",
+          "start": 6.31,
+          "end": 8.38,
+          "subs": {
+            "vi": "Để làm vậy, chúng ta cần một biến."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-4",
+          "text": "A variable stores a value.",
+          "start": 9.17,
+          "end": 11.14,
+          "subs": {
+            "vi": "Một biến lưu trữ một giá trị."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-5",
+          "text": "In CAPL, we declare variables in a special block called variables.",
+          "start": 11.93,
+          "end": 16.11,
+          "subs": {
+            "vi": "Trong CAPL, chúng ta khai báo biến trong một khối đặc biệt gọi là variables."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-6",
+          "text": "A variable declared there is called a global variable.",
+          "start": 16.9,
+          "end": 20.38,
+          "subs": {
+            "vi": "Một biến được khai báo ở đó gọi là biến toàn cục."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-7",
+          "text": "It exists for the whole measurement.",
+          "start": 21.17,
+          "end": 23.29,
+          "subs": {
+            "vi": "Nó tồn tại suốt phép đo."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-8",
+          "text": "It keeps its value between events.",
+          "start": 24.07,
+          "end": 26.36,
+          "subs": {
+            "vi": "Nó giữ nguyên giá trị giữa các sự kiện."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-9",
+          "text": "By habit, we start a global name with the letter g.",
+          "start": 27.14,
+          "end": 30.49,
+          "subs": {
+            "vi": "Theo thói quen, chúng ta bắt đầu tên biến toàn cục bằng chữ g."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-10",
+          "text": "For example, g count.",
+          "start": 31.27,
+          "end": 33.27,
+          "subs": {
+            "vi": "Ví dụ, g count."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-11",
+          "text": "Our variable is an integer, so it has no decimal part.",
+          "start": 34.06,
+          "end": 37.85,
+          "subs": {
+            "vi": "Biến của chúng ta là số nguyên, nên không có phần thập phân."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-12",
+          "text": "We set its first value to zero.",
+          "start": 38.64,
+          "end": 40.88,
+          "subs": {
+            "vi": "Chúng ta đặt giá trị đầu tiên là 0."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-13",
+          "text": "Next, we use the key event.",
+          "start": 41.66,
+          "end": 43.81,
+          "subs": {
+            "vi": "Tiếp theo, chúng ta dùng sự kiện phím."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-14",
+          "text": "The key event runs when we press a key.",
+          "start": 44.59,
+          "end": 47.21,
+          "subs": {
+            "vi": "Sự kiện phím chạy khi chúng ta bấm một phím."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-15",
+          "text": "For example, the key A event runs each time we press A.",
+          "start": 48.0,
+          "end": 51.73,
+          "subs": {
+            "vi": "Ví dụ, sự kiện phím A chạy mỗi lần chúng ta bấm A."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-16",
+          "text": "In this event, we add one to the variable.",
+          "start": 52.51,
+          "end": 55.33,
+          "subs": {
+            "vi": "Trong sự kiện này, chúng ta cộng thêm 1 vào biến."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-17",
+          "text": "Then we write the new value.",
+          "start": 56.11,
+          "end": 57.97,
+          "subs": {
+            "vi": "Sau đó chúng ta viết giá trị mới."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-18",
+          "text": "In the text, percent d is a placeholder for an integer.",
+          "start": 58.75,
+          "end": 62.48,
+          "subs": {
+            "vi": "Trong đoạn chữ, percent d là chỗ giữ chỗ cho một số nguyên."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-19",
+          "text": "CANoe replaces it with the value of the variable.",
+          "start": 63.26,
+          "end": 66.77,
+          "subs": {
+            "vi": "CANoe thay nó bằng giá trị của biến."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-20",
+          "text": "If the value is three, the text shows, Count equals three.",
+          "start": 67.56,
+          "end": 71.12,
+          "subs": {
+            "vi": "Nếu giá trị là 3, đoạn chữ hiện: Count bằng 3."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-21",
+          "text": "Another key event uses the key R.",
+          "start": 71.9,
+          "end": 74.45,
+          "subs": {
+            "vi": "Một sự kiện phím khác dùng phím R."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-22",
+          "text": "It sets the variable back to zero.",
+          "start": 75.24,
+          "end": 77.65,
+          "subs": {
+            "vi": "Nó đặt biến về lại 0."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-23",
+          "text": "This is called a reset.",
+          "start": 78.43,
+          "end": 80.17,
+          "subs": {
+            "vi": "Việc này gọi là đặt lại (reset)."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-24",
+          "text": "Let us test it.",
+          "start": 80.95,
+          "end": 82.37,
+          "subs": {
+            "vi": "Hãy kiểm tra nó."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-25",
+          "text": "Press Start, then click on a CANoe window.",
+          "start": 83.16,
+          "end": 86.17,
+          "subs": {
+            "vi": "Bấm Start, rồi bấm vào một cửa sổ của CANoe."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-26",
+          "text": "If a CAPL window is active, the key does nothing.",
+          "start": 86.95,
+          "end": 90.25,
+          "subs": {
+            "vi": "Nếu một cửa sổ CAPL đang được chọn, phím sẽ không làm gì cả."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-27",
+          "text": "Press A three times, and you see one, two, and three.",
+          "start": 91.03,
+          "end": 94.4,
+          "subs": {
+            "vi": "Bấm A ba lần, và bạn thấy 1, 2 và 3."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-28",
+          "text": "Press R, and you see zero.",
+          "start": 95.18,
+          "end": 97.28,
+          "subs": {
+            "vi": "Bấm R, và bạn thấy 0."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-29",
+          "text": "Press A again, and you see one.",
+          "start": 98.06,
+          "end": 100.16,
+          "subs": {
+            "vi": "Bấm A lần nữa, và bạn thấy 1."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-30",
+          "text": "What if the variable is inside the key event?",
+          "start": 102.5,
+          "end": 105.25,
+          "subs": {
+            "vi": "Nếu biến nằm bên trong sự kiện phím thì sao?"
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-31",
+          "text": "Then it is a local variable.",
+          "start": 106.34,
+          "end": 108.56,
+          "subs": {
+            "vi": "Khi đó nó là biến cục bộ."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-32",
+          "text": "It starts again from zero at each key press.",
+          "start": 109.34,
+          "end": 112.3,
+          "subs": {
+            "vi": "Nó bắt đầu lại từ 0 ở mỗi lần bấm phím."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-33",
+          "text": "So the text always shows one.",
+          "start": 113.09,
+          "end": 115.13,
+          "subs": {
+            "vi": "Vì vậy đoạn chữ luôn hiện 1."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-34",
+          "text": "Now a quick review.",
+          "start": 115.92,
+          "end": 117.51,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-35",
+          "text": "Question one: where do we declare a global variable?",
+          "start": 119.86,
+          "end": 122.93,
+          "subs": {
+            "vi": "Câu hỏi một: chúng ta khai báo biến toàn cục ở đâu?"
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-36",
+          "text": "we declare it in the variables block.",
+          "start": 124.03,
+          "end": 126.49,
+          "subs": {
+            "vi": "chúng ta khai báo nó trong khối variables."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-37",
+          "text": "Question two: why does the variable keep its value?",
+          "start": 128.83,
+          "end": 132.05,
+          "subs": {
+            "vi": "Câu hỏi hai: tại sao biến giữ nguyên giá trị?"
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-38",
+          "text": "because it is a global variable, and it exists for the whole measurement.",
+          "start": 133.15,
+          "end": 137.41,
+          "subs": {
+            "vi": "vì nó là biến toàn cục, và nó tồn tại suốt phép đo."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-39",
+          "text": "Question three: what does percent d mean in the write text?",
+          "start": 139.75,
+          "end": 143.02,
+          "subs": {
+            "vi": "Câu hỏi ba: percent d nghĩa là gì trong đoạn chữ của write?"
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-40",
+          "text": "it is a placeholder for an integer.",
+          "start": 144.12,
+          "end": 146.38,
+          "subs": {
+            "vi": "nó là chỗ giữ chỗ cho một số nguyên."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-41",
+          "text": "Question four: what does the key R do in our program?",
+          "start": 148.73,
+          "end": 151.88,
+          "subs": {
+            "vi": "Câu hỏi bốn: phím R làm gì trong chương trình của chúng ta?"
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-42",
+          "text": "it sets the variable back to zero.",
+          "start": 152.98,
+          "end": 155.38,
+          "subs": {
+            "vi": "nó đặt biến về lại 0."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-43",
+          "text": "Question five: what happens if the variable is inside the key event?",
+          "start": 157.73,
+          "end": 161.74,
+          "subs": {
+            "vi": "Câu hỏi năm: chuyện gì xảy ra nếu biến nằm bên trong sự kiện phím?"
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-44",
+          "text": "it starts from zero each time, so the text always shows one.",
+          "start": 162.84,
+          "end": 166.9,
+          "subs": {
+            "vi": "nó bắt đầu từ 0 mỗi lần, nên đoạn chữ luôn hiện 1."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-45",
+          "text": "Question six: why does a key sometimes do nothing?",
+          "start": 169.25,
+          "end": 172.28,
+          "subs": {
+            "vi": "Câu hỏi sáu: tại sao đôi khi phím không làm gì cả?"
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-46",
+          "text": "because a CAPL window is active, not a CANoe window.",
+          "start": 173.38,
+          "end": 177.15,
+          "subs": {
+            "vi": "vì một cửa sổ CAPL đang được chọn, không phải cửa sổ CANoe."
+          }
+        },
+        {
+          "id": "capl-1-2-variables-and-key-events-47",
+          "text": "In the next lesson, we will read messages from the bus.",
+          "start": 177.94,
+          "end": 181.35,
+          "subs": {
+            "vi": "Trong bài tiếp theo, chúng ta sẽ đọc các thông điệp từ bus."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "CANoe-CAPL",
+      "vocab": [
+        {
+          "word": "variable",
+          "meaning": "biến",
+          "ipa": "/ˈver.i.ə.bəl/",
+          "example": "A variable stores a value."
+        },
+        {
+          "word": "store",
+          "meaning": "lưu trữ",
+          "ipa": "/stɔːr/",
+          "example": "A variable stores a value."
+        },
+        {
+          "word": "value",
+          "meaning": "giá trị",
+          "ipa": "/ˈvæl.juː/",
+          "example": "The value is zero."
+        },
+        {
+          "word": "declare",
+          "meaning": "khai báo",
+          "ipa": "/dɪˈkler/",
+          "example": "We declare a variable."
+        },
+        {
+          "word": "global variable",
+          "meaning": "biến toàn cục",
+          "ipa": "/ˈɡloʊ.bəl ˈver.i.ə.bəl/",
+          "example": "A global variable keeps its value."
+        },
+        {
+          "word": "local variable",
+          "meaning": "biến cục bộ",
+          "ipa": "/ˈloʊ.kəl ˈver.i.ə.bəl/",
+          "example": "A local variable starts again each time."
+        },
+        {
+          "word": "whole",
+          "meaning": "toàn bộ",
+          "ipa": "/hoʊl/",
+          "example": "It exists for the whole measurement."
+        },
+        {
+          "word": "keep",
+          "meaning": "giữ",
+          "ipa": "/kiːp/",
+          "example": "It keeps its value."
+        },
+        {
+          "word": "between",
+          "meaning": "giữa",
+          "ipa": "/bɪˈtwiːn/",
+          "example": "It keeps its value between events."
+        },
+        {
+          "word": "by habit",
+          "meaning": "theo thói quen",
+          "ipa": "/baɪ ˈhæb.ɪt/",
+          "example": "By habit, we use the letter g."
+        },
+        {
+          "word": "integer",
+          "meaning": "số nguyên",
+          "ipa": "/ˈɪn.t̬ə.dʒɚ/",
+          "example": "Our variable is an integer."
+        },
+        {
+          "word": "decimal",
+          "meaning": "thập phân",
+          "ipa": "/ˈdes.ə.məl/",
+          "example": "An integer has no decimal part."
+        },
+        {
+          "word": "key event",
+          "meaning": "sự kiện phím",
+          "ipa": "/kiː ɪˈvent/",
+          "example": "The key event runs when we press a key."
+        },
+        {
+          "word": "press",
+          "meaning": "bấm",
+          "ipa": "/pres/",
+          "example": "Press A three times."
+        },
+        {
+          "word": "add",
+          "meaning": "cộng thêm",
+          "ipa": "/æd/",
+          "example": "We add one to the variable."
+        },
+        {
+          "word": "placeholder",
+          "meaning": "chỗ giữ chỗ",
+          "ipa": "/ˈpleɪsˌhoʊl.dɚ/",
+          "example": "Percent d is a placeholder."
+        },
+        {
+          "word": "replace",
+          "meaning": "thay thế",
+          "ipa": "/rɪˈpleɪs/",
+          "example": "CANoe replaces it with the value."
+        },
+        {
+          "word": "reset",
+          "meaning": "đặt lại",
+          "ipa": "/ˌriːˈset/",
+          "example": "This is called a reset."
+        },
+        {
+          "word": "set back to",
+          "meaning": "đặt về lại",
+          "ipa": "/set bæk tuː/",
+          "example": "It sets the variable back to zero."
+        },
+        {
+          "word": "active",
+          "meaning": "đang được chọn",
+          "ipa": "/ˈæk.tɪv/",
+          "example": "A CAPL window is active."
+        },
+        {
+          "word": "nothing",
+          "meaning": "không gì cả",
+          "ipa": "/ˈnʌθ.ɪŋ/",
+          "example": "The key does nothing."
+        },
+        {
+          "word": "inside",
+          "meaning": "bên trong",
+          "ipa": "/ɪnˈsaɪd/",
+          "example": "The variable is inside the event."
+        },
+        {
+          "word": "start again",
+          "meaning": "bắt đầu lại",
+          "ipa": "/stɑːrt əˈɡen/",
+          "example": "It starts again from zero."
+        },
+        {
+          "word": "always",
+          "meaning": "luôn luôn",
+          "ipa": "/ˈɔːl.weɪz/",
+          "example": "The text always shows one."
+        },
+        {
+          "word": "each time",
+          "meaning": "mỗi lần",
+          "ipa": "/iːtʃ taɪm/",
+          "example": "It runs each time we press A."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        },
+        {
+          "word": "question",
+          "meaning": "câu hỏi",
+          "ipa": "/ˈkwes.tʃən/",
+          "example": "Question one: what does CAPL do?"
+        },
+        {
+          "word": "answer",
+          "meaning": "câu trả lời",
+          "ipa": "/ˈæn.sɚ/",
+          "example": "Answer: it runs once."
+        }
+      ]
+    },
+    {
+      "id": "capl-1-3-send-and-receive-messages",
+      "kind": "static",
+      "title": "CAPL 1.3 : Send and Receive Messages",
+      "langId": "en",
+      "createdAt": 1796912950395,
+      "audioUrl": "lessons/voa/capl-1-3-send-and-receive-messages.mp3",
+      "duration": 210.024,
+      "sentences": [
+        {
+          "id": "capl-1-3-send-and-receive-messages-1",
+          "text": "In this lesson, we send and receive CAN messages.",
+          "start": 0.0,
+          "end": 3.53,
+          "subs": {
+            "vi": "Trong bài này, chúng ta gửi và nhận thông điệp CAN."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-2",
+          "text": "We need two nodes.",
+          "start": 4.32,
+          "end": 6.22,
+          "subs": {
+            "vi": "Chúng ta cần hai node."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-3",
+          "text": "One node sends the message, and the other node reads it.",
+          "start": 7.01,
+          "end": 10.64,
+          "subs": {
+            "vi": "Một node gửi thông điệp, và node còn lại đọc nó."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-4",
+          "text": "A node does not receive its own message.",
+          "start": 11.42,
+          "end": 14.36,
+          "subs": {
+            "vi": "Một node không nhận được thông điệp do chính nó gửi."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-5",
+          "text": "First, the sender node.",
+          "start": 15.14,
+          "end": 17.26,
+          "subs": {
+            "vi": "Đầu tiên là node gửi."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-6",
+          "text": "It needs a timer.",
+          "start": 18.05,
+          "end": 19.9,
+          "subs": {
+            "vi": "Nó cần một bộ đếm giờ."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-7",
+          "text": "A timer counts time and then gives an event.",
+          "start": 20.69,
+          "end": 23.72,
+          "subs": {
+            "vi": "Bộ đếm giờ đếm thời gian rồi tạo ra một sự kiện."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-8",
+          "text": "In CAPL, a timer in milliseconds is called ms timer.",
+          "start": 24.5,
+          "end": 28.52,
+          "subs": {
+            "vi": "Trong CAPL, bộ đếm giờ theo mili giây gọi là ms timer."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-9",
+          "text": "We declare the timer in the variables block.",
+          "start": 29.3,
+          "end": 32.43,
+          "subs": {
+            "vi": "Chúng ta khai báo bộ đếm giờ trong khối variables."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-10",
+          "text": "We also declare a message with its identifier.",
+          "start": 33.22,
+          "end": 36.61,
+          "subs": {
+            "vi": "Chúng ta cũng khai báo một thông điệp cùng mã định danh của nó."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-11",
+          "text": "In our program, the identifier is one two three in hexadecimal.",
+          "start": 37.39,
+          "end": 41.96,
+          "subs": {
+            "vi": "Trong chương trình của chúng ta, mã định danh là 123 theo hệ thập lục phân."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-12",
+          "text": "The message has eight bytes.",
+          "start": 42.74,
+          "end": 45.03,
+          "subs": {
+            "vi": "Thông điệp có 8 byte."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-13",
+          "text": "In the start event, we set the timer to one hundred milliseconds.",
+          "start": 45.82,
+          "end": 49.78,
+          "subs": {
+            "vi": "Trong sự kiện bắt đầu, chúng ta đặt bộ đếm giờ là 100 mili giây."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-14",
+          "text": "When the time is over, the timer event runs.",
+          "start": 50.57,
+          "end": 53.69,
+          "subs": {
+            "vi": "Khi hết giờ, sự kiện của bộ đếm giờ chạy."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-15",
+          "text": "In this event, we change byte zero and send the message.",
+          "start": 54.48,
+          "end": 58.11,
+          "subs": {
+            "vi": "Trong sự kiện này, chúng ta đổi byte 0 và gửi thông điệp."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-16",
+          "text": "To send a message, we use the output function.",
+          "start": 58.9,
+          "end": 62.07,
+          "subs": {
+            "vi": "Để gửi một thông điệp, chúng ta dùng hàm output."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-17",
+          "text": "Then we set the timer again.",
+          "start": 62.86,
+          "end": 65.14,
+          "subs": {
+            "vi": "Sau đó chúng ta đặt lại bộ đếm giờ."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-18",
+          "text": "This step is very important.",
+          "start": 65.93,
+          "end": 68.29,
+          "subs": {
+            "vi": "Bước này rất quan trọng."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-19",
+          "text": "If we forget it, the timer runs only one time.",
+          "start": 69.07,
+          "end": 72.41,
+          "subs": {
+            "vi": "Nếu quên nó, bộ đếm giờ chỉ chạy một lần."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-20",
+          "text": "So the message is sent only one time.",
+          "start": 73.2,
+          "end": 76.13,
+          "subs": {
+            "vi": "Vì vậy thông điệp chỉ được gửi một lần."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-21",
+          "text": "With the timer set again, the message goes out every one hundred milliseconds.",
+          "start": 76.92,
+          "end": 81.63,
+          "subs": {
+            "vi": "Khi đặt lại bộ đếm giờ, thông điệp được gửi ra cứ mỗi 100 mili giây."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-22",
+          "text": "In the stop measurement event, we cancel the timer.",
+          "start": 82.42,
+          "end": 85.66,
+          "subs": {
+            "vi": "Trong sự kiện dừng đo, chúng ta hủy bộ đếm giờ."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-23",
+          "text": "Now the receiver node.",
+          "start": 86.45,
+          "end": 88.57,
+          "subs": {
+            "vi": "Bây giờ là node nhận."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-24",
+          "text": "It uses the message event.",
+          "start": 89.35,
+          "end": 91.73,
+          "subs": {
+            "vi": "Nó dùng sự kiện thông điệp."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-25",
+          "text": "This event runs each time a message arrives on the bus.",
+          "start": 92.52,
+          "end": 96.37,
+          "subs": {
+            "vi": "Sự kiện này chạy mỗi khi có một thông điệp đến trên bus."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-26",
+          "text": "Inside it, the word this means the message that just arrived.",
+          "start": 97.15,
+          "end": 101.05,
+          "subs": {
+            "vi": "Bên trong nó, từ this nghĩa là thông điệp vừa đến."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-27",
+          "text": "We can read its identifier, its DLC, and its byte zero.",
+          "start": 101.83,
+          "end": 106.09,
+          "subs": {
+            "vi": "Chúng ta có thể đọc mã định danh, DLC và byte 0 của nó."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-28",
+          "text": "The star means all messages.",
+          "start": 106.87,
+          "end": 109.25,
+          "subs": {
+            "vi": "Dấu sao nghĩa là tất cả thông điệp."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-29",
+          "text": "So we check the identifier and ignore the other messages.",
+          "start": 110.04,
+          "end": 113.67,
+          "subs": {
+            "vi": "Vì vậy chúng ta kiểm tra mã định danh và bỏ qua các thông điệp khác."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-30",
+          "text": "We also count the messages and print only the first twenty.",
+          "start": 114.46,
+          "end": 118.42,
+          "subs": {
+            "vi": "Chúng ta cũng đếm thông điệp và chỉ in 20 thông điệp đầu."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-31",
+          "text": "Without a limit, the Write window fills up very fast.",
+          "start": 119.21,
+          "end": 122.77,
+          "subs": {
+            "vi": "Nếu không có giới hạn, cửa sổ Write đầy lên rất nhanh."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-32",
+          "text": "Press Start, wait a few seconds, and press Stop.",
+          "start": 123.55,
+          "end": 126.61,
+          "subs": {
+            "vi": "Bấm Start, đợi vài giây, rồi bấm Stop."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-33",
+          "text": "In the Write window, you see twenty lines.",
+          "start": 127.39,
+          "end": 130.16,
+          "subs": {
+            "vi": "Trong cửa sổ Write, bạn thấy 20 dòng."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-34",
+          "text": "The identifier is one two three, the DLC is eight, and byte zero goes up by one each time.",
+          "start": 130.94,
+          "end": 137.12,
+          "subs": {
+            "vi": "Mã định danh là 123, DLC là 8, và byte 0 tăng thêm 1 mỗi lần."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-35",
+          "text": "You can also open the Trace window to see the frames.",
+          "start": 137.9,
+          "end": 141.41,
+          "subs": {
+            "vi": "Bạn cũng có thể mở cửa sổ Trace để xem các khung."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-36",
+          "text": "Now a quick review.",
+          "start": 142.2,
+          "end": 144.15,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-37",
+          "text": "Question one: why do we need two nodes?",
+          "start": 146.5,
+          "end": 149.12,
+          "subs": {
+            "vi": "Câu hỏi một: tại sao chúng ta cần hai node?"
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-38",
+          "text": "because a node does not receive its own message.",
+          "start": 150.22,
+          "end": 153.44,
+          "subs": {
+            "vi": "vì một node không nhận được thông điệp do chính nó gửi."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-39",
+          "text": "Question two: which function sends a message?",
+          "start": 155.78,
+          "end": 158.67,
+          "subs": {
+            "vi": "Câu hỏi hai: hàm nào gửi một thông điệp?"
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-40",
+          "text": "the output function sends a message on the bus.",
+          "start": 159.77,
+          "end": 162.94,
+          "subs": {
+            "vi": "hàm output gửi một thông điệp lên bus."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-41",
+          "text": "Question three: why must we set the timer again in the timer event?",
+          "start": 165.29,
+          "end": 169.33,
+          "subs": {
+            "vi": "Câu hỏi ba: tại sao phải đặt lại bộ đếm giờ trong sự kiện của nó?"
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-42",
+          "text": "because without it, the timer runs only one time.",
+          "start": 170.42,
+          "end": 173.89,
+          "subs": {
+            "vi": "vì nếu không, bộ đếm giờ chỉ chạy một lần."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-43",
+          "text": "Question four: when does the message event run?",
+          "start": 176.23,
+          "end": 179.24,
+          "subs": {
+            "vi": "Câu hỏi bốn: sự kiện thông điệp chạy khi nào?"
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-44",
+          "text": "it runs each time a message arrives on the bus.",
+          "start": 180.34,
+          "end": 183.8,
+          "subs": {
+            "vi": "nó chạy mỗi khi có một thông điệp đến trên bus."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-45",
+          "text": "Question five: what does the word this mean in the message event?",
+          "start": 186.14,
+          "end": 189.7,
+          "subs": {
+            "vi": "Câu hỏi năm: từ this nghĩa là gì trong sự kiện thông điệp?"
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-46",
+          "text": "it means the message that just arrived.",
+          "start": 190.8,
+          "end": 193.66,
+          "subs": {
+            "vi": "nó nghĩa là thông điệp vừa đến."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-47",
+          "text": "Question six: why do we print only the first twenty messages?",
+          "start": 196.01,
+          "end": 200.02,
+          "subs": {
+            "vi": "Câu hỏi sáu: tại sao chúng ta chỉ in 20 thông điệp đầu?"
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-48",
+          "text": "because too many lines fill up the Write window very fast.",
+          "start": 201.12,
+          "end": 204.73,
+          "subs": {
+            "vi": "vì quá nhiều dòng làm đầy cửa sổ Write rất nhanh."
+          }
+        },
+        {
+          "id": "capl-1-3-send-and-receive-messages-49",
+          "text": "In the next lesson, we will check the cycle time of a message.",
+          "start": 205.51,
+          "end": 209.24,
+          "subs": {
+            "vi": "Trong bài tiếp theo, chúng ta sẽ kiểm tra chu kỳ của một thông điệp."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "CANoe-CAPL",
+      "vocab": [
+        {
+          "word": "send",
+          "meaning": "gửi",
+          "ipa": "/send/",
+          "example": "One node sends the message."
+        },
+        {
+          "word": "receive",
+          "meaning": "nhận",
+          "ipa": "/rɪˈsiːv/",
+          "example": "A node does not receive its own message."
+        },
+        {
+          "word": "sender",
+          "meaning": "bên gửi",
+          "ipa": "/ˈsen.dɚ/",
+          "example": "First, the sender node."
+        },
+        {
+          "word": "receiver",
+          "meaning": "bên nhận",
+          "ipa": "/rɪˈsiː.vɚ/",
+          "example": "Now the receiver node."
+        },
+        {
+          "word": "timer",
+          "meaning": "bộ đếm giờ",
+          "ipa": "/ˈtaɪ.mɚ/",
+          "example": "The sender needs a timer."
+        },
+        {
+          "word": "millisecond",
+          "meaning": "mili giây",
+          "ipa": "/ˈmɪl.iˌsek.ənd/",
+          "example": "The timer is one hundred milliseconds."
+        },
+        {
+          "word": "declare",
+          "meaning": "khai báo",
+          "ipa": "/dɪˈkler/",
+          "example": "We declare the timer in the variables block."
+        },
+        {
+          "word": "hexadecimal",
+          "meaning": "hệ thập lục phân",
+          "ipa": "/ˌhek.səˈdes.ə.məl/",
+          "example": "The identifier is in hexadecimal."
+        },
+        {
+          "word": "output function",
+          "meaning": "hàm output (gửi thông điệp)",
+          "ipa": "/ˈaʊt.pʊt ˈfʌŋk.ʃən/",
+          "example": "We use the output function to send."
+        },
+        {
+          "word": "set again",
+          "meaning": "đặt lại",
+          "ipa": "/set əˈɡen/",
+          "example": "Set the timer again."
+        },
+        {
+          "word": "important",
+          "meaning": "quan trọng",
+          "ipa": "/ɪmˈpɔːr.tənt/",
+          "example": "This step is very important."
+        },
+        {
+          "word": "forget",
+          "meaning": "quên",
+          "ipa": "/fɚˈɡet/",
+          "example": "If we forget it, the timer stops."
+        },
+        {
+          "word": "only one time",
+          "meaning": "chỉ một lần",
+          "ipa": "/ˈoʊn.li wʌn taɪm/",
+          "example": "The timer runs only one time."
+        },
+        {
+          "word": "every",
+          "meaning": "mỗi, cứ mỗi",
+          "ipa": "/ˈev.ri/",
+          "example": "The message goes out every hundred milliseconds."
+        },
+        {
+          "word": "cancel",
+          "meaning": "hủy",
+          "ipa": "/ˈkæn.səl/",
+          "example": "We cancel the timer."
+        },
+        {
+          "word": "message event",
+          "meaning": "sự kiện thông điệp",
+          "ipa": "/ˈmes.ɪdʒ ɪˈvent/",
+          "example": "The receiver uses the message event."
+        },
+        {
+          "word": "arrive",
+          "meaning": "đến",
+          "ipa": "/əˈraɪv/",
+          "example": "A message arrives on the bus."
+        },
+        {
+          "word": "bus",
+          "meaning": "bus (đường truyền)",
+          "ipa": "/bʌs/",
+          "example": "A message arrives on the bus."
+        },
+        {
+          "word": "mean",
+          "meaning": "có nghĩa là",
+          "ipa": "/miːn/",
+          "example": "The star means all messages."
+        },
+        {
+          "word": "ignore",
+          "meaning": "bỏ qua",
+          "ipa": "/ɪɡˈnɔːr/",
+          "example": "We ignore the other messages."
+        },
+        {
+          "word": "count",
+          "meaning": "đếm",
+          "ipa": "/kaʊnt/",
+          "example": "We count the messages."
+        },
+        {
+          "word": "limit",
+          "meaning": "giới hạn",
+          "ipa": "/ˈlɪm.ɪt/",
+          "example": "Without a limit, the window fills up."
+        },
+        {
+          "word": "fill up",
+          "meaning": "đầy lên",
+          "ipa": "/fɪl ʌp/",
+          "example": "The Write window fills up fast."
+        },
+        {
+          "word": "fast",
+          "meaning": "nhanh",
+          "ipa": "/fæst/",
+          "example": "It fills up very fast."
+        },
+        {
+          "word": "goes up",
+          "meaning": "tăng lên",
+          "ipa": "/ɡoʊz ʌp/",
+          "example": "Byte zero goes up by one."
+        },
+        {
+          "word": "Trace window",
+          "meaning": "cửa sổ Trace",
+          "ipa": "/treɪs ˈwɪn.doʊ/",
+          "example": "Open the Trace window to see frames."
+        },
+        {
+          "word": "each time",
+          "meaning": "mỗi lần",
+          "ipa": "/iːtʃ taɪm/",
+          "example": "It runs each time a message arrives."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        },
+        {
+          "word": "question",
+          "meaning": "câu hỏi",
+          "ipa": "/ˈkwes.tʃən/",
+          "example": "Question one: why do we need two nodes?"
+        },
+        {
+          "word": "cycle time",
+          "meaning": "chu kỳ gửi",
+          "ipa": "/ˈsaɪ.kəl taɪm/",
+          "example": "We will check the cycle time."
+        }
+      ]
+    },
+    {
+      "id": "capl-1-4-check-the-cycle-time",
+      "kind": "static",
+      "title": "CAPL 1.4 : Check the Cycle Time",
+      "langId": "en",
+      "createdAt": 1796913121656,
+      "audioUrl": "lessons/voa/capl-1-4-check-the-cycle-time.mp3",
+      "duration": 220.656,
+      "sentences": [
+        {
+          "id": "capl-1-4-check-the-cycle-time-1",
+          "text": "Many CAN messages are cyclic.",
+          "start": 0.0,
+          "end": 2.93,
+          "subs": {
+            "vi": "Nhiều thông điệp CAN có tính chu kỳ."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-2",
+          "text": "This means an ECU sends them again and again at a fixed time.",
+          "start": 3.72,
+          "end": 8.55,
+          "subs": {
+            "vi": "Điều này nghĩa là một ECU gửi chúng lặp đi lặp lại sau một khoảng thời gian cố định."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-3",
+          "text": "For example, one message every one hundred milliseconds.",
+          "start": 9.34,
+          "end": 13.59,
+          "subs": {
+            "vi": "Ví dụ, một thông điệp mỗi 100 mili giây."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-4",
+          "text": "This time is called the cycle time.",
+          "start": 14.38,
+          "end": 17.26,
+          "subs": {
+            "vi": "Khoảng thời gian này gọi là chu kỳ gửi."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-5",
+          "text": "In testing, we often check the cycle time.",
+          "start": 18.05,
+          "end": 21.41,
+          "subs": {
+            "vi": "Khi kiểm thử, chúng ta thường kiểm tra chu kỳ gửi."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-6",
+          "text": "If a message is late or missing, a function may fail.",
+          "start": 22.2,
+          "end": 26.43,
+          "subs": {
+            "vi": "Nếu một thông điệp bị trễ hoặc mất, một chức năng có thể bị lỗi."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-7",
+          "text": "In CAPL, we can do this check with the message event.",
+          "start": 27.22,
+          "end": 31.16,
+          "subs": {
+            "vi": "Trong CAPL, chúng ta có thể làm việc kiểm tra này bằng sự kiện thông điệp."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-8",
+          "text": "Each frame has a time stamp.",
+          "start": 31.94,
+          "end": 34.69,
+          "subs": {
+            "vi": "Mỗi khung có một dấu thời gian."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-9",
+          "text": "In CAPL, we read it with this dot time.",
+          "start": 35.47,
+          "end": 38.74,
+          "subs": {
+            "vi": "Trong CAPL, chúng ta đọc nó bằng this chấm time."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-10",
+          "text": "Its unit is ten microseconds.",
+          "start": 39.53,
+          "end": 42.37,
+          "subs": {
+            "vi": "Đơn vị của nó là 10 micro giây."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-11",
+          "text": "So we divide by one hundred to get milliseconds.",
+          "start": 43.15,
+          "end": 46.97,
+          "subs": {
+            "vi": "Vì vậy chúng ta chia cho 100 để ra mili giây."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-12",
+          "text": "The idea is simple.",
+          "start": 47.76,
+          "end": 50.07,
+          "subs": {
+            "vi": "Ý tưởng rất đơn giản."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-13",
+          "text": "We save the time of the last frame in a global variable.",
+          "start": 50.86,
+          "end": 55.18,
+          "subs": {
+            "vi": "Chúng ta lưu thời gian của khung trước vào một biến toàn cục."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-14",
+          "text": "When a new frame arrives, we subtract the old time from the new time.",
+          "start": 55.97,
+          "end": 60.77,
+          "subs": {
+            "vi": "Khi có một khung mới đến, chúng ta lấy thời gian mới trừ thời gian cũ."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-15",
+          "text": "The result is the cycle time.",
+          "start": 61.56,
+          "end": 64.25,
+          "subs": {
+            "vi": "Kết quả là chu kỳ gửi."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-16",
+          "text": "For the first frame, there is no old time.",
+          "start": 65.04,
+          "end": 68.31,
+          "subs": {
+            "vi": "Với khung đầu tiên, không có thời gian cũ."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-17",
+          "text": "So we skip the check.",
+          "start": 69.1,
+          "end": 71.0,
+          "subs": {
+            "vi": "Vì vậy chúng ta bỏ qua việc kiểm tra."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-18",
+          "text": "Then we compare the cycle time with a limit.",
+          "start": 71.78,
+          "end": 75.15,
+          "subs": {
+            "vi": "Sau đó chúng ta so sánh chu kỳ với một giới hạn."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-19",
+          "text": "Our expected time is one hundred milliseconds.",
+          "start": 75.94,
+          "end": 79.59,
+          "subs": {
+            "vi": "Thời gian mong đợi của chúng ta là 100 mili giây."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-20",
+          "text": "We accept a tolerance of twenty percent.",
+          "start": 80.38,
+          "end": 83.55,
+          "subs": {
+            "vi": "Chúng ta chấp nhận sai số 20 phần trăm."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-21",
+          "text": "So the good range is from eighty to one hundred twenty milliseconds.",
+          "start": 84.34,
+          "end": 89.05,
+          "subs": {
+            "vi": "Vì vậy khoảng tốt là từ 80 đến 120 mili giây."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-22",
+          "text": "If the cycle time is outside the range, we write the word FAIL.",
+          "start": 89.83,
+          "end": 94.37,
+          "subs": {
+            "vi": "Nếu chu kỳ nằm ngoài khoảng, chúng ta viết chữ FAIL."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-23",
+          "text": "We also count the checked cycles and the bad cycles.",
+          "start": 95.16,
+          "end": 99.08,
+          "subs": {
+            "vi": "Chúng ta cũng đếm số chu kỳ đã kiểm tra và số chu kỳ lỗi."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-24",
+          "text": "When the measurement stops, we write a summary.",
+          "start": 99.86,
+          "end": 102.94,
+          "subs": {
+            "vi": "Khi phép đo dừng, chúng ta viết một bản tóm tắt."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-25",
+          "text": "In our test, the summary shows more than eighteen thousand checked cycles and zero bad cycles.",
+          "start": 103.73,
+          "end": 110.36,
+          "subs": {
+            "vi": "Trong bài thử của chúng ta, bản tóm tắt cho thấy hơn 18 nghìn chu kỳ đã kiểm tra và 0 chu kỳ lỗi."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-26",
+          "text": "This means the sender is stable.",
+          "start": 111.14,
+          "end": 114.03,
+          "subs": {
+            "vi": "Điều này nghĩa là bên gửi ổn định."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-27",
+          "text": "Be careful with one thing.",
+          "start": 114.82,
+          "end": 117.25,
+          "subs": {
+            "vi": "Hãy cẩn thận với một điều."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-28",
+          "text": "Zero bad cycles is a good result only if the checked number is more than zero.",
+          "start": 118.03,
+          "end": 124.18,
+          "subs": {
+            "vi": "0 chu kỳ lỗi chỉ là kết quả tốt nếu số chu kỳ đã kiểm tra lớn hơn 0."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-29",
+          "text": "If the checked number is zero, no frame arrived.",
+          "start": 124.97,
+          "end": 128.62,
+          "subs": {
+            "vi": "Nếu số chu kỳ đã kiểm tra bằng 0, tức là không có khung nào đến."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-30",
+          "text": "This can happen when the sender node is missing.",
+          "start": 129.41,
+          "end": 133.01,
+          "subs": {
+            "vi": "Điều này có thể xảy ra khi node gửi bị thiếu."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-31",
+          "text": "To see a real fail, change the sender timer to two hundred milliseconds.",
+          "start": 133.8,
+          "end": 138.87,
+          "subs": {
+            "vi": "Để thấy một lỗi thật, hãy đổi bộ đếm giờ của bên gửi thành 200 mili giây."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-32",
+          "text": "Then every cycle is outside the range, and the program writes FAIL.",
+          "start": 139.66,
+          "end": 144.53,
+          "subs": {
+            "vi": "Khi đó mọi chu kỳ đều nằm ngoài khoảng, và chương trình viết FAIL."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-33",
+          "text": "Now a quick review.",
+          "start": 145.32,
+          "end": 147.22,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-34",
+          "text": "Question one: what is the cycle time of a message?",
+          "start": 149.57,
+          "end": 152.81,
+          "subs": {
+            "vi": "Câu hỏi một: chu kỳ gửi của một thông điệp là gì?"
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-35",
+          "text": "it is the time between two frames of the same message.",
+          "start": 153.91,
+          "end": 158.05,
+          "subs": {
+            "vi": "đó là thời gian giữa hai khung của cùng một thông điệp."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-36",
+          "text": "Question two: what is the unit of the time stamp?",
+          "start": 160.39,
+          "end": 163.49,
+          "subs": {
+            "vi": "Câu hỏi hai: đơn vị của dấu thời gian là gì?"
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-37",
+          "text": "the unit is ten microseconds, so we divide by one hundred to get milliseconds.",
+          "start": 164.59,
+          "end": 170.48,
+          "subs": {
+            "vi": "đơn vị là 10 micro giây, nên chúng ta chia cho 100 để ra mili giây."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-38",
+          "text": "Question three: why do we skip the first frame?",
+          "start": 172.82,
+          "end": 175.71,
+          "subs": {
+            "vi": "Câu hỏi ba: tại sao chúng ta bỏ qua khung đầu tiên?"
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-39",
+          "text": "because there is no old time to compare with.",
+          "start": 176.81,
+          "end": 180.25,
+          "subs": {
+            "vi": "vì không có thời gian cũ để so sánh."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-40",
+          "text": "Question four: what is a tolerance?",
+          "start": 182.59,
+          "end": 184.9,
+          "subs": {
+            "vi": "Câu hỏi bốn: sai số cho phép (tolerance) là gì?"
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-41",
+          "text": "it is the allowed difference from the expected time, for example twenty percent.",
+          "start": 186.0,
+          "end": 191.36,
+          "subs": {
+            "vi": "đó là mức chênh lệch được phép so với thời gian mong đợi, ví dụ 20 phần trăm."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-42",
+          "text": "Question five: why is zero bad cycles not enough?",
+          "start": 193.7,
+          "end": 197.19,
+          "subs": {
+            "vi": "Câu hỏi năm: tại sao 0 chu kỳ lỗi là chưa đủ?"
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-43",
+          "text": "because the checked number can also be zero, when no frame arrives.",
+          "start": 198.29,
+          "end": 203.14,
+          "subs": {
+            "vi": "vì số chu kỳ đã kiểm tra cũng có thể bằng 0, khi không có khung nào đến."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-44",
+          "text": "Question six: how can we make the test fail on purpose?",
+          "start": 205.49,
+          "end": 208.81,
+          "subs": {
+            "vi": "Câu hỏi sáu: làm sao để bài kiểm tra cố tình thất bại?"
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-45",
+          "text": "we change the sender timer to two hundred milliseconds.",
+          "start": 209.9,
+          "end": 213.94,
+          "subs": {
+            "vi": "chúng ta đổi bộ đếm giờ của bên gửi thành 200 mili giây."
+          }
+        },
+        {
+          "id": "capl-1-4-check-the-cycle-time-46",
+          "text": "In the next lesson, we will use a DBC file to set a signal value.",
+          "start": 214.73,
+          "end": 219.87,
+          "subs": {
+            "vi": "Trong bài tiếp theo, chúng ta sẽ dùng một file DBC để đặt giá trị cho một tín hiệu."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "CANoe-CAPL",
+      "vocab": [
+        {
+          "word": "cyclic",
+          "meaning": "có tính chu kỳ",
+          "ipa": "/ˈsaɪ.klɪk/",
+          "example": "Many CAN messages are cyclic."
+        },
+        {
+          "word": "cycle time",
+          "meaning": "chu kỳ gửi",
+          "ipa": "/ˈsaɪ.kəl taɪm/",
+          "example": "We check the cycle time."
+        },
+        {
+          "word": "fixed",
+          "meaning": "cố định",
+          "ipa": "/fɪkst/",
+          "example": "An ECU sends it at a fixed time."
+        },
+        {
+          "word": "again and again",
+          "meaning": "lặp đi lặp lại",
+          "ipa": "/əˈɡen ənd əˈɡen/",
+          "example": "It is sent again and again."
+        },
+        {
+          "word": "late",
+          "meaning": "trễ",
+          "ipa": "/leɪt/",
+          "example": "A message can be late."
+        },
+        {
+          "word": "missing",
+          "meaning": "bị mất, bị thiếu",
+          "ipa": "/ˈmɪs.ɪŋ/",
+          "example": "A message can be missing."
+        },
+        {
+          "word": "time stamp",
+          "meaning": "dấu thời gian",
+          "ipa": "/taɪm stæmp/",
+          "example": "Each frame has a time stamp."
+        },
+        {
+          "word": "unit",
+          "meaning": "đơn vị",
+          "ipa": "/ˈjuː.nɪt/",
+          "example": "The unit is ten microseconds."
+        },
+        {
+          "word": "microsecond",
+          "meaning": "micro giây",
+          "ipa": "/ˈmaɪ.kroʊˌsek.ənd/",
+          "example": "One unit is ten microseconds."
+        },
+        {
+          "word": "divide",
+          "meaning": "chia",
+          "ipa": "/dɪˈvaɪd/",
+          "example": "We divide by one hundred."
+        },
+        {
+          "word": "subtract",
+          "meaning": "trừ",
+          "ipa": "/səbˈtrækt/",
+          "example": "We subtract the old time from the new time."
+        },
+        {
+          "word": "result",
+          "meaning": "kết quả",
+          "ipa": "/rɪˈzʌlt/",
+          "example": "The result is the cycle time."
+        },
+        {
+          "word": "skip",
+          "meaning": "bỏ qua",
+          "ipa": "/skɪp/",
+          "example": "We skip the first frame."
+        },
+        {
+          "word": "compare",
+          "meaning": "so sánh",
+          "ipa": "/kəmˈper/",
+          "example": "We compare the time with a limit."
+        },
+        {
+          "word": "expected",
+          "meaning": "mong đợi",
+          "ipa": "/ɪkˈspek.tɪd/",
+          "example": "The expected time is one hundred milliseconds."
+        },
+        {
+          "word": "tolerance",
+          "meaning": "sai số cho phép",
+          "ipa": "/ˈtɑː.lɚ.əns/",
+          "example": "We accept a tolerance of twenty percent."
+        },
+        {
+          "word": "percent",
+          "meaning": "phần trăm",
+          "ipa": "/pɚˈsent/",
+          "example": "Twenty percent is allowed."
+        },
+        {
+          "word": "range",
+          "meaning": "khoảng",
+          "ipa": "/reɪndʒ/",
+          "example": "The good range is eighty to one hundred twenty."
+        },
+        {
+          "word": "outside",
+          "meaning": "bên ngoài",
+          "ipa": "/ˌaʊtˈsaɪd/",
+          "example": "The time is outside the range."
+        },
+        {
+          "word": "count",
+          "meaning": "đếm",
+          "ipa": "/kaʊnt/",
+          "example": "We count the bad cycles."
+        },
+        {
+          "word": "bad cycle",
+          "meaning": "chu kỳ lỗi",
+          "ipa": "/bæd ˈsaɪ.kəl/",
+          "example": "Zero bad cycles is good."
+        },
+        {
+          "word": "summary",
+          "meaning": "bản tóm tắt",
+          "ipa": "/ˈsʌm.ɚ.i/",
+          "example": "We write a summary at the end."
+        },
+        {
+          "word": "stable",
+          "meaning": "ổn định",
+          "ipa": "/ˈsteɪ.bəl/",
+          "example": "The sender is stable."
+        },
+        {
+          "word": "careful",
+          "meaning": "cẩn thận",
+          "ipa": "/ˈker.fəl/",
+          "example": "Be careful with one thing."
+        },
+        {
+          "word": "on purpose",
+          "meaning": "cố ý",
+          "ipa": "/ɑːn ˈpɝː.pəs/",
+          "example": "We make the test fail on purpose."
+        },
+        {
+          "word": "FAIL",
+          "meaning": "thất bại, không đạt",
+          "ipa": "/feɪl/",
+          "example": "The program writes FAIL."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        },
+        {
+          "word": "question",
+          "meaning": "câu hỏi",
+          "ipa": "/ˈkwes.tʃən/",
+          "example": "Question one: what is the cycle time?"
+        },
+        {
+          "word": "signal value",
+          "meaning": "giá trị tín hiệu",
+          "ipa": "/ˈsɪɡ.nəl ˈvæl.juː/",
+          "example": "We will set a signal value."
+        }
+      ]
+    }
+  ]
+}

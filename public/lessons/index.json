@@ -48,6 +48,14 @@
         "salt": "02312649edba163f",
         "hash": "b58dbe1199e7f8d26162ec739f139ba088dce1be57330aad24e3c75e53357d66"
       }
+    },
+    {
+      "name": "CANoe-CAPL",
+      "file": "canoe-capl.json",
+      "lock": {
+        "salt": "c57dc7fbab68c715",
+        "hash": "d11fa5bbab837772aaa7a3fbf7b34578a63af7702efff4043d2c5b12e7b6157b"
+      }
     }
   ]
 }
