@@ -27,7 +27,7 @@ export const LISTEN_TABS: readonly TabDef[] = [
 export const tabsFor = (dictation: boolean): readonly TabDef[] => (dictation ? HOME_TABS : LISTEN_TABS)
 
 /** The tab Home opens on. */
-export const defaultTab = (dictation: boolean): HomeTab => (dictation ? tabsFor(dictation)[0].id : 'listen')
+export const defaultTab = (dictation: boolean): HomeTab => (dictation ? tabsFor(dictation)[0].id : 'menu')
 
 /** How long a half-done listen or dictation stays in the Gần đây tab: after this it is not shown any more. */
 export const RECENT_DAYS = 2

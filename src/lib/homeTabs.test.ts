@@ -63,7 +63,7 @@ describe('listening tabs', () => {
     expect(LISTEN_TABS.map((t) => t.label)).toEqual(['Gần đây', 'Thư mục', 'Nghe', 'Từ vựng', 'Thành tích'])
     expect(tabsFor(false)).toBe(LISTEN_TABS)
     expect(tabsFor(true)).toBe(HOME_TABS)
-    expect(defaultTab(false)).toBe('listen')
+    expect(defaultTab(false)).toBe('menu')
     expect(defaultTab(true)).toBe('learning')
   })
 

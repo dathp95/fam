@@ -571,3 +571,8 @@ Cách làm và các bẫy gặp phải:
 - **Cách làm:** thứ tự bài trong app là thứ tự trong danh mục (app gom theo cấp độ, rồi theo `order` nếu có). Thêm `process_lesson.py --move-lesson=ID --to=top|bottom|up|down` (hàm `move_lesson`): chỉ đổi chỗ trong cùng thư mục và cùng cấp độ; nếu nhóm có `order` thì đánh lại 1..n theo thứ tự mới (nếu không, `order` cũ sẽ thắng thứ tự mới); ghi qua `write_catalog` như các thao tác khác (có `.bak`). Cầu nối dev `/__admin/move-lesson` (`parseMoveBody`, `moveArgs`), `moveCatalogLesson` ở client, và hai nút mũi tên (lên đầu, xuống cuối) trên thẻ bài của danh sách Nghe, chỉ hiện khi `import.meta.env.DEV && hasAdminAccess`. Bài AES 1.1 đã được đưa lên đầu bằng chính lệnh này.
 - **Quy tắc:** thêm thao tác admin mới thì đi cùng đường cũ (script Python là nơi duy nhất ghi dữ liệu; cầu nối chỉ kiểm tra đầu vào và chạy lệnh cố định), và nghĩ xem thứ tự hiển thị còn do trường nào quyết định (ở đây là `order`) để không bị nó ghi đè.
 - **Kiểm:** 6 test Python (đầu, cuối, một bước, đã ở đúng chỗ, đánh lại `order`, lỗi và chạy thử), test cầu nối và client, 480 test Vitest, 208 test Python; trong trình duyệt với dev server: 8 nút hiện ra, bấm "xuống cuối" rồi "lên đầu" thì danh sách đổi đúng và về như cũ.
+
+## Mở app lên tab Thư mục, không phải tab Nghe
+
+- **Yêu cầu:** vừa mở app, trang chủ phải ở tab danh mục thư mục (menu), không phải tab Nghe.
+- **Sửa:** `defaultTab` trong `src/lib/homeTabs.ts` trả `'menu'` khi tắt chế độ chép chính tả; test cập nhật theo.
