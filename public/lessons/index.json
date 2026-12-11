@@ -3,7 +3,8 @@
   "folders": [
     {
       "name": "A1",
-      "file": "a1.json"
+      "file": "a1.json",
+      "hidden": true
     },
     {
       "name": "A2",
@@ -35,11 +36,13 @@
     },
     {
       "name": "Podcast",
-      "file": "podcast.json"
+      "file": "podcast.json",
+      "hidden": true
     },
     {
       "name": "Study",
-      "file": "study.json"
+      "file": "study.json",
+      "hidden": true
     },
     {
       "name": "Redo 1",
@@ -55,6 +58,13 @@
       "lock": {
         "salt": "c57dc7fbab68c715",
         "hash": "d11fa5bbab837772aaa7a3fbf7b34578a63af7702efff4043d2c5b12e7b6157b"
+      }
+    },
+    {
+      "name": "REDO-S1",
+      "lock": {
+        "salt": "d83bd8fab8271b84",
+        "hash": "0e8743b578d2687198128c05970e5b258d1614ea531452ec99b250d4af7b5966"
       }
     }
   ]
