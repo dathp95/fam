@@ -933,6 +933,75 @@ def write_test_wav(path: Path, parts: list[tuple[float, float]], rate: int = 160
         w.writeframes(samples.tobytes())
 
 
+class ChineseLessonTests(unittest.TestCase):
+    ZH = "title: 你好\nlang: zh\nlevel: A1\n---\n你好，我叫小明。\n你呢？\n太好了！\n=== PINYIN ===\nNǐ hǎo, wǒ jiào Xiǎo Míng.\nNǐ ne?\nTài hǎo le!\n=== VI ===\nXin chào, mình tên Tiểu Minh.\nCòn bạn?\nTuyệt quá!\n=== VOCAB ===\n你好 | nǐ hǎo | xin chào | 你好！\n"
+
+    def parse(self, raw: str):
+        header, transcript, _ = pl.parse_lesson_text(raw)
+        transcript, sections = pl.split_sections(transcript)
+        return header, transcript, sections
+
+    def test_lang_header_defaults_to_en_and_accepts_zh(self):
+        meta, _ = pl.resolve_meta("x", {"url": "https://a.b/"}, ("A1",))
+        self.assertEqual(meta.lang, "en")
+        meta, _ = pl.resolve_meta("x", {"url": "https://a.b/", "lang": "ZH"}, ("A1",))
+        self.assertEqual(meta.lang, "zh")
+        with self.assertRaises(pl.LessonError):
+            pl.resolve_meta("x", {"lang": "fr"}, ("A1",))
+
+    def test_sections_are_split_into_hanzi_pinyin_vi_vocab(self):
+        header, transcript, sections = self.parse(self.ZH)
+        self.assertEqual(header["lang"], "zh")
+        self.assertEqual(sorted(sections), ["PINYIN", "VI", "VOCAB"])
+        texts, added = pl.texts_from_zh_lines(transcript)
+        self.assertEqual(texts, ["你好，我叫小明。", "你呢？", "太好了！"])
+        self.assertEqual(added, [])
+
+    def test_full_width_terminators_are_accepted_and_nothing_is_split_by_spaces(self):
+        texts, added = pl.texts_from_zh_lines("我 喜欢 学习 汉语。\n你好吗？\n再见！\n")
+        self.assertEqual(texts, ["我 喜欢 学习 汉语。", "你好吗？", "再见！"])
+        self.assertEqual(added, [])
+
+    def test_a_line_without_an_ender_gets_a_full_width_full_stop(self):
+        texts, added = pl.texts_from_zh_lines("你好\n我们走吧，\n再见，\n")
+        self.assertEqual(texts, ["你好。", "我们走吧，", "再见。"])  # a comma line continues, except the last line
+        self.assertEqual(added, ["你好。", "再见。"])
+
+    def test_character_count_ignores_spaces_and_punctuation(self):
+        self.assertEqual(pl.zh_char_count("你好，我叫小明。"), 6)
+        self.assertEqual(pl.zh_char_count("我 喜欢 学习 汉语。"), 7)
+        self.assertEqual(pl.units_of("One two three.", "en"), 3)
+        self.assertEqual(pl.units_of("我 喜欢 学习。", "zh"), 5)
+
+    def test_the_three_blocks_must_have_equal_line_counts(self):
+        _, transcript, sections = self.parse(self.ZH)
+        texts, _ = pl.texts_from_zh_lines(transcript)
+        py, vi = pl.parse_zh_blocks(sections, len(texts))
+        self.assertEqual((len(py), len(vi)), (3, 3))
+        sections["VI"].append("Thừa một dòng")
+        with self.assertRaisesRegex(pl.LessonError, "VI 4 dòng"):
+            pl.parse_zh_blocks(sections, len(texts))
+        del sections["PINYIN"]
+        with self.assertRaisesRegex(pl.LessonError, "PINYIN"):
+            pl.parse_zh_blocks(sections, len(texts))
+
+    def test_rate_warning_counts_characters_not_words(self):
+        s = [{"text": "我每天早上六点起床然后去公园跑步。", "start": 0.0, "end": 1.0}]  # 16 chars in 1 s: too fast
+        out = pl.lesson_warnings(s, 1.0, 0, 0, 1, "zh")
+        self.assertTrue(any("chữ/giây" in w for w in out), out)
+        # the same line judged as English would be ONE "word" (no spaces) and raise nothing about speed
+        self.assertFalse(any("từ/giây" in w for w in pl.lesson_warnings(s, 1.0, 0, 0, 1)))
+
+    def test_lesson_validation_takes_pinyin_and_a_known_lang(self):
+        lesson = good_lesson(langId="zh")
+        lesson["sentences"][0]["pinyin"] = "Nǐ hǎo."
+        self.assertEqual(pl.validate_lesson(lesson), [])
+        lesson["sentences"][0]["pinyin"] = " "
+        self.assertTrue(any("pinyin" in e for e in pl.validate_lesson(lesson)))
+        self.assertTrue(any("langId" in e for e in pl.validate_lesson(good_lesson(langId="xx"))))
+        self.assertEqual(pl.validate_lesson(good_lesson()), [])  # an English lesson is unchanged
+
+
 TRANSCRIPT = "title: Test lesson\nurl: https://example.com/lesson\ntopic: Testing\nlevel: A2\norder: 4\n---\nAnna: One two three four.\nFive six seven eight\nNine ten eleven twelve.\n"
 
 
@@ -974,6 +1043,30 @@ class PipelineTests(unittest.TestCase):
         cat = self.catalog()
         self.assertEqual(list(cat.keys()), ["version", "lessons"])
         self.assertEqual([x["id"] for x in cat["lessons"]], ["test-l01"])
+
+    def test_a_chinese_lesson_keeps_hanzi_adds_pinyin_and_vi_and_marks_langid(self):
+        zh = ChineseLessonTests.ZH
+        self.put_inbox("zh-l01", zh)
+        self.assertEqual(pl.run(self.ctx(), None), 0, self.output())
+        (lesson,) = self.catalog()["lessons"]
+        self.assertEqual(pl.validate_lesson(lesson, ("A1", "A2")), [])
+        self.assertEqual(lesson["langId"], "zh")
+        self.assertEqual([s["text"] for s in lesson["sentences"]], ["你好，我叫小明。", "你呢？", "太好了！"])
+        self.assertEqual(lesson["sentences"][1]["pinyin"], "Nǐ ne?")
+        self.assertEqual(lesson["sentences"][1]["subs"], {"vi": "Còn bạn?"})
+        self.assertEqual(lesson["vocab"][0], {"word": "你好", "meaning": "xin chào", "ipa": "nǐ hǎo", "example": "你好！"})
+
+    def test_a_chinese_lesson_with_unequal_blocks_is_rejected(self):
+        bad = ChineseLessonTests.ZH.replace("Nǐ ne?\n", "")
+        self.put_inbox("zh-l02", bad)
+        self.assertNotEqual(pl.run(self.ctx(), None), 0)
+        self.assertIn("cùng số dòng", self.output())
+        self.assertEqual(self.catalog()["lessons"], [])
+
+    def test_pinyin_section_in_an_english_lesson_is_rejected(self):
+        self.put_inbox("en-l01", TRANSCRIPT + "=== PINYIN ===\nx\n")
+        self.assertNotEqual(pl.run(self.ctx(), None), 0)
+        self.assertIn("lang: zh", self.output())
 
     def test_full_run_adds_the_lesson(self):
         self.put_inbox()

@@ -19,6 +19,11 @@ Phần đầu (tùy chọn) của file .txt, kết thúc bằng một dòng ch�
     ---
     (transcript bắt đầu từ đây)
 
+Bài tiếng Trung: thêm dòng `lang: zh` vào phần đầu (mặc định `lang: en`). Sau dòng --- là các dòng Hanzi (mỗi dòng một
+câu, kết thúc bằng 。！？), rồi `=== PINYIN ===`, `=== VI ===`, `=== VOCAB ===` (từ vựng: Hanzi | pinyin | nghĩa | ví dụ).
+Hanzi, PINYIN và VI phải có cùng số dòng, nếu không bài bị từ chối. Pinyin được lưu ở khóa `pinyin` của từng câu, bản dịch
+ở `subs.vi`, và bài có `langId: "zh"`. Không đếm từ theo khoảng trắng (đếm chữ Hán); không căn bằng Whisper (dùng .times.json).
+
 Ví dụ:  python process_lesson.py --id voa-l02-at-home --dry-run
 
 Các chế độ khác:
@@ -74,7 +79,9 @@ SNAP_RADIUS = 2.0  # giây: mốc câu chỉ "hít" vào quãng im lặng trong 
 SAMPLE_RATE = 16000  # tần số lấy mẫu khi giải mã để phân tích
 AUDIO_EXTS = (".mp3", ".m4a", ".wav")
 DEFAULT_LEVELS = ("A1", "A2", "B1", "B2", "C1", "C2")  # dự phòng nếu không đọc được LEVELS từ src/lib/types.ts
-HEADER_KEYS = ("title", "url", "level", "order", "source", "folder")
+HEADER_KEYS = ("title", "url", "level", "order", "source", "folder", "lang")
+LANGS = ("en", "zh")  # `lang:` của bài; mặc định en. zh = bài tiếng Trung (Hanzi + PINYIN + VI)
+DEFAULT_LANG = "en"
 IGNORED_HEADER_KEYS = ("topic",)  # khóa cũ: vẫn đọc được file .txt cũ nhưng bỏ qua
 
 DEFAULT_LEVEL = "A1"
@@ -93,6 +100,12 @@ MAX_HOLE_SEC = 1.5  # hở giữa hai câu liền nhau lớn hơn mức này: m�
 MAX_OVERLAP_SEC = 0.3  # chồng nhau quá mức này: một trong hai mốc sai
 EDGE_SILENCE_SEC = 2.0
 MAX_UPLOAD_SEC = 600  # app giới hạn file tải lên 10 phút
+
+# Bài tiếng Trung: không có khoảng trắng giữa các từ nên đếm CHỮ HÁN thay cho đếm từ (ngưỡng tính theo chữ)
+ZH_LONG_SENTENCE_CHARS = 40
+ZH_MIN_CHARS_FOR_RATE = 5
+ZH_MAX_CHARS_PER_SEC = 9.0
+ZH_SHORT_CHARS = 5  # dưới số chữ này thì xét độ dài giây thay cho tốc độ
 
 ID_RE = re.compile(r"^[a-z0-9-]+$")
 SUB_CODE_RE = re.compile(r"^[a-z]{2,3}(?:-[a-z0-9]{2,8})?$")  # key of a sentence's "subs" (language code)
@@ -122,6 +135,22 @@ _COMMA_SPLIT_RE = re.compile(r"(?<=[,;:])\s+")
 def _word_count(s: str) -> int:
     # JS: s.split(' ').length (không phải split() nhiều khoảng trắng)
     return len(s.split(" "))
+
+
+_ZH_SKIP_RE = re.compile(r"[\s\u3000-\u303f\uff00-\uff0f\uff1a-\uff20\uff3b-\uff40\uff5b-\uff65"
+                         r"!-/:-@\[-`{-~\u2000-\u206f]")  # khoảng trắng + dấu câu (CJK, toàn góc, ASCII)
+ZH_END_RE = re.compile(r"[。！？!?.][)\]}）」』”\"']*$")  # dòng Hán kết thúc bằng 。！？ (hoặc ! ? .)
+ZH_OPEN_END_RE = re.compile(r"[，、；：,;:]$")  # dòng còn tiếp ở dòng sau
+
+
+def zh_char_count(s: str) -> int:
+    """Số chữ (không tính khoảng trắng và dấu câu) của một dòng tiếng Trung."""
+    return len(_ZH_SKIP_RE.sub("", s))
+
+
+def units_of(text: str, lang: str) -> int:
+    """Số "từ" để kiểm tra: tiếng Anh đếm theo khoảng trắng, tiếng Trung đếm chữ (không đếm theo khoảng trắng)."""
+    return zh_char_count(text) if lang == "zh" else len(text.split())
 
 
 def round2(n: float) -> float:
@@ -314,6 +343,7 @@ class Meta:
     url_is_default: bool
     source_name: str = ""  # khóa `source:` (ví dụ YouTube); rỗng = nguồn mặc định VOA
     folder: str = ""  # khóa `folder:` (ví dụ Redo 1); rỗng = thư mục theo level
+    lang: str = DEFAULT_LANG  # khóa `lang:` (en | zh)
 
 
 def parse_lesson_text(raw: str) -> tuple[dict[str, str], str, list[str]]:
@@ -331,7 +361,7 @@ def parse_lesson_text(raw: str) -> tuple[dict[str, str], str, list[str]]:
         if not m:
             raise LessonError(
                 f'Dòng đầu file không đúng dạng "khóa: giá trị": "{line.strip()}". '
-                "Phần trước dòng --- chỉ được có title, url, level, order."
+                "Phần trước dòng --- chỉ được có title, url, level, order, source, folder, lang."
             )
         key = m.group(1).lower()
         if key in IGNORED_HEADER_KEYS:
@@ -375,6 +405,9 @@ def resolve_meta(lesson_id: str, header: dict[str, str], levels: tuple[str, ...]
         )
     elif not re.match(r"^https?://", url, re.IGNORECASE):
         raise LessonError(f'url "{url}" phải bắt đầu bằng http:// hoặc https://.')
+    lang = header.get("lang", "").strip().lower() or DEFAULT_LANG
+    if lang not in LANGS:
+        raise LessonError(f'lang "{lang}" không hợp lệ (chỉ nhận: {", ".join(LANGS)}).')
     meta = Meta(
         title=header.get("title", "").strip() or lesson_id,
         url=url,
@@ -383,6 +416,7 @@ def resolve_meta(lesson_id: str, header: dict[str, str], levels: tuple[str, ...]
         url_is_default=url_is_default,
         source_name=source_name,
         folder=re.sub(r"\s+", " ", header.get("folder", "")).strip(),
+        lang=lang,
     )
     if meta.folder and not (1 <= len(meta.folder) <= 30):
         raise LessonError("folder phải có từ 1 đến 30 ký tự.")
@@ -417,11 +451,11 @@ def load_levels(root: Path) -> tuple[str, ...]:
 # --------------------------------------------------------------------------------------------
 # Phần phụ trong file .txt: bản dịch tiếng Việt và bảng từ vựng (tùy chọn)
 # --------------------------------------------------------------------------------------------
-_SECTION_RE = re.compile(r"^\s*={2,}\s*(VI|VOCAB)\s*={2,}\s*$", re.IGNORECASE)
+_SECTION_RE = re.compile(r"^\s*={2,}\s*(VI|VOCAB|PINYIN)\s*={2,}\s*$", re.IGNORECASE)
 
 
 def split_sections(transcript: str) -> tuple[str, dict[str, list[str]]]:
-    """Tách transcript tiếng Anh khỏi các phần `=== VI ===` và `=== VOCAB ===` (nếu có)."""
+    """Tách transcript (tiếng Anh, hoặc Hanzi khi lang: zh) khỏi các phần `=== PINYIN ===`, `=== VI ===` và `=== VOCAB ===` (nếu có)."""
     main: list[str] = []
     sections: dict[str, list[str]] = {}
     current = main
@@ -456,6 +490,43 @@ def texts_from_lines(transcript: str) -> list[str]:
     return out
 
 
+def texts_from_zh_lines(transcript: str) -> tuple[list[str], list[str]]:
+    """Bài tiếng Trung: mỗi dòng không trống là đúng một câu, giữ nguyên chữ Hán (không tách theo dấu câu, không đếm theo
+    khoảng trắng). Dòng kết thúc bằng 。！？ (hoặc ! ? .) là đủ; dòng kết thúc bằng ，、；： được giữ nguyên (câu còn tiếp),
+    trừ dòng cuối; dòng khác được thêm 。 và được báo lại. Trả về (các câu, các dòng đã thêm 。)."""
+    lines = [re.sub(r"\s+", " ", ln.replace("\u3000", " ")).strip() for ln in transcript.split("\n")]
+    lines = [ln for ln in lines if ln and not _DASH_LINE_RE.match(ln)]
+    out: list[str] = []
+    added: list[str] = []
+    for i, line in enumerate(lines):
+        if ZH_END_RE.search(line):
+            out.append(line)
+        elif ZH_OPEN_END_RE.search(line) and i < len(lines) - 1:
+            out.append(line)
+        else:
+            line = ZH_OPEN_END_RE.sub("", line).rstrip() + "。"
+            out.append(line)
+            added.append(line)
+    return out, added
+
+
+def parse_zh_blocks(sections: dict[str, list[str]], count: int) -> tuple[list[str], list[str]]:
+    """Kiểm tra PINYIN và VI của bài tiếng Trung: phải có đúng `count` dòng không trống (bằng số dòng Hán).
+    Trả về (pinyin, vi); lệch số dòng là lỗi (LessonError), vì ghép lệch dòng sẽ gắn nhầm phiên âm/dịch."""
+    blocks: dict[str, list[str]] = {}
+    for name in ("PINYIN", "VI"):
+        lines = [ln.strip() for ln in sections.get(name, []) if ln.strip()]
+        if not lines:
+            raise LessonError(f"Bài lang: zh thiếu phần === {name} ===.")
+        if len(lines) != count:
+            raise LessonError(
+                f"Số dòng không bằng nhau: Hanzi {count} dòng, {name} {len(lines)} dòng. "
+                "Ba phần Hanzi, PINYIN, VI phải có cùng số dòng (mỗi câu đúng một dòng)."
+            )
+        blocks[name] = lines
+    return blocks["PINYIN"], blocks["VI"]
+
+
 def parse_vi_lines(lines: list[str], count: int) -> tuple[list[str] | None, str | None]:
     """Mỗi dòng không trống là bản dịch của một câu. Lệch số câu thì bỏ cả phần và báo lại."""
     vi = [ln.strip() for ln in lines if ln.strip()]
@@ -486,7 +557,7 @@ def parse_vocab_lines(lines: list[str]) -> tuple[list[dict[str, str]], list[str]
             continue
         if all(re.fullmatch(r":?-{2,}:?", c) or not c for c in cells):
             continue  # dòng kẻ của bảng markdown
-        if cells[0].lower() in ("en", "english", "word", "từ"):
+        if cells[0].lower() in ("en", "english", "word", "từ", "hanzi", "汉字"):
             continue  # dòng tiêu đề
         if len(cells) < 3 or not cells[0] or not cells[2]:
             notes.append(f'Bỏ qua dòng từ vựng thiếu cột: "{raw[:40]}".')
@@ -512,7 +583,7 @@ def build_lesson(
         "id": lesson_id,
         "kind": "static",
         "title": meta.title,
-        "langId": "en",
+        "langId": meta.lang,
         "createdAt": created_at_ms,
         "audioUrl": f"lessons/voa/{lesson_id}.mp3",
         "duration": duration,
@@ -580,6 +651,8 @@ def validate_lesson(lesson: dict[str, Any], levels: tuple[str, ...] = DEFAULT_LE
     source = lesson.get("source")
     if not isinstance(source, dict) or not all(_text(source.get(k)) for k in ("name", "url", "license")):
         errors.append("source cần đủ name, url và license.")
+    if lesson.get("langId", DEFAULT_LANG) not in LANGS:
+        errors.append(f"langId phải là {' hoặc '.join(LANGS)}.")
     if "folder" in lesson and clean_folder_name(lesson["folder"]) is None:
         errors.append(f"folder phải là tên thư mục từ 1 đến {MAX_FOLDER_NAME} ký tự.")
     if "vocab" in lesson:
@@ -618,6 +691,8 @@ def validate_lesson(lesson: dict[str, Any], levels: tuple[str, ...] = DEFAULT_LE
             errors.append(f"câu {n} thiếu start/end dạng số.")
         elif start < 0 or end <= start or (limit is not None and end > limit):
             errors.append(f"câu {n} có thời gian không hợp lệ (cần 0 <= start < end <= duration).")
+        if "pinyin" in s and not _text(s["pinyin"]):
+            errors.append(f"câu {n}: pinyin phải là chuỗi không rỗng.")
         subs = s.get("subs")
         if subs is not None:
             if not isinstance(subs, dict) or not all(
@@ -640,6 +715,7 @@ def lesson_warnings(
     lead_sec: float,
     trail_sec: float,
     silence_count: int | None = None,
+    lang: str = DEFAULT_LANG,
 ) -> list[str]:
     """Những điểm đáng kiểm tra bằng tai (không làm bài bị từ chối)."""
     out: list[str] = []
@@ -648,20 +724,25 @@ def lesson_warnings(
             "Không tìm thấy quãng im lặng nào (audio liền mạch hoặc có nhạc nền): mốc thời gian chỉ ước lượng "
             "theo độ dài chữ, hãy nghe thử kỹ từng câu."
         )
+    zh = lang == "zh"
+    unit, unit_per_sec = ("chữ", "chữ/giây") if zh else ("từ", "từ/giây")
+    long_limit = ZH_LONG_SENTENCE_CHARS if zh else LONG_SENTENCE_WORDS
+    min_for_rate = ZH_MIN_CHARS_FOR_RATE if zh else MIN_WORDS_FOR_RATE
+    max_rate = ZH_MAX_CHARS_PER_SEC if zh else MAX_WORDS_PER_SEC
     for n, s in enumerate(sentences, start=1):
-        words = len(s["text"].split())
-        if words > LONG_SENTENCE_WORDS:
-            out.append(f"Câu {n} có {words} từ (nhiều hơn {LONG_SENTENCE_WORDS}): nên tách ngắn hơn.")
+        words = units_of(s["text"], lang)
+        if words > long_limit:
+            out.append(f"Câu {n} có {words} {unit} (nhiều hơn {long_limit}): nên tách ngắn hơn.")
         length = s["end"] - s["start"]
-        if words >= MIN_WORDS_FOR_RATE:
+        if words >= min_for_rate:
             rate = words / length if length > 0 else float("inf")
-            if rate > MAX_WORDS_PER_SEC:
+            if rate > max_rate:
                 out.append(
-                    f"Câu {n} có {words} từ nhưng chỉ dài {length:.2f} giây ({rate:.1f} từ/giây): mốc có thể sai."
+                    f"Câu {n} có {words} {unit} nhưng chỉ dài {length:.2f} giây ({rate:.1f} {unit_per_sec}): mốc có thể sai."
                 )
         elif length < SHORT_SENTENCE_SEC:
             out.append(f"Câu {n} chỉ dài {length:.2f} giây (dưới {SHORT_SENTENCE_SEC}): kiểm tra mốc thời gian.")
-        if s["text"].rstrip().endswith(","):
+        if s["text"].rstrip().endswith((",", "，", "、")):
             out.append(f"Câu {n} kết thúc bằng dấu phẩy: kiểm tra lại cách tách câu.")
     for n in range(1, len(sentences)):
         gap = sentences[n]["start"] - sentences[n - 1]["end"]
@@ -1113,17 +1194,31 @@ def process_item(item: Item, ctx: Context) -> Result:
             say(w)
 
         transcript, sections = split_sections(transcript)
-        cleaned, added = clean_transcript(transcript)
-        if added:
-            say(f"Lưu ý: đã thêm dấu chấm cuối {len(added)} dòng không có dấu kết câu:")
-            for line in added:
-                say(f"    {line}")
-        texts = split_sentences(cleaned)
-        line_texts = texts_from_lines(transcript)
-        vi_count = len([ln for ln in sections.get("VI", []) if ln.strip()])
-        if vi_count and vi_count == len(line_texts) != len(texts):
-            say(f"Lưu ý: bộ tách câu cho {len(texts)} câu nhưng file có {len(line_texts)} dòng khớp {vi_count} dòng dịch: dùng mỗi dòng là một câu.")
-            texts = line_texts
+        pinyin: list[str] | None = None
+        zh_vi: list[str] | None = None
+        if meta.lang == "zh":
+            # Bài tiếng Trung: mỗi dòng Hanzi là một câu; PINYIN và VI phải có cùng số dòng; không đếm từ theo khoảng trắng.
+            texts, added = texts_from_zh_lines(transcript)
+            if added:
+                say(f"Lưu ý: đã thêm 。 cuối {len(added)} dòng không có dấu kết câu:")
+                for line in added:
+                    say(f"    {line}")
+            if texts:
+                pinyin, zh_vi = parse_zh_blocks(sections, len(texts))
+        else:
+            if "PINYIN" in sections:
+                raise LessonError("Phần === PINYIN === chỉ dùng cho bài có dòng lang: zh trong phần đầu file.")
+            cleaned, added = clean_transcript(transcript)
+            if added:
+                say(f"Lưu ý: đã thêm dấu chấm cuối {len(added)} dòng không có dấu kết câu:")
+                for line in added:
+                    say(f"    {line}")
+            texts = split_sentences(cleaned)
+            line_texts = texts_from_lines(transcript)
+            vi_count = len([ln for ln in sections.get("VI", []) if ln.strip()])
+            if vi_count and vi_count == len(line_texts) != len(texts):
+                say(f"Lưu ý: bộ tách câu cho {len(texts)} câu nhưng file có {len(line_texts)} dòng khớp {vi_count} dòng dịch: dùng mỗi dòng là một câu.")
+                texts = line_texts
         if not texts:
             raise LessonError("Transcript trống: không có câu nào.")
         say(f"Tách được {len(texts)} câu.")
@@ -1156,10 +1251,19 @@ def process_item(item: Item, ctx: Context) -> Result:
             say(exact_note)
         if exact:
             aligned = exact
+        elif ctx.whisper_model and meta.lang == "zh":
+            say("Bài tiếng Trung: Whisper căn theo từ tiếng Anh nên không dùng; mốc chia theo số chữ. Hãy dùng file .times.json.")
         elif ctx.whisper_model:
             aligned, low_confidence = whisper_alignment(ctx, analysis_src, texts, duration, aligned)
         lesson = build_lesson(lesson_id, meta, duration, aligned, int(time.time() * 1000))
-        vi, vi_note = parse_vi_lines(sections.get("VI", []), len(texts))
+        if pinyin is not None:
+            for sentence, text_py in zip(lesson["sentences"], pinyin):
+                sentence["pinyin"] = text_py
+            say(f"Đã gắn pinyin cho {len(pinyin)} câu.")
+        if zh_vi is not None:
+            vi, vi_note = zh_vi, None
+        else:
+            vi, vi_note = parse_vi_lines(sections.get("VI", []), len(texts))
         if vi_note:
             say(vi_note)
         if vi:
@@ -1178,7 +1282,7 @@ def process_item(item: Item, ctx: Context) -> Result:
             raise LessonError("Bài không hợp lệ:\n    - " + "\n    - ".join(errors))
 
         say("\n" + format_table(lesson["sentences"]))
-        warnings = lesson_warnings(lesson["sentences"], duration, lead, trail, len(silences))
+        warnings = lesson_warnings(lesson["sentences"], duration, lead, trail, len(silences), meta.lang)
         warnings = low_confidence + warnings
         if warnings:
             say("\nCần kiểm tra:")

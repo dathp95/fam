@@ -141,7 +141,7 @@ describe('backup extras (favourites, opened folders, listening options, dictatio
   const extras = {
     favorites: { folders: ['IELTS'], lessons: ['a', 'b'], words: ['hello'] },
     unlockedFolders: ['Lubi'],
-    listenPrefs: { showText: false, showSub: true, subLang: 'vi', rate: 1.5, shadowFactor: 2, repeat: 'all', shuffle: true },
+    listenPrefs: { showText: false, showPinyin: true, showSub: true, subLang: 'vi', rate: 1.5, shadowFactor: 2, repeat: 'all', shuffle: true },
     dictations: { a: { next: 2, scores: [80, 90], at: 5 } },
     vocabRead: ['a', 'b'],
     uiLang: 'en',

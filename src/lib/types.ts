@@ -3,6 +3,8 @@
 export interface Sentence {
   id: string
   text: string
+  /** Chinese lessons (langId "zh"): `text` is the Hanzi and this is its Pinyin; absent for other lessons. */
+  pinyin?: string
   /** Optional translated subtitles: language code -> text (see subtitles.ts). */
   subs?: Record<string, string>
 }

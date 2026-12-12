@@ -815,6 +815,9 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   }, [cinema, cinemaIdx, showEn, showVi, viewport, current.lesson, special, step])
   const cinemaSub = stepView ? (subLang ?? subLangs[0] ?? null) : subLang
   const cinemaSentence = cinemaIdx >= 0 ? sentences[cinemaIdx] : undefined
+  // Chinese lessons: the sentence text is Hanzi, and a sentence may carry its Pinyin (the 拼 switch).
+  const isZh = current.lesson.langId === 'zh'
+  const hasPinyin = useMemo(() => sentences.some((s) => s.pinyin), [sentences])
 
   return (
     <div className="stack listen">
@@ -826,12 +829,23 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
         <button
           className="btn chip"
           aria-pressed={prefs.showText}
-          aria-label={t.listen.subEnglish}
-          title={t.listen.subEnglish}
+          aria-label={isZh ? t.listen.subHanzi : t.listen.subEnglish}
+          title={isZh ? t.listen.subHanzi : t.listen.subEnglish}
           onClick={() => updatePrefs({ showText: !prefs.showText })}
         >
-          EN
+          {isZh ? '中' : 'EN'}
         </button>
+        {hasPinyin && (
+          <button
+            className="btn chip"
+            aria-pressed={prefs.showPinyin}
+            aria-label={t.listen.subPinyin}
+            title={t.listen.subPinyin}
+            onClick={() => updatePrefs({ showPinyin: !prefs.showPinyin })}
+          >
+            拼
+          </button>
+        )}
         {subLangs.map((code) => {
           const on = prefs.showSub && subLang === code
           return (
@@ -975,7 +989,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             </div>
           )}
           <div className={`cinema-text${!showEn && showVi ? ' vi-only' : ''}`} ref={textRef}>
-            {cinemaSentence && showEn && <p className="cinema-en">{cinemaSentence.text}</p>}
+            {cinemaSentence && showEn && <p className="cinema-en" lang={isZh ? 'zh-CN' : undefined}>{cinemaSentence.text}</p>}
+            {cinemaSentence && showEn && prefs.showPinyin && cinemaSentence.pinyin && <p className="cinema-sub cinema-py">{cinemaSentence.pinyin}</p>}
             {cinemaSentence && showVi && subText(cinemaSentence, cinemaSub) && <p className="cinema-sub">{subText(cinemaSentence, cinemaSub)}</p>}
           </div>
           {!(showEn || (showVi && cinemaSub)) && (
@@ -997,6 +1012,8 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             sentence={s}
             active={i === active}
             showText={prefs.showText}
+            zh={isZh}
+            showPinyin={prefs.showPinyin}
             sub={subText(s, subLang)}
             showSub={prefs.showSub}
             revealed={revealed.has(i)}
@@ -1304,6 +1321,8 @@ const SentenceRow = memo(function SentenceRow({
   sentence,
   active,
   showText,
+  zh,
+  showPinyin,
   sub,
   showSub,
   revealed,
@@ -1314,6 +1333,9 @@ const SentenceRow = memo(function SentenceRow({
   sentence: TimedSentence
   active: boolean
   showText: boolean
+  /** A Chinese lesson: the text is Hanzi (shown large) and the sentence may carry Pinyin. */
+  zh: boolean
+  showPinyin: boolean
   /** The translated subtitle in the language in use, if this sentence has one. */
   sub: string | undefined
   showSub: boolean
@@ -1326,17 +1348,19 @@ const SentenceRow = memo(function SentenceRow({
   const text = showText || revealed
   const translated = showSub || revealed
   // The eye only matters when something of this sentence is hidden by the switches.
-  const canReveal = !showText || (!showSub && !!sub)
+  const pinyin = zh && (showPinyin || revealed) ? sentence.pinyin : undefined
+  const canReveal = !showText || (!showSub && !!sub) || (zh && !showPinyin && !!sentence.pinyin)
   return (
     <li className={`sentence-row${active ? ' active' : ''}`} data-active={active} aria-current={active ? 'true' : undefined}>
       <button className="replay" aria-label={t.listen.playSentence(index + 1)} title={t.listen.playSentenceTitle} onClick={() => onPlay(index)}>
         ↺
       </button>
       <button className="sentence-text" onClick={() => onPlay(index)} tabIndex={-1}>
-        {text && <span className="en">{sentence.text}</span>}
+        {text && <span className={zh ? 'en zh' : 'en'} lang={zh ? 'zh-CN' : undefined}>{sentence.text}</span>}
+        {pinyin && <span className="py">{pinyin}</span>}
         {translated && sub && <span className="vi">{sub}</span>}
-        {/* The "Câu n" label only stands in when no text and no subtitle is shown. */}
-        {!text && !(translated && sub) && <span className="en muted">{t.listen.sentenceN(index + 1)}</span>}
+        {/* The "Câu n" label only stands in when no text, no Pinyin and no subtitle is shown. */}
+        {!text && !pinyin && !(translated && sub) && <span className="en muted">{t.listen.sentenceN(index + 1)}</span>}
       </button>
       {canReveal && (
         <button

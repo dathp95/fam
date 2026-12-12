@@ -589,3 +589,13 @@ Cách làm và các bẫy gặp phải:
 - **Yêu cầu:** khi thanh trên/dưới đã ẩn, chạm 1 lần không làm chúng hiện; phải chạm đúp.
 - **Sửa:** trong `Listen.tsx`, `pointerdown` chỉ đánh thức thanh ẩn khi hai lần chạm cách nhau dưới `DOUBLE_TAP_MS` (350 ms); lần chạm thứ hai bị nuốt click để không bấm nhầm câu bên dưới. Khi thanh đang hiện, chạm bất kỳ vẫn giữ chúng hiện. Chế độ xem phim giữ nguyên.
 - **Chưa kiểm tra trên máy thật:** chỉ chạy test và kiểm tra kiểu; cảm giác chạm đúp cần thử trên điện thoại.
+
+## Bài học tiếng Trung (lang: zh) trong chế độ nghe
+
+- **Yêu cầu:** thêm bài tiếng Trung: header `lang` (mặc định `en`); sau `---` là Hanzi, rồi `=== PINYIN ===`, `=== VI ===`, `=== VOCAB ===`, ba khối cùng số dòng; player hiện Hanzi lớn, Pinyin nhỏ bên dưới, rồi tiếng Việt, có nút bật/tắt Pinyin và Việt; `text_to_audio.py` có giọng zh-CN và chỉ đọc dòng Hanzi; kiểm tra dòng nhận 。！？ và không đếm từ theo khoảng trắng; bài tiếng Anh giữ nguyên.
+- **Dữ liệu:** `langId: "zh"`; mỗi câu `text` = Hanzi, `pinyin` (khóa mới, tùy chọn), `subs.vi`. Bài cũ không có `pinyin` hay `langId` khác `en` nên không đổi.
+- **process_lesson.py:** `lang` (en|zh); mỗi dòng Hanzi là một câu (không tách theo dấu câu, thiếu dấu kết câu thì thêm 。); lệch số dòng giữa Hanzi/PINYIN/VI là LỖI cứng (không âm thầm bỏ phần dịch như bài tiếng Anh, vì lệch sẽ gắn nhầm); `=== PINYIN ===` trong bài tiếng Anh bị từ chối; cảnh báo độ dài/tốc độ đếm chữ Hán (40 chữ, 9 chữ/giây), không đếm theo khoảng trắng; không dùng Whisper cho zh (nó căn theo từ tiếng Anh), mốc lấy từ `.times.json`.
+- **Player:** công tắc `中` (Hanzi, thay cho EN) và `拼` (Pinyin, chỉ hiện khi bài có pinyin); `showPinyin` trong prefs; nút mắt cũng hiện Pinyin; chế độ xem phim hiện Pinyin dưới Hanzi; thẻ chữ có `lang="zh-CN"` để trình duyệt chọn đúng phông chữ Hán.
+- **text_to_audio.py (ngoài repo, `C:\REDO\AutoDownload`):** văn bản có `lang: zh` thì danh sách giọng chuyển sang 6 giọng zh-CN (edge-tts), Kokoro bị chặn vì chỉ đọc tiếng Anh; chỉ các dòng Hanzi được đọc (PINYIN/VI không); nghỉ sau 。！？ đúng như . ! ?; ghi cả khối PINYIN vào .txt. Bản cũ giữ ở `text_to_audio.py.bak-zh`.
+- **Chưa làm:** màn Review (admin) chưa có ô sửa pinyin; gộp/tách câu trong Review không mang pinyin theo (pinyin còn nguyên khi chỉ sửa chữ); chế độ chép chính tả (Practice) chưa hỗ trợ tiếng Trung.
+- **Đã chạy thật:** tạo audio bằng edge-tts (giọng Xiaoxiao) → process_lesson trong thư mục tạm → bài hợp lệ có pinyin, vi, mốc chính xác. Chưa xem giao diện trong trình duyệt.

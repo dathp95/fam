@@ -184,6 +184,27 @@ describe('parseStaticLesson', () => {
   })
 })
 
+describe('Chinese lessons (langId zh, pinyin)', () => {
+  const zh = (sentences: unknown[]) => lesson({ langId: 'zh', duration: 10, sentences })
+
+  it('keeps langId zh and the pinyin of each sentence next to its Hanzi and Vietnamese', () => {
+    const r = parseStaticLesson(zh([{ id: 'a', text: '你好，我叫小明。', pinyin: 'Nǐ hǎo, wǒ jiào Xiǎo Míng.', subs: { vi: 'Xin chào.' }, start: 0, end: 4 }]))
+    expect(r.ok).toBe(true)
+    if (!r.ok) return
+    expect(r.value.langId).toBe('zh')
+    expect(r.value.sentences[0]).toEqual({ id: 'a', text: '你好，我叫小明。', pinyin: 'Nǐ hǎo, wǒ jiào Xiǎo Míng.', subs: { vi: 'Xin chào.' }, start: 0, end: 4 })
+  })
+
+  it('a sentence without pinyin (or a blank one) has no pinyin key, as an English lesson never had one', () => {
+    for (const pinyin of [undefined, '', '  ', 5]) {
+      const r = parseStaticLesson(zh([{ id: 'a', text: '你好。', pinyin, start: 0, end: 4 }]))
+      expect(r.ok && 'pinyin' in r.value.sentences[0]).toBe(false)
+    }
+    const en = parseStaticLesson(lesson())
+    expect(en.ok && en.value.langId).toBe('en')
+  })
+})
+
 describe('assetUrl', () => {
   it('joins the base and a relative path', () => {
     expect(assetUrl('lessons/voa/l01.mp3', '/')).toBe('/lessons/voa/l01.mp3')

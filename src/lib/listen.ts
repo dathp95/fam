@@ -91,6 +91,8 @@ export const formatCountdown = (ms: number): string => formatDuration(Math.ceil(
 export interface ListenPrefs {
   /** Show the English text of each sentence. */
   showText: boolean
+  /** Chinese lessons: show the Pinyin under the Hanzi. */
+  showPinyin: boolean
   /** Show the translated subtitle (in `subLang`, where a sentence has one). */
   showSub: boolean
   /** Preferred subtitle language (a code like "vi"); used when the lesson has it. */
@@ -105,7 +107,7 @@ export interface ListenPrefs {
   shuffle: boolean
 }
 
-export const DEFAULT_LISTEN_PREFS: ListenPrefs = { showText: true, showSub: true, subLang: 'vi', rate: 1, shadowFactor: DEFAULT_SHADOW_FACTOR, repeat: 'off', shuffle: false }
+export const DEFAULT_LISTEN_PREFS: ListenPrefs = { showText: true, showPinyin: true, showSub: true, subLang: 'vi', rate: 1, shadowFactor: DEFAULT_SHADOW_FACTOR, repeat: 'off', shuffle: false }
 
 const PREFS_KEY = 'fam.listen.prefs'
 
@@ -116,6 +118,7 @@ export function parseListenPrefs(raw: unknown): ListenPrefs {
   const showSub = typeof r.showSub === 'boolean' ? r.showSub : typeof r.showVi === 'boolean' ? r.showVi : DEFAULT_LISTEN_PREFS.showSub // showVi: older name
   return {
     showText: typeof r.showText === 'boolean' ? r.showText : DEFAULT_LISTEN_PREFS.showText,
+    showPinyin: typeof r.showPinyin === 'boolean' ? r.showPinyin : DEFAULT_LISTEN_PREFS.showPinyin,
     showSub,
     subLang: typeof r.subLang === 'string' && /^[a-z]{2,3}(?:-[a-z0-9]{2,8})?$/.test(r.subLang) ? r.subLang : DEFAULT_LISTEN_PREFS.subLang,
     rate: typeof r.rate === 'number' && SPEEDS.includes(r.rate) ? r.rate : DEFAULT_LISTEN_PREFS.rate,

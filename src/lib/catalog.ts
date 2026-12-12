@@ -60,7 +60,8 @@ function parseSentences(raw: unknown, lessonId: string, duration: number): Parse
     if (seen.has(id)) return fail(`câu ${n} trùng id "${id}".`)
     seen.add(id)
     const subs = parseSubs(s.subs, s.vi) // `vi` is the older single-language field
-    out.push({ id, text: body, ...(subs && { subs }), start: s.start, end: s.end })
+    const pinyin = text(s.pinyin)
+    out.push({ id, text: body, ...(pinyin && { pinyin }), ...(subs && { subs }), start: s.start, end: s.end })
   }
   return { ok: true, value: out }
 }

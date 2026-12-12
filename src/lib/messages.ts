@@ -207,6 +207,8 @@ const vi = {
     prefsGroup: 'Phụ đề và hẹn giờ',
     back: 'Về danh sách',
     subEnglish: 'Phụ đề English',
+    subHanzi: 'Chữ Hán',
+    subPinyin: 'Phiên âm Pinyin',
     sub: (label: string) => `Phụ đề ${label}`,
     /** How a subtitle language is named in the labels: its own name, or ours when we have one. */
     langLabel: (_code: string, own: string): string => own,
@@ -600,6 +602,8 @@ const en: typeof vi = {
     prefsGroup: 'Subtitles and sleep timer',
     back: 'Back to the list',
     subEnglish: 'English subtitles',
+    subHanzi: 'Chinese characters',
+    subPinyin: 'Pinyin',
     sub: (label: string) => `${label} subtitles`,
     langLabel: (code: string, own: string): string => (code === 'vi' ? 'Vietnamese' : own),
     themeTitleToLight: 'Light theme',
