@@ -1,0 +1,924 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "a-learn-new-skill",
+      "kind": "static",
+      "title": "A-Learn-New-Skill",
+      "langId": "en",
+      "createdAt": 1797073042748,
+      "audioUrl": "lessons/voa/a-learn-new-skill.mp3",
+      "duration": 143.496,
+      "sentences": [
+        {
+          "id": "a-learn-new-skill-1",
+          "text": "Should we learn a new skill when we already have a stable job?",
+          "start": 0.0,
+          "end": 3.44,
+          "subs": {
+            "vi": "Chúng ta có nên học một kỹ năng mới khi đã có một công việc ổn định không?"
+          }
+        },
+        {
+          "id": "a-learn-new-skill-2",
+          "text": "In my opinion, yes. It is worth it.",
+          "start": 4.54,
+          "end": 7.26,
+          "subs": {
+            "vi": "Theo mình, có. Điều đó đáng làm."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-3",
+          "text": "The world changes all the time.",
+          "start": 8.04,
+          "end": 10.19,
+          "subs": {
+            "vi": "Thế giới thay đổi liên tục."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-4",
+          "text": "If we do not learn, we cannot follow the changes.",
+          "start": 10.97,
+          "end": 14.19,
+          "subs": {
+            "vi": "Nếu không học, chúng ta không theo kịp những thay đổi."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-5",
+          "text": "One day, our company may change too.",
+          "start": 14.98,
+          "end": 17.39,
+          "subs": {
+            "vi": "Một ngày nào đó, công ty của chúng ta cũng có thể thay đổi."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-6",
+          "text": "A new skill helps us understand our work better.",
+          "start": 18.17,
+          "end": 21.21,
+          "subs": {
+            "vi": "Một kỹ năng mới giúp chúng ta hiểu công việc tốt hơn."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-7",
+          "text": "It also makes our work faster.",
+          "start": 21.99,
+          "end": 24.16,
+          "subs": {
+            "vi": "Nó cũng làm công việc nhanh hơn."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-8",
+          "text": "This gives us a chance to move up.",
+          "start": 24.94,
+          "end": 27.11,
+          "subs": {
+            "vi": "Điều này cho chúng ta cơ hội thăng tiến."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-9",
+          "text": "Here is my example.",
+          "start": 27.9,
+          "end": 29.61,
+          "subs": {
+            "vi": "Đây là ví dụ của mình."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-10",
+          "text": "I am learning CAPL for my job.",
+          "start": 30.39,
+          "end": 32.63,
+          "subs": {
+            "vi": "Mình đang học CAPL cho công việc."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-11",
+          "text": "Before, one task took about one hour.",
+          "start": 33.42,
+          "end": 35.87,
+          "subs": {
+            "vi": "Trước đây, một việc mất khoảng 1 tiếng."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-12",
+          "text": "Now it takes only five to ten minutes.",
+          "start": 36.66,
+          "end": 39.28,
+          "subs": {
+            "vi": "Bây giờ chỉ mất 5 đến 10 phút."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-13",
+          "text": "I also collect more experience every day.",
+          "start": 40.07,
+          "end": 42.84,
+          "subs": {
+            "vi": "Mình cũng tích lũy thêm kinh nghiệm mỗi ngày."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-14",
+          "text": "So I can share more with other people.",
+          "start": 43.62,
+          "end": 45.81,
+          "subs": {
+            "vi": "Vì vậy mình có thể chia sẻ nhiều hơn với người khác."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-15",
+          "text": "Now, a friend says, learning makes me tired.",
+          "start": 46.6,
+          "end": 49.49,
+          "subs": {
+            "vi": "Bây giờ, một người bạn nói: học làm mình mệt."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-16",
+          "text": "I understand you.",
+          "start": 50.27,
+          "end": 51.74,
+          "subs": {
+            "vi": "Mình hiểu bạn."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-17",
+          "text": "Some days, I am very tired after work.",
+          "start": 52.53,
+          "end": 55.32,
+          "subs": {
+            "vi": "Có những hôm, mình rất mệt sau giờ làm."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-18",
+          "text": "On those days, I rest, or I study just a little.",
+          "start": 56.11,
+          "end": 59.38,
+          "subs": {
+            "vi": "Những hôm đó, mình nghỉ, hoặc chỉ học một chút."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-19",
+          "text": "But I still keep a long plan.",
+          "start": 60.16,
+          "end": 62.19,
+          "subs": {
+            "vi": "Nhưng mình vẫn giữ một kế hoạch dài hạn."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-20",
+          "text": "For example, two or three months for one skill.",
+          "start": 62.97,
+          "end": 65.86,
+          "subs": {
+            "vi": "Ví dụ, 2 hoặc 3 tháng cho một kỹ năng."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-21",
+          "text": "I split it into weeks, and then into days.",
+          "start": 66.65,
+          "end": 69.44,
+          "subs": {
+            "vi": "Mình chia nó theo tuần, rồi theo ngày."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-22",
+          "text": "Every day, I get a little better.",
+          "start": 70.22,
+          "end": 72.41,
+          "subs": {
+            "vi": "Mỗi ngày, mình tốt hơn một chút."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-23",
+          "text": "In this way, I keep a balance between work and family.",
+          "start": 73.2,
+          "end": 76.57,
+          "subs": {
+            "vi": "Bằng cách này, mình giữ được sự cân bằng giữa công việc và gia đình."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-24",
+          "text": "In short, a new skill is good for our career.",
+          "start": 77.35,
+          "end": 80.24,
+          "subs": {
+            "vi": "Tóm lại, một kỹ năng mới tốt cho sự nghiệp của chúng ta."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-25",
+          "text": "It also keeps us ready to learn.",
+          "start": 81.03,
+          "end": 83.22,
+          "subs": {
+            "vi": "Nó cũng giúp chúng ta luôn sẵn sàng học hỏi."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-26",
+          "text": "The key is to study every day.",
+          "start": 84.0,
+          "end": 86.19,
+          "subs": {
+            "vi": "Điều quan trọng là học mỗi ngày."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-27",
+          "text": "Start with small things first, and big plans later.",
+          "start": 86.98,
+          "end": 90.25,
+          "subs": {
+            "vi": "Bắt đầu từ việc nhỏ trước, kế hoạch lớn sau."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-28",
+          "text": "Now a quick review.",
+          "start": 91.04,
+          "end": 92.58,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-29",
+          "text": "Question one: why is learning a new skill worth it?",
+          "start": 94.93,
+          "end": 97.96,
+          "subs": {
+            "vi": "Câu hỏi một: tại sao học một kỹ năng mới là đáng làm?"
+          }
+        },
+        {
+          "id": "a-learn-new-skill-30",
+          "text": "because the world changes all the time, and we must follow the changes.",
+          "start": 99.06,
+          "end": 103.55,
+          "subs": {
+            "vi": "vì thế giới thay đổi liên tục, và chúng ta phải theo kịp những thay đổi."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-31",
+          "text": "Question two: what is the example in this lesson?",
+          "start": 105.9,
+          "end": 108.91,
+          "subs": {
+            "vi": "Câu hỏi hai: ví dụ trong bài này là gì?"
+          }
+        },
+        {
+          "id": "a-learn-new-skill-32",
+          "text": "learning CAPL, so a task of one hour now takes five to ten minutes.",
+          "start": 110.0,
+          "end": 114.28,
+          "subs": {
+            "vi": "học CAPL, nên một việc 1 tiếng giờ chỉ mất 5 đến 10 phút."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-33",
+          "text": "Question three: what do we do on a very tired day?",
+          "start": 116.63,
+          "end": 119.71,
+          "subs": {
+            "vi": "Câu hỏi ba: chúng ta làm gì vào một ngày rất mệt?"
+          }
+        },
+        {
+          "id": "a-learn-new-skill-34",
+          "text": "we rest, or we study just a little.",
+          "start": 120.81,
+          "end": 123.19,
+          "subs": {
+            "vi": "chúng ta nghỉ, hoặc chỉ học một chút."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-35",
+          "text": "Question four: how do we plan a new skill?",
+          "start": 125.54,
+          "end": 128.26,
+          "subs": {
+            "vi": "Câu hỏi bốn: chúng ta lên kế hoạch cho một kỹ năng mới thế nào?"
+          }
+        },
+        {
+          "id": "a-learn-new-skill-36",
+          "text": "we use two or three months, and split it into weeks and days.",
+          "start": 129.36,
+          "end": 132.91,
+          "subs": {
+            "vi": "chúng ta dùng 2 hoặc 3 tháng, và chia nhỏ theo tuần và theo ngày."
+          }
+        },
+        {
+          "id": "a-learn-new-skill-37",
+          "text": "Question five: what is the key to keep the habit?",
+          "start": 135.26,
+          "end": 138.08,
+          "subs": {
+            "vi": "Câu hỏi năm: điều quan trọng để giữ thói quen là gì?"
+          }
+        },
+        {
+          "id": "a-learn-new-skill-38",
+          "text": "study every day, small things first, big plans later.",
+          "start": 139.17,
+          "end": 142.71,
+          "subs": {
+            "vi": "học mỗi ngày, việc nhỏ trước, kế hoạch lớn sau."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "REDO-S1",
+      "vocab": [
+        {
+          "word": "skill",
+          "meaning": "kỹ năng",
+          "ipa": "/skɪl/",
+          "example": "A new skill helps our work."
+        },
+        {
+          "word": "stable",
+          "meaning": "ổn định",
+          "ipa": "/ˈsteɪ.bəl/",
+          "example": "I have a stable job."
+        },
+        {
+          "word": "worth it",
+          "meaning": "đáng làm",
+          "ipa": "/wɝːθ ɪt/",
+          "example": "Learning is worth it."
+        },
+        {
+          "word": "all the time",
+          "meaning": "liên tục",
+          "ipa": "/ɔːl ðə taɪm/",
+          "example": "The world changes all the time."
+        },
+        {
+          "word": "follow",
+          "meaning": "theo kịp",
+          "ipa": "/ˈfɑː.loʊ/",
+          "example": "We follow the changes."
+        },
+        {
+          "word": "change",
+          "meaning": "thay đổi",
+          "ipa": "/tʃeɪndʒ/",
+          "example": "The company may change."
+        },
+        {
+          "word": "understand",
+          "meaning": "hiểu",
+          "ipa": "/ˌʌn.dɚˈstænd/",
+          "example": "I understand my work better."
+        },
+        {
+          "word": "chance",
+          "meaning": "cơ hội",
+          "ipa": "/tʃæns/",
+          "example": "It gives us a chance."
+        },
+        {
+          "word": "move up",
+          "meaning": "thăng tiến",
+          "ipa": "/muːv ʌp/",
+          "example": "We want to move up."
+        },
+        {
+          "word": "experience",
+          "meaning": "kinh nghiệm",
+          "ipa": "/ɪkˈspɪr.i.əns/",
+          "example": "I collect more experience."
+        },
+        {
+          "word": "share",
+          "meaning": "chia sẻ",
+          "ipa": "/ʃer/",
+          "example": "I share with other people."
+        },
+        {
+          "word": "tired",
+          "meaning": "mệt",
+          "ipa": "/ˈtaɪrd/",
+          "example": "I am tired after work."
+        },
+        {
+          "word": "rest",
+          "meaning": "nghỉ ngơi",
+          "ipa": "/rest/",
+          "example": "On those days, I rest."
+        },
+        {
+          "word": "a little",
+          "meaning": "một chút",
+          "ipa": "/ə ˈlɪt̬.əl/",
+          "example": "I study just a little."
+        },
+        {
+          "word": "plan",
+          "meaning": "kế hoạch",
+          "ipa": "/plæn/",
+          "example": "I keep a long plan."
+        },
+        {
+          "word": "split",
+          "meaning": "chia nhỏ",
+          "ipa": "/splɪt/",
+          "example": "I split it into weeks."
+        },
+        {
+          "word": "balance",
+          "meaning": "sự cân bằng",
+          "ipa": "/ˈbæl.əns/",
+          "example": "I keep a balance."
+        },
+        {
+          "word": "career",
+          "meaning": "sự nghiệp",
+          "ipa": "/kəˈrɪr/",
+          "example": "A new skill is good for our career."
+        },
+        {
+          "word": "key",
+          "meaning": "điều quan trọng, chìa khóa",
+          "ipa": "/kiː/",
+          "example": "The key is to study every day."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "f-electric-car",
+      "kind": "static",
+      "title": "F-Electric-Car",
+      "langId": "en",
+      "createdAt": 1797073101266,
+      "audioUrl": "lessons/voa/f-electric-car.mp3",
+      "duration": 136.056,
+      "sentences": [
+        {
+          "id": "f-electric-car-1",
+          "text": "In my opinion, the electric car is the trend of the future.",
+          "start": 0.0,
+          "end": 3.78,
+          "subs": {
+            "vi": "Theo mình, xe điện là xu hướng của tương lai."
+          }
+        },
+        {
+          "id": "f-electric-car-2",
+          "text": "It is friendly to the environment.",
+          "start": 4.56,
+          "end": 6.94,
+          "subs": {
+            "vi": "Nó thân thiện với môi trường."
+          }
+        },
+        {
+          "id": "f-electric-car-3",
+          "text": "An electric car does not make exhaust gas.",
+          "start": 7.73,
+          "end": 10.76,
+          "subs": {
+            "vi": "Xe điện không thải ra khí thải."
+          }
+        },
+        {
+          "id": "f-electric-car-4",
+          "text": "At a red light, the people around it feel comfortable.",
+          "start": 11.55,
+          "end": 14.75,
+          "subs": {
+            "vi": "Khi dừng chờ đèn đỏ, những người xung quanh thấy dễ chịu."
+          }
+        },
+        {
+          "id": "f-electric-car-5",
+          "text": "For example, people on motorbikes and bicycles.",
+          "start": 15.53,
+          "end": 18.78,
+          "subs": {
+            "vi": "Ví dụ, những người đi xe máy và xe đạp."
+          }
+        },
+        {
+          "id": "f-electric-car-6",
+          "text": "Now, the difference with a petrol car.",
+          "start": 19.57,
+          "end": 22.07,
+          "subs": {
+            "vi": "Bây giờ là điểm khác với xe xăng."
+          }
+        },
+        {
+          "id": "f-electric-car-7",
+          "text": "A petrol car uses fossil fuel.",
+          "start": 22.86,
+          "end": 25.48,
+          "subs": {
+            "vi": "Xe xăng dùng nhiên liệu hóa thạch."
+          }
+        },
+        {
+          "id": "f-electric-car-8",
+          "text": "Fossil fuel will run out over time.",
+          "start": 26.27,
+          "end": 28.89,
+          "subs": {
+            "vi": "Nhiên liệu hóa thạch sẽ cạn dần theo thời gian."
+          }
+        },
+        {
+          "id": "f-electric-car-9",
+          "text": "A petrol car also makes exhaust gas.",
+          "start": 29.67,
+          "end": 32.61,
+          "subs": {
+            "vi": "Xe xăng cũng thải ra khí thải."
+          }
+        },
+        {
+          "id": "f-electric-car-10",
+          "text": "This makes the people around it feel uncomfortable.",
+          "start": 33.4,
+          "end": 36.35,
+          "subs": {
+            "vi": "Điều này làm những người xung quanh thấy khó chịu."
+          }
+        },
+        {
+          "id": "f-electric-car-11",
+          "text": "The biggest benefit of an electric car is easy driving.",
+          "start": 37.14,
+          "end": 40.75,
+          "subs": {
+            "vi": "Lợi ích lớn nhất của xe điện là lái dễ dàng."
+          }
+        },
+        {
+          "id": "f-electric-car-12",
+          "text": "It runs smoothly.",
+          "start": 41.53,
+          "end": 43.37,
+          "subs": {
+            "vi": "Nó chạy êm."
+          }
+        },
+        {
+          "id": "f-electric-car-13",
+          "text": "It also needs less maintenance.",
+          "start": 44.15,
+          "end": 46.41,
+          "subs": {
+            "vi": "Nó cũng cần ít bảo dưỡng hơn."
+          }
+        },
+        {
+          "id": "f-electric-car-14",
+          "text": "For example, I changed to an electric car.",
+          "start": 47.2,
+          "end": 50.18,
+          "subs": {
+            "vi": "Ví dụ, mình đã đổi sang xe điện."
+          }
+        },
+        {
+          "id": "f-electric-car-15",
+          "text": "Now I go for maintenance about every six months.",
+          "start": 50.97,
+          "end": 54.19,
+          "subs": {
+            "vi": "Bây giờ mình đi bảo dưỡng khoảng 6 tháng một lần."
+          }
+        },
+        {
+          "id": "f-electric-car-16",
+          "text": "I spend much less time on it.",
+          "start": 54.98,
+          "end": 57.19,
+          "subs": {
+            "vi": "Mình tốn ít thời gian hơn nhiều cho việc này."
+          }
+        },
+        {
+          "id": "f-electric-car-17",
+          "text": "I think electric cars will grow more and more.",
+          "start": 57.98,
+          "end": 60.89,
+          "subs": {
+            "vi": "Mình nghĩ xe điện sẽ ngày càng phát triển."
+          }
+        },
+        {
+          "id": "f-electric-car-18",
+          "text": "Many companies will add safety features.",
+          "start": 61.68,
+          "end": 64.52,
+          "subs": {
+            "vi": "Nhiều công ty sẽ thêm các tính năng an toàn."
+          }
+        },
+        {
+          "id": "f-electric-car-19",
+          "text": "They will also protect the environment.",
+          "start": 65.3,
+          "end": 67.9,
+          "subs": {
+            "vi": "Họ cũng sẽ bảo vệ môi trường."
+          }
+        },
+        {
+          "id": "f-electric-car-20",
+          "text": "They need a good way to collect and recycle old batteries.",
+          "start": 68.69,
+          "end": 72.1,
+          "subs": {
+            "vi": "Họ cần một cách tốt để thu hồi và tái chế pin cũ."
+          }
+        },
+        {
+          "id": "f-electric-car-21",
+          "text": "This is very important for the future.",
+          "start": 72.89,
+          "end": 75.44,
+          "subs": {
+            "vi": "Điều này rất quan trọng cho tương lai."
+          }
+        },
+        {
+          "id": "f-electric-car-22",
+          "text": "In short, the electric car is clean, smooth, and easy to keep.",
+          "start": 76.23,
+          "end": 80.22,
+          "subs": {
+            "vi": "Tóm lại, xe điện sạch, êm và dễ giữ gìn."
+          }
+        },
+        {
+          "id": "f-electric-car-23",
+          "text": "Now a quick review.",
+          "start": 81.0,
+          "end": 82.81,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "f-electric-car-24",
+          "text": "Question one: why is the electric car the trend of the future?",
+          "start": 85.16,
+          "end": 89.65,
+          "subs": {
+            "vi": "Câu hỏi một: tại sao xe điện là xu hướng của tương lai?"
+          }
+        },
+        {
+          "id": "f-electric-car-25",
+          "text": "because it is friendly to the environment.",
+          "start": 90.75,
+          "end": 93.33,
+          "subs": {
+            "vi": "vì nó thân thiện với môi trường."
+          }
+        },
+        {
+          "id": "f-electric-car-26",
+          "text": "Question two: what is the difference with a petrol car?",
+          "start": 95.67,
+          "end": 99.43,
+          "subs": {
+            "vi": "Câu hỏi hai: điểm khác với xe xăng là gì?"
+          }
+        },
+        {
+          "id": "f-electric-car-27",
+          "text": "a petrol car uses fossil fuel and makes exhaust gas.",
+          "start": 100.52,
+          "end": 104.54,
+          "subs": {
+            "vi": "xe xăng dùng nhiên liệu hóa thạch và thải ra khí thải."
+          }
+        },
+        {
+          "id": "f-electric-car-28",
+          "text": "Question three: why will fossil fuel be a problem?",
+          "start": 106.89,
+          "end": 110.56,
+          "subs": {
+            "vi": "Câu hỏi ba: tại sao nhiên liệu hóa thạch là một vấn đề?"
+          }
+        },
+        {
+          "id": "f-electric-car-29",
+          "text": "because it will run out over time.",
+          "start": 111.66,
+          "end": 113.93,
+          "subs": {
+            "vi": "vì nó sẽ cạn dần theo thời gian."
+          }
+        },
+        {
+          "id": "f-electric-car-30",
+          "text": "Question four: what is the biggest benefit of an electric car?",
+          "start": 116.27,
+          "end": 120.86,
+          "subs": {
+            "vi": "Câu hỏi bốn: lợi ích lớn nhất của xe điện là gì?"
+          }
+        },
+        {
+          "id": "f-electric-car-31",
+          "text": "it runs smoothly and needs less maintenance.",
+          "start": 121.96,
+          "end": 124.8,
+          "subs": {
+            "vi": "nó chạy êm và cần ít bảo dưỡng hơn."
+          }
+        },
+        {
+          "id": "f-electric-car-32",
+          "text": "Question five: what must companies do with old batteries?",
+          "start": 127.15,
+          "end": 131.24,
+          "subs": {
+            "vi": "Câu hỏi năm: các công ty phải làm gì với pin cũ?"
+          }
+        },
+        {
+          "id": "f-electric-car-33",
+          "text": "they must collect and recycle them in a good way.",
+          "start": 132.33,
+          "end": 135.27,
+          "subs": {
+            "vi": "họ phải thu hồi và tái chế chúng một cách tốt."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "REDO-S1",
+      "vocab": [
+        {
+          "word": "electric car",
+          "meaning": "xe điện",
+          "ipa": "/ɪˈlek.trɪk kɑːr/",
+          "example": "The electric car is the trend of the future."
+        },
+        {
+          "word": "trend",
+          "meaning": "xu hướng",
+          "ipa": "/trend/",
+          "example": "It is a trend of the future."
+        },
+        {
+          "word": "friendly",
+          "meaning": "thân thiện",
+          "ipa": "/ˈfrend.li/",
+          "example": "It is friendly to the environment."
+        },
+        {
+          "word": "environment",
+          "meaning": "môi trường",
+          "ipa": "/ɪnˈvaɪ.rən.mənt/",
+          "example": "We protect the environment."
+        },
+        {
+          "word": "exhaust gas",
+          "meaning": "khí thải",
+          "ipa": "/ɪɡˈzɔːst ɡæs/",
+          "example": "An electric car does not make exhaust gas."
+        },
+        {
+          "word": "red light",
+          "meaning": "đèn đỏ",
+          "ipa": "/red laɪt/",
+          "example": "We wait at a red light."
+        },
+        {
+          "word": "comfortable",
+          "meaning": "dễ chịu",
+          "ipa": "/ˈkʌm.fɚ.t̬ə.bəl/",
+          "example": "People around it feel comfortable."
+        },
+        {
+          "word": "uncomfortable",
+          "meaning": "khó chịu",
+          "ipa": "/ʌnˈkʌm.fɚ.t̬ə.bəl/",
+          "example": "The gas makes people feel uncomfortable."
+        },
+        {
+          "word": "petrol car",
+          "meaning": "xe xăng",
+          "ipa": "/ˈpet.rəl kɑːr/",
+          "example": "A petrol car uses fossil fuel."
+        },
+        {
+          "word": "fossil fuel",
+          "meaning": "nhiên liệu hóa thạch",
+          "ipa": "/ˈfɑː.səl ˈfjuː.əl/",
+          "example": "Fossil fuel will run out."
+        },
+        {
+          "word": "run out",
+          "meaning": "cạn dần, hết",
+          "ipa": "/rʌn aʊt/",
+          "example": "Fossil fuel will run out over time."
+        },
+        {
+          "word": "over time",
+          "meaning": "theo thời gian",
+          "ipa": "/ˈoʊ.vɚ taɪm/",
+          "example": "It changes over time."
+        },
+        {
+          "word": "benefit",
+          "meaning": "lợi ích",
+          "ipa": "/ˈben.ə.fɪt/",
+          "example": "The biggest benefit is easy driving."
+        },
+        {
+          "word": "smoothly",
+          "meaning": "êm, mượt",
+          "ipa": "/ˈsmuːð.li/",
+          "example": "It runs smoothly."
+        },
+        {
+          "word": "maintenance",
+          "meaning": "bảo dưỡng",
+          "ipa": "/ˈmeɪn.tən.əns/",
+          "example": "It needs less maintenance."
+        },
+        {
+          "word": "safety feature",
+          "meaning": "tính năng an toàn",
+          "ipa": "/ˈseɪf.ti ˈfiː.tʃɚ/",
+          "example": "Companies add safety features."
+        },
+        {
+          "word": "recycle",
+          "meaning": "tái chế",
+          "ipa": "/ˌriːˈsaɪ.kəl/",
+          "example": "We recycle old batteries."
+        },
+        {
+          "word": "battery",
+          "meaning": "pin",
+          "ipa": "/ˈbæt.ɚ.i/",
+          "example": "The battery is old."
+        },
+        {
+          "word": "in short",
+          "meaning": "tóm lại",
+          "ipa": "/ɪn ʃɔːrt/",
+          "example": "In short, it is clean and smooth."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    }
+  ]
+}

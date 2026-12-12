@@ -62,6 +62,7 @@
     },
     {
       "name": "REDO-S1",
+      "file": "redo-s1.json",
       "lock": {
         "salt": "d83bd8fab8271b84",
         "hash": "0e8743b578d2687198128c05970e5b258d1614ea531452ec99b250d4af7b5966"
