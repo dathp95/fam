@@ -919,6 +919,1856 @@
           "example": "Now a quick review."
         }
       ]
+    },
+    {
+      "id": "m-ly-cong-uan-thang-long",
+      "kind": "static",
+      "title": "M-Ly-Cong-Uan-Thang-Long",
+      "langId": "en",
+      "createdAt": 1797073197590,
+      "audioUrl": "lessons/voa/m-ly-cong-uan-thang-long.mp3",
+      "duration": 120.36,
+      "sentences": [
+        {
+          "id": "m-ly-cong-uan-thang-long-1",
+          "text": "Today, let me tell a story about King Ly Thai To.",
+          "start": 0.0,
+          "end": 3.27,
+          "subs": {
+            "vi": "Hôm nay, mình xin kể một câu chuyện về vua Lý Thái Tổ."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-2",
+          "text": "His name was Ly Cong Uan.",
+          "start": 4.06,
+          "end": 6.18,
+          "subs": {
+            "vi": "Tên ông là Lý Công Uẩn."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-3",
+          "text": "In the year 1009, he became king.",
+          "start": 6.96,
+          "end": 9.97,
+          "subs": {
+            "vi": "Năm 1009, ông lên ngôi."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-4",
+          "text": "At that time, the capital was Hoa Lu.",
+          "start": 10.76,
+          "end": 13.24,
+          "subs": {
+            "vi": "Lúc đó, kinh đô là Hoa Lư."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-5",
+          "text": "Hoa Lu is in Ninh Binh.",
+          "start": 14.02,
+          "end": 16.0,
+          "subs": {
+            "vi": "Hoa Lư ở Ninh Bình."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-6",
+          "text": "The country was called Dai Co Viet.",
+          "start": 16.78,
+          "end": 19.09,
+          "subs": {
+            "vi": "Nước ta khi đó tên là Đại Cồ Việt."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-7",
+          "text": "Hoa Lu has mountains all around.",
+          "start": 19.88,
+          "end": 22.29,
+          "subs": {
+            "vi": "Hoa Lư có núi bao quanh."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-8",
+          "text": "The land is small, so it is hard to grow.",
+          "start": 23.07,
+          "end": 25.7,
+          "subs": {
+            "vi": "Đất hẹp, nên khó phát triển."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-9",
+          "text": "In 1010, the king wrote a royal letter.",
+          "start": 26.48,
+          "end": 29.75,
+          "subs": {
+            "vi": "Năm 1010, nhà vua viết một bản chiếu."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-10",
+          "text": "It is called the Edict to Move the Capital.",
+          "start": 30.54,
+          "end": 33.04,
+          "subs": {
+            "vi": "Nó gọi là Chiếu dời đô."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-11",
+          "text": "He moved the capital to Dai La.",
+          "start": 33.83,
+          "end": 36.02,
+          "subs": {
+            "vi": "Ông dời kinh đô ra Đại La."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-12",
+          "text": "Dai La is near the Red River.",
+          "start": 36.81,
+          "end": 38.9,
+          "subs": {
+            "vi": "Đại La ở gần sông Hồng."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-13",
+          "text": "The land is wide and flat.",
+          "start": 39.69,
+          "end": 41.66,
+          "subs": {
+            "vi": "Đất ở đó rộng và bằng phẳng."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-14",
+          "text": "Travel is easy there.",
+          "start": 42.45,
+          "end": 44.14,
+          "subs": {
+            "vi": "Đi lại ở đó dễ dàng."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-15",
+          "text": "Many people can live there.",
+          "start": 44.92,
+          "end": 46.85,
+          "subs": {
+            "vi": "Nhiều người có thể sống ở đó."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-16",
+          "text": "A legend says something special happened.",
+          "start": 47.63,
+          "end": 50.19,
+          "subs": {
+            "vi": "Một truyền thuyết kể rằng có chuyện đặc biệt đã xảy ra."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-17",
+          "text": "When the king's boat arrived, a golden dragon flew up into the sky.",
+          "start": 50.97,
+          "end": 55.3,
+          "subs": {
+            "vi": "Khi thuyền vua cập bến, một con rồng vàng bay lên trời."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-18",
+          "text": "So the king named the city Thang Long.",
+          "start": 56.09,
+          "end": 58.42,
+          "subs": {
+            "vi": "Vì vậy nhà vua đặt tên thành là Thăng Long."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-19",
+          "text": "Thang Long means rising dragon.",
+          "start": 59.21,
+          "end": 61.49,
+          "subs": {
+            "vi": "Thăng Long nghĩa là rồng bay lên."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-20",
+          "text": "It is the old name of Ha Noi today.",
+          "start": 62.28,
+          "end": 64.64,
+          "subs": {
+            "vi": "Đó là tên cũ của Hà Nội ngày nay."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-21",
+          "text": "This was a very good decision.",
+          "start": 65.43,
+          "end": 67.54,
+          "subs": {
+            "vi": "Đây là một quyết định rất tốt."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-22",
+          "text": "The country grew stronger for hundreds of years.",
+          "start": 68.33,
+          "end": 71.05,
+          "subs": {
+            "vi": "Đất nước mạnh lên suốt hàng trăm năm."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-23",
+          "text": "Now a quick review.",
+          "start": 71.84,
+          "end": 73.45,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-24",
+          "text": "Question one: in which year did the king move the capital?",
+          "start": 75.8,
+          "end": 79.31,
+          "subs": {
+            "vi": "Câu hỏi một: nhà vua dời đô vào năm nào?"
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-25",
+          "text": "in the year 1010.",
+          "start": 80.41,
+          "end": 82.38,
+          "subs": {
+            "vi": "vào năm 1010."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-26",
+          "text": "Question two: why was Hoa Lu not a good place?",
+          "start": 84.73,
+          "end": 88.0,
+          "subs": {
+            "vi": "Câu hỏi hai: tại sao Hoa Lư không phải nơi tốt?"
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-27",
+          "text": "because it has mountains all around, and the land is small.",
+          "start": 89.1,
+          "end": 92.54,
+          "subs": {
+            "vi": "vì nó có núi bao quanh, và đất hẹp."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-28",
+          "text": "Question three: why did the king choose Dai La?",
+          "start": 94.89,
+          "end": 98.01,
+          "subs": {
+            "vi": "Câu hỏi ba: tại sao nhà vua chọn Đại La?"
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-29",
+          "text": "because the land is wide and flat, near the river, and travel is easy.",
+          "start": 99.11,
+          "end": 103.42,
+          "subs": {
+            "vi": "vì đất rộng và bằng phẳng, gần sông, và đi lại dễ dàng."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-30",
+          "text": "Question four: what does Thang Long mean?",
+          "start": 105.76,
+          "end": 108.53,
+          "subs": {
+            "vi": "Câu hỏi bốn: Thăng Long nghĩa là gì?"
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-31",
+          "text": "it means rising dragon.",
+          "start": 109.63,
+          "end": 111.6,
+          "subs": {
+            "vi": "nghĩa là rồng bay lên."
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-32",
+          "text": "Question five: what is Thang Long today?",
+          "start": 113.95,
+          "end": 116.74,
+          "subs": {
+            "vi": "Câu hỏi năm: Thăng Long ngày nay là gì?"
+          }
+        },
+        {
+          "id": "m-ly-cong-uan-thang-long-33",
+          "text": "it is Ha Noi today.",
+          "start": 117.84,
+          "end": 119.57,
+          "subs": {
+            "vi": "là Hà Nội ngày nay."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "REDO-S1",
+      "vocab": [
+        {
+          "word": "king",
+          "meaning": "vua",
+          "ipa": "/kɪŋ/",
+          "example": "He became king."
+        },
+        {
+          "word": "capital",
+          "meaning": "kinh đô, thủ đô",
+          "ipa": "/ˈkæp.ɪ.t̬əl/",
+          "example": "The capital was Hoa Lu."
+        },
+        {
+          "word": "mountain",
+          "meaning": "núi",
+          "ipa": "/ˈmaʊn.tən/",
+          "example": "Hoa Lu has mountains all around."
+        },
+        {
+          "word": "all around",
+          "meaning": "bao quanh",
+          "ipa": "/ɔːl əˈraʊnd/",
+          "example": "Mountains are all around."
+        },
+        {
+          "word": "land",
+          "meaning": "đất",
+          "ipa": "/lænd/",
+          "example": "The land is small."
+        },
+        {
+          "word": "hard",
+          "meaning": "khó",
+          "ipa": "/hɑːrd/",
+          "example": "It is hard to grow."
+        },
+        {
+          "word": "grow",
+          "meaning": "phát triển",
+          "ipa": "/ɡroʊ/",
+          "example": "The country grows."
+        },
+        {
+          "word": "wrote",
+          "meaning": "đã viết",
+          "ipa": "/roʊt/",
+          "example": "The king wrote a letter."
+        },
+        {
+          "word": "royal letter",
+          "meaning": "bản chiếu (của vua)",
+          "ipa": "/ˈrɔɪ.əl ˈlet̬.ɚ/",
+          "example": "The king wrote a royal letter."
+        },
+        {
+          "word": "move",
+          "meaning": "dời",
+          "ipa": "/muːv/",
+          "example": "He moved the capital."
+        },
+        {
+          "word": "near",
+          "meaning": "gần",
+          "ipa": "/nɪr/",
+          "example": "Dai La is near the river."
+        },
+        {
+          "word": "wide",
+          "meaning": "rộng",
+          "ipa": "/waɪd/",
+          "example": "The land is wide."
+        },
+        {
+          "word": "flat",
+          "meaning": "bằng phẳng",
+          "ipa": "/flæt/",
+          "example": "The land is flat."
+        },
+        {
+          "word": "travel",
+          "meaning": "đi lại",
+          "ipa": "/ˈtræv.əl/",
+          "example": "Travel is easy."
+        },
+        {
+          "word": "legend",
+          "meaning": "truyền thuyết",
+          "ipa": "/ˈledʒ.ənd/",
+          "example": "A legend says it was special."
+        },
+        {
+          "word": "golden dragon",
+          "meaning": "rồng vàng",
+          "ipa": "/ˈɡoʊl.dən ˈdræɡ.ən/",
+          "example": "A golden dragon flew up."
+        },
+        {
+          "word": "arrive",
+          "meaning": "đến, cập bến",
+          "ipa": "/əˈraɪv/",
+          "example": "The boat arrived."
+        },
+        {
+          "word": "mean",
+          "meaning": "có nghĩa là",
+          "ipa": "/miːn/",
+          "example": "Thang Long means rising dragon."
+        },
+        {
+          "word": "decision",
+          "meaning": "quyết định",
+          "ipa": "/dɪˈsɪʒ.ən/",
+          "example": "It was a good decision."
+        },
+        {
+          "word": "hundreds of years",
+          "meaning": "hàng trăm năm",
+          "ipa": "/ˈhʌn.drədz əv jɪrz/",
+          "example": "The country grew for hundreds of years."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "a-use-ai-at-work",
+      "kind": "static",
+      "title": "A-Use-AI-At-Work",
+      "langId": "en",
+      "createdAt": 1797075612847,
+      "audioUrl": "lessons/voa/a-use-ai-at-work.mp3",
+      "duration": 155.832,
+      "sentences": [
+        {
+          "id": "a-use-ai-at-work-1",
+          "text": "Should we use AI at work every day?",
+          "start": 0.0,
+          "end": 2.81,
+          "subs": {
+            "vi": "Chúng ta có nên dùng AI để làm việc mỗi ngày không?"
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-2",
+          "text": "In my opinion, yes, but not too much.",
+          "start": 3.91,
+          "end": 6.54,
+          "subs": {
+            "vi": "Theo mình, có, nhưng không quá nhiều."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-3",
+          "text": "The main reason is that AI saves time.",
+          "start": 7.32,
+          "end": 10.11,
+          "subs": {
+            "vi": "Lý do chính là AI tiết kiệm thời gian."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-4",
+          "text": "It helps with tasks that repeat again and again.",
+          "start": 10.9,
+          "end": 13.83,
+          "subs": {
+            "vi": "Nó giúp những việc lặp đi lặp lại."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-5",
+          "text": "It can also make a plan for us.",
+          "start": 14.62,
+          "end": 16.84,
+          "subs": {
+            "vi": "Nó cũng có thể lên kế hoạch cho chúng ta."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-6",
+          "text": "But AI information is only for reference.",
+          "start": 17.62,
+          "end": 20.58,
+          "subs": {
+            "vi": "Nhưng thông tin của AI chỉ để tham khảo."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-7",
+          "text": "We must check if it is right or wrong.",
+          "start": 21.37,
+          "end": 23.77,
+          "subs": {
+            "vi": "Chúng ta phải kiểm tra xem nó đúng hay sai."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-8",
+          "text": "Here is my example.",
+          "start": 24.56,
+          "end": 26.49,
+          "subs": {
+            "vi": "Đây là ví dụ của mình."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-9",
+          "text": "I asked AI to write a program for my work.",
+          "start": 27.27,
+          "end": 30.21,
+          "subs": {
+            "vi": "Mình nhờ AI viết một chương trình cho công việc của mình."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-10",
+          "text": "AI worked well.",
+          "start": 30.99,
+          "end": 32.8,
+          "subs": {
+            "vi": "AI làm khá tốt."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-11",
+          "text": "But I still changed it many times.",
+          "start": 33.59,
+          "end": 36.02,
+          "subs": {
+            "vi": "Nhưng mình vẫn chỉnh sửa nhiều lần."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-12",
+          "text": "I wanted the result to fit my needs.",
+          "start": 36.8,
+          "end": 39.31,
+          "subs": {
+            "vi": "Mình muốn kết quả phù hợp với nhu cầu của mình."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-13",
+          "text": "Before, I did the task by hand.",
+          "start": 40.09,
+          "end": 42.48,
+          "subs": {
+            "vi": "Trước đây, mình làm việc đó bằng tay."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-14",
+          "text": "It took about one hour.",
+          "start": 43.26,
+          "end": 45.14,
+          "subs": {
+            "vi": "Nó mất khoảng 1 tiếng."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-15",
+          "text": "Now, with my tool, it takes only five to ten minutes.",
+          "start": 45.93,
+          "end": 49.32,
+          "subs": {
+            "vi": "Bây giờ, với công cụ của mình, chỉ mất 5 đến 10 phút."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-16",
+          "text": "And I can handle many files at the same time.",
+          "start": 50.1,
+          "end": 52.99,
+          "subs": {
+            "vi": "Và mình xử lý được nhiều file cùng một lúc."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-17",
+          "text": "Now, a friend says, give everything to AI.",
+          "start": 53.78,
+          "end": 56.71,
+          "subs": {
+            "vi": "Bây giờ, một người bạn nói: cứ giao hết cho AI."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-18",
+          "text": "I understand you.",
+          "start": 57.5,
+          "end": 59.18,
+          "subs": {
+            "vi": "Mình hiểu bạn."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-19",
+          "text": "For a person who is not an expert, AI code is very easy.",
+          "start": 59.97,
+          "end": 63.75,
+          "subs": {
+            "vi": "Với người không chuyên, code do AI viết rất dễ dùng."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-20",
+          "text": "It makes me less tired.",
+          "start": 64.53,
+          "end": 66.39,
+          "subs": {
+            "vi": "Nó làm mình đỡ mệt hơn."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-21",
+          "text": "But I still check the result.",
+          "start": 67.17,
+          "end": 69.27,
+          "subs": {
+            "vi": "Nhưng mình vẫn kiểm tra kết quả."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-22",
+          "text": "I check if it meets my requirements.",
+          "start": 70.05,
+          "end": 72.48,
+          "subs": {
+            "vi": "Mình kiểm tra xem nó có đáp ứng yêu cầu của mình không."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-23",
+          "text": "Each time I fix something, AI remembers it over many uses.",
+          "start": 73.27,
+          "end": 77.26,
+          "subs": {
+            "vi": "Mỗi lần mình sửa, AI nhớ những gì mình sửa qua nhiều lần dùng."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-24",
+          "text": "So its next answers are more accurate.",
+          "start": 78.05,
+          "end": 80.57,
+          "subs": {
+            "vi": "Vì vậy những câu trả lời sau của nó chính xác hơn."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-25",
+          "text": "Using AI with control is better.",
+          "start": 81.36,
+          "end": 84.03,
+          "subs": {
+            "vi": "Dùng AI có kiểm soát thì tốt hơn."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-26",
+          "text": "It is better than letting AI think, work, and check by itself.",
+          "start": 84.82,
+          "end": 88.74,
+          "subs": {
+            "vi": "Nó tốt hơn việc để AI tự nghĩ, tự làm và tự kiểm tra."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-27",
+          "text": "In short, using AI is the trend, and we must learn how to use it.",
+          "start": 89.52,
+          "end": 94.07,
+          "subs": {
+            "vi": "Tóm lại, dùng AI là xu hướng, và chúng ta phải học cách dùng nó."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-28",
+          "text": "The key is this: the final checker must be a human.",
+          "start": 94.85,
+          "end": 98.0,
+          "subs": {
+            "vi": "Điều quan trọng là: người kiểm duyệt cuối cùng phải là con người."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-29",
+          "text": "Then the result fits our goal.",
+          "start": 98.79,
+          "end": 100.86,
+          "subs": {
+            "vi": "Như vậy kết quả mới phù hợp với mục tiêu của chúng ta."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-30",
+          "text": "Now a quick review.",
+          "start": 101.65,
+          "end": 103.36,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-31",
+          "text": "Question one: what is the main reason to use AI?",
+          "start": 105.7,
+          "end": 109.6,
+          "subs": {
+            "vi": "Câu hỏi một: lý do chính để dùng AI là gì?"
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-32",
+          "text": "because AI saves time on repeated tasks.",
+          "start": 110.7,
+          "end": 113.7,
+          "subs": {
+            "vi": "vì AI tiết kiệm thời gian cho những việc lặp lại."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-33",
+          "text": "Question two: how do we treat AI information?",
+          "start": 116.05,
+          "end": 119.63,
+          "subs": {
+            "vi": "Câu hỏi hai: chúng ta đối xử với thông tin của AI thế nào?"
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-34",
+          "text": "we use it only for reference, and we check if it is right or wrong.",
+          "start": 120.73,
+          "end": 124.72,
+          "subs": {
+            "vi": "chúng ta chỉ dùng để tham khảo, và kiểm tra xem nó đúng hay sai."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-35",
+          "text": "Question three: what is the example in this lesson?",
+          "start": 127.07,
+          "end": 130.75,
+          "subs": {
+            "vi": "Câu hỏi ba: ví dụ trong bài này là gì?"
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-36",
+          "text": "AI wrote a program, so a task of one hour now takes five to ten minutes.",
+          "start": 131.85,
+          "end": 136.63,
+          "subs": {
+            "vi": "AI viết một chương trình, nên việc 1 tiếng giờ chỉ mất 5 đến 10 phút."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-37",
+          "text": "Question four: why do we still check the result?",
+          "start": 138.98,
+          "end": 142.25,
+          "subs": {
+            "vi": "Câu hỏi bốn: tại sao chúng ta vẫn kiểm tra kết quả?"
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-38",
+          "text": "because we want it to meet our requirements.",
+          "start": 143.35,
+          "end": 145.92,
+          "subs": {
+            "vi": "vì chúng ta muốn nó đáp ứng yêu cầu của mình."
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-39",
+          "text": "Question five: who must be the final checker?",
+          "start": 148.27,
+          "end": 151.54,
+          "subs": {
+            "vi": "Câu hỏi năm: ai phải là người kiểm duyệt cuối cùng?"
+          }
+        },
+        {
+          "id": "a-use-ai-at-work-40",
+          "text": "a human must be the final checker.",
+          "start": 152.64,
+          "end": 155.05,
+          "subs": {
+            "vi": "con người phải là người kiểm duyệt cuối cùng."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "REDO-S1",
+      "vocab": [
+        {
+          "word": "AI",
+          "meaning": "trí tuệ nhân tạo",
+          "ipa": "/ˌeɪˈaɪ/",
+          "example": "AI saves time."
+        },
+        {
+          "word": "save time",
+          "meaning": "tiết kiệm thời gian",
+          "ipa": "/seɪv taɪm/",
+          "example": "AI helps us save time."
+        },
+        {
+          "word": "repeat",
+          "meaning": "lặp lại",
+          "ipa": "/rɪˈpiːt/",
+          "example": "The task repeats again and again."
+        },
+        {
+          "word": "plan",
+          "meaning": "kế hoạch",
+          "ipa": "/plæn/",
+          "example": "AI can make a plan."
+        },
+        {
+          "word": "information",
+          "meaning": "thông tin",
+          "ipa": "/ˌɪn.fɚˈmeɪ.ʃən/",
+          "example": "AI information is for reference."
+        },
+        {
+          "word": "reference",
+          "meaning": "tham khảo",
+          "ipa": "/ˈref.ɚ.əns/",
+          "example": "We use it for reference."
+        },
+        {
+          "word": "right or wrong",
+          "meaning": "đúng hay sai",
+          "ipa": "/raɪt ɔːr rɑːŋ/",
+          "example": "We check if it is right or wrong."
+        },
+        {
+          "word": "program",
+          "meaning": "chương trình",
+          "ipa": "/ˈproʊ.ɡræm/",
+          "example": "AI wrote a program."
+        },
+        {
+          "word": "by hand",
+          "meaning": "bằng tay",
+          "ipa": "/baɪ hænd/",
+          "example": "I did the task by hand."
+        },
+        {
+          "word": "tool",
+          "meaning": "công cụ",
+          "ipa": "/tuːl/",
+          "example": "I made a tool for my work."
+        },
+        {
+          "word": "handle",
+          "meaning": "xử lý",
+          "ipa": "/ˈhæn.dəl/",
+          "example": "I can handle many files."
+        },
+        {
+          "word": "expert",
+          "meaning": "người chuyên",
+          "ipa": "/ˈek.spɝːt/",
+          "example": "I am not an expert."
+        },
+        {
+          "word": "tired",
+          "meaning": "mệt",
+          "ipa": "/ˈtaɪrd/",
+          "example": "It makes me less tired."
+        },
+        {
+          "word": "result",
+          "meaning": "kết quả",
+          "ipa": "/rɪˈzʌlt/",
+          "example": "I check the result."
+        },
+        {
+          "word": "requirement",
+          "meaning": "yêu cầu",
+          "ipa": "/rɪˈkwaɪr.mənt/",
+          "example": "It meets my requirements."
+        },
+        {
+          "word": "control",
+          "meaning": "kiểm soát",
+          "ipa": "/kənˈtroʊl/",
+          "example": "Using AI with control is better."
+        },
+        {
+          "word": "trend",
+          "meaning": "xu hướng",
+          "ipa": "/trend/",
+          "example": "AI is the trend."
+        },
+        {
+          "word": "final",
+          "meaning": "cuối cùng",
+          "ipa": "/ˈfaɪ.nəl/",
+          "example": "The final checker is a human."
+        },
+        {
+          "word": "goal",
+          "meaning": "mục tiêu",
+          "ipa": "/ɡoʊl/",
+          "example": "The result fits our goal."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "f-testing",
+      "kind": "static",
+      "title": "F-Testing",
+      "langId": "en",
+      "createdAt": 1797075672128,
+      "audioUrl": "lessons/voa/f-testing.mp3",
+      "duration": 131.784,
+      "sentences": [
+        {
+          "id": "f-testing-1",
+          "text": "Today, I want to talk about my job: testing.",
+          "start": 0.0,
+          "end": 2.91,
+          "subs": {
+            "vi": "Hôm nay, mình muốn nói về công việc của mình: kiểm thử."
+          }
+        },
+        {
+          "id": "f-testing-2",
+          "text": "Testing means we check and try the car.",
+          "start": 3.7,
+          "end": 6.39,
+          "subs": {
+            "vi": "Kiểm thử nghĩa là chúng ta kiểm tra và thử nghiệm xe."
+          }
+        },
+        {
+          "id": "f-testing-3",
+          "text": "We do it before the product goes to the market.",
+          "start": 7.18,
+          "end": 9.95,
+          "subs": {
+            "vi": "Chúng ta làm điều này trước khi sản phẩm ra thị trường."
+          }
+        },
+        {
+          "id": "f-testing-4",
+          "text": "We want the car to have as few problems as possible.",
+          "start": 10.73,
+          "end": 13.93,
+          "subs": {
+            "vi": "Chúng ta muốn xe có ít vấn đề nhất có thể."
+          }
+        },
+        {
+          "id": "f-testing-5",
+          "text": "We also want it to meet the requirements.",
+          "start": 14.72,
+          "end": 17.29,
+          "subs": {
+            "vi": "Chúng ta cũng muốn nó đạt đúng yêu cầu."
+          }
+        },
+        {
+          "id": "f-testing-6",
+          "text": "Testing protects the customer.",
+          "start": 18.08,
+          "end": 20.27,
+          "subs": {
+            "vi": "Kiểm thử bảo vệ khách hàng."
+          }
+        },
+        {
+          "id": "f-testing-7",
+          "text": "It helps them avoid risks when they use the car.",
+          "start": 21.06,
+          "end": 24.04,
+          "subs": {
+            "vi": "Nó giúp họ tránh rủi ro khi dùng xe."
+          }
+        },
+        {
+          "id": "f-testing-8",
+          "text": "Here is an example.",
+          "start": 24.83,
+          "end": 26.49,
+          "subs": {
+            "vi": "Đây là một ví dụ."
+          }
+        },
+        {
+          "id": "f-testing-9",
+          "text": "During a test, I found a problem with the brake.",
+          "start": 27.27,
+          "end": 30.16,
+          "subs": {
+            "vi": "Trong một lần kiểm thử, mình phát hiện một lỗi ở phanh."
+          }
+        },
+        {
+          "id": "f-testing-10",
+          "text": "The car was moving, and I pressed the brake.",
+          "start": 30.95,
+          "end": 33.59,
+          "subs": {
+            "vi": "Xe đang chạy, và mình đạp phanh."
+          }
+        },
+        {
+          "id": "f-testing-11",
+          "text": "But the car did not stop completely.",
+          "start": 34.38,
+          "end": 36.91,
+          "subs": {
+            "vi": "Nhưng xe không dừng hẳn."
+          }
+        },
+        {
+          "id": "f-testing-12",
+          "text": "This is very dangerous.",
+          "start": 37.69,
+          "end": 39.62,
+          "subs": {
+            "vi": "Điều này rất nguy hiểm."
+          }
+        },
+        {
+          "id": "f-testing-13",
+          "text": "Imagine this car reaches a customer.",
+          "start": 40.41,
+          "end": 42.98,
+          "subs": {
+            "vi": "Hãy tưởng tượng chiếc xe này đến tay khách hàng."
+          }
+        },
+        {
+          "id": "f-testing-14",
+          "text": "Here is another example.",
+          "start": 43.77,
+          "end": 45.69,
+          "subs": {
+            "vi": "Đây là một ví dụ khác."
+          }
+        },
+        {
+          "id": "f-testing-15",
+          "text": "Sometimes we turn on the car, but it cannot move.",
+          "start": 46.48,
+          "end": 49.56,
+          "subs": {
+            "vi": "Đôi khi chúng ta bật xe lên, nhưng nó không di chuyển được."
+          }
+        },
+        {
+          "id": "f-testing-16",
+          "text": "Some problems appear only when the car is not used for a long time.",
+          "start": 50.35,
+          "end": 54.29,
+          "subs": {
+            "vi": "Một số lỗi chỉ xuất hiện khi xe không được dùng trong thời gian dài."
+          }
+        },
+        {
+          "id": "f-testing-17",
+          "text": "For example, the battery gets weak, and the car cannot start.",
+          "start": 55.08,
+          "end": 58.71,
+          "subs": {
+            "vi": "Ví dụ, pin yếu đi, và xe không khởi động được."
+          }
+        },
+        {
+          "id": "f-testing-18",
+          "text": "When we find a problem, we look for a solution.",
+          "start": 59.49,
+          "end": 62.31,
+          "subs": {
+            "vi": "Khi tìm thấy một lỗi, chúng ta tìm giải pháp."
+          }
+        },
+        {
+          "id": "f-testing-19",
+          "text": "Testing is not too hard.",
+          "start": 63.09,
+          "end": 65.19,
+          "subs": {
+            "vi": "Kiểm thử không quá khó."
+          }
+        },
+        {
+          "id": "f-testing-20",
+          "text": "But it needs care.",
+          "start": 65.98,
+          "end": 67.49,
+          "subs": {
+            "vi": "Nhưng nó cần sự cẩn thận."
+          }
+        },
+        {
+          "id": "f-testing-21",
+          "text": "I must study the problem well.",
+          "start": 68.28,
+          "end": 70.54,
+          "subs": {
+            "vi": "Mình phải tìm hiểu kỹ vấn đề."
+          }
+        },
+        {
+          "id": "f-testing-22",
+          "text": "Then I share it with other teams.",
+          "start": 71.33,
+          "end": 73.52,
+          "subs": {
+            "vi": "Sau đó mình chia sẻ với các team khác."
+          }
+        },
+        {
+          "id": "f-testing-23",
+          "text": "We discuss it together and find a solution.",
+          "start": 74.31,
+          "end": 77.07,
+          "subs": {
+            "vi": "Chúng ta cùng thảo luận và tìm giải pháp."
+          }
+        },
+        {
+          "id": "f-testing-24",
+          "text": "In short, testing makes the car safe before it reaches the customer.",
+          "start": 77.86,
+          "end": 81.78,
+          "subs": {
+            "vi": "Tóm lại, kiểm thử giúp xe an toàn trước khi đến tay khách hàng."
+          }
+        },
+        {
+          "id": "f-testing-25",
+          "text": "Now a quick review.",
+          "start": 82.57,
+          "end": 84.32,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "f-testing-26",
+          "text": "Question one: what does testing mean?",
+          "start": 86.67,
+          "end": 89.22,
+          "subs": {
+            "vi": "Câu hỏi một: kiểm thử nghĩa là gì?"
+          }
+        },
+        {
+          "id": "f-testing-27",
+          "text": "we check and try the car before the product goes to the market.",
+          "start": 90.32,
+          "end": 93.78,
+          "subs": {
+            "vi": "chúng ta kiểm tra và thử nghiệm xe trước khi sản phẩm ra thị trường."
+          }
+        },
+        {
+          "id": "f-testing-28",
+          "text": "Question two: why do we do testing?",
+          "start": 96.13,
+          "end": 98.66,
+          "subs": {
+            "vi": "Câu hỏi hai: tại sao chúng ta làm kiểm thử?"
+          }
+        },
+        {
+          "id": "f-testing-29",
+          "text": "to have as few problems as possible, and to protect the customer.",
+          "start": 99.76,
+          "end": 103.46,
+          "subs": {
+            "vi": "để có ít vấn đề nhất có thể, và để bảo vệ khách hàng."
+          }
+        },
+        {
+          "id": "f-testing-30",
+          "text": "Question three: what was the brake problem?",
+          "start": 105.81,
+          "end": 108.53,
+          "subs": {
+            "vi": "Câu hỏi ba: lỗi phanh là gì?"
+          }
+        },
+        {
+          "id": "f-testing-31",
+          "text": "the car did not stop completely when I pressed the brake.",
+          "start": 109.62,
+          "end": 112.94,
+          "subs": {
+            "vi": "xe không dừng hẳn khi mình đạp phanh."
+          }
+        },
+        {
+          "id": "f-testing-32",
+          "text": "Question four: what do we do when we find a problem?",
+          "start": 115.29,
+          "end": 118.49,
+          "subs": {
+            "vi": "Câu hỏi bốn: chúng ta làm gì khi tìm thấy một lỗi?"
+          }
+        },
+        {
+          "id": "f-testing-33",
+          "text": "we look for a solution.",
+          "start": 119.59,
+          "end": 121.39,
+          "subs": {
+            "vi": "chúng ta tìm giải pháp."
+          }
+        },
+        {
+          "id": "f-testing-34",
+          "text": "Question five: what does a tester need?",
+          "start": 123.74,
+          "end": 126.36,
+          "subs": {
+            "vi": "Câu hỏi năm: một người kiểm thử cần gì?"
+          }
+        },
+        {
+          "id": "f-testing-35",
+          "text": "care, and sharing with other teams to find a solution together.",
+          "start": 127.46,
+          "end": 131.0,
+          "subs": {
+            "vi": "sự cẩn thận, và chia sẻ với các team khác để cùng tìm giải pháp."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "REDO-S1",
+      "vocab": [
+        {
+          "word": "testing",
+          "meaning": "kiểm thử",
+          "ipa": "/ˈtes.tɪŋ/",
+          "example": "Testing is my job."
+        },
+        {
+          "word": "check",
+          "meaning": "kiểm tra",
+          "ipa": "/tʃek/",
+          "example": "We check the car."
+        },
+        {
+          "word": "try",
+          "meaning": "thử",
+          "ipa": "/traɪ/",
+          "example": "We try the car."
+        },
+        {
+          "word": "product",
+          "meaning": "sản phẩm",
+          "ipa": "/ˈprɑː.dʌkt/",
+          "example": "The product goes to the market."
+        },
+        {
+          "word": "market",
+          "meaning": "thị trường",
+          "ipa": "/ˈmɑːr.kɪt/",
+          "example": "It goes to the market."
+        },
+        {
+          "word": "problem",
+          "meaning": "vấn đề, lỗi",
+          "ipa": "/ˈprɑː.bləm/",
+          "example": "The car has a problem."
+        },
+        {
+          "word": "as few as possible",
+          "meaning": "ít nhất có thể",
+          "ipa": "/æz fjuː æz ˈpɑː.sə.bəl/",
+          "example": "We want as few problems as possible."
+        },
+        {
+          "word": "requirement",
+          "meaning": "yêu cầu",
+          "ipa": "/rɪˈkwaɪr.mənt/",
+          "example": "The car meets the requirements."
+        },
+        {
+          "word": "protect",
+          "meaning": "bảo vệ",
+          "ipa": "/prəˈtekt/",
+          "example": "Testing protects the customer."
+        },
+        {
+          "word": "customer",
+          "meaning": "khách hàng",
+          "ipa": "/ˈkʌs.tə.mɚ/",
+          "example": "The car reaches the customer."
+        },
+        {
+          "word": "avoid",
+          "meaning": "tránh",
+          "ipa": "/əˈvɔɪd/",
+          "example": "We avoid risks."
+        },
+        {
+          "word": "risk",
+          "meaning": "rủi ro",
+          "ipa": "/rɪsk/",
+          "example": "There is a risk."
+        },
+        {
+          "word": "brake",
+          "meaning": "phanh",
+          "ipa": "/breɪk/",
+          "example": "I found a problem with the brake."
+        },
+        {
+          "word": "completely",
+          "meaning": "hoàn toàn, dừng hẳn",
+          "ipa": "/kəmˈpliːt.li/",
+          "example": "The car did not stop completely."
+        },
+        {
+          "word": "dangerous",
+          "meaning": "nguy hiểm",
+          "ipa": "/ˈdeɪn.dʒɚ.əs/",
+          "example": "This is very dangerous."
+        },
+        {
+          "word": "solution",
+          "meaning": "giải pháp",
+          "ipa": "/səˈluː.ʃən/",
+          "example": "We look for a solution."
+        },
+        {
+          "word": "care",
+          "meaning": "sự cẩn thận",
+          "ipa": "/ker/",
+          "example": "Testing needs care."
+        },
+        {
+          "word": "share",
+          "meaning": "chia sẻ",
+          "ipa": "/ʃer/",
+          "example": "I share it with other teams."
+        },
+        {
+          "word": "discuss",
+          "meaning": "thảo luận",
+          "ipa": "/dɪˈskʌs/",
+          "example": "We discuss it together."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "m-tran-hung-dao-bach-dang",
+      "kind": "static",
+      "title": "M-Tran-Hung-Dao-Bach-Dang",
+      "langId": "en",
+      "createdAt": 1797075747595,
+      "audioUrl": "lessons/voa/m-tran-hung-dao-bach-dang.mp3",
+      "duration": 139.728,
+      "sentences": [
+        {
+          "id": "m-tran-hung-dao-bach-dang-1",
+          "text": "Today, let me tell the story of the Bach Dang battle in 1288.",
+          "start": 0.0,
+          "end": 5.41,
+          "subs": {
+            "vi": "Hôm nay, mình xin kể câu chuyện về trận Bạch Đằng năm 1288."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-2",
+          "text": "In 1288, the Yuan Mongol army came to attack Dai Viet.",
+          "start": 6.19,
+          "end": 11.58,
+          "subs": {
+            "vi": "Năm 1288, quân Nguyên Mông sang đánh Đại Việt."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-3",
+          "text": "This was the third time.",
+          "start": 12.36,
+          "end": 14.12,
+          "subs": {
+            "vi": "Đây là lần thứ ba."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-4",
+          "text": "Their army was very strong.",
+          "start": 14.91,
+          "end": 16.79,
+          "subs": {
+            "vi": "Quân của họ rất mạnh."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-5",
+          "text": "It was stronger than the Dai Viet army.",
+          "start": 17.57,
+          "end": 19.96,
+          "subs": {
+            "vi": "Mạnh hơn quân Đại Việt."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-6",
+          "text": "The king of the Tran dynasty gave the command to Tran Hung Dao.",
+          "start": 20.74,
+          "end": 24.73,
+          "subs": {
+            "vi": "Vua nhà Trần giao quyền chỉ huy cho Trần Hưng Đạo."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-7",
+          "text": "His real name was Tran Quoc Tuan.",
+          "start": 25.52,
+          "end": 27.93,
+          "subs": {
+            "vi": "Tên thật của ông là Trần Quốc Tuấn."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-8",
+          "text": "The Yuan army would go home by the Bach Dang River.",
+          "start": 28.71,
+          "end": 31.96,
+          "subs": {
+            "vi": "Quân Nguyên sẽ rút về nước bằng sông Bạch Đằng."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-9",
+          "text": "Tran Hung Dao knew this, so he made a trap.",
+          "start": 32.75,
+          "end": 35.44,
+          "subs": {
+            "vi": "Trần Hưng Đạo biết điều này, nên ông làm một cái bẫy."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-10",
+          "text": "He ordered his soldiers to put big wooden stakes in the river.",
+          "start": 36.23,
+          "end": 39.91,
+          "subs": {
+            "vi": "Ông ra lệnh cho quân lính đóng những cọc gỗ lớn xuống sông."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-11",
+          "text": "The top of each stake was sharp and covered with iron.",
+          "start": 40.69,
+          "end": 43.92,
+          "subs": {
+            "vi": "Đầu mỗi cọc nhọn và bọc sắt."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-12",
+          "text": "When the tide came up, the water covered the stakes.",
+          "start": 44.7,
+          "end": 47.66,
+          "subs": {
+            "vi": "Khi thủy triều lên, nước che kín các cọc."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-13",
+          "text": "No one could see them.",
+          "start": 48.45,
+          "end": 50.09,
+          "subs": {
+            "vi": "Không ai nhìn thấy chúng."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-14",
+          "text": "The Tran army pretended to fight, and then ran away.",
+          "start": 50.87,
+          "end": 54.31,
+          "subs": {
+            "vi": "Quân Trần giả vờ đánh, rồi bỏ chạy."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-15",
+          "text": "The Yuan boats followed them into the river.",
+          "start": 55.1,
+          "end": 57.67,
+          "subs": {
+            "vi": "Thuyền quân Nguyên đuổi theo vào sông."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-16",
+          "text": "Then the tide went down.",
+          "start": 58.46,
+          "end": 60.15,
+          "subs": {
+            "vi": "Sau đó thủy triều rút xuống."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-17",
+          "text": "The stakes came up out of the water.",
+          "start": 60.93,
+          "end": 63.08,
+          "subs": {
+            "vi": "Các cọc nhô lên khỏi mặt nước."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-18",
+          "text": "The Yuan boats were stuck and broke into pieces.",
+          "start": 63.86,
+          "end": 66.72,
+          "subs": {
+            "vi": "Thuyền quân Nguyên bị mắc kẹt và vỡ ra từng mảnh."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-19",
+          "text": "The Tran army attacked from both river banks.",
+          "start": 67.51,
+          "end": 70.45,
+          "subs": {
+            "vi": "Quân Trần tấn công từ hai bên bờ sông."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-20",
+          "text": "They destroyed the Yuan fleet.",
+          "start": 71.23,
+          "end": 73.11,
+          "subs": {
+            "vi": "Họ đánh tan đoàn thuyền của quân Nguyên."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-21",
+          "text": "They also caught the Yuan general, O Ma Nhi.",
+          "start": 73.9,
+          "end": 77.07,
+          "subs": {
+            "vi": "Họ cũng bắt được tướng Ô Mã Nhi của quân Nguyên."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-22",
+          "text": "This victory shows the wisdom of Tran Hung Dao and the Vietnamese people.",
+          "start": 77.86,
+          "end": 82.59,
+          "subs": {
+            "vi": "Chiến thắng này cho thấy trí tuệ của Trần Hưng Đạo và của người Việt."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-23",
+          "text": "He used the land and the tide to win against a stronger army.",
+          "start": 83.38,
+          "end": 87.28,
+          "subs": {
+            "vi": "Ông dùng địa hình và thủy triều để thắng một đội quân mạnh hơn."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-24",
+          "text": "Now a quick review.",
+          "start": 88.06,
+          "end": 89.6,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-25",
+          "text": "Question one: in which year was the Bach Dang battle?",
+          "start": 91.95,
+          "end": 95.13,
+          "subs": {
+            "vi": "Câu hỏi một: trận Bạch Đằng diễn ra vào năm nào?"
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-26",
+          "text": "in the year 1288.",
+          "start": 96.23,
+          "end": 98.92,
+          "subs": {
+            "vi": "vào năm 1288."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-27",
+          "text": "Question two: what was the trap?",
+          "start": 101.27,
+          "end": 103.39,
+          "subs": {
+            "vi": "Câu hỏi hai: cái bẫy là gì?"
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-28",
+          "text": "big wooden stakes with iron tops, hidden under the water.",
+          "start": 104.48,
+          "end": 108.21,
+          "subs": {
+            "vi": "những cọc gỗ lớn đầu bọc sắt, giấu dưới nước."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-29",
+          "text": "Question three: why could the boats not escape?",
+          "start": 110.56,
+          "end": 113.49,
+          "subs": {
+            "vi": "Câu hỏi ba: tại sao thuyền không thoát được?"
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-30",
+          "text": "because the tide went down, the stakes came up, and the boats were stuck.",
+          "start": 114.59,
+          "end": 118.61,
+          "subs": {
+            "vi": "vì thủy triều rút xuống, cọc nhô lên, và thuyền bị mắc kẹt."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-31",
+          "text": "Question four: how did the Tran army lead the Yuan boats into the river?",
+          "start": 120.95,
+          "end": 125.26,
+          "subs": {
+            "vi": "Câu hỏi bốn: quân Trần nhử thuyền quân Nguyên vào sông bằng cách nào?"
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-32",
+          "text": "they pretended to fight, and then ran away.",
+          "start": 126.36,
+          "end": 129.07,
+          "subs": {
+            "vi": "họ giả vờ đánh, rồi bỏ chạy."
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-33",
+          "text": "Question five: what does this victory show?",
+          "start": 131.42,
+          "end": 134.14,
+          "subs": {
+            "vi": "Câu hỏi năm: chiến thắng này cho thấy điều gì?"
+          }
+        },
+        {
+          "id": "m-tran-hung-dao-bach-dang-34",
+          "text": "the wisdom of Tran Hung Dao, who used the land and the tide.",
+          "start": 135.24,
+          "end": 138.94,
+          "subs": {
+            "vi": "trí tuệ của Trần Hưng Đạo, người đã dùng địa hình và thủy triều."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "REDO-S1",
+      "vocab": [
+        {
+          "word": "attack",
+          "meaning": "tấn công",
+          "ipa": "/əˈtæk/",
+          "example": "The army came to attack."
+        },
+        {
+          "word": "army",
+          "meaning": "quân đội",
+          "ipa": "/ˈɑːr.mi/",
+          "example": "Their army was very strong."
+        },
+        {
+          "word": "strong",
+          "meaning": "mạnh",
+          "ipa": "/strɑːŋ/",
+          "example": "The army was strong."
+        },
+        {
+          "word": "stronger",
+          "meaning": "mạnh hơn",
+          "ipa": "/ˈstrɑːŋ.ɡɚ/",
+          "example": "It was stronger than ours."
+        },
+        {
+          "word": "command",
+          "meaning": "quyền chỉ huy",
+          "ipa": "/kəˈmænd/",
+          "example": "The king gave him the command."
+        },
+        {
+          "word": "trap",
+          "meaning": "cái bẫy",
+          "ipa": "/træp/",
+          "example": "He made a trap."
+        },
+        {
+          "word": "order",
+          "meaning": "ra lệnh",
+          "ipa": "/ˈɔːr.dɚ/",
+          "example": "He ordered his soldiers."
+        },
+        {
+          "word": "wooden",
+          "meaning": "bằng gỗ",
+          "ipa": "/ˈwʊd.ən/",
+          "example": "The stakes were wooden."
+        },
+        {
+          "word": "stake",
+          "meaning": "cọc",
+          "ipa": "/steɪk/",
+          "example": "He put stakes in the river."
+        },
+        {
+          "word": "sharp",
+          "meaning": "nhọn",
+          "ipa": "/ʃɑːrp/",
+          "example": "The top was sharp."
+        },
+        {
+          "word": "iron",
+          "meaning": "sắt",
+          "ipa": "/ˈaɪ.ɚn/",
+          "example": "It was covered with iron."
+        },
+        {
+          "word": "tide",
+          "meaning": "thủy triều",
+          "ipa": "/taɪd/",
+          "example": "The tide came up."
+        },
+        {
+          "word": "cover",
+          "meaning": "che, phủ",
+          "ipa": "/ˈkʌv.ɚ/",
+          "example": "The water covered the stakes."
+        },
+        {
+          "word": "pretend",
+          "meaning": "giả vờ",
+          "ipa": "/prɪˈtend/",
+          "example": "They pretended to fight."
+        },
+        {
+          "word": "follow",
+          "meaning": "đuổi theo",
+          "ipa": "/ˈfɑː.loʊ/",
+          "example": "The boats followed them."
+        },
+        {
+          "word": "stuck",
+          "meaning": "mắc kẹt",
+          "ipa": "/stʌk/",
+          "example": "The boats were stuck."
+        },
+        {
+          "word": "river bank",
+          "meaning": "bờ sông",
+          "ipa": "/ˈrɪv.ɚ bæŋk/",
+          "example": "They attacked from both river banks."
+        },
+        {
+          "word": "fleet",
+          "meaning": "đoàn thuyền",
+          "ipa": "/fliːt/",
+          "example": "They destroyed the fleet."
+        },
+        {
+          "word": "victory",
+          "meaning": "chiến thắng",
+          "ipa": "/ˈvɪk.tɚ.i/",
+          "example": "This victory is famous."
+        },
+        {
+          "word": "wisdom",
+          "meaning": "trí tuệ",
+          "ipa": "/ˈwɪz.dəm/",
+          "example": "It shows his wisdom."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
     }
   ]
 }
