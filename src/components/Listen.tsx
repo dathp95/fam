@@ -59,6 +59,8 @@ interface Current {
   autoPlay: boolean
 }
 
+/** Two touches this close together (ms) are a double tap, which brings the hidden bars back. */
+const DOUBLE_TAP_MS = 350
 /** The bars (and the cinema top row) fade this long after the last touch or after playback starts. */
 const BARS_HIDE_MS = 2500
 /** On the listen screen while the lesson is paused the bars wait longer before they hide. */
@@ -687,8 +689,18 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   const swallowClickUntil = useRef(0)
   useEffect(() => {
     if (cinema) return
+    // Hidden bars come back only on a double tap (two touches within DOUBLE_TAP_MS); a single touch leaves them hidden and
+    // does what it normally does. While the bars show, any touch keeps them up.
+    let lastDown = 0
     const wake = () => {
-      if (barsHidden.current && !playing) swallowClickUntil.current = Date.now() + 500
+      const now = Date.now()
+      const double = now - lastDown < DOUBLE_TAP_MS
+      lastDown = now
+      if (barsHidden.current) {
+        if (!double) return
+        lastDown = 0
+        swallowClickUntil.current = now + 500 // the second tap only wakes the bars; it must not press what lies under them
+      }
       setExitShown((n) => n + 1)
     }
     const swallow = (e: MouseEvent) => {

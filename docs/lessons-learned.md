@@ -583,3 +583,9 @@ Cách làm và các bẫy gặp phải:
 - **Nguyên nhân nghi ngờ còn lại:** thẻ "well done" nổi trên màn hình và chế độ shadow vẫn chờ thẻ này biến mất (bằng timer) rồi mới sang bài; iOS treo trang trước khi timer chạy.
 - **Sửa:** bỏ hẳn thẻ celebration (XP/streak vẫn được ghi), bài kế tiếp chạy ngay, kể cả sau lần dừng cuối của shadow. Bỏ prop `celebrating`. Đã bỏ khỏi App, giữ lại `Celebration.tsx` / `celebrate.ts` để bật lại nếu cần.
 - **Bài học:** không để bước chuyển bài phụ thuộc vào hiệu ứng giao diện hay timer.
+
+## Màn hình nghe thường: chạm đúp mới hiện thanh điều khiển
+
+- **Yêu cầu:** khi thanh trên/dưới đã ẩn, chạm 1 lần không làm chúng hiện; phải chạm đúp.
+- **Sửa:** trong `Listen.tsx`, `pointerdown` chỉ đánh thức thanh ẩn khi hai lần chạm cách nhau dưới `DOUBLE_TAP_MS` (350 ms); lần chạm thứ hai bị nuốt click để không bấm nhầm câu bên dưới. Khi thanh đang hiện, chạm bất kỳ vẫn giữ chúng hiện. Chế độ xem phim giữ nguyên.
+- **Chưa kiểm tra trên máy thật:** chỉ chạy test và kiểm tra kiểu; cảm giác chạm đúp cần thử trên điện thoại.
