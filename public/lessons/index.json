@@ -67,6 +67,14 @@
         "salt": "d83bd8fab8271b84",
         "hash": "0e8743b578d2687198128c05970e5b258d1614ea531452ec99b250d4af7b5966"
       }
+    },
+    {
+      "name": "HSK1",
+      "file": "hsk1.json",
+      "lock": {
+        "salt": "d9a344c0b08fda19",
+        "hash": "1d9d7e330e4ab5f176b0bb00793298d49ea536b0bf43f6d457d40abd516e8d17"
+      }
     }
   ]
 }

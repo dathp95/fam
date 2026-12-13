@@ -1,0 +1,1991 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "greetings",
+      "kind": "static",
+      "title": "Greetings",
+      "langId": "zh",
+      "createdAt": 1797137028763,
+      "audioUrl": "lessons/voa/greetings.mp3",
+      "duration": 48.528,
+      "sentences": [
+        {
+          "id": "greetings-1",
+          "text": "你好！你好吗？",
+          "start": 0.0,
+          "end": 2.5,
+          "pinyin": "Nǐ hǎo! Nǐ hǎo ma?",
+          "subs": {
+            "vi": "Chào bạn! Bạn khỏe không?"
+          }
+        },
+        {
+          "id": "greetings-2",
+          "text": "我很好，谢谢。",
+          "start": 5.16,
+          "end": 7.21,
+          "pinyin": "Wǒ hěn hǎo, xièxie.",
+          "subs": {
+            "vi": "Mình khỏe, cảm ơn."
+          }
+        },
+        {
+          "id": "greetings-3",
+          "text": "早上好！你忙吗？",
+          "start": 7.99,
+          "end": 10.76,
+          "pinyin": "Zǎoshang hǎo! Nǐ máng ma?",
+          "subs": {
+            "vi": "Chào buổi sáng! Bạn bận không?"
+          }
+        },
+        {
+          "id": "greetings-4",
+          "text": "早上好！我不忙。",
+          "start": 13.42,
+          "end": 16.11,
+          "pinyin": "Zǎoshang hǎo! Wǒ bù máng.",
+          "subs": {
+            "vi": "Chào buổi sáng! Mình không bận."
+          }
+        },
+        {
+          "id": "greetings-5",
+          "text": "老师好！您好吗？",
+          "start": 16.9,
+          "end": 19.69,
+          "pinyin": "Lǎoshī hǎo! Nín hǎo ma?",
+          "subs": {
+            "vi": "Em chào thầy! Thầy khỏe không ạ?"
+          }
+        },
+        {
+          "id": "greetings-6",
+          "text": "你们好！我很好。",
+          "start": 22.34,
+          "end": 24.97,
+          "pinyin": "Nǐmen hǎo! Wǒ hěn hǎo.",
+          "subs": {
+            "vi": "Chào các em! Tôi khỏe."
+          }
+        },
+        {
+          "id": "greetings-7",
+          "text": "您今天高兴吗？",
+          "start": 25.75,
+          "end": 27.77,
+          "pinyin": "Nín jīntiān gāoxìng ma?",
+          "subs": {
+            "vi": "Hôm nay thầy vui không ạ?"
+          }
+        },
+        {
+          "id": "greetings-8",
+          "text": "我今天很高兴。",
+          "start": 30.43,
+          "end": 32.45,
+          "pinyin": "Wǒ jīntiān hěn gāoxìng.",
+          "subs": {
+            "vi": "Hôm nay tôi rất vui."
+          }
+        },
+        {
+          "id": "greetings-9",
+          "text": "您明天来吗？",
+          "start": 33.24,
+          "end": 35.26,
+          "pinyin": "Nín míngtiān lái ma?",
+          "subs": {
+            "vi": "Mai thầy có đến không ạ?"
+          }
+        },
+        {
+          "id": "greetings-10",
+          "text": "来，我明天来。",
+          "start": 37.92,
+          "end": 39.94,
+          "pinyin": "Lái, wǒ míngtiān lái.",
+          "subs": {
+            "vi": "Có, mai tôi đến."
+          }
+        },
+        {
+          "id": "greetings-11",
+          "text": "那明天见，好吗？",
+          "start": 40.73,
+          "end": 43.06,
+          "pinyin": "Nà míngtiān jiàn, hǎo ma?",
+          "subs": {
+            "vi": "Vậy mai gặp nhé, được không?"
+          }
+        },
+        {
+          "id": "greetings-12",
+          "text": "好的，再见！",
+          "start": 45.72,
+          "end": 47.74,
+          "pinyin": "Hǎo de, zàijiàn!",
+          "subs": {
+            "vi": "Được, tạm biệt!"
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "HSK1",
+      "vocab": [
+        {
+          "word": "Chữ Hán",
+          "meaning": "VN",
+          "ipa": "Pinyin",
+          "example": "Example"
+        },
+        {
+          "word": "你",
+          "meaning": "bạn",
+          "ipa": "nǐ",
+          "example": "你好！你好吗？"
+        },
+        {
+          "word": "您",
+          "meaning": "ông, bà (lịch sự)",
+          "ipa": "nín",
+          "example": "老师好！您好吗？"
+        },
+        {
+          "word": "早上",
+          "meaning": "buổi sáng",
+          "ipa": "zǎoshang",
+          "example": "早上好！你忙吗？"
+        },
+        {
+          "word": "忙",
+          "meaning": "bận",
+          "ipa": "máng",
+          "example": "早上好！你忙吗？"
+        },
+        {
+          "word": "老师",
+          "meaning": "thầy cô giáo",
+          "ipa": "lǎoshī",
+          "example": "老师好！您好吗？"
+        },
+        {
+          "word": "今天",
+          "meaning": "hôm nay",
+          "ipa": "jīntiān",
+          "example": "您今天高兴吗？"
+        },
+        {
+          "word": "高兴",
+          "meaning": "vui",
+          "ipa": "gāoxìng",
+          "example": "您今天高兴吗？"
+        },
+        {
+          "word": "明天",
+          "meaning": "ngày mai",
+          "ipa": "míngtiān",
+          "example": "您明天来吗？"
+        },
+        {
+          "word": "再见",
+          "meaning": "tạm biệt",
+          "ipa": "zàijiàn",
+          "example": "好的，再见！"
+        },
+        {
+          "word": "谢谢",
+          "meaning": "cảm ơn",
+          "ipa": "xièxie",
+          "example": "我很好，谢谢。"
+        },
+        {
+          "word": "再",
+          "meaning": "lại, nữa",
+          "ipa": "zài",
+          "example": "好的，再见！"
+        }
+      ]
+    },
+    {
+      "id": "thanks-and-sorry",
+      "kind": "static",
+      "title": "Thanks and Sorry",
+      "langId": "zh",
+      "createdAt": 1797137615785,
+      "audioUrl": "lessons/voa/thanks-and-sorry.mp3",
+      "duration": 75.48,
+      "sentences": [
+        {
+          "id": "thanks-and-sorry-1",
+          "text": "你好！你好吗？",
+          "start": 0.0,
+          "end": 2.89,
+          "pinyin": "Nǐ hǎo! Nǐ hǎo ma?",
+          "subs": {
+            "vi": "Chào bạn! Bạn khỏe không?"
+          }
+        },
+        {
+          "id": "thanks-and-sorry-2",
+          "text": "我很好，谢谢。",
+          "start": 5.55,
+          "end": 7.95,
+          "pinyin": "Wǒ hěn hǎo, xièxie.",
+          "subs": {
+            "vi": "Mình khỏe, cảm ơn."
+          }
+        },
+        {
+          "id": "thanks-and-sorry-3",
+          "text": "这个给你，好吗？",
+          "start": 8.74,
+          "end": 11.49,
+          "pinyin": "Zhège gěi nǐ, hǎo ma?",
+          "subs": {
+            "vi": "Cái này tặng bạn nhé?"
+          }
+        },
+        {
+          "id": "thanks-and-sorry-4",
+          "text": "你喜欢吗？",
+          "start": 12.58,
+          "end": 14.61,
+          "pinyin": "Nǐ xǐhuan ma?",
+          "subs": {
+            "vi": "Bạn thích không?"
+          }
+        },
+        {
+          "id": "thanks-and-sorry-5",
+          "text": "喜欢！太谢谢你了！",
+          "start": 17.27,
+          "end": 20.35,
+          "pinyin": "Xǐhuan! Tài xièxie nǐ le!",
+          "subs": {
+            "vi": "Thích! Cảm ơn bạn nhiều lắm!"
+          }
+        },
+        {
+          "id": "thanks-and-sorry-6",
+          "text": "不客气。你喝茶吗？",
+          "start": 21.13,
+          "end": 24.38,
+          "pinyin": "Bú kèqi. Nǐ hē chá ma?",
+          "subs": {
+            "vi": "Không có gì. Bạn uống trà không?"
+          }
+        },
+        {
+          "id": "thanks-and-sorry-7",
+          "text": "喝，谢谢你！",
+          "start": 27.04,
+          "end": 29.35,
+          "pinyin": "Hē, xièxie nǐ!",
+          "subs": {
+            "vi": "Có, cảm ơn bạn!"
+          }
+        },
+        {
+          "id": "thanks-and-sorry-8",
+          "text": "这是你的茶吗？",
+          "start": 30.14,
+          "end": 32.5,
+          "pinyin": "Zhè shì nǐ de chá ma?",
+          "subs": {
+            "vi": "Đây là trà của bạn à?"
+          }
+        },
+        {
+          "id": "thanks-and-sorry-9",
+          "text": "不是，没关系。",
+          "start": 35.16,
+          "end": 37.61,
+          "pinyin": "Bú shì, méi guānxi.",
+          "subs": {
+            "vi": "Không phải, không sao."
+          }
+        },
+        {
+          "id": "thanks-and-sorry-10",
+          "text": "我来晚了吗？",
+          "start": 38.4,
+          "end": 40.42,
+          "pinyin": "Wǒ lái wǎn le ma?",
+          "subs": {
+            "vi": "Mình đến muộn à?"
+          }
+        },
+        {
+          "id": "thanks-and-sorry-11",
+          "text": "可以进吗？",
+          "start": 41.52,
+          "end": 43.57,
+          "pinyin": "Kěyǐ jìn ma?",
+          "subs": {
+            "vi": "Mình vào được không?"
+          }
+        },
+        {
+          "id": "thanks-and-sorry-12",
+          "text": "没关系，请进。",
+          "start": 46.23,
+          "end": 48.66,
+          "pinyin": "Méi guānxi, qǐng jìn.",
+          "subs": {
+            "vi": "Không sao, mời vào."
+          }
+        },
+        {
+          "id": "thanks-and-sorry-13",
+          "text": "我可以坐这儿吗？",
+          "start": 49.45,
+          "end": 51.81,
+          "pinyin": "Wǒ kěyǐ zuò zhèr ma?",
+          "subs": {
+            "vi": "Mình ngồi đây được không?"
+          }
+        },
+        {
+          "id": "thanks-and-sorry-14",
+          "text": "可以，请坐。",
+          "start": 54.47,
+          "end": 56.73,
+          "pinyin": "Kěyǐ, qǐng zuò.",
+          "subs": {
+            "vi": "Được, mời ngồi."
+          }
+        },
+        {
+          "id": "thanks-and-sorry-15",
+          "text": "谢谢你，你明天来吗？",
+          "start": 57.52,
+          "end": 60.64,
+          "pinyin": "Xièxie nǐ, nǐ míngtiān lái ma?",
+          "subs": {
+            "vi": "Cảm ơn bạn, mai bạn đến không?"
+          }
+        },
+        {
+          "id": "thanks-and-sorry-16",
+          "text": "不用谢。我明天来。",
+          "start": 63.3,
+          "end": 66.19,
+          "pinyin": "Búyòng xiè. Wǒ míngtiān lái.",
+          "subs": {
+            "vi": "Không cần cảm ơn. Mai mình đến."
+          }
+        },
+        {
+          "id": "thanks-and-sorry-17",
+          "text": "那明天见，好吗？",
+          "start": 66.98,
+          "end": 69.82,
+          "pinyin": "Nà míngtiān jiàn, hǎo ma?",
+          "subs": {
+            "vi": "Vậy mai gặp nhé, được không?"
+          }
+        },
+        {
+          "id": "thanks-and-sorry-18",
+          "text": "好的，再见！",
+          "start": 72.48,
+          "end": 74.69,
+          "pinyin": "Hǎo de, zàijiàn!",
+          "subs": {
+            "vi": "Được, tạm biệt!"
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "HSK1",
+      "vocab": [
+        {
+          "word": "Chữ Hán",
+          "meaning": "VN",
+          "ipa": "Pinyin",
+          "example": "Example"
+        },
+        {
+          "word": "喜欢",
+          "meaning": "thích",
+          "ipa": "xǐhuan",
+          "example": "你喜欢吗？"
+        },
+        {
+          "word": "不客气",
+          "meaning": "không có gì",
+          "ipa": "bú kèqi",
+          "example": "不客气。你喝茶吗？"
+        },
+        {
+          "word": "喝",
+          "meaning": "uống",
+          "ipa": "hē",
+          "example": "不客气。你喝茶吗？"
+        },
+        {
+          "word": "茶",
+          "meaning": "trà",
+          "ipa": "chá",
+          "example": "不客气。你喝茶吗？"
+        },
+        {
+          "word": "没关系",
+          "meaning": "không sao",
+          "ipa": "méi guānxi",
+          "example": "不是，没关系。"
+        },
+        {
+          "word": "请",
+          "meaning": "mời, xin",
+          "ipa": "qǐng",
+          "example": "没关系，请进。"
+        },
+        {
+          "word": "可以",
+          "meaning": "có thể, được",
+          "ipa": "kěyǐ",
+          "example": "可以进吗？"
+        },
+        {
+          "word": "坐",
+          "meaning": "ngồi",
+          "ipa": "zuò",
+          "example": "我可以坐这儿吗？"
+        }
+      ]
+    },
+    {
+      "id": "names",
+      "kind": "static",
+      "title": "Names",
+      "langId": "zh",
+      "createdAt": 1797137623058,
+      "audioUrl": "lessons/voa/names.mp3",
+      "duration": 79.56,
+      "sentences": [
+        {
+          "id": "names-1",
+          "text": "你好！你好吗？",
+          "start": 0.0,
+          "end": 2.5,
+          "pinyin": "Nǐ hǎo! Nǐ hǎo ma?",
+          "subs": {
+            "vi": "Chào bạn! Bạn khỏe không?"
+          }
+        },
+        {
+          "id": "names-2",
+          "text": "我很好，谢谢。",
+          "start": 5.16,
+          "end": 7.64,
+          "pinyin": "Wǒ hěn hǎo, xièxie.",
+          "subs": {
+            "vi": "Mình khỏe, cảm ơn."
+          }
+        },
+        {
+          "id": "names-3",
+          "text": "你叫什么名字？",
+          "start": 8.43,
+          "end": 10.45,
+          "pinyin": "Nǐ jiào shénme míngzi?",
+          "subs": {
+            "vi": "Bạn tên là gì?"
+          }
+        },
+        {
+          "id": "names-4",
+          "text": "我叫阿达。",
+          "start": 13.11,
+          "end": 15.14,
+          "pinyin": "Wǒ jiào Ā Dá.",
+          "subs": {
+            "vi": "Mình tên là Đạt."
+          }
+        },
+        {
+          "id": "names-5",
+          "text": "你知道我叫小明吗？",
+          "start": 15.92,
+          "end": 18.18,
+          "pinyin": "Nǐ zhīdào wǒ jiào Xiǎomíng ma?",
+          "subs": {
+            "vi": "Bạn biết mình tên Tiểu Minh không?"
+          }
+        },
+        {
+          "id": "names-6",
+          "text": "认识你很高兴，你呢？",
+          "start": 19.28,
+          "end": 21.98,
+          "pinyin": "Rènshi nǐ hěn gāoxìng, nǐ ne?",
+          "subs": {
+            "vi": "Rất vui được biết bạn, còn bạn?"
+          }
+        },
+        {
+          "id": "names-7",
+          "text": "认识你我也很高兴。",
+          "start": 24.64,
+          "end": 27.07,
+          "pinyin": "Rènshi nǐ wǒ yě hěn gāoxìng.",
+          "subs": {
+            "vi": "Được biết bạn mình cũng rất vui."
+          }
+        },
+        {
+          "id": "names-8",
+          "text": "你姓什么？",
+          "start": 27.86,
+          "end": 29.88,
+          "pinyin": "Nǐ xìng shénme?",
+          "subs": {
+            "vi": "Bạn họ gì?"
+          }
+        },
+        {
+          "id": "names-9",
+          "text": "我姓陈。",
+          "start": 32.54,
+          "end": 34.56,
+          "pinyin": "Wǒ xìng Chén.",
+          "subs": {
+            "vi": "Mình họ Trần."
+          }
+        },
+        {
+          "id": "names-10",
+          "text": "你是学生吗？",
+          "start": 35.35,
+          "end": 37.37,
+          "pinyin": "Nǐ shì xuésheng ma?",
+          "subs": {
+            "vi": "Bạn là học sinh à?"
+          }
+        },
+        {
+          "id": "names-11",
+          "text": "不是，我是工程师。",
+          "start": 40.03,
+          "end": 42.75,
+          "pinyin": "Bú shì, wǒ shì gōngchéngshī.",
+          "subs": {
+            "vi": "Không, mình là kỹ sư."
+          }
+        },
+        {
+          "id": "names-12",
+          "text": "你是哪国人？",
+          "start": 43.54,
+          "end": 45.56,
+          "pinyin": "Nǐ shì nǎ guó rén?",
+          "subs": {
+            "vi": "Bạn là người nước nào?"
+          }
+        },
+        {
+          "id": "names-13",
+          "text": "我是越南人。",
+          "start": 48.22,
+          "end": 50.29,
+          "pinyin": "Wǒ shì Yuènán rén.",
+          "subs": {
+            "vi": "Mình là người Việt Nam."
+          }
+        },
+        {
+          "id": "names-14",
+          "text": "对不起，你说什么？",
+          "start": 51.08,
+          "end": 53.46,
+          "pinyin": "Duìbuqǐ, nǐ shuō shénme?",
+          "subs": {
+            "vi": "Xin lỗi, bạn nói gì?"
+          }
+        },
+        {
+          "id": "names-15",
+          "text": "请再说一遍，好吗？",
+          "start": 54.56,
+          "end": 56.94,
+          "pinyin": "Qǐng zài shuō yí biàn, hǎo ma?",
+          "subs": {
+            "vi": "Nói lại lần nữa được không?"
+          }
+        },
+        {
+          "id": "names-16",
+          "text": "好的。我是越南人。",
+          "start": 59.6,
+          "end": 62.88,
+          "pinyin": "Hǎo de. Wǒ shì Yuènán rén.",
+          "subs": {
+            "vi": "Được. Mình là người Việt Nam."
+          }
+        },
+        {
+          "id": "names-17",
+          "text": "你会说汉语吗？",
+          "start": 63.66,
+          "end": 65.71,
+          "pinyin": "Nǐ huì shuō Hànyǔ ma?",
+          "subs": {
+            "vi": "Bạn biết nói tiếng Trung không?"
+          }
+        },
+        {
+          "id": "names-18",
+          "text": "我会说一点儿。",
+          "start": 68.37,
+          "end": 70.46,
+          "pinyin": "Wǒ huì shuō yìdiǎnr.",
+          "subs": {
+            "vi": "Mình biết nói một chút."
+          }
+        },
+        {
+          "id": "names-19",
+          "text": "那明天见，好吗？",
+          "start": 71.25,
+          "end": 73.59,
+          "pinyin": "Nà míngtiān jiàn, hǎo ma?",
+          "subs": {
+            "vi": "Vậy mai gặp nhé, được không?"
+          }
+        },
+        {
+          "id": "names-20",
+          "text": "好的，再见！",
+          "start": 76.25,
+          "end": 78.77,
+          "pinyin": "Hǎo de, zàijiàn!",
+          "subs": {
+            "vi": "Được, tạm biệt!"
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "HSK1",
+      "vocab": [
+        {
+          "word": "Chữ Hán",
+          "meaning": "VN",
+          "ipa": "Pinyin",
+          "example": "Example"
+        },
+        {
+          "word": "对不起",
+          "meaning": "xin lỗi",
+          "ipa": "duìbuqǐ",
+          "example": "对不起，你说什么？"
+        },
+        {
+          "word": "名字",
+          "meaning": "tên",
+          "ipa": "míngzi",
+          "example": "你叫什么名字？"
+        },
+        {
+          "word": "认识",
+          "meaning": "quen biết",
+          "ipa": "rènshi",
+          "example": "认识你很高兴，你呢？"
+        },
+        {
+          "word": "姓",
+          "meaning": "họ",
+          "ipa": "xìng",
+          "example": "你姓什么？"
+        },
+        {
+          "word": "工程师",
+          "meaning": "kỹ sư",
+          "ipa": "gōngchéngshī",
+          "example": "不是，我是工程师。"
+        },
+        {
+          "word": "国",
+          "meaning": "nước",
+          "ipa": "guó",
+          "example": "你是哪国人？"
+        },
+        {
+          "word": "会",
+          "meaning": "biết (làm gì)",
+          "ipa": "huì",
+          "example": "你会说汉语吗？"
+        },
+        {
+          "word": "汉语",
+          "meaning": "tiếng Trung",
+          "ipa": "Hànyǔ",
+          "example": "你会说汉语吗？"
+        }
+      ]
+    },
+    {
+      "id": "introducing-others",
+      "kind": "static",
+      "title": "Introducing Others",
+      "langId": "zh",
+      "createdAt": 1797137631802,
+      "audioUrl": "lessons/voa/introducing-others.mp3",
+      "duration": 83.592,
+      "sentences": [
+        {
+          "id": "introducing-others-1",
+          "text": "你好！你好吗？",
+          "start": 0.0,
+          "end": 2.89,
+          "pinyin": "Nǐ hǎo! Nǐ hǎo ma?",
+          "subs": {
+            "vi": "Chào bạn! Bạn khỏe không?"
+          }
+        },
+        {
+          "id": "introducing-others-2",
+          "text": "我很好，谢谢。",
+          "start": 5.55,
+          "end": 7.59,
+          "pinyin": "Wǒ hěn hǎo, xièxie.",
+          "subs": {
+            "vi": "Mình khỏe, cảm ơn."
+          }
+        },
+        {
+          "id": "introducing-others-3",
+          "text": "他是谁？",
+          "start": 8.38,
+          "end": 10.4,
+          "pinyin": "Tā shì shéi?",
+          "subs": {
+            "vi": "Anh ấy là ai?"
+          }
+        },
+        {
+          "id": "introducing-others-4",
+          "text": "他是我朋友。",
+          "start": 13.06,
+          "end": 15.09,
+          "pinyin": "Tā shì wǒ péngyou.",
+          "subs": {
+            "vi": "Anh ấy là bạn mình."
+          }
+        },
+        {
+          "id": "introducing-others-5",
+          "text": "他叫什么名字？",
+          "start": 15.87,
+          "end": 18.11,
+          "pinyin": "Tā jiào shénme míngzi?",
+          "subs": {
+            "vi": "Anh ấy tên là gì?"
+          }
+        },
+        {
+          "id": "introducing-others-6",
+          "text": "他叫小东。",
+          "start": 20.77,
+          "end": 22.8,
+          "pinyin": "Tā jiào Xiǎodōng.",
+          "subs": {
+            "vi": "Anh ấy tên là Tiểu Đông."
+          }
+        },
+        {
+          "id": "introducing-others-7",
+          "text": "他是学生吗？",
+          "start": 23.58,
+          "end": 25.75,
+          "pinyin": "Tā shì xuésheng ma?",
+          "subs": {
+            "vi": "Anh ấy là học sinh à?"
+          }
+        },
+        {
+          "id": "introducing-others-8",
+          "text": "不是，他是医生。",
+          "start": 28.41,
+          "end": 30.53,
+          "pinyin": "Bú shì, tā shì yīshēng.",
+          "subs": {
+            "vi": "Không, anh ấy là bác sĩ."
+          }
+        },
+        {
+          "id": "introducing-others-9",
+          "text": "她呢？她是谁？",
+          "start": 31.31,
+          "end": 34.18,
+          "pinyin": "Tā ne? Tā shì shéi?",
+          "subs": {
+            "vi": "Còn cô ấy? Cô ấy là ai?"
+          }
+        },
+        {
+          "id": "introducing-others-10",
+          "text": "她是我同事。",
+          "start": 36.84,
+          "end": 38.86,
+          "pinyin": "Tā shì wǒ tóngshì.",
+          "subs": {
+            "vi": "Cô ấy là đồng nghiệp của mình."
+          }
+        },
+        {
+          "id": "introducing-others-11",
+          "text": "她叫什么名字？",
+          "start": 39.65,
+          "end": 41.89,
+          "pinyin": "Tā jiào shénme míngzi?",
+          "subs": {
+            "vi": "Cô ấy tên là gì?"
+          }
+        },
+        {
+          "id": "introducing-others-12",
+          "text": "她叫小月。",
+          "start": 44.55,
+          "end": 46.57,
+          "pinyin": "Tā jiào Xiǎoyuè.",
+          "subs": {
+            "vi": "Cô ấy tên là Tiểu Nguyệt."
+          }
+        },
+        {
+          "id": "introducing-others-13",
+          "text": "她是哪国人？",
+          "start": 47.36,
+          "end": 49.52,
+          "pinyin": "Tā shì nǎ guó rén?",
+          "subs": {
+            "vi": "Cô ấy là người nước nào?"
+          }
+        },
+        {
+          "id": "introducing-others-14",
+          "text": "她是中国人。",
+          "start": 52.18,
+          "end": 54.21,
+          "pinyin": "Tā shì Zhōngguó rén.",
+          "subs": {
+            "vi": "Cô ấy là người Trung Quốc."
+          }
+        },
+        {
+          "id": "introducing-others-15",
+          "text": "他们都是你朋友吗？",
+          "start": 54.99,
+          "end": 57.54,
+          "pinyin": "Tāmen dōu shì nǐ péngyou ma?",
+          "subs": {
+            "vi": "Họ đều là bạn của bạn à?"
+          }
+        },
+        {
+          "id": "introducing-others-16",
+          "text": "是的。",
+          "start": 60.2,
+          "end": 62.23,
+          "pinyin": "Shì de.",
+          "subs": {
+            "vi": "Đúng vậy."
+          }
+        },
+        {
+          "id": "introducing-others-17",
+          "text": "我们都是好朋友。",
+          "start": 64.57,
+          "end": 66.6,
+          "pinyin": "Wǒmen dōu shì hǎo péngyou.",
+          "subs": {
+            "vi": "Chúng mình đều là bạn tốt."
+          }
+        },
+        {
+          "id": "introducing-others-18",
+          "text": "我可以认识他们吗？",
+          "start": 67.38,
+          "end": 69.89,
+          "pinyin": "Wǒ kěyǐ rènshi tāmen ma?",
+          "subs": {
+            "vi": "Mình làm quen với họ được không?"
+          }
+        },
+        {
+          "id": "introducing-others-19",
+          "text": "可以，没问题。",
+          "start": 72.55,
+          "end": 74.57,
+          "pinyin": "Kěyǐ, méi wèntí.",
+          "subs": {
+            "vi": "Được, không vấn đề gì."
+          }
+        },
+        {
+          "id": "introducing-others-20",
+          "text": "那明天见，好吗？",
+          "start": 75.36,
+          "end": 78.12,
+          "pinyin": "Nà míngtiān jiàn, hǎo ma?",
+          "subs": {
+            "vi": "Vậy mai gặp nhé, được không?"
+          }
+        },
+        {
+          "id": "introducing-others-21",
+          "text": "好的，再见！",
+          "start": 80.78,
+          "end": 82.81,
+          "pinyin": "Hǎo de, zàijiàn!",
+          "subs": {
+            "vi": "Được, tạm biệt!"
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "HSK1",
+      "vocab": [
+        {
+          "word": "Chữ Hán",
+          "meaning": "VN",
+          "ipa": "Pinyin",
+          "example": "Example"
+        },
+        {
+          "word": "谁",
+          "meaning": "ai",
+          "ipa": "shéi",
+          "example": "他是谁？"
+        },
+        {
+          "word": "朋友",
+          "meaning": "bạn bè",
+          "ipa": "péngyou",
+          "example": "他是我朋友。"
+        },
+        {
+          "word": "医生",
+          "meaning": "bác sĩ",
+          "ipa": "yīshēng",
+          "example": "不是，他是医生。"
+        },
+        {
+          "word": "同事",
+          "meaning": "đồng nghiệp",
+          "ipa": "tóngshì",
+          "example": "她是我同事。"
+        },
+        {
+          "word": "都",
+          "meaning": "đều",
+          "ipa": "dōu",
+          "example": "他们都是你朋友吗？"
+        },
+        {
+          "word": "问题",
+          "meaning": "vấn đề",
+          "ipa": "wèntí",
+          "example": "可以，没问题。"
+        }
+      ]
+    },
+    {
+      "id": "my-diary-1",
+      "kind": "static",
+      "title": "My Diary 1",
+      "langId": "zh",
+      "createdAt": 1797137640670,
+      "audioUrl": "lessons/voa/my-diary-1.mp3",
+      "duration": 82.392,
+      "sentences": [
+        {
+          "id": "my-diary-1-1",
+          "text": "大家好！",
+          "start": 0.0,
+          "end": 2.02,
+          "pinyin": "Dàjiā hǎo!",
+          "subs": {
+            "vi": "Chào mọi người!"
+          }
+        },
+        {
+          "id": "my-diary-1-2",
+          "text": "今天讲讲我的日记。",
+          "start": 2.81,
+          "end": 5.41,
+          "pinyin": "Jīntiān jiǎngjiang wǒ de rìjì.",
+          "subs": {
+            "vi": "Hôm nay mình kể nhật ký của mình."
+          }
+        },
+        {
+          "id": "my-diary-1-3",
+          "text": "我叫阿达。",
+          "start": 6.2,
+          "end": 8.22,
+          "pinyin": "Wǒ jiào Ā Dá.",
+          "subs": {
+            "vi": "Mình tên là Đạt."
+          }
+        },
+        {
+          "id": "my-diary-1-4",
+          "text": "我是越南人。",
+          "start": 9.01,
+          "end": 11.05,
+          "pinyin": "Wǒ shì Yuènán rén.",
+          "subs": {
+            "vi": "Mình là người Việt Nam."
+          }
+        },
+        {
+          "id": "my-diary-1-5",
+          "text": "早上，我认识了小东。",
+          "start": 11.84,
+          "end": 14.65,
+          "pinyin": "Zǎoshang, wǒ rènshi le Xiǎodōng.",
+          "subs": {
+            "vi": "Buổi sáng, mình làm quen với Tiểu Đông."
+          }
+        },
+        {
+          "id": "my-diary-1-6",
+          "text": "他是中国人。",
+          "start": 15.44,
+          "end": 17.46,
+          "pinyin": "Tā shì Zhōngguó rén.",
+          "subs": {
+            "vi": "Anh ấy là người Trung Quốc."
+          }
+        },
+        {
+          "id": "my-diary-1-7",
+          "text": "他是一个医生。",
+          "start": 18.25,
+          "end": 20.37,
+          "pinyin": "Tā shì yí ge yīshēng.",
+          "subs": {
+            "vi": "Anh ấy là một bác sĩ."
+          }
+        },
+        {
+          "id": "my-diary-1-8",
+          "text": "我们说汉语。",
+          "start": 21.16,
+          "end": 23.18,
+          "pinyin": "Wǒmen shuō Hànyǔ.",
+          "subs": {
+            "vi": "Chúng mình nói tiếng Trung."
+          }
+        },
+        {
+          "id": "my-diary-1-9",
+          "text": "他说得很快。",
+          "start": 23.97,
+          "end": 25.99,
+          "pinyin": "Tā shuō de hěn kuài.",
+          "subs": {
+            "vi": "Anh ấy nói rất nhanh."
+          }
+        },
+        {
+          "id": "my-diary-1-10",
+          "text": "我说，请再说一遍。",
+          "start": 26.78,
+          "end": 29.52,
+          "pinyin": "Wǒ shuō, qǐng zài shuō yí biàn.",
+          "subs": {
+            "vi": "Mình nói, xin nói lại lần nữa."
+          }
+        },
+        {
+          "id": "my-diary-1-11",
+          "text": "他请我喝茶。",
+          "start": 30.31,
+          "end": 32.4,
+          "pinyin": "Tā qǐng wǒ hē chá.",
+          "subs": {
+            "vi": "Anh ấy mời mình uống trà."
+          }
+        },
+        {
+          "id": "my-diary-1-12",
+          "text": "我们都很高兴。",
+          "start": 33.19,
+          "end": 35.33,
+          "pinyin": "Wǒmen dōu hěn gāoxìng.",
+          "subs": {
+            "vi": "Cả hai đều rất vui."
+          }
+        },
+        {
+          "id": "my-diary-1-13",
+          "text": "现在快速复习。",
+          "start": 36.12,
+          "end": 38.45,
+          "pinyin": "Xiànzài kuàisù fùxí.",
+          "subs": {
+            "vi": "Bây giờ ôn tập nhanh."
+          }
+        },
+        {
+          "id": "my-diary-1-14",
+          "text": "问题一，我认识了谁？",
+          "start": 40.8,
+          "end": 43.64,
+          "pinyin": "Wèntí yī, wǒ rènshi le shéi?",
+          "subs": {
+            "vi": "Câu hỏi một, mình đã làm quen với ai?"
+          }
+        },
+        {
+          "id": "my-diary-1-15",
+          "text": "我认识了小东。",
+          "start": 44.74,
+          "end": 46.83,
+          "pinyin": "Wǒ rènshi le Xiǎodōng.",
+          "subs": {
+            "vi": "Mình làm quen với Tiểu Đông."
+          }
+        },
+        {
+          "id": "my-diary-1-16",
+          "text": "问题二，他是哪国人？",
+          "start": 49.18,
+          "end": 52.19,
+          "pinyin": "Wèntí èr, tā shì nǎ guó rén?",
+          "subs": {
+            "vi": "Câu hỏi hai, anh ấy là người nước nào?"
+          }
+        },
+        {
+          "id": "my-diary-1-17",
+          "text": "他是中国人。",
+          "start": 53.29,
+          "end": 55.31,
+          "pinyin": "Tā shì Zhōngguó rén.",
+          "subs": {
+            "vi": "Anh ấy là người Trung Quốc."
+          }
+        },
+        {
+          "id": "my-diary-1-18",
+          "text": "问题三，他是学生吗？",
+          "start": 57.66,
+          "end": 60.5,
+          "pinyin": "Wèntí sān, tā shì xuésheng ma?",
+          "subs": {
+            "vi": "Câu hỏi ba, anh ấy là học sinh à?"
+          }
+        },
+        {
+          "id": "my-diary-1-19",
+          "text": "不是，他是医生。",
+          "start": 61.6,
+          "end": 64.27,
+          "pinyin": "Bú shì, tā shì yīshēng.",
+          "subs": {
+            "vi": "Không, anh ấy là bác sĩ."
+          }
+        },
+        {
+          "id": "my-diary-1-20",
+          "text": "问题四，他说得慢吗？",
+          "start": 66.61,
+          "end": 69.5,
+          "pinyin": "Wèntí sì, tā shuō de màn ma?",
+          "subs": {
+            "vi": "Câu hỏi bốn, anh ấy nói chậm không?"
+          }
+        },
+        {
+          "id": "my-diary-1-21",
+          "text": "不慢，他说得很快。",
+          "start": 70.6,
+          "end": 73.2,
+          "pinyin": "Bú màn, tā shuō de hěn kuài.",
+          "subs": {
+            "vi": "Không chậm, anh ấy nói rất nhanh."
+          }
+        },
+        {
+          "id": "my-diary-1-22",
+          "text": "问题五，我们喝什么？",
+          "start": 75.55,
+          "end": 78.48,
+          "pinyin": "Wèntí wǔ, wǒmen hē shénme?",
+          "subs": {
+            "vi": "Câu hỏi năm, chúng mình uống gì?"
+          }
+        },
+        {
+          "id": "my-diary-1-23",
+          "text": "我们喝茶。",
+          "start": 79.58,
+          "end": 81.61,
+          "pinyin": "Wǒmen hē chá.",
+          "subs": {
+            "vi": "Chúng mình uống trà."
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "HSK1",
+      "vocab": [
+        {
+          "word": "Chữ Hán",
+          "meaning": "VN",
+          "ipa": "Pinyin",
+          "example": "Example"
+        },
+        {
+          "word": "大家",
+          "meaning": "mọi người",
+          "ipa": "dàjiā",
+          "example": "大家好！"
+        },
+        {
+          "word": "日记",
+          "meaning": "nhật ký",
+          "ipa": "rìjì",
+          "example": "今天讲讲我的日记。"
+        },
+        {
+          "word": "复习",
+          "meaning": "ôn tập",
+          "ipa": "fùxí",
+          "example": "现在快速复习。"
+        },
+        {
+          "word": "问题",
+          "meaning": "câu hỏi",
+          "ipa": "wèntí",
+          "example": "问题一，我认识了谁？"
+        },
+        {
+          "word": "快",
+          "meaning": "nhanh",
+          "ipa": "kuài",
+          "example": "他说得很快。"
+        },
+        {
+          "word": "慢",
+          "meaning": "chậm",
+          "ipa": "màn",
+          "example": "问题四，他说得慢吗？"
+        },
+        {
+          "word": "请",
+          "meaning": "mời, xin",
+          "ipa": "qǐng",
+          "example": "我说，请再说一遍。"
+        },
+        {
+          "word": "茶",
+          "meaning": "trà",
+          "ipa": "chá",
+          "example": "他请我喝茶。"
+        }
+      ]
+    },
+    {
+      "id": "my-diary-2",
+      "kind": "static",
+      "title": "My Diary 2",
+      "langId": "zh",
+      "createdAt": 1797137650323,
+      "audioUrl": "lessons/voa/my-diary-2.mp3",
+      "duration": 85.536,
+      "sentences": [
+        {
+          "id": "my-diary-2-1",
+          "text": "大家好！",
+          "start": 0.0,
+          "end": 2.02,
+          "pinyin": "Dàjiā hǎo!",
+          "subs": {
+            "vi": "Chào mọi người!"
+          }
+        },
+        {
+          "id": "my-diary-2-2",
+          "text": "这是我的日记。",
+          "start": 2.81,
+          "end": 4.95,
+          "pinyin": "Zhè shì wǒ de rìjì.",
+          "subs": {
+            "vi": "Đây là nhật ký của mình."
+          }
+        },
+        {
+          "id": "my-diary-2-3",
+          "text": "今天我很忙。",
+          "start": 5.74,
+          "end": 7.81,
+          "pinyin": "Jīntiān wǒ hěn máng.",
+          "subs": {
+            "vi": "Hôm nay mình rất bận."
+          }
+        },
+        {
+          "id": "my-diary-2-4",
+          "text": "早上我来晚了。",
+          "start": 8.6,
+          "end": 10.69,
+          "pinyin": "Zǎoshang wǒ lái wǎn le.",
+          "subs": {
+            "vi": "Buổi sáng mình đến muộn."
+          }
+        },
+        {
+          "id": "my-diary-2-5",
+          "text": "我说，对不起。",
+          "start": 11.48,
+          "end": 14.01,
+          "pinyin": "Wǒ shuō, duìbuqǐ.",
+          "subs": {
+            "vi": "Mình nói, xin lỗi."
+          }
+        },
+        {
+          "id": "my-diary-2-6",
+          "text": "老师说，没关系。",
+          "start": 14.79,
+          "end": 17.49,
+          "pinyin": "Lǎoshī shuō, méi guānxi.",
+          "subs": {
+            "vi": "Thầy nói, không sao."
+          }
+        },
+        {
+          "id": "my-diary-2-7",
+          "text": "老师请我坐。",
+          "start": 18.27,
+          "end": 20.39,
+          "pinyin": "Lǎoshī qǐng wǒ zuò.",
+          "subs": {
+            "vi": "Thầy mời mình ngồi."
+          }
+        },
+        {
+          "id": "my-diary-2-8",
+          "text": "我认识了小月。",
+          "start": 21.18,
+          "end": 23.4,
+          "pinyin": "Wǒ rènshi le Xiǎoyuè.",
+          "subs": {
+            "vi": "Mình làm quen với Tiểu Nguyệt."
+          }
+        },
+        {
+          "id": "my-diary-2-9",
+          "text": "她是我的新同学。",
+          "start": 24.18,
+          "end": 26.61,
+          "pinyin": "Tā shì wǒ de xīn tóngxué.",
+          "subs": {
+            "vi": "Cô ấy là bạn học mới của mình."
+          }
+        },
+        {
+          "id": "my-diary-2-10",
+          "text": "她给我一杯茶。",
+          "start": 27.4,
+          "end": 29.54,
+          "pinyin": "Tā gěi wǒ yì bēi chá.",
+          "subs": {
+            "vi": "Cô ấy đưa mình một cốc trà."
+          }
+        },
+        {
+          "id": "my-diary-2-11",
+          "text": "我很喜欢。",
+          "start": 30.33,
+          "end": 32.35,
+          "pinyin": "Wǒ hěn xǐhuan.",
+          "subs": {
+            "vi": "Mình rất thích."
+          }
+        },
+        {
+          "id": "my-diary-2-12",
+          "text": "我说，谢谢你！",
+          "start": 33.14,
+          "end": 35.57,
+          "pinyin": "Wǒ shuō, xièxie nǐ!",
+          "subs": {
+            "vi": "Mình nói, cảm ơn bạn!"
+          }
+        },
+        {
+          "id": "my-diary-2-13",
+          "text": "她说，不客气。",
+          "start": 36.36,
+          "end": 38.79,
+          "pinyin": "Tā shuō, bú kèqi.",
+          "subs": {
+            "vi": "Cô ấy nói, không có gì."
+          }
+        },
+        {
+          "id": "my-diary-2-14",
+          "text": "现在快速复习。",
+          "start": 39.57,
+          "end": 42.05,
+          "pinyin": "Xiànzài kuàisù fùxí.",
+          "subs": {
+            "vi": "Bây giờ ôn tập nhanh."
+          }
+        },
+        {
+          "id": "my-diary-2-15",
+          "text": "问题一，我忙不忙？",
+          "start": 44.4,
+          "end": 47.24,
+          "pinyin": "Wèntí yī, wǒ máng bu máng?",
+          "subs": {
+            "vi": "Câu hỏi một, mình có bận không?"
+          }
+        },
+        {
+          "id": "my-diary-2-16",
+          "text": "我今天很忙。",
+          "start": 48.34,
+          "end": 50.46,
+          "pinyin": "Wǒ jīntiān hěn máng.",
+          "subs": {
+            "vi": "Hôm nay mình rất bận."
+          }
+        },
+        {
+          "id": "my-diary-2-17",
+          "text": "问题二，谁来晚了？",
+          "start": 52.81,
+          "end": 55.55,
+          "pinyin": "Wèntí èr, shéi lái wǎn le?",
+          "subs": {
+            "vi": "Câu hỏi hai, ai đến muộn?"
+          }
+        },
+        {
+          "id": "my-diary-2-18",
+          "text": "我来晚了。",
+          "start": 56.65,
+          "end": 58.67,
+          "pinyin": "Wǒ lái wǎn le.",
+          "subs": {
+            "vi": "Mình đến muộn."
+          }
+        },
+        {
+          "id": "my-diary-2-19",
+          "text": "问题三，老师说什么？",
+          "start": 61.02,
+          "end": 63.88,
+          "pinyin": "Wèntí sān, lǎoshī shuō shénme?",
+          "subs": {
+            "vi": "Câu hỏi ba, thầy nói gì?"
+          }
+        },
+        {
+          "id": "my-diary-2-20",
+          "text": "老师说，没关系。",
+          "start": 64.98,
+          "end": 67.68,
+          "pinyin": "Lǎoshī shuō, méi guānxi.",
+          "subs": {
+            "vi": "Thầy nói, không sao."
+          }
+        },
+        {
+          "id": "my-diary-2-21",
+          "text": "问题四，小月是谁？",
+          "start": 70.02,
+          "end": 72.86,
+          "pinyin": "Wèntí sì, Xiǎoyuè shì shéi?",
+          "subs": {
+            "vi": "Câu hỏi bốn, Tiểu Nguyệt là ai?"
+          }
+        },
+        {
+          "id": "my-diary-2-22",
+          "text": "她是我的新同学。",
+          "start": 73.96,
+          "end": 76.39,
+          "pinyin": "Tā shì wǒ de xīn tóngxué.",
+          "subs": {
+            "vi": "Cô ấy là bạn học mới của mình."
+          }
+        },
+        {
+          "id": "my-diary-2-23",
+          "text": "问题五，她给我什么？",
+          "start": 78.74,
+          "end": 81.63,
+          "pinyin": "Wèntí wǔ, tā gěi wǒ shénme?",
+          "subs": {
+            "vi": "Câu hỏi năm, cô ấy đưa mình gì?"
+          }
+        },
+        {
+          "id": "my-diary-2-24",
+          "text": "一杯茶。",
+          "start": 82.73,
+          "end": 84.75,
+          "pinyin": "Yì bēi chá.",
+          "subs": {
+            "vi": "Một cốc trà."
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "HSK1",
+      "vocab": [
+        {
+          "word": "Chữ Hán",
+          "meaning": "VN",
+          "ipa": "Pinyin",
+          "example": "Example"
+        },
+        {
+          "word": "大家",
+          "meaning": "mọi người",
+          "ipa": "dàjiā",
+          "example": "大家好！"
+        },
+        {
+          "word": "日记",
+          "meaning": "nhật ký",
+          "ipa": "rìjì",
+          "example": "这是我的日记。"
+        },
+        {
+          "word": "忙",
+          "meaning": "bận",
+          "ipa": "máng",
+          "example": "今天我很忙。"
+        },
+        {
+          "word": "晚",
+          "meaning": "muộn",
+          "ipa": "wǎn",
+          "example": "早上我来晚了。"
+        },
+        {
+          "word": "新",
+          "meaning": "mới",
+          "ipa": "xīn",
+          "example": "她是我的新同学。"
+        },
+        {
+          "word": "给",
+          "meaning": "đưa, cho",
+          "ipa": "gěi",
+          "example": "她给我一杯茶。"
+        },
+        {
+          "word": "杯",
+          "meaning": "cốc, ly",
+          "ipa": "bēi",
+          "example": "她给我一杯茶。"
+        },
+        {
+          "word": "复习",
+          "meaning": "ôn tập",
+          "ipa": "fùxí",
+          "example": "现在快速复习。"
+        }
+      ]
+    },
+    {
+      "id": "review-1",
+      "kind": "static",
+      "title": "Review 1",
+      "langId": "zh",
+      "createdAt": 1797137659054,
+      "audioUrl": "lessons/voa/review-1.mp3",
+      "duration": 94.32,
+      "sentences": [
+        {
+          "id": "review-1-1",
+          "text": "你好！你好吗？",
+          "start": 0.0,
+          "end": 2.5,
+          "pinyin": "Nǐ hǎo! Nǐ hǎo ma?",
+          "subs": {
+            "vi": "Chào bạn! Bạn khỏe không?"
+          }
+        },
+        {
+          "id": "review-1-2",
+          "text": "我很好，谢谢。",
+          "start": 5.16,
+          "end": 7.76,
+          "pinyin": "Wǒ hěn hǎo, xièxie.",
+          "subs": {
+            "vi": "Mình khỏe, cảm ơn."
+          }
+        },
+        {
+          "id": "review-1-3",
+          "text": "你叫什么名字？",
+          "start": 8.55,
+          "end": 10.57,
+          "pinyin": "Nǐ jiào shénme míngzi?",
+          "subs": {
+            "vi": "Bạn tên là gì?"
+          }
+        },
+        {
+          "id": "review-1-4",
+          "text": "我叫阿达。",
+          "start": 13.23,
+          "end": 15.25,
+          "pinyin": "Wǒ jiào Ā Dá.",
+          "subs": {
+            "vi": "Mình tên là Đạt."
+          }
+        },
+        {
+          "id": "review-1-5",
+          "text": "你姓什么？",
+          "start": 16.04,
+          "end": 18.06,
+          "pinyin": "Nǐ xìng shénme?",
+          "subs": {
+            "vi": "Bạn họ gì?"
+          }
+        },
+        {
+          "id": "review-1-6",
+          "text": "我姓陈。",
+          "start": 20.72,
+          "end": 22.75,
+          "pinyin": "Wǒ xìng Chén.",
+          "subs": {
+            "vi": "Mình họ Trần."
+          }
+        },
+        {
+          "id": "review-1-7",
+          "text": "你是哪国人？",
+          "start": 23.53,
+          "end": 25.55,
+          "pinyin": "Nǐ shì nǎ guó rén?",
+          "subs": {
+            "vi": "Bạn là người nước nào?"
+          }
+        },
+        {
+          "id": "review-1-8",
+          "text": "我是越南人。",
+          "start": 28.21,
+          "end": 30.36,
+          "pinyin": "Wǒ shì Yuènán rén.",
+          "subs": {
+            "vi": "Mình là người Việt Nam."
+          }
+        },
+        {
+          "id": "review-1-9",
+          "text": "对不起，你说什么？",
+          "start": 31.14,
+          "end": 33.53,
+          "pinyin": "Duìbuqǐ, nǐ shuō shénme?",
+          "subs": {
+            "vi": "Xin lỗi, bạn nói gì?"
+          }
+        },
+        {
+          "id": "review-1-10",
+          "text": "请再说一遍，好吗？",
+          "start": 34.63,
+          "end": 37.01,
+          "pinyin": "Qǐng zài shuō yí biàn, hǎo ma?",
+          "subs": {
+            "vi": "Nói lại lần nữa được không?"
+          }
+        },
+        {
+          "id": "review-1-11",
+          "text": "好的。我是越南人。",
+          "start": 39.67,
+          "end": 42.84,
+          "pinyin": "Hǎo de. Wǒ shì Yuènán rén.",
+          "subs": {
+            "vi": "Được. Mình là người Việt Nam."
+          }
+        },
+        {
+          "id": "review-1-12",
+          "text": "他是谁？",
+          "start": 43.63,
+          "end": 45.65,
+          "pinyin": "Tā shì shéi?",
+          "subs": {
+            "vi": "Anh ấy là ai?"
+          }
+        },
+        {
+          "id": "review-1-13",
+          "text": "他是我朋友。",
+          "start": 48.31,
+          "end": 50.43,
+          "pinyin": "Tā shì wǒ péngyou.",
+          "subs": {
+            "vi": "Anh ấy là bạn mình."
+          }
+        },
+        {
+          "id": "review-1-14",
+          "text": "他叫什么名字？",
+          "start": 51.22,
+          "end": 53.24,
+          "pinyin": "Tā jiào shénme míngzi?",
+          "subs": {
+            "vi": "Anh ấy tên là gì?"
+          }
+        },
+        {
+          "id": "review-1-15",
+          "text": "他叫小东。",
+          "start": 55.9,
+          "end": 57.92,
+          "pinyin": "Tā jiào Xiǎodōng.",
+          "subs": {
+            "vi": "Anh ấy tên là Tiểu Đông."
+          }
+        },
+        {
+          "id": "review-1-16",
+          "text": "她是哪国人？",
+          "start": 58.71,
+          "end": 60.73,
+          "pinyin": "Tā shì nǎ guó rén?",
+          "subs": {
+            "vi": "Cô ấy là người nước nào?"
+          }
+        },
+        {
+          "id": "review-1-17",
+          "text": "她是中国人。",
+          "start": 63.39,
+          "end": 65.54,
+          "pinyin": "Tā shì Zhōngguó rén.",
+          "subs": {
+            "vi": "Cô ấy là người Trung Quốc."
+          }
+        },
+        {
+          "id": "review-1-18",
+          "text": "我可以坐这儿吗？",
+          "start": 66.32,
+          "end": 68.34,
+          "pinyin": "Wǒ kěyǐ zuò zhèr ma?",
+          "subs": {
+            "vi": "Mình ngồi đây được không?"
+          }
+        },
+        {
+          "id": "review-1-19",
+          "text": "可以，请坐。",
+          "start": 71.0,
+          "end": 73.29,
+          "pinyin": "Kěyǐ, qǐng zuò.",
+          "subs": {
+            "vi": "Được, mời ngồi."
+          }
+        },
+        {
+          "id": "review-1-20",
+          "text": "这个给你，好吗？",
+          "start": 74.08,
+          "end": 76.34,
+          "pinyin": "Zhège gěi nǐ, hǎo ma?",
+          "subs": {
+            "vi": "Cái này tặng bạn nhé?"
+          }
+        },
+        {
+          "id": "review-1-21",
+          "text": "你喜欢吗？",
+          "start": 77.44,
+          "end": 79.46,
+          "pinyin": "Nǐ xǐhuan ma?",
+          "subs": {
+            "vi": "Bạn thích không?"
+          }
+        },
+        {
+          "id": "review-1-22",
+          "text": "喜欢！太谢谢你了！",
+          "start": 82.12,
+          "end": 85.32,
+          "pinyin": "Xǐhuan! Tài xièxie nǐ le!",
+          "subs": {
+            "vi": "Thích! Cảm ơn bạn nhiều lắm!"
+          }
+        },
+        {
+          "id": "review-1-23",
+          "text": "那明天见，好吗？",
+          "start": 86.11,
+          "end": 88.44,
+          "pinyin": "Nà míngtiān jiàn, hǎo ma?",
+          "subs": {
+            "vi": "Vậy mai gặp nhé, được không?"
+          }
+        },
+        {
+          "id": "review-1-24",
+          "text": "好的，再见！",
+          "start": 91.1,
+          "end": 93.53,
+          "pinyin": "Hǎo de, zàijiàn!",
+          "subs": {
+            "vi": "Được, tạm biệt!"
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "HSK1",
+      "vocab": [
+        {
+          "word": "Chữ Hán",
+          "meaning": "VN",
+          "ipa": "Pinyin",
+          "example": "Example"
+        },
+        {
+          "word": "你",
+          "meaning": "bạn",
+          "ipa": "nǐ",
+          "example": "你好！你好吗？"
+        },
+        {
+          "word": "明天",
+          "meaning": "ngày mai",
+          "ipa": "míngtiān",
+          "example": "那明天见，好吗？"
+        },
+        {
+          "word": "再见",
+          "meaning": "tạm biệt",
+          "ipa": "zàijiàn",
+          "example": "好的，再见！"
+        },
+        {
+          "word": "谢谢",
+          "meaning": "cảm ơn",
+          "ipa": "xièxie",
+          "example": "我很好，谢谢。"
+        },
+        {
+          "word": "喜欢",
+          "meaning": "thích",
+          "ipa": "xǐhuan",
+          "example": "你喜欢吗？"
+        },
+        {
+          "word": "对不起",
+          "meaning": "xin lỗi",
+          "ipa": "duìbuqǐ",
+          "example": "对不起，你说什么？"
+        },
+        {
+          "word": "请",
+          "meaning": "mời, xin",
+          "ipa": "qǐng",
+          "example": "请再说一遍，好吗？"
+        },
+        {
+          "word": "可以",
+          "meaning": "có thể, được",
+          "ipa": "kěyǐ",
+          "example": "我可以坐这儿吗？"
+        },
+        {
+          "word": "坐",
+          "meaning": "ngồi",
+          "ipa": "zuò",
+          "example": "我可以坐这儿吗？"
+        },
+        {
+          "word": "名字",
+          "meaning": "tên",
+          "ipa": "míngzi",
+          "example": "你叫什么名字？"
+        },
+        {
+          "word": "姓",
+          "meaning": "họ",
+          "ipa": "xìng",
+          "example": "你姓什么？"
+        },
+        {
+          "word": "国",
+          "meaning": "nước",
+          "ipa": "guó",
+          "example": "你是哪国人？"
+        },
+        {
+          "word": "再",
+          "meaning": "lại, nữa",
+          "ipa": "zài",
+          "example": "请再说一遍，好吗？"
+        },
+        {
+          "word": "谁",
+          "meaning": "ai",
+          "ipa": "shéi",
+          "example": "他是谁？"
+        },
+        {
+          "word": "朋友",
+          "meaning": "bạn bè",
+          "ipa": "péngyou",
+          "example": "他是我朋友。"
+        }
+      ]
+    }
+  ]
+}

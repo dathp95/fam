@@ -37,3 +37,6 @@ public/lessons/voa/*.tmp.mp3
 /.claude/
 /docs/fam-lesson-prep.SKILL.md
 /tests/fixtures/
+
+# HSK reference PDFs (local only)
+doc_HSK/
