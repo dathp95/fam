@@ -607,3 +607,9 @@ Cách làm và các bẫy gặp phải:
 - **process_lesson.py:** bỏ nhãn khỏi Hanzi; PINYIN và VI cũng bỏ nhãn (`Xiǎo Míng:`, `Tiểu Minh:`) nhưng chỉ khi MỌI dòng của khối đó có nhãn, nên không cắt nhầm câu bình thường. Nhờ vậy file `.txt` có nhãn nạp thẳng cũng ra bài sạch tên.
 - **text_to_audio.py (ngoài repo):** `parse_fam_format` bỏ nhãn, trả thêm `speakers`; người nói thứ 1 = kind `a` (giọng chính), người thứ 2 = kind `q` (giọng thứ hai), người thứ 3 lại dùng giọng thứ nhất; vì chỉ có hai giọng. Dùng đúng cơ chế sẵn có của chế độ Question - Answer (giọng khác nhau, nghỉ trước lượt người thứ hai), `.txt` đầu ra không còn tên. Chế độ Presentation / Kể chuyện vẫn gộp một giọng. Bản trước khi sửa: `text_to_audio.py.bak-speakers`.
 - **Lưu ý khi sửa:** `text_to_audio.py` đã có thay đổi khác (giọng Kokoro tiếng Trung, ô chọn ngôn ngữ, `zh_distinct`...) giữa hai lần mình sửa; mình đọc lại và ghép vào, không ghi đè.
+
+## Chế độ xem phim với bài tiếng Trung: nút 中 / 拼 / VN, Pinyin không dùng màu vàng
+
+- **Vấn đề:** thanh trên của chế độ xem phim vẫn ghi EN / VN cho bài tiếng Trung, không có nút bật/tắt Pinyin; Pinyin và tiếng Việt cùng màu vàng nên khó phân biệt.
+- **Sửa:** bài `langId: zh` hiện `中` (thay EN) và `拼` (chỉ khi bài có pinyin); Pinyin đi theo Hanzi (bước A / M hiện Hanzi thì hiện luôn Pinyin nếu `拼` bật; bước chỉ VN thì chỉ có tiếng Việt, luật F/A/M không đổi). Hanzi chữ lớn màu mực, Pinyin nhỏ hơn màu mực nhạt (`.cinema-py`), tiếng Việt giữ vàng FAM, nên vàng luôn nghĩa là tiếng Việt.
+- **Đã xem bằng trình duyệt:** bài Greetings (HSK1) ở chế độ xem phim (ảnh chụp thấy đúng thanh nút và ba tầng chữ); tắt `拼` thì Pinyin biến mất.

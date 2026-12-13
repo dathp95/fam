@@ -937,13 +937,24 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
               <button
               className="btn chip"
               aria-pressed={showEn}
-              aria-label={t.listen.subEnglish}
-              title={t.listen.subEnglish}
+              aria-label={isZh ? t.listen.subHanzi : t.listen.subEnglish}
+              title={isZh ? t.listen.subHanzi : t.listen.subEnglish}
               disabled={special !== 'none'}
               onClick={() => updatePrefs({ showText: !prefs.showText })}
             >
-              EN
+              {isZh ? '中' : 'EN'}
             </button>
+            {hasPinyin && (
+              <button
+                className="btn chip"
+                aria-pressed={prefs.showPinyin}
+                aria-label={t.listen.subPinyin}
+                title={t.listen.subPinyin}
+                onClick={() => updatePrefs({ showPinyin: !prefs.showPinyin })}
+              >
+                拼
+              </button>
+            )}
             {subLangs.map((code) => {
               const on = showVi && cinemaSub === code
               return (
@@ -990,7 +1001,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
           )}
           <div className={`cinema-text${!showEn && showVi ? ' vi-only' : ''}`} ref={textRef}>
             {cinemaSentence && showEn && <p className="cinema-en" lang={isZh ? 'zh-CN' : undefined}>{cinemaSentence.text}</p>}
-            {cinemaSentence && showEn && prefs.showPinyin && cinemaSentence.pinyin && <p className="cinema-sub cinema-py">{cinemaSentence.pinyin}</p>}
+            {cinemaSentence && showEn && prefs.showPinyin && cinemaSentence.pinyin && <p className="cinema-py" lang="zh-Latn-pinyin">{cinemaSentence.pinyin}</p>}
             {cinemaSentence && showVi && subText(cinemaSentence, cinemaSub) && <p className="cinema-sub">{subText(cinemaSentence, cinemaSub)}</p>}
           </div>
           {!(showEn || (showVi && cinemaSub)) && (
