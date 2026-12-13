@@ -143,6 +143,41 @@ ZH_END_RE = re.compile(r"[。！？!?.][)\]}）」』”\"']*$")  # dòng Hán k
 ZH_OPEN_END_RE = re.compile(r"[，、；：,;:]$")  # dòng còn tiếp ở dòng sau
 
 
+_ZH_LABEL_RE = re.compile(r"^\s*([^\s:：，。！？、；,.!?;\"“”()（）0-9]{1,12})\s*[:：]\s*(\S.*)$")
+# Nhãn người nói trong PINYIN / VI: có thể là tên Latin 1-3 từ ("Xiǎo Míng:", "Tiểu Minh:")
+_ZH_ROMAN_LABEL_RE = re.compile(r"^\s*[^\s:：,.!?，。！？]{1,20}(?: [^\s:：,.!?，。！？]{1,20}){0,2}\s*[:：]\s*(\S.*)$")
+
+
+def strip_zh_speakers(lines: list[str]) -> tuple[list[str], list[str | None]]:
+    """Hội thoại `小明: 你好！`: bỏ tên người nói ở đầu dòng, giữ lại tên để biết ai nói. Chỉ coi là hội thoại khi ít nhất 2 dòng
+    (và ít nhất một nửa số dòng) có nhãn; khi đó dòng không nhãn là lời tiếp của người nói trước.
+    Trả về (các dòng đã bỏ nhãn, người nói của từng dòng, None nếu không có nhãn); không phải hội thoại thì giữ nguyên."""
+    found = [_ZH_LABEL_RE.match(ln) for ln in lines]
+    labelled = sum(1 for m in found if m)
+    if labelled < 2 or labelled * 2 < len(lines):
+        return list(lines), [None] * len(lines)
+    texts: list[str] = []
+    speakers: list[str | None] = []
+    current: str | None = None
+    for ln, m in zip(lines, found):
+        if m:
+            current = m.group(1)
+            texts.append(m.group(2).strip())
+        else:
+            texts.append(ln)
+        speakers.append(current)
+    return texts, speakers
+
+
+def strip_roman_labels(lines: list[str]) -> list[str]:
+    """PINYIN / VI của một hội thoại: nếu MỌI dòng đều có nhãn người nói thì bỏ nhãn (không thì giữ nguyên)."""
+    found = [_ZH_ROMAN_LABEL_RE.match(ln) for ln in lines]
+    if lines and all(found):
+        return [m.group(1).strip() for m in found if m]
+    return list(lines)
+
+
+
 def zh_char_count(s: str) -> int:
     """Số chữ (không tính khoảng trắng và dấu câu) của một dòng tiếng Trung."""
     return len(_ZH_SKIP_RE.sub("", s))
@@ -496,6 +531,7 @@ def texts_from_zh_lines(transcript: str) -> tuple[list[str], list[str]]:
     trừ dòng cuối; dòng khác được thêm 。 và được báo lại. Trả về (các câu, các dòng đã thêm 。)."""
     lines = [re.sub(r"\s+", " ", ln.replace("\u3000", " ")).strip() for ln in transcript.split("\n")]
     lines = [ln for ln in lines if ln and not _DASH_LINE_RE.match(ln)]
+    lines, _speakers = strip_zh_speakers(lines)  # hội thoại: tên người nói không vào bài
     out: list[str] = []
     added: list[str] = []
     for i, line in enumerate(lines):
@@ -515,7 +551,7 @@ def parse_zh_blocks(sections: dict[str, list[str]], count: int) -> tuple[list[st
     Trả về (pinyin, vi); lệch số dòng là lỗi (LessonError), vì ghép lệch dòng sẽ gắn nhầm phiên âm/dịch."""
     blocks: dict[str, list[str]] = {}
     for name in ("PINYIN", "VI"):
-        lines = [ln.strip() for ln in sections.get(name, []) if ln.strip()]
+        lines = strip_roman_labels([ln.strip() for ln in sections.get(name, []) if ln.strip()])
         if not lines:
             raise LessonError(f"Bài lang: zh thiếu phần === {name} ===.")
         if len(lines) != count:

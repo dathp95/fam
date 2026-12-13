@@ -967,6 +967,36 @@ class ChineseLessonTests(unittest.TestCase):
         self.assertEqual(texts, ["你好。", "我们走吧，", "再见。"])  # a comma line continues, except the last line
         self.assertEqual(added, ["你好。", "再见。"])
 
+    DIALOGUE = "小明: 你好！你好吗？\n阿达: 我很好，谢谢。\n小明： 早上好！你忙吗？\n阿达: 早上好！我不忙。\n"
+
+    def test_speaker_names_are_dropped_from_a_dialogue(self):
+        texts, added = pl.texts_from_zh_lines(self.DIALOGUE)
+        self.assertEqual(texts, ["你好！你好吗？", "我很好，谢谢。", "早上好！你忙吗？", "早上好！我不忙。"])
+        self.assertEqual(added, [])
+
+    def test_a_line_without_a_name_continues_the_previous_speaker(self):
+        lines, speakers = pl.strip_zh_speakers(["小明: 你好！", "你好吗？", "阿达: 我很好。"])
+        self.assertEqual(lines, ["你好！", "你好吗？", "我很好。"])
+        self.assertEqual(speakers, ["小明", "小明", "阿达"])
+
+    def test_a_single_colon_line_is_not_taken_for_a_speaker(self):
+        # one label in four lines (or a lone "注意：") is a normal sentence, not a dialogue
+        for lines in (["注意：不要说话。", "我们走吧。", "好的。", "再见。"], ["时间：三点。"], ["你好。", "再见。"]):
+            self.assertEqual(pl.strip_zh_speakers(lines), (lines, [None] * len(lines)))
+
+    def test_names_are_dropped_from_pinyin_and_vi_only_when_every_line_has_one(self):
+        self.assertEqual(pl.strip_roman_labels(["Xiǎo Míng: Nǐ hǎo!", "Ā Dá: Wǒ hěn hǎo."]), ["Nǐ hǎo!", "Wǒ hěn hǎo."])
+        self.assertEqual(pl.strip_roman_labels(["Tiểu Minh: Chào!", "Mình khỏe."]), ["Tiểu Minh: Chào!", "Mình khỏe."])
+
+    def test_a_labelled_dialogue_passes_the_equal_lines_check_without_names(self):
+        raw = "title: d\nlang: zh\n---\n" + self.DIALOGUE + (
+            "=== PINYIN ===\nXiǎo Míng: a\nĀ Dá: b\nXiǎo Míng: c\nĀ Dá: d\n"
+            "=== VI ===\nTiểu Minh: a\nA Đạt: b\nTiểu Minh: c\nA Đạt: d\n")
+        _, transcript, sections = self.parse(raw)
+        texts, _ = pl.texts_from_zh_lines(transcript)
+        py, vi = pl.parse_zh_blocks(sections, len(texts))
+        self.assertEqual((py, vi), (["a", "b", "c", "d"], ["a", "b", "c", "d"]))
+
     def test_character_count_ignores_spaces_and_punctuation(self):
         self.assertEqual(pl.zh_char_count("你好，我叫小明。"), 6)
         self.assertEqual(pl.zh_char_count("我 喜欢 学习 汉语。"), 7)

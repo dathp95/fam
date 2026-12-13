@@ -599,3 +599,11 @@ Cách làm và các bẫy gặp phải:
 - **text_to_audio.py (ngoài repo, `C:\REDO\AutoDownload`):** văn bản có `lang: zh` thì danh sách giọng chuyển sang 6 giọng zh-CN (edge-tts), Kokoro bị chặn vì chỉ đọc tiếng Anh; chỉ các dòng Hanzi được đọc (PINYIN/VI không); nghỉ sau 。！？ đúng như . ! ?; ghi cả khối PINYIN vào .txt. Bản cũ giữ ở `text_to_audio.py.bak-zh`.
 - **Chưa làm:** màn Review (admin) chưa có ô sửa pinyin; gộp/tách câu trong Review không mang pinyin theo (pinyin còn nguyên khi chỉ sửa chữ); chế độ chép chính tả (Practice) chưa hỗ trợ tiếng Trung.
 - **Đã chạy thật:** tạo audio bằng edge-tts (giọng Xiaoxiao) → process_lesson trong thư mục tạm → bài hợp lệ có pinyin, vi, mốc chính xác. Chưa xem giao diện trong trình duyệt.
+
+## Hội thoại tiếng Trung: tên người nói (`小明: ...`) không vào app, đổi người nói thì đổi giọng
+
+- **Yêu cầu:** viết hội thoại kiểu `小明: 你好！` / `阿达: 我很好。`; khi nạp vào app không hiện tên người nói, giọng đọc đổi theo người nói.
+- **Nhận diện hội thoại:** chỉ khi ít nhất 2 dòng Hanzi và ít nhất một nửa số dòng có nhãn `Tên:` hoặc `Tên：` (tên tối đa 12 ký tự, không dấu câu/số). Một dòng `注意：…` lẻ hay `时间：三点。` không bị coi là nhãn. Dòng không nhãn nối tiếp người nói trước.
+- **process_lesson.py:** bỏ nhãn khỏi Hanzi; PINYIN và VI cũng bỏ nhãn (`Xiǎo Míng:`, `Tiểu Minh:`) nhưng chỉ khi MỌI dòng của khối đó có nhãn, nên không cắt nhầm câu bình thường. Nhờ vậy file `.txt` có nhãn nạp thẳng cũng ra bài sạch tên.
+- **text_to_audio.py (ngoài repo):** `parse_fam_format` bỏ nhãn, trả thêm `speakers`; người nói thứ 1 = kind `a` (giọng chính), người thứ 2 = kind `q` (giọng thứ hai), người thứ 3 lại dùng giọng thứ nhất; vì chỉ có hai giọng. Dùng đúng cơ chế sẵn có của chế độ Question - Answer (giọng khác nhau, nghỉ trước lượt người thứ hai), `.txt` đầu ra không còn tên. Chế độ Presentation / Kể chuyện vẫn gộp một giọng. Bản trước khi sửa: `text_to_audio.py.bak-speakers`.
+- **Lưu ý khi sửa:** `text_to_audio.py` đã có thay đổi khác (giọng Kokoro tiếng Trung, ô chọn ngôn ngữ, `zh_distinct`...) giữa hai lần mình sửa; mình đọc lại và ghép vào, không ghi đè.
