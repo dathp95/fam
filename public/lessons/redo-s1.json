@@ -2769,6 +2769,1386 @@
           "example": "Now a quick review."
         }
       ]
+    },
+    {
+      "id": "m-archimedes-vuong-mien",
+      "kind": "static",
+      "title": "M-Archimedes-Vuong-Mien",
+      "langId": "en",
+      "createdAt": 1797169681623,
+      "audioUrl": "lessons/voa/m-archimedes-vuong-mien.mp3",
+      "duration": 143.232,
+      "sentences": [
+        {
+          "id": "m-archimedes-vuong-mien-1",
+          "text": "Today, let me tell the story of Archimedes and the crown.",
+          "start": 0.0,
+          "end": 3.94,
+          "subs": {
+            "vi": "Hôm nay, mình xin kể câu chuyện về Archimedes và chiếc vương miện."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-2",
+          "text": "Archimedes was a Greek mathematician.",
+          "start": 4.73,
+          "end": 7.88,
+          "subs": {
+            "vi": "Archimedes là một nhà toán học Hy Lạp."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-3",
+          "text": "He lived in the city of Syracuse.",
+          "start": 8.67,
+          "end": 11.19,
+          "subs": {
+            "vi": "Ông sống ở thành Syracuse."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-4",
+          "text": "King Hiero asked a goldsmith to make a golden crown.",
+          "start": 11.98,
+          "end": 15.9,
+          "subs": {
+            "vi": "Vua Hiero nhờ một thợ kim hoàn làm một chiếc vương miện bằng vàng."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-5",
+          "text": "But the king did not trust the goldsmith.",
+          "start": 16.69,
+          "end": 19.43,
+          "subs": {
+            "vi": "Nhưng nhà vua không tin người thợ."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-6",
+          "text": "He thought the man mixed silver into the gold.",
+          "start": 20.21,
+          "end": 23.15,
+          "subs": {
+            "vi": "Ông nghĩ người thợ đã trộn bạc vào vàng."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-7",
+          "text": "The king asked Archimedes to check the crown.",
+          "start": 23.94,
+          "end": 27.11,
+          "subs": {
+            "vi": "Nhà vua nhờ Archimedes kiểm tra chiếc vương miện."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-8",
+          "text": "But he could not damage it.",
+          "start": 27.9,
+          "end": 29.9,
+          "subs": {
+            "vi": "Nhưng ông không được làm hỏng nó."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-9",
+          "text": "Archimedes thought about it for a long time.",
+          "start": 30.68,
+          "end": 33.91,
+          "subs": {
+            "vi": "Archimedes suy nghĩ về điều đó rất lâu."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-10",
+          "text": "He could not find the answer.",
+          "start": 34.69,
+          "end": 36.62,
+          "subs": {
+            "vi": "Ông không tìm ra câu trả lời."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-11",
+          "text": "One day, he went into the bathtub.",
+          "start": 37.4,
+          "end": 39.84,
+          "subs": {
+            "vi": "Một hôm, ông bước vào bồn tắm."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-12",
+          "text": "He saw the water spill out of the tub.",
+          "start": 40.62,
+          "end": 43.41,
+          "subs": {
+            "vi": "Ông thấy nước tràn ra khỏi bồn."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-13",
+          "text": "Suddenly, he understood something.",
+          "start": 44.2,
+          "end": 46.56,
+          "subs": {
+            "vi": "Đột nhiên, ông hiểu ra một điều."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-14",
+          "text": "An object in water pushes out the same amount of water as its volume.",
+          "start": 47.34,
+          "end": 52.37,
+          "subs": {
+            "vi": "Một vật trong nước đẩy ra một lượng nước bằng thể tích của nó."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-15",
+          "text": "Silver is lighter than gold.",
+          "start": 53.15,
+          "end": 55.58,
+          "subs": {
+            "vi": "Bạc nhẹ hơn vàng."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-16",
+          "text": "So, with the same weight, silver has a bigger volume.",
+          "start": 56.37,
+          "end": 60.03,
+          "subs": {
+            "vi": "Vì vậy, với cùng cân nặng, bạc có thể tích lớn hơn."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-17",
+          "text": "It pushes out more water.",
+          "start": 60.81,
+          "end": 62.86,
+          "subs": {
+            "vi": "Nó đẩy ra nhiều nước hơn."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-18",
+          "text": "He compared two things.",
+          "start": 63.65,
+          "end": 65.57,
+          "subs": {
+            "vi": "Ông so sánh hai thứ."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-19",
+          "text": "One was the water from the crown.",
+          "start": 66.36,
+          "end": 68.96,
+          "subs": {
+            "vi": "Một là lượng nước do vương miện đẩy ra."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-20",
+          "text": "The other was the water from pure gold of the same weight.",
+          "start": 69.74,
+          "end": 73.71,
+          "subs": {
+            "vi": "Hai là lượng nước do khối vàng nguyên chất cùng cân nặng đẩy ra."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-21",
+          "text": "The crown pushed out more water.",
+          "start": 74.5,
+          "end": 76.83,
+          "subs": {
+            "vi": "Vương miện đẩy ra nhiều nước hơn."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-22",
+          "text": "So the crown had silver inside.",
+          "start": 77.62,
+          "end": 80.07,
+          "subs": {
+            "vi": "Vậy là vương miện có bạc bên trong."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-23",
+          "text": "Archimedes was so happy.",
+          "start": 80.86,
+          "end": 83.15,
+          "subs": {
+            "vi": "Archimedes vui mừng khôn xiết."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-24",
+          "text": "He ran out and shouted, Eureka!",
+          "start": 83.93,
+          "end": 86.58,
+          "subs": {
+            "vi": "Ông chạy ra ngoài và hét lên: Eureka!"
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-25",
+          "text": "It means, I found it!",
+          "start": 87.37,
+          "end": 89.29,
+          "subs": {
+            "vi": "Nghĩa là: Tôi tìm ra rồi!"
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-26",
+          "text": "Now a quick review.",
+          "start": 90.08,
+          "end": 91.74,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-27",
+          "text": "Question one: why did the king not trust the goldsmith?",
+          "start": 94.09,
+          "end": 97.81,
+          "subs": {
+            "vi": "Câu hỏi một: tại sao nhà vua không tin người thợ?"
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-28",
+          "text": "because he thought the man mixed silver into the gold.",
+          "start": 98.91,
+          "end": 102.18,
+          "subs": {
+            "vi": "vì ông nghĩ người thợ đã trộn bạc vào vàng."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-29",
+          "text": "Question two: what was the rule for Archimedes?",
+          "start": 104.53,
+          "end": 107.97,
+          "subs": {
+            "vi": "Câu hỏi hai: quy tắc dành cho Archimedes là gì?"
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-30",
+          "text": "he could not damage the crown.",
+          "start": 109.07,
+          "end": 111.33,
+          "subs": {
+            "vi": "ông không được làm hỏng vương miện."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-31",
+          "text": "Question three: what did Archimedes see in the bathtub?",
+          "start": 113.68,
+          "end": 117.53,
+          "subs": {
+            "vi": "Câu hỏi ba: Archimedes thấy gì trong bồn tắm?"
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-32",
+          "text": "he saw the water spill out of the tub.",
+          "start": 118.62,
+          "end": 121.41,
+          "subs": {
+            "vi": "ông thấy nước tràn ra khỏi bồn."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-33",
+          "text": "Question four: why does silver push out more water than gold?",
+          "start": 123.76,
+          "end": 128.11,
+          "subs": {
+            "vi": "Câu hỏi bốn: tại sao bạc đẩy ra nhiều nước hơn vàng?"
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-34",
+          "text": "because silver is lighter, so with the same weight, it has a bigger volume.",
+          "start": 129.21,
+          "end": 134.11,
+          "subs": {
+            "vi": "vì bạc nhẹ hơn, nên với cùng cân nặng, nó có thể tích lớn hơn."
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-35",
+          "text": "Question five: what does Eureka mean?",
+          "start": 136.46,
+          "end": 139.4,
+          "subs": {
+            "vi": "Câu hỏi năm: Eureka nghĩa là gì?"
+          }
+        },
+        {
+          "id": "m-archimedes-vuong-mien-36",
+          "text": "it means, I found it.",
+          "start": 140.5,
+          "end": 142.45,
+          "subs": {
+            "vi": "nghĩa là: tôi tìm ra rồi."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "REDO-S1",
+      "vocab": [
+        {
+          "word": "mathematician",
+          "meaning": "nhà toán học",
+          "ipa": "/ˌmæθ.məˈtɪʃ.ən/",
+          "example": "Archimedes was a mathematician."
+        },
+        {
+          "word": "goldsmith",
+          "meaning": "thợ kim hoàn",
+          "ipa": "/ˈɡoʊld.smɪθ/",
+          "example": "The goldsmith made the crown."
+        },
+        {
+          "word": "crown",
+          "meaning": "vương miện",
+          "ipa": "/kraʊn/",
+          "example": "The king has a golden crown."
+        },
+        {
+          "word": "trust",
+          "meaning": "tin tưởng",
+          "ipa": "/trʌst/",
+          "example": "The king did not trust him."
+        },
+        {
+          "word": "mix",
+          "meaning": "trộn",
+          "ipa": "/mɪks/",
+          "example": "He mixed silver into the gold."
+        },
+        {
+          "word": "silver",
+          "meaning": "bạc",
+          "ipa": "/ˈsɪl.vɚ/",
+          "example": "The crown had silver inside."
+        },
+        {
+          "word": "gold",
+          "meaning": "vàng",
+          "ipa": "/ɡoʊld/",
+          "example": "The crown was made of gold."
+        },
+        {
+          "word": "check",
+          "meaning": "kiểm tra",
+          "ipa": "/tʃek/",
+          "example": "He checked the crown."
+        },
+        {
+          "word": "damage",
+          "meaning": "làm hỏng",
+          "ipa": "/ˈdæm.ɪdʒ/",
+          "example": "He could not damage it."
+        },
+        {
+          "word": "bathtub",
+          "meaning": "bồn tắm",
+          "ipa": "/ˈbæθ.tʌb/",
+          "example": "He went into the bathtub."
+        },
+        {
+          "word": "spill",
+          "meaning": "tràn ra",
+          "ipa": "/spɪl/",
+          "example": "The water spilled out."
+        },
+        {
+          "word": "suddenly",
+          "meaning": "đột nhiên",
+          "ipa": "/ˈsʌd.ən.li/",
+          "example": "Suddenly, he understood."
+        },
+        {
+          "word": "volume",
+          "meaning": "thể tích",
+          "ipa": "/ˈvɑːl.juːm/",
+          "example": "Silver has a bigger volume."
+        },
+        {
+          "word": "weight",
+          "meaning": "cân nặng",
+          "ipa": "/weɪt/",
+          "example": "They have the same weight."
+        },
+        {
+          "word": "lighter",
+          "meaning": "nhẹ hơn",
+          "ipa": "/ˈlaɪ.tɚ/",
+          "example": "Silver is lighter than gold."
+        },
+        {
+          "word": "pure",
+          "meaning": "nguyên chất",
+          "ipa": "/pjʊr/",
+          "example": "We use pure gold."
+        },
+        {
+          "word": "compare",
+          "meaning": "so sánh",
+          "ipa": "/kəmˈper/",
+          "example": "He compared two things."
+        },
+        {
+          "word": "shout",
+          "meaning": "hét lên",
+          "ipa": "/ʃaʊt/",
+          "example": "He shouted, Eureka."
+        },
+        {
+          "word": "Eureka",
+          "meaning": "Tôi tìm ra rồi",
+          "ipa": "/jʊˈriː.kə/",
+          "example": "Eureka means, I found it."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "a-learn-english",
+      "kind": "static",
+      "title": "A-Learn-English",
+      "langId": "en",
+      "createdAt": 1797169841071,
+      "audioUrl": "lessons/voa/a-learn-english.mp3",
+      "duration": 184.464,
+      "sentences": [
+        {
+          "id": "a-learn-english-1",
+          "text": "Should we learn English alone, or with other people?",
+          "start": 0.0,
+          "end": 3.29,
+          "subs": {
+            "vi": "Chúng ta nên học tiếng Anh một mình hay cùng người khác?"
+          }
+        },
+        {
+          "id": "a-learn-english-2",
+          "text": "In my opinion, it is better to learn with other people.",
+          "start": 4.39,
+          "end": 8.22,
+          "subs": {
+            "vi": "Theo mình, tốt hơn là học cùng người khác."
+          }
+        },
+        {
+          "id": "a-learn-english-3",
+          "text": "If we cannot, we can learn with AI.",
+          "start": 9.0,
+          "end": 11.87,
+          "subs": {
+            "vi": "Nếu không thể, chúng ta có thể học với AI."
+          }
+        },
+        {
+          "id": "a-learn-english-4",
+          "text": "The main reason is motivation.",
+          "start": 12.65,
+          "end": 15.25,
+          "subs": {
+            "vi": "Lý do chính là động lực."
+          }
+        },
+        {
+          "id": "a-learn-english-5",
+          "text": "If we learn alone, we feel tired of it.",
+          "start": 16.04,
+          "end": 18.99,
+          "subs": {
+            "vi": "Nếu học một mình, chúng ta thấy nản."
+          }
+        },
+        {
+          "id": "a-learn-english-6",
+          "text": "After a short time, we lose motivation.",
+          "start": 19.78,
+          "end": 22.86,
+          "subs": {
+            "vi": "Sau một thời gian ngắn, chúng ta mất động lực."
+          }
+        },
+        {
+          "id": "a-learn-english-7",
+          "text": "English is a language for communication.",
+          "start": 23.65,
+          "end": 26.77,
+          "subs": {
+            "vi": "Tiếng Anh là ngôn ngữ để giao tiếp."
+          }
+        },
+        {
+          "id": "a-learn-english-8",
+          "text": "So we need to practice and talk with others.",
+          "start": 27.56,
+          "end": 30.52,
+          "subs": {
+            "vi": "Vì vậy chúng ta cần luyện tập và trò chuyện với người khác."
+          }
+        },
+        {
+          "id": "a-learn-english-9",
+          "text": "With friends, especially foreign friends, we can talk and send messages.",
+          "start": 31.3,
+          "end": 36.16,
+          "subs": {
+            "vi": "Với bạn bè, nhất là bạn bè nước ngoài, chúng ta có thể nói chuyện và nhắn tin."
+          }
+        },
+        {
+          "id": "a-learn-english-10",
+          "text": "Normal conversations build a reflex for us.",
+          "start": 36.95,
+          "end": 40.24,
+          "subs": {
+            "vi": "Những cuộc trò chuyện thông thường tạo nên phản xạ cho chúng ta."
+          }
+        },
+        {
+          "id": "a-learn-english-11",
+          "text": "Also, with friends, we have motivation.",
+          "start": 41.03,
+          "end": 44.11,
+          "subs": {
+            "vi": "Ngoài ra, với bạn bè, chúng ta có động lực."
+          }
+        },
+        {
+          "id": "a-learn-english-12",
+          "text": "We also compete, so we try harder.",
+          "start": 44.89,
+          "end": 47.75,
+          "subs": {
+            "vi": "Chúng ta cũng cạnh tranh, nên cố gắng hơn."
+          }
+        },
+        {
+          "id": "a-learn-english-13",
+          "text": "Here is my example.",
+          "start": 48.54,
+          "end": 50.44,
+          "subs": {
+            "vi": "Đây là ví dụ của mình."
+          }
+        },
+        {
+          "id": "a-learn-english-14",
+          "text": "These days, I often practice English with AI.",
+          "start": 51.23,
+          "end": 54.52,
+          "subs": {
+            "vi": "Dạo này, mình hay luyện tiếng Anh với AI."
+          }
+        },
+        {
+          "id": "a-learn-english-15",
+          "text": "AI gives me a question, for example, introduce yourself.",
+          "start": 55.31,
+          "end": 59.45,
+          "subs": {
+            "vi": "AI cho mình một câu hỏi, ví dụ, hãy giới thiệu về bản thân."
+          }
+        },
+        {
+          "id": "a-learn-english-16",
+          "text": "I give my answer.",
+          "start": 60.23,
+          "end": 61.89,
+          "subs": {
+            "vi": "Mình đưa ra câu trả lời."
+          }
+        },
+        {
+          "id": "a-learn-english-17",
+          "text": "Then AI fixes my grammar, one mistake at a time.",
+          "start": 62.68,
+          "end": 66.77,
+          "subs": {
+            "vi": "Sau đó AI sửa ngữ pháp, từng lỗi một."
+          }
+        },
+        {
+          "id": "a-learn-english-18",
+          "text": "I practice the same sentence again and again.",
+          "start": 67.55,
+          "end": 70.94,
+          "subs": {
+            "vi": "Mình luyện lại cùng một câu nhiều lần."
+          }
+        },
+        {
+          "id": "a-learn-english-19",
+          "text": "So I remember it for a long time.",
+          "start": 71.73,
+          "end": 74.43,
+          "subs": {
+            "vi": "Vì vậy mình nhớ rất lâu."
+          }
+        },
+        {
+          "id": "a-learn-english-20",
+          "text": "When AI asks again, I answer right away.",
+          "start": 75.21,
+          "end": 78.58,
+          "subs": {
+            "vi": "Khi AI hỏi lại, mình trả lời ngay."
+          }
+        },
+        {
+          "id": "a-learn-english-21",
+          "text": "I do not need to think.",
+          "start": 79.36,
+          "end": 81.2,
+          "subs": {
+            "vi": "Mình không cần suy nghĩ."
+          }
+        },
+        {
+          "id": "a-learn-english-22",
+          "text": "Now, a friend says, AI is not a real person.",
+          "start": 81.98,
+          "end": 85.61,
+          "subs": {
+            "vi": "Bây giờ, một người bạn nói: AI không phải là người thật."
+          }
+        },
+        {
+          "id": "a-learn-english-23",
+          "text": "I understand you.",
+          "start": 86.4,
+          "end": 88.04,
+          "subs": {
+            "vi": "Mình hiểu bạn."
+          }
+        },
+        {
+          "id": "a-learn-english-24",
+          "text": "AI has no feelings.",
+          "start": 88.82,
+          "end": 90.87,
+          "subs": {
+            "vi": "AI không có cảm xúc."
+          }
+        },
+        {
+          "id": "a-learn-english-25",
+          "text": "The conversation is not as deep as with a real friend.",
+          "start": 91.66,
+          "end": 95.65,
+          "subs": {
+            "vi": "Cuộc trò chuyện không sâu sắc như với một người bạn thật."
+          }
+        },
+        {
+          "id": "a-learn-english-26",
+          "text": "But in my situation, AI is better than studying alone.",
+          "start": 96.43,
+          "end": 100.54,
+          "subs": {
+            "vi": "Nhưng trong hoàn cảnh của mình, dùng AI vẫn tốt hơn là học một mình."
+          }
+        },
+        {
+          "id": "a-learn-english-27",
+          "text": "AI is also getting better.",
+          "start": 101.33,
+          "end": 103.83,
+          "subs": {
+            "vi": "AI cũng ngày càng tốt hơn."
+          }
+        },
+        {
+          "id": "a-learn-english-28",
+          "text": "It can give me questions for my level.",
+          "start": 104.62,
+          "end": 107.31,
+          "subs": {
+            "vi": "Nó có thể đưa ra những câu hỏi phù hợp với trình độ của mình."
+          }
+        },
+        {
+          "id": "a-learn-english-29",
+          "text": "Not every friend can understand me and explain things in an easy way.",
+          "start": 108.1,
+          "end": 112.88,
+          "subs": {
+            "vi": "Không phải người bạn nào cũng hiểu mình và giải thích một cách dễ hiểu."
+          }
+        },
+        {
+          "id": "a-learn-english-30",
+          "text": "In short, learning alone is not as effective as learning with others or with AI.",
+          "start": 113.67,
+          "end": 119.15,
+          "subs": {
+            "vi": "Tóm lại, học một mình không hiệu quả bằng học cùng người khác hoặc cùng AI."
+          }
+        },
+        {
+          "id": "a-learn-english-31",
+          "text": "The key is to keep the habit and the motivation.",
+          "start": 119.94,
+          "end": 123.4,
+          "subs": {
+            "vi": "Điều quan trọng là giữ thói quen và động lực."
+          }
+        },
+        {
+          "id": "a-learn-english-32",
+          "text": "Make a plan, and follow the plan.",
+          "start": 124.18,
+          "end": 126.81,
+          "subs": {
+            "vi": "Hãy lập một kế hoạch, và đi đúng theo kế hoạch đó."
+          }
+        },
+        {
+          "id": "a-learn-english-33",
+          "text": "Now a quick review.",
+          "start": 127.59,
+          "end": 129.26,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "a-learn-english-34",
+          "text": "Question one: what is the main reason to learn with other people?",
+          "start": 131.6,
+          "end": 135.83,
+          "subs": {
+            "vi": "Câu hỏi một: lý do chính để học cùng người khác là gì?"
+          }
+        },
+        {
+          "id": "a-learn-english-35",
+          "text": "because learning alone makes us lose motivation.",
+          "start": 136.93,
+          "end": 140.27,
+          "subs": {
+            "vi": "vì học một mình làm chúng ta mất động lực."
+          }
+        },
+        {
+          "id": "a-learn-english-36",
+          "text": "Question two: what can we do if we have no friends to practice with?",
+          "start": 142.62,
+          "end": 146.88,
+          "subs": {
+            "vi": "Câu hỏi hai: chúng ta làm gì nếu không có bạn để luyện cùng?"
+          }
+        },
+        {
+          "id": "a-learn-english-37",
+          "text": "we can practice with AI.",
+          "start": 147.97,
+          "end": 150.12,
+          "subs": {
+            "vi": "chúng ta có thể luyện với AI."
+          }
+        },
+        {
+          "id": "a-learn-english-38",
+          "text": "Question three: how does the speaker practice with AI?",
+          "start": 152.46,
+          "end": 156.33,
+          "subs": {
+            "vi": "Câu hỏi ba: người nói luyện với AI như thế nào?"
+          }
+        },
+        {
+          "id": "a-learn-english-39",
+          "text": "AI gives a question, the speaker answers, and AI fixes the grammar.",
+          "start": 157.43,
+          "end": 162.58,
+          "subs": {
+            "vi": "AI đưa ra một câu hỏi, người nói trả lời, và AI sửa ngữ pháp."
+          }
+        },
+        {
+          "id": "a-learn-english-40",
+          "text": "Question four: what is a good point of AI for learners?",
+          "start": 164.92,
+          "end": 168.91,
+          "subs": {
+            "vi": "Câu hỏi bốn: một điểm tốt của AI cho người học là gì?"
+          }
+        },
+        {
+          "id": "a-learn-english-41",
+          "text": "it can give questions for our level.",
+          "start": 170.01,
+          "end": 172.61,
+          "subs": {
+            "vi": "nó có thể đưa ra câu hỏi phù hợp với trình độ của chúng ta."
+          }
+        },
+        {
+          "id": "a-learn-english-42",
+          "text": "Question five: what is the key to learn English well?",
+          "start": 174.96,
+          "end": 178.68,
+          "subs": {
+            "vi": "Câu hỏi năm: điều quan trọng để học tốt tiếng Anh là gì?"
+          }
+        },
+        {
+          "id": "a-learn-english-43",
+          "text": "keep the habit and the motivation, and follow a plan.",
+          "start": 179.78,
+          "end": 183.68,
+          "subs": {
+            "vi": "giữ thói quen và động lực, và đi theo một kế hoạch."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "REDO-S1",
+      "vocab": [
+        {
+          "word": "alone",
+          "meaning": "một mình",
+          "ipa": "/əˈloʊn/",
+          "example": "I do not like to learn alone."
+        },
+        {
+          "word": "motivation",
+          "meaning": "động lực",
+          "ipa": "/ˌmoʊ.t̬əˈveɪ.ʃən/",
+          "example": "I lose motivation."
+        },
+        {
+          "word": "lose",
+          "meaning": "mất",
+          "ipa": "/luːz/",
+          "example": "We lose motivation."
+        },
+        {
+          "word": "communication",
+          "meaning": "giao tiếp",
+          "ipa": "/kəˌmjuː.nəˈkeɪ.ʃən/",
+          "example": "English is for communication."
+        },
+        {
+          "word": "practice",
+          "meaning": "luyện tập",
+          "ipa": "/ˈpræk.tɪs/",
+          "example": "We practice every day."
+        },
+        {
+          "word": "conversation",
+          "meaning": "cuộc trò chuyện",
+          "ipa": "/ˌkɑːn.vɚˈseɪ.ʃən/",
+          "example": "Normal conversations help us."
+        },
+        {
+          "word": "reflex",
+          "meaning": "phản xạ",
+          "ipa": "/ˈriː.fleks/",
+          "example": "Practice builds a reflex."
+        },
+        {
+          "word": "compete",
+          "meaning": "cạnh tranh",
+          "ipa": "/kəmˈpiːt/",
+          "example": "We compete with friends."
+        },
+        {
+          "word": "try harder",
+          "meaning": "cố gắng hơn",
+          "ipa": "/traɪ ˈhɑːr.dɚ/",
+          "example": "We try harder."
+        },
+        {
+          "word": "fix",
+          "meaning": "sửa",
+          "ipa": "/fɪks/",
+          "example": "AI fixes my grammar."
+        },
+        {
+          "word": "grammar",
+          "meaning": "ngữ pháp",
+          "ipa": "/ˈɡræm.ɚ/",
+          "example": "I practice my grammar."
+        },
+        {
+          "word": "mistake",
+          "meaning": "lỗi",
+          "ipa": "/mɪˈsteɪk/",
+          "example": "I fix one mistake at a time."
+        },
+        {
+          "word": "again and again",
+          "meaning": "lặp đi lặp lại",
+          "ipa": "/əˈɡen ænd əˈɡen/",
+          "example": "I practice again and again."
+        },
+        {
+          "word": "right away",
+          "meaning": "ngay lập tức",
+          "ipa": "/raɪt əˈweɪ/",
+          "example": "I answer right away."
+        },
+        {
+          "word": "real person",
+          "meaning": "người thật",
+          "ipa": "/ˈriː.əl ˈpɝː.sən/",
+          "example": "AI is not a real person."
+        },
+        {
+          "word": "feeling",
+          "meaning": "cảm xúc",
+          "ipa": "/ˈfiː.lɪŋ/",
+          "example": "AI has no feelings."
+        },
+        {
+          "word": "deep",
+          "meaning": "sâu sắc",
+          "ipa": "/diːp/",
+          "example": "The conversation is not deep."
+        },
+        {
+          "word": "level",
+          "meaning": "trình độ",
+          "ipa": "/ˈlev.əl/",
+          "example": "Questions for my level."
+        },
+        {
+          "word": "habit",
+          "meaning": "thói quen",
+          "ipa": "/ˈhæb.ɪt/",
+          "example": "Keep the habit."
+        },
+        {
+          "word": "plan",
+          "meaning": "kế hoạch",
+          "ipa": "/plæn/",
+          "example": "Make a plan."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "f-winter",
+      "kind": "static",
+      "title": "F-Winter",
+      "langId": "en",
+      "createdAt": 1797169937859,
+      "audioUrl": "lessons/voa/f-winter.mp3",
+      "duration": 111.456,
+      "sentences": [
+        {
+          "id": "f-winter-1",
+          "text": "Winter is one of the four seasons of the year.",
+          "start": 0.0,
+          "end": 3.25,
+          "subs": {
+            "vi": "Mùa đông là một trong bốn mùa của năm."
+          }
+        },
+        {
+          "id": "f-winter-2",
+          "text": "It is the coldest season.",
+          "start": 4.03,
+          "end": 6.13,
+          "subs": {
+            "vi": "Nó là mùa lạnh nhất."
+          }
+        },
+        {
+          "id": "f-winter-3",
+          "text": "People usually wear coats and warm clothes.",
+          "start": 6.91,
+          "end": 10.21,
+          "subs": {
+            "vi": "Mọi người thường mặc áo khoác và quần áo ấm."
+          }
+        },
+        {
+          "id": "f-winter-4",
+          "text": "The temperature is lower than in other seasons.",
+          "start": 11.0,
+          "end": 14.36,
+          "subs": {
+            "vi": "Nhiệt độ thấp hơn các mùa khác."
+          }
+        },
+        {
+          "id": "f-winter-5",
+          "text": "It is about fifteen to twenty degrees.",
+          "start": 15.15,
+          "end": 17.92,
+          "subs": {
+            "vi": "Khoảng 15 đến 20 độ."
+          }
+        },
+        {
+          "id": "f-winter-6",
+          "text": "On very cold days, it can go down to five to ten degrees.",
+          "start": 18.7,
+          "end": 23.13,
+          "subs": {
+            "vi": "Vào những hôm rất lạnh, nhiệt độ có thể xuống 5 đến 10 độ."
+          }
+        },
+        {
+          "id": "f-winter-7",
+          "text": "Because it is cold, people join fewer activities.",
+          "start": 23.91,
+          "end": 27.67,
+          "subs": {
+            "vi": "Vì trời lạnh, mọi người tham gia ít hoạt động hơn."
+          }
+        },
+        {
+          "id": "f-winter-8",
+          "text": "Now, here is my best memory of winter.",
+          "start": 28.45,
+          "end": 31.34,
+          "subs": {
+            "vi": "Bây giờ, đây là kỷ niệm đáng nhớ nhất của mình về mùa đông."
+          }
+        },
+        {
+          "id": "f-winter-9",
+          "text": "I go shopping for new warm clothes.",
+          "start": 32.13,
+          "end": 34.65,
+          "subs": {
+            "vi": "Mình đi sắm quần áo ấm mới."
+          }
+        },
+        {
+          "id": "f-winter-10",
+          "text": "Then I go out and sit by a small fire of red coal.",
+          "start": 35.44,
+          "end": 39.36,
+          "subs": {
+            "vi": "Rồi mình ra ngoài ngồi bên bếp than hồng."
+          }
+        },
+        {
+          "id": "f-winter-11",
+          "text": "We eat grilled corn.",
+          "start": 40.15,
+          "end": 41.88,
+          "subs": {
+            "vi": "Chúng mình ăn ngô nướng."
+          }
+        },
+        {
+          "id": "f-winter-12",
+          "text": "I talk with my friends.",
+          "start": 42.67,
+          "end": 44.62,
+          "subs": {
+            "vi": "Mình trò chuyện với bạn bè."
+          }
+        },
+        {
+          "id": "f-winter-13",
+          "text": "I enjoy the cool wind.",
+          "start": 45.4,
+          "end": 47.47,
+          "subs": {
+            "vi": "Mình tận hưởng làn gió se lạnh."
+          }
+        },
+        {
+          "id": "f-winter-14",
+          "text": "It is a memory I always remember.",
+          "start": 48.26,
+          "end": 51.03,
+          "subs": {
+            "vi": "Đó là một kỷ niệm mà mình luôn nhớ."
+          }
+        },
+        {
+          "id": "f-winter-15",
+          "text": "In short, winter is not my favorite season.",
+          "start": 51.81,
+          "end": 55.09,
+          "subs": {
+            "vi": "Tóm lại, mùa đông không phải là mùa mình thích nhất."
+          }
+        },
+        {
+          "id": "f-winter-16",
+          "text": "But it gives me many good memories.",
+          "start": 55.87,
+          "end": 58.06,
+          "subs": {
+            "vi": "Nhưng nó cho mình nhiều kỷ niệm đẹp."
+          }
+        },
+        {
+          "id": "f-winter-17",
+          "text": "Now a quick review.",
+          "start": 58.85,
+          "end": 60.51,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "f-winter-18",
+          "text": "Question one: what is winter?",
+          "start": 62.86,
+          "end": 65.24,
+          "subs": {
+            "vi": "Câu hỏi một: mùa đông là gì?"
+          }
+        },
+        {
+          "id": "f-winter-19",
+          "text": "it is the coldest season of the year.",
+          "start": 66.34,
+          "end": 69.06,
+          "subs": {
+            "vi": "nó là mùa lạnh nhất trong năm."
+          }
+        },
+        {
+          "id": "f-winter-20",
+          "text": "Question two: what do people wear in winter?",
+          "start": 71.41,
+          "end": 74.65,
+          "subs": {
+            "vi": "Câu hỏi hai: mọi người mặc gì vào mùa đông?"
+          }
+        },
+        {
+          "id": "f-winter-21",
+          "text": "they wear coats and warm clothes.",
+          "start": 75.75,
+          "end": 78.38,
+          "subs": {
+            "vi": "họ mặc áo khoác và quần áo ấm."
+          }
+        },
+        {
+          "id": "f-winter-22",
+          "text": "Question three: how cold can it be on very cold days?",
+          "start": 80.72,
+          "end": 84.81,
+          "subs": {
+            "vi": "Câu hỏi ba: vào những hôm rất lạnh, trời lạnh đến mức nào?"
+          }
+        },
+        {
+          "id": "f-winter-23",
+          "text": "it can go down to five to ten degrees.",
+          "start": 85.91,
+          "end": 88.84,
+          "subs": {
+            "vi": "nhiệt độ có thể xuống 5 đến 10 độ."
+          }
+        },
+        {
+          "id": "f-winter-24",
+          "text": "Question four: why do people join fewer activities?",
+          "start": 91.19,
+          "end": 95.06,
+          "subs": {
+            "vi": "Câu hỏi bốn: tại sao mọi người tham gia ít hoạt động hơn?"
+          }
+        },
+        {
+          "id": "f-winter-25",
+          "text": "because it is cold.",
+          "start": 96.16,
+          "end": 97.94,
+          "subs": {
+            "vi": "vì trời lạnh."
+          }
+        },
+        {
+          "id": "f-winter-26",
+          "text": "Question five: what is the speaker's best memory of winter?",
+          "start": 100.29,
+          "end": 104.47,
+          "subs": {
+            "vi": "Câu hỏi năm: kỷ niệm đáng nhớ nhất của người nói về mùa đông là gì?"
+          }
+        },
+        {
+          "id": "f-winter-27",
+          "text": "buying warm clothes, then eating grilled corn by a coal fire with friends.",
+          "start": 105.57,
+          "end": 110.67,
+          "subs": {
+            "vi": "đi sắm quần áo ấm, rồi ăn ngô nướng bên bếp than với bạn bè."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "REDO-S1",
+      "vocab": [
+        {
+          "word": "winter",
+          "meaning": "mùa đông",
+          "ipa": "/ˈwɪn.tɚ/",
+          "example": "Winter is the coldest season."
+        },
+        {
+          "word": "season",
+          "meaning": "mùa",
+          "ipa": "/ˈsiː.zən/",
+          "example": "There are four seasons."
+        },
+        {
+          "word": "coldest",
+          "meaning": "lạnh nhất",
+          "ipa": "/ˈkoʊl.dɪst/",
+          "example": "It is the coldest season."
+        },
+        {
+          "word": "coat",
+          "meaning": "áo khoác",
+          "ipa": "/koʊt/",
+          "example": "People wear coats."
+        },
+        {
+          "word": "warm clothes",
+          "meaning": "quần áo ấm",
+          "ipa": "/wɔːrm kloʊðz/",
+          "example": "I buy warm clothes."
+        },
+        {
+          "word": "temperature",
+          "meaning": "nhiệt độ",
+          "ipa": "/ˈtem.prə.tʃɚ/",
+          "example": "The temperature is low."
+        },
+        {
+          "word": "degree",
+          "meaning": "độ",
+          "ipa": "/dɪˈɡriː/",
+          "example": "It is fifteen degrees."
+        },
+        {
+          "word": "lower",
+          "meaning": "thấp hơn",
+          "ipa": "/ˈloʊ.ɚ/",
+          "example": "It is lower than other seasons."
+        },
+        {
+          "word": "activity",
+          "meaning": "hoạt động",
+          "ipa": "/ækˈtɪv.ə.t̬i/",
+          "example": "People join fewer activities."
+        },
+        {
+          "word": "memory",
+          "meaning": "kỷ niệm",
+          "ipa": "/ˈmem.ɚ.i/",
+          "example": "It is a good memory."
+        },
+        {
+          "word": "go shopping",
+          "meaning": "đi sắm đồ",
+          "ipa": "/ɡoʊ ˈʃɑː.pɪŋ/",
+          "example": "I go shopping for clothes."
+        },
+        {
+          "word": "coal",
+          "meaning": "than",
+          "ipa": "/koʊl/",
+          "example": "We sit by a coal fire."
+        },
+        {
+          "word": "grilled corn",
+          "meaning": "ngô nướng",
+          "ipa": "/ɡrɪld kɔːrn/",
+          "example": "We eat grilled corn."
+        },
+        {
+          "word": "talk",
+          "meaning": "trò chuyện",
+          "ipa": "/tɑːk/",
+          "example": "I talk with my friends."
+        },
+        {
+          "word": "enjoy",
+          "meaning": "tận hưởng",
+          "ipa": "/ɪnˈdʒɔɪ/",
+          "example": "I enjoy the cool wind."
+        },
+        {
+          "word": "cool wind",
+          "meaning": "gió se lạnh",
+          "ipa": "/kuːl wɪnd/",
+          "example": "I like the cool wind."
+        },
+        {
+          "word": "favorite",
+          "meaning": "yêu thích nhất",
+          "ipa": "/ˈfeɪ.vɚ.ɪt/",
+          "example": "It is not my favorite season."
+        },
+        {
+          "word": "always",
+          "meaning": "luôn luôn",
+          "ipa": "/ˈɔːl.weɪz/",
+          "example": "I always remember it."
+        },
+        {
+          "word": "in short",
+          "meaning": "tóm lại",
+          "ipa": "/ɪn ʃɔːrt/",
+          "example": "In short, I have good memories."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
     }
   ]
 }
