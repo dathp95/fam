@@ -61,6 +61,10 @@ interface Current {
 
 /** Two touches this close together (ms) are a double tap, which brings the hidden bars back. */
 const DOUBLE_TAP_MS = 350
+/** The music keeps playing this long (ms) between two lessons of a list; after it the music stops if the next one never started. */
+const MUSIC_HOLD_MS = 6000
+/** After the lesson stops, the music waits this long (ms) before pausing, so a lesson that goes straight on does not pause it. */
+const MUSIC_PAUSE_DELAY_MS = 400
 /** The bars (and the cinema top row) fade this long after the last touch or after playback starts. */
 const BARS_HIDE_MS = 2500
 /** On the listen screen while the lesson is paused the bars wait longer before they hide. */
@@ -148,6 +152,17 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   const onEnded = useCallback(() => queueHandlers.current.onEnded(), [])
   const player = useListenPlayer(current.source, { rate: prefs.rate, startAt: current.startAt, autoPlay: current.autoPlay, onSave: save, onEnded })
   const { time, duration, playing, handOff } = player
+  /**
+   * Set when a lesson ends and the next one (or a replay) is about to start by itself. The background music then keeps
+   * playing through the gap instead of being paused and started again: with the screen off a music `play()` that is not
+   * answering a touch can be refused, and the music stayed silent until the next lesson, while a pause between lessons
+   * could also let the phone suspend the page.
+   */
+  const musicHold = useRef(false)
+  const playingRef = useRef(false)
+  useEffect(() => {
+    playingRef.current = playing
+  }, [playing])
   const playRef = useRef(player.play)
   useEffect(() => {
     playRef.current = player.play
@@ -324,6 +339,14 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
 
   useEffect(() => {
     const run = (step: AfterEnd) => {
+      musicHold.current = true
+      window.setTimeout(() => {
+        // The next lesson never started (it failed to load): stop holding the music.
+        if (musicHold.current && !playingRef.current) {
+          musicHold.current = false
+          musicEl.current?.pause()
+        }
+      }, MUSIC_HOLD_MS)
       if (step.kind === 'replay') {
         if (cinema && !inBackground()) {
           player.pause()
@@ -530,6 +553,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   }, [])
   // The lock screen and the control centre show the right play / pause button.
   useEffect(() => {
+    if (!playing && musicHold.current) return // between two lessons of a list: still "playing" for the lock screen
     if ('mediaSession' in navigator) navigator.mediaSession.playbackState = playing ? 'playing' : 'paused'
   }, [playing])
   useEffect(() => {
@@ -760,10 +784,29 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     const el = musicEl.current ?? (musicEl.current = new Audio())
     el.loop = true
     const url = assetUrl(`music/${track.file}`)
-    if (!el.src.endsWith(url)) el.src = url
-    if (playing) void el.play().catch(() => {})
-    else el.pause()
+    const changed = !el.src.endsWith(url)
+    if (changed) el.src = url
+    if (playing) {
+      musicHold.current = false
+      if (changed || el.paused) void el.play().catch(() => {})
+      return
+    }
+    // The lesson stopped. At the end of a lesson the "pause" arrives before the "ended" that sets the hold and before the next
+    // lesson starts, so wait a moment: the music is paused only if the lesson really stays stopped.
+    const id = window.setTimeout(() => {
+      if (!musicHold.current && !playingRef.current) el.pause()
+    }, MUSIC_PAUSE_DELAY_MS)
+    return () => window.clearTimeout(id)
   }, [track, playing])
+  // Back from a locked screen: the music may have been refused or paused meanwhile; start it again while the lesson plays.
+  useEffect(() => {
+    const onShow = () => {
+      const el = musicEl.current
+      if (document.visibilityState === 'visible' && el && el.paused && el.src && playingRef.current) void el.play().catch(() => {})
+    }
+    document.addEventListener('visibilitychange', onShow)
+    return () => document.removeEventListener('visibilitychange', onShow)
+  }, [])
   useEffect(() => () => musicEl.current?.pause(), [])
   /** The music on / off button; the same one sits in the listen screen's top row and in the cinema's. */
   const turnMusicOn = (list: MusicTrack[]) => {

@@ -619,3 +619,10 @@ Cách làm và các bẫy gặp phải:
 - **Yêu cầu:** tắt phụ đề English (hoặc Hanzi) mà vẫn bật VN thì chữ Việt to bằng chữ EN; khi hiện cả hai thì giữ như cũ (VN nhỏ hơn).
 - **Sửa:** `SentenceRow` thêm lớp `sub-only` khi không hiện chữ chính, không hiện Pinyin và có dịch; `.sentence-text.sub-only .vi { font-size: inherit }` (17px như chữ EN). Bài tiếng Trung còn Pinyin đang hiện thì chưa tính là "chỉ có dịch" (Pinyin là dòng chính thứ hai); tắt cả `中` và `拼` thì VN lên 17px.
 - **Đã kiểm tra bằng trình duyệt:** cả hai bật: 14px; chỉ VN (bài zh, tắt `中` và `拼`): 17px.
+
+## Nghe danh sách có nhạc nền, tắt màn hình: nhạc không được dừng giữa hai bài
+
+- **Hiện tượng:** chọn danh sách, nghe chế độ thường, bật nhạc, tắt điện thoại: hết bài 1 thì dừng; bật máy lên bài phát tiếp nhưng nhạc im cho tới khi sang bài kế.
+- **Nguyên nhân tìm được:** nhạc là một `Audio` riêng, bị `pause()` mỗi khi `playing` thành false và `play()` lại khi true. Cuối bài, sự kiện `pause` của bài đến TRƯỚC `ended`, nên nhạc bị dừng giữa hai bài (đo trong Chrome: 1 sự kiện pause nhạc mỗi lần chuyển bài). Khi màn hình tắt, `play()` không do chạm của nhạc có thể bị từ chối, nhạc im tới lần chuyển bài sau; việc dừng/bật lại nhạc và `playbackState` nhảy sang "paused" giữa hai bài cũng có thể làm iPhone treo trang (chưa kiểm chứng trên iPhone, đây là suy luận).
+- **Sửa (`Listen.tsx`):** (1) nhạc chờ 400 ms sau khi bài dừng rồi mới dừng, và chỉ dừng nếu bài thật sự đứng yên; (2) cờ `musicHold` đặt khi bài kết thúc và bài kế/lặp sắp tự chạy: nhạc không dừng, `playbackState` không nhảy sang paused, tự nhả sau 6 s nếu bài kế không bắt đầu; (3) mở lại màn hình (`visibilitychange`) mà nhạc đang dừng khi bài đang chạy thì phát lại nhạc.
+- **Đã kiểm tra:** Chrome, danh sách A2, bật nhạc, nhảy tới cuối bài 2 lần: số sự kiện pause của nhạc = 0 (trước khi sửa: 1 mỗi lần chuyển bài), nhạc luôn chạy. Pause tay vẫn dừng nhạc (sau 0,4 s). Chưa thử trên iPhone thật.
