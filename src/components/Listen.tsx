@@ -1366,7 +1366,7 @@ const SentenceRow = memo(function SentenceRow({
       <button className="replay" aria-label={t.listen.playSentence(index + 1)} title={t.listen.playSentenceTitle} onClick={() => onPlay(index)}>
         ↺
       </button>
-      <button className="sentence-text" onClick={() => onPlay(index)} tabIndex={-1}>
+      <button className={`sentence-text${!text && !pinyin && translated && sub ? ' sub-only' : ''}`} onClick={() => onPlay(index)} tabIndex={-1}>
         {text && <span className={zh ? 'en zh' : 'en'} lang={zh ? 'zh-CN' : undefined}>{sentence.text}</span>}
         {pinyin && <span className="py">{pinyin}</span>}
         {translated && sub && <span className="vi">{sub}</span>}

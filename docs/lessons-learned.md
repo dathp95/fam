@@ -613,3 +613,9 @@ Cách làm và các bẫy gặp phải:
 - **Vấn đề:** thanh trên của chế độ xem phim vẫn ghi EN / VN cho bài tiếng Trung, không có nút bật/tắt Pinyin; Pinyin và tiếng Việt cùng màu vàng nên khó phân biệt.
 - **Sửa:** bài `langId: zh` hiện `中` (thay EN) và `拼` (chỉ khi bài có pinyin); Pinyin đi theo Hanzi (bước A / M hiện Hanzi thì hiện luôn Pinyin nếu `拼` bật; bước chỉ VN thì chỉ có tiếng Việt, luật F/A/M không đổi). Hanzi chữ lớn màu mực, Pinyin nhỏ hơn màu mực nhạt (`.cinema-py`), tiếng Việt giữ vàng FAM, nên vàng luôn nghĩa là tiếng Việt.
 - **Đã xem bằng trình duyệt:** bài Greetings (HSK1) ở chế độ xem phim (ảnh chụp thấy đúng thanh nút và ba tầng chữ); tắt `拼` thì Pinyin biến mất.
+
+## Nghe thường: chỉ hiện phụ đề dịch thì chữ to bằng dòng chữ chính
+
+- **Yêu cầu:** tắt phụ đề English (hoặc Hanzi) mà vẫn bật VN thì chữ Việt to bằng chữ EN; khi hiện cả hai thì giữ như cũ (VN nhỏ hơn).
+- **Sửa:** `SentenceRow` thêm lớp `sub-only` khi không hiện chữ chính, không hiện Pinyin và có dịch; `.sentence-text.sub-only .vi { font-size: inherit }` (17px như chữ EN). Bài tiếng Trung còn Pinyin đang hiện thì chưa tính là "chỉ có dịch" (Pinyin là dòng chính thứ hai); tắt cả `中` và `拼` thì VN lên 17px.
+- **Đã kiểm tra bằng trình duyệt:** cả hai bật: 14px; chỉ VN (bài zh, tắt `中` và `拼`): 17px.

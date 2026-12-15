@@ -253,6 +253,8 @@ body:has(.practice) { overflow: hidden; overscroll-behavior: none; }
 .sentence-text { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; padding: 0; cursor: pointer; }
 .sentence-text .en { font-weight: 600; }
 .sentence-text .vi { color: var(--muted); font-size: 14px; }
+/* Only the translation is shown (the English / Hanzi text is off): it is the line to read, so it gets the size of the text line */
+.sentence-text.sub-only .vi { font-size: inherit; }
 /* Chinese lessons: Hanzi large, Pinyin small below it, then the Vietnamese */
 .sentence-text .en.zh { font-size: 24px; line-height: 1.35; font-weight: 500; }
 .sentence-text .py { color: var(--ink); font-size: 14px; opacity: 0.8; }
