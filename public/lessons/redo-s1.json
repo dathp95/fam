@@ -4149,6 +4149,1928 @@
           "example": "Now a quick review."
         }
       ]
+    },
+    {
+      "id": "m-le-loi-ho-hoan-kiem",
+      "kind": "static",
+      "title": "M-Le-Loi-Ho-Hoan-Kiem",
+      "langId": "en",
+      "createdAt": 1797401974789,
+      "audioUrl": "lessons/voa/m-le-loi-ho-hoan-kiem.mp3",
+      "duration": 145.992,
+      "sentences": [
+        {
+          "id": "m-le-loi-ho-hoan-kiem-1",
+          "text": "Today, let me tell the story of King Le Loi and Hoan Kiem Lake.",
+          "start": 0.0,
+          "end": 4.16,
+          "subs": {
+            "vi": "Hôm nay, mình xin kể câu chuyện về vua Lê Lợi và Hồ Hoàn Kiếm."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-2",
+          "text": "At the beginning of the 15th century, our country was under Ming rule.",
+          "start": 4.95,
+          "end": 9.71,
+          "subs": {
+            "vi": "Đầu thế kỷ 15, nước ta bị nhà Minh đô hộ."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-3",
+          "text": "Le Loi rose up against the Ming in Lam Son.",
+          "start": 10.49,
+          "end": 13.64,
+          "subs": {
+            "vi": "Lê Lợi khởi nghĩa chống quân Minh ở Lam Sơn."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-4",
+          "text": "But his army was still weak.",
+          "start": 14.43,
+          "end": 16.62,
+          "subs": {
+            "vi": "Nhưng quân của ông còn yếu."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-5",
+          "text": "According to the legend, the Dragon King lent them a magic sword.",
+          "start": 17.41,
+          "end": 21.88,
+          "subs": {
+            "vi": "Theo truyền thuyết, Long Quân cho nghĩa quân mượn một thanh gươm thần."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-6",
+          "text": "A fisherman named Le Than pulled up his net.",
+          "start": 22.66,
+          "end": 25.89,
+          "subs": {
+            "vi": "Một người đánh cá tên là Lê Thận kéo lưới lên."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-7",
+          "text": "He found the blade of a sword.",
+          "start": 26.67,
+          "end": 28.91,
+          "subs": {
+            "vi": "Ông tìm thấy lưỡi của một thanh gươm."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-8",
+          "text": "Later, Le Loi found the handle on a banyan tree.",
+          "start": 29.7,
+          "end": 33.28,
+          "subs": {
+            "vi": "Sau đó, Lê Lợi tìm thấy chuôi gươm trên một cây đa."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-9",
+          "text": "The two parts fit together perfectly.",
+          "start": 34.07,
+          "end": 36.79,
+          "subs": {
+            "vi": "Hai phần ghép lại vừa khít."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-10",
+          "text": "It became the sword Thuan Thien.",
+          "start": 37.57,
+          "end": 40.08,
+          "subs": {
+            "vi": "Nó trở thành thanh gươm Thuận Thiên."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-11",
+          "text": "With the magic sword, the army defeated the Ming army.",
+          "start": 40.86,
+          "end": 44.92,
+          "subs": {
+            "vi": "Với gươm thần, nghĩa quân đánh bại quân Minh."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-12",
+          "text": "They won back independence for our country.",
+          "start": 45.71,
+          "end": 48.72,
+          "subs": {
+            "vi": "Họ giành lại độc lập cho đất nước."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-13",
+          "text": "Le Loi became king.",
+          "start": 49.5,
+          "end": 51.31,
+          "subs": {
+            "vi": "Lê Lợi lên ngôi vua."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-14",
+          "text": "One day, the king was on a boat on the lake.",
+          "start": 52.1,
+          "end": 55.13,
+          "subs": {
+            "vi": "Một hôm, nhà vua đi thuyền trên hồ."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-15",
+          "text": "A golden turtle came up out of the water.",
+          "start": 55.91,
+          "end": 58.75,
+          "subs": {
+            "vi": "Một con rùa vàng nổi lên khỏi mặt nước."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-16",
+          "text": "It asked the king to return the sword.",
+          "start": 59.54,
+          "end": 62.21,
+          "subs": {
+            "vi": "Nó đòi nhà vua trả lại gươm."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-17",
+          "text": "The king gave the sword back.",
+          "start": 63.0,
+          "end": 65.16,
+          "subs": {
+            "vi": "Nhà vua trả gươm lại."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-18",
+          "text": "The turtle took the sword in its mouth and dove to the bottom of the lake.",
+          "start": 65.95,
+          "end": 70.69,
+          "subs": {
+            "vi": "Rùa ngậm gươm và lặn xuống đáy hồ."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-19",
+          "text": "From then on, the lake is called Hoan Kiem Lake.",
+          "start": 71.47,
+          "end": 74.79,
+          "subs": {
+            "vi": "Từ đó, hồ được gọi là Hồ Hoàn Kiếm."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-20",
+          "text": "Hoan Kiem means, return the sword.",
+          "start": 75.58,
+          "end": 78.34,
+          "subs": {
+            "vi": "Hoàn Kiếm nghĩa là trả gươm."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-21",
+          "text": "The story shows a wish for peace.",
+          "start": 79.13,
+          "end": 81.54,
+          "subs": {
+            "vi": "Câu chuyện nói lên khát vọng hòa bình."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-22",
+          "text": "We use a sword only to save the country.",
+          "start": 82.32,
+          "end": 85.52,
+          "subs": {
+            "vi": "Chúng ta chỉ dùng gươm để cứu nước."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-23",
+          "text": "When the enemy is gone, we give it back.",
+          "start": 86.31,
+          "end": 89.2,
+          "subs": {
+            "vi": "Khi hết giặc, chúng ta trả lại."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-24",
+          "text": "Now a quick review.",
+          "start": 89.98,
+          "end": 91.74,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-25",
+          "text": "Question one: who rose up against the Ming in Lam Son?",
+          "start": 94.09,
+          "end": 97.62,
+          "subs": {
+            "vi": "Câu hỏi một: ai khởi nghĩa chống quân Minh ở Lam Sơn?"
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-26",
+          "text": "Le Loi.",
+          "start": 98.72,
+          "end": 99.93,
+          "subs": {
+            "vi": "Lê Lợi."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-27",
+          "text": "Question two: how did the two parts of the sword fit?",
+          "start": 102.27,
+          "end": 105.54,
+          "subs": {
+            "vi": "Câu hỏi hai: hai phần của thanh gươm ghép lại như thế nào?"
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-28",
+          "text": "they fit together perfectly, and became the sword Thuan Thien.",
+          "start": 106.64,
+          "end": 111.09,
+          "subs": {
+            "vi": "chúng ghép lại vừa khít, và trở thành thanh gươm Thuận Thiên."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-29",
+          "text": "Question three: what did the army do with the magic sword?",
+          "start": 113.44,
+          "end": 117.0,
+          "subs": {
+            "vi": "Câu hỏi ba: nghĩa quân đã làm gì với gươm thần?"
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-30",
+          "text": "they defeated the Ming army and won back independence.",
+          "start": 118.09,
+          "end": 122.06,
+          "subs": {
+            "vi": "họ đánh bại quân Minh và giành lại độc lập."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-31",
+          "text": "Question four: what did the golden turtle do?",
+          "start": 124.41,
+          "end": 127.39,
+          "subs": {
+            "vi": "Câu hỏi bốn: rùa vàng đã làm gì?"
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-32",
+          "text": "it asked the king to return the sword, and took it to the bottom of the lake.",
+          "start": 128.49,
+          "end": 133.44,
+          "subs": {
+            "vi": "nó đòi nhà vua trả gươm, và mang gươm xuống đáy hồ."
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-33",
+          "text": "Question five: what does Hoan Kiem mean, and what does the story show?",
+          "start": 135.79,
+          "end": 140.07,
+          "subs": {
+            "vi": "Câu hỏi năm: Hoàn Kiếm nghĩa là gì, và câu chuyện nói lên điều gì?"
+          }
+        },
+        {
+          "id": "m-le-loi-ho-hoan-kiem-34",
+          "text": "it means return the sword, and it shows a wish for peace.",
+          "start": 141.17,
+          "end": 145.21,
+          "subs": {
+            "vi": "nghĩa là trả gươm, và nói lên khát vọng hòa bình."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "REDO-S1",
+      "vocab": [
+        {
+          "word": "At the beginning of ...",
+          "meaning": "Vào đầu ...",
+          "ipa": "/æt ðə bɪˈɡɪn.ɪŋ əv/",
+          "example": "At the beginning of the 15th century, ..."
+        },
+        {
+          "word": "under ... rule",
+          "meaning": "bị ... đô hộ",
+          "ipa": "/ˈʌn.dɚ ruːl/",
+          "example": "Our country was under Ming rule."
+        },
+        {
+          "word": "rise up against ...",
+          "meaning": "khởi nghĩa chống ...",
+          "ipa": "/raɪz ʌp əˈɡenst/",
+          "example": "Le Loi rose up against the Ming."
+        },
+        {
+          "word": "According to the legend, ...",
+          "meaning": "Theo truyền thuyết, ...",
+          "ipa": "/əˈkɔːr.dɪŋ tuː ðə ˈledʒ.ənd/",
+          "example": "According to the legend, there was a magic sword."
+        },
+        {
+          "word": "lend ... a magic sword",
+          "meaning": "cho mượn gươm thần",
+          "ipa": "/lend ə ˈmædʒ.ɪk sɔːrd/",
+          "example": "The Dragon King lent them a magic sword."
+        },
+        {
+          "word": "pull up a net",
+          "meaning": "kéo lưới lên",
+          "ipa": "/pʊl ʌp ə net/",
+          "example": "The fisherman pulled up his net."
+        },
+        {
+          "word": "fit together perfectly",
+          "meaning": "ghép lại vừa khít",
+          "ipa": "/fɪt təˈɡeð.ɚ ˈpɝː.fekt.li/",
+          "example": "The two parts fit together perfectly."
+        },
+        {
+          "word": "become ...",
+          "meaning": "trở thành ...",
+          "ipa": "/bɪˈkʌm/",
+          "example": "It became the sword Thuan Thien."
+        },
+        {
+          "word": "defeat the army",
+          "meaning": "đánh bại quân đội",
+          "ipa": "/dɪˈfiːt ði ˈɑːr.mi/",
+          "example": "They defeated the Ming army."
+        },
+        {
+          "word": "win back independence",
+          "meaning": "giành lại độc lập",
+          "ipa": "/wɪn bæk ˌɪn.dɪˈpen.dəns/",
+          "example": "They won back independence."
+        },
+        {
+          "word": "become king",
+          "meaning": "lên ngôi vua",
+          "ipa": "/bɪˈkʌm kɪŋ/",
+          "example": "Le Loi became king."
+        },
+        {
+          "word": "one day, ...",
+          "meaning": "một hôm, ...",
+          "ipa": "/wʌn deɪ/",
+          "example": "One day, the king was on a boat."
+        },
+        {
+          "word": "return the sword",
+          "meaning": "trả gươm",
+          "ipa": "/rɪˈtɝːn ðə sɔːrd/",
+          "example": "The turtle asked him to return the sword."
+        },
+        {
+          "word": "give ... back",
+          "meaning": "trả lại",
+          "ipa": "/ɡɪv bæk/",
+          "example": "The king gave the sword back."
+        },
+        {
+          "word": "dive to the bottom",
+          "meaning": "lặn xuống đáy",
+          "ipa": "/daɪv tuː ðə ˈbɑː.t̬əm/",
+          "example": "The turtle dove to the bottom of the lake."
+        },
+        {
+          "word": "From then on, ...",
+          "meaning": "Từ đó, ...",
+          "ipa": "/frʌm ðen ɑːn/",
+          "example": "From then on, the lake has a new name."
+        },
+        {
+          "word": "a wish for peace",
+          "meaning": "khát vọng hòa bình",
+          "ipa": "/ə wɪʃ fɔːr piːs/",
+          "example": "The story shows a wish for peace."
+        },
+        {
+          "word": "save the country",
+          "meaning": "cứu nước",
+          "ipa": "/seɪv ðə ˈkʌn.tri/",
+          "example": "We use a sword to save the country."
+        },
+        {
+          "word": "golden turtle",
+          "meaning": "rùa vàng",
+          "ipa": "/ˈɡoʊl.dən ˈtɝː.t̬əl/",
+          "example": "A golden turtle came up."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "a-big-and-small-goals",
+      "kind": "static",
+      "title": "A-Big-And-Small-Goals",
+      "langId": "en",
+      "createdAt": 1797402124800,
+      "audioUrl": "lessons/voa/a-big-and-small-goals.mp3",
+      "duration": 152.112,
+      "sentences": [
+        {
+          "id": "a-big-and-small-goals-1",
+          "text": "Should we set a big goal or small goals?",
+          "start": 0.0,
+          "end": 2.29,
+          "subs": {
+            "vi": "Chúng ta nên đặt một mục tiêu lớn hay nhiều mục tiêu nhỏ?"
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-2",
+          "text": "In my opinion, we should set a big goal.",
+          "start": 3.39,
+          "end": 6.08,
+          "subs": {
+            "vi": "Theo mình, chúng ta nên đặt một mục tiêu lớn."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-3",
+          "text": "Then we break it into small goals.",
+          "start": 6.87,
+          "end": 9.06,
+          "subs": {
+            "vi": "Sau đó chúng ta chia nó thành các mục tiêu nhỏ."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-4",
+          "text": "The main reason is motivation.",
+          "start": 9.84,
+          "end": 12.15,
+          "subs": {
+            "vi": "Lý do chính là động lực."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-5",
+          "text": "This way, we keep our motivation.",
+          "start": 12.94,
+          "end": 15.25,
+          "subs": {
+            "vi": "Cách này giúp chúng ta giữ được động lực."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-6",
+          "text": "We also know where we are.",
+          "start": 16.04,
+          "end": 18.01,
+          "subs": {
+            "vi": "Chúng ta cũng biết mình đang ở đâu."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-7",
+          "text": "Then we can fix our mistakes and keep going.",
+          "start": 18.8,
+          "end": 21.44,
+          "subs": {
+            "vi": "Rồi chúng ta có thể sửa lỗi và tiếp tục."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-8",
+          "text": "Here is my example.",
+          "start": 22.23,
+          "end": 23.97,
+          "subs": {
+            "vi": "Đây là ví dụ của mình."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-9",
+          "text": "My big goal is to work with software for car batteries.",
+          "start": 24.75,
+          "end": 28.24,
+          "subs": {
+            "vi": "Mục tiêu lớn của mình là làm việc với phần mềm cho pin ô tô."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-10",
+          "text": "So I am learning CAPL.",
+          "start": 29.03,
+          "end": 30.83,
+          "subs": {
+            "vi": "Vì vậy mình đang học CAPL."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-11",
+          "text": "I break the goal into steps.",
+          "start": 31.62,
+          "end": 33.57,
+          "subs": {
+            "vi": "Mình chia mục tiêu thành các bước."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-12",
+          "text": "In week one, I learn the basics.",
+          "start": 34.35,
+          "end": 36.67,
+          "subs": {
+            "vi": "Tuần một, mình học kiến thức cơ bản."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-13",
+          "text": "In week two, I go deeper and write small programs.",
+          "start": 37.45,
+          "end": 40.77,
+          "subs": {
+            "vi": "Tuần hai, mình đi sâu hơn và viết các chương trình nhỏ."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-14",
+          "text": "In week three, I do small projects.",
+          "start": 41.56,
+          "end": 44.11,
+          "subs": {
+            "vi": "Tuần ba, mình làm các dự án nhỏ."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-15",
+          "text": "Step by step, I know how well I understand.",
+          "start": 44.89,
+          "end": 47.9,
+          "subs": {
+            "vi": "Từng bước một, mình biết mình hiểu đến đâu."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-16",
+          "text": "I also know my next step.",
+          "start": 48.69,
+          "end": 50.61,
+          "subs": {
+            "vi": "Mình cũng biết bước tiếp theo của mình."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-17",
+          "text": "Now, a friend says, big goals only create stress.",
+          "start": 51.4,
+          "end": 54.48,
+          "subs": {
+            "vi": "Bây giờ, một người bạn nói: mục tiêu lớn chỉ tạo áp lực."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-18",
+          "text": "Small goals are easier, and that is enough.",
+          "start": 55.27,
+          "end": 57.91,
+          "subs": {
+            "vi": "Mục tiêu nhỏ dễ hơn, và thế là đủ."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-19",
+          "text": "I understand you.",
+          "start": 58.7,
+          "end": 60.24,
+          "subs": {
+            "vi": "Mình hiểu bạn."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-20",
+          "text": "Small goals are not wrong.",
+          "start": 61.03,
+          "end": 63.03,
+          "subs": {
+            "vi": "Mục tiêu nhỏ không sai."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-21",
+          "text": "But if we only have small goals, we may not know what to do next.",
+          "start": 63.81,
+          "end": 67.66,
+          "subs": {
+            "vi": "Nhưng nếu chỉ có mục tiêu nhỏ, chúng ta có thể không biết phải làm gì tiếp theo."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-22",
+          "text": "We need a road map.",
+          "start": 68.45,
+          "end": 69.99,
+          "subs": {
+            "vi": "Chúng ta cần một lộ trình."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-23",
+          "text": "Without direction, we get distracted easily.",
+          "start": 70.77,
+          "end": 73.81,
+          "subs": {
+            "vi": "Không có phương hướng, chúng ta dễ bị phân tâm."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-24",
+          "text": "We see other people do something, and we follow them.",
+          "start": 74.59,
+          "end": 77.81,
+          "subs": {
+            "vi": "Chúng ta thấy người khác làm gì đó, và chúng ta làm theo."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-25",
+          "text": "Then we get lost.",
+          "start": 78.6,
+          "end": 80.1,
+          "subs": {
+            "vi": "Rồi chúng ta bị lạc hướng."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-26",
+          "text": "With a big goal, I have a clear direction.",
+          "start": 80.88,
+          "end": 83.46,
+          "subs": {
+            "vi": "Có mục tiêu lớn, mình có một hướng đi rõ ràng."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-27",
+          "text": "So I do not feel stress.",
+          "start": 84.24,
+          "end": 86.07,
+          "subs": {
+            "vi": "Vì vậy mình không thấy áp lực."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-28",
+          "text": "In short, we should set a long-term goal.",
+          "start": 86.86,
+          "end": 89.6,
+          "subs": {
+            "vi": "Tóm lại, chúng ta nên đặt một mục tiêu dài hạn."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-29",
+          "text": "Then we break it into small goals and do them step by step.",
+          "start": 90.39,
+          "end": 93.92,
+          "subs": {
+            "vi": "Rồi chia nó thành các mục tiêu nhỏ và làm từng bước một."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-30",
+          "text": "It is an important direction for us.",
+          "start": 94.71,
+          "end": 97.14,
+          "subs": {
+            "vi": "Đó là một định hướng quan trọng cho chúng ta."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-31",
+          "text": "Now a quick review.",
+          "start": 97.93,
+          "end": 99.54,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-32",
+          "text": "Question one: what is the main reason to set a big goal?",
+          "start": 101.89,
+          "end": 105.78,
+          "subs": {
+            "vi": "Câu hỏi một: lý do chính để đặt một mục tiêu lớn là gì?"
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-33",
+          "text": "because it keeps our motivation, and we know where we are.",
+          "start": 106.88,
+          "end": 110.22,
+          "subs": {
+            "vi": "vì nó giữ động lực cho chúng ta, và chúng ta biết mình đang ở đâu."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-34",
+          "text": "Question two: how does the speaker break the big goal?",
+          "start": 112.57,
+          "end": 115.94,
+          "subs": {
+            "vi": "Câu hỏi hai: người nói chia mục tiêu lớn như thế nào?"
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-35",
+          "text": "into steps by week: the basics, small programs, and small projects.",
+          "start": 117.04,
+          "end": 121.53,
+          "subs": {
+            "vi": "thành các bước theo tuần: kiến thức cơ bản, chương trình nhỏ và dự án nhỏ."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-36",
+          "text": "Question three: what is the problem with only small goals?",
+          "start": 123.88,
+          "end": 127.68,
+          "subs": {
+            "vi": "Câu hỏi ba: vấn đề của việc chỉ có mục tiêu nhỏ là gì?"
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-37",
+          "text": "we may not know what to do next.",
+          "start": 128.78,
+          "end": 130.8,
+          "subs": {
+            "vi": "chúng ta có thể không biết phải làm gì tiếp theo."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-38",
+          "text": "Question four: why do we get lost without a big goal?",
+          "start": 133.15,
+          "end": 136.73,
+          "subs": {
+            "vi": "Câu hỏi bốn: tại sao chúng ta bị lạc hướng khi không có mục tiêu lớn?"
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-39",
+          "text": "because we get distracted and follow other people.",
+          "start": 137.83,
+          "end": 140.95,
+          "subs": {
+            "vi": "vì chúng ta bị phân tâm và làm theo người khác."
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-40",
+          "text": "Question five: what should we do in short?",
+          "start": 143.3,
+          "end": 146.04,
+          "subs": {
+            "vi": "Câu hỏi năm: tóm lại chúng ta nên làm gì?"
+          }
+        },
+        {
+          "id": "a-big-and-small-goals-41",
+          "text": "set a long-term goal, and break it into small goals step by step.",
+          "start": 147.14,
+          "end": 151.33,
+          "subs": {
+            "vi": "đặt một mục tiêu dài hạn, và chia nó thành các mục tiêu nhỏ, làm từng bước một."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "REDO-S1",
+      "vocab": [
+        {
+          "word": "In my opinion, ...",
+          "meaning": "Theo mình, ...",
+          "ipa": "/ɪn maɪ əˈpɪn.jən/",
+          "example": "In my opinion, we need a big goal."
+        },
+        {
+          "word": "The main reason is ...",
+          "meaning": "Lý do chính là ...",
+          "ipa": "/ðə meɪn ˈriː.zən ɪz/",
+          "example": "The main reason is motivation."
+        },
+        {
+          "word": "Here is my example.",
+          "meaning": "Đây là ví dụ của mình.",
+          "ipa": "/hɪr ɪz maɪ ɪɡˈzæm.pəl/",
+          "example": "Here is my example."
+        },
+        {
+          "word": "break ... into small goals",
+          "meaning": "chia ... thành các mục tiêu nhỏ",
+          "ipa": "/breɪk ˈɪn.tuː smɔːl ɡoʊlz/",
+          "example": "Break a big goal into small goals."
+        },
+        {
+          "word": "keep our motivation",
+          "meaning": "giữ động lực",
+          "ipa": "/kiːp aʊr ˌmoʊ.t̬əˈveɪ.ʃən/",
+          "example": "Small steps keep our motivation."
+        },
+        {
+          "word": "know where we are",
+          "meaning": "biết mình đang ở đâu",
+          "ipa": "/noʊ wer wiː ɑːr/",
+          "example": "I know where I am."
+        },
+        {
+          "word": "fix our mistakes",
+          "meaning": "sửa lỗi",
+          "ipa": "/fɪks aʊr mɪˈsteɪks/",
+          "example": "We fix our mistakes and keep going."
+        },
+        {
+          "word": "keep going",
+          "meaning": "tiếp tục",
+          "ipa": "/kiːp ˈɡoʊ.ɪŋ/",
+          "example": "We fix mistakes and keep going."
+        },
+        {
+          "word": "step by step",
+          "meaning": "từng bước một",
+          "ipa": "/step baɪ step/",
+          "example": "I do it step by step."
+        },
+        {
+          "word": "next step",
+          "meaning": "bước tiếp theo",
+          "ipa": "/nekst step/",
+          "example": "I know my next step."
+        },
+        {
+          "word": "I understand you.",
+          "meaning": "Mình hiểu bạn.",
+          "ipa": "/aɪ ˌʌn.dɚˈstænd juː/",
+          "example": "I understand you."
+        },
+        {
+          "word": "road map",
+          "meaning": "lộ trình",
+          "ipa": "/ˈroʊd mæp/",
+          "example": "We need a road map."
+        },
+        {
+          "word": "clear direction",
+          "meaning": "hướng đi rõ ràng",
+          "ipa": "/klɪr dəˈrek.ʃən/",
+          "example": "A big goal gives a clear direction."
+        },
+        {
+          "word": "get distracted",
+          "meaning": "bị phân tâm",
+          "ipa": "/ɡet dɪˈstrækt.ɪd/",
+          "example": "We get distracted easily."
+        },
+        {
+          "word": "follow other people",
+          "meaning": "làm theo người khác",
+          "ipa": "/ˈfɑː.loʊ ˈʌð.ɚ ˈpiː.pəl/",
+          "example": "We follow other people."
+        },
+        {
+          "word": "get lost",
+          "meaning": "lạc hướng",
+          "ipa": "/ɡet lɑːst/",
+          "example": "Then we get lost."
+        },
+        {
+          "word": "feel stress",
+          "meaning": "thấy áp lực",
+          "ipa": "/fiːl stres/",
+          "example": "I do not feel stress."
+        },
+        {
+          "word": "long-term goal",
+          "meaning": "mục tiêu dài hạn",
+          "ipa": "/ˌlɑːŋˈtɝːm ɡoʊl/",
+          "example": "Set a long-term goal."
+        },
+        {
+          "word": "In short, ...",
+          "meaning": "Tóm lại, ...",
+          "ipa": "/ɪn ʃɔːrt/",
+          "example": "In short, set a big goal."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "f-sleep",
+      "kind": "static",
+      "title": "F-Sleep",
+      "langId": "en",
+      "createdAt": 1797402228235,
+      "audioUrl": "lessons/voa/f-sleep.mp3",
+      "duration": 129.6,
+      "sentences": [
+        {
+          "id": "f-sleep-1",
+          "text": "In my opinion, sleep is very important.",
+          "start": 0.0,
+          "end": 2.96,
+          "subs": {
+            "vi": "Theo mình, giấc ngủ rất quan trọng."
+          }
+        },
+        {
+          "id": "f-sleep-2",
+          "text": "It is important for everyone.",
+          "start": 3.75,
+          "end": 6.06,
+          "subs": {
+            "vi": "Nó quan trọng với tất cả mọi người."
+          }
+        },
+        {
+          "id": "f-sleep-3",
+          "text": "It is especially important for people with a lot of stress at work.",
+          "start": 6.84,
+          "end": 10.81,
+          "subs": {
+            "vi": "Nó đặc biệt quan trọng với những người có nhiều áp lực trong công việc."
+          }
+        },
+        {
+          "id": "f-sleep-4",
+          "text": "The main reason is simple.",
+          "start": 11.6,
+          "end": 13.86,
+          "subs": {
+            "vi": "Lý do chính rất đơn giản."
+          }
+        },
+        {
+          "id": "f-sleep-5",
+          "text": "When we sleep, our body rests and grows.",
+          "start": 14.65,
+          "end": 17.58,
+          "subs": {
+            "vi": "Khi chúng ta ngủ, cơ thể nghỉ ngơi và phát triển."
+          }
+        },
+        {
+          "id": "f-sleep-6",
+          "text": "During deep sleep, the body releases growth hormone.",
+          "start": 18.37,
+          "end": 21.78,
+          "subs": {
+            "vi": "Khi ngủ sâu, cơ thể tiết ra hormone tăng trưởng."
+          }
+        },
+        {
+          "id": "f-sleep-7",
+          "text": "This hormone helps repair cells and tissues.",
+          "start": 22.57,
+          "end": 25.53,
+          "subs": {
+            "vi": "Hormone này giúp sửa chữa và tái tạo tế bào và mô."
+          }
+        },
+        {
+          "id": "f-sleep-8",
+          "text": "At the same time, the brain clears out waste from the day.",
+          "start": 26.31,
+          "end": 29.92,
+          "subs": {
+            "vi": "Đồng thời, não loại bỏ chất thải tích tụ trong ngày."
+          }
+        },
+        {
+          "id": "f-sleep-9",
+          "text": "If we do not get enough sleep, we feel tired the next morning.",
+          "start": 30.71,
+          "end": 34.55,
+          "subs": {
+            "vi": "Nếu không ngủ đủ, sáng hôm sau chúng ta thấy mệt."
+          }
+        },
+        {
+          "id": "f-sleep-10",
+          "text": "It is hard to focus on work or study.",
+          "start": 35.34,
+          "end": 38.42,
+          "subs": {
+            "vi": "Rất khó tập trung vào công việc hoặc học tập."
+          }
+        },
+        {
+          "id": "f-sleep-11",
+          "text": "Here is my example.",
+          "start": 39.21,
+          "end": 41.33,
+          "subs": {
+            "vi": "Đây là ví dụ của mình."
+          }
+        },
+        {
+          "id": "f-sleep-12",
+          "text": "One day, I was watching a movie I loved.",
+          "start": 42.11,
+          "end": 44.93,
+          "subs": {
+            "vi": "Một hôm, mình đang xem một bộ phim mình rất thích."
+          }
+        },
+        {
+          "id": "f-sleep-13",
+          "text": "I planned to go to bed at ten o'clock.",
+          "start": 45.71,
+          "end": 48.36,
+          "subs": {
+            "vi": "Mình định đi ngủ lúc 10 giờ."
+          }
+        },
+        {
+          "id": "f-sleep-14",
+          "text": "But the movie was so good.",
+          "start": 49.15,
+          "end": 51.31,
+          "subs": {
+            "vi": "Nhưng bộ phim quá hay."
+          }
+        },
+        {
+          "id": "f-sleep-15",
+          "text": "I stayed up until three in the morning.",
+          "start": 52.1,
+          "end": 54.79,
+          "subs": {
+            "vi": "Mình thức đến 3 giờ sáng."
+          }
+        },
+        {
+          "id": "f-sleep-16",
+          "text": "As a result, I could not focus the next day.",
+          "start": 55.58,
+          "end": 58.73,
+          "subs": {
+            "vi": "Kết quả là hôm sau mình không thể tập trung."
+          }
+        },
+        {
+          "id": "f-sleep-17",
+          "text": "My head felt slow.",
+          "start": 59.52,
+          "end": 61.49,
+          "subs": {
+            "vi": "Đầu óc mình chậm chạp."
+          }
+        },
+        {
+          "id": "f-sleep-18",
+          "text": "I could not think fast.",
+          "start": 62.28,
+          "end": 64.28,
+          "subs": {
+            "vi": "Mình không thể suy nghĩ nhanh."
+          }
+        },
+        {
+          "id": "f-sleep-19",
+          "text": "After that, I took sleep seriously.",
+          "start": 65.06,
+          "end": 67.76,
+          "subs": {
+            "vi": "Sau lần đó, mình nghiêm túc với giấc ngủ."
+          }
+        },
+        {
+          "id": "f-sleep-20",
+          "text": "Now I go to bed on time.",
+          "start": 68.55,
+          "end": 70.88,
+          "subs": {
+            "vi": "Bây giờ mình đi ngủ đúng giờ."
+          }
+        },
+        {
+          "id": "f-sleep-21",
+          "text": "In short, sleep is very important for our body.",
+          "start": 71.67,
+          "end": 74.79,
+          "subs": {
+            "vi": "Tóm lại, giấc ngủ rất quan trọng với cơ thể."
+          }
+        },
+        {
+          "id": "f-sleep-22",
+          "text": "We should make a habit of going to bed early.",
+          "start": 75.58,
+          "end": 78.52,
+          "subs": {
+            "vi": "Chúng ta nên tạo thói quen đi ngủ sớm."
+          }
+        },
+        {
+          "id": "f-sleep-23",
+          "text": "Now a quick review.",
+          "start": 79.3,
+          "end": 81.25,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "f-sleep-24",
+          "text": "Question one: who needs sleep the most, in the speaker's opinion?",
+          "start": 83.6,
+          "end": 87.11,
+          "subs": {
+            "vi": "Câu hỏi một: theo người nói, ai cần giấc ngủ nhất?"
+          }
+        },
+        {
+          "id": "f-sleep-25",
+          "text": "people with a lot of stress at work.",
+          "start": 88.21,
+          "end": 90.81,
+          "subs": {
+            "vi": "những người có nhiều áp lực trong công việc."
+          }
+        },
+        {
+          "id": "f-sleep-26",
+          "text": "Question two: what happens when we do not get enough sleep?",
+          "start": 93.15,
+          "end": 96.52,
+          "subs": {
+            "vi": "Câu hỏi hai: chuyện gì xảy ra khi chúng ta không ngủ đủ?"
+          }
+        },
+        {
+          "id": "f-sleep-27",
+          "text": "we feel tired, and it is hard to focus on work or study.",
+          "start": 97.62,
+          "end": 101.52,
+          "subs": {
+            "vi": "chúng ta thấy mệt, và khó tập trung vào công việc hoặc học tập."
+          }
+        },
+        {
+          "id": "f-sleep-28",
+          "text": "Question three: what did the speaker do one day?",
+          "start": 103.86,
+          "end": 106.85,
+          "subs": {
+            "vi": "Câu hỏi ba: một hôm người nói đã làm gì?"
+          }
+        },
+        {
+          "id": "f-sleep-29",
+          "text": "he stayed up until three in the morning to watch a movie.",
+          "start": 107.94,
+          "end": 111.34,
+          "subs": {
+            "vi": "anh ấy thức đến 3 giờ sáng để xem phim."
+          }
+        },
+        {
+          "id": "f-sleep-30",
+          "text": "Question four: what was the result the next day?",
+          "start": 113.68,
+          "end": 116.47,
+          "subs": {
+            "vi": "Câu hỏi bốn: kết quả vào hôm sau là gì?"
+          }
+        },
+        {
+          "id": "f-sleep-31",
+          "text": "he could not focus, and he could not think fast.",
+          "start": 117.57,
+          "end": 120.72,
+          "subs": {
+            "vi": "anh ấy không thể tập trung, và không thể suy nghĩ nhanh."
+          }
+        },
+        {
+          "id": "f-sleep-32",
+          "text": "Question five: what should we make a habit of?",
+          "start": 123.07,
+          "end": 125.69,
+          "subs": {
+            "vi": "Câu hỏi năm: chúng ta nên tạo thói quen gì?"
+          }
+        },
+        {
+          "id": "f-sleep-33",
+          "text": "going to bed early.",
+          "start": 126.79,
+          "end": 128.81,
+          "subs": {
+            "vi": "đi ngủ sớm."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "REDO-S1",
+      "vocab": [
+        {
+          "word": "In my opinion, ...",
+          "meaning": "Theo mình, ...",
+          "ipa": "/ɪn maɪ əˈpɪn.jən/",
+          "example": "In my opinion, sleep is important."
+        },
+        {
+          "word": "The main reason is ...",
+          "meaning": "Lý do chính là ...",
+          "ipa": "/ðə meɪn ˈriː.zən ɪz/",
+          "example": "The main reason is simple."
+        },
+        {
+          "word": "especially important",
+          "meaning": "đặc biệt quan trọng",
+          "ipa": "/ɪˈspeʃ.əl.i ɪmˈpɔːr.tənt/",
+          "example": "It is especially important for workers."
+        },
+        {
+          "word": "a lot of stress",
+          "meaning": "nhiều áp lực",
+          "ipa": "/ə lɑːt əv stres/",
+          "example": "I have a lot of stress at work."
+        },
+        {
+          "word": "get enough sleep",
+          "meaning": "ngủ đủ giấc",
+          "ipa": "/ɡet ɪˈnʌf sliːp/",
+          "example": "We must get enough sleep."
+        },
+        {
+          "word": "feel tired",
+          "meaning": "thấy mệt",
+          "ipa": "/fiːl ˈtaɪrd/",
+          "example": "I feel tired the next morning."
+        },
+        {
+          "word": "the next morning",
+          "meaning": "sáng hôm sau",
+          "ipa": "/ðə nekst ˈmɔːr.nɪŋ/",
+          "example": "I feel tired the next morning."
+        },
+        {
+          "word": "focus on work",
+          "meaning": "tập trung vào công việc",
+          "ipa": "/ˈfoʊ.kəs ɑːn wɝːk/",
+          "example": "It is hard to focus on work."
+        },
+        {
+          "word": "Here is my example.",
+          "meaning": "Đây là ví dụ của mình.",
+          "ipa": "/hɪr ɪz maɪ ɪɡˈzæm.pəl/",
+          "example": "Here is my example."
+        },
+        {
+          "word": "stay up late",
+          "meaning": "thức khuya",
+          "ipa": "/steɪ ʌp leɪt/",
+          "example": "I stayed up until three."
+        },
+        {
+          "word": "go to bed on time",
+          "meaning": "đi ngủ đúng giờ",
+          "ipa": "/ɡoʊ tuː bed ɑːn taɪm/",
+          "example": "Now I go to bed on time."
+        },
+        {
+          "word": "go to bed early",
+          "meaning": "đi ngủ sớm",
+          "ipa": "/ɡoʊ tuː bed ˈɝː.li/",
+          "example": "We should go to bed early."
+        },
+        {
+          "word": "As a result, ...",
+          "meaning": "Kết quả là ...",
+          "ipa": "/æz ə rɪˈzʌlt/",
+          "example": "As a result, I could not focus."
+        },
+        {
+          "word": "think fast",
+          "meaning": "suy nghĩ nhanh",
+          "ipa": "/θɪŋk fæst/",
+          "example": "I could not think fast."
+        },
+        {
+          "word": "take ... seriously",
+          "meaning": "nghiêm túc với ...",
+          "ipa": "/teɪk ˈsɪr.i.ə.sli/",
+          "example": "I take sleep seriously."
+        },
+        {
+          "word": "make a habit of ...",
+          "meaning": "tạo thói quen ...",
+          "ipa": "/meɪk ə ˈhæb.ɪt əv/",
+          "example": "Make a habit of going to bed early."
+        },
+        {
+          "word": "In short, ...",
+          "meaning": "Tóm lại, ...",
+          "ipa": "/ɪn ʃɔːrt/",
+          "example": "In short, sleep is important."
+        },
+        {
+          "word": "plan to ...",
+          "meaning": "định làm gì",
+          "ipa": "/plæn tuː/",
+          "example": "I planned to go to bed at ten."
+        },
+        {
+          "word": "release growth hormone",
+          "meaning": "tiết ra hormone tăng trưởng",
+          "ipa": "/rɪˈliːs ɡroʊθ ˈhɔːr.moʊn/",
+          "example": "Deep sleep helps us release growth hormone."
+        },
+        {
+          "word": "repair cells and tissues",
+          "meaning": "sửa chữa tế bào và mô",
+          "ipa": "/rɪˈper selz ənd ˈtɪʃ.uːz/",
+          "example": "This hormone helps repair cells and tissues."
+        },
+        {
+          "word": "clear out waste",
+          "meaning": "loại bỏ chất thải",
+          "ipa": "/klɪr aʊt weɪst/",
+          "example": "The brain clears out waste."
+        },
+        {
+          "word": "At the same time, ...",
+          "meaning": "Đồng thời, ...",
+          "ipa": "/æt ðə seɪm taɪm/",
+          "example": "At the same time, the brain cleans itself."
+        },
+        {
+          "word": "rest",
+          "meaning": "nghỉ ngơi",
+          "ipa": "/rest/",
+          "example": "The body rests when we sleep."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "e-sleep-routine",
+      "kind": "static",
+      "title": "E-Sleep-routine",
+      "langId": "en",
+      "createdAt": 1797403931200,
+      "audioUrl": "lessons/voa/e-sleep-routine.mp3",
+      "duration": 217.2,
+      "sentences": [
+        {
+          "id": "e-sleep-routine-1",
+          "text": "Marion, Ireland.",
+          "start": 0.0,
+          "end": 1.64,
+          "subs": {
+            "vi": "Marion, Ireland."
+          }
+        },
+        {
+          "id": "e-sleep-routine-2",
+          "text": "Well, usually on a work day, I get up at half past six in the morning because I start work at eight o'clock.",
+          "start": 2.42,
+          "end": 9.1,
+          "subs": {
+            "vi": "Ừm, thường thì vào ngày đi làm, tôi dậy lúc sáu rưỡi sáng vì tám giờ tôi bắt đầu làm việc."
+          }
+        },
+        {
+          "id": "e-sleep-routine-3",
+          "text": "On the weekends I usually have a lie-in, so I wake up at about nine or ten, sometimes eleven, depending on how tired I am.",
+          "start": 9.89,
+          "end": 18.27,
+          "subs": {
+            "vi": "Cuối tuần tôi thường ngủ nướng, nên tôi thức dậy khoảng chín hoặc mười giờ, đôi khi mười một giờ, tùy xem tôi mệt thế nào."
+          }
+        },
+        {
+          "id": "e-sleep-routine-4",
+          "text": "Usually I go to bed quite late, which isn't very good, but maybe about midnight, sometimes later.",
+          "start": 19.06,
+          "end": 24.95,
+          "subs": {
+            "vi": "Tôi thường đi ngủ khá muộn, như vậy không tốt lắm, nhưng khoảng nửa đêm, đôi khi muộn hơn."
+          }
+        },
+        {
+          "id": "e-sleep-routine-5",
+          "text": "It depends.",
+          "start": 25.73,
+          "end": 27.06,
+          "subs": {
+            "vi": "Tùy hôm."
+          }
+        },
+        {
+          "id": "e-sleep-routine-6",
+          "text": "I find it difficult to go to sleep early.",
+          "start": 27.85,
+          "end": 30.42,
+          "subs": {
+            "vi": "Tôi thấy khó đi ngủ sớm."
+          }
+        },
+        {
+          "id": "e-sleep-routine-7",
+          "text": "Naomi, Australia.",
+          "start": 31.21,
+          "end": 33.09,
+          "subs": {
+            "vi": "Naomi, Australia."
+          }
+        },
+        {
+          "id": "e-sleep-routine-8",
+          "text": "Well, I'm a night owl, so I usually don't go to bed until about three a.m.",
+          "start": 33.87,
+          "end": 38.82,
+          "subs": {
+            "vi": "Ừm, tôi là cú đêm, nên thường đến khoảng ba giờ sáng tôi mới đi ngủ."
+          }
+        },
+        {
+          "id": "e-sleep-routine-9",
+          "text": "These days I have class from first period every day, so I have to get up by about seven thirty or eight a.m.",
+          "start": 39.61,
+          "end": 46.72,
+          "subs": {
+            "vi": "Dạo này ngày nào tôi cũng có tiết học đầu tiên, nên tôi phải dậy trước khoảng bảy rưỡi hoặc tám giờ sáng."
+          }
+        },
+        {
+          "id": "e-sleep-routine-10",
+          "text": "Jeff, Canada.",
+          "start": 47.51,
+          "end": 48.95,
+          "subs": {
+            "vi": "Jeff, Canada."
+          }
+        },
+        {
+          "id": "e-sleep-routine-11",
+          "text": "What time do I get up and what time do I go to bed?",
+          "start": 51.3,
+          "end": 54.45,
+          "subs": {
+            "vi": "Mấy giờ tôi dậy và mấy giờ tôi đi ngủ à?"
+          }
+        },
+        {
+          "id": "e-sleep-routine-12",
+          "text": "I go to bed late and I try to get up early.",
+          "start": 55.55,
+          "end": 58.53,
+          "subs": {
+            "vi": "Tôi đi ngủ muộn và cố gắng dậy sớm."
+          }
+        },
+        {
+          "id": "e-sleep-routine-13",
+          "text": "I like to get up early, but getting up is a difficult thing to do, so I try to go to bed early.",
+          "start": 59.32,
+          "end": 65.04,
+          "subs": {
+            "vi": "Tôi thích dậy sớm, nhưng dậy sớm là chuyện khó, nên tôi cố đi ngủ sớm."
+          }
+        },
+        {
+          "id": "e-sleep-routine-14",
+          "text": "I try to go to bed early, eleven o'clock, eleven thirty, before midnight, and I try to get up early, six thirty, seven, before seven thirty, but it doesn't always work.",
+          "start": 65.82,
+          "end": 76.25,
+          "subs": {
+            "vi": "Tôi cố đi ngủ sớm, 11 giờ, 11 rưỡi, trước nửa đêm, và tôi cố dậy sớm, 6 rưỡi, 7 giờ, trước 7 rưỡi, nhưng không phải lúc nào cũng được."
+          }
+        },
+        {
+          "id": "e-sleep-routine-15",
+          "text": "Barbara, Australia.",
+          "start": 77.03,
+          "end": 78.86,
+          "subs": {
+            "vi": "Barbara, Australia."
+          }
+        },
+        {
+          "id": "e-sleep-routine-16",
+          "text": "So, what time do I usually get up?",
+          "start": 81.21,
+          "end": 83.57,
+          "subs": {
+            "vi": "Vậy, tôi thường dậy lúc mấy giờ nhỉ?"
+          }
+        },
+        {
+          "id": "e-sleep-routine-17",
+          "text": "Well, I usually wake up, maybe five or six in the morning, but I don't get up straight away.",
+          "start": 84.67,
+          "end": 90.15,
+          "subs": {
+            "vi": "Ừm, tôi thường tỉnh giấc lúc khoảng năm hoặc sáu giờ sáng, nhưng tôi không dậy ngay."
+          }
+        },
+        {
+          "id": "e-sleep-routine-18",
+          "text": "I stay in bed for a while and get used to the idea that the day is starting, maybe read a book or something, check my phone messages, and I get up at maybe seven thirty, eight.",
+          "start": 90.93,
+          "end": 102.03,
+          "subs": {
+            "vi": "Tôi nằm trên giường một lúc và làm quen với ý nghĩ rằng ngày mới đang bắt đầu, có thể đọc sách hay làm gì đó, xem tin nhắn điện thoại, rồi khoảng bảy rưỡi, tám giờ tôi mới dậy."
+          }
+        },
+        {
+          "id": "e-sleep-routine-19",
+          "text": "If it's a day off, I get up at nine or ten, and in the evening I usually go to bed around ten, eleven, sometimes twelve.",
+          "start": 102.81,
+          "end": 110.5,
+          "subs": {
+            "vi": "Nếu là ngày nghỉ, tôi dậy lúc chín hoặc mười giờ, còn buổi tối tôi thường đi ngủ khoảng mười, mười một giờ, đôi khi mười hai giờ."
+          }
+        },
+        {
+          "id": "e-sleep-routine-20",
+          "text": "Al, England.",
+          "start": 111.29,
+          "end": 112.61,
+          "subs": {
+            "vi": "Al, England."
+          }
+        },
+        {
+          "id": "e-sleep-routine-21",
+          "text": "I get up when I want, usually, unless I'm working.",
+          "start": 113.4,
+          "end": 116.65,
+          "subs": {
+            "vi": "Tôi thích dậy lúc nào thì dậy, thường là vậy, trừ khi tôi phải đi làm."
+          }
+        },
+        {
+          "id": "e-sleep-routine-22",
+          "text": "If I'm working, I get up about nine, and I go to bed when I feel tired, so that's usually about one or two or three a.m.",
+          "start": 117.43,
+          "end": 125.53,
+          "subs": {
+            "vi": "Nếu đi làm, tôi dậy khoảng chín giờ, còn tôi đi ngủ khi thấy mệt, nên thường là khoảng một, hai hoặc ba giờ sáng."
+          }
+        },
+        {
+          "id": "e-sleep-routine-23",
+          "text": "Akane, Canada.",
+          "start": 126.32,
+          "end": 127.91,
+          "subs": {
+            "vi": "Akane, Canada."
+          }
+        },
+        {
+          "id": "e-sleep-routine-24",
+          "text": "What time do you usually get up and what time do you usually go to bed?",
+          "start": 130.25,
+          "end": 134.34,
+          "subs": {
+            "vi": "Bạn thường dậy lúc mấy giờ và đi ngủ lúc mấy giờ?"
+          }
+        },
+        {
+          "id": "e-sleep-routine-25",
+          "text": "I usually get up in the morning about six thirty, but that's only because I have to go to work.",
+          "start": 135.44,
+          "end": 140.94,
+          "subs": {
+            "vi": "Tôi thường dậy vào buổi sáng khoảng sáu rưỡi, nhưng chỉ vì tôi phải đi làm."
+          }
+        },
+        {
+          "id": "e-sleep-routine-26",
+          "text": "If I had a choice, I would sleep in because I really hate mornings.",
+          "start": 141.73,
+          "end": 145.84,
+          "subs": {
+            "vi": "Nếu được chọn, tôi sẽ ngủ nướng vì tôi thực sự ghét buổi sáng."
+          }
+        },
+        {
+          "id": "e-sleep-routine-27",
+          "text": "I try to go to bed at around ten p.m. so that I can get enough rest to get up in the morning for work, but I'd really rather stay up late, because I'm a night person.",
+          "start": 146.62,
+          "end": 156.83,
+          "subs": {
+            "vi": "Tôi cố đi ngủ khoảng mười giờ tối để có đủ sức nghỉ ngơi mà dậy đi làm vào buổi sáng, nhưng thật lòng tôi thà thức khuya hơn, vì tôi là người của ban đêm."
+          }
+        },
+        {
+          "id": "e-sleep-routine-28",
+          "text": "Now a quick review.",
+          "start": 157.62,
+          "end": 159.21,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "e-sleep-routine-29",
+          "text": "Question one: who has a lie-in on the weekend?",
+          "start": 161.56,
+          "end": 164.49,
+          "subs": {
+            "vi": "Câu hỏi một: ai ngủ nướng vào cuối tuần?"
+          }
+        },
+        {
+          "id": "e-sleep-routine-30",
+          "text": "Marion does, and she wakes up at about nine or ten, sometimes eleven.",
+          "start": 165.59,
+          "end": 170.11,
+          "subs": {
+            "vi": "Marion, và cô ấy thức dậy khoảng chín hoặc mười giờ, đôi khi mười một giờ."
+          }
+        },
+        {
+          "id": "e-sleep-routine-31",
+          "text": "Question two: why does Naomi go to bed so late?",
+          "start": 172.45,
+          "end": 175.84,
+          "subs": {
+            "vi": "Câu hỏi hai: tại sao Naomi đi ngủ rất muộn?"
+          }
+        },
+        {
+          "id": "e-sleep-routine-32",
+          "text": "because she is a night owl, so she does not go to bed until about three a.m.",
+          "start": 176.94,
+          "end": 181.75,
+          "subs": {
+            "vi": "vì cô ấy là cú đêm, nên đến khoảng ba giờ sáng cô ấy mới đi ngủ."
+          }
+        },
+        {
+          "id": "e-sleep-routine-33",
+          "text": "Question three: what does Barbara do before she gets up?",
+          "start": 184.1,
+          "end": 187.58,
+          "subs": {
+            "vi": "Câu hỏi ba: Barbara làm gì trước khi dậy?"
+          }
+        },
+        {
+          "id": "e-sleep-routine-34",
+          "text": "she stays in bed for a while, reads a book or checks her phone, and gets used to the idea that the day is starting.",
+          "start": 188.68,
+          "end": 195.65,
+          "subs": {
+            "vi": "cô ấy nằm trên giường một lúc, đọc sách hoặc xem điện thoại, và làm quen với ý nghĩ rằng ngày mới đang bắt đầu."
+          }
+        },
+        {
+          "id": "e-sleep-routine-35",
+          "text": "Question four: when does Al go to bed?",
+          "start": 198.0,
+          "end": 200.5,
+          "subs": {
+            "vi": "Câu hỏi bốn: Al đi ngủ lúc nào?"
+          }
+        },
+        {
+          "id": "e-sleep-routine-36",
+          "text": "when he feels tired, usually about one or two or three a.m.",
+          "start": 201.6,
+          "end": 205.8,
+          "subs": {
+            "vi": "khi anh ấy thấy mệt, thường là khoảng một, hai hoặc ba giờ sáng."
+          }
+        },
+        {
+          "id": "e-sleep-routine-37",
+          "text": "Question five: why does Akane get up at six thirty?",
+          "start": 208.15,
+          "end": 211.3,
+          "subs": {
+            "vi": "Câu hỏi năm: tại sao Akane dậy lúc sáu rưỡi?"
+          }
+        },
+        {
+          "id": "e-sleep-routine-38",
+          "text": "only because she has to go to work, but she would rather stay up late.",
+          "start": 212.4,
+          "end": 216.41,
+          "subs": {
+            "vi": "chỉ vì cô ấy phải đi làm, nhưng cô ấy thà thức khuya hơn."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "REDO-S1",
+      "vocab": [
+        {
+          "word": "get up",
+          "meaning": "thức dậy, rời giường",
+          "ipa": "/ɡet ʌp/",
+          "example": "I get up at six thirty."
+        },
+        {
+          "word": "wake up",
+          "meaning": "tỉnh giấc",
+          "ipa": "/weɪk ʌp/",
+          "example": "She wakes up at five."
+        },
+        {
+          "word": "half past six",
+          "meaning": "sáu rưỡi",
+          "ipa": "/hæf pæst sɪks/",
+          "example": "She gets up at half past six."
+        },
+        {
+          "word": "have a lie-in",
+          "meaning": "ngủ nướng",
+          "star": true,
+          "ipa": "/hæv ə ˈlaɪ ɪn/",
+          "example": "I have a lie-in on Sunday."
+        },
+        {
+          "word": "sleep in",
+          "meaning": "ngủ nướng, dậy muộn",
+          "star": true,
+          "ipa": "/sliːp ɪn/",
+          "example": "I want to sleep in today."
+        },
+        {
+          "word": "night owl",
+          "meaning": "cú đêm",
+          "star": true,
+          "ipa": "/ˈnaɪt aʊl/",
+          "example": "I am a night owl."
+        },
+        {
+          "word": "night person",
+          "meaning": "người của ban đêm",
+          "ipa": "/naɪt ˈpɝː.sən/",
+          "example": "She is a night person."
+        },
+        {
+          "word": "go to bed",
+          "meaning": "đi ngủ",
+          "ipa": "/ɡoʊ tuː bed/",
+          "example": "I go to bed at ten."
+        },
+        {
+          "word": "stay up late",
+          "meaning": "thức khuya",
+          "ipa": "/steɪ ʌp leɪt/",
+          "example": "I stay up late on Friday."
+        },
+        {
+          "word": "depending on ...",
+          "meaning": "tùy vào ...",
+          "ipa": "/dɪˈpen.dɪŋ ɑːn/",
+          "example": "I wake up late, depending on how tired I am."
+        },
+        {
+          "word": "It depends.",
+          "meaning": "Tùy hôm.",
+          "ipa": "/ɪt dɪˈpendz/",
+          "example": "Do you sleep late? It depends."
+        },
+        {
+          "word": "find it difficult to ...",
+          "meaning": "thấy khó làm gì",
+          "ipa": "/faɪnd ɪt ˈdɪf.ɪ.kəlt tuː/",
+          "example": "I find it difficult to sleep early."
+        },
+        {
+          "word": "straight away",
+          "meaning": "ngay lập tức",
+          "ipa": "/streɪt əˈweɪ/",
+          "example": "I do not get up straight away."
+        },
+        {
+          "word": "get used to the idea",
+          "meaning": "làm quen với ý nghĩ",
+          "star": true,
+          "ipa": "/ɡet juːst tuː ði aɪˈdiː.ə/",
+          "example": "I need time to get used to the idea."
+        },
+        {
+          "word": "it doesn't always work",
+          "meaning": "không phải lúc nào cũng được",
+          "star": true,
+          "ipa": "/ɪt ˈdʌz.ənt ˈɔːl.weɪz wɝːk/",
+          "example": "I try to sleep early, but it does not always work."
+        },
+        {
+          "word": "a day off",
+          "meaning": "ngày nghỉ",
+          "ipa": "/ə deɪ ɔːf/",
+          "example": "On a day off, I get up at nine."
+        },
+        {
+          "word": "would rather ...",
+          "meaning": "thà ... hơn",
+          "star": true,
+          "ipa": "/wʊd ˈræð.ɚ/",
+          "example": "I would rather stay up late."
+        },
+        {
+          "word": "try to ...",
+          "meaning": "cố gắng làm gì",
+          "ipa": "/traɪ tuː/",
+          "example": "I try to get up early."
+        },
+        {
+          "word": "have to ...",
+          "meaning": "phải làm gì",
+          "ipa": "/hæv tuː/",
+          "example": "I have to get up early for work."
+        },
+        {
+          "word": "unless",
+          "meaning": "trừ khi",
+          "ipa": "/ənˈles/",
+          "example": "I get up late unless I am working."
+        },
+        {
+          "word": "feel tired",
+          "meaning": "thấy mệt",
+          "ipa": "/fiːl ˈtaɪrd/",
+          "example": "I go to bed when I feel tired."
+        },
+        {
+          "word": "get enough rest",
+          "meaning": "nghỉ ngơi đủ",
+          "ipa": "/ɡet ɪˈnʌf rest/",
+          "example": "I go to bed early to get enough rest."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
     }
   ]
 }
