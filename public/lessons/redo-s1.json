@@ -5571,348 +5571,519 @@
       "kind": "static",
       "title": "E-Sleep-routine",
       "langId": "en",
-      "createdAt": 1797403931200,
+      "createdAt": 1797405927696,
       "audioUrl": "lessons/voa/e-sleep-routine.mp3",
-      "duration": 217.2,
+      "duration": 229.44,
       "sentences": [
         {
           "id": "e-sleep-routine-1",
           "text": "Marion, Ireland.",
           "start": 0.0,
-          "end": 1.64,
+          "end": 1.66,
           "subs": {
             "vi": "Marion, Ireland."
           }
         },
         {
           "id": "e-sleep-routine-2",
-          "text": "Well, usually on a work day, I get up at half past six in the morning because I start work at eight o'clock.",
-          "start": 2.42,
-          "end": 9.1,
+          "text": "Well, usually on a work day, I get up at half past six in the morning.",
+          "start": 2.45,
+          "end": 6.68,
           "subs": {
-            "vi": "Ừm, thường thì vào ngày đi làm, tôi dậy lúc sáu rưỡi sáng vì tám giờ tôi bắt đầu làm việc."
+            "vi": "Ừm, thường thì vào ngày đi làm, tôi dậy lúc sáu rưỡi sáng."
           }
         },
         {
           "id": "e-sleep-routine-3",
-          "text": "On the weekends I usually have a lie-in, so I wake up at about nine or ten, sometimes eleven, depending on how tired I am.",
-          "start": 9.89,
-          "end": 18.27,
+          "text": "I start work at eight o'clock.",
+          "start": 7.47,
+          "end": 9.58,
           "subs": {
-            "vi": "Cuối tuần tôi thường ngủ nướng, nên tôi thức dậy khoảng chín hoặc mười giờ, đôi khi mười một giờ, tùy xem tôi mệt thế nào."
+            "vi": "Tám giờ tôi bắt đầu làm việc."
           }
         },
         {
           "id": "e-sleep-routine-4",
-          "text": "Usually I go to bed quite late, which isn't very good, but maybe about midnight, sometimes later.",
-          "start": 19.06,
-          "end": 24.95,
+          "text": "On the weekends I usually have a lie-in.",
+          "start": 10.37,
+          "end": 13.02,
           "subs": {
-            "vi": "Tôi thường đi ngủ khá muộn, như vậy không tốt lắm, nhưng khoảng nửa đêm, đôi khi muộn hơn."
+            "vi": "Cuối tuần tôi thường ngủ nướng."
           }
         },
         {
           "id": "e-sleep-routine-5",
-          "text": "It depends.",
-          "start": 25.73,
-          "end": 27.06,
+          "text": "So I wake up at about nine or ten, sometimes eleven.",
+          "start": 13.8,
+          "end": 17.31,
           "subs": {
-            "vi": "Tùy hôm."
+            "vi": "Nên tôi thức dậy khoảng chín hoặc mười giờ, đôi khi mười một giờ."
           }
         },
         {
           "id": "e-sleep-routine-6",
+          "text": "It depends on how tired I am.",
+          "start": 18.1,
+          "end": 20.27,
+          "subs": {
+            "vi": "Tùy xem tôi mệt thế nào."
+          }
+        },
+        {
+          "id": "e-sleep-routine-7",
+          "text": "Usually I go to bed quite late, maybe about midnight, sometimes later.",
+          "start": 21.05,
+          "end": 25.5,
+          "subs": {
+            "vi": "Tôi thường đi ngủ khá muộn, khoảng nửa đêm, đôi khi muộn hơn."
+          }
+        },
+        {
+          "id": "e-sleep-routine-8",
+          "text": "That isn't very good.",
+          "start": 26.29,
+          "end": 27.88,
+          "subs": {
+            "vi": "Như vậy không tốt lắm."
+          }
+        },
+        {
+          "id": "e-sleep-routine-9",
           "text": "I find it difficult to go to sleep early.",
-          "start": 27.85,
-          "end": 30.42,
+          "start": 28.66,
+          "end": 31.21,
           "subs": {
             "vi": "Tôi thấy khó đi ngủ sớm."
           }
         },
         {
-          "id": "e-sleep-routine-7",
+          "id": "e-sleep-routine-10",
           "text": "Naomi, Australia.",
-          "start": 31.21,
-          "end": 33.09,
+          "start": 32.0,
+          "end": 33.78,
           "subs": {
             "vi": "Naomi, Australia."
           }
         },
         {
-          "id": "e-sleep-routine-8",
-          "text": "Well, I'm a night owl, so I usually don't go to bed until about three a.m.",
-          "start": 33.87,
-          "end": 38.82,
+          "id": "e-sleep-routine-11",
+          "text": "Well, I'm a night owl.",
+          "start": 34.57,
+          "end": 36.16,
           "subs": {
-            "vi": "Ừm, tôi là cú đêm, nên thường đến khoảng ba giờ sáng tôi mới đi ngủ."
+            "vi": "Ừm, tôi là cú đêm."
           }
         },
         {
-          "id": "e-sleep-routine-9",
-          "text": "These days I have class from first period every day, so I have to get up by about seven thirty or eight a.m.",
-          "start": 39.61,
-          "end": 46.72,
+          "id": "e-sleep-routine-12",
+          "text": "So I usually don't go to bed until about three a.m.",
+          "start": 36.94,
+          "end": 40.5,
           "subs": {
-            "vi": "Dạo này ngày nào tôi cũng có tiết học đầu tiên, nên tôi phải dậy trước khoảng bảy rưỡi hoặc tám giờ sáng."
+            "vi": "Nên thường đến khoảng ba giờ sáng tôi mới đi ngủ."
           }
         },
         {
-          "id": "e-sleep-routine-10",
-          "text": "Jeff, Canada.",
-          "start": 47.51,
+          "id": "e-sleep-routine-13",
+          "text": "These days I have class from first period every day.",
+          "start": 41.29,
+          "end": 44.56,
+          "subs": {
+            "vi": "Dạo này ngày nào tôi cũng có tiết học đầu tiên."
+          }
+        },
+        {
+          "id": "e-sleep-routine-14",
+          "text": "So I have to get up by about seven thirty or eight a.m.",
+          "start": 45.35,
           "end": 48.95,
+          "subs": {
+            "vi": "Nên tôi phải dậy trước khoảng bảy rưỡi hoặc tám giờ sáng."
+          }
+        },
+        {
+          "id": "e-sleep-routine-15",
+          "text": "Jeff, Canada.",
+          "start": 49.74,
+          "end": 51.21,
           "subs": {
             "vi": "Jeff, Canada."
           }
         },
         {
-          "id": "e-sleep-routine-11",
+          "id": "e-sleep-routine-16",
           "text": "What time do I get up and what time do I go to bed?",
-          "start": 51.3,
-          "end": 54.45,
+          "start": 53.56,
+          "end": 56.63,
           "subs": {
             "vi": "Mấy giờ tôi dậy và mấy giờ tôi đi ngủ à?"
           }
         },
         {
-          "id": "e-sleep-routine-12",
+          "id": "e-sleep-routine-17",
           "text": "I go to bed late and I try to get up early.",
-          "start": 55.55,
-          "end": 58.53,
+          "start": 57.73,
+          "end": 60.69,
           "subs": {
             "vi": "Tôi đi ngủ muộn và cố gắng dậy sớm."
           }
         },
         {
-          "id": "e-sleep-routine-13",
-          "text": "I like to get up early, but getting up is a difficult thing to do, so I try to go to bed early.",
-          "start": 59.32,
-          "end": 65.04,
+          "id": "e-sleep-routine-18",
+          "text": "I like to get up early, but it is a difficult thing to do.",
+          "start": 61.48,
+          "end": 64.99,
           "subs": {
-            "vi": "Tôi thích dậy sớm, nhưng dậy sớm là chuyện khó, nên tôi cố đi ngủ sớm."
+            "vi": "Tôi thích dậy sớm, nhưng đó là chuyện khó làm."
           }
         },
         {
-          "id": "e-sleep-routine-14",
-          "text": "I try to go to bed early, eleven o'clock, eleven thirty, before midnight, and I try to get up early, six thirty, seven, before seven thirty, but it doesn't always work.",
-          "start": 65.82,
-          "end": 76.25,
+          "id": "e-sleep-routine-19",
+          "text": "So I try to go to bed early.",
+          "start": 65.77,
+          "end": 67.75,
           "subs": {
-            "vi": "Tôi cố đi ngủ sớm, 11 giờ, 11 rưỡi, trước nửa đêm, và tôi cố dậy sớm, 6 rưỡi, 7 giờ, trước 7 rưỡi, nhưng không phải lúc nào cũng được."
+            "vi": "Nên tôi cố đi ngủ sớm."
           }
         },
         {
-          "id": "e-sleep-routine-15",
+          "id": "e-sleep-routine-20",
+          "text": "I try to go to bed at eleven o'clock, eleven thirty, before midnight.",
+          "start": 68.53,
+          "end": 72.79,
+          "subs": {
+            "vi": "Tôi cố đi ngủ lúc 11 giờ, 11 rưỡi, trước nửa đêm."
+          }
+        },
+        {
+          "id": "e-sleep-routine-21",
+          "text": "And I try to get up early, at six thirty, seven, before seven thirty.",
+          "start": 73.58,
+          "end": 77.83,
+          "subs": {
+            "vi": "Và tôi cố dậy sớm, lúc 6 rưỡi, 7 giờ, trước 7 rưỡi."
+          }
+        },
+        {
+          "id": "e-sleep-routine-22",
+          "text": "But it doesn't always work.",
+          "start": 78.62,
+          "end": 80.42,
+          "subs": {
+            "vi": "Nhưng không phải lúc nào cũng được."
+          }
+        },
+        {
+          "id": "e-sleep-routine-23",
           "text": "Barbara, Australia.",
-          "start": 77.03,
-          "end": 78.86,
+          "start": 81.21,
+          "end": 83.02,
           "subs": {
             "vi": "Barbara, Australia."
           }
         },
         {
-          "id": "e-sleep-routine-16",
+          "id": "e-sleep-routine-24",
           "text": "So, what time do I usually get up?",
-          "start": 81.21,
-          "end": 83.57,
+          "start": 85.36,
+          "end": 87.77,
           "subs": {
             "vi": "Vậy, tôi thường dậy lúc mấy giờ nhỉ?"
           }
         },
         {
-          "id": "e-sleep-routine-17",
-          "text": "Well, I usually wake up, maybe five or six in the morning, but I don't get up straight away.",
-          "start": 84.67,
-          "end": 90.15,
+          "id": "e-sleep-routine-25",
+          "text": "Well, I usually wake up at maybe five or six in the morning.",
+          "start": 88.87,
+          "end": 92.4,
           "subs": {
-            "vi": "Ừm, tôi thường tỉnh giấc lúc khoảng năm hoặc sáu giờ sáng, nhưng tôi không dậy ngay."
+            "vi": "Ừm, tôi thường tỉnh giấc lúc khoảng năm hoặc sáu giờ sáng."
           }
         },
         {
-          "id": "e-sleep-routine-18",
-          "text": "I stay in bed for a while and get used to the idea that the day is starting, maybe read a book or something, check my phone messages, and I get up at maybe seven thirty, eight.",
-          "start": 90.93,
-          "end": 102.03,
+          "id": "e-sleep-routine-26",
+          "text": "But I don't get up straight away.",
+          "start": 93.19,
+          "end": 95.11,
           "subs": {
-            "vi": "Tôi nằm trên giường một lúc và làm quen với ý nghĩ rằng ngày mới đang bắt đầu, có thể đọc sách hay làm gì đó, xem tin nhắn điện thoại, rồi khoảng bảy rưỡi, tám giờ tôi mới dậy."
+            "vi": "Nhưng tôi không dậy ngay."
           }
         },
         {
-          "id": "e-sleep-routine-19",
-          "text": "If it's a day off, I get up at nine or ten, and in the evening I usually go to bed around ten, eleven, sometimes twelve.",
-          "start": 102.81,
-          "end": 110.5,
+          "id": "e-sleep-routine-27",
+          "text": "I stay in bed for a while and get used to the idea that the day is starting.",
+          "start": 95.9,
+          "end": 100.73,
           "subs": {
-            "vi": "Nếu là ngày nghỉ, tôi dậy lúc chín hoặc mười giờ, còn buổi tối tôi thường đi ngủ khoảng mười, mười một giờ, đôi khi mười hai giờ."
+            "vi": "Tôi nằm trên giường một lúc và làm quen với ý nghĩ rằng ngày mới đang bắt đầu."
           }
         },
         {
-          "id": "e-sleep-routine-20",
+          "id": "e-sleep-routine-28",
+          "text": "Maybe I read a book or something.",
+          "start": 101.52,
+          "end": 103.59,
+          "subs": {
+            "vi": "Có thể tôi đọc sách hay làm gì đó."
+          }
+        },
+        {
+          "id": "e-sleep-routine-29",
+          "text": "I check my phone messages.",
+          "start": 104.37,
+          "end": 106.44,
+          "subs": {
+            "vi": "Tôi xem tin nhắn điện thoại."
+          }
+        },
+        {
+          "id": "e-sleep-routine-30",
+          "text": "And I get up at maybe seven thirty, eight.",
+          "start": 107.23,
+          "end": 109.97,
+          "subs": {
+            "vi": "Và khoảng bảy rưỡi, tám giờ tôi mới dậy."
+          }
+        },
+        {
+          "id": "e-sleep-routine-31",
+          "text": "If it's a day off, I get up at nine or ten.",
+          "start": 110.76,
+          "end": 113.53,
+          "subs": {
+            "vi": "Nếu là ngày nghỉ, tôi dậy lúc chín hoặc mười giờ."
+          }
+        },
+        {
+          "id": "e-sleep-routine-32",
+          "text": "In the evening I usually go to bed around ten, eleven, sometimes twelve.",
+          "start": 114.31,
+          "end": 118.83,
+          "subs": {
+            "vi": "Buổi tối tôi thường đi ngủ khoảng mười, mười một giờ, đôi khi mười hai giờ."
+          }
+        },
+        {
+          "id": "e-sleep-routine-33",
           "text": "Al, England.",
-          "start": 111.29,
-          "end": 112.61,
+          "start": 119.62,
+          "end": 120.92,
           "subs": {
             "vi": "Al, England."
           }
         },
         {
-          "id": "e-sleep-routine-21",
-          "text": "I get up when I want, usually, unless I'm working.",
-          "start": 113.4,
-          "end": 116.65,
+          "id": "e-sleep-routine-34",
+          "text": "I get up when I want, usually.",
+          "start": 121.71,
+          "end": 123.94,
           "subs": {
-            "vi": "Tôi thích dậy lúc nào thì dậy, thường là vậy, trừ khi tôi phải đi làm."
+            "vi": "Tôi thích dậy lúc nào thì dậy, thường là vậy."
           }
         },
         {
-          "id": "e-sleep-routine-22",
-          "text": "If I'm working, I get up about nine, and I go to bed when I feel tired, so that's usually about one or two or three a.m.",
-          "start": 117.43,
-          "end": 125.53,
+          "id": "e-sleep-routine-35",
+          "text": "Unless I'm working.",
+          "start": 124.73,
+          "end": 126.3,
           "subs": {
-            "vi": "Nếu đi làm, tôi dậy khoảng chín giờ, còn tôi đi ngủ khi thấy mệt, nên thường là khoảng một, hai hoặc ba giờ sáng."
+            "vi": "Trừ khi tôi phải đi làm."
           }
         },
         {
-          "id": "e-sleep-routine-23",
+          "id": "e-sleep-routine-36",
+          "text": "If I'm working, I get up about nine.",
+          "start": 127.08,
+          "end": 129.54,
+          "subs": {
+            "vi": "Nếu đi làm, tôi dậy khoảng chín giờ."
+          }
+        },
+        {
+          "id": "e-sleep-routine-37",
+          "text": "I go to bed when I feel tired.",
+          "start": 130.32,
+          "end": 132.49,
+          "subs": {
+            "vi": "Tôi đi ngủ khi thấy mệt."
+          }
+        },
+        {
+          "id": "e-sleep-routine-38",
+          "text": "So that's usually about one or two or three a.m.",
+          "start": 133.28,
+          "end": 136.57,
+          "subs": {
+            "vi": "Nên thường là khoảng một, hai hoặc ba giờ sáng."
+          }
+        },
+        {
+          "id": "e-sleep-routine-39",
           "text": "Akane, Canada.",
-          "start": 126.32,
-          "end": 127.91,
+          "start": 137.36,
+          "end": 138.95,
           "subs": {
             "vi": "Akane, Canada."
           }
         },
         {
-          "id": "e-sleep-routine-24",
+          "id": "e-sleep-routine-40",
           "text": "What time do you usually get up and what time do you usually go to bed?",
-          "start": 130.25,
-          "end": 134.34,
+          "start": 141.29,
+          "end": 145.24,
           "subs": {
             "vi": "Bạn thường dậy lúc mấy giờ và đi ngủ lúc mấy giờ?"
           }
         },
         {
-          "id": "e-sleep-routine-25",
-          "text": "I usually get up in the morning about six thirty, but that's only because I have to go to work.",
-          "start": 135.44,
-          "end": 140.94,
+          "id": "e-sleep-routine-41",
+          "text": "I usually get up in the morning about six thirty.",
+          "start": 146.33,
+          "end": 149.37,
           "subs": {
-            "vi": "Tôi thường dậy vào buổi sáng khoảng sáu rưỡi, nhưng chỉ vì tôi phải đi làm."
+            "vi": "Tôi thường dậy vào buổi sáng khoảng sáu rưỡi."
           }
         },
         {
-          "id": "e-sleep-routine-26",
+          "id": "e-sleep-routine-42",
+          "text": "But that's only because I have to go to work.",
+          "start": 150.15,
+          "end": 152.87,
+          "subs": {
+            "vi": "Nhưng chỉ vì tôi phải đi làm."
+          }
+        },
+        {
+          "id": "e-sleep-routine-43",
           "text": "If I had a choice, I would sleep in because I really hate mornings.",
-          "start": 141.73,
-          "end": 145.84,
+          "start": 153.66,
+          "end": 157.67,
           "subs": {
             "vi": "Nếu được chọn, tôi sẽ ngủ nướng vì tôi thực sự ghét buổi sáng."
           }
         },
         {
-          "id": "e-sleep-routine-27",
-          "text": "I try to go to bed at around ten p.m. so that I can get enough rest to get up in the morning for work, but I'd really rather stay up late, because I'm a night person.",
-          "start": 146.62,
-          "end": 156.83,
+          "id": "e-sleep-routine-44",
+          "text": "I try to go to bed at around ten p.m.",
+          "start": 158.46,
+          "end": 161.44,
           "subs": {
-            "vi": "Tôi cố đi ngủ khoảng mười giờ tối để có đủ sức nghỉ ngơi mà dậy đi làm vào buổi sáng, nhưng thật lòng tôi thà thức khuya hơn, vì tôi là người của ban đêm."
+            "vi": "Tôi cố đi ngủ khoảng mười giờ tối."
           }
         },
         {
-          "id": "e-sleep-routine-28",
+          "id": "e-sleep-routine-45",
+          "text": "That way I can get enough rest to get up in the morning for work.",
+          "start": 162.23,
+          "end": 165.64,
+          "subs": {
+            "vi": "Như vậy tôi có đủ sức nghỉ ngơi để dậy đi làm vào buổi sáng."
+          }
+        },
+        {
+          "id": "e-sleep-routine-46",
+          "text": "But I'd really rather stay up late, because I'm a night person.",
+          "start": 166.43,
+          "end": 170.11,
+          "subs": {
+            "vi": "Nhưng thật lòng tôi thà thức khuya hơn, vì tôi là người của ban đêm."
+          }
+        },
+        {
+          "id": "e-sleep-routine-47",
           "text": "Now a quick review.",
-          "start": 157.62,
-          "end": 159.21,
+          "start": 170.89,
+          "end": 172.43,
           "subs": {
             "vi": "Bây giờ hãy ôn tập nhanh."
           }
         },
         {
-          "id": "e-sleep-routine-29",
+          "id": "e-sleep-routine-48",
           "text": "Question one: who has a lie-in on the weekend?",
-          "start": 161.56,
-          "end": 164.49,
+          "start": 174.78,
+          "end": 177.67,
           "subs": {
             "vi": "Câu hỏi một: ai ngủ nướng vào cuối tuần?"
           }
         },
         {
-          "id": "e-sleep-routine-30",
+          "id": "e-sleep-routine-49",
           "text": "Marion does, and she wakes up at about nine or ten, sometimes eleven.",
-          "start": 165.59,
-          "end": 170.11,
+          "start": 178.77,
+          "end": 183.12,
           "subs": {
             "vi": "Marion, và cô ấy thức dậy khoảng chín hoặc mười giờ, đôi khi mười một giờ."
           }
         },
         {
-          "id": "e-sleep-routine-31",
+          "id": "e-sleep-routine-50",
           "text": "Question two: why does Naomi go to bed so late?",
-          "start": 172.45,
-          "end": 175.84,
+          "start": 185.46,
+          "end": 188.73,
           "subs": {
             "vi": "Câu hỏi hai: tại sao Naomi đi ngủ rất muộn?"
           }
         },
         {
-          "id": "e-sleep-routine-32",
+          "id": "e-sleep-routine-51",
           "text": "because she is a night owl, so she does not go to bed until about three a.m.",
-          "start": 176.94,
-          "end": 181.75,
+          "start": 189.83,
+          "end": 194.47,
           "subs": {
             "vi": "vì cô ấy là cú đêm, nên đến khoảng ba giờ sáng cô ấy mới đi ngủ."
           }
         },
         {
-          "id": "e-sleep-routine-33",
+          "id": "e-sleep-routine-52",
           "text": "Question three: what does Barbara do before she gets up?",
-          "start": 184.1,
-          "end": 187.58,
+          "start": 196.82,
+          "end": 200.06,
           "subs": {
             "vi": "Câu hỏi ba: Barbara làm gì trước khi dậy?"
           }
         },
         {
-          "id": "e-sleep-routine-34",
+          "id": "e-sleep-routine-53",
           "text": "she stays in bed for a while, reads a book or checks her phone, and gets used to the idea that the day is starting.",
-          "start": 188.68,
-          "end": 195.65,
+          "start": 201.16,
+          "end": 208.01,
           "subs": {
             "vi": "cô ấy nằm trên giường một lúc, đọc sách hoặc xem điện thoại, và làm quen với ý nghĩ rằng ngày mới đang bắt đầu."
           }
         },
         {
-          "id": "e-sleep-routine-35",
+          "id": "e-sleep-routine-54",
           "text": "Question four: when does Al go to bed?",
-          "start": 198.0,
-          "end": 200.5,
+          "start": 210.36,
+          "end": 212.79,
           "subs": {
             "vi": "Câu hỏi bốn: Al đi ngủ lúc nào?"
           }
         },
         {
-          "id": "e-sleep-routine-36",
+          "id": "e-sleep-routine-55",
           "text": "when he feels tired, usually about one or two or three a.m.",
-          "start": 201.6,
-          "end": 205.8,
+          "start": 213.88,
+          "end": 217.95,
           "subs": {
             "vi": "khi anh ấy thấy mệt, thường là khoảng một, hai hoặc ba giờ sáng."
           }
         },
         {
-          "id": "e-sleep-routine-37",
+          "id": "e-sleep-routine-56",
           "text": "Question five: why does Akane get up at six thirty?",
-          "start": 208.15,
-          "end": 211.3,
+          "start": 220.29,
+          "end": 223.49,
           "subs": {
             "vi": "Câu hỏi năm: tại sao Akane dậy lúc sáu rưỡi?"
           }
         },
         {
-          "id": "e-sleep-routine-38",
+          "id": "e-sleep-routine-57",
           "text": "only because she has to go to work, but she would rather stay up late.",
-          "start": 212.4,
-          "end": 216.41,
+          "start": 224.59,
+          "end": 228.65,
           "subs": {
             "vi": "chỉ vì cô ấy phải đi làm, nhưng cô ấy thà thức khuya hơn."
           }
@@ -6063,6 +6234,2051 @@
           "meaning": "nghỉ ngơi đủ",
           "ipa": "/ɡet ɪˈnʌf rest/",
           "example": "I go to bed early to get enough rest."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "e-high-school-look",
+      "kind": "static",
+      "title": "E-High-school-look",
+      "langId": "en",
+      "createdAt": 1797437460702,
+      "audioUrl": "lessons/voa/e-high-school-look.mp3",
+      "duration": 325.776,
+      "sentences": [
+        {
+          "id": "e-high-school-look-1",
+          "text": "Ruth, England.",
+          "start": 0.0,
+          "end": 1.71,
+          "subs": {
+            "vi": "Ruth, England."
+          }
+        },
+        {
+          "id": "e-high-school-look-2",
+          "text": "Do I look the same as I did in high school?",
+          "start": 4.06,
+          "end": 6.75,
+          "subs": {
+            "vi": "Tôi có trông giống hồi cấp ba không à?"
+          }
+        },
+        {
+          "id": "e-high-school-look-3",
+          "text": "Definitely not, no!",
+          "start": 7.85,
+          "end": 9.99,
+          "subs": {
+            "vi": "Chắc chắn là không!"
+          }
+        },
+        {
+          "id": "e-high-school-look-4",
+          "text": "For a start, I look a lot older.",
+          "start": 10.78,
+          "end": 13.5,
+          "subs": {
+            "vi": "Trước hết, tôi trông già hơn nhiều."
+          }
+        },
+        {
+          "id": "e-high-school-look-5",
+          "text": "I look the same in that I wore glasses then, and I still wear glasses now.",
+          "start": 14.28,
+          "end": 19.42,
+          "subs": {
+            "vi": "Tôi giống ở chỗ hồi đó tôi đeo kính và bây giờ vẫn đeo kính."
+          }
+        },
+        {
+          "id": "e-high-school-look-6",
+          "text": "But actually, more often than not, I wear my contact lenses now.",
+          "start": 20.21,
+          "end": 25.11,
+          "subs": {
+            "vi": "Nhưng thực ra bây giờ phần lớn thời gian tôi đeo kính áp tròng."
+          }
+        },
+        {
+          "id": "e-high-school-look-7",
+          "text": "And I was smaller in high school.",
+          "start": 25.9,
+          "end": 28.62,
+          "subs": {
+            "vi": "Và hồi cấp ba tôi nhỏ người hơn."
+          }
+        },
+        {
+          "id": "e-high-school-look-8",
+          "text": "I looked probably a lot geekier.",
+          "start": 29.4,
+          "end": 32.19,
+          "subs": {
+            "vi": "Có lẽ trông tôi mọt sách hơn nhiều."
+          }
+        },
+        {
+          "id": "e-high-school-look-9",
+          "text": "And yeah, now I just think I look a lot older, really.",
+          "start": 32.98,
+          "end": 36.88,
+          "subs": {
+            "vi": "Và vâng, bây giờ tôi nghĩ mình trông già hơn nhiều thật."
+          }
+        },
+        {
+          "id": "e-high-school-look-10",
+          "text": "Naomi, Australia.",
+          "start": 37.66,
+          "end": 39.95,
+          "subs": {
+            "vi": "Naomi, Australia."
+          }
+        },
+        {
+          "id": "e-high-school-look-11",
+          "text": "Do I look the same as I did in high school?",
+          "start": 42.29,
+          "end": 44.99,
+          "subs": {
+            "vi": "Tôi có trông giống hồi cấp ba không à?"
+          }
+        },
+        {
+          "id": "e-high-school-look-12",
+          "text": "Actually, yes!",
+          "start": 46.09,
+          "end": 47.92,
+          "subs": {
+            "vi": "Thực ra là có!"
+          }
+        },
+        {
+          "id": "e-high-school-look-13",
+          "text": "I haven't changed a lot.",
+          "start": 48.7,
+          "end": 50.89,
+          "subs": {
+            "vi": "Tôi không thay đổi nhiều."
+          }
+        },
+        {
+          "id": "e-high-school-look-14",
+          "text": "Some people saw me in primary school, and then didn't see me for over ten years.",
+          "start": 51.68,
+          "end": 57.01,
+          "subs": {
+            "vi": "Có vài người thấy tôi hồi tiểu học, rồi hơn mười năm không gặp."
+          }
+        },
+        {
+          "id": "e-high-school-look-15",
+          "text": "When they saw me again, they said, you look exactly the same as you did in primary school.",
+          "start": 57.8,
+          "end": 63.69,
+          "subs": {
+            "vi": "Khi gặp lại, họ nói: bạn trông y hệt hồi tiểu học."
+          }
+        },
+        {
+          "id": "e-high-school-look-16",
+          "text": "Somehow, I don't think I've aged or changed so much.",
+          "start": 64.47,
+          "end": 68.51,
+          "subs": {
+            "vi": "Không hiểu sao, tôi nghĩ mình không già đi hay thay đổi nhiều."
+          }
+        },
+        {
+          "id": "e-high-school-look-17",
+          "text": "Martin, United States.",
+          "start": 69.3,
+          "end": 71.61,
+          "subs": {
+            "vi": "Martin, United States."
+          }
+        },
+        {
+          "id": "e-high-school-look-18",
+          "text": "Do I look the same as I did in high school?",
+          "start": 73.95,
+          "end": 76.65,
+          "subs": {
+            "vi": "Tôi có trông giống hồi cấp ba không à?"
+          }
+        },
+        {
+          "id": "e-high-school-look-19",
+          "text": "Ah, yes, I do.",
+          "start": 77.75,
+          "end": 79.75,
+          "subs": {
+            "vi": "À, có, tôi giống."
+          }
+        },
+        {
+          "id": "e-high-school-look-20",
+          "text": "I'm about the same height as I was, with the same hairstyle.",
+          "start": 80.53,
+          "end": 84.83,
+          "subs": {
+            "vi": "Tôi cao gần bằng hồi đó, và kiểu tóc cũng vậy."
+          }
+        },
+        {
+          "id": "e-high-school-look-21",
+          "text": "Probably gained a little bit of weight, but not too much.",
+          "start": 85.62,
+          "end": 89.4,
+          "subs": {
+            "vi": "Có lẽ tôi tăng cân một chút, nhưng không nhiều."
+          }
+        },
+        {
+          "id": "e-high-school-look-22",
+          "text": "Probably I was in a little better shape too, but still about the same.",
+          "start": 90.18,
+          "end": 95.11,
+          "subs": {
+            "vi": "Có lẽ hồi đó tôi có vóc dáng tốt hơn một chút, nhưng vẫn gần như nhau."
+          }
+        },
+        {
+          "id": "e-high-school-look-23",
+          "text": "The only thing, probably, is a little bit of hair color.",
+          "start": 95.89,
+          "end": 99.84,
+          "subs": {
+            "vi": "Điều khác duy nhất, có lẽ là một chút màu tóc."
+          }
+        },
+        {
+          "id": "e-high-school-look-24",
+          "text": "There's a little grey hair out there, not too much.",
+          "start": 100.62,
+          "end": 104.01,
+          "subs": {
+            "vi": "Có chút tóc bạc, không nhiều lắm."
+          }
+        },
+        {
+          "id": "e-high-school-look-25",
+          "text": "And maybe the eyes, a little bit of wrinkles.",
+          "start": 104.8,
+          "end": 108.12,
+          "subs": {
+            "vi": "Và có thể là đôi mắt, có chút nếp nhăn."
+          }
+        },
+        {
+          "id": "e-high-school-look-26",
+          "text": "But overall, I look the same as I did in high school.",
+          "start": 108.9,
+          "end": 112.89,
+          "subs": {
+            "vi": "Nhưng nhìn chung tôi trông giống hồi cấp ba."
+          }
+        },
+        {
+          "id": "e-high-school-look-27",
+          "text": "Todd, United States.",
+          "start": 113.68,
+          "end": 115.73,
+          "subs": {
+            "vi": "Todd, United States."
+          }
+        },
+        {
+          "id": "e-high-school-look-28",
+          "text": "OK, do I look different than I did in high school?",
+          "start": 118.07,
+          "end": 121.22,
+          "subs": {
+            "vi": "OK, tôi có trông khác hồi cấp ba không à?"
+          }
+        },
+        {
+          "id": "e-high-school-look-29",
+          "text": "Well, a couple of things are different.",
+          "start": 122.32,
+          "end": 125.04,
+          "subs": {
+            "vi": "Ừm, có vài điều khác."
+          }
+        },
+        {
+          "id": "e-high-school-look-30",
+          "text": "For starters, in high school I had braces.",
+          "start": 125.83,
+          "end": 129.22,
+          "subs": {
+            "vi": "Trước hết, hồi cấp ba tôi niềng răng."
+          }
+        },
+        {
+          "id": "e-high-school-look-31",
+          "text": "So when I smiled, you would see metal over my teeth.",
+          "start": 130.0,
+          "end": 133.75,
+          "subs": {
+            "vi": "Nên khi tôi cười, bạn sẽ thấy kim loại trên răng tôi."
+          }
+        },
+        {
+          "id": "e-high-school-look-32",
+          "text": "I hated that.",
+          "start": 134.54,
+          "end": 136.2,
+          "subs": {
+            "vi": "Tôi ghét điều đó."
+          }
+        },
+        {
+          "id": "e-high-school-look-33",
+          "text": "Let's see.",
+          "start": 136.99,
+          "end": 138.36,
+          "subs": {
+            "vi": "Để xem nào."
+          }
+        },
+        {
+          "id": "e-high-school-look-34",
+          "text": "Also in high school, I had really bad acne.",
+          "start": 139.15,
+          "end": 142.8,
+          "subs": {
+            "vi": "Hồi cấp ba tôi cũng bị mụn trứng cá rất nặng."
+          }
+        },
+        {
+          "id": "e-high-school-look-35",
+          "text": "I had pimples all over my face, so my face was red often.",
+          "start": 143.59,
+          "end": 148.28,
+          "subs": {
+            "vi": "Mặt tôi nổi mụn khắp nơi, nên mặt tôi hay bị đỏ."
+          }
+        },
+        {
+          "id": "e-high-school-look-36",
+          "text": "And one year, I'm so embarrassed to say this, but I had a perm.",
+          "start": 149.06,
+          "end": 153.6,
+          "subs": {
+            "vi": "Và có một năm, tôi rất ngại khi nói điều này, nhưng tôi đã uốn tóc."
+          }
+        },
+        {
+          "id": "e-high-school-look-37",
+          "text": "A perm is curly hair, and I looked really, really stupid.",
+          "start": 154.39,
+          "end": 158.67,
+          "subs": {
+            "vi": "Uốn tóc là tóc xoăn, và tôi trông thực sự rất ngốc."
+          }
+        },
+        {
+          "id": "e-high-school-look-38",
+          "text": "But actually, my hair color is still the same, and my weight is about the same.",
+          "start": 159.46,
+          "end": 164.93,
+          "subs": {
+            "vi": "Nhưng thực ra màu tóc tôi vẫn như cũ, và cân nặng cũng gần như vậy."
+          }
+        },
+        {
+          "id": "e-high-school-look-39",
+          "text": "And fortunately for me, I still have all my hair.",
+          "start": 165.72,
+          "end": 169.47,
+          "subs": {
+            "vi": "Và may mắn cho tôi là tôi vẫn còn nguyên tóc."
+          }
+        },
+        {
+          "id": "e-high-school-look-40",
+          "text": "Jeyong, South Korea.",
+          "start": 170.26,
+          "end": 172.47,
+          "subs": {
+            "vi": "Jeyong, South Korea."
+          }
+        },
+        {
+          "id": "e-high-school-look-41",
+          "text": "Do I look the same as I did in high school?",
+          "start": 174.82,
+          "end": 177.51,
+          "subs": {
+            "vi": "Tôi có trông giống hồi cấp ba không à?"
+          }
+        },
+        {
+          "id": "e-high-school-look-42",
+          "text": "No, actually, I changed a lot.",
+          "start": 178.61,
+          "end": 181.54,
+          "subs": {
+            "vi": "Không, thực ra tôi thay đổi nhiều."
+          }
+        },
+        {
+          "id": "e-high-school-look-43",
+          "text": "I went to school in China, and I was there for two years.",
+          "start": 182.33,
+          "end": 186.37,
+          "subs": {
+            "vi": "Tôi đi học ở Trung Quốc, và tôi ở đó hai năm."
+          }
+        },
+        {
+          "id": "e-high-school-look-44",
+          "text": "During those two years, I ate a lot of oily food, and I gained ten kilograms.",
+          "start": 187.16,
+          "end": 193.26,
+          "subs": {
+            "vi": "Trong hai năm đó, tôi ăn nhiều đồ dầu mỡ, và tôi tăng mười ký."
+          }
+        },
+        {
+          "id": "e-high-school-look-45",
+          "text": "That is a big difference from now.",
+          "start": 194.04,
+          "end": 196.59,
+          "subs": {
+            "vi": "Đó là một khác biệt lớn so với bây giờ."
+          }
+        },
+        {
+          "id": "e-high-school-look-46",
+          "text": "During that time, my face was really big.",
+          "start": 197.38,
+          "end": 200.87,
+          "subs": {
+            "vi": "Trong thời gian đó, mặt tôi rất to."
+          }
+        },
+        {
+          "id": "e-high-school-look-47",
+          "text": "My body was very fat, especially my stomach.",
+          "start": 201.65,
+          "end": 205.38,
+          "subs": {
+            "vi": "Người tôi rất mập, nhất là bụng."
+          }
+        },
+        {
+          "id": "e-high-school-look-48",
+          "text": "Now I have lost all that weight again, so I'm very thin now.",
+          "start": 206.17,
+          "end": 210.4,
+          "subs": {
+            "vi": "Bây giờ tôi đã giảm hết số cân đó, nên tôi rất gầy."
+          }
+        },
+        {
+          "id": "e-high-school-look-49",
+          "text": "Akane, Canada.",
+          "start": 211.18,
+          "end": 213.11,
+          "subs": {
+            "vi": "Akane, Canada."
+          }
+        },
+        {
+          "id": "e-high-school-look-50",
+          "text": "Do you look the same as you did in high school?",
+          "start": 215.46,
+          "end": 218.05,
+          "subs": {
+            "vi": "Bạn có trông giống hồi cấp ba không?"
+          }
+        },
+        {
+          "id": "e-high-school-look-51",
+          "text": "Well, I think that I've changed.",
+          "start": 219.15,
+          "end": 221.77,
+          "subs": {
+            "vi": "Ừm, tôi nghĩ là tôi đã thay đổi."
+          }
+        },
+        {
+          "id": "e-high-school-look-52",
+          "text": "A lot of my relatives say that I haven't changed at all.",
+          "start": 222.56,
+          "end": 226.77,
+          "subs": {
+            "vi": "Nhiều người họ hàng nói tôi không thay đổi gì cả."
+          }
+        },
+        {
+          "id": "e-high-school-look-53",
+          "text": "But I think I have, because my face hasn't changed that much, but I wear different clothes.",
+          "start": 227.55,
+          "end": 233.68,
+          "subs": {
+            "vi": "Nhưng tôi nghĩ là có, vì mặt tôi không đổi nhiều, nhưng tôi mặc quần áo khác."
+          }
+        },
+        {
+          "id": "e-high-school-look-54",
+          "text": "Definitely, when I was in high school, I used to wear clothes that were a bit more revealing, and I used to wear heels.",
+          "start": 234.47,
+          "end": 242.2,
+          "subs": {
+            "vi": "Chắc chắn, hồi cấp ba tôi từng mặc quần áo hở hang hơn một chút, và từng đi giày cao gót."
+          }
+        },
+        {
+          "id": "e-high-school-look-55",
+          "text": "I don't do that anymore.",
+          "start": 242.99,
+          "end": 245.37,
+          "subs": {
+            "vi": "Bây giờ tôi không làm vậy nữa."
+          }
+        },
+        {
+          "id": "e-high-school-look-56",
+          "text": "And I'm beginning to get a bit of wrinkles under my eyes.",
+          "start": 246.16,
+          "end": 250.22,
+          "subs": {
+            "vi": "Và tôi bắt đầu có chút nếp nhăn dưới mắt."
+          }
+        },
+        {
+          "id": "e-high-school-look-57",
+          "text": "So I do think that I've changed.",
+          "start": 251.0,
+          "end": 253.8,
+          "subs": {
+            "vi": "Nên tôi thực sự nghĩ là mình đã thay đổi."
+          }
+        },
+        {
+          "id": "e-high-school-look-58",
+          "text": "Now a quick review.",
+          "start": 254.58,
+          "end": 256.48,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "e-high-school-look-59",
+          "text": "Question one: who says they look the same as in high school?",
+          "start": 258.83,
+          "end": 262.39,
+          "subs": {
+            "vi": "Câu hỏi một: ai nói họ trông giống hồi cấp ba?"
+          }
+        },
+        {
+          "id": "e-high-school-look-60",
+          "text": "Naomi, because people say she looks exactly the same as in primary school, and Martin, who has about the same height and the same hairstyle.",
+          "start": 263.49,
+          "end": 272.95,
+          "subs": {
+            "vi": "Naomi, vì mọi người nói cô ấy trông y hệt hồi tiểu học, và Martin, người có chiều cao gần bằng hồi đó và kiểu tóc giống như vậy."
+          }
+        },
+        {
+          "id": "e-high-school-look-61",
+          "text": "Question two: what is different about Ruth now?",
+          "start": 275.3,
+          "end": 278.11,
+          "subs": {
+            "vi": "Câu hỏi hai: Ruth bây giờ khác ở điểm nào?"
+          }
+        },
+        {
+          "id": "e-high-school-look-62",
+          "text": "she looks a lot older, and more often than not she wears contact lenses.",
+          "start": 279.21,
+          "end": 284.3,
+          "subs": {
+            "vi": "cô ấy trông già hơn nhiều, và phần lớn thời gian cô ấy đeo kính áp tròng."
+          }
+        },
+        {
+          "id": "e-high-school-look-63",
+          "text": "Question three: what did Todd have in high school?",
+          "start": 286.65,
+          "end": 289.68,
+          "subs": {
+            "vi": "Câu hỏi ba: hồi cấp ba Todd có những gì?"
+          }
+        },
+        {
+          "id": "e-high-school-look-64",
+          "text": "braces, really bad acne, and a perm.",
+          "start": 290.78,
+          "end": 294.1,
+          "subs": {
+            "vi": "niềng răng, mụn trứng cá rất nặng, và tóc uốn."
+          }
+        },
+        {
+          "id": "e-high-school-look-65",
+          "text": "Question four: why did Jeyong change a lot?",
+          "start": 296.44,
+          "end": 299.5,
+          "subs": {
+            "vi": "Câu hỏi bốn: tại sao Jeyong thay đổi nhiều?"
+          }
+        },
+        {
+          "id": "e-high-school-look-66",
+          "text": "because during two years of school in China, Jeyong ate a lot of oily food and gained ten kilograms.",
+          "start": 300.6,
+          "end": 308.21,
+          "subs": {
+            "vi": "vì trong hai năm đi học ở Trung Quốc, Jeyong ăn nhiều đồ dầu mỡ và tăng mười ký."
+          }
+        },
+        {
+          "id": "e-high-school-look-67",
+          "text": "Question five: what does Akane say about her relatives and her clothes?",
+          "start": 310.56,
+          "end": 314.84,
+          "subs": {
+            "vi": "Câu hỏi năm: Akane nói gì về họ hàng và quần áo của mình?"
+          }
+        },
+        {
+          "id": "e-high-school-look-68",
+          "text": "her relatives say she has not changed, but she thinks she has, because she wears different clothes and has a bit of wrinkles under her eyes.",
+          "start": 315.93,
+          "end": 324.99,
+          "subs": {
+            "vi": "họ hàng nói cô ấy không thay đổi, nhưng cô ấy nghĩ là có, vì cô ấy mặc quần áo khác và có chút nếp nhăn dưới mắt."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "REDO-S1",
+      "vocab": [
+        {
+          "word": "high school",
+          "meaning": "trường cấp ba",
+          "ipa": "/ˈhaɪ skuːl/",
+          "example": "I wore glasses in high school."
+        },
+        {
+          "word": "primary school",
+          "meaning": "trường tiểu học (Anh, Úc)",
+          "ipa": "/ˈpraɪ.mer.i skuːl/",
+          "example": "I knew him in primary school."
+        },
+        {
+          "word": "look older",
+          "meaning": "trông già hơn",
+          "ipa": "/lʊk ˈoʊl.dɚ/",
+          "example": "I look a lot older now."
+        },
+        {
+          "word": "the same height",
+          "meaning": "cùng chiều cao",
+          "ipa": "/ðə seɪm haɪt/",
+          "example": "I'm about the same height as before."
+        },
+        {
+          "word": "change a lot",
+          "meaning": "thay đổi nhiều",
+          "ipa": "/tʃeɪndʒ ə lɑːt/",
+          "example": "I haven't changed a lot."
+        },
+        {
+          "word": "for starters",
+          "meaning": "trước hết, để bắt đầu",
+          "star": true,
+          "ipa": "/fɚ ˈstɑːr.t̬ɚz/",
+          "example": "For starters, I look a lot older."
+        },
+        {
+          "word": "more often than not",
+          "meaning": "thường thì, phần lớn thời gian",
+          "star": true,
+          "ipa": "/mɔːr ˈɔː.fən ðæn nɑːt/",
+          "example": "More often than not, I wear contact lenses."
+        },
+        {
+          "word": "contact lenses",
+          "meaning": "kính áp tròng",
+          "ipa": "/ˈkɑːn.tækt ˈlen.zɪz/",
+          "example": "I wear contact lenses now."
+        },
+        {
+          "word": "geeky",
+          "meaning": "trông mọt sách, lập dị",
+          "star": true,
+          "ipa": "/ˈɡiː.ki/",
+          "example": "I looked really geeky in high school."
+        },
+        {
+          "word": "braces",
+          "meaning": "niềng răng",
+          "ipa": "/ˈbreɪ.sɪz/",
+          "example": "I had braces on my teeth."
+        },
+        {
+          "word": "acne",
+          "meaning": "mụn trứng cá",
+          "ipa": "/ˈæk.ni/",
+          "example": "I had really bad acne."
+        },
+        {
+          "word": "perm",
+          "meaning": "tóc uốn",
+          "ipa": "/pɝːm/",
+          "example": "I had a perm for one year."
+        },
+        {
+          "word": "wrinkles",
+          "meaning": "nếp nhăn",
+          "ipa": "/ˈrɪŋ.kəlz/",
+          "example": "I have a few wrinkles under my eyes."
+        },
+        {
+          "word": "grey hair",
+          "meaning": "tóc bạc",
+          "ipa": "/ɡreɪ her/",
+          "example": "I have a little grey hair."
+        },
+        {
+          "word": "gain weight",
+          "meaning": "tăng cân",
+          "ipa": "/ɡeɪn weɪt/",
+          "example": "I gained a little weight."
+        },
+        {
+          "word": "lose weight",
+          "meaning": "giảm cân",
+          "ipa": "/luːz weɪt/",
+          "example": "He lost a lot of weight."
+        },
+        {
+          "word": "be in better shape",
+          "meaning": "có vóc dáng, thể lực tốt hơn",
+          "star": true,
+          "ipa": "/bi ɪn ˈbet̬.ɚ ʃeɪp/",
+          "example": "I was in better shape then."
+        },
+        {
+          "word": "revealing clothes",
+          "meaning": "quần áo hở hang",
+          "ipa": "/rɪˈviː.lɪŋ kloʊðz/",
+          "example": "I don't wear revealing clothes anymore."
+        },
+        {
+          "word": "used to ...",
+          "meaning": "trước đây thường ...",
+          "ipa": "/juːst tuː/",
+          "example": "I used to wear heels."
+        },
+        {
+          "word": "fortunately for me",
+          "meaning": "may mắn cho tôi là",
+          "star": true,
+          "ipa": "/ˈfɔːr.tʃən.ət.li fɔːr miː/",
+          "example": "Fortunately for me, I still have all my hair."
+        },
+        {
+          "word": "a bit of ...",
+          "meaning": "một chút ...",
+          "ipa": "/ə bɪt əv/",
+          "example": "I have a bit of grey hair."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "e-hang-out",
+      "kind": "static",
+      "title": "E-Hang-out",
+      "langId": "en",
+      "createdAt": 1797437603706,
+      "audioUrl": "lessons/voa/e-hang-out.mp3",
+      "duration": 231.312,
+      "sentences": [
+        {
+          "id": "e-hang-out-1",
+          "text": "Jeyong, Korea.",
+          "start": 0.0,
+          "end": 1.59,
+          "subs": {
+            "vi": "Jeyong, Korea."
+          }
+        },
+        {
+          "id": "e-hang-out-2",
+          "text": "I'm a student abroad in Japan, and I go back to Korea during summer break.",
+          "start": 2.38,
+          "end": 6.97,
+          "subs": {
+            "vi": "Tôi là sinh viên du học ở Nhật, và tôi về Hàn Quốc trong kỳ nghỉ hè."
+          }
+        },
+        {
+          "id": "e-hang-out-3",
+          "text": "During my free time, I usually spend a lot of time with my older sister.",
+          "start": 7.75,
+          "end": 12.34,
+          "subs": {
+            "vi": "Trong thời gian rảnh, tôi thường dành nhiều thời gian bên chị gái."
+          }
+        },
+        {
+          "id": "e-hang-out-4",
+          "text": "I feel comfortable talking to her because she cares for me very much.",
+          "start": 13.13,
+          "end": 17.27,
+          "subs": {
+            "vi": "Tôi thấy thoải mái khi nói chuyện với chị vì chị rất quan tâm đến tôi."
+          }
+        },
+        {
+          "id": "e-hang-out-5",
+          "text": "She gives me advice on what university life should be like.",
+          "start": 18.05,
+          "end": 21.51,
+          "subs": {
+            "vi": "Chị cho tôi lời khuyên về việc cuộc sống đại học nên như thế nào."
+          }
+        },
+        {
+          "id": "e-hang-out-6",
+          "text": "We go shopping together, hang out, eat food, and go to movies together, and so on.",
+          "start": 22.3,
+          "end": 27.35,
+          "subs": {
+            "vi": "Chúng tôi cùng đi mua sắm, đi chơi, ăn uống, đi xem phim cùng nhau, và còn nhiều thứ khác nữa."
+          }
+        },
+        {
+          "id": "e-hang-out-7",
+          "text": "Joel, United States.",
+          "start": 28.13,
+          "end": 29.87,
+          "subs": {
+            "vi": "Joel, United States."
+          }
+        },
+        {
+          "id": "e-hang-out-8",
+          "text": "Well, I used to hang out with my friends all the time.",
+          "start": 30.65,
+          "end": 33.76,
+          "subs": {
+            "vi": "Ừm, trước đây tôi lúc nào cũng đi chơi với bạn bè."
+          }
+        },
+        {
+          "id": "e-hang-out-9",
+          "text": "We'd go out on the weekends, and maybe go to a bar for a drink or something.",
+          "start": 34.54,
+          "end": 39.06,
+          "subs": {
+            "vi": "Cuối tuần chúng tôi hay đi chơi, có khi đi quán bar uống chút gì đó."
+          }
+        },
+        {
+          "id": "e-hang-out-10",
+          "text": "But I'm married and I have a son now, so I usually hang out with my family.",
+          "start": 39.85,
+          "end": 44.37,
+          "subs": {
+            "vi": "Nhưng giờ tôi đã có vợ và có con trai, nên tôi thường dành thời gian với gia đình."
+          }
+        },
+        {
+          "id": "e-hang-out-11",
+          "text": "I don't really go out much at all anymore.",
+          "start": 45.15,
+          "end": 47.66,
+          "subs": {
+            "vi": "Tôi thực sự không còn đi chơi nhiều nữa."
+          }
+        },
+        {
+          "id": "e-hang-out-12",
+          "text": "I'm happier just staying home and playing with my kid.",
+          "start": 48.44,
+          "end": 51.66,
+          "subs": {
+            "vi": "Tôi vui hơn khi chỉ ở nhà và chơi với con."
+          }
+        },
+        {
+          "id": "e-hang-out-13",
+          "text": "Lucinda, New Zealand.",
+          "start": 52.45,
+          "end": 54.16,
+          "subs": {
+            "vi": "Lucinda, New Zealand."
+          }
+        },
+        {
+          "id": "e-hang-out-14",
+          "text": "In my free time, I usually hang out with my boyfriend.",
+          "start": 54.95,
+          "end": 58.48,
+          "subs": {
+            "vi": "Trong thời gian rảnh, tôi thường đi chơi với bạn trai."
+          }
+        },
+        {
+          "id": "e-hang-out-15",
+          "text": "At the moment, we've got NBA League Pass on Sky TV.",
+          "start": 59.27,
+          "end": 62.85,
+          "subs": {
+            "vi": "Hiện tại, chúng tôi đang có gói NBA League Pass trên Sky TV."
+          }
+        },
+        {
+          "id": "e-hang-out-16",
+          "text": "We've just been watching the last two games, and that's about it.",
+          "start": 63.64,
+          "end": 67.1,
+          "subs": {
+            "vi": "Chúng tôi vừa xem hai trận gần nhất, và chỉ vậy thôi."
+          }
+        },
+        {
+          "id": "e-hang-out-17",
+          "text": "All I really do in my free time is watch TV.",
+          "start": 67.89,
+          "end": 71.06,
+          "subs": {
+            "vi": "Việc duy nhất tôi thực sự làm trong thời gian rảnh là xem TV."
+          }
+        },
+        {
+          "id": "e-hang-out-18",
+          "text": "Martin, United States.",
+          "start": 71.85,
+          "end": 73.65,
+          "subs": {
+            "vi": "Martin, United States."
+          }
+        },
+        {
+          "id": "e-hang-out-19",
+          "text": "Well, when I have free time, the person I usually hang out with would have to be my girlfriend.",
+          "start": 74.44,
+          "end": 79.82,
+          "subs": {
+            "vi": "Ừm, khi có thời gian rảnh, người tôi thường đi chơi cùng chắc chắn là bạn gái tôi."
+          }
+        },
+        {
+          "id": "e-hang-out-20",
+          "text": "We share a common interest and like to spend time with each other.",
+          "start": 80.61,
+          "end": 84.36,
+          "subs": {
+            "vi": "Chúng tôi có chung sở thích và thích dành thời gian bên nhau."
+          }
+        },
+        {
+          "id": "e-hang-out-21",
+          "text": "We just go out, walk around, see movies, or just chat and have coffee or dinner together.",
+          "start": 85.15,
+          "end": 90.41,
+          "subs": {
+            "vi": "Chúng tôi chỉ đi chơi, đi dạo, xem phim, hoặc trò chuyện và uống cà phê hay ăn tối cùng nhau."
+          }
+        },
+        {
+          "id": "e-hang-out-22",
+          "text": "But normally I'm very busy these days.",
+          "start": 91.19,
+          "end": 93.91,
+          "subs": {
+            "vi": "Nhưng dạo này tôi thường rất bận."
+          }
+        },
+        {
+          "id": "e-hang-out-23",
+          "text": "I don't have that much free time.",
+          "start": 94.7,
+          "end": 96.82,
+          "subs": {
+            "vi": "Tôi không có nhiều thời gian rảnh lắm."
+          }
+        },
+        {
+          "id": "e-hang-out-24",
+          "text": "Ruth, England.",
+          "start": 97.6,
+          "end": 98.98,
+          "subs": {
+            "vi": "Ruth, England."
+          }
+        },
+        {
+          "id": "e-hang-out-25",
+          "text": "Who do I hang out with?",
+          "start": 101.33,
+          "end": 102.87,
+          "subs": {
+            "vi": "Tôi đi chơi với ai à?"
+          }
+        },
+        {
+          "id": "e-hang-out-26",
+          "text": "Well, I think that depends on the situation and on the day.",
+          "start": 103.97,
+          "end": 107.6,
+          "subs": {
+            "vi": "Ừm, tôi nghĩ điều đó tùy tình huống và tùy ngày."
+          }
+        },
+        {
+          "id": "e-hang-out-27",
+          "text": "When I'm at work, at lunchtime I hang out with my workmates.",
+          "start": 108.38,
+          "end": 111.92,
+          "subs": {
+            "vi": "Khi đi làm, vào giờ ăn trưa tôi đi chơi với đồng nghiệp."
+          }
+        },
+        {
+          "id": "e-hang-out-28",
+          "text": "But in the evenings and at the weekends, I hang around with my best friend and with my other friends.",
+          "start": 112.7,
+          "end": 118.33,
+          "subs": {
+            "vi": "Nhưng vào buổi tối và cuối tuần, tôi đi chơi với bạn thân và với những người bạn khác."
+          }
+        },
+        {
+          "id": "e-hang-out-29",
+          "text": "And often I also hang around with my parents.",
+          "start": 119.11,
+          "end": 122.0,
+          "subs": {
+            "vi": "Và tôi cũng thường đi chơi với bố mẹ."
+          }
+        },
+        {
+          "id": "e-hang-out-30",
+          "text": "I really like spending time with them.",
+          "start": 122.79,
+          "end": 125.0,
+          "subs": {
+            "vi": "Tôi thực sự thích dành thời gian bên họ."
+          }
+        },
+        {
+          "id": "e-hang-out-31",
+          "text": "I don't usually hang around with anybody from school because I'm not really in touch with them anymore.",
+          "start": 125.79,
+          "end": 131.55,
+          "subs": {
+            "vi": "Tôi thường không đi chơi với ai từ thời đi học vì tôi không còn liên lạc với họ nữa."
+          }
+        },
+        {
+          "id": "e-hang-out-32",
+          "text": "But I do like to spend time with my parents.",
+          "start": 132.34,
+          "end": 134.91,
+          "subs": {
+            "vi": "Nhưng tôi thích dành thời gian với bố mẹ."
+          }
+        },
+        {
+          "id": "e-hang-out-33",
+          "text": "Tom, England.",
+          "start": 135.7,
+          "end": 137.05,
+          "subs": {
+            "vi": "Tom, England."
+          }
+        },
+        {
+          "id": "e-hang-out-34",
+          "text": "I came here a month ago, and I don't speak the language.",
+          "start": 137.84,
+          "end": 141.08,
+          "subs": {
+            "vi": "Tôi đến đây một tháng trước, và tôi không nói được ngôn ngữ ở đây."
+          }
+        },
+        {
+          "id": "e-hang-out-35",
+          "text": "I don't really know anybody, so in my free time I stay home.",
+          "start": 141.87,
+          "end": 145.74,
+          "subs": {
+            "vi": "Tôi không thực sự quen ai, nên trong thời gian rảnh tôi ở nhà."
+          }
+        },
+        {
+          "id": "e-hang-out-36",
+          "text": "There's the radio on the internet.",
+          "start": 146.53,
+          "end": 148.62,
+          "subs": {
+            "vi": "Có đài phát thanh trên mạng."
+          }
+        },
+        {
+          "id": "e-hang-out-37",
+          "text": "That keeps me company.",
+          "start": 149.41,
+          "end": 151.09,
+          "subs": {
+            "vi": "Nó làm bạn với tôi."
+          }
+        },
+        {
+          "id": "e-hang-out-38",
+          "text": "I've learned how to cook some simple food to stop myself from getting too hungry.",
+          "start": 151.88,
+          "end": 156.25,
+          "subs": {
+            "vi": "Tôi đã học cách nấu vài món đơn giản để không bị đói quá."
+          }
+        },
+        {
+          "id": "e-hang-out-39",
+          "text": "But in terms of who I hang out with, I might say hello to the lady in the supermarket, but no one really.",
+          "start": 157.04,
+          "end": 163.19,
+          "subs": {
+            "vi": "Nhưng nói về chuyện tôi đi chơi với ai, có lẽ tôi chỉ chào cô bán hàng ở siêu thị, ngoài ra thì không ai cả."
+          }
+        },
+        {
+          "id": "e-hang-out-40",
+          "text": "Now a quick review.",
+          "start": 163.98,
+          "end": 165.59,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "e-hang-out-41",
+          "text": "Question one: why does Jeyong feel comfortable talking to the older sister?",
+          "start": 167.94,
+          "end": 172.79,
+          "subs": {
+            "vi": "Câu hỏi một: tại sao Jeyong thấy thoải mái khi nói chuyện với chị gái?"
+          }
+        },
+        {
+          "id": "e-hang-out-42",
+          "text": "because the older sister cares very much and gives advice about university life.",
+          "start": 173.89,
+          "end": 179.04,
+          "subs": {
+            "vi": "vì chị rất quan tâm và cho lời khuyên về cuộc sống đại học."
+          }
+        },
+        {
+          "id": "e-hang-out-43",
+          "text": "Question two: why does Joel stay home more now?",
+          "start": 181.38,
+          "end": 184.77,
+          "subs": {
+            "vi": "Câu hỏi hai: tại sao bây giờ Joel ở nhà nhiều hơn?"
+          }
+        },
+        {
+          "id": "e-hang-out-44",
+          "text": "because he is married and has a son, and he is happier playing with his kid.",
+          "start": 185.87,
+          "end": 190.08,
+          "subs": {
+            "vi": "vì anh ấy đã có vợ và có con trai, và anh ấy vui hơn khi chơi với con."
+          }
+        },
+        {
+          "id": "e-hang-out-45",
+          "text": "Question three: who do Lucinda and Martin hang out with, and what do they do?",
+          "start": 192.42,
+          "end": 197.23,
+          "subs": {
+            "vi": "Câu hỏi ba: Lucinda và Martin đi chơi với ai, và họ làm gì?"
+          }
+        },
+        {
+          "id": "e-hang-out-46",
+          "text": "Lucinda hangs out with her boyfriend and watches TV, and Martin hangs out with his girlfriend, but he is very busy these days.",
+          "start": 198.33,
+          "end": 206.11,
+          "subs": {
+            "vi": "Lucinda đi chơi với bạn trai và xem TV, còn Martin đi chơi với bạn gái, nhưng dạo này anh ấy rất bận."
+          }
+        },
+        {
+          "id": "e-hang-out-47",
+          "text": "Question four: who does Ruth hang out with?",
+          "start": 208.46,
+          "end": 211.25,
+          "subs": {
+            "vi": "Câu hỏi bốn: Ruth đi chơi với ai?"
+          }
+        },
+        {
+          "id": "e-hang-out-48",
+          "text": "her workmates at lunchtime, her best friend and other friends in the evenings and at the weekends, and her parents.",
+          "start": 212.35,
+          "end": 218.28,
+          "subs": {
+            "vi": "đồng nghiệp vào giờ ăn trưa, bạn thân và bạn bè khác vào buổi tối và cuối tuần, và bố mẹ cô ấy."
+          }
+        },
+        {
+          "id": "e-hang-out-49",
+          "text": "Question five: why does Tom stay home in his free time?",
+          "start": 220.63,
+          "end": 224.43,
+          "subs": {
+            "vi": "Câu hỏi năm: tại sao Tom ở nhà trong thời gian rảnh?"
+          }
+        },
+        {
+          "id": "e-hang-out-50",
+          "text": "because he came a month ago, he does not speak the language, and he does not know anybody.",
+          "start": 225.53,
+          "end": 230.53,
+          "subs": {
+            "vi": "vì anh ấy mới đến một tháng, không nói được ngôn ngữ ở đây, và không quen ai."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "REDO-S1",
+      "vocab": [
+        {
+          "word": "hang out with ...",
+          "meaning": "đi chơi, dành thời gian với ...",
+          "star": true,
+          "ipa": "/hæŋ aʊt wɪð/",
+          "example": "I hang out with my friends on Sunday."
+        },
+        {
+          "word": "hang around with ...",
+          "meaning": "tụ tập, đi chơi cùng ...",
+          "star": true,
+          "ipa": "/hæŋ əˈraʊnd wɪð/",
+          "example": "She hangs around with her parents."
+        },
+        {
+          "word": "free time",
+          "meaning": "thời gian rảnh",
+          "ipa": "/friː taɪm/",
+          "example": "I read in my free time."
+        },
+        {
+          "word": "spend time with ...",
+          "meaning": "dành thời gian với ...",
+          "ipa": "/spend taɪm wɪð/",
+          "example": "I like to spend time with my family."
+        },
+        {
+          "word": "older sister",
+          "meaning": "chị gái",
+          "ipa": "/ˈoʊl.dɚ ˈsɪs.tɚ/",
+          "example": "My older sister gives me advice."
+        },
+        {
+          "word": "feel comfortable",
+          "meaning": "thấy thoải mái",
+          "ipa": "/fiːl ˈkʌm.fɚ.t̬ə.bəl/",
+          "example": "I feel comfortable talking to her."
+        },
+        {
+          "word": "care for ...",
+          "meaning": "quan tâm, chăm sóc ...",
+          "ipa": "/ker fɔːr/",
+          "example": "She cares for me very much."
+        },
+        {
+          "word": "give advice",
+          "meaning": "cho lời khuyên",
+          "ipa": "/ɡɪv ədˈvaɪs/",
+          "example": "My sister gives me good advice."
+        },
+        {
+          "word": "go shopping",
+          "meaning": "đi mua sắm",
+          "ipa": "/ɡoʊ ˈʃɑː.pɪŋ/",
+          "example": "We go shopping together."
+        },
+        {
+          "word": "... and so on",
+          "meaning": "... và vân vân",
+          "ipa": "/ənd soʊ ɑːn/",
+          "example": "We eat, shop, and so on."
+        },
+        {
+          "word": "used to ...",
+          "meaning": "trước đây thường ...",
+          "star": true,
+          "ipa": "/juːst tuː/",
+          "example": "I used to go out every weekend."
+        },
+        {
+          "word": "go out",
+          "meaning": "ra ngoài chơi",
+          "ipa": "/ɡoʊ aʊt/",
+          "example": "I don't go out much anymore."
+        },
+        {
+          "word": "common interest",
+          "meaning": "sở thích chung",
+          "ipa": "/ˈkɑː.mən ˈɪn.trɪst/",
+          "example": "We share a common interest."
+        },
+        {
+          "word": "walk around",
+          "meaning": "đi dạo",
+          "ipa": "/wɔːk əˈraʊnd/",
+          "example": "We walk around the city."
+        },
+        {
+          "word": "be busy",
+          "meaning": "bận rộn",
+          "ipa": "/bi ˈbɪz.i/",
+          "example": "I am very busy these days."
+        },
+        {
+          "word": "that's about it",
+          "meaning": "chỉ vậy thôi",
+          "star": true,
+          "ipa": "/ðæts əˈbaʊt ɪt/",
+          "example": "We watch TV, and that's about it."
+        },
+        {
+          "word": "workmates",
+          "meaning": "đồng nghiệp",
+          "ipa": "/ˈwɝːk.meɪts/",
+          "example": "I have lunch with my workmates."
+        },
+        {
+          "word": "be in touch with ...",
+          "meaning": "giữ liên lạc với ...",
+          "star": true,
+          "ipa": "/bi ɪn tʌtʃ wɪð/",
+          "example": "I'm not in touch with my old classmates."
+        },
+        {
+          "word": "in terms of ...",
+          "meaning": "về mặt ..., nói về ...",
+          "ipa": "/ɪn tɝːmz əv/",
+          "example": "In terms of food, I like simple dishes."
+        },
+        {
+          "word": "keep ... company",
+          "meaning": "làm bạn với ..., ở cạnh cho đỡ buồn",
+          "star": true,
+          "ipa": "/kiːp ˈkʌm.pə.ni/",
+          "example": "The radio keeps me company."
+        },
+        {
+          "word": "say hello to ...",
+          "meaning": "chào ...",
+          "ipa": "/seɪ həˈloʊ tuː/",
+          "example": "I say hello to my neighbor."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "e-hometown",
+      "kind": "static",
+      "title": "E-Hometown",
+      "langId": "en",
+      "createdAt": 1797437833915,
+      "audioUrl": "lessons/voa/e-hometown.mp3",
+      "duration": 255.552,
+      "sentences": [
+        {
+          "id": "e-hometown-1",
+          "text": "Akane, Canada.",
+          "start": 0.0,
+          "end": 1.59,
+          "subs": {
+            "vi": "Akane, Canada."
+          }
+        },
+        {
+          "id": "e-hometown-2",
+          "text": "What is good about your hometown?",
+          "start": 3.94,
+          "end": 6.13,
+          "subs": {
+            "vi": "Điều gì tốt ở quê hương bạn?"
+          }
+        },
+        {
+          "id": "e-hometown-3",
+          "text": "One good thing about my hometown, Toronto, is that it's a very multicultural city.",
+          "start": 7.23,
+          "end": 12.78,
+          "subs": {
+            "vi": "Một điều tốt ở quê tôi, Toronto, là đó là một thành phố rất đa văn hóa."
+          }
+        },
+        {
+          "id": "e-hometown-4",
+          "text": "That means there are many different people from many different countries all over the world.",
+          "start": 13.56,
+          "end": 18.39,
+          "subs": {
+            "vi": "Nghĩa là có nhiều người khác nhau đến từ nhiều quốc gia trên khắp thế giới."
+          }
+        },
+        {
+          "id": "e-hometown-5",
+          "text": "So I really enjoy going out and eating different kinds of food from different places.",
+          "start": 19.18,
+          "end": 24.25,
+          "subs": {
+            "vi": "Nên tôi rất thích ra ngoài và ăn các loại đồ ăn khác nhau từ nhiều nơi."
+          }
+        },
+        {
+          "id": "e-hometown-6",
+          "text": "You can have Thai food, Indian food, Chinese food, French food, Italian food, Portuguese food.",
+          "start": 25.04,
+          "end": 31.45,
+          "subs": {
+            "vi": "Bạn có thể ăn đồ Thái, Ấn Độ, Trung Quốc, Pháp, Ý, Bồ Đào Nha."
+          }
+        },
+        {
+          "id": "e-hometown-7",
+          "text": "All kinds of food.",
+          "start": 32.24,
+          "end": 33.83,
+          "subs": {
+            "vi": "Đủ mọi loại đồ ăn."
+          }
+        },
+        {
+          "id": "e-hometown-8",
+          "text": "And I really, really enjoy that part of my city.",
+          "start": 34.61,
+          "end": 37.93,
+          "subs": {
+            "vi": "Và tôi thực sự rất thích phần đó của thành phố mình."
+          }
+        },
+        {
+          "id": "e-hometown-9",
+          "text": "Barbara, Australia.",
+          "start": 38.72,
+          "end": 40.55,
+          "subs": {
+            "vi": "Barbara, Australia."
+          }
+        },
+        {
+          "id": "e-hometown-10",
+          "text": "One good thing about my hometown?",
+          "start": 42.9,
+          "end": 45.23,
+          "subs": {
+            "vi": "Một điều tốt ở quê tôi à?"
+          }
+        },
+        {
+          "id": "e-hometown-11",
+          "text": "Well, my hometown is Perth, in Western Australia.",
+          "start": 46.33,
+          "end": 49.67,
+          "subs": {
+            "vi": "Ừm, quê tôi là Perth, ở Tây Úc."
+          }
+        },
+        {
+          "id": "e-hometown-12",
+          "text": "The best thing about my hometown is that it's got a lot of parks and gardens and wide open spaces.",
+          "start": 50.46,
+          "end": 56.85,
+          "subs": {
+            "vi": "Điều tuyệt nhất ở quê tôi là có nhiều công viên, vườn hoa và những không gian rộng mở."
+          }
+        },
+        {
+          "id": "e-hometown-13",
+          "text": "We've got a beautiful river and the great outdoors.",
+          "start": 57.63,
+          "end": 60.81,
+          "subs": {
+            "vi": "Chúng tôi có một con sông đẹp và thiên nhiên ngoài trời tuyệt vời."
+          }
+        },
+        {
+          "id": "e-hometown-14",
+          "text": "That's the best thing.",
+          "start": 61.6,
+          "end": 63.11,
+          "subs": {
+            "vi": "Đó là điều tuyệt nhất."
+          }
+        },
+        {
+          "id": "e-hometown-15",
+          "text": "You can really enjoy fresh air and sunshine.",
+          "start": 63.9,
+          "end": 66.64,
+          "subs": {
+            "vi": "Bạn có thể tận hưởng không khí trong lành và ánh nắng."
+          }
+        },
+        {
+          "id": "e-hometown-16",
+          "text": "Mark, America.",
+          "start": 67.43,
+          "end": 69.02,
+          "subs": {
+            "vi": "Mark, America."
+          }
+        },
+        {
+          "id": "e-hometown-17",
+          "text": "My hometown is Birmingham, Alabama, in America.",
+          "start": 69.81,
+          "end": 73.32,
+          "subs": {
+            "vi": "Quê tôi là Birmingham, Alabama, ở Mỹ."
+          }
+        },
+        {
+          "id": "e-hometown-18",
+          "text": "I guess the good thing about Birmingham is that it's a very friendly place.",
+          "start": 74.1,
+          "end": 78.31,
+          "subs": {
+            "vi": "Tôi nghĩ điều tốt ở Birmingham là đây là một nơi rất thân thiện."
+          }
+        },
+        {
+          "id": "e-hometown-19",
+          "text": "The South has a reputation for being friendly, and it's true.",
+          "start": 79.09,
+          "end": 82.85,
+          "subs": {
+            "vi": "Miền Nam nổi tiếng là thân thiện, và điều đó đúng."
+          }
+        },
+        {
+          "id": "e-hometown-20",
+          "text": "When you're there, people are generally very nice to you.",
+          "start": 83.63,
+          "end": 86.85,
+          "subs": {
+            "vi": "Khi bạn ở đó, mọi người nhìn chung rất tử tế với bạn."
+          }
+        },
+        {
+          "id": "e-hometown-21",
+          "text": "Pretty much anywhere you go, even complete strangers will be nice to you.",
+          "start": 87.64,
+          "end": 92.06,
+          "subs": {
+            "vi": "Gần như bất cứ nơi đâu bạn đến, ngay cả người lạ hoàn toàn cũng sẽ tử tế với bạn."
+          }
+        },
+        {
+          "id": "e-hometown-22",
+          "text": "And we have a unique accent in Alabama.",
+          "start": 92.85,
+          "end": 95.42,
+          "subs": {
+            "vi": "Và chúng tôi có giọng nói rất riêng ở Alabama."
+          }
+        },
+        {
+          "id": "e-hometown-23",
+          "text": "I don't normally talk that way, but it's usually interesting for other English speakers to hear.",
+          "start": 96.21,
+          "end": 101.47,
+          "subs": {
+            "vi": "Bình thường tôi không nói kiểu đó, nhưng người nói tiếng Anh khác thường thấy nghe rất thú vị."
+          }
+        },
+        {
+          "id": "e-hometown-24",
+          "text": "Jeannie, America.",
+          "start": 102.26,
+          "end": 103.99,
+          "subs": {
+            "vi": "Jeannie, America."
+          }
+        },
+        {
+          "id": "e-hometown-25",
+          "text": "OK, so I'm from Philadelphia.",
+          "start": 104.78,
+          "end": 107.21,
+          "subs": {
+            "vi": "OK, tôi đến từ Philadelphia."
+          }
+        },
+        {
+          "id": "e-hometown-26",
+          "text": "I think the best thing about my hometown is the food.",
+          "start": 108.0,
+          "end": 111.22,
+          "subs": {
+            "vi": "Tôi nghĩ điều tuyệt nhất ở quê tôi là đồ ăn."
+          }
+        },
+        {
+          "id": "e-hometown-27",
+          "text": "Philadelphia is famous for the Philly cheesesteak, and also for soft pretzels.",
+          "start": 112.01,
+          "end": 116.91,
+          "subs": {
+            "vi": "Philadelphia nổi tiếng với món Philly cheesesteak, và cả bánh pretzel mềm."
+          }
+        },
+        {
+          "id": "e-hometown-28",
+          "text": "Usually people like to put spicy mustard on them.",
+          "start": 117.69,
+          "end": 120.89,
+          "subs": {
+            "vi": "Mọi người thường thích phết mù tạt cay lên đó."
+          }
+        },
+        {
+          "id": "e-hometown-29",
+          "text": "It's a very good treat in the summer with Italian ice.",
+          "start": 121.68,
+          "end": 124.88,
+          "subs": {
+            "vi": "Đó là một món ngon tuyệt vào mùa hè, ăn cùng kem đá kiểu Ý."
+          }
+        },
+        {
+          "id": "e-hometown-30",
+          "text": "Naomi, Australia.",
+          "start": 125.66,
+          "end": 127.54,
+          "subs": {
+            "vi": "Naomi, Australia."
+          }
+        },
+        {
+          "id": "e-hometown-31",
+          "text": "My hometown is a very small town called Maleny, on the Sunshine Coast.",
+          "start": 128.33,
+          "end": 133.04,
+          "subs": {
+            "vi": "Quê tôi là một thị trấn rất nhỏ tên là Maleny, ở Sunshine Coast."
+          }
+        },
+        {
+          "id": "e-hometown-32",
+          "text": "It's located on one part of the Great Dividing Range of Australia.",
+          "start": 133.83,
+          "end": 138.34,
+          "subs": {
+            "vi": "Nó nằm trên một phần của dãy Great Dividing Range của nước Úc."
+          }
+        },
+        {
+          "id": "e-hometown-33",
+          "text": "So it's quite a highly elevated mountain village.",
+          "start": 139.13,
+          "end": 141.99,
+          "subs": {
+            "vi": "Nên đó là một ngôi làng trên núi khá cao."
+          }
+        },
+        {
+          "id": "e-hometown-34",
+          "text": "It has beautiful views of the Sunshine Coast, all the way down to the beach.",
+          "start": 142.78,
+          "end": 147.35,
+          "subs": {
+            "vi": "Nơi đây có cảnh đẹp nhìn ra Sunshine Coast, trải dài xuống tận bãi biển."
+          }
+        },
+        {
+          "id": "e-hometown-35",
+          "text": "And it's got a really nice sense of community, being such a small town.",
+          "start": 148.13,
+          "end": 152.31,
+          "subs": {
+            "vi": "Và có tinh thần cộng đồng rất tốt, vì là một thị trấn nhỏ như vậy."
+          }
+        },
+        {
+          "id": "e-hometown-36",
+          "text": "Ruth, England.",
+          "start": 153.1,
+          "end": 154.5,
+          "subs": {
+            "vi": "Ruth, England."
+          }
+        },
+        {
+          "id": "e-hometown-37",
+          "text": "What's good?",
+          "start": 156.85,
+          "end": 158.15,
+          "subs": {
+            "vi": "Điều gì tốt à?"
+          }
+        },
+        {
+          "id": "e-hometown-38",
+          "text": "Well, there are many good things, really.",
+          "start": 159.25,
+          "end": 161.6,
+          "subs": {
+            "vi": "Ừm, thực ra có nhiều điều tốt."
+          }
+        },
+        {
+          "id": "e-hometown-39",
+          "text": "I really like the people in my hometown.",
+          "start": 162.39,
+          "end": 164.94,
+          "subs": {
+            "vi": "Tôi thực sự thích những người ở quê tôi."
+          }
+        },
+        {
+          "id": "e-hometown-40",
+          "text": "I also like the fact that if you go shopping, everything is really quite cheap.",
+          "start": 165.73,
+          "end": 170.44,
+          "subs": {
+            "vi": "Tôi cũng thích việc đi mua sắm thì mọi thứ khá rẻ."
+          }
+        },
+        {
+          "id": "e-hometown-41",
+          "text": "And I can get to town really easily from my house.",
+          "start": 171.22,
+          "end": 174.71,
+          "subs": {
+            "vi": "Và tôi có thể vào trung tâm thị trấn rất dễ dàng từ nhà."
+          }
+        },
+        {
+          "id": "e-hometown-42",
+          "text": "They are all really good things.",
+          "start": 175.5,
+          "end": 177.52,
+          "subs": {
+            "vi": "Tất cả đều là những điều thực sự tốt."
+          }
+        },
+        {
+          "id": "e-hometown-43",
+          "text": "On the other hand, sometimes it's a little bit difficult.",
+          "start": 178.31,
+          "end": 181.74,
+          "subs": {
+            "vi": "Mặt khác, đôi khi cũng hơi khó khăn."
+          }
+        },
+        {
+          "id": "e-hometown-44",
+          "text": "There's really not that much to do, except for that.",
+          "start": 182.53,
+          "end": 185.73,
+          "subs": {
+            "vi": "Thực sự không có nhiều thứ để làm, ngoài những điều đó."
+          }
+        },
+        {
+          "id": "e-hometown-45",
+          "text": "The cost and everything is really good.",
+          "start": 186.52,
+          "end": 189.14,
+          "subs": {
+            "vi": "Chi phí và mọi thứ đều rất tốt."
+          }
+        },
+        {
+          "id": "e-hometown-46",
+          "text": "Now a quick review.",
+          "start": 189.92,
+          "end": 191.51,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "e-hometown-47",
+          "text": "Question one: why does Akane enjoy her hometown?",
+          "start": 193.86,
+          "end": 197.06,
+          "subs": {
+            "vi": "Câu hỏi một: tại sao Akane thích quê hương của mình?"
+          }
+        },
+        {
+          "id": "e-hometown-48",
+          "text": "because Toronto is a multicultural city, so she can eat food from many different countries.",
+          "start": 198.16,
+          "end": 204.0,
+          "subs": {
+            "vi": "vì Toronto là thành phố đa văn hóa, nên cô ấy có thể ăn đồ ăn từ nhiều quốc gia khác nhau."
+          }
+        },
+        {
+          "id": "e-hometown-49",
+          "text": "Question two: what does Barbara like about Perth, and what does Naomi like about Maleny?",
+          "start": 206.34,
+          "end": 211.2,
+          "subs": {
+            "vi": "Câu hỏi hai: Barbara thích gì ở Perth, và Naomi thích gì ở Maleny?"
+          }
+        },
+        {
+          "id": "e-hometown-50",
+          "text": "Barbara likes the parks, the river, the fresh air and the sunshine, and Naomi likes the beautiful views and the sense of community.",
+          "start": 212.3,
+          "end": 220.32,
+          "subs": {
+            "vi": "Barbara thích công viên, con sông, không khí trong lành và ánh nắng, còn Naomi thích cảnh đẹp và tinh thần cộng đồng."
+          }
+        },
+        {
+          "id": "e-hometown-51",
+          "text": "Question three: what is the South famous for, according to Mark?",
+          "start": 222.67,
+          "end": 226.22,
+          "subs": {
+            "vi": "Câu hỏi ba: theo Mark, miền Nam nổi tiếng về điều gì?"
+          }
+        },
+        {
+          "id": "e-hometown-52",
+          "text": "it has a reputation for being friendly, and even complete strangers are nice to you.",
+          "start": 227.32,
+          "end": 232.56,
+          "subs": {
+            "vi": "nổi tiếng thân thiện, và ngay cả người lạ hoàn toàn cũng tử tế với bạn."
+          }
+        },
+        {
+          "id": "e-hometown-53",
+          "text": "Question four: what is Philadelphia famous for?",
+          "start": 234.91,
+          "end": 237.94,
+          "subs": {
+            "vi": "Câu hỏi bốn: Philadelphia nổi tiếng về điều gì?"
+          }
+        },
+        {
+          "id": "e-hometown-54",
+          "text": "the Philly cheesesteak and soft pretzels with spicy mustard.",
+          "start": 239.04,
+          "end": 242.84,
+          "subs": {
+            "vi": "món Philly cheesesteak và bánh pretzel mềm với mù tạt cay."
+          }
+        },
+        {
+          "id": "e-hometown-55",
+          "text": "Question five: what is the problem in Ruth's hometown?",
+          "start": 245.18,
+          "end": 248.45,
+          "subs": {
+            "vi": "Câu hỏi năm: vấn đề ở quê của Ruth là gì?"
+          }
+        },
+        {
+          "id": "e-hometown-56",
+          "text": "there's not much to do, even though everything is cheap and she can get to town easily.",
+          "start": 249.55,
+          "end": 254.77,
+          "subs": {
+            "vi": "không có nhiều thứ để làm, dù mọi thứ rẻ và cô ấy vào trung tâm thị trấn dễ dàng."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "FAM - Editor",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "REDO-S1",
+      "vocab": [
+        {
+          "word": "hometown",
+          "meaning": "quê hương",
+          "ipa": "/ˈhoʊm.taʊn/",
+          "example": "My hometown is small."
+        },
+        {
+          "word": "multicultural",
+          "meaning": "đa văn hóa",
+          "ipa": "/ˌmʌl.tiˈkʌl.tʃɚ.əl/",
+          "example": "Toronto is a multicultural city."
+        },
+        {
+          "word": "all over the world",
+          "meaning": "khắp thế giới",
+          "ipa": "/ɔːl ˈoʊ.vɚ ðə wɝːld/",
+          "example": "People come from all over the world."
+        },
+        {
+          "word": "different kinds of food",
+          "meaning": "nhiều loại đồ ăn khác nhau",
+          "ipa": "/ˈdɪf.ɚ.ənt kaɪndz əv fuːd/",
+          "example": "I like different kinds of food."
+        },
+        {
+          "word": "go out",
+          "meaning": "ra ngoài chơi, đi ăn ngoài",
+          "ipa": "/ɡoʊ aʊt/",
+          "example": "We go out on Friday night."
+        },
+        {
+          "word": "wide open spaces",
+          "meaning": "không gian rộng mở",
+          "ipa": "/waɪd ˈoʊ.pən ˈspeɪ.sɪz/",
+          "example": "The park has wide open spaces."
+        },
+        {
+          "word": "the great outdoors",
+          "meaning": "thiên nhiên ngoài trời",
+          "star": true,
+          "ipa": "/ðə ɡreɪt ˌaʊtˈdɔːrz/",
+          "example": "I love the great outdoors."
+        },
+        {
+          "word": "fresh air",
+          "meaning": "không khí trong lành",
+          "ipa": "/freʃ er/",
+          "example": "You can enjoy fresh air here."
+        },
+        {
+          "word": "friendly",
+          "meaning": "thân thiện",
+          "ipa": "/ˈfrend.li/",
+          "example": "People here are very friendly."
+        },
+        {
+          "word": "have a reputation for ...",
+          "meaning": "nổi tiếng là ...",
+          "star": true,
+          "ipa": "/hæv ə ˌrep.jəˈteɪ.ʃən fɔːr/",
+          "example": "The city has a reputation for being friendly."
+        },
+        {
+          "word": "complete strangers",
+          "meaning": "người lạ hoàn toàn",
+          "star": true,
+          "ipa": "/kəmˈpliːt ˈstreɪn.dʒɚz/",
+          "example": "Even complete strangers say hello."
+        },
+        {
+          "word": "unique accent",
+          "meaning": "giọng nói đặc trưng",
+          "ipa": "/juːˈniːk ˈæk.sent/",
+          "example": "He has a unique accent."
+        },
+        {
+          "word": "be famous for ...",
+          "meaning": "nổi tiếng về ...",
+          "star": true,
+          "ipa": "/bi ˈfeɪ.məs fɔːr/",
+          "example": "Philadelphia is famous for its food."
+        },
+        {
+          "word": "treat",
+          "meaning": "món ngon, đồ để thưởng cho mình",
+          "ipa": "/triːt/",
+          "example": "Ice cream is a good treat in summer."
+        },
+        {
+          "word": "small town",
+          "meaning": "thị trấn nhỏ",
+          "ipa": "/smɔːl taʊn/",
+          "example": "I grew up in a small town."
+        },
+        {
+          "word": "sense of community",
+          "meaning": "tinh thần cộng đồng",
+          "star": true,
+          "ipa": "/sens əv kəˈmjuː.nə.ti/",
+          "example": "A small town has a strong sense of community."
+        },
+        {
+          "word": "be located on ...",
+          "meaning": "nằm ở ...",
+          "ipa": "/bi ˈloʊ.keɪ.t̬ɪd ɑːn/",
+          "example": "The town is located on a hill."
+        },
+        {
+          "word": "mountain village",
+          "meaning": "làng trên núi",
+          "ipa": "/ˈmaʊn.tən ˈvɪl.ɪdʒ/",
+          "example": "She lives in a mountain village."
+        },
+        {
+          "word": "beautiful views",
+          "meaning": "cảnh đẹp",
+          "ipa": "/ˈbjuː.t̬ə.fəl vjuːz/",
+          "example": "The hill has beautiful views."
+        },
+        {
+          "word": "quite cheap",
+          "meaning": "khá rẻ",
+          "ipa": "/kwaɪt tʃiːp/",
+          "example": "Shopping here is quite cheap."
+        },
+        {
+          "word": "on the other hand",
+          "meaning": "mặt khác",
+          "star": true,
+          "ipa": "/ɑːn ði ˈʌð.ɚ hænd/",
+          "example": "On the other hand, there is not much to do."
+        },
+        {
+          "word": "there's not much to do",
+          "meaning": "không có nhiều thứ để làm",
+          "ipa": "/ðerz nɑːt mʌtʃ tuː duː/",
+          "example": "There is not much to do here."
         },
         {
           "word": "review",
