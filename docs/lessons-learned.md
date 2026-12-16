@@ -626,3 +626,11 @@ Cách làm và các bẫy gặp phải:
 - **Nguyên nhân tìm được:** nhạc là một `Audio` riêng, bị `pause()` mỗi khi `playing` thành false và `play()` lại khi true. Cuối bài, sự kiện `pause` của bài đến TRƯỚC `ended`, nên nhạc bị dừng giữa hai bài (đo trong Chrome: 1 sự kiện pause nhạc mỗi lần chuyển bài). Khi màn hình tắt, `play()` không do chạm của nhạc có thể bị từ chối, nhạc im tới lần chuyển bài sau; việc dừng/bật lại nhạc và `playbackState` nhảy sang "paused" giữa hai bài cũng có thể làm iPhone treo trang (chưa kiểm chứng trên iPhone, đây là suy luận).
 - **Sửa (`Listen.tsx`):** (1) nhạc chờ 400 ms sau khi bài dừng rồi mới dừng, và chỉ dừng nếu bài thật sự đứng yên; (2) cờ `musicHold` đặt khi bài kết thúc và bài kế/lặp sắp tự chạy: nhạc không dừng, `playbackState` không nhảy sang paused, tự nhả sau 6 s nếu bài kế không bắt đầu; (3) mở lại màn hình (`visibilitychange`) mà nhạc đang dừng khi bài đang chạy thì phát lại nhạc.
 - **Đã kiểm tra:** Chrome, danh sách A2, bật nhạc, nhảy tới cuối bài 2 lần: số sự kiện pause của nhạc = 0 (trước khi sửa: 1 mỗi lần chuyển bài), nhạc luôn chạy. Pause tay vẫn dừng nhạc (sau 0,4 s). Chưa thử trên iPhone thật.
+
+## Từ vựng đánh dấu `*` tự thành yêu thích (2026-12-16)
+
+- Yêu cầu: trong file nạp, dòng từ vựng bắt đầu bằng `*` (vd `* routine | /ruːˈtiːn/ | thói quen`) thì khi vào app từ đó tự được gắn sao ở tab Từ vựng.
+- Cách làm: `process_lesson.py` đọc `*` đầu ô từ (không tính `**đậm**`) và ghi `"star": true` vào vocab; app (`parseVocab`, `parseVocabText`, `formatVocab`) giữ cờ này, ô sửa của admin hiện lại `* từ`.
+- Gắn sao chỉ MỘT lần mỗi từ: danh sách đã gắn lưu ở `fam.favorites.seeded` (tách khỏi favorites để không đổi định dạng sao lưu). Nếu không, từ bị bỏ sao sẽ tự quay lại mỗi lần mở app.
+- Bài đã nạp trước đó không có `star`; muốn đánh dấu phải nạp lại hoặc thêm `"star": true` vào JSON.
+- Effect trong `Home.tsx` thêm 1 cảnh báo oxlint `set-state-in-effect` (đồng bộ từ catalog vào localStorage, chấp nhận).

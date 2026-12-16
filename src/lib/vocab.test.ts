@@ -16,6 +16,25 @@ describe('parseVocab', () => {
   })
 })
 
+describe('starred words', () => {
+  it('reads a leading * as a favourite, but not **bold**, and writes it back', () => {
+    const r = parseVocabText('* hello - xin chào\n*book\tsách\n**bold** - đậm')
+    expect(r).toEqual({
+      ok: true,
+      value: [
+        { word: 'hello', meaning: 'xin chào', star: true },
+        { word: 'book', meaning: 'sách', star: true },
+        { word: '**bold**', meaning: 'đậm' },
+      ],
+    })
+    if (r.ok) expect(formatVocab(r.value).split('\n')[0]).toBe('* hello - xin chào')
+  })
+  it('accepts star: true and rejects anything else', () => {
+    expect(parseVocab([{ word: 'a', meaning: 'b', star: true }])).toEqual({ ok: true, value: [{ word: 'a', meaning: 'b', star: true }] })
+    expect(parseVocab([{ word: 'a', meaning: 'b', star: 'yes' }]).ok).toBe(false)
+  })
+})
+
 describe('parseVocabText', () => {
   it('reads one word per line with several separators and skips blank lines', () => {
     const r = parseVocabText('hello - xin chào\n\nwell-known | nổi tiếng\r\nbook\tsách\nrun = chạy\nnote – ghi chú')

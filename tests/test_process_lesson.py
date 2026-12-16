@@ -1593,6 +1593,15 @@ class SetFolderTests(AudioFixture):
             self.assertEqual((code, result["ok"]), (1, False))
         self.assertEqual(self.catalog_path.read_bytes(), before)
 
+    def test_a_star_before_a_word_marks_a_favourite(self):
+        vocab, _ = pl.parse_vocab_lines(["* hello | | xin chào", "**bold** | | đậm", "book | | sách"])
+        self.assertEqual(vocab[0], {"word": "hello", "meaning": "xin chào", "star": True})
+        self.assertNotIn("star", vocab[1])
+        self.assertNotIn("star", vocab[2])
+        base = exported()
+        self.assertEqual(pl.validate_lesson({**base, "vocab": vocab}), [])
+        self.assertNotEqual(pl.validate_lesson({**base, "vocab": [{"word": "a", "meaning": "b", "star": "x"}]}), [])
+
     def test_a_lesson_vocab_is_validated(self):
         base = exported()
         self.assertEqual(pl.validate_lesson({**base, "vocab": [{"word": "hello", "meaning": "xin chào"}]}), [])

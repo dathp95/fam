@@ -1,4 +1,4 @@
-import { useCallback, useMemo, useState, type FormEvent, type ReactNode } from 'react'
+import { useCallback, useEffect, useMemo, useState, type FormEvent, type ReactNode } from 'react'
 import { useKept } from '../hooks/useKept.ts'
 import { useLang } from '../hooks/useLang.ts'
 import { useCachedAudio } from '../hooks/useCachedAudio.ts'
@@ -22,7 +22,7 @@ import { matchesQuery } from '../lib/search.ts'
 import { Words } from './Words.tsx'
 import { Achievements } from './Achievements.tsx'
 import { loadVocabRead } from '../lib/vocabRead.ts'
-import { favoritesFirst, loadFavorites, saveFavorites, toggleFolder, toggleLesson, toggleWord, type Favorites } from '../lib/favorites.ts'
+import { favoritesFirst, loadFavorites, loadSeeded, saveFavorites, saveSeeded, seedStarred, toggleFolder, toggleLesson, toggleWord, type Favorites } from '../lib/favorites.ts'
 import { BackIcon, BookIcon, DownloadIcon, ChevronIcon, FavoriteIcon, InfoIcon, InProgressIcon, LinkIcon, SettingsIcon, SortIcon, SearchIcon, VisibilityIcon, XIcon, CheckAllIcon, CheckIcon, HeadphonesIcon, HistoryIcon, ListChecksIcon, LockIcon, MenuIcon, PencilIcon, TrophyIcon, UnlockIcon } from './icons.tsx'
 
 interface Props {
@@ -127,6 +127,17 @@ export function Home({
     const open = openList
     return new Map(listFolders(open, catalog?.folders ?? []).map((f) => [f.name, lessonsInFolder(open, f.name).map((l) => assetUrl(l.audioUrl))]))
   }, [catalog, openList])
+  // Words a lesson marked with "*" are starred once, the first time the lesson is open to this learner.
+  useEffect(() => {
+    const starred = openList.flatMap((l) => l.vocab?.filter((v) => v.star).map((v) => v.word) ?? [])
+    if (starred.length === 0) return
+    const seeded = loadSeeded()
+    const result = seedStarred(loadFavorites(), starred, seeded)
+    if (result.seeded === seeded) return
+    saveFavorites(result.favorites)
+    saveSeeded(result.seeded)
+    setFavorites(result.favorites)
+  }, [openList])
   const [wanted, setWanted] = useState<string[]>([]) // files asked for during this visit (they stay stored afterwards)
   const downloads = useDownloads(wanted)
   useOfflineMusic(wanted.length > 0 && downloads.status === 'done') // the music follows the lessons; tracks already stored are skipped

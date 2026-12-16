@@ -74,6 +74,8 @@ export interface VocabItem {
   ipa?: string
   /** An example sentence. */
   example?: string
+  /** Marked with "*" when the lesson was loaded: the word is starred for the learner the first time it is seen. */
+  star?: boolean
 }
 
 export type Lesson = SampleLesson | MediaLesson | StaticLesson

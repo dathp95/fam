@@ -598,7 +598,12 @@ def parse_vocab_lines(lines: list[str]) -> tuple[list[dict[str, str]], list[str]
         if len(cells) < 3 or not cells[0] or not cells[2]:
             notes.append(f'Bỏ qua dòng từ vựng thiếu cột: "{raw[:40]}".')
             continue
-        item = {"word": cells[0][:80], "meaning": cells[2][:200]}
+        starred = re.match(r"^\*(?!\*)\s*(.+)$", cells[0])  # "* word": favourite (but not **bold**)
+        if starred:
+            cells[0] = starred.group(1).strip()
+        item: dict[str, Any] = {"word": cells[0][:80], "meaning": cells[2][:200]}
+        if starred:
+            item["star"] = True
         if cells[1]:
             item["ipa"] = cells[1][:60]
         if len(cells) > 3 and cells[3]:
@@ -701,6 +706,8 @@ def validate_lesson(lesson: dict[str, Any], levels: tuple[str, ...] = DEFAULT_LE
                 meaning = item.get("meaning") if isinstance(item, dict) else None
                 if not _text(word) or len(word.strip()) > 80 or not _text(meaning) or len(meaning.strip()) > 200:
                     errors.append(f'từ vựng {n} cần "word" (tối đa 80 ký tự) và "meaning" (tối đa 200 ký tự).')
+                if isinstance(item, dict) and "star" in item and item["star"] is not True:
+                    errors.append(f'từ vựng {n}: "star" chỉ có thể là true.')
                 for key, limit in (("ipa", 60), ("example", 300)):
                     extra = item.get(key) if isinstance(item, dict) else None
                     if isinstance(item, dict) and key in item and (not _text(extra) or len(extra.strip()) > limit):
