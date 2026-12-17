@@ -11363,6 +11363,554 @@
           "example": "I sat under a big tree."
         }
       ]
+    },
+    {
+      "id": "redo-1-1-daily-life-q-and-a",
+      "kind": "static",
+      "title": "Redo 1.1 - Daily Life Q and A",
+      "langId": "en",
+      "createdAt": 1797520339891,
+      "audioUrl": "lessons/voa/redo-1-1-daily-life-q-and-a.mp3",
+      "duration": 209.064,
+      "sentences": [
+        {
+          "id": "redo-1-1-daily-life-q-and-a-1",
+          "text": "What do you usually do in the evening after work?",
+          "start": 0.0,
+          "end": 3.41,
+          "subs": {
+            "vi": "Bạn thường làm gì vào buổi tối sau giờ làm?"
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-2",
+          "text": "More often than not, I cook dinner with my wife after work, and then I wash the dishes and relax for a while.",
+          "start": 4.51,
+          "end": 10.88,
+          "subs": {
+            "vi": "Thường thì sau giờ làm, tôi nấu bữa tối với vợ, rồi rửa bát và nghỉ ngơi một lát."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-3",
+          "text": "After that, I try to get some studying done, but it doesn't always work.",
+          "start": 11.67,
+          "end": 15.68,
+          "subs": {
+            "vi": "Sau đó, tôi cố gắng học một chút, nhưng không phải lúc nào cũng được."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-4",
+          "text": "Today, for example, I got home at about six and helped my wife with dinner, and afterwards I cleaned the kitchen.",
+          "start": 16.47,
+          "end": 22.64,
+          "subs": {
+            "vi": "Ví dụ hôm nay, tôi về đến nhà lúc khoảng sáu giờ và giúp vợ nấu bữa tối, rồi sau đó tôi dọn bếp."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-5",
+          "text": "It's nice, because we share the housework, and it makes our daily life so much easier.",
+          "start": 23.43,
+          "end": 28.07,
+          "subs": {
+            "vi": "Thật dễ chịu, vì chúng tôi chia sẻ việc nhà, và nó làm cuộc sống hằng ngày dễ hơn rất nhiều."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-6",
+          "text": "Do you prefer to study in the morning or in the evening?",
+          "start": 29.79,
+          "end": 33.45,
+          "subs": {
+            "vi": "Bạn thích học vào buổi sáng hay buổi tối hơn?"
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-7",
+          "text": "I'm definitely a morning person, so I prefer studying in the morning.",
+          "start": 34.54,
+          "end": 38.77,
+          "subs": {
+            "vi": "Tôi chắc chắn là người của buổi sáng, nên tôi thích học vào buổi sáng hơn."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-8",
+          "text": "For example, when I was a kid, I often got up early and studied before school.",
+          "start": 39.56,
+          "end": 43.94,
+          "subs": {
+            "vi": "Ví dụ, hồi còn nhỏ, tôi thường dậy sớm và học trước khi đến trường."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-9",
+          "text": "These days, it depends on how tired I am, but I try to stick to my routine.",
+          "start": 44.72,
+          "end": 49.1,
+          "subs": {
+            "vi": "Dạo này, còn tùy tôi mệt thế nào, nhưng tôi cố giữ đúng thói quen của mình."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-10",
+          "text": "It helps me stay focused for the rest of the day.",
+          "start": 49.88,
+          "end": 52.79,
+          "subs": {
+            "vi": "Nó giúp tôi tập trung trong suốt phần còn lại của ngày."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-11",
+          "text": "Do you like cooking?",
+          "start": 54.52,
+          "end": 56.47,
+          "subs": {
+            "vi": "Bạn có thích nấu ăn không?"
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-12",
+          "text": "I like cooking a lot, but I'm not great.",
+          "start": 57.57,
+          "end": 60.43,
+          "subs": {
+            "vi": "Tôi rất thích nấu ăn, nhưng tôi nấu không giỏi."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-13",
+          "text": "Sometimes I help my wife prepare dinner.",
+          "start": 61.21,
+          "end": 63.91,
+          "subs": {
+            "vi": "Thỉnh thoảng tôi giúp vợ chuẩn bị bữa tối."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-14",
+          "text": "Last time, I grilled some chicken, and let's just say, it wasn't great.",
+          "start": 64.69,
+          "end": 68.49,
+          "subs": {
+            "vi": "Lần trước, tôi nướng một ít thịt gà, và nói thế này nhé, nó không ngon lắm."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-15",
+          "text": "So I watched a few videos on YouTube, and the next time it came out much better, which made me feel a lot more confident.",
+          "start": 69.28,
+          "end": 75.7,
+          "subs": {
+            "vi": "Nên tôi xem vài video trên YouTube, và lần sau nó ra tốt hơn nhiều, điều đó làm tôi tự tin hơn hẳn."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-16",
+          "text": "Do you think people cook less today than in the past?",
+          "start": 77.42,
+          "end": 81.02,
+          "subs": {
+            "vi": "Bạn có nghĩ ngày nay mọi người nấu ăn ít hơn trước đây không?"
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-17",
+          "text": "I think people cook less today than in the past, because there are more restaurants and street food stalls.",
+          "start": 82.12,
+          "end": 87.89,
+          "subs": {
+            "vi": "Tôi nghĩ ngày nay mọi người nấu ăn ít hơn trước đây, vì có nhiều nhà hàng và quán ăn vỉa hè hơn."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-18",
+          "text": "For example, many younger people prefer eating out because they feel exhausted after a long, busy day.",
+          "start": 88.68,
+          "end": 94.61,
+          "subs": {
+            "vi": "Ví dụ, nhiều người trẻ thích ăn ngoài vì họ thấy kiệt sức sau một ngày dài và bận rộn."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-19",
+          "text": "Plus, it's a great way to hang out with friends or colleagues.",
+          "start": 95.4,
+          "end": 98.69,
+          "subs": {
+            "vi": "Hơn nữa, đó là cách tuyệt vời để đi chơi với bạn bè hoặc đồng nghiệp."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-20",
+          "text": "On the other hand, some older people still prefer cooking at home, because it feels cozy and makes the house feel warmer.",
+          "start": 99.48,
+          "end": 105.99,
+          "subs": {
+            "vi": "Mặt khác, một số người lớn tuổi vẫn thích nấu ăn ở nhà, vì nó ấm cúng và làm ngôi nhà cảm thấy ấm áp hơn."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-21",
+          "text": "By and large, I believe people cook less these days, although it depends on their lifestyle and personal preference.",
+          "start": 106.78,
+          "end": 113.14,
+          "subs": {
+            "vi": "Nhìn chung, tôi tin ngày nay mọi người nấu ăn ít đi, dù điều đó còn tùy lối sống và sở thích cá nhân của họ."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-22",
+          "text": "What's your favorite Vietnamese dish?",
+          "start": 114.87,
+          "end": 117.83,
+          "subs": {
+            "vi": "Món Việt Nam yêu thích của bạn là gì?"
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-23",
+          "text": "My favorite dish is pho, which is famous for its rich, flavorful broth.",
+          "start": 118.92,
+          "end": 123.44,
+          "subs": {
+            "vi": "Món yêu thích của tôi là phở, nổi tiếng với nước dùng đậm đà, thơm ngon."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-24",
+          "text": "For example, I had a bowl of pho yesterday, and the broth was slightly sweet and the beef was really tender.",
+          "start": 124.23,
+          "end": 129.88,
+          "subs": {
+            "vi": "Ví dụ, hôm qua tôi ăn một tô phở, nước dùng hơi ngọt và thịt bò rất mềm."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-25",
+          "text": "It made me feel warm and comforted.",
+          "start": 130.66,
+          "end": 133.12,
+          "subs": {
+            "vi": "Nó làm tôi cảm thấy ấm áp và dễ chịu."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-26",
+          "text": "Please try it.",
+          "start": 133.9,
+          "end": 135.3,
+          "subs": {
+            "vi": "Hãy thử nhé."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-27",
+          "text": "I recommend it.",
+          "start": 136.09,
+          "end": 137.56,
+          "subs": {
+            "vi": "Tôi khuyên bạn đấy."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-28",
+          "text": "Now a quick review.",
+          "start": 138.34,
+          "end": 140.1,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-29",
+          "text": "Question one: what does the man usually do after work, and what happens with his studying?",
+          "start": 141.82,
+          "end": 147.3,
+          "subs": {
+            "vi": "Câu hỏi một: người đàn ông thường làm gì sau giờ làm, và việc học của anh ấy thế nào?"
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-30",
+          "text": "he cooks dinner with his wife, washes the dishes and relaxes, and he tries to study, but it does not always work.",
+          "start": 148.4,
+          "end": 154.55,
+          "subs": {
+            "vi": "anh ấy nấu bữa tối với vợ, rửa bát và nghỉ ngơi, và anh ấy cố gắng học, nhưng không phải lúc nào cũng được."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-31",
+          "text": "Question two: when does the man prefer to study, and why?",
+          "start": 156.28,
+          "end": 159.98,
+          "subs": {
+            "vi": "Câu hỏi hai: người đàn ông thích học vào lúc nào, và vì sao?"
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-32",
+          "text": "he prefers the morning, because he is a morning person.",
+          "start": 161.08,
+          "end": 164.18,
+          "subs": {
+            "vi": "anh ấy thích buổi sáng, vì anh ấy là người của buổi sáng."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-33",
+          "text": "Question three: what happened when the man grilled chicken, and what did he do?",
+          "start": 165.9,
+          "end": 170.54,
+          "subs": {
+            "vi": "Câu hỏi ba: chuyện gì xảy ra khi người đàn ông nướng thịt gà, và anh ấy đã làm gì?"
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-34",
+          "text": "the chicken was not great, so he watched a few videos on YouTube, and the next time it came out much better.",
+          "start": 171.64,
+          "end": 177.36,
+          "subs": {
+            "vi": "thịt gà không ngon lắm, nên anh ấy xem vài video trên YouTube, và lần sau nó ra tốt hơn nhiều."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-35",
+          "text": "Question four: why does the man think people cook less today, and why do some older people still cook at home?",
+          "start": 179.08,
+          "end": 185.69,
+          "subs": {
+            "vi": "Câu hỏi bốn: vì sao người đàn ông nghĩ ngày nay mọi người nấu ăn ít hơn, và vì sao một số người lớn tuổi vẫn nấu ăn ở nhà?"
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-36",
+          "text": "he thinks there are more restaurants and street food stalls, and younger people feel exhausted, but older people find home cooking cozy and warm.",
+          "start": 186.79,
+          "end": 194.69,
+          "subs": {
+            "vi": "anh ấy nghĩ có nhiều nhà hàng và quán ăn vỉa hè hơn, và người trẻ thấy kiệt sức, nhưng người lớn tuổi thấy nấu ăn ở nhà ấm cúng và ấm áp."
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-37",
+          "text": "Question five: what is the man's favorite dish famous for, and what does he say at the end?",
+          "start": 196.41,
+          "end": 202.2,
+          "subs": {
+            "vi": "Câu hỏi năm: món yêu thích của người đàn ông nổi tiếng nhờ điều gì, và anh ấy nói gì ở cuối?"
+          }
+        },
+        {
+          "id": "redo-1-1-daily-life-q-and-a-38",
+          "text": "pho is famous for its rich, flavorful broth, and he says please try it, he recommends it.",
+          "start": 203.3,
+          "end": 208.28,
+          "subs": {
+            "vi": "phở nổi tiếng nhờ nước dùng đậm đà, thơm ngon, và anh ấy nói hãy thử nhé, anh ấy khuyên dùng."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "REDO SELF",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "housework",
+          "meaning": "việc nhà",
+          "ipa": "/ˈhaʊs.wɝːk/",
+          "example": "We share the housework."
+        },
+        {
+          "word": "routine",
+          "meaning": "thói quen, nếp sinh hoạt đều đặn",
+          "ipa": "/ruːˈtiːn/",
+          "example": "I try to stick to my routine."
+        },
+        {
+          "word": "focused",
+          "meaning": "tập trung",
+          "ipa": "/ˈfoʊ.kəst/",
+          "example": "It helps me stay focused."
+        },
+        {
+          "word": "confident",
+          "meaning": "tự tin",
+          "ipa": "/ˈkɑːn.fə.dənt/",
+          "example": "I feel a lot more confident."
+        },
+        {
+          "word": "grill",
+          "meaning": "nướng (trên vỉ)",
+          "ipa": "/ɡrɪl/",
+          "example": "I grilled some chicken."
+        },
+        {
+          "word": "exhausted",
+          "meaning": "kiệt sức",
+          "ipa": "/ɪɡˈzɑː.stɪd/",
+          "example": "They feel exhausted after a long day."
+        },
+        {
+          "word": "cozy",
+          "meaning": "ấm cúng",
+          "ipa": "/ˈkoʊ.zi/",
+          "example": "It feels cozy at home."
+        },
+        {
+          "word": "lifestyle",
+          "meaning": "lối sống",
+          "ipa": "/ˈlaɪf.staɪl/",
+          "example": "It depends on their lifestyle."
+        },
+        {
+          "word": "personal preference",
+          "meaning": "sở thích cá nhân",
+          "ipa": "/ˈpɝː.sən.əl ˈpref.ɚ.əns/",
+          "example": "It depends on personal preference."
+        },
+        {
+          "word": "street food stall",
+          "meaning": "quán ăn vỉa hè",
+          "ipa": "/striːt fuːd stɑːl/",
+          "example": "There are more street food stalls."
+        },
+        {
+          "word": "eat out",
+          "meaning": "ăn ngoài",
+          "ipa": "/iːt aʊt/",
+          "example": "Many young people prefer to eat out."
+        },
+        {
+          "word": "hang out",
+          "meaning": "đi chơi, dành thời gian với bạn bè",
+          "ipa": "/hæŋ aʊt/",
+          "example": "I hang out with my friends on weekends."
+        },
+        {
+          "word": "pho",
+          "meaning": "phở",
+          "ipa": "/fʌ/",
+          "example": "Pho is my favorite dish."
+        },
+        {
+          "word": "broth",
+          "meaning": "nước dùng",
+          "ipa": "/brɑːθ/",
+          "example": "The broth was slightly sweet."
+        },
+        {
+          "word": "flavorful",
+          "meaning": "đậm vị, thơm ngon",
+          "ipa": "/ˈfleɪ.vɚ.fəl/",
+          "example": "The soup is rich and flavorful."
+        },
+        {
+          "word": "tender",
+          "meaning": "mềm (thịt)",
+          "ipa": "/ˈten.dɚ/",
+          "example": "The beef was really tender."
+        },
+        {
+          "word": "comforted",
+          "meaning": "thấy dễ chịu, được xoa dịu",
+          "ipa": "/ˈkʌm.fɚ.t̬ɪd/",
+          "example": "It made me feel warm and comforted."
+        },
+        {
+          "word": "More often than not, ...",
+          "meaning": "thường thì, phần lớn thời gian",
+          "star": true,
+          "ipa": "/mɔːr ˈɑː.fən ðæn nɑːt/",
+          "example": "More often than not, I cook dinner with my wife."
+        },
+        {
+          "word": "I try to ..., but it doesn't always work.",
+          "meaning": "tôi cố làm ..., nhưng không phải lúc nào cũng được",
+          "star": true,
+          "ipa": "/aɪ traɪ tuː bʌt ɪt ˈdʌz.ənt ˈɑːl.weɪz wɝːk/",
+          "example": "I try to study, but it doesn't always work."
+        },
+        {
+          "word": "so much easier",
+          "meaning": "dễ hơn nhiều",
+          "star": true,
+          "ipa": "/soʊ mʌtʃ ˈiː.zi.ɚ/",
+          "example": "It makes our life so much easier."
+        },
+        {
+          "word": "I'm definitely a ... person",
+          "meaning": "tôi chắc chắn là người thích ...",
+          "star": true,
+          "ipa": "/aɪm ˈdef.ən.ət.li ə ˈpɝː.sən/",
+          "example": "I'm definitely a morning person."
+        },
+        {
+          "word": "It depends on how tired I am.",
+          "meaning": "còn tùy tôi mệt thế nào",
+          "star": true,
+          "ipa": "/ɪt dɪˈpendz ɑːn haʊ ˈtaɪɚd aɪ æm/",
+          "example": "It depends on how tired I am."
+        },
+        {
+          "word": "These days, ...",
+          "meaning": "dạo này, ngày nay",
+          "star": true,
+          "ipa": "/ðiːz deɪz/",
+          "example": "These days, I get up at five."
+        },
+        {
+          "word": "Let's just say, it wasn't great.",
+          "meaning": "nói thế này nhé, nó không tốt lắm",
+          "star": true,
+          "ipa": "/lets dʒʌst seɪ ɪt ˈwʌz.ənt ɡreɪt/",
+          "example": "I tried it. Let's just say, it wasn't great."
+        },
+        {
+          "word": "Plus, ...",
+          "meaning": "hơn nữa, thêm vào đó",
+          "star": true,
+          "ipa": "/plʌs/",
+          "example": "Plus, it's a great way to meet people."
+        },
+        {
+          "word": "On the other hand, ...",
+          "meaning": "mặt khác, ...",
+          "star": true,
+          "ipa": "/ɑːn ði ˈʌð.ɚ hænd/",
+          "example": "On the other hand, some people prefer cooking."
+        },
+        {
+          "word": "By and large, ...",
+          "meaning": "nhìn chung, ...",
+          "star": true,
+          "ipa": "/baɪ ænd lɑːrdʒ/",
+          "example": "By and large, I believe it depends on the person."
+        },
+        {
+          "word": "... is famous for ...",
+          "meaning": "nổi tiếng về ...",
+          "star": true,
+          "ipa": "/ɪz ˈfeɪ.məs fɔːr/",
+          "example": "Pho is famous for its rich broth."
+        },
+        {
+          "word": "Please try it. I recommend it.",
+          "meaning": "hãy thử nhé, tôi khuyên bạn đấy",
+          "star": true,
+          "ipa": "/pliːz traɪ ɪt aɪ ˌrek.əˈmend ɪt/",
+          "example": "The food is great. Please try it. I recommend it."
+        }
+      ]
     }
   ]
 }
