@@ -336,6 +336,25 @@ _ENDS_SENTENCE_RE = re.compile(r"[.!?][)\]}]*$")
 _DASH_LINE_RE = re.compile(r"^-{3,}$")
 
 
+_VI_LABEL_RE = re.compile(r"^\s*([^\s:]+(?: [^\s:]+){0,2})\s*:\s*(\S.*)$")
+_VI_ROLE_LABELS = {"người đàn ông", "đàn ông", "người phụ nữ", "phụ nữ"}
+
+
+def speaker_labels(transcript: str) -> set[str]:
+    """Nhãn người nói (`Man`, `Woman`...) ở đầu các dòng tiếng Anh; chỉ tính là hội thoại khi có >= 2 dòng có nhãn."""
+    found = [m.group(0).strip().rstrip(":").strip().casefold() for m in (_SPEAKER_RE.match(ln) for ln in transcript.split("\n")) if m]
+    return set(found) if len(found) >= 2 else set()
+
+
+def strip_vi_labels(vi_lines: list[str], labels: set[str]) -> list[str]:
+    """Bản dịch của hội thoại: bỏ nhãn người nói trùng nhãn tiếng Anh (hoặc 'Người đàn ông'...) để phụ đề không hiện `Man:`."""
+    out = []
+    for ln in vi_lines:
+        m = _VI_LABEL_RE.match(ln)
+        out.append(m.group(2).strip() if m and (m.group(1).casefold() in labels or m.group(1).casefold() in _VI_ROLE_LABELS) and labels else ln)
+    return out
+
+
 def clean_transcript(raw: str) -> tuple[str, list[str]]:
     """Làm sạch transcript. Trả về (văn bản một dòng, các dòng đã được thêm dấu chấm).
 
@@ -1306,7 +1325,10 @@ def process_item(item: Item, ctx: Context) -> Result:
         if zh_vi is not None:
             vi, vi_note = zh_vi, None
         else:
-            vi, vi_note = parse_vi_lines(sections.get("VI", []), len(texts))
+            vi_lines = sections.get("VI", [])
+            if meta.lang != "zh":
+                vi_lines = strip_vi_labels(vi_lines, speaker_labels(transcript))
+            vi, vi_note = parse_vi_lines(vi_lines, len(texts))
         if vi_note:
             say(vi_note)
         if vi:
