@@ -56,8 +56,8 @@
       "name": "CANoe-CAPL",
       "file": "canoe-capl.json",
       "lock": {
-        "salt": "c57dc7fbab68c715",
-        "hash": "d11fa5bbab837772aaa7a3fbf7b34578a63af7702efff4043d2c5b12e7b6157b"
+        "salt": "9343b073ef531270",
+        "hash": "fa4cdebc63a3a37217d1f2285d68b8ed58c200244d08b32113629f7043f6e024"
       }
     },
     {
