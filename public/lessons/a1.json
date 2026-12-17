@@ -10945,6 +10945,3765 @@
           "example": "Now a quick review."
         }
       ]
+    },
+    {
+      "id": "a1-adverbs-frequency",
+      "kind": "static",
+      "title": "A1-Adverbs-Frequency",
+      "langId": "en",
+      "createdAt": 1797496233619,
+      "audioUrl": "lessons/voa/a1-adverbs-frequency.mp3",
+      "duration": 197.4,
+      "sentences": [
+        {
+          "id": "a1-adverbs-frequency-1",
+          "text": "What do you do on the weekend?",
+          "start": 0.0,
+          "end": 2.19,
+          "subs": {
+            "vi": "Cuối tuần bạn làm gì?"
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-2",
+          "text": "I usually stay home, but sometimes I go out.",
+          "start": 4.23,
+          "end": 7.42,
+          "subs": {
+            "vi": "Tôi thường ở nhà, nhưng thỉnh thoảng tôi đi chơi."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-3",
+          "text": "Oh, where do you go?",
+          "start": 8.21,
+          "end": 9.97,
+          "subs": {
+            "vi": "Ồ, bạn đi đâu?"
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-4",
+          "text": "Sometimes I go to the beach.",
+          "start": 12.0,
+          "end": 13.88,
+          "subs": {
+            "vi": "Thỉnh thoảng tôi đi biển."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-5",
+          "text": "Sometimes, I go to the park.",
+          "start": 15.6,
+          "end": 17.79,
+          "subs": {
+            "vi": "Thỉnh thoảng tôi đi công viên."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-6",
+          "text": "I often go there, too.",
+          "start": 18.58,
+          "end": 20.6,
+          "subs": {
+            "vi": "Tôi cũng thường đến đó."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-7",
+          "text": "Do you ever go to the lake?",
+          "start": 21.39,
+          "end": 23.41,
+          "subs": {
+            "vi": "Bạn có bao giờ đến hồ không?"
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-8",
+          "text": "No, very rarely.",
+          "start": 25.45,
+          "end": 27.04,
+          "subs": {
+            "vi": "Không, rất hiếm khi."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-9",
+          "text": "It is too far from my house.",
+          "start": 28.76,
+          "end": 30.61,
+          "subs": {
+            "vi": "Nó quá xa nhà tôi."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-10",
+          "text": "What do you usually have for dinner?",
+          "start": 31.4,
+          "end": 33.9,
+          "subs": {
+            "vi": "Bạn thường ăn gì vào bữa tối?"
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-11",
+          "text": "I try to eat healthy, so I usually cook vegetables.",
+          "start": 35.94,
+          "end": 39.57,
+          "subs": {
+            "vi": "Tôi cố gắng ăn lành mạnh, nên tôi thường nấu rau."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-12",
+          "text": "Really?",
+          "start": 40.35,
+          "end": 41.46,
+          "subs": {
+            "vi": "Thật à?"
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-13",
+          "text": "What kind of stuff do you make?",
+          "start": 42.56,
+          "end": 44.66,
+          "subs": {
+            "vi": "Bạn làm những món gì?"
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-14",
+          "text": "Sometimes, I make soups.",
+          "start": 46.69,
+          "end": 48.62,
+          "subs": {
+            "vi": "Thỉnh thoảng tôi nấu súp."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-15",
+          "text": "Sometimes, I make stir-fry.",
+          "start": 50.34,
+          "end": 52.53,
+          "subs": {
+            "vi": "Thỉnh thoảng tôi xào."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-16",
+          "text": "Stir-fry!",
+          "start": 53.32,
+          "end": 54.67,
+          "subs": {
+            "vi": "Món xào!"
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-17",
+          "text": "That's not very healthy.",
+          "start": 55.45,
+          "end": 57.45,
+          "subs": {
+            "vi": "Món đó không lành mạnh lắm."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-18",
+          "text": "I know, but I don't eat it often.",
+          "start": 59.17,
+          "end": 61.48,
+          "subs": {
+            "vi": "Tôi biết, nhưng tôi không ăn nó thường xuyên."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-19",
+          "text": "Do you take the bus to work?",
+          "start": 63.21,
+          "end": 65.01,
+          "subs": {
+            "vi": "Bạn có đi xe buýt đi làm không?"
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-20",
+          "text": "No, I never take the bus.",
+          "start": 66.11,
+          "end": 68.3,
+          "subs": {
+            "vi": "Không, tôi không bao giờ đi xe buýt."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-21",
+          "text": "I always drive.",
+          "start": 69.09,
+          "end": 70.85,
+          "subs": {
+            "vi": "Tôi luôn lái xe."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-22",
+          "text": "Yeah, it's so much easier to drive.",
+          "start": 72.57,
+          "end": 75.0,
+          "subs": {
+            "vi": "Ừ, lái xe dễ hơn nhiều."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-23",
+          "text": "Do you drive to work?",
+          "start": 75.79,
+          "end": 77.57,
+          "subs": {
+            "vi": "Bạn có lái xe đi làm không?"
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-24",
+          "text": "Actually, I rarely drive.",
+          "start": 79.6,
+          "end": 81.79,
+          "subs": {
+            "vi": "Thật ra, tôi hiếm khi lái xe."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-25",
+          "text": "I usually walk to work.",
+          "start": 83.52,
+          "end": 85.25,
+          "subs": {
+            "vi": "Tôi thường đi bộ đi làm."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-26",
+          "text": "I live near the office.",
+          "start": 86.97,
+          "end": 88.56,
+          "subs": {
+            "vi": "Tôi sống gần văn phòng."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-27",
+          "text": "Lucky you!",
+          "start": 89.35,
+          "end": 90.68,
+          "subs": {
+            "vi": "Bạn may thật!"
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-28",
+          "text": "Do you ever go to the movies?",
+          "start": 91.46,
+          "end": 93.58,
+          "subs": {
+            "vi": "Bạn có bao giờ đi xem phim không?"
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-29",
+          "text": "I rarely do.",
+          "start": 95.62,
+          "end": 96.92,
+          "subs": {
+            "vi": "Tôi hiếm khi đi."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-30",
+          "text": "It is too expensive.",
+          "start": 98.64,
+          "end": 100.28,
+          "subs": {
+            "vi": "Nó quá đắt."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-31",
+          "text": "Do you?",
+          "start": 102.0,
+          "end": 103.04,
+          "subs": {
+            "vi": "Còn bạn thì sao?"
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-32",
+          "text": "No, not often.",
+          "start": 104.14,
+          "end": 105.73,
+          "subs": {
+            "vi": "Không, không thường xuyên."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-33",
+          "text": "I usually rent DVDs.",
+          "start": 106.51,
+          "end": 109.02,
+          "subs": {
+            "vi": "Tôi thường thuê đĩa DVD."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-34",
+          "text": "Really?",
+          "start": 110.74,
+          "end": 111.71,
+          "subs": {
+            "vi": "Thật à?"
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-35",
+          "text": "I never do that.",
+          "start": 113.74,
+          "end": 115.07,
+          "subs": {
+            "vi": "Tôi không bao giờ làm vậy."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-36",
+          "text": "I usually stream movies.",
+          "start": 116.79,
+          "end": 118.59,
+          "subs": {
+            "vi": "Tôi thường xem phim trực tuyến."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-37",
+          "text": "Nice.",
+          "start": 119.38,
+          "end": 120.52,
+          "subs": {
+            "vi": "Hay đấy."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-38",
+          "text": "Do you have fast Internet?",
+          "start": 121.3,
+          "end": 123.35,
+          "subs": {
+            "vi": "Bạn có mạng Internet nhanh không?"
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-39",
+          "text": "Yeah, usually it is fast, but sometimes it's slow.",
+          "start": 125.38,
+          "end": 128.8,
+          "subs": {
+            "vi": "Có, thường thì nó nhanh, nhưng thỉnh thoảng nó chậm."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-40",
+          "text": "Now a quick review.",
+          "start": 130.52,
+          "end": 132.01,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-41",
+          "text": "Question one: what does the woman usually do on the weekend, and why does she rarely go to the lake?",
+          "start": 132.8,
+          "end": 139.55,
+          "subs": {
+            "vi": "Câu hỏi một: người phụ nữ thường làm gì vào cuối tuần, và tại sao cô ấy hiếm khi đến hồ?"
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-42",
+          "text": "she usually stays home, and she rarely goes to the lake because it is too far from her house.",
+          "start": 141.59,
+          "end": 146.87,
+          "subs": {
+            "vi": "cô ấy thường ở nhà, và cô ấy hiếm khi đến hồ vì nó quá xa nhà cô ấy."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-43",
+          "text": "Question two: what does the woman usually cook for dinner, and why?",
+          "start": 147.66,
+          "end": 152.2,
+          "subs": {
+            "vi": "Câu hỏi hai: người phụ nữ thường nấu gì vào bữa tối, và tại sao?"
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-44",
+          "text": "she usually cooks vegetables because she tries to eat healthy, and sometimes she makes soups or stir-fry.",
+          "start": 154.24,
+          "end": 160.61,
+          "subs": {
+            "vi": "cô ấy thường nấu rau vì cô ấy cố gắng ăn lành mạnh, và thỉnh thoảng cô ấy nấu súp hoặc xào."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-45",
+          "text": "Question three: how does the man go to work, and how does the woman go?",
+          "start": 161.39,
+          "end": 166.49,
+          "subs": {
+            "vi": "Câu hỏi ba: người đàn ông đi làm bằng gì, và người phụ nữ đi bằng gì?"
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-46",
+          "text": "he always drives and never takes the bus, and she usually walks because she lives near the office.",
+          "start": 168.52,
+          "end": 174.5,
+          "subs": {
+            "vi": "anh ấy luôn lái xe và không bao giờ đi xe buýt, còn cô ấy thường đi bộ vì cô ấy sống gần văn phòng."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-47",
+          "text": "Question four: why does the woman rarely go to the movies?",
+          "start": 175.29,
+          "end": 179.52,
+          "subs": {
+            "vi": "Câu hỏi bốn: tại sao người phụ nữ hiếm khi đi xem phim?"
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-48",
+          "text": "she rarely goes because it is too expensive.",
+          "start": 181.56,
+          "end": 184.42,
+          "subs": {
+            "vi": "cô ấy hiếm khi đi vì nó quá đắt."
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-49",
+          "text": "Question five: how do the man and the woman usually watch movies?",
+          "start": 185.21,
+          "end": 189.89,
+          "subs": {
+            "vi": "Câu hỏi năm: người đàn ông và người phụ nữ thường xem phim bằng cách nào?"
+          }
+        },
+        {
+          "id": "a1-adverbs-frequency-50",
+          "text": "the man usually rents DVDs, and the woman usually streams movies.",
+          "start": 191.93,
+          "end": 196.61,
+          "subs": {
+            "vi": "người đàn ông thường thuê đĩa DVD, còn người phụ nữ thường xem phim trực tuyến."
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/book/A1/A1-20-Adverbs-Frequency.html",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "A1",
+      "vocab": [
+        {
+          "word": "usually",
+          "meaning": "thường",
+          "ipa": "/ˈjuː.ʒu.ə.li/",
+          "example": "I usually stay home."
+        },
+        {
+          "word": "sometimes",
+          "meaning": "thỉnh thoảng",
+          "ipa": "/ˈsʌm.taɪmz/",
+          "example": "Sometimes I go out."
+        },
+        {
+          "word": "often",
+          "meaning": "thường xuyên",
+          "ipa": "/ˈɑː.fən/",
+          "example": "I often go there, too."
+        },
+        {
+          "word": "rarely",
+          "meaning": "hiếm khi",
+          "ipa": "/ˈrer.li/",
+          "example": "I rarely drive."
+        },
+        {
+          "word": "never",
+          "meaning": "không bao giờ",
+          "ipa": "/ˈnev.ɚ/",
+          "example": "I never take the bus."
+        },
+        {
+          "word": "always",
+          "meaning": "luôn luôn",
+          "ipa": "/ˈɔːl.weɪz/",
+          "example": "I always drive."
+        },
+        {
+          "word": "ever",
+          "meaning": "bao giờ, từng",
+          "ipa": "/ˈev.ɚ/",
+          "example": "Do you ever go to the lake?"
+        },
+        {
+          "word": "go out",
+          "meaning": "đi chơi",
+          "ipa": "/ɡoʊ aʊt/",
+          "example": "Sometimes I go out."
+        },
+        {
+          "word": "lake",
+          "meaning": "hồ",
+          "ipa": "/leɪk/",
+          "example": "Do you ever go to the lake?"
+        },
+        {
+          "word": "healthy",
+          "meaning": "lành mạnh",
+          "ipa": "/ˈhel.θi/",
+          "example": "I try to eat healthy."
+        },
+        {
+          "word": "vegetables",
+          "meaning": "rau củ",
+          "ipa": "/ˈvedʒ.tə.bəlz/",
+          "example": "I usually cook vegetables."
+        },
+        {
+          "word": "stir-fry",
+          "meaning": "món xào",
+          "ipa": "/ˈstɝː.fraɪ/",
+          "example": "Sometimes, I make stir-fry."
+        },
+        {
+          "word": "rent",
+          "meaning": "thuê",
+          "ipa": "/rent/",
+          "example": "I usually rent DVDs."
+        },
+        {
+          "word": "stream",
+          "meaning": "xem trực tuyến",
+          "ipa": "/striːm/",
+          "example": "I usually stream movies."
+        },
+        {
+          "word": "fast",
+          "meaning": "nhanh",
+          "ipa": "/fæst/",
+          "example": "Usually it is fast."
+        },
+        {
+          "word": "slow",
+          "meaning": "chậm",
+          "ipa": "/sloʊ/",
+          "example": "Sometimes it's slow."
+        },
+        {
+          "word": "lucky you!",
+          "meaning": "bạn may thật!",
+          "star": true,
+          "ipa": "/ˈlʌk.i juː/",
+          "example": "I live near the office. Lucky you!"
+        },
+        {
+          "word": "what kind of stuff ...?",
+          "meaning": "loại đồ ... nào?",
+          "star": true,
+          "ipa": "/wʌt kaɪnd əv stʌf/",
+          "example": "What kind of stuff do you make?"
+        },
+        {
+          "word": "I try to ...",
+          "meaning": "tôi cố gắng ...",
+          "star": true,
+          "ipa": "/aɪ traɪ tuː/",
+          "example": "I try to eat healthy."
+        },
+        {
+          "word": "so much easier",
+          "meaning": "dễ hơn nhiều",
+          "star": true,
+          "ipa": "/soʊ mʌtʃ ˈiː.zi.ɚ/",
+          "example": "It's so much easier to drive."
+        },
+        {
+          "word": "go to the movies",
+          "meaning": "đi xem phim",
+          "star": true,
+          "ipa": "/ɡoʊ tuː ðə ˈmuː.viz/",
+          "example": "Do you ever go to the movies?"
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "a1-there-is-there-are",
+      "kind": "static",
+      "title": "A1-There-is-There-are",
+      "langId": "en",
+      "createdAt": 1797496363171,
+      "audioUrl": "lessons/voa/a1-there-is-there-are.mp3",
+      "duration": 184.68,
+      "sentences": [
+        {
+          "id": "a1-there-is-there-are-1",
+          "text": "Excuse me, is there a gym in the hotel?",
+          "start": 0.0,
+          "end": 3.2,
+          "subs": {
+            "vi": "Xin lỗi, trong khách sạn có phòng tập thể dục không?"
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-2",
+          "text": "Yes, there's one on the first floor.",
+          "start": 5.23,
+          "end": 7.59,
+          "subs": {
+            "vi": "Có, có một phòng ở tầng một."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-3",
+          "text": "Great!",
+          "start": 8.38,
+          "end": 9.46,
+          "subs": {
+            "vi": "Tuyệt!"
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-4",
+          "text": "And is there a pool?",
+          "start": 10.25,
+          "end": 12.08,
+          "subs": {
+            "vi": "Và có hồ bơi không?"
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-5",
+          "text": "Yes, there's a pool on the roof.",
+          "start": 14.12,
+          "end": 16.31,
+          "subs": {
+            "vi": "Có, có một hồ bơi trên sân thượng."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-6",
+          "text": "Is there a changing room up there?",
+          "start": 17.09,
+          "end": 19.48,
+          "subs": {
+            "vi": "Ở trên đó có phòng thay đồ không?"
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-7",
+          "text": "No, there isn't, but there's a restroom.",
+          "start": 21.51,
+          "end": 24.06,
+          "subs": {
+            "vi": "Không, không có, nhưng có một nhà vệ sinh."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-8",
+          "text": "OK, thanks.",
+          "start": 24.85,
+          "end": 26.48,
+          "subs": {
+            "vi": "Được rồi, cảm ơn bạn."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-9",
+          "text": "So, what is there to do in your town?",
+          "start": 27.27,
+          "end": 29.8,
+          "subs": {
+            "vi": "Vậy ở thị trấn của bạn có gì để làm?"
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-10",
+          "text": "Well, there is a mall, a cinema, and there are a few parks.",
+          "start": 31.83,
+          "end": 35.27,
+          "subs": {
+            "vi": "À, có một trung tâm thương mại, một rạp chiếu phim, và có vài công viên."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-11",
+          "text": "Oh, parks, nice.",
+          "start": 36.06,
+          "end": 37.91,
+          "subs": {
+            "vi": "Ồ, công viên, hay quá."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-12",
+          "text": "I love nature.",
+          "start": 38.7,
+          "end": 40.34,
+          "subs": {
+            "vi": "Tôi yêu thiên nhiên."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-13",
+          "text": "Which one do you recommend?",
+          "start": 41.12,
+          "end": 43.22,
+          "subs": {
+            "vi": "Bạn giới thiệu công viên nào?"
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-14",
+          "text": "I think Central City Park is the best.",
+          "start": 45.25,
+          "end": 47.85,
+          "subs": {
+            "vi": "Tôi nghĩ Công viên Central City là đẹp nhất."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-15",
+          "text": "There's a huge garden there.",
+          "start": 49.57,
+          "end": 51.64,
+          "subs": {
+            "vi": "Ở đó có một khu vườn rất lớn."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-16",
+          "text": "Is there parking nearby?",
+          "start": 52.43,
+          "end": 54.55,
+          "subs": {
+            "vi": "Gần đó có chỗ đậu xe không?"
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-17",
+          "text": "Yeah, there's a huge parking lot across the street.",
+          "start": 56.58,
+          "end": 59.59,
+          "subs": {
+            "vi": "Có, có một bãi đậu xe rất lớn ở bên kia đường."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-18",
+          "text": "What is there to eat?",
+          "start": 60.38,
+          "end": 62.16,
+          "subs": {
+            "vi": "Có gì để ăn không?"
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-19",
+          "text": "Ah, there is some pasta in the fridge.",
+          "start": 64.19,
+          "end": 66.53,
+          "subs": {
+            "vi": "À, có một ít mì Ý trong tủ lạnh."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-20",
+          "text": "Mm, I just had pasta for lunch.",
+          "start": 67.31,
+          "end": 70.01,
+          "subs": {
+            "vi": "Ừm, tôi vừa ăn mì Ý vào bữa trưa."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-21",
+          "text": "What else is there?",
+          "start": 70.79,
+          "end": 72.43,
+          "subs": {
+            "vi": "Còn có gì khác nữa không?"
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-22",
+          "text": "Well, there is some stuff to make sandwiches.",
+          "start": 74.47,
+          "end": 77.07,
+          "subs": {
+            "vi": "À, có một ít đồ để làm bánh mì kẹp."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-23",
+          "text": "That will do.",
+          "start": 77.85,
+          "end": 79.25,
+          "subs": {
+            "vi": "Vậy là được rồi."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-24",
+          "text": "Where is the bread?",
+          "start": 80.04,
+          "end": 81.7,
+          "subs": {
+            "vi": "Bánh mì ở đâu?"
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-25",
+          "text": "There's some in the cupboard I think.",
+          "start": 83.73,
+          "end": 85.92,
+          "subs": {
+            "vi": "Tôi nghĩ có một ít trong tủ bếp."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-26",
+          "text": "Are there any exchange students at your school?",
+          "start": 86.71,
+          "end": 89.6,
+          "subs": {
+            "vi": "Trường bạn có du học sinh trao đổi nào không?"
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-27",
+          "text": "Yes, there are a few.",
+          "start": 91.63,
+          "end": 93.41,
+          "subs": {
+            "vi": "Có, có vài người."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-28",
+          "text": "Really.",
+          "start": 94.2,
+          "end": 95.29,
+          "subs": {
+            "vi": "Thật à."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-29",
+          "text": "What countries are they from?",
+          "start": 96.07,
+          "end": 98.17,
+          "subs": {
+            "vi": "Họ đến từ những nước nào?"
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-30",
+          "text": "Ah, let's see.",
+          "start": 100.2,
+          "end": 101.74,
+          "subs": {
+            "vi": "À, để xem nào."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-31",
+          "text": "There is one student from Italy, and there are a few students from France.",
+          "start": 103.47,
+          "end": 107.72,
+          "subs": {
+            "vi": "Có một học sinh đến từ Ý, và có vài học sinh đến từ Pháp."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-32",
+          "text": "Oh, cool.",
+          "start": 108.51,
+          "end": 109.88,
+          "subs": {
+            "vi": "Ồ, hay quá."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-33",
+          "text": "Is there anyone from Paris?",
+          "start": 110.67,
+          "end": 112.86,
+          "subs": {
+            "vi": "Có ai đến từ Paris không?"
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-34",
+          "text": "No, they are all from Leon!",
+          "start": 114.89,
+          "end": 116.89,
+          "subs": {
+            "vi": "Không, họ đều đến từ Leon!"
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-35",
+          "text": "Now a quick review.",
+          "start": 118.61,
+          "end": 120.33,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-36",
+          "text": "Question one: where are the gym and the pool in the hotel, and is there a changing room?",
+          "start": 121.11,
+          "end": 126.93,
+          "subs": {
+            "vi": "Câu hỏi một: phòng tập thể dục và hồ bơi trong khách sạn ở đâu, và có phòng thay đồ không?"
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-37",
+          "text": "the gym is on the first floor, and the pool is on the roof, but there is no changing room up there, only a restroom.",
+          "start": 128.96,
+          "end": 135.52,
+          "subs": {
+            "vi": "phòng tập thể dục ở tầng một, và hồ bơi ở trên sân thượng, nhưng ở đó không có phòng thay đồ, chỉ có nhà vệ sinh."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-38",
+          "text": "Question two: what is there to do in the woman's town?",
+          "start": 136.31,
+          "end": 139.96,
+          "subs": {
+            "vi": "Câu hỏi hai: ở thị trấn của người phụ nữ có gì để làm?"
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-39",
+          "text": "there is a mall, a cinema, and a few parks.",
+          "start": 142.0,
+          "end": 145.0,
+          "subs": {
+            "vi": "có một trung tâm thương mại, một rạp chiếu phim và vài công viên."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-40",
+          "text": "Question three: which park does the woman recommend, and is there parking nearby?",
+          "start": 145.79,
+          "end": 151.37,
+          "subs": {
+            "vi": "Câu hỏi ba: người phụ nữ giới thiệu công viên nào, và gần đó có chỗ đậu xe không?"
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-41",
+          "text": "she recommends Central City Park, which has a huge garden, and there is a huge parking lot across the street.",
+          "start": 153.4,
+          "end": 159.65,
+          "subs": {
+            "vi": "cô ấy giới thiệu Công viên Central City, nơi có một khu vườn rất lớn, và có một bãi đậu xe rất lớn ở bên kia đường."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-42",
+          "text": "Question four: what is there to eat, and where is the bread?",
+          "start": 160.43,
+          "end": 164.54,
+          "subs": {
+            "vi": "Câu hỏi bốn: có gì để ăn, và bánh mì ở đâu?"
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-43",
+          "text": "there is some pasta in the fridge and some stuff to make sandwiches, and the bread is in the cupboard.",
+          "start": 166.58,
+          "end": 171.94,
+          "subs": {
+            "vi": "có một ít mì Ý trong tủ lạnh và một ít đồ để làm bánh mì kẹp, và bánh mì ở trong tủ bếp."
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-44",
+          "text": "Question five: where are the exchange students from?",
+          "start": 172.72,
+          "end": 176.38,
+          "subs": {
+            "vi": "Câu hỏi năm: các du học sinh trao đổi đến từ đâu?"
+          }
+        },
+        {
+          "id": "a1-there-is-there-are-45",
+          "text": "there is one student from Italy, and there are a few students from France, and they are all from Leon.",
+          "start": 178.41,
+          "end": 183.89,
+          "subs": {
+            "vi": "có một học sinh đến từ Ý, và có vài học sinh đến từ Pháp, và họ đều đến từ Leon."
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/book/A1/A1-21-There-is-There-are.html",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "A1",
+      "vocab": [
+        {
+          "word": "gym",
+          "meaning": "phòng tập thể dục",
+          "ipa": "/dʒɪm/",
+          "example": "Is there a gym in the hotel?"
+        },
+        {
+          "word": "pool",
+          "meaning": "hồ bơi",
+          "ipa": "/puːl/",
+          "example": "Is there a pool?"
+        },
+        {
+          "word": "roof",
+          "meaning": "mái nhà, sân thượng",
+          "ipa": "/ruːf/",
+          "example": "There's a pool on the roof."
+        },
+        {
+          "word": "changing room",
+          "meaning": "phòng thay đồ",
+          "ipa": "/ˈtʃeɪn.dʒɪŋ ruːm/",
+          "example": "Is there a changing room?"
+        },
+        {
+          "word": "restroom",
+          "meaning": "nhà vệ sinh",
+          "ipa": "/ˈrest.ruːm/",
+          "example": "There's a restroom."
+        },
+        {
+          "word": "cinema",
+          "meaning": "rạp chiếu phim",
+          "ipa": "/ˈsɪn.ə.mə/",
+          "example": "There is a mall and a cinema."
+        },
+        {
+          "word": "nature",
+          "meaning": "thiên nhiên",
+          "ipa": "/ˈneɪ.tʃɚ/",
+          "example": "I love nature."
+        },
+        {
+          "word": "recommend",
+          "meaning": "giới thiệu, đề xuất",
+          "ipa": "/ˌrek.əˈmend/",
+          "example": "Which one do you recommend?"
+        },
+        {
+          "word": "garden",
+          "meaning": "khu vườn",
+          "ipa": "/ˈɡɑːr.dən/",
+          "example": "There's a huge garden there."
+        },
+        {
+          "word": "parking lot",
+          "meaning": "bãi đậu xe",
+          "ipa": "/ˈpɑːr.kɪŋ lɑːt/",
+          "example": "There's a huge parking lot."
+        },
+        {
+          "word": "across the street",
+          "meaning": "bên kia đường",
+          "ipa": "/əˈkrɔːs ðə striːt/",
+          "example": "The parking lot is across the street."
+        },
+        {
+          "word": "fridge",
+          "meaning": "tủ lạnh",
+          "ipa": "/frɪdʒ/",
+          "example": "There is some pasta in the fridge."
+        },
+        {
+          "word": "cupboard",
+          "meaning": "tủ bếp",
+          "ipa": "/ˈkʌb.ɚd/",
+          "example": "There's some bread in the cupboard."
+        },
+        {
+          "word": "bread",
+          "meaning": "bánh mì",
+          "ipa": "/bred/",
+          "example": "Where is the bread?"
+        },
+        {
+          "word": "exchange students",
+          "meaning": "du học sinh trao đổi",
+          "ipa": "/ɪksˈtʃeɪndʒ ˈstuː.dənts/",
+          "example": "Are there any exchange students?"
+        },
+        {
+          "word": "countries",
+          "meaning": "các quốc gia",
+          "ipa": "/ˈkʌn.triz/",
+          "example": "What countries are they from?"
+        },
+        {
+          "word": "what is there to do in your town?",
+          "meaning": "thị trấn bạn có gì để làm?",
+          "star": true,
+          "ipa": "/wʌt ɪz ðer tuː duː ɪn jɔːr taʊn/",
+          "example": "So, what is there to do in your town?"
+        },
+        {
+          "word": "I just had ...",
+          "meaning": "tôi vừa ăn ...",
+          "star": true,
+          "ipa": "/aɪ dʒʌst hæd/",
+          "example": "I just had pasta for lunch."
+        },
+        {
+          "word": "that will do",
+          "meaning": "vậy là được rồi",
+          "star": true,
+          "ipa": "/ðæt wɪl duː/",
+          "example": "That will do. Where is the bread?"
+        },
+        {
+          "word": "let's see",
+          "meaning": "để xem nào",
+          "star": true,
+          "ipa": "/lets siː/",
+          "example": "Ah, let's see. There is one student."
+        },
+        {
+          "word": "a few",
+          "meaning": "vài, một vài",
+          "star": true,
+          "ipa": "/ə fjuː/",
+          "example": "There are a few parks."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "a1-was-were",
+      "kind": "static",
+      "title": "A1-Was-Were",
+      "langId": "en",
+      "createdAt": 1797496455724,
+      "audioUrl": "lessons/voa/a1-was-were.mp3",
+      "duration": 146.376,
+      "sentences": [
+        {
+          "id": "a1-was-were-1",
+          "text": "How was the movie?",
+          "start": 0.0,
+          "end": 1.59,
+          "subs": {
+            "vi": "Bộ phim thế nào?"
+          }
+        },
+        {
+          "id": "a1-was-were-2",
+          "text": "It was really good.",
+          "start": 3.63,
+          "end": 5.07,
+          "subs": {
+            "vi": "Nó rất hay."
+          }
+        },
+        {
+          "id": "a1-was-were-3",
+          "text": "Was it scary?",
+          "start": 5.86,
+          "end": 7.26,
+          "subs": {
+            "vi": "Nó có đáng sợ không?"
+          }
+        },
+        {
+          "id": "a1-was-were-4",
+          "text": "Yes, it was really scary.",
+          "start": 9.29,
+          "end": 11.24,
+          "subs": {
+            "vi": "Có, nó rất đáng sợ."
+          }
+        },
+        {
+          "id": "a1-was-were-5",
+          "text": "Nice.",
+          "start": 12.03,
+          "end": 13.14,
+          "subs": {
+            "vi": "Hay đấy."
+          }
+        },
+        {
+          "id": "a1-was-were-6",
+          "text": "Was it crowded?",
+          "start": 13.92,
+          "end": 15.39,
+          "subs": {
+            "vi": "Rạp có đông không?"
+          }
+        },
+        {
+          "id": "a1-was-were-7",
+          "text": "No, it wasn't.",
+          "start": 17.43,
+          "end": 18.73,
+          "subs": {
+            "vi": "Không, không đông."
+          }
+        },
+        {
+          "id": "a1-was-were-8",
+          "text": "There weren't many people there, surprisingly.",
+          "start": 20.45,
+          "end": 23.05,
+          "subs": {
+            "vi": "Ngạc nhiên là ở đó không có nhiều người."
+          }
+        },
+        {
+          "id": "a1-was-were-9",
+          "text": "Where were you last night?",
+          "start": 23.84,
+          "end": 25.57,
+          "subs": {
+            "vi": "Tối qua bạn ở đâu?"
+          }
+        },
+        {
+          "id": "a1-was-were-10",
+          "text": "I was at work.",
+          "start": 27.61,
+          "end": 29.01,
+          "subs": {
+            "vi": "Tôi ở chỗ làm."
+          }
+        },
+        {
+          "id": "a1-was-were-11",
+          "text": "Really?",
+          "start": 29.79,
+          "end": 30.95,
+          "subs": {
+            "vi": "Thật à?"
+          }
+        },
+        {
+          "id": "a1-was-were-12",
+          "text": "I was at your shop.",
+          "start": 32.05,
+          "end": 33.81,
+          "subs": {
+            "vi": "Tôi đã ở cửa hàng của bạn."
+          }
+        },
+        {
+          "id": "a1-was-were-13",
+          "text": "You weren't there.",
+          "start": 34.6,
+          "end": 35.92,
+          "subs": {
+            "vi": "Bạn không có ở đó."
+          }
+        },
+        {
+          "id": "a1-was-were-14",
+          "text": "No, I was in the back working.",
+          "start": 37.64,
+          "end": 39.84,
+          "subs": {
+            "vi": "Không, tôi ở phía sau làm việc."
+          }
+        },
+        {
+          "id": "a1-was-were-15",
+          "text": "You were?",
+          "start": 40.62,
+          "end": 41.76,
+          "subs": {
+            "vi": "Bạn ở đó à?"
+          }
+        },
+        {
+          "id": "a1-was-were-16",
+          "text": "Really!",
+          "start": 43.79,
+          "end": 44.85,
+          "subs": {
+            "vi": "Thật mà!"
+          }
+        },
+        {
+          "id": "a1-was-were-17",
+          "text": "I was there.",
+          "start": 46.58,
+          "end": 47.85,
+          "subs": {
+            "vi": "Tôi có ở đó."
+          }
+        },
+        {
+          "id": "a1-was-were-18",
+          "text": "How was the test?",
+          "start": 48.64,
+          "end": 50.18,
+          "subs": {
+            "vi": "Bài kiểm tra thế nào?"
+          }
+        },
+        {
+          "id": "a1-was-were-19",
+          "text": "It was really hard.",
+          "start": 52.22,
+          "end": 53.74,
+          "subs": {
+            "vi": "Nó rất khó."
+          }
+        },
+        {
+          "id": "a1-was-were-20",
+          "text": "How long was it?",
+          "start": 54.52,
+          "end": 56.11,
+          "subs": {
+            "vi": "Nó dài bao nhiêu?"
+          }
+        },
+        {
+          "id": "a1-was-were-21",
+          "text": "There were about twenty problems.",
+          "start": 58.15,
+          "end": 60.22,
+          "subs": {
+            "vi": "Có khoảng hai mươi bài toán."
+          }
+        },
+        {
+          "id": "a1-was-were-22",
+          "text": "Yeah?",
+          "start": 61.0,
+          "end": 62.07,
+          "subs": {
+            "vi": "Vậy à?"
+          }
+        },
+        {
+          "id": "a1-was-were-23",
+          "text": "What was your score?",
+          "start": 63.16,
+          "end": 64.8,
+          "subs": {
+            "vi": "Điểm của bạn thế nào?"
+          }
+        },
+        {
+          "id": "a1-was-were-24",
+          "text": "Let's just say, it wasn't great, but it wasn't bad either.",
+          "start": 66.84,
+          "end": 70.2,
+          "subs": {
+            "vi": "Nói thế này nhé, không giỏi, nhưng cũng không tệ."
+          }
+        },
+        {
+          "id": "a1-was-were-25",
+          "text": "Do you know who was at the party?",
+          "start": 70.99,
+          "end": 73.16,
+          "subs": {
+            "vi": "Bạn có biết ai đã ở bữa tiệc không?"
+          }
+        },
+        {
+          "id": "a1-was-were-26",
+          "text": "Jason was there.",
+          "start": 75.19,
+          "end": 76.71,
+          "subs": {
+            "vi": "Jason có ở đó."
+          }
+        },
+        {
+          "id": "a1-was-were-27",
+          "text": "So was Sue.",
+          "start": 78.43,
+          "end": 79.69,
+          "subs": {
+            "vi": "Sue cũng vậy."
+          }
+        },
+        {
+          "id": "a1-was-were-28",
+          "text": "Oh, were Tom and Katie there?",
+          "start": 80.47,
+          "end": 82.52,
+          "subs": {
+            "vi": "Ồ, Tom và Katie có ở đó không?"
+          }
+        },
+        {
+          "id": "a1-was-were-29",
+          "text": "No, they weren't there, but their son was.",
+          "start": 84.56,
+          "end": 86.89,
+          "subs": {
+            "vi": "Không, họ không có ở đó, nhưng con trai họ thì có."
+          }
+        },
+        {
+          "id": "a1-was-were-30",
+          "text": "Oh, I see.",
+          "start": 87.68,
+          "end": 89.08,
+          "subs": {
+            "vi": "Ồ, tôi hiểu rồi."
+          }
+        },
+        {
+          "id": "a1-was-were-31",
+          "text": "So, was it fun?",
+          "start": 89.86,
+          "end": 91.48,
+          "subs": {
+            "vi": "Vậy bữa tiệc có vui không?"
+          }
+        },
+        {
+          "id": "a1-was-were-32",
+          "text": "Yeah, it was a fun evening.",
+          "start": 93.51,
+          "end": 95.44,
+          "subs": {
+            "vi": "Có, đó là một buổi tối vui."
+          }
+        },
+        {
+          "id": "a1-was-were-33",
+          "text": "Now a quick review.",
+          "start": 97.16,
+          "end": 98.7,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "a1-was-were-34",
+          "text": "Question one: how was the movie, and was it crowded?",
+          "start": 99.49,
+          "end": 102.57,
+          "subs": {
+            "vi": "Câu hỏi một: bộ phim thế nào, và rạp có đông không?"
+          }
+        },
+        {
+          "id": "a1-was-were-35",
+          "text": "the movie was really good and really scary, and it was not crowded.",
+          "start": 104.6,
+          "end": 108.69,
+          "subs": {
+            "vi": "bộ phim rất hay và rất đáng sợ, và rạp không đông."
+          }
+        },
+        {
+          "id": "a1-was-were-36",
+          "text": "Question two: where was the woman last night, and where was the man?",
+          "start": 109.48,
+          "end": 112.91,
+          "subs": {
+            "vi": "Câu hỏi hai: tối qua người phụ nữ ở đâu, và người đàn ông ở đâu?"
+          }
+        },
+        {
+          "id": "a1-was-were-37",
+          "text": "she was at work, in the back of her shop, and he was at her shop.",
+          "start": 114.95,
+          "end": 118.53,
+          "subs": {
+            "vi": "cô ấy ở chỗ làm, ở phía sau cửa hàng của cô ấy, và anh ấy ở cửa hàng của cô ấy."
+          }
+        },
+        {
+          "id": "a1-was-were-38",
+          "text": "Question three: how was the test, and how many problems were there?",
+          "start": 119.32,
+          "end": 122.95,
+          "subs": {
+            "vi": "Câu hỏi ba: bài kiểm tra thế nào, và có bao nhiêu bài toán?"
+          }
+        },
+        {
+          "id": "a1-was-were-39",
+          "text": "it was really hard, and there were about twenty problems.",
+          "start": 124.98,
+          "end": 128.33,
+          "subs": {
+            "vi": "nó rất khó, và có khoảng hai mươi bài toán."
+          }
+        },
+        {
+          "id": "a1-was-were-40",
+          "text": "Question four: who was at the party?",
+          "start": 129.11,
+          "end": 131.47,
+          "subs": {
+            "vi": "Câu hỏi bốn: ai đã ở bữa tiệc?"
+          }
+        },
+        {
+          "id": "a1-was-were-41",
+          "text": "Jason and Sue were there, and Tom and Katie's son was there, but Tom and Katie were not there.",
+          "start": 133.51,
+          "end": 138.89,
+          "subs": {
+            "vi": "Jason và Sue có ở đó, và con trai của Tom và Katie có ở đó, nhưng Tom và Katie thì không."
+          }
+        },
+        {
+          "id": "a1-was-were-42",
+          "text": "Question five: how was the party?",
+          "start": 139.68,
+          "end": 142.04,
+          "subs": {
+            "vi": "Câu hỏi năm: bữa tiệc thế nào?"
+          }
+        },
+        {
+          "id": "a1-was-were-43",
+          "text": "it was a fun evening.",
+          "start": 144.07,
+          "end": 145.59,
+          "subs": {
+            "vi": "đó là một buổi tối vui."
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/book/A1/A1-22-Was-Were.html",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "A1",
+      "vocab": [
+        {
+          "word": "movie",
+          "meaning": "bộ phim",
+          "ipa": "/ˈmuː.vi/",
+          "example": "How was the movie?"
+        },
+        {
+          "word": "scary",
+          "meaning": "đáng sợ",
+          "ipa": "/ˈsker.i/",
+          "example": "Yes, it was really scary."
+        },
+        {
+          "word": "crowded",
+          "meaning": "đông đúc",
+          "ipa": "/ˈkraʊ.dɪd/",
+          "example": "Was it crowded?"
+        },
+        {
+          "word": "many",
+          "meaning": "nhiều",
+          "ipa": "/ˈmen.i/",
+          "example": "There weren't many people there."
+        },
+        {
+          "word": "people",
+          "meaning": "người, mọi người",
+          "ipa": "/ˈpiː.pəl/",
+          "example": "There weren't many people."
+        },
+        {
+          "word": "last night",
+          "meaning": "tối qua",
+          "ipa": "/læst naɪt/",
+          "example": "Where were you last night?"
+        },
+        {
+          "word": "shop",
+          "meaning": "cửa hàng",
+          "ipa": "/ʃɑːp/",
+          "example": "I was at your shop."
+        },
+        {
+          "word": "in the back",
+          "meaning": "ở phía sau",
+          "ipa": "/ɪn ðə bæk/",
+          "example": "I was in the back working."
+        },
+        {
+          "word": "test",
+          "meaning": "bài kiểm tra",
+          "ipa": "/test/",
+          "example": "How was the test?"
+        },
+        {
+          "word": "hard",
+          "meaning": "khó",
+          "ipa": "/hɑːrd/",
+          "example": "It was really hard."
+        },
+        {
+          "word": "problems",
+          "meaning": "bài toán, câu hỏi",
+          "ipa": "/ˈprɑː.bləmz/",
+          "example": "There were about twenty problems."
+        },
+        {
+          "word": "score",
+          "meaning": "điểm số",
+          "ipa": "/skɔːr/",
+          "example": "What was your score?"
+        },
+        {
+          "word": "party",
+          "meaning": "bữa tiệc",
+          "ipa": "/ˈpɑːr.t̬i/",
+          "example": "Who was at the party?"
+        },
+        {
+          "word": "son",
+          "meaning": "con trai",
+          "ipa": "/sʌn/",
+          "example": "Their son was there."
+        },
+        {
+          "word": "evening",
+          "meaning": "buổi tối",
+          "ipa": "/ˈiːv.nɪŋ/",
+          "example": "It was a fun evening."
+        },
+        {
+          "word": "fun",
+          "meaning": "vui",
+          "ipa": "/fʌn/",
+          "example": "Was it fun?"
+        },
+        {
+          "word": "surprisingly",
+          "meaning": "thật bất ngờ là",
+          "star": true,
+          "ipa": "/sɚˈpraɪ.zɪŋ.li/",
+          "example": "There weren't many people, surprisingly."
+        },
+        {
+          "word": "You were?",
+          "meaning": "bạn có ở đó thật à?",
+          "star": true,
+          "ipa": "/juː wɝː/",
+          "example": "I was in the back. You were?"
+        },
+        {
+          "word": "Let's just say, ...",
+          "meaning": "nói thế này nhé, ...",
+          "star": true,
+          "ipa": "/lets dʒʌst seɪ/",
+          "example": "Let's just say, it wasn't great."
+        },
+        {
+          "word": "not bad either",
+          "meaning": "cũng không tệ",
+          "star": true,
+          "ipa": "/nɑːt bæd ˈaɪ.ðɚ/",
+          "example": "It wasn't great, but it wasn't bad either."
+        },
+        {
+          "word": "So was Sue.",
+          "meaning": "Sue cũng vậy",
+          "star": true,
+          "ipa": "/soʊ wʌz suː/",
+          "example": "Jason was there. So was Sue."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "a1-past-tense",
+      "kind": "static",
+      "title": "A1-Past-Tense",
+      "langId": "en",
+      "createdAt": 1797496653071,
+      "audioUrl": "lessons/voa/a1-past-tense.mp3",
+      "duration": 255.648,
+      "sentences": [
+        {
+          "id": "a1-past-tense-1",
+          "text": "What did you do yesterday?",
+          "start": 0.0,
+          "end": 2.19,
+          "subs": {
+            "vi": "Hôm qua bạn đã làm gì?"
+          }
+        },
+        {
+          "id": "a1-past-tense-2",
+          "text": "Nothing much.",
+          "start": 4.22,
+          "end": 5.77,
+          "subs": {
+            "vi": "Không có gì nhiều."
+          }
+        },
+        {
+          "id": "a1-past-tense-3",
+          "text": "I just stayed at home and cleaned the house.",
+          "start": 7.49,
+          "end": 9.94,
+          "subs": {
+            "vi": "Tôi chỉ ở nhà và dọn dẹp nhà cửa."
+          }
+        },
+        {
+          "id": "a1-past-tense-4",
+          "text": "And you?",
+          "start": 11.67,
+          "end": 13.16,
+          "subs": {
+            "vi": "Còn bạn thì sao?"
+          }
+        },
+        {
+          "id": "a1-past-tense-5",
+          "text": "What did you do?",
+          "start": 15.19,
+          "end": 16.74,
+          "subs": {
+            "vi": "Bạn đã làm gì?"
+          }
+        },
+        {
+          "id": "a1-past-tense-6",
+          "text": "I drove to the mountains and went hiking.",
+          "start": 17.84,
+          "end": 20.96,
+          "subs": {
+            "vi": "Tôi lái xe đến vùng núi và đi leo núi."
+          }
+        },
+        {
+          "id": "a1-past-tense-7",
+          "text": "That sounds fun!",
+          "start": 22.68,
+          "end": 24.35,
+          "subs": {
+            "vi": "Nghe vui đấy!"
+          }
+        },
+        {
+          "id": "a1-past-tense-8",
+          "text": "It was.",
+          "start": 25.13,
+          "end": 26.48,
+          "subs": {
+            "vi": "Đúng vậy."
+          }
+        },
+        {
+          "id": "a1-past-tense-9",
+          "text": "The weather was perfect.",
+          "start": 27.27,
+          "end": 29.48,
+          "subs": {
+            "vi": "Thời tiết rất tuyệt."
+          }
+        },
+        {
+          "id": "a1-past-tense-10",
+          "text": "And we saw lots of animals.",
+          "start": 30.27,
+          "end": 32.7,
+          "subs": {
+            "vi": "Và chúng tôi thấy rất nhiều động vật."
+          }
+        },
+        {
+          "id": "a1-past-tense-11",
+          "text": "Oh?",
+          "start": 34.42,
+          "end": 35.87,
+          "subs": {
+            "vi": "Ồ?"
+          }
+        },
+        {
+          "id": "a1-past-tense-12",
+          "text": "What did you see?",
+          "start": 37.9,
+          "end": 39.45,
+          "subs": {
+            "vi": "Bạn đã thấy gì?"
+          }
+        },
+        {
+          "id": "a1-past-tense-13",
+          "text": "We saw some deer, an eagle, and a bear!",
+          "start": 40.54,
+          "end": 43.81,
+          "subs": {
+            "vi": "Chúng tôi thấy vài con hươu, một con đại bàng và một con gấu!"
+          }
+        },
+        {
+          "id": "a1-past-tense-14",
+          "text": "Wow!",
+          "start": 45.54,
+          "end": 46.86,
+          "subs": {
+            "vi": "Wow!"
+          }
+        },
+        {
+          "id": "a1-past-tense-15",
+          "text": "How exciting!",
+          "start": 48.59,
+          "end": 50.25,
+          "subs": {
+            "vi": "Thú vị quá!"
+          }
+        },
+        {
+          "id": "a1-past-tense-16",
+          "text": "Did you take any pictures?",
+          "start": 51.97,
+          "end": 53.9,
+          "subs": {
+            "vi": "Bạn có chụp ảnh nào không?"
+          }
+        },
+        {
+          "id": "a1-past-tense-17",
+          "text": "Yes, I took a lot of photos.",
+          "start": 54.99,
+          "end": 57.62,
+          "subs": {
+            "vi": "Có, tôi chụp rất nhiều ảnh."
+          }
+        },
+        {
+          "id": "a1-past-tense-18",
+          "text": "I'll post them online soon.",
+          "start": 58.4,
+          "end": 60.76,
+          "subs": {
+            "vi": "Tôi sẽ sớm đăng chúng lên mạng."
+          }
+        },
+        {
+          "id": "a1-past-tense-19",
+          "text": "Please do!",
+          "start": 62.48,
+          "end": 63.93,
+          "subs": {
+            "vi": "Nhớ đăng nhé!"
+          }
+        },
+        {
+          "id": "a1-past-tense-20",
+          "text": "Did you do anything this weekend?",
+          "start": 64.72,
+          "end": 67.58,
+          "subs": {
+            "vi": "Cuối tuần này bạn có làm gì không?"
+          }
+        },
+        {
+          "id": "a1-past-tense-21",
+          "text": "I did.",
+          "start": 69.61,
+          "end": 71.08,
+          "subs": {
+            "vi": "Có."
+          }
+        },
+        {
+          "id": "a1-past-tense-22",
+          "text": "I took the train to the city and met my friend.",
+          "start": 72.81,
+          "end": 75.74,
+          "subs": {
+            "vi": "Tôi đi tàu vào thành phố và gặp bạn tôi."
+          }
+        },
+        {
+          "id": "a1-past-tense-23",
+          "text": "Oh, yeah!",
+          "start": 76.53,
+          "end": 77.97,
+          "subs": {
+            "vi": "Ồ, vậy à!"
+          }
+        },
+        {
+          "id": "a1-past-tense-24",
+          "text": "What did you do?",
+          "start": 78.76,
+          "end": 80.3,
+          "subs": {
+            "vi": "Bạn đã làm gì?"
+          }
+        },
+        {
+          "id": "a1-past-tense-25",
+          "text": "We had lunch and did some shopping.",
+          "start": 82.34,
+          "end": 84.65,
+          "subs": {
+            "vi": "Chúng tôi ăn trưa và đi mua sắm một chút."
+          }
+        },
+        {
+          "id": "a1-past-tense-26",
+          "text": "Did you buy anything?",
+          "start": 85.43,
+          "end": 87.45,
+          "subs": {
+            "vi": "Bạn có mua gì không?"
+          }
+        },
+        {
+          "id": "a1-past-tense-27",
+          "text": "No, I didn't.",
+          "start": 89.49,
+          "end": 91.1,
+          "subs": {
+            "vi": "Không, tôi không mua."
+          }
+        },
+        {
+          "id": "a1-past-tense-28",
+          "text": "I just went window shopping.",
+          "start": 92.83,
+          "end": 95.04,
+          "subs": {
+            "vi": "Tôi chỉ đi ngắm đồ thôi."
+          }
+        },
+        {
+          "id": "a1-past-tense-29",
+          "text": "I need to save money.",
+          "start": 96.76,
+          "end": 98.64,
+          "subs": {
+            "vi": "Tôi cần tiết kiệm tiền."
+          }
+        },
+        {
+          "id": "a1-past-tense-30",
+          "text": "Me, too!",
+          "start": 99.43,
+          "end": 100.87,
+          "subs": {
+            "vi": "Tôi cũng vậy!"
+          }
+        },
+        {
+          "id": "a1-past-tense-31",
+          "text": "How was your day?",
+          "start": 101.66,
+          "end": 103.47,
+          "subs": {
+            "vi": "Ngày của bạn thế nào?"
+          }
+        },
+        {
+          "id": "a1-past-tense-32",
+          "text": "Difficult.",
+          "start": 105.5,
+          "end": 106.87,
+          "subs": {
+            "vi": "Khó khăn."
+          }
+        },
+        {
+          "id": "a1-past-tense-33",
+          "text": "I was so busy.",
+          "start": 108.6,
+          "end": 110.31,
+          "subs": {
+            "vi": "Tôi rất bận."
+          }
+        },
+        {
+          "id": "a1-past-tense-34",
+          "text": "How so?",
+          "start": 111.09,
+          "end": 112.54,
+          "subs": {
+            "vi": "Sao vậy?"
+          }
+        },
+        {
+          "id": "a1-past-tense-35",
+          "text": "What happened at work?",
+          "start": 113.64,
+          "end": 115.42,
+          "subs": {
+            "vi": "Có chuyện gì ở chỗ làm?"
+          }
+        },
+        {
+          "id": "a1-past-tense-36",
+          "text": "A tour bus came in the restaurant for lunch.",
+          "start": 117.45,
+          "end": 120.2,
+          "subs": {
+            "vi": "Một chiếc xe buýt du lịch vào nhà hàng ăn trưa."
+          }
+        },
+        {
+          "id": "a1-past-tense-37",
+          "text": "They ordered a lot of food.",
+          "start": 121.92,
+          "end": 124.01,
+          "subs": {
+            "vi": "Họ gọi rất nhiều đồ ăn."
+          }
+        },
+        {
+          "id": "a1-past-tense-38",
+          "text": "We only had two waiters, so we were very busy.",
+          "start": 125.74,
+          "end": 128.74,
+          "subs": {
+            "vi": "Chúng tôi chỉ có hai bồi bàn, nên chúng tôi rất bận."
+          }
+        },
+        {
+          "id": "a1-past-tense-39",
+          "text": "Did you get a big tip?",
+          "start": 129.53,
+          "end": 131.45,
+          "subs": {
+            "vi": "Bạn có được tiền boa nhiều không?"
+          }
+        },
+        {
+          "id": "a1-past-tense-40",
+          "text": "We did.",
+          "start": 133.49,
+          "end": 134.72,
+          "subs": {
+            "vi": "Có."
+          }
+        },
+        {
+          "id": "a1-past-tense-41",
+          "text": "They left us fifty dollars!",
+          "start": 136.44,
+          "end": 138.56,
+          "subs": {
+            "vi": "Họ để lại cho chúng tôi năm mươi đô la!"
+          }
+        },
+        {
+          "id": "a1-past-tense-42",
+          "text": "Welcome home!",
+          "start": 139.35,
+          "end": 140.98,
+          "subs": {
+            "vi": "Chào mừng về nhà!"
+          }
+        },
+        {
+          "id": "a1-past-tense-43",
+          "text": "What did you do tonight?",
+          "start": 141.77,
+          "end": 143.7,
+          "subs": {
+            "vi": "Tối nay bạn đã làm gì?"
+          }
+        },
+        {
+          "id": "a1-past-tense-44",
+          "text": "I went to the movies with my friends.",
+          "start": 145.73,
+          "end": 148.14,
+          "subs": {
+            "vi": "Tôi đi xem phim với bạn bè."
+          }
+        },
+        {
+          "id": "a1-past-tense-45",
+          "text": "Fun!",
+          "start": 148.92,
+          "end": 150.08,
+          "subs": {
+            "vi": "Vui đấy!"
+          }
+        },
+        {
+          "id": "a1-past-tense-46",
+          "text": "What did you see?",
+          "start": 150.87,
+          "end": 152.46,
+          "subs": {
+            "vi": "Bạn đã xem phim gì?"
+          }
+        },
+        {
+          "id": "a1-past-tense-47",
+          "text": "We saw the new James Bond movie.",
+          "start": 154.49,
+          "end": 156.85,
+          "subs": {
+            "vi": "Chúng tôi xem phim James Bond mới."
+          }
+        },
+        {
+          "id": "a1-past-tense-48",
+          "text": "How was it?",
+          "start": 157.64,
+          "end": 159.16,
+          "subs": {
+            "vi": "Phim thế nào?"
+          }
+        },
+        {
+          "id": "a1-past-tense-49",
+          "text": "I heard it was good.",
+          "start": 160.25,
+          "end": 162.18,
+          "subs": {
+            "vi": "Tôi nghe nói nó hay."
+          }
+        },
+        {
+          "id": "a1-past-tense-50",
+          "text": "It was really good.",
+          "start": 163.9,
+          "end": 165.64,
+          "subs": {
+            "vi": "Nó rất hay."
+          }
+        },
+        {
+          "id": "a1-past-tense-51",
+          "text": "I liked it a lot.",
+          "start": 167.36,
+          "end": 169.19,
+          "subs": {
+            "vi": "Tôi rất thích nó."
+          }
+        },
+        {
+          "id": "a1-past-tense-52",
+          "text": "Did you do anything afterwards?",
+          "start": 169.98,
+          "end": 172.6,
+          "subs": {
+            "vi": "Sau đó bạn có làm gì nữa không?"
+          }
+        },
+        {
+          "id": "a1-past-tense-53",
+          "text": "Yes, we went to a cafe after the movie and talked a bit.",
+          "start": 174.63,
+          "end": 178.02,
+          "subs": {
+            "vi": "Có, chúng tôi đến một quán cà phê sau buổi phim và nói chuyện một lúc."
+          }
+        },
+        {
+          "id": "a1-past-tense-54",
+          "text": "Did you eat?",
+          "start": 178.81,
+          "end": 180.3,
+          "subs": {
+            "vi": "Bạn đã ăn chưa?"
+          }
+        },
+        {
+          "id": "a1-past-tense-55",
+          "text": "We ordered pizza.",
+          "start": 181.4,
+          "end": 183.26,
+          "subs": {
+            "vi": "Chúng tôi đã gọi pizza."
+          }
+        },
+        {
+          "id": "a1-past-tense-56",
+          "text": "Yes, I had dinner at the cafe.",
+          "start": 184.98,
+          "end": 187.27,
+          "subs": {
+            "vi": "Rồi, tôi đã ăn tối ở quán cà phê."
+          }
+        },
+        {
+          "id": "a1-past-tense-57",
+          "text": "Well, if you're still hungry, there's still some pizza in the kitchen.",
+          "start": 188.05,
+          "end": 192.28,
+          "subs": {
+            "vi": "Ừ, nếu bạn vẫn còn đói thì trong bếp vẫn còn ít pizza."
+          }
+        },
+        {
+          "id": "a1-past-tense-58",
+          "text": "Thanks, but I'm full.",
+          "start": 194.0,
+          "end": 195.88,
+          "subs": {
+            "vi": "Cảm ơn, nhưng tôi no rồi."
+          }
+        },
+        {
+          "id": "a1-past-tense-59",
+          "text": "I ate a big sandwich.",
+          "start": 197.61,
+          "end": 199.63,
+          "subs": {
+            "vi": "Tôi đã ăn một chiếc bánh sandwich lớn."
+          }
+        },
+        {
+          "id": "a1-past-tense-60",
+          "text": "Now a quick review.",
+          "start": 201.35,
+          "end": 203.16,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "a1-past-tense-61",
+          "text": "Question one: what did the man do yesterday, and what did he see?",
+          "start": 203.94,
+          "end": 208.2,
+          "subs": {
+            "vi": "Câu hỏi một: hôm qua người đàn ông đã làm gì, và anh ấy thấy gì?"
+          }
+        },
+        {
+          "id": "a1-past-tense-62",
+          "text": "he drove to the mountains and went hiking, and he saw deer, an eagle, and a bear.",
+          "start": 210.23,
+          "end": 215.21,
+          "subs": {
+            "vi": "anh ấy lái xe đến vùng núi và đi leo núi, và anh ấy thấy hươu, một con đại bàng và một con gấu."
+          }
+        },
+        {
+          "id": "a1-past-tense-63",
+          "text": "Question two: what did the woman do this weekend?",
+          "start": 215.99,
+          "end": 219.5,
+          "subs": {
+            "vi": "Câu hỏi hai: cuối tuần này người phụ nữ đã làm gì?"
+          }
+        },
+        {
+          "id": "a1-past-tense-64",
+          "text": "she took the train to the city, met her friend, had lunch, and went window shopping.",
+          "start": 221.54,
+          "end": 226.15,
+          "subs": {
+            "vi": "cô ấy đi tàu vào thành phố, gặp bạn, ăn trưa và đi ngắm đồ."
+          }
+        },
+        {
+          "id": "a1-past-tense-65",
+          "text": "Question three: why was the woman busy at work?",
+          "start": 226.94,
+          "end": 230.52,
+          "subs": {
+            "vi": "Câu hỏi ba: vì sao người phụ nữ bận ở chỗ làm?"
+          }
+        },
+        {
+          "id": "a1-past-tense-66",
+          "text": "a tour bus came in for lunch and ordered a lot of food, and there were only two waiters.",
+          "start": 232.56,
+          "end": 237.65,
+          "subs": {
+            "vi": "một chiếc xe buýt du lịch vào ăn trưa và gọi rất nhiều đồ ăn, và chỉ có hai bồi bàn."
+          }
+        },
+        {
+          "id": "a1-past-tense-67",
+          "text": "Question four: how much was the tip?",
+          "start": 238.44,
+          "end": 241.3,
+          "subs": {
+            "vi": "Câu hỏi bốn: tiền boa là bao nhiêu?"
+          }
+        },
+        {
+          "id": "a1-past-tense-68",
+          "text": "they left fifty dollars.",
+          "start": 243.33,
+          "end": 245.31,
+          "subs": {
+            "vi": "họ để lại năm mươi đô la."
+          }
+        },
+        {
+          "id": "a1-past-tense-69",
+          "text": "Question five: what did the woman do after the movie?",
+          "start": 246.09,
+          "end": 249.82,
+          "subs": {
+            "vi": "Câu hỏi năm: sau buổi phim người phụ nữ đã làm gì?"
+          }
+        },
+        {
+          "id": "a1-past-tense-70",
+          "text": "she went to a cafe, talked a bit, and had dinner.",
+          "start": 251.86,
+          "end": 254.86,
+          "subs": {
+            "vi": "cô ấy đến một quán cà phê, nói chuyện một lúc và ăn tối."
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/book/A1/A1-23-Past-Tense.html",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "A1",
+      "vocab": [
+        {
+          "word": "stayed",
+          "meaning": "ở lại",
+          "ipa": "/steɪd/",
+          "example": "I just stayed at home."
+        },
+        {
+          "word": "cleaned",
+          "meaning": "dọn dẹp",
+          "ipa": "/kliːnd/",
+          "example": "I cleaned the house."
+        },
+        {
+          "word": "hiking",
+          "meaning": "đi bộ đường dài, leo núi",
+          "ipa": "/ˈhaɪ.kɪŋ/",
+          "example": "I drove and went hiking."
+        },
+        {
+          "word": "deer",
+          "meaning": "con hươu",
+          "ipa": "/dɪr/",
+          "example": "We saw some deer."
+        },
+        {
+          "word": "eagle",
+          "meaning": "đại bàng",
+          "ipa": "/ˈiː.ɡəl/",
+          "example": "We saw an eagle."
+        },
+        {
+          "word": "bear",
+          "meaning": "con gấu",
+          "ipa": "/ber/",
+          "example": "We saw a bear!"
+        },
+        {
+          "word": "exciting",
+          "meaning": "thú vị, hào hứng",
+          "ipa": "/ɪkˈsaɪ.t̬ɪŋ/",
+          "example": "Wow! How exciting!"
+        },
+        {
+          "word": "photos",
+          "meaning": "ảnh",
+          "ipa": "/ˈfoʊ.t̬oʊz/",
+          "example": "I took a lot of photos."
+        },
+        {
+          "word": "post",
+          "meaning": "đăng (lên mạng)",
+          "ipa": "/poʊst/",
+          "example": "I'll post them online soon."
+        },
+        {
+          "word": "took the train",
+          "meaning": "đi tàu",
+          "ipa": "/tʊk ðə treɪn/",
+          "example": "I took the train to the city."
+        },
+        {
+          "word": "save money",
+          "meaning": "tiết kiệm tiền",
+          "ipa": "/seɪv ˈmʌn.i/",
+          "example": "I need to save money."
+        },
+        {
+          "word": "tour bus",
+          "meaning": "xe buýt du lịch",
+          "ipa": "/tʊr bʌs/",
+          "example": "A tour bus came for lunch."
+        },
+        {
+          "word": "waiters",
+          "meaning": "bồi bàn",
+          "ipa": "/ˈweɪ.t̬ɚz/",
+          "example": "We only had two waiters."
+        },
+        {
+          "word": "tip",
+          "meaning": "tiền boa",
+          "ipa": "/tɪp/",
+          "example": "Did you get a big tip?"
+        },
+        {
+          "word": "afterwards",
+          "meaning": "sau đó",
+          "ipa": "/ˈæf.tɚ.wɚdz/",
+          "example": "Did you do anything afterwards?"
+        },
+        {
+          "word": "hungry",
+          "meaning": "đói",
+          "ipa": "/ˈhʌŋ.ɡri/",
+          "example": "If you're still hungry, eat."
+        },
+        {
+          "word": "Nothing much.",
+          "meaning": "không có gì nhiều",
+          "star": true,
+          "ipa": "/ˈnʌθ.ɪŋ mʌtʃ/",
+          "example": "Nothing much. I stayed at home."
+        },
+        {
+          "word": "That sounds fun!",
+          "meaning": "nghe vui đấy!",
+          "star": true,
+          "ipa": "/ðæt saʊndz fʌn/",
+          "example": "That sounds fun!"
+        },
+        {
+          "word": "How so?",
+          "meaning": "sao vậy?",
+          "star": true,
+          "ipa": "/haʊ soʊ/",
+          "example": "How so? What happened at work?"
+        },
+        {
+          "word": "went window shopping",
+          "meaning": "đi ngắm đồ, chỉ xem không mua",
+          "star": true,
+          "ipa": "/went ˈwɪn.doʊ ˈʃɑː.pɪŋ/",
+          "example": "I just went window shopping."
+        },
+        {
+          "word": "I'm full.",
+          "meaning": "tôi no rồi",
+          "star": true,
+          "ipa": "/aɪm fʊl/",
+          "example": "Thanks, but I'm full."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "a1-articles",
+      "kind": "static",
+      "title": "A1-Articles",
+      "langId": "en",
+      "createdAt": 1797496797558,
+      "audioUrl": "lessons/voa/a1-articles.mp3",
+      "duration": 214.128,
+      "sentences": [
+        {
+          "id": "a1-articles-1",
+          "text": "Do you have a pen?",
+          "start": 0.0,
+          "end": 1.45,
+          "subs": {
+            "vi": "Bạn có bút mực không?"
+          }
+        },
+        {
+          "id": "a1-articles-2",
+          "text": "I forgot mine.",
+          "start": 2.54,
+          "end": 4.04,
+          "subs": {
+            "vi": "Tôi quên mang bút của tôi."
+          }
+        },
+        {
+          "id": "a1-articles-3",
+          "text": "I don't have a pen, but I have a pencil.",
+          "start": 5.76,
+          "end": 8.31,
+          "subs": {
+            "vi": "Tôi không có bút mực, nhưng tôi có bút chì."
+          }
+        },
+        {
+          "id": "a1-articles-4",
+          "text": "That works.",
+          "start": 9.1,
+          "end": 10.28,
+          "subs": {
+            "vi": "Được đấy."
+          }
+        },
+        {
+          "id": "a1-articles-5",
+          "text": "Do you have an eraser?",
+          "start": 11.07,
+          "end": 12.73,
+          "subs": {
+            "vi": "Bạn có cục tẩy không?"
+          }
+        },
+        {
+          "id": "a1-articles-6",
+          "text": "The pencil has an eraser.",
+          "start": 14.76,
+          "end": 16.74,
+          "subs": {
+            "vi": "Cây bút chì có tẩy."
+          }
+        },
+        {
+          "id": "a1-articles-7",
+          "text": "Perfect.",
+          "start": 17.52,
+          "end": 18.68,
+          "subs": {
+            "vi": "Hoàn hảo."
+          }
+        },
+        {
+          "id": "a1-articles-8",
+          "text": "And, do you have any paper?",
+          "start": 19.47,
+          "end": 21.3,
+          "subs": {
+            "vi": "Và bạn có giấy không?"
+          }
+        },
+        {
+          "id": "a1-articles-9",
+          "text": "My gosh, you don't have anything!",
+          "start": 23.33,
+          "end": 25.55,
+          "subs": {
+            "vi": "Trời ơi, bạn không có gì hết!"
+          }
+        },
+        {
+          "id": "a1-articles-10",
+          "text": "Would you like a sandwich?",
+          "start": 26.33,
+          "end": 28.07,
+          "subs": {
+            "vi": "Bạn có muốn một cái bánh sandwich không?"
+          }
+        },
+        {
+          "id": "a1-articles-11",
+          "text": "I would love a sandwich.",
+          "start": 30.1,
+          "end": 31.84,
+          "subs": {
+            "vi": "Tôi rất muốn một cái bánh sandwich."
+          }
+        },
+        {
+          "id": "a1-articles-12",
+          "text": "And some chips?",
+          "start": 32.62,
+          "end": 34.05,
+          "subs": {
+            "vi": "Và một ít khoai tây chiên nhé?"
+          }
+        },
+        {
+          "id": "a1-articles-13",
+          "text": "Some chips sound lovely.",
+          "start": 36.08,
+          "end": 37.86,
+          "subs": {
+            "vi": "Một ít khoai tây chiên nghe thật tuyệt."
+          }
+        },
+        {
+          "id": "a1-articles-14",
+          "text": "How about a drink?",
+          "start": 38.65,
+          "end": 40.14,
+          "subs": {
+            "vi": "Uống gì nhé?"
+          }
+        },
+        {
+          "id": "a1-articles-15",
+          "text": "Do you want a soda, or some iced tea?",
+          "start": 41.24,
+          "end": 43.74,
+          "subs": {
+            "vi": "Bạn muốn nước ngọt hay trà đá?"
+          }
+        },
+        {
+          "id": "a1-articles-16",
+          "text": "I'm OK.",
+          "start": 45.78,
+          "end": 47.03,
+          "subs": {
+            "vi": "Tôi ổn rồi."
+          }
+        },
+        {
+          "id": "a1-articles-17",
+          "text": "I have a water.",
+          "start": 48.75,
+          "end": 50.2,
+          "subs": {
+            "vi": "Tôi có một chai nước."
+          }
+        },
+        {
+          "id": "a1-articles-18",
+          "text": "Do you want the water in a glass with ice?",
+          "start": 50.99,
+          "end": 53.35,
+          "subs": {
+            "vi": "Bạn có muốn nước đổ vào ly có đá không?"
+          }
+        },
+        {
+          "id": "a1-articles-19",
+          "text": "No, the bottle is fine.",
+          "start": 55.38,
+          "end": 57.21,
+          "subs": {
+            "vi": "Không, để nguyên chai là được."
+          }
+        },
+        {
+          "id": "a1-articles-20",
+          "text": "How do you like your new house?",
+          "start": 58.0,
+          "end": 59.83,
+          "subs": {
+            "vi": "Bạn thấy ngôi nhà mới thế nào?"
+          }
+        },
+        {
+          "id": "a1-articles-21",
+          "text": "It's nice.",
+          "start": 61.86,
+          "end": 63.09,
+          "subs": {
+            "vi": "Đẹp đấy."
+          }
+        },
+        {
+          "id": "a1-articles-22",
+          "text": "It has a kitchen, a big bedroom, and a nice bathroom.",
+          "start": 64.81,
+          "end": 68.28,
+          "subs": {
+            "vi": "Nhà có một nhà bếp, một phòng ngủ lớn và một phòng tắm đẹp."
+          }
+        },
+        {
+          "id": "a1-articles-23",
+          "text": "What is the kitchen like?",
+          "start": 69.06,
+          "end": 70.85,
+          "subs": {
+            "vi": "Nhà bếp thế nào?"
+          }
+        },
+        {
+          "id": "a1-articles-24",
+          "text": "It is big, and it has a big stove.",
+          "start": 72.88,
+          "end": 75.33,
+          "subs": {
+            "vi": "Nó rộng, và có một cái bếp lớn."
+          }
+        },
+        {
+          "id": "a1-articles-25",
+          "text": "What about the bathroom?",
+          "start": 76.12,
+          "end": 77.76,
+          "subs": {
+            "vi": "Còn phòng tắm thì sao?"
+          }
+        },
+        {
+          "id": "a1-articles-26",
+          "text": "It does not have a bathtub, but it has a shower.",
+          "start": 79.79,
+          "end": 82.7,
+          "subs": {
+            "vi": "Nó không có bồn tắm, nhưng có vòi sen."
+          }
+        },
+        {
+          "id": "a1-articles-27",
+          "text": "Do you have a yard?",
+          "start": 83.49,
+          "end": 84.96,
+          "subs": {
+            "vi": "Bạn có sân không?"
+          }
+        },
+        {
+          "id": "a1-articles-28",
+          "text": "Yes, but the yard is small.",
+          "start": 87.0,
+          "end": 89.07,
+          "subs": {
+            "vi": "Có, nhưng sân nhỏ."
+          }
+        },
+        {
+          "id": "a1-articles-29",
+          "text": "It does have a nice tree though.",
+          "start": 90.79,
+          "end": 92.69,
+          "subs": {
+            "vi": "Nhưng có một cái cây đẹp đấy."
+          }
+        },
+        {
+          "id": "a1-articles-30",
+          "text": "Nice!",
+          "start": 93.48,
+          "end": 94.52,
+          "subs": {
+            "vi": "Tuyệt!"
+          }
+        },
+        {
+          "id": "a1-articles-31",
+          "text": "Do you have a nice view?",
+          "start": 95.3,
+          "end": 97.04,
+          "subs": {
+            "vi": "Bạn có view đẹp không?"
+          }
+        },
+        {
+          "id": "a1-articles-32",
+          "text": "No, the view is terrible.",
+          "start": 99.07,
+          "end": 100.88,
+          "subs": {
+            "vi": "Không, view rất tệ."
+          }
+        },
+        {
+          "id": "a1-articles-33",
+          "text": "There is a tall building next door.",
+          "start": 102.6,
+          "end": 104.74,
+          "subs": {
+            "vi": "Có một tòa nhà cao ở bên cạnh."
+          }
+        },
+        {
+          "id": "a1-articles-34",
+          "text": "How was the wedding party?",
+          "start": 105.53,
+          "end": 107.38,
+          "subs": {
+            "vi": "Tiệc cưới thế nào?"
+          }
+        },
+        {
+          "id": "a1-articles-35",
+          "text": "Did you have fun?",
+          "start": 108.48,
+          "end": 109.88,
+          "subs": {
+            "vi": "Bạn có vui không?"
+          }
+        },
+        {
+          "id": "a1-articles-36",
+          "text": "Yes, it was fun.",
+          "start": 111.91,
+          "end": 113.36,
+          "subs": {
+            "vi": "Có, vui lắm."
+          }
+        },
+        {
+          "id": "a1-articles-37",
+          "text": "The food was delicious.",
+          "start": 115.08,
+          "end": 116.91,
+          "subs": {
+            "vi": "Đồ ăn rất ngon."
+          }
+        },
+        {
+          "id": "a1-articles-38",
+          "text": "What food did they have?",
+          "start": 117.7,
+          "end": 119.43,
+          "subs": {
+            "vi": "Họ có món gì?"
+          }
+        },
+        {
+          "id": "a1-articles-39",
+          "text": "There was a salad bar, a drink bar, and a buffet.",
+          "start": 121.47,
+          "end": 124.74,
+          "subs": {
+            "vi": "Có một quầy salad, một quầy đồ uống và một bữa tiệc buffet."
+          }
+        },
+        {
+          "id": "a1-articles-40",
+          "text": "That sounds nice!",
+          "start": 125.52,
+          "end": 127.02,
+          "subs": {
+            "vi": "Nghe hay đấy!"
+          }
+        },
+        {
+          "id": "a1-articles-41",
+          "text": "Was there a band?",
+          "start": 127.8,
+          "end": 129.23,
+          "subs": {
+            "vi": "Có ban nhạc không?"
+          }
+        },
+        {
+          "id": "a1-articles-42",
+          "text": "No, but there was a DJ.",
+          "start": 131.26,
+          "end": 133.31,
+          "subs": {
+            "vi": "Không, nhưng có một DJ."
+          }
+        },
+        {
+          "id": "a1-articles-43",
+          "text": "Cool!",
+          "start": 134.09,
+          "end": 135.08,
+          "subs": {
+            "vi": "Hay quá!"
+          }
+        },
+        {
+          "id": "a1-articles-44",
+          "text": "How was the music?",
+          "start": 135.87,
+          "end": 137.44,
+          "subs": {
+            "vi": "Âm nhạc thế nào?"
+          }
+        },
+        {
+          "id": "a1-articles-45",
+          "text": "Not great.",
+          "start": 139.47,
+          "end": 140.73,
+          "subs": {
+            "vi": "Không hay lắm."
+          }
+        },
+        {
+          "id": "a1-articles-46",
+          "text": "All the songs they played were really old.",
+          "start": 142.45,
+          "end": 144.88,
+          "subs": {
+            "vi": "Tất cả các bài họ chơi đều rất cũ."
+          }
+        },
+        {
+          "id": "a1-articles-47",
+          "text": "That sounds like a boring party.",
+          "start": 145.66,
+          "end": 147.78,
+          "subs": {
+            "vi": "Nghe như một bữa tiệc chán."
+          }
+        },
+        {
+          "id": "a1-articles-48",
+          "text": "No, it was fun.",
+          "start": 149.51,
+          "end": 150.93,
+          "subs": {
+            "vi": "Không, nó vui mà."
+          }
+        },
+        {
+          "id": "a1-articles-49",
+          "text": "The atmosphere was good.",
+          "start": 152.65,
+          "end": 154.5,
+          "subs": {
+            "vi": "Không khí rất tốt."
+          }
+        },
+        {
+          "id": "a1-articles-50",
+          "text": "Everyone had a good time.",
+          "start": 156.23,
+          "end": 158.08,
+          "subs": {
+            "vi": "Ai cũng có khoảng thời gian vui vẻ."
+          }
+        },
+        {
+          "id": "a1-articles-51",
+          "text": "Now a quick review.",
+          "start": 159.8,
+          "end": 161.39,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "a1-articles-52",
+          "text": "Question one: what did the man forget, and what does the woman have?",
+          "start": 162.18,
+          "end": 166.0,
+          "subs": {
+            "vi": "Câu hỏi một: người đàn ông quên gì, và người phụ nữ có gì?"
+          }
+        },
+        {
+          "id": "a1-articles-53",
+          "text": "he forgot his pen, and she has a pencil with an eraser.",
+          "start": 168.04,
+          "end": 171.52,
+          "subs": {
+            "vi": "anh ấy quên bút mực, và cô ấy có một cây bút chì có tẩy."
+          }
+        },
+        {
+          "id": "a1-articles-54",
+          "text": "Question two: what does the woman want to eat and drink?",
+          "start": 172.31,
+          "end": 175.53,
+          "subs": {
+            "vi": "Câu hỏi hai: người phụ nữ muốn ăn và uống gì?"
+          }
+        },
+        {
+          "id": "a1-articles-55",
+          "text": "she wants a sandwich and some chips, and she has a water.",
+          "start": 177.57,
+          "end": 180.89,
+          "subs": {
+            "vi": "cô ấy muốn một cái bánh sandwich và một ít khoai tây chiên, và cô ấy có một chai nước."
+          }
+        },
+        {
+          "id": "a1-articles-56",
+          "text": "Question three: what does the new house have, and what does it not have?",
+          "start": 181.67,
+          "end": 185.54,
+          "subs": {
+            "vi": "Câu hỏi ba: ngôi nhà mới có gì, và không có gì?"
+          }
+        },
+        {
+          "id": "a1-articles-57",
+          "text": "it has a kitchen, a big bedroom, a nice bathroom and a shower, but it does not have a bathtub.",
+          "start": 187.58,
+          "end": 193.44,
+          "subs": {
+            "vi": "nó có nhà bếp, một phòng ngủ lớn, một phòng tắm đẹp và vòi sen, nhưng không có bồn tắm."
+          }
+        },
+        {
+          "id": "a1-articles-58",
+          "text": "Question four: how is the view from the house?",
+          "start": 194.23,
+          "end": 196.97,
+          "subs": {
+            "vi": "Câu hỏi bốn: view từ ngôi nhà thế nào?"
+          }
+        },
+        {
+          "id": "a1-articles-59",
+          "text": "the view is terrible because there is a tall building next door.",
+          "start": 199.0,
+          "end": 202.73,
+          "subs": {
+            "vi": "view rất tệ vì có một tòa nhà cao ở bên cạnh."
+          }
+        },
+        {
+          "id": "a1-articles-60",
+          "text": "Question five: why was the wedding party fun?",
+          "start": 203.52,
+          "end": 206.45,
+          "subs": {
+            "vi": "Câu hỏi năm: vì sao tiệc cưới vui?"
+          }
+        },
+        {
+          "id": "a1-articles-61",
+          "text": "the food was delicious, the atmosphere was good, and everyone had a good time.",
+          "start": 208.49,
+          "end": 213.34,
+          "subs": {
+            "vi": "đồ ăn rất ngon, không khí tốt, và ai cũng có khoảng thời gian vui vẻ."
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/book/A1/A1-24-Articles.html",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "A1",
+      "vocab": [
+        {
+          "word": "pencil",
+          "meaning": "bút chì",
+          "ipa": "/ˈpen.səl/",
+          "example": "I have a pencil."
+        },
+        {
+          "word": "eraser",
+          "meaning": "cục tẩy",
+          "ipa": "/ɪˈreɪ.sɚ/",
+          "example": "The pencil has an eraser."
+        },
+        {
+          "word": "paper",
+          "meaning": "giấy",
+          "ipa": "/ˈpeɪ.pɚ/",
+          "example": "Do you have any paper?"
+        },
+        {
+          "word": "chips",
+          "meaning": "khoai tây chiên (túi)",
+          "ipa": "/tʃɪps/",
+          "example": "And some chips?"
+        },
+        {
+          "word": "iced tea",
+          "meaning": "trà đá",
+          "ipa": "/aɪst tiː/",
+          "example": "A soda, or some iced tea?"
+        },
+        {
+          "word": "bottle",
+          "meaning": "cái chai",
+          "ipa": "/ˈbɑː.t̬əl/",
+          "example": "No, the bottle is fine."
+        },
+        {
+          "word": "bathtub",
+          "meaning": "bồn tắm",
+          "ipa": "/ˈbæθ.tʌb/",
+          "example": "It does not have a bathtub."
+        },
+        {
+          "word": "yard",
+          "meaning": "sân (quanh nhà)",
+          "ipa": "/jɑːrd/",
+          "example": "Do you have a yard?"
+        },
+        {
+          "word": "view",
+          "meaning": "cảnh nhìn ra, tầm nhìn",
+          "ipa": "/vjuː/",
+          "example": "The view is terrible."
+        },
+        {
+          "word": "next door",
+          "meaning": "bên cạnh nhà",
+          "ipa": "/nekst dɔːr/",
+          "example": "A tall building next door."
+        },
+        {
+          "word": "wedding party",
+          "meaning": "tiệc cưới",
+          "ipa": "/ˈwed.ɪŋ ˈpɑːr.t̬i/",
+          "example": "How was the wedding party?"
+        },
+        {
+          "word": "buffet",
+          "meaning": "tiệc buffet",
+          "ipa": "/bəˈfeɪ/",
+          "example": "There was a buffet."
+        },
+        {
+          "word": "band",
+          "meaning": "ban nhạc",
+          "ipa": "/bænd/",
+          "example": "Was there a band?"
+        },
+        {
+          "word": "DJ",
+          "meaning": "người chơi nhạc, DJ",
+          "ipa": "/ˈdiː.dʒeɪ/",
+          "example": "There was a DJ."
+        },
+        {
+          "word": "delicious",
+          "meaning": "rất ngon",
+          "ipa": "/dɪˈlɪʃ.əs/",
+          "example": "The food was delicious."
+        },
+        {
+          "word": "atmosphere",
+          "meaning": "không khí",
+          "ipa": "/ˈæt.mə.sfɪr/",
+          "example": "The atmosphere was good."
+        },
+        {
+          "word": "That works.",
+          "meaning": "được đấy, vậy là ổn",
+          "star": true,
+          "ipa": "/ðæt wɝːks/",
+          "example": "That works. Do you have an eraser?"
+        },
+        {
+          "word": "My gosh!",
+          "meaning": "trời ơi!",
+          "star": true,
+          "ipa": "/maɪ ɡɑːʃ/",
+          "example": "My gosh, you don't have anything!"
+        },
+        {
+          "word": "How do you like ...?",
+          "meaning": "bạn thấy ... thế nào?",
+          "star": true,
+          "ipa": "/haʊ duː juː laɪk/",
+          "example": "How do you like your new house?"
+        },
+        {
+          "word": "What is ... like?",
+          "meaning": "... thế nào, trông ra sao?",
+          "star": true,
+          "ipa": "/wʌt ɪz laɪk/",
+          "example": "What is the kitchen like?"
+        },
+        {
+          "word": "Everyone had a good time.",
+          "meaning": "ai cũng vui vẻ",
+          "star": true,
+          "ipa": "/ˈev.ri.wʌn hæd ə ɡʊd taɪm/",
+          "example": "The atmosphere was good. Everyone had a good time."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "a1-any-some",
+      "kind": "static",
+      "title": "A1-Any-Some",
+      "langId": "en",
+      "createdAt": 1797496907573,
+      "audioUrl": "lessons/voa/a1-any-some.mp3",
+      "duration": 157.992,
+      "sentences": [
+        {
+          "id": "a1-any-some-1",
+          "text": "Do you have any paper?",
+          "start": 0.0,
+          "end": 1.64,
+          "subs": {
+            "vi": "Bạn có giấy không?"
+          }
+        },
+        {
+          "id": "a1-any-some-2",
+          "text": "I have some, but not much.",
+          "start": 3.67,
+          "end": 5.6,
+          "subs": {
+            "vi": "Tôi có một ít, nhưng không nhiều."
+          }
+        },
+        {
+          "id": "a1-any-some-3",
+          "text": "How much do you have?",
+          "start": 6.39,
+          "end": 7.98,
+          "subs": {
+            "vi": "Bạn có bao nhiêu?"
+          }
+        },
+        {
+          "id": "a1-any-some-4",
+          "text": "I have about ten sheets of paper.",
+          "start": 10.01,
+          "end": 12.08,
+          "subs": {
+            "vi": "Tôi có khoảng mười tờ giấy."
+          }
+        },
+        {
+          "id": "a1-any-some-5",
+          "text": "Oh, that is plenty.",
+          "start": 12.87,
+          "end": 14.51,
+          "subs": {
+            "vi": "Ồ, vậy là nhiều rồi."
+          }
+        },
+        {
+          "id": "a1-any-some-6",
+          "text": "I just need five sheets.",
+          "start": 15.29,
+          "end": 17.12,
+          "subs": {
+            "vi": "Tôi chỉ cần năm tờ."
+          }
+        },
+        {
+          "id": "a1-any-some-7",
+          "text": "OK, here you go.",
+          "start": 18.85,
+          "end": 20.53,
+          "subs": {
+            "vi": "Được, của bạn đây."
+          }
+        },
+        {
+          "id": "a1-any-some-8",
+          "text": "Do we have any eggs?",
+          "start": 21.32,
+          "end": 22.91,
+          "subs": {
+            "vi": "Nhà mình có trứng không?"
+          }
+        },
+        {
+          "id": "a1-any-some-9",
+          "text": "We have some.",
+          "start": 24.94,
+          "end": 26.17,
+          "subs": {
+            "vi": "Có một ít."
+          }
+        },
+        {
+          "id": "a1-any-some-10",
+          "text": "Maybe three eggs.",
+          "start": 27.9,
+          "end": 29.32,
+          "subs": {
+            "vi": "Có lẽ ba quả."
+          }
+        },
+        {
+          "id": "a1-any-some-11",
+          "text": "OK, and do we have any cheese?",
+          "start": 30.11,
+          "end": 32.32,
+          "subs": {
+            "vi": "Được, và nhà mình có phô mai không?"
+          }
+        },
+        {
+          "id": "a1-any-some-12",
+          "text": "No, we don't have any cheese.",
+          "start": 34.35,
+          "end": 36.52,
+          "subs": {
+            "vi": "Không, nhà mình không có phô mai."
+          }
+        },
+        {
+          "id": "a1-any-some-13",
+          "text": "Oh, that's too bad.",
+          "start": 37.31,
+          "end": 38.92,
+          "subs": {
+            "vi": "Ồ, tiếc quá."
+          }
+        },
+        {
+          "id": "a1-any-some-14",
+          "text": "I want to make an omelet.",
+          "start": 39.71,
+          "end": 41.54,
+          "subs": {
+            "vi": "Anh muốn làm món trứng ốp la cuộn."
+          }
+        },
+        {
+          "id": "a1-any-some-15",
+          "text": "Well, I can go to the store and buy some.",
+          "start": 43.26,
+          "end": 45.88,
+          "subs": {
+            "vi": "Ừ, em có thể ra cửa hàng mua một ít."
+          }
+        },
+        {
+          "id": "a1-any-some-16",
+          "text": "No, that's OK.",
+          "start": 46.67,
+          "end": 48.21,
+          "subs": {
+            "vi": "Không, không sao đâu."
+          }
+        },
+        {
+          "id": "a1-any-some-17",
+          "text": "I'll just have toast.",
+          "start": 49.0,
+          "end": 50.54,
+          "subs": {
+            "vi": "Anh sẽ ăn bánh mì nướng thôi."
+          }
+        },
+        {
+          "id": "a1-any-some-18",
+          "text": "Care for some coffee?",
+          "start": 51.33,
+          "end": 53.01,
+          "subs": {
+            "vi": "Bạn uống chút cà phê nhé?"
+          }
+        },
+        {
+          "id": "a1-any-some-19",
+          "text": "I would love some.",
+          "start": 55.05,
+          "end": 56.35,
+          "subs": {
+            "vi": "Tôi rất muốn."
+          }
+        },
+        {
+          "id": "a1-any-some-20",
+          "text": "Cream or sugar?",
+          "start": 57.14,
+          "end": 58.61,
+          "subs": {
+            "vi": "Kem hay đường?"
+          }
+        },
+        {
+          "id": "a1-any-some-21",
+          "text": "No sugar, but I'll take a little cream, please!",
+          "start": 60.64,
+          "end": 63.67,
+          "subs": {
+            "vi": "Không đường, nhưng cho tôi một chút kem nhé!"
+          }
+        },
+        {
+          "id": "a1-any-some-22",
+          "text": "Oh, you know what, we don't have any cream.",
+          "start": 64.46,
+          "end": 67.01,
+          "subs": {
+            "vi": "Ồ, bạn biết không, nhà mình không có kem."
+          }
+        },
+        {
+          "id": "a1-any-some-23",
+          "text": "Is milk OK?",
+          "start": 67.8,
+          "end": 69.36,
+          "subs": {
+            "vi": "Sữa được không?"
+          }
+        },
+        {
+          "id": "a1-any-some-24",
+          "text": "That's fine.",
+          "start": 71.4,
+          "end": 72.56,
+          "subs": {
+            "vi": "Được thôi."
+          }
+        },
+        {
+          "id": "a1-any-some-25",
+          "text": "So, what did you get for lunch?",
+          "start": 73.34,
+          "end": 75.29,
+          "subs": {
+            "vi": "Vậy, bạn mua gì cho bữa trưa?"
+          }
+        },
+        {
+          "id": "a1-any-some-26",
+          "text": "I bought some stuff to make sandwiches.",
+          "start": 77.33,
+          "end": 79.59,
+          "subs": {
+            "vi": "Tôi mua một ít đồ để làm bánh sandwich."
+          }
+        },
+        {
+          "id": "a1-any-some-27",
+          "text": "Oh great!",
+          "start": 80.38,
+          "end": 81.58,
+          "subs": {
+            "vi": "Ồ tuyệt!"
+          }
+        },
+        {
+          "id": "a1-any-some-28",
+          "text": "Did you buy any potato chips?",
+          "start": 82.37,
+          "end": 84.54,
+          "subs": {
+            "vi": "Bạn có mua khoai tây chiên không?"
+          }
+        },
+        {
+          "id": "a1-any-some-29",
+          "text": "No, I did not.",
+          "start": 86.57,
+          "end": 88.06,
+          "subs": {
+            "vi": "Không, tôi không mua."
+          }
+        },
+        {
+          "id": "a1-any-some-30",
+          "text": "I did not see any.",
+          "start": 89.79,
+          "end": 91.16,
+          "subs": {
+            "vi": "Tôi không thấy cái nào."
+          }
+        },
+        {
+          "id": "a1-any-some-31",
+          "text": "That's OK.",
+          "start": 91.95,
+          "end": 93.32,
+          "subs": {
+            "vi": "Không sao."
+          }
+        },
+        {
+          "id": "a1-any-some-32",
+          "text": "We have some pretzels.",
+          "start": 94.11,
+          "end": 95.8,
+          "subs": {
+            "vi": "Nhà mình có bánh quy pretzel."
+          }
+        },
+        {
+          "id": "a1-any-some-33",
+          "text": "That will work.",
+          "start": 97.52,
+          "end": 98.75,
+          "subs": {
+            "vi": "Vậy cũng được."
+          }
+        },
+        {
+          "id": "a1-any-some-34",
+          "text": "Now a quick review.",
+          "start": 100.47,
+          "end": 101.96,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "a1-any-some-35",
+          "text": "Question one: how much paper does the woman have, and how much does the man need?",
+          "start": 102.75,
+          "end": 107.53,
+          "subs": {
+            "vi": "Câu hỏi một: người phụ nữ có bao nhiêu giấy, và người đàn ông cần bao nhiêu?"
+          }
+        },
+        {
+          "id": "a1-any-some-36",
+          "text": "she has about ten sheets, and he needs five sheets.",
+          "start": 109.57,
+          "end": 112.84,
+          "subs": {
+            "vi": "cô ấy có khoảng mười tờ, và anh ấy cần năm tờ."
+          }
+        },
+        {
+          "id": "a1-any-some-37",
+          "text": "Question two: what does the woman say about the eggs and the cheese?",
+          "start": 113.63,
+          "end": 117.47,
+          "subs": {
+            "vi": "Câu hỏi hai: người phụ nữ nói gì về trứng và phô mai?"
+          }
+        },
+        {
+          "id": "a1-any-some-38",
+          "text": "they have about three eggs, but they do not have any cheese.",
+          "start": 119.51,
+          "end": 123.04,
+          "subs": {
+            "vi": "họ có khoảng ba quả trứng, nhưng không có phô mai."
+          }
+        },
+        {
+          "id": "a1-any-some-39",
+          "text": "Question three: what will the man have, and why?",
+          "start": 123.83,
+          "end": 126.76,
+          "subs": {
+            "vi": "Câu hỏi ba: người đàn ông sẽ ăn gì, và vì sao?"
+          }
+        },
+        {
+          "id": "a1-any-some-40",
+          "text": "he will have toast, because there is no cheese to make an omelet.",
+          "start": 128.8,
+          "end": 132.55,
+          "subs": {
+            "vi": "anh ấy sẽ ăn bánh mì nướng, vì không có phô mai để làm trứng ốp la cuộn."
+          }
+        },
+        {
+          "id": "a1-any-some-41",
+          "text": "Question four: what does the woman want in her coffee, and what does the man give her?",
+          "start": 133.34,
+          "end": 137.95,
+          "subs": {
+            "vi": "Câu hỏi bốn: người phụ nữ muốn gì trong cà phê, và người đàn ông đưa cho cô ấy gì?"
+          }
+        },
+        {
+          "id": "a1-any-some-42",
+          "text": "she wants a little cream and no sugar, but they do not have any cream, so he gives her milk.",
+          "start": 139.99,
+          "end": 145.39,
+          "subs": {
+            "vi": "cô ấy muốn một chút kem và không đường, nhưng họ không có kem, nên anh ấy đưa sữa."
+          }
+        },
+        {
+          "id": "a1-any-some-43",
+          "text": "Question five: what did the woman buy for lunch, and what did she not see?",
+          "start": 146.18,
+          "end": 150.34,
+          "subs": {
+            "vi": "Câu hỏi năm: người phụ nữ mua gì cho bữa trưa, và cô ấy không thấy gì?"
+          }
+        },
+        {
+          "id": "a1-any-some-44",
+          "text": "she bought some stuff to make sandwiches, and she did not see any potato chips.",
+          "start": 152.37,
+          "end": 157.21,
+          "subs": {
+            "vi": "cô ấy mua một ít đồ để làm bánh sandwich, và cô ấy không thấy khoai tây chiên."
+          }
+        }
+      ],
+      "level": "A1",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/book/A1/A1-25-Any-Some.html",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "A1",
+      "vocab": [
+        {
+          "word": "sheets of paper",
+          "meaning": "tờ giấy",
+          "ipa": "/ʃiːts əv ˈpeɪ.pɚ/",
+          "example": "I have about ten sheets of paper."
+        },
+        {
+          "word": "plenty",
+          "meaning": "nhiều, đủ dùng",
+          "ipa": "/ˈplen.t̬i/",
+          "example": "Oh, that is plenty."
+        },
+        {
+          "word": "eggs",
+          "meaning": "trứng",
+          "ipa": "/eɡz/",
+          "example": "Do we have any eggs?"
+        },
+        {
+          "word": "cheese",
+          "meaning": "phô mai",
+          "ipa": "/tʃiːz/",
+          "example": "We don't have any cheese."
+        },
+        {
+          "word": "omelet",
+          "meaning": "trứng ốp la cuộn",
+          "ipa": "/ˈɑːm.lət/",
+          "example": "I want to make an omelet."
+        },
+        {
+          "word": "toast",
+          "meaning": "bánh mì nướng",
+          "ipa": "/toʊst/",
+          "example": "I'll just have toast."
+        },
+        {
+          "word": "store",
+          "meaning": "cửa hàng",
+          "ipa": "/stɔːr/",
+          "example": "I can go to the store."
+        },
+        {
+          "word": "coffee",
+          "meaning": "cà phê",
+          "ipa": "/ˈkɑː.fi/",
+          "example": "Care for some coffee?"
+        },
+        {
+          "word": "cream",
+          "meaning": "kem sữa (cho cà phê)",
+          "ipa": "/kriːm/",
+          "example": "I'll take a little cream."
+        },
+        {
+          "word": "sugar",
+          "meaning": "đường",
+          "ipa": "/ˈʃʊɡ.ɚ/",
+          "example": "No sugar, please."
+        },
+        {
+          "word": "milk",
+          "meaning": "sữa",
+          "ipa": "/mɪlk/",
+          "example": "Is milk OK?"
+        },
+        {
+          "word": "stuff",
+          "meaning": "đồ, thứ",
+          "ipa": "/stʌf/",
+          "example": "I bought some stuff."
+        },
+        {
+          "word": "sandwiches",
+          "meaning": "bánh sandwich",
+          "ipa": "/ˈsæn.wɪ.dʒɪz/",
+          "example": "Stuff to make sandwiches."
+        },
+        {
+          "word": "potato chips",
+          "meaning": "khoai tây chiên (túi)",
+          "ipa": "/pəˈteɪ.t̬oʊ tʃɪps/",
+          "example": "Did you buy any potato chips?"
+        },
+        {
+          "word": "pretzels",
+          "meaning": "bánh pretzel",
+          "ipa": "/ˈpret.səlz/",
+          "example": "We have some pretzels."
+        },
+        {
+          "word": "buy",
+          "meaning": "mua",
+          "ipa": "/baɪ/",
+          "example": "I can buy some."
+        },
+        {
+          "word": "Here you go.",
+          "meaning": "của bạn đây",
+          "star": true,
+          "ipa": "/hɪr juː ɡoʊ/",
+          "example": "OK, here you go."
+        },
+        {
+          "word": "Care for some ...?",
+          "meaning": "bạn dùng chút ... nhé?",
+          "star": true,
+          "ipa": "/ker fɔːr sʌm/",
+          "example": "Care for some coffee?"
+        },
+        {
+          "word": "I have some, but not much.",
+          "meaning": "tôi có một ít, nhưng không nhiều",
+          "star": true,
+          "ipa": "/aɪ hæv sʌm bʌt nɑːt mʌtʃ/",
+          "example": "I have some, but not much."
+        },
+        {
+          "word": "Oh, you know what, ...",
+          "meaning": "à, bạn biết không, ...",
+          "star": true,
+          "ipa": "/oʊ juː noʊ wʌt/",
+          "example": "Oh, you know what, we don't have any."
+        },
+        {
+          "word": "I'll just have ...",
+          "meaning": "tôi dùng ... thôi",
+          "star": true,
+          "ipa": "/aɪl dʒʌst hæv/",
+          "example": "I'll just have toast."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
     }
   ]
 }
