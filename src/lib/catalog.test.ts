@@ -314,6 +314,21 @@ describe('loadLessons (folder files)', () => {
     expect(r.warnings).toEqual([])
   })
 
+  it('does not fetch the file of a hidden folder, unless the admin asks for it', async () => {
+    const hiddenIndex = { version: 1, folders: [{ name: 'A1', file: 'a1.json' }, { name: 'Redo 1', file: 'redo-1.json', hidden: true }] }
+    const asked: string[] = []
+    const fetchFn = (path: string) => {
+      asked.push(path)
+      return serve({ 'lessons/index.json': hiddenIndex, 'lessons/a1.json': { version: 1, lessons: [a] }, 'lessons/redo-1.json': { version: 1, lessons: [b] } })(path)
+    }
+    const learner = await loadLessons(fetchFn)
+    expect(asked).toEqual(['lessons/index.json', 'lessons/a1.json'])
+    expect(learner.lessons.map((l) => l.id)).toEqual(['a1-x'])
+    expect(learner.folders?.[1].hidden).toBe(true)
+    const admin = await loadLessons(fetchFn, true)
+    expect(admin.lessons.map((l) => l.id)).toEqual(['a1-x', 'redo-x'])
+  })
+
   it('a folder file that fails only loses its own lessons', async () => {
     const r = await loadLessons(serve({ 'lessons/index.json': index, 'lessons/a1.json': { version: 1, lessons: [a] } }))
     expect(r.lessons.map((l) => l.id)).toEqual(['a1-x'])

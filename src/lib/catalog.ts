@@ -1,5 +1,6 @@
 /** Catalogs of built-in lessons (public/lessons/index.json plus one <folder>.json per folder): loading and runtime validation. */
 
+import { isAdminMode } from './features.ts'
 import { cleanFolderName, parseFolders, type FolderDef } from './folders.ts'
 import { parseVocab } from './vocab.ts'
 import { parseSubs } from './subtitles.ts'
@@ -191,14 +192,18 @@ export const FOLDER_FILE = /^[a-z0-9][a-z0-9-]*\.json$/
  * Load the lessons. index.json is either the old single file (a "lessons" list) or a list of folders
  * (`folders: [{ name, file?, lock? }]`) whose lessons live in `lessons/<file>`; the files are fetched
  * in parallel and merged in the order of the folders. A folder file that fails only costs its own lessons
- * (a warning); a failing index.json rejects.
+ * (a warning); a failing index.json rejects. The files of hidden folders are not fetched (learners never see
+ * them), unless `includeHidden` (the admin).
  */
-export async function loadLessons(fetchJsonFn: (path: string) => Promise<unknown> = fetchJson): Promise<LessonsFile> {
+export async function loadLessons(
+  fetchJsonFn: (path: string) => Promise<unknown> = fetchJson,
+  includeHidden = false,
+): Promise<LessonsFile> {
   const index = await fetchJsonFn(LESSONS_INDEX)
   if (!isRecord(index) || Array.isArray(index.lessons)) return parseLessonsFile(index)
   const folders = parseFolders(index.folders)
   const files = (Array.isArray(index.folders) ? (index.folders as unknown[]) : [])
-    .map((f) => (isRecord(f) && typeof f.file === 'string' ? f.file : null))
+    .map((f) => (isRecord(f) && typeof f.file === 'string' && (includeHidden || f.hidden !== true) ? f.file : null))
     .filter((f): f is string => f !== null)
   const warnings: string[] = []
   const parts = await Promise.allSettled(files.map((file) => (FOLDER_FILE.test(file) ? fetchJsonFn(`lessons/${file}`) : Promise.reject(new Error('bad file name')))))
@@ -229,7 +234,7 @@ export async function loadCatalog(): Promise<LoadedCatalog> {
   let folders: FolderDef[] = []
   let error: string | null = null
   try {
-    const loaded = await loadLessons()
+    const loaded = await loadLessons(fetchJson, typeof window !== 'undefined' && isAdminMode(window.location.search))
     lessons = loaded.lessons
     folders = loaded.folders ?? []
     warnings.push(...loaded.warnings)

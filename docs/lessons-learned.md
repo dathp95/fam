@@ -634,3 +634,10 @@ Cách làm và các bẫy gặp phải:
 - Gắn sao chỉ MỘT lần mỗi từ: danh sách đã gắn lưu ở `fam.favorites.seeded` (tách khỏi favorites để không đổi định dạng sao lưu). Nếu không, từ bị bỏ sao sẽ tự quay lại mỗi lần mở app.
 - Bài đã nạp trước đó không có `star`; muốn đánh dấu phải nạp lại hoặc thêm `"star": true` vào JSON.
 - Effect trong `Home.tsx` thêm 1 cảnh báo oxlint `set-state-in-effect` (đồng bộ từ catalog vào localStorage, chấp nhận).
+
+## Folder `hidden` không còn tải file JSON (2026-12-17)
+
+- Trước đây `loadLessons` tải file của MỌI folder, kể cả folder admin đã ẩn, nên ẩn IELTS vẫn tốn ~845 KB (nén) mỗi lần mở app.
+- Giờ người học không tải file của folder có `hidden: true` (và service worker cũng không lưu chúng); admin (dev + `?admin=khóa`) vẫn tải đủ để quản lý, `loadLessons(fetchFn, includeHidden)`.
+- Folder có mật khẩu (`lock`) vẫn tải cho mọi người vì cần sẵn dữ liệu khi nhập đúng mật khẩu.
+- Hệ quả: bài của folder ẩn không còn trong thống kê/tiến độ của người học; muốn bật lại folder thì bỏ ẩn trong admin rồi deploy.

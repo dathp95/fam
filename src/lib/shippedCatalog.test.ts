@@ -39,7 +39,7 @@ describe('shipped catalogs', () => {
     const loaded = await loadLessons((path) => {
       const name = path.split('/').pop() as string
       return Promise.resolve(name === 'index.json' ? shippedIndex : folderFiles[name])
-    })
+    }, true)
     expect(loaded.warnings).toEqual([])
     expect(loaded.lessons.map((l) => l.id).sort()).toEqual(lessonsFile.lessons.map((l) => l.id).sort())
   })
