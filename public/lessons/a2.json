@@ -1,0 +1,5628 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "my-adorable-dog",
+      "kind": "static",
+      "title": "My-Adorable-Dog",
+      "langId": "en",
+      "createdAt": 1797561557174,
+      "audioUrl": "lessons/voa/my-adorable-dog.mp3",
+      "duration": 112.992,
+      "sentences": [
+        {
+          "id": "my-adorable-dog-1",
+          "text": "This is a story about how we got our dog.",
+          "start": 0.0,
+          "end": 2.65,
+          "subs": {
+            "vi": "Đây là câu chuyện về cách chúng tôi có chú chó của mình."
+          }
+        },
+        {
+          "id": "my-adorable-dog-2",
+          "text": "Several years ago, we went to the Humane Society.",
+          "start": 3.43,
+          "end": 6.51,
+          "subs": {
+            "vi": "Vài năm trước, chúng tôi đến Hội Nhân đạo (trạm cứu hộ động vật)."
+          }
+        },
+        {
+          "id": "my-adorable-dog-3",
+          "text": "We came across this dog that was so adorable.",
+          "start": 7.3,
+          "end": 10.23,
+          "subs": {
+            "vi": "Chúng tôi tình cờ gặp một chú chó rất đáng yêu."
+          }
+        },
+        {
+          "id": "my-adorable-dog-4",
+          "text": "I don't think we actually intended to adopt that day.",
+          "start": 11.02,
+          "end": 14.12,
+          "subs": {
+            "vi": "Tôi không nghĩ hôm đó chúng tôi thật sự định nhận nuôi."
+          }
+        },
+        {
+          "id": "my-adorable-dog-5",
+          "text": "But she just looked so sweet and very chill.",
+          "start": 14.91,
+          "end": 17.51,
+          "subs": {
+            "vi": "Nhưng cô bé trông rất ngọt ngào và rất điềm tĩnh."
+          }
+        },
+        {
+          "id": "my-adorable-dog-6",
+          "text": "And when we brought her home, she was so excited.",
+          "start": 18.3,
+          "end": 21.06,
+          "subs": {
+            "vi": "Và khi chúng tôi đưa cô bé về nhà, cô bé rất phấn khích."
+          }
+        },
+        {
+          "id": "my-adorable-dog-7",
+          "text": "So I think she might have been depressed at the shelter.",
+          "start": 21.85,
+          "end": 24.59,
+          "subs": {
+            "vi": "Nên tôi nghĩ có lẽ cô bé đã buồn khi ở trạm cứu hộ."
+          }
+        },
+        {
+          "id": "my-adorable-dog-8",
+          "text": "Because she definitely didn't seem that excited until we brought her home.",
+          "start": 25.38,
+          "end": 29.47,
+          "subs": {
+            "vi": "Vì cô bé chắc chắn không có vẻ phấn khích đến thế cho đến khi chúng tôi đưa về nhà."
+          }
+        },
+        {
+          "id": "my-adorable-dog-9",
+          "text": "A couple of days later, she actually ran away.",
+          "start": 30.25,
+          "end": 33.16,
+          "subs": {
+            "vi": "Vài ngày sau, cô bé thật sự chạy trốn."
+          }
+        },
+        {
+          "id": "my-adorable-dog-10",
+          "text": "And she got hit by a car.",
+          "start": 33.95,
+          "end": 35.81,
+          "subs": {
+            "vi": "Và bị xe đâm."
+          }
+        },
+        {
+          "id": "my-adorable-dog-11",
+          "text": "Luckily, she was fine.",
+          "start": 36.59,
+          "end": 38.35,
+          "subs": {
+            "vi": "May mắn là cô bé không sao."
+          }
+        },
+        {
+          "id": "my-adorable-dog-12",
+          "text": "She did have a broken leg.",
+          "start": 39.14,
+          "end": 41.06,
+          "subs": {
+            "vi": "Cô bé bị gãy chân."
+          }
+        },
+        {
+          "id": "my-adorable-dog-13",
+          "text": "But the surgery went well.",
+          "start": 41.85,
+          "end": 43.66,
+          "subs": {
+            "vi": "Nhưng ca phẫu thuật diễn ra tốt."
+          }
+        },
+        {
+          "id": "my-adorable-dog-14",
+          "text": "And they said that she might have arthritis later in life.",
+          "start": 44.44,
+          "end": 47.74,
+          "subs": {
+            "vi": "Và họ nói cô bé có thể bị viêm khớp khi về già."
+          }
+        },
+        {
+          "id": "my-adorable-dog-15",
+          "text": "But she acted like she never even had a broken leg.",
+          "start": 48.52,
+          "end": 51.51,
+          "subs": {
+            "vi": "Nhưng cô bé cư xử như chưa từng bị gãy chân."
+          }
+        },
+        {
+          "id": "my-adorable-dog-16",
+          "text": "And now it has been about ten years.",
+          "start": 52.29,
+          "end": 54.58,
+          "subs": {
+            "vi": "Và bây giờ đã khoảng mười năm rồi."
+          }
+        },
+        {
+          "id": "my-adorable-dog-17",
+          "text": "She is still super healthy.",
+          "start": 55.37,
+          "end": 57.27,
+          "subs": {
+            "vi": "Cô bé vẫn rất khỏe mạnh."
+          }
+        },
+        {
+          "id": "my-adorable-dog-18",
+          "text": "And she still acts like a puppy.",
+          "start": 58.06,
+          "end": 60.03,
+          "subs": {
+            "vi": "Và vẫn cư xử như một chú chó con."
+          }
+        },
+        {
+          "id": "my-adorable-dog-19",
+          "text": "And you would never know that she had a broken leg.",
+          "start": 60.82,
+          "end": 63.58,
+          "subs": {
+            "vi": "Và bạn sẽ không bao giờ biết là cô bé từng bị gãy chân."
+          }
+        },
+        {
+          "id": "my-adorable-dog-20",
+          "text": "Now a quick review.",
+          "start": 64.37,
+          "end": 65.99,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "my-adorable-dog-21",
+          "text": "Question one: where did they find the dog?",
+          "start": 68.02,
+          "end": 70.74,
+          "subs": {
+            "vi": "Câu hỏi một: họ tìm thấy chú chó ở đâu?"
+          }
+        },
+        {
+          "id": "my-adorable-dog-22",
+          "text": "at the Humane Society, an animal shelter.",
+          "start": 71.84,
+          "end": 74.92,
+          "subs": {
+            "vi": "ở Hội Nhân đạo, một trạm cứu hộ động vật."
+          }
+        },
+        {
+          "id": "my-adorable-dog-23",
+          "text": "Question two: did they plan to adopt her that day?",
+          "start": 76.95,
+          "end": 80.1,
+          "subs": {
+            "vi": "Câu hỏi hai: hôm đó họ có định nhận nuôi không?"
+          }
+        },
+        {
+          "id": "my-adorable-dog-24",
+          "text": "no, they did not really intend to adopt that day.",
+          "start": 81.2,
+          "end": 84.16,
+          "subs": {
+            "vi": "không, họ không thật sự định nhận nuôi hôm đó."
+          }
+        },
+        {
+          "id": "my-adorable-dog-25",
+          "text": "Question three: what happened a couple of days later?",
+          "start": 86.2,
+          "end": 89.28,
+          "subs": {
+            "vi": "Câu hỏi ba: vài ngày sau chuyện gì xảy ra?"
+          }
+        },
+        {
+          "id": "my-adorable-dog-26",
+          "text": "she ran away and got hit by a car.",
+          "start": 90.37,
+          "end": 92.78,
+          "subs": {
+            "vi": "cô bé chạy trốn và bị xe đâm."
+          }
+        },
+        {
+          "id": "my-adorable-dog-27",
+          "text": "Question four: what did they say about her leg?",
+          "start": 94.82,
+          "end": 97.75,
+          "subs": {
+            "vi": "Câu hỏi bốn: họ nói gì về cái chân?"
+          }
+        },
+        {
+          "id": "my-adorable-dog-28",
+          "text": "the surgery went well, but she might have arthritis later in life.",
+          "start": 98.85,
+          "end": 102.82,
+          "subs": {
+            "vi": "ca phẫu thuật diễn ra tốt, nhưng cô bé có thể bị viêm khớp khi về già."
+          }
+        },
+        {
+          "id": "my-adorable-dog-29",
+          "text": "Question five: how is the dog now?",
+          "start": 104.85,
+          "end": 107.43,
+          "subs": {
+            "vi": "Câu hỏi năm: bây giờ chú chó thế nào?"
+          }
+        },
+        {
+          "id": "my-adorable-dog-30",
+          "text": "about ten years later, she is still healthy and acts like a puppy.",
+          "start": 108.53,
+          "end": 112.21,
+          "subs": {
+            "vi": "khoảng mười năm sau, cô bé vẫn khỏe mạnh và cư xử như chó con."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/english/talks/051TLKS/055-Teagan-Dog.htm",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "A2",
+      "vocab": [
+        {
+          "word": "Humane Society",
+          "meaning": "Hội Nhân đạo (nơi cứu hộ động vật ở Mỹ)",
+          "ipa": "/hjuˈmeɪn səˈsaɪ.ə.t̬i/",
+          "example": "We went to the Humane Society."
+        },
+        {
+          "word": "come across ...",
+          "meaning": "tình cờ gặp, tình cờ thấy ...",
+          "star": true,
+          "ipa": "/kʌm əˈkrɑːs/",
+          "example": "We came across an adorable dog."
+        },
+        {
+          "word": "adorable",
+          "meaning": "đáng yêu",
+          "ipa": "/əˈdɔːr.ə.bəl/",
+          "example": "She was so adorable."
+        },
+        {
+          "word": "intend to ...",
+          "meaning": "định, có ý định ...",
+          "star": true,
+          "ipa": "/ɪnˈtend tuː/",
+          "example": "We didn't intend to adopt that day."
+        },
+        {
+          "word": "adopt",
+          "meaning": "nhận nuôi",
+          "ipa": "/əˈdɑːpt/",
+          "example": "We want to adopt a dog."
+        },
+        {
+          "word": "sweet",
+          "meaning": "ngọt ngào, dễ thương",
+          "ipa": "/swiːt/",
+          "example": "She looked so sweet."
+        },
+        {
+          "word": "chill",
+          "meaning": "điềm tĩnh, thư thả",
+          "star": true,
+          "ipa": "/tʃɪl/",
+          "example": "She was very chill."
+        },
+        {
+          "word": "shelter",
+          "meaning": "trạm cứu hộ, nơi trú ẩn",
+          "ipa": "/ˈʃel.t̬ɚ/",
+          "example": "She was at the shelter."
+        },
+        {
+          "word": "depressed",
+          "meaning": "buồn, chán nản",
+          "ipa": "/dɪˈprest/",
+          "example": "She might have been depressed."
+        },
+        {
+          "word": "definitely",
+          "meaning": "chắc chắn",
+          "ipa": "/ˈdef.ən.ət.li/",
+          "example": "She definitely wasn't excited."
+        },
+        {
+          "word": "run away",
+          "meaning": "chạy trốn, bỏ chạy",
+          "star": true,
+          "ipa": "/rʌn əˈweɪ/",
+          "example": "She ran away after two days."
+        },
+        {
+          "word": "get hit by a car",
+          "meaning": "bị xe đâm",
+          "star": true,
+          "ipa": "/ɡet hɪt baɪ ə kɑːr/",
+          "example": "She got hit by a car."
+        },
+        {
+          "word": "luckily",
+          "meaning": "may mắn là",
+          "ipa": "/ˈlʌk.ə.li/",
+          "example": "Luckily, she was fine."
+        },
+        {
+          "word": "broken leg",
+          "meaning": "chân bị gãy",
+          "ipa": "/ˈbroʊ.kən leɡ/",
+          "example": "She had a broken leg."
+        },
+        {
+          "word": "surgery",
+          "meaning": "ca phẫu thuật",
+          "ipa": "/ˈsɝː.dʒɚ.i/",
+          "example": "The surgery went well."
+        },
+        {
+          "word": "arthritis",
+          "meaning": "viêm khớp",
+          "ipa": "/ɑːrˈθraɪ.t̬əs/",
+          "example": "She might have arthritis later."
+        },
+        {
+          "word": "later in life",
+          "meaning": "khi về già, về sau này",
+          "ipa": "/ˈleɪ.t̬ɚ ɪn laɪf/",
+          "example": "Problems can come later in life."
+        },
+        {
+          "word": "act like ...",
+          "meaning": "cư xử như ...",
+          "ipa": "/ækt laɪk/",
+          "example": "She still acts like a puppy."
+        },
+        {
+          "word": "puppy",
+          "meaning": "chó con",
+          "ipa": "/ˈpʌp.i/",
+          "example": "She acts like a puppy."
+        },
+        {
+          "word": "healthy",
+          "meaning": "khỏe mạnh",
+          "ipa": "/ˈhel.θi/",
+          "example": "She is still super healthy."
+        },
+        {
+          "word": "you would never know ...",
+          "meaning": "bạn sẽ không bao giờ biết ...",
+          "star": true,
+          "ipa": "/juː wʊd ˈnev.ɚ noʊ/",
+          "example": "You would never know she was hurt."
+        },
+        {
+          "word": "a couple of days later",
+          "meaning": "vài ngày sau",
+          "ipa": "/ə ˈkʌp.əl əv deɪz ˈleɪ.t̬ɚ/",
+          "example": "A couple of days later, she ran away."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "my-cat",
+      "kind": "static",
+      "title": "My-Cat",
+      "langId": "en",
+      "createdAt": 1797561679040,
+      "audioUrl": "lessons/voa/my-cat.mp3",
+      "duration": 125.496,
+      "sentences": [
+        {
+          "id": "my-cat-1",
+          "text": "I'm going to talk about what I have to do with my cat every year.",
+          "start": 0.0,
+          "end": 3.78,
+          "subs": {
+            "vi": "Tôi sẽ kể về việc tôi phải làm với con mèo của mình mỗi năm."
+          }
+        },
+        {
+          "id": "my-cat-2",
+          "text": "He lives outdoors.",
+          "start": 4.56,
+          "end": 6.22,
+          "subs": {
+            "vi": "Nó sống ngoài trời."
+          }
+        },
+        {
+          "id": "my-cat-3",
+          "text": "And I think he's part Maine Coon.",
+          "start": 7.01,
+          "end": 9.23,
+          "subs": {
+            "vi": "Và tôi nghĩ nó có một phần giống mèo Maine Coon."
+          }
+        },
+        {
+          "id": "my-cat-4",
+          "text": "That means he has a really thick, furry coat.",
+          "start": 10.01,
+          "end": 12.73,
+          "subs": {
+            "vi": "Nghĩa là nó có bộ lông rất dày và xù."
+          }
+        },
+        {
+          "id": "my-cat-5",
+          "text": "It comes in especially during wintertime, when it's cold outside.",
+          "start": 13.52,
+          "end": 17.27,
+          "subs": {
+            "vi": "Lông mọc dày nhất vào mùa đông, khi trời lạnh bên ngoài."
+          }
+        },
+        {
+          "id": "my-cat-6",
+          "text": "By the time the weather starts to warm up, his fur is so matted from being so thick.",
+          "start": 18.05,
+          "end": 22.72,
+          "subs": {
+            "vi": "Đến khi thời tiết bắt đầu ấm lên, lông nó bị vón cục vì quá dày."
+          }
+        },
+        {
+          "id": "my-cat-7",
+          "text": "So every spring, when the weather starts to warm up, I actually shave him.",
+          "start": 23.5,
+          "end": 27.64,
+          "subs": {
+            "vi": "Nên mỗi mùa xuân, khi trời bắt đầu ấm lên, tôi thật sự cạo lông cho nó."
+          }
+        },
+        {
+          "id": "my-cat-8",
+          "text": "I'm afraid to shave all of him.",
+          "start": 28.43,
+          "end": 30.62,
+          "subs": {
+            "vi": "Tôi sợ phải cạo hết cả người nó."
+          }
+        },
+        {
+          "id": "my-cat-9",
+          "text": "Since he does live outdoors, I don't want him to get sunburned.",
+          "start": 31.4,
+          "end": 34.77,
+          "subs": {
+            "vi": "Vì nó sống ngoài trời, tôi không muốn nó bị cháy nắng."
+          }
+        },
+        {
+          "id": "my-cat-10",
+          "text": "I also don't want him to be exposed to the elements so much.",
+          "start": 35.56,
+          "end": 39.09,
+          "subs": {
+            "vi": "Tôi cũng không muốn nó phải chịu thời tiết ngoài trời quá nhiều."
+          }
+        },
+        {
+          "id": "my-cat-11",
+          "text": "So I only shave the mats off.",
+          "start": 39.88,
+          "end": 42.07,
+          "subs": {
+            "vi": "Nên tôi chỉ cạo những chỗ lông vón cục."
+          }
+        },
+        {
+          "id": "my-cat-12",
+          "text": "So he looks pretty mangy, and it's actually kind of ridiculous.",
+          "start": 42.86,
+          "end": 46.49,
+          "subs": {
+            "vi": "Nên trông nó khá xơ xác, và thật ra khá buồn cười."
+          }
+        },
+        {
+          "id": "my-cat-13",
+          "text": "But the cat doesn't seem to mind.",
+          "start": 47.27,
+          "end": 49.58,
+          "subs": {
+            "vi": "Nhưng con mèo dường như không để ý."
+          }
+        },
+        {
+          "id": "my-cat-14",
+          "text": "He actually kind of enjoys it.",
+          "start": 50.37,
+          "end": 52.66,
+          "subs": {
+            "vi": "Thật ra nó còn hơi thích."
+          }
+        },
+        {
+          "id": "my-cat-15",
+          "text": "At first, he doesn't so much.",
+          "start": 53.44,
+          "end": 55.56,
+          "subs": {
+            "vi": "Lúc đầu thì nó không thích lắm."
+          }
+        },
+        {
+          "id": "my-cat-16",
+          "text": "He fights me a little bit.",
+          "start": 56.35,
+          "end": 58.18,
+          "subs": {
+            "vi": "Nó chống cự tôi một chút."
+          }
+        },
+        {
+          "id": "my-cat-17",
+          "text": "But then he realizes that I'm doing something to make him feel better.",
+          "start": 58.97,
+          "end": 62.86,
+          "subs": {
+            "vi": "Nhưng rồi nó nhận ra tôi đang làm điều gì đó để nó thấy dễ chịu hơn."
+          }
+        },
+        {
+          "id": "my-cat-18",
+          "text": "Then he starts to relax and enjoy the process.",
+          "start": 63.65,
+          "end": 66.66,
+          "subs": {
+            "vi": "Rồi nó bắt đầu thư giãn và tận hưởng quá trình đó."
+          }
+        },
+        {
+          "id": "my-cat-19",
+          "text": "And even though afterwards he looks crazy, I think he does feel a lot better.",
+          "start": 67.44,
+          "end": 71.65,
+          "subs": {
+            "vi": "Và dù sau đó nó trông rất kỳ cục, tôi nghĩ nó thật sự thấy dễ chịu hơn nhiều."
+          }
+        },
+        {
+          "id": "my-cat-20",
+          "text": "Now a quick review.",
+          "start": 72.44,
+          "end": 74.19,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "my-cat-21",
+          "text": "Question one: why does the cat have a thick coat?",
+          "start": 76.23,
+          "end": 79.38,
+          "subs": {
+            "vi": "Câu hỏi một: tại sao con mèo có bộ lông dày?"
+          }
+        },
+        {
+          "id": "my-cat-22",
+          "text": "he lives outdoors, and he is part Maine Coon, so his coat comes in during the cold winter.",
+          "start": 80.48,
+          "end": 85.21,
+          "subs": {
+            "vi": "nó sống ngoài trời và một phần là mèo Maine Coon, nên lông mọc dày vào mùa đông lạnh."
+          }
+        },
+        {
+          "id": "my-cat-23",
+          "text": "Question two: what happens to his fur by spring?",
+          "start": 87.25,
+          "end": 90.54,
+          "subs": {
+            "vi": "Câu hỏi hai: đến mùa xuân lông nó thế nào?"
+          }
+        },
+        {
+          "id": "my-cat-24",
+          "text": "it is so thick that it becomes matted.",
+          "start": 91.64,
+          "end": 94.24,
+          "subs": {
+            "vi": "nó dày đến mức bị vón cục."
+          }
+        },
+        {
+          "id": "my-cat-25",
+          "text": "Question three: why does she shave only the mats?",
+          "start": 96.28,
+          "end": 99.45,
+          "subs": {
+            "vi": "Câu hỏi ba: tại sao cô ấy chỉ cạo những chỗ vón cục?"
+          }
+        },
+        {
+          "id": "my-cat-26",
+          "text": "she does not want him to get sunburned or be exposed to the elements too much.",
+          "start": 100.55,
+          "end": 104.76,
+          "subs": {
+            "vi": "cô ấy không muốn nó bị cháy nắng hoặc chịu thời tiết ngoài trời quá nhiều."
+          }
+        },
+        {
+          "id": "my-cat-27",
+          "text": "Question four: how does the cat feel at first?",
+          "start": 106.79,
+          "end": 109.75,
+          "subs": {
+            "vi": "Câu hỏi bốn: lúc đầu con mèo cảm thấy thế nào?"
+          }
+        },
+        {
+          "id": "my-cat-28",
+          "text": "he does not like it much, and he fights her a little bit.",
+          "start": 110.85,
+          "end": 113.86,
+          "subs": {
+            "vi": "nó không thích lắm và chống cự cô ấy một chút."
+          }
+        },
+        {
+          "id": "my-cat-29",
+          "text": "Question five: how does the cat feel in the end?",
+          "start": 115.89,
+          "end": 118.97,
+          "subs": {
+            "vi": "Câu hỏi năm: cuối cùng con mèo cảm thấy thế nào?"
+          }
+        },
+        {
+          "id": "my-cat-30",
+          "text": "he relaxes and enjoys it, and he feels a lot better, even though he looks crazy.",
+          "start": 120.07,
+          "end": 124.71,
+          "subs": {
+            "vi": "nó thư giãn và tận hưởng, và thấy dễ chịu hơn nhiều, dù trông rất kỳ cục."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/english/talks/051TLKS/054-Teagan-Cat.htm",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "A2",
+      "vocab": [
+        {
+          "word": "outdoors",
+          "meaning": "ngoài trời",
+          "ipa": "/ˌaʊtˈdɔːrz/",
+          "example": "My cat lives outdoors."
+        },
+        {
+          "word": "part Maine Coon",
+          "meaning": "có một phần giống mèo Maine Coon",
+          "ipa": "/pɑːrt meɪn kuːn/",
+          "example": "I think he's part Maine Coon."
+        },
+        {
+          "word": "thick, furry coat",
+          "meaning": "bộ lông dày và xù",
+          "ipa": "/θɪk ˈfɝː.i koʊt/",
+          "example": "He has a thick, furry coat."
+        },
+        {
+          "word": "come in",
+          "meaning": "(lông) mọc ra, mọc dày lên",
+          "ipa": "/kʌm ɪn/",
+          "example": "His winter coat comes in early."
+        },
+        {
+          "word": "by the time ...",
+          "meaning": "đến lúc ...",
+          "ipa": "/baɪ ðə taɪm/",
+          "example": "By the time spring comes, it's matted."
+        },
+        {
+          "word": "matted",
+          "meaning": "vón cục, rối tung",
+          "ipa": "/ˈmæt̬.ɪd/",
+          "example": "His fur is so matted."
+        },
+        {
+          "word": "mat",
+          "meaning": "cục lông vón",
+          "ipa": "/mæt/",
+          "example": "I only shave the mats off."
+        },
+        {
+          "word": "shave",
+          "meaning": "cạo",
+          "ipa": "/ʃeɪv/",
+          "example": "I shave him every spring."
+        },
+        {
+          "word": "I'm afraid to ...",
+          "meaning": "tôi sợ phải ...",
+          "star": true,
+          "ipa": "/aɪm əˈfreɪd tuː/",
+          "example": "I'm afraid to shave all of him."
+        },
+        {
+          "word": "sunburned",
+          "meaning": "bị cháy nắng",
+          "ipa": "/ˈsʌn.bɝːnd/",
+          "example": "I don't want him to get sunburned."
+        },
+        {
+          "word": "be exposed to the elements",
+          "meaning": "phải chịu thời tiết ngoài trời",
+          "star": true,
+          "ipa": "/bi ɪkˈspoʊzd tuː ði ˈel.ə.mənts/",
+          "example": "Outdoor cats are exposed to the elements."
+        },
+        {
+          "word": "mangy",
+          "meaning": "xơ xác, lông lởm chởm",
+          "ipa": "/ˈmeɪn.dʒi/",
+          "example": "He looks pretty mangy."
+        },
+        {
+          "word": "kind of ridiculous",
+          "meaning": "khá buồn cười, hơi lố bịch",
+          "star": true,
+          "ipa": "/kaɪnd əv rɪˈdɪk.jə.ləs/",
+          "example": "It looks kind of ridiculous."
+        },
+        {
+          "word": "doesn't seem to mind",
+          "meaning": "dường như không để ý, không phiền",
+          "star": true,
+          "ipa": "/ˈdʌz.ənt siːm tuː maɪnd/",
+          "example": "The cat doesn't seem to mind."
+        },
+        {
+          "word": "at first, ...",
+          "meaning": "lúc đầu, ...",
+          "star": true,
+          "ipa": "/æt fɝːst/",
+          "example": "At first, he doesn't like it."
+        },
+        {
+          "word": "fight",
+          "meaning": "chống cự, vùng vẫy",
+          "ipa": "/faɪt/",
+          "example": "He fights me a little bit."
+        },
+        {
+          "word": "realize",
+          "meaning": "nhận ra",
+          "ipa": "/ˈriː.ə.laɪz/",
+          "example": "He realizes I'm helping him."
+        },
+        {
+          "word": "relax",
+          "meaning": "thư giãn",
+          "ipa": "/rɪˈlæks/",
+          "example": "Then he starts to relax."
+        },
+        {
+          "word": "the process",
+          "meaning": "quá trình",
+          "ipa": "/ðə ˈprɑː.ses/",
+          "example": "He enjoys the process."
+        },
+        {
+          "word": "even though ...",
+          "meaning": "dù cho ...",
+          "star": true,
+          "ipa": "/ˈiː.vən ðoʊ/",
+          "example": "Even though he looks crazy, he feels better."
+        },
+        {
+          "word": "afterwards",
+          "meaning": "sau đó",
+          "ipa": "/ˈæf.tɚ.wɚdz/",
+          "example": "Afterwards, he looks crazy."
+        },
+        {
+          "word": "feel a lot better",
+          "meaning": "thấy dễ chịu hơn nhiều",
+          "ipa": "/fiːl ə lɑːt ˈbet̬.ɚ/",
+          "example": "I think he feels a lot better."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "my-job",
+      "kind": "static",
+      "title": "My-Job",
+      "langId": "en",
+      "createdAt": 1797561802569,
+      "audioUrl": "lessons/voa/my-job.mp3",
+      "duration": 120.84,
+      "sentences": [
+        {
+          "id": "my-job-1",
+          "text": "This is how I got started doing freelance voice work.",
+          "start": 0.0,
+          "end": 3.2,
+          "subs": {
+            "vi": "Đây là cách tôi bắt đầu làm công việc lồng tiếng tự do."
+          }
+        },
+        {
+          "id": "my-job-2",
+          "text": "I used to work at a mental health center doing transcription.",
+          "start": 3.99,
+          "end": 7.64,
+          "subs": {
+            "vi": "Trước đây tôi làm ở một trung tâm sức khỏe tâm thần, làm công việc gỡ băng."
+          }
+        },
+        {
+          "id": "my-job-3",
+          "text": "And then my husband got a job in a different location.",
+          "start": 8.43,
+          "end": 11.65,
+          "subs": {
+            "vi": "Rồi chồng tôi nhận một công việc ở nơi khác."
+          }
+        },
+        {
+          "id": "my-job-4",
+          "text": "So when we moved, I decided to see if I could find online transcription jobs.",
+          "start": 12.44,
+          "end": 17.24,
+          "subs": {
+            "vi": "Nên khi chúng tôi chuyển nhà, tôi quyết định thử tìm việc gỡ băng trực tuyến."
+          }
+        },
+        {
+          "id": "my-job-5",
+          "text": "I did that rather than finding another real job.",
+          "start": 18.03,
+          "end": 20.99,
+          "subs": {
+            "vi": "Tôi làm vậy thay vì đi tìm một công việc chính thức khác."
+          }
+        },
+        {
+          "id": "my-job-6",
+          "text": "And so I found a platform for freelancers.",
+          "start": 21.78,
+          "end": 24.38,
+          "subs": {
+            "vi": "Và tôi tìm thấy một nền tảng dành cho người làm tự do."
+          }
+        },
+        {
+          "id": "my-job-7",
+          "text": "It had a bunch of different kinds of jobs, including transcription.",
+          "start": 25.16,
+          "end": 29.23,
+          "subs": {
+            "vi": "Nó có rất nhiều loại công việc khác nhau, trong đó có gỡ băng."
+          }
+        },
+        {
+          "id": "my-job-8",
+          "text": "And in doing so, I actually came across jobs that were asking for voice to be turned into text.",
+          "start": 30.01,
+          "end": 35.78,
+          "subs": {
+            "vi": "Và trong lúc đó, tôi tình cờ thấy những công việc yêu cầu chuyển giọng nói thành văn bản."
+          }
+        },
+        {
+          "id": "my-job-9",
+          "text": "That would be transcription.",
+          "start": 36.57,
+          "end": 38.3,
+          "subs": {
+            "vi": "Đó là gỡ băng."
+          }
+        },
+        {
+          "id": "my-job-10",
+          "text": "But then also, they were asking for text to be turned into voice.",
+          "start": 39.09,
+          "end": 42.98,
+          "subs": {
+            "vi": "Nhưng ngoài ra, họ cũng yêu cầu chuyển văn bản thành giọng nói."
+          }
+        },
+        {
+          "id": "my-job-11",
+          "text": "So that's voice recording.",
+          "start": 43.77,
+          "end": 45.62,
+          "subs": {
+            "vi": "Tức là thu âm giọng."
+          }
+        },
+        {
+          "id": "my-job-12",
+          "text": "And I thought, Hey, that sounds fun.",
+          "start": 46.41,
+          "end": 48.7,
+          "subs": {
+            "vi": "Và tôi nghĩ, \"Ồ, nghe vui đấy.\""
+          }
+        },
+        {
+          "id": "my-job-13",
+          "text": "And my husband works in radio.",
+          "start": 49.48,
+          "end": 51.67,
+          "subs": {
+            "vi": "Và chồng tôi làm việc trong ngành phát thanh."
+          }
+        },
+        {
+          "id": "my-job-14",
+          "text": "So he already had the equipment that I would need.",
+          "start": 52.46,
+          "end": 55.18,
+          "subs": {
+            "vi": "Nên anh ấy đã có sẵn thiết bị tôi cần."
+          }
+        },
+        {
+          "id": "my-job-15",
+          "text": "A microphone, the software, and everything.",
+          "start": 55.97,
+          "end": 58.78,
+          "subs": {
+            "vi": "Một chiếc micro, phần mềm và đủ thứ."
+          }
+        },
+        {
+          "id": "my-job-16",
+          "text": "So he got me set up.",
+          "start": 59.57,
+          "end": 61.21,
+          "subs": {
+            "vi": "Nên anh ấy giúp tôi cài đặt mọi thứ."
+          }
+        },
+        {
+          "id": "my-job-17",
+          "text": "And it turns out that I really enjoy it.",
+          "start": 61.99,
+          "end": 64.45,
+          "subs": {
+            "vi": "Và hóa ra tôi thật sự thích nó."
+          }
+        },
+        {
+          "id": "my-job-18",
+          "text": "And now I am a full-time freelance voice artist.",
+          "start": 65.23,
+          "end": 68.31,
+          "subs": {
+            "vi": "Và bây giờ tôi là diễn viên lồng tiếng tự do toàn thời gian."
+          }
+        },
+        {
+          "id": "my-job-19",
+          "text": "Now a quick review.",
+          "start": 69.1,
+          "end": 70.64,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "my-job-20",
+          "text": "Question one: what did she do before?",
+          "start": 72.68,
+          "end": 75.59,
+          "subs": {
+            "vi": "Câu hỏi một: trước đây cô ấy làm gì?"
+          }
+        },
+        {
+          "id": "my-job-21",
+          "text": "she worked at a mental health center doing transcription.",
+          "start": 76.69,
+          "end": 79.84,
+          "subs": {
+            "vi": "cô ấy làm ở một trung tâm sức khỏe tâm thần, làm công việc gỡ băng."
+          }
+        },
+        {
+          "id": "my-job-22",
+          "text": "Question two: why did she look for online jobs?",
+          "start": 81.87,
+          "end": 85.58,
+          "subs": {
+            "vi": "Câu hỏi hai: tại sao cô ấy tìm việc trực tuyến?"
+          }
+        },
+        {
+          "id": "my-job-23",
+          "text": "her husband got a job in a different location, so they moved.",
+          "start": 86.67,
+          "end": 90.45,
+          "subs": {
+            "vi": "chồng cô ấy nhận việc ở nơi khác, nên họ chuyển nhà."
+          }
+        },
+        {
+          "id": "my-job-24",
+          "text": "Question three: what did she find on the platform?",
+          "start": 92.48,
+          "end": 96.04,
+          "subs": {
+            "vi": "Câu hỏi ba: cô ấy tìm thấy gì trên nền tảng đó?"
+          }
+        },
+        {
+          "id": "my-job-25",
+          "text": "jobs for turning voice into text, and also text into voice.",
+          "start": 97.14,
+          "end": 101.3,
+          "subs": {
+            "vi": "những công việc chuyển giọng nói thành văn bản, và cả chuyển văn bản thành giọng nói."
+          }
+        },
+        {
+          "id": "my-job-26",
+          "text": "Question four: why was it easy to start?",
+          "start": 103.34,
+          "end": 106.61,
+          "subs": {
+            "vi": "Câu hỏi bốn: tại sao việc bắt đầu dễ dàng?"
+          }
+        },
+        {
+          "id": "my-job-27",
+          "text": "her husband works in radio, so he already had the equipment.",
+          "start": 107.71,
+          "end": 111.41,
+          "subs": {
+            "vi": "chồng cô ấy làm trong ngành phát thanh, nên anh ấy đã có sẵn thiết bị."
+          }
+        },
+        {
+          "id": "my-job-28",
+          "text": "Question five: what is her job now?",
+          "start": 113.45,
+          "end": 116.33,
+          "subs": {
+            "vi": "Câu hỏi năm: bây giờ công việc của cô ấy là gì?"
+          }
+        },
+        {
+          "id": "my-job-29",
+          "text": "she is a full-time freelance voice artist.",
+          "start": 117.43,
+          "end": 120.05,
+          "subs": {
+            "vi": "cô ấy là diễn viên lồng tiếng tự do toàn thời gian."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/english/talks/051TLKS/053-Teagan-Job.htm",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "A2",
+      "vocab": [
+        {
+          "word": "freelance",
+          "meaning": "làm tự do",
+          "ipa": "/ˈfriː.læns/",
+          "example": "I do freelance voice work."
+        },
+        {
+          "word": "mental health center",
+          "meaning": "trung tâm sức khỏe tâm thần",
+          "ipa": "/ˈmen.t̬əl helθ ˈsen.t̬ɚ/",
+          "example": "I used to work at a mental health center."
+        },
+        {
+          "word": "transcription",
+          "meaning": "gỡ băng, chép lời từ âm thanh",
+          "ipa": "/trænˈskrɪp.ʃən/",
+          "example": "I did transcription for a living."
+        },
+        {
+          "word": "a different location",
+          "meaning": "một nơi khác",
+          "ipa": "/ə ˈdɪf.ɚ.ənt loʊˈkeɪ.ʃən/",
+          "example": "He got a job in a different location."
+        },
+        {
+          "word": "I decided to see if ...",
+          "meaning": "tôi quyết định thử xem ...",
+          "ipa": "/aɪ dɪˈsaɪ.dɪd tə siː ɪf/",
+          "example": "I decided to see if I could find online jobs."
+        },
+        {
+          "word": "rather than ...",
+          "meaning": "thay vì ...",
+          "star": true,
+          "ipa": "/ˈræð.ɚ ðæn/",
+          "example": "I stayed home rather than going out."
+        },
+        {
+          "word": "platform",
+          "meaning": "nền tảng",
+          "ipa": "/ˈplæt.fɔːrm/",
+          "example": "I found a platform for freelancers."
+        },
+        {
+          "word": "a bunch of ...",
+          "meaning": "một loạt, rất nhiều ...",
+          "star": true,
+          "ipa": "/ə bʌntʃ əv/",
+          "example": "It had a bunch of different jobs."
+        },
+        {
+          "word": "in doing so",
+          "meaning": "trong lúc làm vậy",
+          "star": true,
+          "ipa": "/ɪn ˈduː.ɪŋ soʊ/",
+          "example": "In doing so, I found new jobs."
+        },
+        {
+          "word": "turned into ...",
+          "meaning": "được chuyển thành ...",
+          "ipa": "/tɝːnd ˈɪn.tuː/",
+          "example": "Voice is turned into text."
+        },
+        {
+          "word": "voice recording",
+          "meaning": "thu âm giọng",
+          "ipa": "/vɔɪs rɪˈkɔːr.dɪŋ/",
+          "example": "That's voice recording."
+        },
+        {
+          "word": "that sounds fun",
+          "meaning": "nghe vui đấy",
+          "star": true,
+          "ipa": "/ðæt saʊndz fʌn/",
+          "example": "Hey, that sounds fun."
+        },
+        {
+          "word": "equipment",
+          "meaning": "thiết bị",
+          "ipa": "/ɪˈkwɪp.mənt/",
+          "example": "He had the equipment I needed."
+        },
+        {
+          "word": "microphone",
+          "meaning": "micro",
+          "ipa": "/ˈmaɪ.krə.foʊn/",
+          "example": "I need a good microphone."
+        },
+        {
+          "word": "software",
+          "meaning": "phần mềm",
+          "ipa": "/ˈsɑːft.wer/",
+          "example": "He installed the software."
+        },
+        {
+          "word": "get me set up",
+          "meaning": "giúp tôi chuẩn bị, cài đặt xong",
+          "star": true,
+          "ipa": "/ɡet miː set ʌp/",
+          "example": "He got me set up."
+        },
+        {
+          "word": "it turns out that ...",
+          "meaning": "hóa ra là ...",
+          "star": true,
+          "ipa": "/ɪt tɝːnz aʊt ðæt/",
+          "example": "It turns out that I enjoy it."
+        },
+        {
+          "word": "full-time",
+          "meaning": "toàn thời gian",
+          "ipa": "/ˌfʊl ˈtaɪm/",
+          "example": "I am a full-time voice artist."
+        },
+        {
+          "word": "voice artist",
+          "meaning": "diễn viên lồng tiếng",
+          "ipa": "/vɔɪs ˈɑːr.t̬ɪst/",
+          "example": "She is a voice artist."
+        },
+        {
+          "word": "radio",
+          "meaning": "đài phát thanh",
+          "ipa": "/ˈreɪ.di.oʊ/",
+          "example": "My husband works in radio."
+        },
+        {
+          "word": "I used to ...",
+          "meaning": "trước đây tôi từng ...",
+          "ipa": "/aɪ juːst tuː/",
+          "example": "I used to work at a center."
+        },
+        {
+          "word": "online transcription jobs",
+          "meaning": "việc gỡ băng trực tuyến",
+          "ipa": "/ˌɑːnˈlaɪn trænˈskrɪp.ʃən dʒɑːbz/",
+          "example": "I looked for online transcription jobs."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "my-son",
+      "kind": "static",
+      "title": "My-Son",
+      "langId": "en",
+      "createdAt": 1797561915754,
+      "audioUrl": "lessons/voa/my-son.mp3",
+      "duration": 122.28,
+      "sentences": [
+        {
+          "id": "my-son-1",
+          "text": "My husband and I were married for thirteen years.",
+          "start": 0.0,
+          "end": 3.7,
+          "subs": {
+            "vi": "Chồng tôi và tôi đã kết hôn mười ba năm."
+          }
+        },
+        {
+          "id": "my-son-2",
+          "text": "Then we decided to try having kids.",
+          "start": 4.49,
+          "end": 7.69,
+          "subs": {
+            "vi": "Rồi chúng tôi quyết định thử có con."
+          }
+        },
+        {
+          "id": "my-son-3",
+          "text": "And then in September of twenty twenty-one, we had our first son.",
+          "start": 8.48,
+          "end": 12.8,
+          "subs": {
+            "vi": "Và đến tháng Chín năm hai nghìn không trăm hai mươi mốt, chúng tôi có con trai đầu lòng."
+          }
+        },
+        {
+          "id": "my-son-4",
+          "text": "His name is Sam, and he is perfect.",
+          "start": 13.59,
+          "end": 16.67,
+          "subs": {
+            "vi": "Tên con là Sam, và con thật hoàn hảo."
+          }
+        },
+        {
+          "id": "my-son-5",
+          "text": "I am so grateful that he is happy and healthy.",
+          "start": 17.45,
+          "end": 20.99,
+          "subs": {
+            "vi": "Tôi rất biết ơn vì con vui vẻ và khỏe mạnh."
+          }
+        },
+        {
+          "id": "my-son-6",
+          "text": "He's a year and a half old now.",
+          "start": 21.78,
+          "end": 24.57,
+          "subs": {
+            "vi": "Bây giờ con được một tuổi rưỡi."
+          }
+        },
+        {
+          "id": "my-son-7",
+          "text": "He's running around.",
+          "start": 25.35,
+          "end": 27.18,
+          "subs": {
+            "vi": "Con chạy khắp nơi."
+          }
+        },
+        {
+          "id": "my-son-8",
+          "text": "He loves to laugh, and to wrestle, and to climb.",
+          "start": 27.97,
+          "end": 31.46,
+          "subs": {
+            "vi": "Con thích cười, thích đấu vật và thích leo trèo."
+          }
+        },
+        {
+          "id": "my-son-9",
+          "text": "He's so good at climbing.",
+          "start": 32.24,
+          "end": 34.39,
+          "subs": {
+            "vi": "Con leo trèo giỏi lắm."
+          }
+        },
+        {
+          "id": "my-son-10",
+          "text": "He loves to look at books.",
+          "start": 35.17,
+          "end": 37.32,
+          "subs": {
+            "vi": "Con thích xem sách."
+          }
+        },
+        {
+          "id": "my-son-11",
+          "text": "And he loves to play with his cars and his little toy airplanes.",
+          "start": 38.1,
+          "end": 42.57,
+          "subs": {
+            "vi": "Và con thích chơi với những chiếc xe và những chiếc máy bay đồ chơi nhỏ của mình."
+          }
+        },
+        {
+          "id": "my-son-12",
+          "text": "And he's not talking just yet.",
+          "start": 43.36,
+          "end": 45.96,
+          "subs": {
+            "vi": "Và con chưa biết nói."
+          }
+        },
+        {
+          "id": "my-son-13",
+          "text": "But I am so excited for when he does start to talk.",
+          "start": 46.75,
+          "end": 50.52,
+          "subs": {
+            "vi": "Nhưng tôi rất háo hức chờ đến lúc con bắt đầu nói."
+          }
+        },
+        {
+          "id": "my-son-14",
+          "text": "I am really looking forward to hearing what he has to say.",
+          "start": 51.31,
+          "end": 55.25,
+          "subs": {
+            "vi": "Tôi thật sự mong được nghe con nói gì."
+          }
+        },
+        {
+          "id": "my-son-15",
+          "text": "He is just so much fun to have around.",
+          "start": 56.04,
+          "end": 58.97,
+          "subs": {
+            "vi": "Có con ở bên thật sự rất vui."
+          }
+        },
+        {
+          "id": "my-son-16",
+          "text": "And I love him so much.",
+          "start": 59.76,
+          "end": 61.88,
+          "subs": {
+            "vi": "Và tôi yêu con rất nhiều."
+          }
+        },
+        {
+          "id": "my-son-17",
+          "text": "He has been a great addition to our little family.",
+          "start": 62.66,
+          "end": 66.22,
+          "subs": {
+            "vi": "Con là một thành viên tuyệt vời của gia đình nhỏ của chúng tôi."
+          }
+        },
+        {
+          "id": "my-son-18",
+          "text": "Now a quick review.",
+          "start": 67.01,
+          "end": 68.91,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "my-son-19",
+          "text": "Question one: how long were they married before they decided to try having kids?",
+          "start": 70.95,
+          "end": 75.59,
+          "subs": {
+            "vi": "Câu hỏi một: họ đã kết hôn bao lâu trước khi quyết định thử có con?"
+          }
+        },
+        {
+          "id": "my-son-20",
+          "text": "thirteen years.",
+          "start": 76.69,
+          "end": 78.44,
+          "subs": {
+            "vi": "mười ba năm."
+          }
+        },
+        {
+          "id": "my-son-21",
+          "text": "Question two: what is the son's name, and when was he born?",
+          "start": 80.48,
+          "end": 83.94,
+          "subs": {
+            "vi": "Câu hỏi hai: con trai tên gì, và sinh khi nào?"
+          }
+        },
+        {
+          "id": "my-son-22",
+          "text": "his name is Sam, and he was born in September of twenty twenty-one.",
+          "start": 85.04,
+          "end": 89.85,
+          "subs": {
+            "vi": "con tên là Sam, và sinh vào tháng Chín năm hai nghìn không trăm hai mươi mốt."
+          }
+        },
+        {
+          "id": "my-son-23",
+          "text": "Question three: what does Sam do now?",
+          "start": 91.88,
+          "end": 94.51,
+          "subs": {
+            "vi": "Câu hỏi ba: bây giờ Sam làm gì?"
+          }
+        },
+        {
+          "id": "my-son-24",
+          "text": "he runs around, laughs, wrestles, and climbs, and he is so good at climbing.",
+          "start": 95.61,
+          "end": 101.01,
+          "subs": {
+            "vi": "con chạy khắp nơi, cười, đấu vật và leo trèo, và con leo trèo rất giỏi."
+          }
+        },
+        {
+          "id": "my-son-25",
+          "text": "Question four: what does he like to play with?",
+          "start": 103.05,
+          "end": 105.67,
+          "subs": {
+            "vi": "Câu hỏi bốn: con thích chơi với gì?"
+          }
+        },
+        {
+          "id": "my-son-26",
+          "text": "his cars and his little toy airplanes, and he also likes to look at books.",
+          "start": 106.77,
+          "end": 112.01,
+          "subs": {
+            "vi": "những chiếc xe và máy bay đồ chơi nhỏ, và con cũng thích xem sách."
+          }
+        },
+        {
+          "id": "my-son-27",
+          "text": "Question five: what is she looking forward to?",
+          "start": 114.04,
+          "end": 116.96,
+          "subs": {
+            "vi": "Câu hỏi năm: cô ấy mong chờ điều gì?"
+          }
+        },
+        {
+          "id": "my-son-28",
+          "text": "hearing what he has to say when he starts to talk.",
+          "start": 118.05,
+          "end": 121.49,
+          "subs": {
+            "vi": "được nghe con nói gì khi con bắt đầu biết nói."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/english/talks/051TLKS/051-Teagan-Son.htm",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "A2",
+      "vocab": [
+        {
+          "word": "be married for ...",
+          "meaning": "kết hôn được ... (bao lâu)",
+          "ipa": "/bi ˈmer.id fɔːr/",
+          "example": "We were married for ten years."
+        },
+        {
+          "word": "decide to ...",
+          "meaning": "quyết định ...",
+          "ipa": "/dɪˈsaɪd tuː/",
+          "example": "We decided to try something new."
+        },
+        {
+          "word": "try having ...",
+          "meaning": "thử có (con) ..., thử làm ...",
+          "star": true,
+          "ipa": "/traɪ ˈhæv.ɪŋ/",
+          "example": "We decided to try having kids."
+        },
+        {
+          "word": "first son",
+          "meaning": "con trai đầu lòng",
+          "ipa": "/fɝːst sʌn/",
+          "example": "We had our first son in September."
+        },
+        {
+          "word": "perfect",
+          "meaning": "hoàn hảo",
+          "ipa": "/ˈpɝː.fɪkt/",
+          "example": "He is perfect."
+        },
+        {
+          "word": "be grateful that ...",
+          "meaning": "biết ơn vì ...",
+          "star": true,
+          "ipa": "/bi ˈɡreɪt.fəl ðæt/",
+          "example": "I am so grateful that he is healthy."
+        },
+        {
+          "word": "healthy",
+          "meaning": "khỏe mạnh",
+          "ipa": "/ˈhel.θi/",
+          "example": "He is happy and healthy."
+        },
+        {
+          "word": "a year and a half old",
+          "meaning": "một tuổi rưỡi",
+          "ipa": "/ə jɪr ənd ə hæf oʊld/",
+          "example": "He's a year and a half old now."
+        },
+        {
+          "word": "run around",
+          "meaning": "chạy khắp nơi",
+          "ipa": "/rʌn əˈraʊnd/",
+          "example": "He runs around all day."
+        },
+        {
+          "word": "laugh",
+          "meaning": "cười",
+          "ipa": "/læf/",
+          "example": "He loves to laugh."
+        },
+        {
+          "word": "wrestle",
+          "meaning": "đấu vật (chơi vật nhau)",
+          "ipa": "/ˈres.əl/",
+          "example": "He loves to wrestle with his dad."
+        },
+        {
+          "word": "climb",
+          "meaning": "leo trèo",
+          "ipa": "/klaɪm/",
+          "example": "He loves to climb."
+        },
+        {
+          "word": "be good at ...",
+          "meaning": "giỏi về ...",
+          "ipa": "/bi ɡʊd æt/",
+          "example": "He's so good at climbing."
+        },
+        {
+          "word": "look at books",
+          "meaning": "xem sách",
+          "ipa": "/lʊk æt bʊks/",
+          "example": "He loves to look at books."
+        },
+        {
+          "word": "toy airplane",
+          "meaning": "máy bay đồ chơi",
+          "ipa": "/tɔɪ ˈer.pleɪn/",
+          "example": "He plays with his toy airplanes."
+        },
+        {
+          "word": "not ... just yet",
+          "meaning": "chưa ... ngay lúc này",
+          "star": true,
+          "ipa": "/nɑːt dʒʌst jet/",
+          "example": "He's not talking just yet."
+        },
+        {
+          "word": "start to talk",
+          "meaning": "bắt đầu biết nói",
+          "ipa": "/stɑːrt tə tɑːk/",
+          "example": "I'm excited for when he starts to talk."
+        },
+        {
+          "word": "look forward to ...ing",
+          "meaning": "mong chờ ...",
+          "star": true,
+          "ipa": "/lʊk ˈfɔːr.wɚd tuː/",
+          "example": "I'm looking forward to hearing him talk."
+        },
+        {
+          "word": "what he has to say",
+          "meaning": "điều con muốn nói",
+          "ipa": "/wʌt hiː hæz tə seɪ/",
+          "example": "I want to hear what he has to say."
+        },
+        {
+          "word": "so much fun to have around",
+          "meaning": "ở bên rất vui",
+          "star": true,
+          "ipa": "/soʊ mʌtʃ fʌn tə hæv əˈraʊnd/",
+          "example": "He is so much fun to have around."
+        },
+        {
+          "word": "a great addition to ...",
+          "meaning": "một thành viên mới tuyệt vời của ...",
+          "star": true,
+          "ipa": "/ə ɡreɪt əˈdɪʃ.ən tuː/",
+          "example": "He is a great addition to our family."
+        },
+        {
+          "word": "little family",
+          "meaning": "gia đình nhỏ",
+          "ipa": "/ˈlɪt̬.əl ˈfæm.ə.li/",
+          "example": "We love our little family."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "weekend-plans",
+      "kind": "static",
+      "title": "Weekend-Plans",
+      "langId": "en",
+      "createdAt": 1797562017957,
+      "audioUrl": "lessons/voa/weekend-plans.mp3",
+      "duration": 102.84,
+      "sentences": [
+        {
+          "id": "weekend-plans-1",
+          "text": "Adrianna, Mexico.",
+          "start": 0.0,
+          "end": 1.81,
+          "subs": {
+            "vi": "Adrianna, Mexico."
+          }
+        },
+        {
+          "id": "weekend-plans-2",
+          "text": "Today's Thursday, and the weekend is almost here.",
+          "start": 2.59,
+          "end": 5.7,
+          "subs": {
+            "vi": "Hôm nay là thứ Năm, và cuối tuần sắp đến rồi."
+          }
+        },
+        {
+          "id": "weekend-plans-3",
+          "text": "I've been planning some stuff for this weekend.",
+          "start": 6.48,
+          "end": 9.15,
+          "subs": {
+            "vi": "Tôi đang lên kế hoạch cho cuối tuần này."
+          }
+        },
+        {
+          "id": "weekend-plans-4",
+          "text": "I think I'm going to go to the movies on Friday.",
+          "start": 9.94,
+          "end": 12.8,
+          "subs": {
+            "vi": "Tôi nghĩ mình sẽ đi xem phim vào thứ Sáu."
+          }
+        },
+        {
+          "id": "weekend-plans-5",
+          "text": "There's a new movie showing.",
+          "start": 13.59,
+          "end": 15.47,
+          "subs": {
+            "vi": "Có một bộ phim mới đang chiếu."
+          }
+        },
+        {
+          "id": "weekend-plans-6",
+          "text": "And I just love going there and eating some popcorn.",
+          "start": 16.26,
+          "end": 19.31,
+          "subs": {
+            "vi": "Và tôi rất thích đến đó và ăn bắp rang."
+          }
+        },
+        {
+          "id": "weekend-plans-7",
+          "text": "Also, on Saturday I'm going to go bowling with some friends.",
+          "start": 20.1,
+          "end": 23.85,
+          "subs": {
+            "vi": "Ngoài ra, vào thứ Bảy tôi sẽ đi chơi bowling với vài người bạn."
+          }
+        },
+        {
+          "id": "weekend-plans-8",
+          "text": "We've been planning this for over a month now.",
+          "start": 24.64,
+          "end": 27.14,
+          "subs": {
+            "vi": "Chúng tôi đã lên kế hoạch việc này hơn một tháng nay rồi."
+          }
+        },
+        {
+          "id": "weekend-plans-9",
+          "text": "And Sunday, well, it's always like a family day.",
+          "start": 27.93,
+          "end": 31.05,
+          "subs": {
+            "vi": "Còn Chủ nhật, ừm, lúc nào cũng như một ngày gia đình."
+          }
+        },
+        {
+          "id": "weekend-plans-10",
+          "text": "So I'm going to go to my mom's house and have some dinner there.",
+          "start": 31.84,
+          "end": 35.25,
+          "subs": {
+            "vi": "Nên tôi sẽ đến nhà mẹ và ăn tối ở đó."
+          }
+        },
+        {
+          "id": "weekend-plans-11",
+          "text": "But first, in the morning, I'm going to go hiking with my dogs.",
+          "start": 36.04,
+          "end": 39.72,
+          "subs": {
+            "vi": "Nhưng trước tiên, vào buổi sáng, tôi sẽ đi leo núi với những chú chó của mình."
+          }
+        },
+        {
+          "id": "weekend-plans-12",
+          "text": "They just love going to the mountain.",
+          "start": 40.51,
+          "end": 42.84,
+          "subs": {
+            "vi": "Chúng rất thích lên núi."
+          }
+        },
+        {
+          "id": "weekend-plans-13",
+          "text": "And I think the weather is going to be very nice this weekend.",
+          "start": 43.63,
+          "end": 47.0,
+          "subs": {
+            "vi": "Và tôi nghĩ thời tiết cuối tuần này sẽ rất đẹp."
+          }
+        },
+        {
+          "id": "weekend-plans-14",
+          "text": "So it's going to be a good plan.",
+          "start": 47.78,
+          "end": 49.9,
+          "subs": {
+            "vi": "Nên đó sẽ là một kế hoạch hay."
+          }
+        },
+        {
+          "id": "weekend-plans-15",
+          "text": "Now a quick review.",
+          "start": 50.69,
+          "end": 52.4,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "weekend-plans-16",
+          "text": "Question one: what day is it today?",
+          "start": 54.43,
+          "end": 57.15,
+          "subs": {
+            "vi": "Câu hỏi một: hôm nay là thứ mấy?"
+          }
+        },
+        {
+          "id": "weekend-plans-17",
+          "text": "it is Thursday, and the weekend is almost here.",
+          "start": 58.25,
+          "end": 61.23,
+          "subs": {
+            "vi": "hôm nay là thứ Năm, và cuối tuần sắp đến rồi."
+          }
+        },
+        {
+          "id": "weekend-plans-18",
+          "text": "Question two: what is she going to do on Friday?",
+          "start": 63.27,
+          "end": 66.76,
+          "subs": {
+            "vi": "Câu hỏi hai: thứ Sáu cô ấy sẽ làm gì?"
+          }
+        },
+        {
+          "id": "weekend-plans-19",
+          "text": "she is going to the movies, and she loves eating popcorn there.",
+          "start": 67.86,
+          "end": 71.44,
+          "subs": {
+            "vi": "cô ấy sẽ đi xem phim, và rất thích ăn bắp rang ở đó."
+          }
+        },
+        {
+          "id": "weekend-plans-20",
+          "text": "Question three: what is she doing on Saturday?",
+          "start": 73.47,
+          "end": 77.01,
+          "subs": {
+            "vi": "Câu hỏi ba: thứ Bảy cô ấy làm gì?"
+          }
+        },
+        {
+          "id": "weekend-plans-21",
+          "text": "she is going bowling with some friends, and they have been planning it for over a month.",
+          "start": 78.11,
+          "end": 82.51,
+          "subs": {
+            "vi": "cô ấy đi chơi bowling với vài người bạn, và họ đã lên kế hoạch hơn một tháng nay."
+          }
+        },
+        {
+          "id": "weekend-plans-22",
+          "text": "Question four: what does she do on Sunday?",
+          "start": 84.54,
+          "end": 87.6,
+          "subs": {
+            "vi": "Câu hỏi bốn: Chủ nhật cô ấy làm gì?"
+          }
+        },
+        {
+          "id": "weekend-plans-23",
+          "text": "she goes to her mom's house for dinner, because Sunday is a family day.",
+          "start": 88.7,
+          "end": 92.88,
+          "subs": {
+            "vi": "cô ấy đến nhà mẹ ăn tối, vì Chủ nhật là ngày gia đình."
+          }
+        },
+        {
+          "id": "weekend-plans-24",
+          "text": "Question five: what is she going to do on Sunday morning?",
+          "start": 94.92,
+          "end": 98.67,
+          "subs": {
+            "vi": "Câu hỏi năm: sáng Chủ nhật cô ấy sẽ làm gì?"
+          }
+        },
+        {
+          "id": "weekend-plans-25",
+          "text": "she is going hiking with her dogs.",
+          "start": 99.77,
+          "end": 102.05,
+          "subs": {
+            "vi": "cô ấy sẽ đi leo núi với những chú chó của mình."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/english/talks/001TLKS/050-Mexico-Adrianna-Weekend-Plans.htm",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "A2",
+      "vocab": [
+        {
+          "word": "the weekend is almost here",
+          "meaning": "cuối tuần sắp đến rồi",
+          "ipa": "/ðə ˈwiːk.end ɪz ˈɑːl.moʊst hɪr/",
+          "example": "It's Thursday. The weekend is almost here."
+        },
+        {
+          "word": "I've been planning ...",
+          "meaning": "tôi đang lên kế hoạch ... (từ nãy giờ)",
+          "star": true,
+          "ipa": "/aɪv bɪn ˈplæn.ɪŋ/",
+          "example": "I've been planning some stuff for the weekend."
+        },
+        {
+          "word": "some stuff",
+          "meaning": "vài thứ, vài việc",
+          "ipa": "/sʌm stʌf/",
+          "example": "I have some stuff to do."
+        },
+        {
+          "word": "go to the movies",
+          "meaning": "đi xem phim (ở rạp)",
+          "ipa": "/ɡoʊ tə ðə ˈmuː.viz/",
+          "example": "I'm going to the movies on Friday."
+        },
+        {
+          "word": "a new movie showing",
+          "meaning": "một bộ phim mới đang chiếu",
+          "ipa": "/ə nuː ˈmuː.vi ˈʃoʊ.ɪŋ/",
+          "example": "There's a new movie showing."
+        },
+        {
+          "word": "popcorn",
+          "meaning": "bắp rang",
+          "ipa": "/ˈpɑːp.kɔːrn/",
+          "example": "I love eating popcorn."
+        },
+        {
+          "word": "I just love ...ing",
+          "meaning": "tôi rất thích ...",
+          "star": true,
+          "ipa": "/aɪ dʒʌst lʌv/",
+          "example": "I just love going there."
+        },
+        {
+          "word": "go bowling with ...",
+          "meaning": "đi chơi bowling với ...",
+          "star": true,
+          "ipa": "/ɡoʊ ˈboʊ.lɪŋ wɪð/",
+          "example": "I'm going to go bowling with friends."
+        },
+        {
+          "word": "for over a month now",
+          "meaning": "hơn một tháng nay",
+          "star": true,
+          "ipa": "/fɔːr ˈoʊ.vɚ ə mʌnθ naʊ/",
+          "example": "We've been planning it for over a month now."
+        },
+        {
+          "word": "a family day",
+          "meaning": "ngày dành cho gia đình",
+          "star": true,
+          "ipa": "/ə ˈfæm.ə.li deɪ/",
+          "example": "Sunday is always a family day."
+        },
+        {
+          "word": "have some dinner",
+          "meaning": "ăn tối",
+          "ipa": "/hæv sʌm ˈdɪn.ɚ/",
+          "example": "I'll have some dinner at my mom's house."
+        },
+        {
+          "word": "first, ...",
+          "meaning": "trước tiên, ...",
+          "ipa": "/fɝːst/",
+          "example": "First, I'm going hiking."
+        },
+        {
+          "word": "in the morning",
+          "meaning": "vào buổi sáng",
+          "ipa": "/ɪn ðə ˈmɔːr.nɪŋ/",
+          "example": "I'm going hiking in the morning."
+        },
+        {
+          "word": "go hiking with ...",
+          "meaning": "đi leo núi, đi bộ đường dài với ...",
+          "star": true,
+          "ipa": "/ɡoʊ ˈhaɪ.kɪŋ wɪð/",
+          "example": "I'm going to go hiking with my dogs."
+        },
+        {
+          "word": "the mountain",
+          "meaning": "ngọn núi",
+          "ipa": "/ðə ˈmaʊn.tən/",
+          "example": "They love going to the mountain."
+        },
+        {
+          "word": "the weather is very nice",
+          "meaning": "thời tiết rất đẹp",
+          "ipa": "/ðə ˈweð.ɚ ɪz ˈver.i naɪs/",
+          "example": "I think the weather is very nice this weekend."
+        },
+        {
+          "word": "It's going to be ...",
+          "meaning": "nó sẽ ...",
+          "ipa": "/ɪts ˈɡoʊ.ɪŋ tə bi/",
+          "example": "It's going to be a good plan."
+        },
+        {
+          "word": "a good plan",
+          "meaning": "một kế hoạch hay",
+          "ipa": "/ə ɡʊd plæn/",
+          "example": "It's a good plan."
+        },
+        {
+          "word": "I'm going to ...",
+          "meaning": "tôi sẽ ...",
+          "ipa": "/aɪm ˈɡoʊ.ɪŋ tuː/",
+          "example": "I'm going to my mom's house."
+        },
+        {
+          "word": "on Friday",
+          "meaning": "vào thứ Sáu",
+          "ipa": "/ɑːn ˈfraɪ.deɪ/",
+          "example": "I'm going to the movies on Friday."
+        },
+        {
+          "word": "also, ...",
+          "meaning": "ngoài ra, ...",
+          "ipa": "/ˈɑːl.soʊ/",
+          "example": "Also, on Saturday I'm going bowling."
+        },
+        {
+          "word": "well, ...",
+          "meaning": "ừm, ...",
+          "ipa": "/wel/",
+          "example": "Well, it's always like a family day."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "summer-vacation",
+      "kind": "static",
+      "title": "Summer-Vacation",
+      "langId": "en",
+      "createdAt": 1797562128889,
+      "audioUrl": "lessons/voa/summer-vacation.mp3",
+      "duration": 117.12,
+      "sentences": [
+        {
+          "id": "summer-vacation-1",
+          "text": "Adrianna, Mexico.",
+          "start": 0.0,
+          "end": 1.93,
+          "subs": {
+            "vi": "Adrianna, Mexico."
+          }
+        },
+        {
+          "id": "summer-vacation-2",
+          "text": "So, I'm starting to plan my vacations for this year.",
+          "start": 2.71,
+          "end": 6.46,
+          "subs": {
+            "vi": "Vậy là, tôi đang bắt đầu lên kế hoạch cho kỳ nghỉ năm nay."
+          }
+        },
+        {
+          "id": "summer-vacation-3",
+          "text": "Especially for the summertime.",
+          "start": 7.25,
+          "end": 9.42,
+          "subs": {
+            "vi": "Đặc biệt là cho mùa hè."
+          }
+        },
+        {
+          "id": "summer-vacation-4",
+          "text": "I've been looking at different places to go.",
+          "start": 10.2,
+          "end": 13.12,
+          "subs": {
+            "vi": "Tôi đã xem nhiều địa điểm khác nhau để đi."
+          }
+        },
+        {
+          "id": "summer-vacation-5",
+          "text": "And I think my favorite right now would be maybe to go to the woods.",
+          "start": 13.9,
+          "end": 18.54,
+          "subs": {
+            "vi": "Và tôi nghĩ nơi tôi thích nhất lúc này có lẽ là đi vào rừng."
+          }
+        },
+        {
+          "id": "summer-vacation-6",
+          "text": "I'm really looking forward to staying in a nice cabin by the lake.",
+          "start": 19.33,
+          "end": 23.54,
+          "subs": {
+            "vi": "Tôi rất mong được ở trong một căn nhà gỗ đẹp bên hồ."
+          }
+        },
+        {
+          "id": "summer-vacation-7",
+          "text": "And perhaps right in the middle of the woods, where you can go out for a hike.",
+          "start": 24.32,
+          "end": 29.03,
+          "subs": {
+            "vi": "Và có lẽ ngay giữa khu rừng, nơi bạn có thể ra ngoài đi bộ đường dài."
+          }
+        },
+        {
+          "id": "summer-vacation-8",
+          "text": "You can go swimming in the lake.",
+          "start": 29.82,
+          "end": 32.08,
+          "subs": {
+            "vi": "Bạn có thể đi bơi trong hồ."
+          }
+        },
+        {
+          "id": "summer-vacation-9",
+          "text": "Maybe we can take our bikes and go in the mountain.",
+          "start": 32.87,
+          "end": 36.48,
+          "subs": {
+            "vi": "Có thể chúng tôi sẽ mang xe đạp lên núi."
+          }
+        },
+        {
+          "id": "summer-vacation-10",
+          "text": "That sounds really fun.",
+          "start": 37.26,
+          "end": 39.21,
+          "subs": {
+            "vi": "Nghe thật vui."
+          }
+        },
+        {
+          "id": "summer-vacation-11",
+          "text": "Of course, I also think about going to the woods in the winter.",
+          "start": 40.0,
+          "end": 44.02,
+          "subs": {
+            "vi": "Tất nhiên, tôi cũng nghĩ đến việc vào rừng vào mùa đông."
+          }
+        },
+        {
+          "id": "summer-vacation-12",
+          "text": "But it gets really cold.",
+          "start": 44.8,
+          "end": 46.85,
+          "subs": {
+            "vi": "Nhưng trời trở nên rất lạnh."
+          }
+        },
+        {
+          "id": "summer-vacation-13",
+          "text": "Although you can maybe go ice skating or snowboarding.",
+          "start": 47.64,
+          "end": 51.29,
+          "subs": {
+            "vi": "Dù vậy, bạn có thể đi trượt băng hoặc trượt ván tuyết."
+          }
+        },
+        {
+          "id": "summer-vacation-14",
+          "text": "There's some different activities.",
+          "start": 52.08,
+          "end": 54.39,
+          "subs": {
+            "vi": "Có nhiều hoạt động khác nhau."
+          }
+        },
+        {
+          "id": "summer-vacation-15",
+          "text": "That sounds fun, too.",
+          "start": 55.17,
+          "end": 57.08,
+          "subs": {
+            "vi": "Nghe cũng vui nữa."
+          }
+        },
+        {
+          "id": "summer-vacation-16",
+          "text": "But definitely this summer, it's going to be awesome, right by the lake.",
+          "start": 57.86,
+          "end": 62.43,
+          "subs": {
+            "vi": "Nhưng chắc chắn mùa hè này sẽ tuyệt vời, ngay bên hồ."
+          }
+        },
+        {
+          "id": "summer-vacation-17",
+          "text": "Now a quick review.",
+          "start": 63.22,
+          "end": 64.98,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "summer-vacation-18",
+          "text": "Question one: what is she starting to plan?",
+          "start": 67.01,
+          "end": 69.83,
+          "subs": {
+            "vi": "Câu hỏi một: cô ấy đang bắt đầu lên kế hoạch cho điều gì?"
+          }
+        },
+        {
+          "id": "summer-vacation-19",
+          "text": "she is starting to plan her summer vacation.",
+          "start": 70.93,
+          "end": 74.0,
+          "subs": {
+            "vi": "cô ấy đang bắt đầu lên kế hoạch cho kỳ nghỉ hè."
+          }
+        },
+        {
+          "id": "summer-vacation-20",
+          "text": "Question two: where would she like to go?",
+          "start": 76.04,
+          "end": 78.59,
+          "subs": {
+            "vi": "Câu hỏi hai: cô ấy muốn đi đâu?"
+          }
+        },
+        {
+          "id": "summer-vacation-21",
+          "text": "she would like to go to the woods and stay in a nice cabin by the lake.",
+          "start": 79.69,
+          "end": 84.3,
+          "subs": {
+            "vi": "cô ấy muốn vào rừng và ở trong một căn nhà gỗ đẹp bên hồ."
+          }
+        },
+        {
+          "id": "summer-vacation-22",
+          "text": "Question three: what can you do there in the summer?",
+          "start": 86.34,
+          "end": 89.18,
+          "subs": {
+            "vi": "Câu hỏi ba: vào mùa hè bạn có thể làm gì ở đó?"
+          }
+        },
+        {
+          "id": "summer-vacation-23",
+          "text": "you can go hiking, go swimming in the lake, and take bikes into the mountain.",
+          "start": 90.28,
+          "end": 95.28,
+          "subs": {
+            "vi": "bạn có thể đi bộ đường dài, đi bơi trong hồ và mang xe đạp lên núi."
+          }
+        },
+        {
+          "id": "summer-vacation-24",
+          "text": "Question four: what can you do in the woods in the winter?",
+          "start": 97.31,
+          "end": 100.63,
+          "subs": {
+            "vi": "Câu hỏi bốn: vào mùa đông bạn có thể làm gì trong rừng?"
+          }
+        },
+        {
+          "id": "summer-vacation-25",
+          "text": "you can go ice skating or snowboarding, but it gets really cold.",
+          "start": 101.73,
+          "end": 106.37,
+          "subs": {
+            "vi": "bạn có thể đi trượt băng hoặc trượt ván tuyết, nhưng trời rất lạnh."
+          }
+        },
+        {
+          "id": "summer-vacation-26",
+          "text": "Question five: what does she think about this summer?",
+          "start": 108.4,
+          "end": 111.51,
+          "subs": {
+            "vi": "Câu hỏi năm: cô ấy nghĩ gì về mùa hè này?"
+          }
+        },
+        {
+          "id": "summer-vacation-27",
+          "text": "she thinks it is going to be awesome, right by the lake.",
+          "start": 112.61,
+          "end": 116.33,
+          "subs": {
+            "vi": "cô ấy nghĩ nó sẽ tuyệt vời, ngay bên hồ."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/english/talks/001TLKS/049-Mexico-Adrianna-Summer-Vacations.htm",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "A2",
+      "vocab": [
+        {
+          "word": "I'm starting to plan ...",
+          "meaning": "tôi đang bắt đầu lên kế hoạch ...",
+          "star": true,
+          "ipa": "/aɪm ˈstɑːr.t̬ɪŋ tə plæn/",
+          "example": "I'm starting to plan my vacation."
+        },
+        {
+          "word": "vacation",
+          "meaning": "kỳ nghỉ",
+          "ipa": "/veɪˈkeɪ.ʃən/",
+          "example": "I need a vacation this year."
+        },
+        {
+          "word": "especially",
+          "meaning": "đặc biệt là",
+          "ipa": "/ɪˈspeʃ.əl.i/",
+          "example": "I love summer, especially July."
+        },
+        {
+          "word": "summertime",
+          "meaning": "mùa hè",
+          "ipa": "/ˈsʌm.ɚ.taɪm/",
+          "example": "I love the summertime."
+        },
+        {
+          "word": "I've been looking at ...",
+          "meaning": "tôi đã xem ... (một thời gian)",
+          "star": true,
+          "ipa": "/aɪv bɪn ˈlʊk.ɪŋ æt/",
+          "example": "I've been looking at different places."
+        },
+        {
+          "word": "different places",
+          "meaning": "những nơi khác nhau",
+          "ipa": "/ˈdɪf.ɚ.ənt ˈpleɪ.sɪz/",
+          "example": "We looked at different places to go."
+        },
+        {
+          "word": "the woods",
+          "meaning": "khu rừng",
+          "ipa": "/ðə wʊdz/",
+          "example": "I want to go to the woods."
+        },
+        {
+          "word": "a nice cabin",
+          "meaning": "một căn nhà gỗ đẹp",
+          "ipa": "/ə naɪs ˈkæb.ɪn/",
+          "example": "We stayed in a nice cabin."
+        },
+        {
+          "word": "by the lake",
+          "meaning": "bên hồ",
+          "ipa": "/baɪ ðə leɪk/",
+          "example": "The cabin is by the lake."
+        },
+        {
+          "word": "look forward to ...ing",
+          "meaning": "mong chờ được ...",
+          "ipa": "/lʊk ˈfɔːr.wɚd tuː/",
+          "example": "I'm really looking forward to staying there."
+        },
+        {
+          "word": "right in the middle of ...",
+          "meaning": "ngay giữa ...",
+          "star": true,
+          "ipa": "/raɪt ɪn ðə ˈmɪd.əl əv/",
+          "example": "The cabin is right in the middle of the woods."
+        },
+        {
+          "word": "go out for a hike",
+          "meaning": "ra ngoài đi bộ đường dài",
+          "ipa": "/ɡoʊ aʊt fɔːr ə haɪk/",
+          "example": "We can go out for a hike."
+        },
+        {
+          "word": "go swimming",
+          "meaning": "đi bơi",
+          "ipa": "/ɡoʊ ˈswɪm.ɪŋ/",
+          "example": "You can go swimming in the lake."
+        },
+        {
+          "word": "That sounds really fun.",
+          "meaning": "Nghe thật vui.",
+          "ipa": "/ðæt saʊndz ˈrɪə.li fʌn/",
+          "example": "A picnic? That sounds really fun."
+        },
+        {
+          "word": "Of course, ...",
+          "meaning": "Tất nhiên, ...",
+          "star": true,
+          "ipa": "/əv kɔːrs/",
+          "example": "Of course, I also like winter."
+        },
+        {
+          "word": "in the winter",
+          "meaning": "vào mùa đông",
+          "ipa": "/ɪn ðə ˈwɪn.t̬ɚ/",
+          "example": "It gets cold in the winter."
+        },
+        {
+          "word": "it gets really cold",
+          "meaning": "trời trở nên rất lạnh",
+          "ipa": "/ɪt ɡets ˈrɪə.li koʊld/",
+          "example": "At night, it gets really cold."
+        },
+        {
+          "word": "although you can ...",
+          "meaning": "dù vậy bạn có thể ...",
+          "star": true,
+          "ipa": "/ɑːlˈðoʊ ju kæn/",
+          "example": "It's cold, although you can go skating."
+        },
+        {
+          "word": "go ice skating",
+          "meaning": "đi trượt băng",
+          "ipa": "/ɡoʊ aɪs ˈskeɪ.t̬ɪŋ/",
+          "example": "We can go ice skating."
+        },
+        {
+          "word": "go snowboarding",
+          "meaning": "đi trượt ván tuyết",
+          "ipa": "/ɡoʊ ˈsnoʊ.bɔːr.dɪŋ/",
+          "example": "He likes to go snowboarding."
+        },
+        {
+          "word": "definitely",
+          "meaning": "chắc chắn",
+          "ipa": "/ˈdef.ən.ət.li/",
+          "example": "It's definitely going to be fun."
+        },
+        {
+          "word": "right by the lake",
+          "meaning": "ngay bên hồ",
+          "star": true,
+          "ipa": "/raɪt baɪ ðə leɪk/",
+          "example": "Our cabin is right by the lake."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "favorite-restaurant",
+      "kind": "static",
+      "title": "Favorite-Restaurant",
+      "langId": "en",
+      "createdAt": 1797562217385,
+      "audioUrl": "lessons/voa/favorite-restaurant.mp3",
+      "duration": 99.576,
+      "sentences": [
+        {
+          "id": "favorite-restaurant-1",
+          "text": "Adrianna, Mexico.",
+          "start": 0.0,
+          "end": 1.85,
+          "subs": {
+            "vi": "Adrianna, Mexico."
+          }
+        },
+        {
+          "id": "favorite-restaurant-2",
+          "text": "I love to cook at my house.",
+          "start": 2.64,
+          "end": 4.74,
+          "subs": {
+            "vi": "Tôi thích nấu ăn ở nhà."
+          }
+        },
+        {
+          "id": "favorite-restaurant-3",
+          "text": "Whenever I have the chance, you know, I can just be in my kitchen.",
+          "start": 5.52,
+          "end": 8.96,
+          "subs": {
+            "vi": "Bất cứ khi nào có dịp, bạn biết đấy, tôi có thể ở trong bếp của mình."
+          }
+        },
+        {
+          "id": "favorite-restaurant-4",
+          "text": "And I can make some healthy food, and it's great.",
+          "start": 9.75,
+          "end": 12.56,
+          "subs": {
+            "vi": "Và tôi có thể làm vài món ăn lành mạnh, và thật tuyệt."
+          }
+        },
+        {
+          "id": "favorite-restaurant-5",
+          "text": "But whenever I have a chance to go and eat at some restaurants, there are so many options that I just love.",
+          "start": 13.35,
+          "end": 19.24,
+          "subs": {
+            "vi": "Nhưng bất cứ khi nào có dịp đi ăn ở nhà hàng, có rất nhiều lựa chọn mà tôi rất thích."
+          }
+        },
+        {
+          "id": "favorite-restaurant-6",
+          "text": "But I think one of my favorite is a place called Spikes.",
+          "start": 20.03,
+          "end": 23.32,
+          "subs": {
+            "vi": "Nhưng tôi nghĩ một trong những nơi tôi thích nhất là một quán tên là Spikes."
+          }
+        },
+        {
+          "id": "favorite-restaurant-7",
+          "text": "They have these fries that are delicious.",
+          "start": 24.11,
+          "end": 26.63,
+          "subs": {
+            "vi": "Họ có món khoai tây chiên rất ngon."
+          }
+        },
+        {
+          "id": "favorite-restaurant-8",
+          "text": "They are topped with chicken and melted cheese.",
+          "start": 27.42,
+          "end": 30.14,
+          "subs": {
+            "vi": "Chúng được phủ gà và phô mai tan chảy."
+          }
+        },
+        {
+          "id": "favorite-restaurant-9",
+          "text": "It's the best I have ever tried.",
+          "start": 30.93,
+          "end": 33.19,
+          "subs": {
+            "vi": "Đó là món ngon nhất tôi từng thử."
+          }
+        },
+        {
+          "id": "favorite-restaurant-10",
+          "text": "Also, this place makes their own beer.",
+          "start": 33.98,
+          "end": 36.62,
+          "subs": {
+            "vi": "Ngoài ra, quán này tự làm bia của mình."
+          }
+        },
+        {
+          "id": "favorite-restaurant-11",
+          "text": "So if you like that type of craft beer, you can have it there with your fries.",
+          "start": 37.41,
+          "end": 41.38,
+          "subs": {
+            "vi": "Nên nếu bạn thích loại bia thủ công đó, bạn có thể uống ở đó cùng khoai tây chiên."
+          }
+        },
+        {
+          "id": "favorite-restaurant-12",
+          "text": "And they have hamburgers, too.",
+          "start": 42.16,
+          "end": 44.24,
+          "subs": {
+            "vi": "Và họ cũng có hamburger."
+          }
+        },
+        {
+          "id": "favorite-restaurant-13",
+          "text": "There are many other things on the menu.",
+          "start": 45.02,
+          "end": 47.4,
+          "subs": {
+            "vi": "Còn có nhiều món khác trong thực đơn."
+          }
+        },
+        {
+          "id": "favorite-restaurant-14",
+          "text": "But definitely, the best are the fries with cheese and chicken.",
+          "start": 48.19,
+          "end": 51.73,
+          "subs": {
+            "vi": "Nhưng chắc chắn ngon nhất là khoai tây chiên với phô mai và gà."
+          }
+        },
+        {
+          "id": "favorite-restaurant-15",
+          "text": "Now a quick review.",
+          "start": 52.51,
+          "end": 54.27,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "favorite-restaurant-16",
+          "text": "Question one: where does she love to cook?",
+          "start": 56.31,
+          "end": 58.91,
+          "subs": {
+            "vi": "Câu hỏi một: cô ấy thích nấu ăn ở đâu?"
+          }
+        },
+        {
+          "id": "favorite-restaurant-17",
+          "text": "she loves to cook at her house, in her kitchen.",
+          "start": 60.0,
+          "end": 62.7,
+          "subs": {
+            "vi": "cô ấy thích nấu ăn ở nhà, trong bếp của mình."
+          }
+        },
+        {
+          "id": "favorite-restaurant-18",
+          "text": "Question two: what is the name of her favorite restaurant?",
+          "start": 64.74,
+          "end": 68.27,
+          "subs": {
+            "vi": "Câu hỏi hai: nhà hàng yêu thích của cô ấy tên là gì?"
+          }
+        },
+        {
+          "id": "favorite-restaurant-19",
+          "text": "it is a place called Spikes.",
+          "start": 69.37,
+          "end": 71.51,
+          "subs": {
+            "vi": "đó là một quán tên là Spikes."
+          }
+        },
+        {
+          "id": "favorite-restaurant-20",
+          "text": "Question three: what are the fries topped with?",
+          "start": 73.55,
+          "end": 76.46,
+          "subs": {
+            "vi": "Câu hỏi ba: khoai tây chiên được phủ gì?"
+          }
+        },
+        {
+          "id": "favorite-restaurant-21",
+          "text": "they are topped with chicken and melted cheese.",
+          "start": 77.56,
+          "end": 80.28,
+          "subs": {
+            "vi": "chúng được phủ gà và phô mai tan chảy."
+          }
+        },
+        {
+          "id": "favorite-restaurant-22",
+          "text": "Question four: what does the place make by itself?",
+          "start": 82.31,
+          "end": 85.61,
+          "subs": {
+            "vi": "Câu hỏi bốn: quán tự làm món gì?"
+          }
+        },
+        {
+          "id": "favorite-restaurant-23",
+          "text": "it makes its own beer, a craft beer.",
+          "start": 86.71,
+          "end": 89.09,
+          "subs": {
+            "vi": "quán tự làm bia của mình, một loại bia thủ công."
+          }
+        },
+        {
+          "id": "favorite-restaurant-24",
+          "text": "Question five: what does she think is the best thing there?",
+          "start": 91.12,
+          "end": 94.42,
+          "subs": {
+            "vi": "Câu hỏi năm: cô ấy nghĩ món nào ngon nhất ở đó?"
+          }
+        },
+        {
+          "id": "favorite-restaurant-25",
+          "text": "she thinks the best is the fries with cheese and chicken.",
+          "start": 95.52,
+          "end": 98.79,
+          "subs": {
+            "vi": "cô ấy nghĩ ngon nhất là khoai tây chiên với phô mai và gà."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/english/talks/001TLKS/048-Mexico-Adrianna-Restaurants.htm",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "A2",
+      "vocab": [
+        {
+          "word": "I love to cook",
+          "meaning": "tôi thích nấu ăn",
+          "ipa": "/aɪ lʌv tə kʊk/",
+          "example": "I love to cook at my house."
+        },
+        {
+          "word": "kitchen",
+          "meaning": "nhà bếp",
+          "ipa": "/ˈkɪtʃ.ən/",
+          "example": "I can just be in my kitchen."
+        },
+        {
+          "word": "Whenever I have the chance, ...",
+          "meaning": "bất cứ khi nào có dịp, ...",
+          "star": true,
+          "ipa": "/wenˈev.ɚ aɪ hæv ðə tʃæns/",
+          "example": "Whenever I have the chance, I cook."
+        },
+        {
+          "word": "you know, ...",
+          "meaning": "bạn biết đấy, ...",
+          "ipa": "/ju noʊ/",
+          "example": "I can, you know, be in my kitchen."
+        },
+        {
+          "word": "healthy food",
+          "meaning": "đồ ăn lành mạnh",
+          "ipa": "/ˈhel.θi fuːd/",
+          "example": "I make some healthy food."
+        },
+        {
+          "word": "go and eat at ...",
+          "meaning": "đi ăn ở ...",
+          "ipa": "/ɡoʊ ænd iːt æt/",
+          "example": "I go and eat at some restaurants."
+        },
+        {
+          "word": "there are so many options",
+          "meaning": "có rất nhiều lựa chọn",
+          "star": true,
+          "ipa": "/ðer ɑːr soʊ ˈmen.i ˈɑːp.ʃənz/",
+          "example": "There are so many options in this city."
+        },
+        {
+          "word": "a place called ...",
+          "meaning": "một nơi tên là ...",
+          "star": true,
+          "ipa": "/ə pleɪs kɑːld/",
+          "example": "It's a place called Spikes."
+        },
+        {
+          "word": "favorite",
+          "meaning": "yêu thích",
+          "ipa": "/ˈfeɪ.vɚ.ɪt/",
+          "example": "One of my favorite places is Spikes."
+        },
+        {
+          "word": "fries",
+          "meaning": "khoai tây chiên",
+          "ipa": "/fraɪz/",
+          "example": "They have delicious fries."
+        },
+        {
+          "word": "delicious",
+          "meaning": "ngon",
+          "ipa": "/dɪˈlɪʃ.əs/",
+          "example": "The fries are delicious."
+        },
+        {
+          "word": "topped with ...",
+          "meaning": "được phủ ... lên trên",
+          "star": true,
+          "ipa": "/tɑːpt wɪð/",
+          "example": "The fries are topped with cheese."
+        },
+        {
+          "word": "melted cheese",
+          "meaning": "phô mai tan chảy",
+          "ipa": "/ˈmel.t̬ɪd tʃiːz/",
+          "example": "I love melted cheese."
+        },
+        {
+          "word": "the best I have ever tried",
+          "meaning": "món ngon nhất tôi từng thử",
+          "star": true,
+          "ipa": "/ðə best aɪ hæv ˈev.ɚ traɪd/",
+          "example": "It's the best I have ever tried."
+        },
+        {
+          "word": "also, ...",
+          "meaning": "ngoài ra, ...",
+          "ipa": "/ˈɑːl.soʊ/",
+          "example": "Also, this place makes beer."
+        },
+        {
+          "word": "make their own ...",
+          "meaning": "tự làm ... của họ",
+          "star": true,
+          "ipa": "/meɪk ðer oʊn/",
+          "example": "This place makes their own beer."
+        },
+        {
+          "word": "craft beer",
+          "meaning": "bia thủ công",
+          "ipa": "/kræft bɪr/",
+          "example": "I like craft beer."
+        },
+        {
+          "word": "that type of ...",
+          "meaning": "loại ... đó",
+          "ipa": "/ðæt taɪp əv/",
+          "example": "If you like that type of food, try it."
+        },
+        {
+          "word": "hamburger",
+          "meaning": "bánh hamburger",
+          "ipa": "/ˈhæm.bɝː.ɡɚ/",
+          "example": "They have hamburgers, too."
+        },
+        {
+          "word": "on the menu",
+          "meaning": "trong thực đơn",
+          "ipa": "/ɑːn ðə ˈmen.juː/",
+          "example": "There are many things on the menu."
+        },
+        {
+          "word": "many other things",
+          "meaning": "nhiều thứ khác",
+          "ipa": "/ˈmen.i ˈʌð.ɚ θɪŋz/",
+          "example": "They have many other things."
+        },
+        {
+          "word": "definitely",
+          "meaning": "chắc chắn",
+          "ipa": "/ˈdef.ən.ət.li/",
+          "example": "Definitely, the best are the fries."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "special-family",
+      "kind": "static",
+      "title": "Special-Family",
+      "langId": "en",
+      "createdAt": 1797562317434,
+      "audioUrl": "lessons/voa/special-family.mp3",
+      "duration": 104.088,
+      "sentences": [
+        {
+          "id": "special-family-1",
+          "text": "Adrianna, Mexico.",
+          "start": 0.0,
+          "end": 1.85,
+          "subs": {
+            "vi": "Adrianna, Mexico."
+          }
+        },
+        {
+          "id": "special-family-2",
+          "text": "I love my family, and all of the family members that I have.",
+          "start": 2.64,
+          "end": 6.51,
+          "subs": {
+            "vi": "Tôi yêu gia đình mình, và tất cả các thành viên trong gia đình tôi."
+          }
+        },
+        {
+          "id": "special-family-3",
+          "text": "There are a lot of them, because my family is pretty large.",
+          "start": 7.3,
+          "end": 10.71,
+          "subs": {
+            "vi": "Có rất nhiều người, vì gia đình tôi khá đông."
+          }
+        },
+        {
+          "id": "special-family-4",
+          "text": "But if I had to choose one person of all of them, I think it would be my grandmother.",
+          "start": 11.5,
+          "end": 16.17,
+          "subs": {
+            "vi": "Nhưng nếu phải chọn một người trong tất cả họ, tôi nghĩ đó sẽ là bà của tôi."
+          }
+        },
+        {
+          "id": "special-family-5",
+          "text": "I love my grandmother more than anyone else.",
+          "start": 16.95,
+          "end": 19.67,
+          "subs": {
+            "vi": "Tôi yêu bà hơn bất kỳ ai khác."
+          }
+        },
+        {
+          "id": "special-family-6",
+          "text": "She used to take care of us when we were kids.",
+          "start": 20.46,
+          "end": 23.15,
+          "subs": {
+            "vi": "Bà từng chăm sóc chúng tôi khi chúng tôi còn nhỏ."
+          }
+        },
+        {
+          "id": "special-family-7",
+          "text": "And she used to cook for us every day.",
+          "start": 23.94,
+          "end": 26.37,
+          "subs": {
+            "vi": "Và bà từng nấu ăn cho chúng tôi mỗi ngày."
+          }
+        },
+        {
+          "id": "special-family-8",
+          "text": "It was wonderful spending time with her.",
+          "start": 27.16,
+          "end": 29.59,
+          "subs": {
+            "vi": "Được dành thời gian bên bà thật tuyệt vời."
+          }
+        },
+        {
+          "id": "special-family-9",
+          "text": "She comes from Italy.",
+          "start": 30.37,
+          "end": 32.16,
+          "subs": {
+            "vi": "Bà đến từ nước Ý."
+          }
+        },
+        {
+          "id": "special-family-10",
+          "text": "So she used to cook all of these Italian dishes that were delicious.",
+          "start": 32.94,
+          "end": 36.69,
+          "subs": {
+            "vi": "Nên bà từng nấu tất cả những món ăn Ý rất ngon này."
+          }
+        },
+        {
+          "id": "special-family-11",
+          "text": "She cooked pasta, and she would cook pizza and this Italian sauce.",
+          "start": 37.48,
+          "end": 41.5,
+          "subs": {
+            "vi": "Bà nấu mì Ý, và bà nấu cả pizza và loại nước sốt Ý này."
+          }
+        },
+        {
+          "id": "special-family-12",
+          "text": "The sauce was really good.",
+          "start": 42.28,
+          "end": 44.35,
+          "subs": {
+            "vi": "Nước sốt đó thật sự rất ngon."
+          }
+        },
+        {
+          "id": "special-family-13",
+          "text": "We spent a lot of time together while I was growing up.",
+          "start": 45.14,
+          "end": 48.29,
+          "subs": {
+            "vi": "Chúng tôi dành rất nhiều thời gian bên nhau trong lúc tôi lớn lên."
+          }
+        },
+        {
+          "id": "special-family-14",
+          "text": "So of all the people that I love the most, it would definitely be my grandmother.",
+          "start": 49.08,
+          "end": 53.67,
+          "subs": {
+            "vi": "Nên trong tất cả những người tôi yêu nhất, chắc chắn đó sẽ là bà của tôi."
+          }
+        },
+        {
+          "id": "special-family-15",
+          "text": "Now a quick review.",
+          "start": 54.46,
+          "end": 56.26,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "special-family-16",
+          "text": "Question one: why does she have a lot of family members?",
+          "start": 58.3,
+          "end": 61.5,
+          "subs": {
+            "vi": "Câu hỏi một: vì sao cô ấy có nhiều thành viên trong gia đình?"
+          }
+        },
+        {
+          "id": "special-family-17",
+          "text": "because her family is pretty large.",
+          "start": 62.6,
+          "end": 65.0,
+          "subs": {
+            "vi": "vì gia đình cô ấy khá đông."
+          }
+        },
+        {
+          "id": "special-family-18",
+          "text": "Question two: who would she choose?",
+          "start": 67.04,
+          "end": 69.49,
+          "subs": {
+            "vi": "Câu hỏi hai: cô ấy sẽ chọn ai?"
+          }
+        },
+        {
+          "id": "special-family-19",
+          "text": "she would choose her grandmother.",
+          "start": 70.59,
+          "end": 72.62,
+          "subs": {
+            "vi": "cô ấy sẽ chọn bà của mình."
+          }
+        },
+        {
+          "id": "special-family-20",
+          "text": "Question three: what did her grandmother use to do?",
+          "start": 74.65,
+          "end": 77.85,
+          "subs": {
+            "vi": "Câu hỏi ba: bà của cô ấy từng làm gì?"
+          }
+        },
+        {
+          "id": "special-family-21",
+          "text": "she used to take care of them and cook for them every day.",
+          "start": 78.95,
+          "end": 82.29,
+          "subs": {
+            "vi": "bà từng chăm sóc họ và nấu ăn cho họ mỗi ngày."
+          }
+        },
+        {
+          "id": "special-family-22",
+          "text": "Question four: where does her grandmother come from?",
+          "start": 84.33,
+          "end": 87.43,
+          "subs": {
+            "vi": "Câu hỏi bốn: bà của cô ấy đến từ đâu?"
+          }
+        },
+        {
+          "id": "special-family-23",
+          "text": "she comes from Italy, so she cooked Italian dishes like pasta and pizza.",
+          "start": 88.53,
+          "end": 93.12,
+          "subs": {
+            "vi": "bà đến từ nước Ý, nên bà nấu các món Ý như mì Ý và pizza."
+          }
+        },
+        {
+          "id": "special-family-24",
+          "text": "Question five: why does she love her grandmother the most?",
+          "start": 95.16,
+          "end": 98.62,
+          "subs": {
+            "vi": "Câu hỏi năm: vì sao cô ấy yêu bà nhất?"
+          }
+        },
+        {
+          "id": "special-family-25",
+          "text": "because they spent a lot of time together while she was growing up.",
+          "start": 99.72,
+          "end": 103.3,
+          "subs": {
+            "vi": "vì họ dành rất nhiều thời gian bên nhau trong lúc cô ấy lớn lên."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/english/talks/001TLKS/047-Mexico-Adrianna-Family.htm",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "A2",
+      "vocab": [
+        {
+          "word": "family members",
+          "meaning": "các thành viên trong gia đình",
+          "ipa": "/ˈfæm.ə.li ˈmem.bɚz/",
+          "example": "I love all my family members."
+        },
+        {
+          "word": "pretty large",
+          "meaning": "khá đông, khá lớn",
+          "ipa": "/ˈprɪt̬.i lɑːrdʒ/",
+          "example": "My family is pretty large."
+        },
+        {
+          "word": "If I had to choose ...",
+          "meaning": "nếu phải chọn ...",
+          "star": true,
+          "ipa": "/ɪf aɪ hæd tə tʃuːz/",
+          "example": "If I had to choose, I'd pick tea."
+        },
+        {
+          "word": "one person of all of them",
+          "meaning": "một người trong tất cả họ",
+          "ipa": "/wʌn ˈpɝː.sən əv ɑːl əv ðem/",
+          "example": "I'd choose one person of all of them."
+        },
+        {
+          "word": "grandmother",
+          "meaning": "bà",
+          "ipa": "/ˈɡræn.mʌð.ɚ/",
+          "example": "I love my grandmother."
+        },
+        {
+          "word": "more than anyone else",
+          "meaning": "hơn bất kỳ ai khác",
+          "star": true,
+          "ipa": "/mɔːr ðæn ˈen.i.wʌn els/",
+          "example": "I love her more than anyone else."
+        },
+        {
+          "word": "used to ...",
+          "meaning": "từng ... (thói quen quá khứ)",
+          "ipa": "/juːst tuː/",
+          "example": "She used to cook for us."
+        },
+        {
+          "word": "take care of ...",
+          "meaning": "chăm sóc ...",
+          "star": true,
+          "ipa": "/teɪk ker əv/",
+          "example": "She took care of us."
+        },
+        {
+          "word": "when we were kids",
+          "meaning": "khi chúng tôi còn nhỏ",
+          "ipa": "/wen wi wɝː kɪdz/",
+          "example": "We played a lot when we were kids."
+        },
+        {
+          "word": "cook for us",
+          "meaning": "nấu ăn cho chúng tôi",
+          "ipa": "/kʊk fɔːr ʌs/",
+          "example": "She cooked for us every day."
+        },
+        {
+          "word": "It was wonderful spending time with ...",
+          "meaning": "được dành thời gian bên ... thật tuyệt vời",
+          "star": true,
+          "ipa": "/ɪt wʌz ˈwʌn.dɚ.fəl ˈspen.dɪŋ taɪm wɪð/",
+          "example": "It was wonderful spending time with her."
+        },
+        {
+          "word": "comes from ...",
+          "meaning": "đến từ ...",
+          "star": true,
+          "ipa": "/kʌmz frʌm/",
+          "example": "She comes from Italy."
+        },
+        {
+          "word": "Italian dishes",
+          "meaning": "các món ăn Ý",
+          "ipa": "/ɪˈtæl.jən ˈdɪʃ.ɪz/",
+          "example": "She cooked Italian dishes."
+        },
+        {
+          "word": "pasta",
+          "meaning": "mì Ý",
+          "ipa": "/ˈpɑː.stə/",
+          "example": "I love her pasta."
+        },
+        {
+          "word": "pizza",
+          "meaning": "bánh pizza",
+          "ipa": "/ˈpiːt.sə/",
+          "example": "She made pizza at home."
+        },
+        {
+          "word": "sauce",
+          "meaning": "nước sốt",
+          "ipa": "/sɑːs/",
+          "example": "The sauce was really good."
+        },
+        {
+          "word": "delicious",
+          "meaning": "rất ngon",
+          "ipa": "/dɪˈlɪʃ.əs/",
+          "example": "The dishes were delicious."
+        },
+        {
+          "word": "a lot of time together",
+          "meaning": "rất nhiều thời gian bên nhau",
+          "ipa": "/ə lɑːt əv taɪm təˈɡeð.ɚ/",
+          "example": "We spent a lot of time together."
+        },
+        {
+          "word": "while I was growing up",
+          "meaning": "trong lúc tôi lớn lên",
+          "star": true,
+          "ipa": "/waɪl aɪ wʌz ˈɡroʊ.ɪŋ ʌp/",
+          "example": "I lived there while I was growing up."
+        },
+        {
+          "word": "of all the people",
+          "meaning": "trong tất cả mọi người",
+          "ipa": "/əv ɑːl ðə ˈpiː.pəl/",
+          "example": "Of all the people, I love her most."
+        },
+        {
+          "word": "the most",
+          "meaning": "nhất",
+          "ipa": "/ðə moʊst/",
+          "example": "I love her the most."
+        },
+        {
+          "word": "definitely",
+          "meaning": "chắc chắn",
+          "ipa": "/ˈdef.ən.ət.li/",
+          "example": "It would definitely be my grandmother."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "dinner-plans",
+      "kind": "static",
+      "title": "Dinner-Plans",
+      "langId": "en",
+      "createdAt": 1797562427499,
+      "audioUrl": "lessons/voa/dinner-plans.mp3",
+      "duration": 118.704,
+      "sentences": [
+        {
+          "id": "dinner-plans-1",
+          "text": "Conor, UK.",
+          "start": 0.0,
+          "end": 1.64,
+          "subs": {
+            "vi": "Conor, UK."
+          }
+        },
+        {
+          "id": "dinner-plans-2",
+          "text": "Me, my wife, and a group of friends have arranged to go to a new Italian restaurant tomorrow night.",
+          "start": 2.42,
+          "end": 9.39,
+          "subs": {
+            "vi": "Tôi, vợ tôi và một nhóm bạn đã sắp xếp đi một nhà hàng Ý mới vào tối mai."
+          }
+        },
+        {
+          "id": "dinner-plans-3",
+          "text": "It has opened up just around the corner from where we live.",
+          "start": 10.18,
+          "end": 14.0,
+          "subs": {
+            "vi": "Nhà hàng mới mở ngay gần góc phố chỗ chúng tôi sống."
+          }
+        },
+        {
+          "id": "dinner-plans-4",
+          "text": "So it's only been open probably a week or so.",
+          "start": 14.79,
+          "end": 18.4,
+          "subs": {
+            "vi": "Nên có lẽ nó mới mở khoảng một tuần."
+          }
+        },
+        {
+          "id": "dinner-plans-5",
+          "text": "And apparently it's been very busy there.",
+          "start": 19.18,
+          "end": 22.14,
+          "subs": {
+            "vi": "Và nghe nói ở đó rất đông khách."
+          }
+        },
+        {
+          "id": "dinner-plans-6",
+          "text": "But one of our friends knows somebody who works there.",
+          "start": 22.93,
+          "end": 26.58,
+          "subs": {
+            "vi": "Nhưng một người bạn của chúng tôi quen một người làm ở đó."
+          }
+        },
+        {
+          "id": "dinner-plans-7",
+          "text": "So he was able to reserve a table for us.",
+          "start": 27.37,
+          "end": 30.45,
+          "subs": {
+            "vi": "Nên anh ấy đã đặt được bàn cho chúng tôi."
+          }
+        },
+        {
+          "id": "dinner-plans-8",
+          "text": "Once a month, roughly, we all try and go out together for food.",
+          "start": 31.24,
+          "end": 35.73,
+          "subs": {
+            "vi": "Khoảng mỗi tháng một lần, cả nhóm cố gắng đi ăn cùng nhau."
+          }
+        },
+        {
+          "id": "dinner-plans-9",
+          "text": "This gives us a chance to catch up and have a bit of fun.",
+          "start": 36.52,
+          "end": 40.29,
+          "subs": {
+            "vi": "Điều này cho chúng tôi cơ hội trò chuyện bắt kịp và vui vẻ một chút."
+          }
+        },
+        {
+          "id": "dinner-plans-10",
+          "text": "But normally we wouldn't go to Italian restaurants.",
+          "start": 41.08,
+          "end": 44.64,
+          "subs": {
+            "vi": "Nhưng bình thường chúng tôi sẽ không đi nhà hàng Ý."
+          }
+        },
+        {
+          "id": "dinner-plans-11",
+          "text": "So this will be quite a nice change.",
+          "start": 45.43,
+          "end": 47.91,
+          "subs": {
+            "vi": "Nên lần này sẽ là một sự thay đổi khá hay."
+          }
+        },
+        {
+          "id": "dinner-plans-12",
+          "text": "I've been told that they do some really good desserts there.",
+          "start": 48.69,
+          "end": 52.28,
+          "subs": {
+            "vi": "Tôi nghe nói họ có vài món tráng miệng rất ngon ở đó."
+          }
+        },
+        {
+          "id": "dinner-plans-13",
+          "text": "And the prices are also really good.",
+          "start": 53.06,
+          "end": 55.83,
+          "subs": {
+            "vi": "Và giá cả cũng rất tốt."
+          }
+        },
+        {
+          "id": "dinner-plans-14",
+          "text": "It's got a lot of five star reviews already.",
+          "start": 56.61,
+          "end": 59.98,
+          "subs": {
+            "vi": "Nhà hàng đã có rất nhiều đánh giá năm sao."
+          }
+        },
+        {
+          "id": "dinner-plans-15",
+          "text": "So I'm really looking forward to eating there.",
+          "start": 60.77,
+          "end": 63.78,
+          "subs": {
+            "vi": "Nên tôi rất mong được ăn ở đó."
+          }
+        },
+        {
+          "id": "dinner-plans-16",
+          "text": "Now a quick review.",
+          "start": 64.56,
+          "end": 66.32,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "dinner-plans-17",
+          "text": "Question one: who is going to the restaurant tomorrow night?",
+          "start": 68.36,
+          "end": 71.92,
+          "subs": {
+            "vi": "Câu hỏi một: ai sẽ đến nhà hàng vào tối mai?"
+          }
+        },
+        {
+          "id": "dinner-plans-18",
+          "text": "he, his wife, and a group of friends are going.",
+          "start": 73.01,
+          "end": 76.38,
+          "subs": {
+            "vi": "anh ấy, vợ anh ấy và một nhóm bạn sẽ đi."
+          }
+        },
+        {
+          "id": "dinner-plans-19",
+          "text": "Question two: where is the new restaurant?",
+          "start": 78.42,
+          "end": 81.09,
+          "subs": {
+            "vi": "Câu hỏi hai: nhà hàng mới ở đâu?"
+          }
+        },
+        {
+          "id": "dinner-plans-20",
+          "text": "it is just around the corner from where they live.",
+          "start": 82.19,
+          "end": 85.72,
+          "subs": {
+            "vi": "nó ngay gần góc phố chỗ họ sống."
+          }
+        },
+        {
+          "id": "dinner-plans-21",
+          "text": "Question three: how did they get a table?",
+          "start": 87.76,
+          "end": 90.38,
+          "subs": {
+            "vi": "Câu hỏi ba: họ có bàn bằng cách nào?"
+          }
+        },
+        {
+          "id": "dinner-plans-22",
+          "text": "one of their friends knows somebody who works there, so he reserved a table.",
+          "start": 91.48,
+          "end": 96.55,
+          "subs": {
+            "vi": "một người bạn của họ quen một người làm ở đó, nên anh ấy đã đặt bàn."
+          }
+        },
+        {
+          "id": "dinner-plans-23",
+          "text": "Question four: how often do they go out together?",
+          "start": 98.58,
+          "end": 101.66,
+          "subs": {
+            "vi": "Câu hỏi bốn: họ đi ăn cùng nhau bao lâu một lần?"
+          }
+        },
+        {
+          "id": "dinner-plans-24",
+          "text": "they go out together once a month, roughly.",
+          "start": 102.76,
+          "end": 105.67,
+          "subs": {
+            "vi": "họ đi ăn cùng nhau khoảng mỗi tháng một lần."
+          }
+        },
+        {
+          "id": "dinner-plans-25",
+          "text": "Question five: why is he looking forward to it?",
+          "start": 107.71,
+          "end": 110.76,
+          "subs": {
+            "vi": "Câu hỏi năm: vì sao anh ấy mong được đến đó?"
+          }
+        },
+        {
+          "id": "dinner-plans-26",
+          "text": "because the desserts and the prices are really good, and it has a lot of five star reviews.",
+          "start": 111.86,
+          "end": 117.92,
+          "subs": {
+            "vi": "vì các món tráng miệng và giá cả rất tốt, và nhà hàng có rất nhiều đánh giá năm sao."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/english/talks/001TLKS/045-UK-Conor-Restaurant.htm",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "A2",
+      "vocab": [
+        {
+          "word": "have arranged to ...",
+          "meaning": "đã sắp xếp để ...",
+          "star": true,
+          "ipa": "/hæv əˈreɪndʒd tuː/",
+          "example": "We have arranged to meet at six."
+        },
+        {
+          "word": "a group of friends",
+          "meaning": "một nhóm bạn",
+          "ipa": "/ə ɡruːp əv frendz/",
+          "example": "I'm going out with a group of friends."
+        },
+        {
+          "word": "just around the corner from ...",
+          "meaning": "ngay gần góc phố của ...",
+          "star": true,
+          "ipa": "/dʒʌst əˈraʊnd ðə ˈkɔːr.nɚ frʌm/",
+          "example": "It's just around the corner from my house."
+        },
+        {
+          "word": "open up",
+          "meaning": "mở cửa (kinh doanh)",
+          "ipa": "/ˈoʊ.pən ʌp/",
+          "example": "A new cafe opened up last week."
+        },
+        {
+          "word": "a week or so",
+          "meaning": "khoảng một tuần",
+          "ipa": "/ə wiːk ɔːr soʊ/",
+          "example": "It's been open a week or so."
+        },
+        {
+          "word": "apparently, ...",
+          "meaning": "nghe nói là, hình như ...",
+          "star": true,
+          "ipa": "/əˈper.ənt.li/",
+          "example": "Apparently, it's very busy."
+        },
+        {
+          "word": "busy",
+          "meaning": "đông khách, bận",
+          "ipa": "/ˈbɪz.i/",
+          "example": "The restaurant is very busy."
+        },
+        {
+          "word": "know somebody who works there",
+          "meaning": "quen một người làm ở đó",
+          "ipa": "/noʊ ˈsʌm.bɑː.di huː wɝːks ðer/",
+          "example": "I know somebody who works there."
+        },
+        {
+          "word": "reserve a table",
+          "meaning": "đặt bàn",
+          "ipa": "/rɪˈzɝːv ə ˈteɪ.bəl/",
+          "example": "He reserved a table for us."
+        },
+        {
+          "word": "once a month, roughly",
+          "meaning": "khoảng mỗi tháng một lần",
+          "ipa": "/wʌns ə mʌnθ ˈrʌf.li/",
+          "example": "We meet once a month, roughly."
+        },
+        {
+          "word": "go out together",
+          "meaning": "đi chơi, đi ăn cùng nhau",
+          "ipa": "/ɡoʊ aʊt təˈɡeð.ɚ/",
+          "example": "We go out together for food."
+        },
+        {
+          "word": "catch up",
+          "meaning": "trò chuyện bắt kịp chuyện của nhau",
+          "star": true,
+          "ipa": "/kætʃ ʌp/",
+          "example": "It's a chance to catch up."
+        },
+        {
+          "word": "a bit of fun",
+          "meaning": "vui vẻ một chút",
+          "ipa": "/ə bɪt əv fʌn/",
+          "example": "We have a bit of fun."
+        },
+        {
+          "word": "normally",
+          "meaning": "thông thường, bình thường",
+          "ipa": "/ˈnɔːr.mə.li/",
+          "example": "Normally we eat at home."
+        },
+        {
+          "word": "quite a nice change",
+          "meaning": "một sự thay đổi khá hay",
+          "star": true,
+          "ipa": "/kwaɪt ə naɪs tʃeɪndʒ/",
+          "example": "It will be quite a nice change."
+        },
+        {
+          "word": "I've been told that ...",
+          "meaning": "tôi nghe nói là ...",
+          "star": true,
+          "ipa": "/aɪv bɪn toʊld ðæt/",
+          "example": "I've been told that the food is great."
+        },
+        {
+          "word": "dessert",
+          "meaning": "món tráng miệng",
+          "ipa": "/dɪˈzɝːt/",
+          "example": "They do really good desserts."
+        },
+        {
+          "word": "the prices",
+          "meaning": "giá cả",
+          "ipa": "/ðə ˈpraɪ.sɪz/",
+          "example": "The prices are really good."
+        },
+        {
+          "word": "five star reviews",
+          "meaning": "đánh giá năm sao",
+          "ipa": "/faɪv stɑːr rɪˈvjuːz/",
+          "example": "It's got a lot of five star reviews."
+        },
+        {
+          "word": "already",
+          "meaning": "đã, rồi",
+          "ipa": "/ɑːlˈred.i/",
+          "example": "It has a lot of reviews already."
+        },
+        {
+          "word": "look forward to ...ing",
+          "meaning": "mong chờ được ...",
+          "ipa": "/lʊk ˈfɔːr.wɚd tuː/",
+          "example": "I'm looking forward to eating there."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "new-kayak",
+      "kind": "static",
+      "title": "New-Kayak",
+      "langId": "en",
+      "createdAt": 1797562530303,
+      "audioUrl": "lessons/voa/new-kayak.mp3",
+      "duration": 107.784,
+      "sentences": [
+        {
+          "id": "new-kayak-1",
+          "text": "Conor, UK.",
+          "start": 0.0,
+          "end": 1.47,
+          "subs": {
+            "vi": "Conor, UK."
+          }
+        },
+        {
+          "id": "new-kayak-2",
+          "text": "Towards the end of last summer, I bought myself an inflatable kayak.",
+          "start": 2.26,
+          "end": 6.56,
+          "subs": {
+            "vi": "Vào cuối mùa hè năm ngoái, tôi đã mua cho mình một chiếc thuyền kayak bơm hơi."
+          }
+        },
+        {
+          "id": "new-kayak-3",
+          "text": "But unfortunately, I never actually had the chance to use it.",
+          "start": 7.35,
+          "end": 11.29,
+          "subs": {
+            "vi": "Nhưng tiếc là tôi chưa thật sự có dịp dùng nó."
+          }
+        },
+        {
+          "id": "new-kayak-4",
+          "text": "Winter came, and it was too cold.",
+          "start": 12.08,
+          "end": 14.51,
+          "subs": {
+            "vi": "Mùa đông đến, và trời quá lạnh."
+          }
+        },
+        {
+          "id": "new-kayak-5",
+          "text": "And I didn't really want to use it in the rain.",
+          "start": 15.29,
+          "end": 17.73,
+          "subs": {
+            "vi": "Và tôi không thật sự muốn dùng nó khi trời mưa."
+          }
+        },
+        {
+          "id": "new-kayak-6",
+          "text": "There's a lake, which is literally just a couple of miles down the road from where I live.",
+          "start": 18.51,
+          "end": 23.58,
+          "subs": {
+            "vi": "Có một cái hồ, nằm đúng cách nhà tôi chỉ vài dặm đường."
+          }
+        },
+        {
+          "id": "new-kayak-7",
+          "text": "So I'm going to try and get out as much as possible.",
+          "start": 24.37,
+          "end": 27.59,
+          "subs": {
+            "vi": "Nên tôi sẽ cố gắng ra ngoài càng nhiều càng tốt."
+          }
+        },
+        {
+          "id": "new-kayak-8",
+          "text": "And I'll use it whenever I can.",
+          "start": 28.38,
+          "end": 30.5,
+          "subs": {
+            "vi": "Và tôi sẽ dùng nó bất cứ khi nào có thể."
+          }
+        },
+        {
+          "id": "new-kayak-9",
+          "text": "It is an inflatable kayak, which means it can easily fit into my car.",
+          "start": 31.29,
+          "end": 36.19,
+          "subs": {
+            "vi": "Đó là một chiếc kayak bơm hơi, nghĩa là nó có thể dễ dàng cho vào xe của tôi."
+          }
+        },
+        {
+          "id": "new-kayak-10",
+          "text": "That is a good thing.",
+          "start": 36.98,
+          "end": 38.38,
+          "subs": {
+            "vi": "Đó là một điều tốt."
+          }
+        },
+        {
+          "id": "new-kayak-11",
+          "text": "But unfortunately, it does also mean that I can't use it if it's a windy day.",
+          "start": 39.16,
+          "end": 44.02,
+          "subs": {
+            "vi": "Nhưng tiếc là nó cũng có nghĩa là tôi không dùng được nếu hôm đó có gió."
+          }
+        },
+        {
+          "id": "new-kayak-12",
+          "text": "There's a chance it might blow away.",
+          "start": 44.8,
+          "end": 46.83,
+          "subs": {
+            "vi": "Có khả năng nó sẽ bị gió thổi bay."
+          }
+        },
+        {
+          "id": "new-kayak-13",
+          "text": "It's green, and it's got a blue stripe down both sides.",
+          "start": 47.61,
+          "end": 51.08,
+          "subs": {
+            "vi": "Nó màu xanh lá, và có một sọc xanh dương dọc hai bên."
+          }
+        },
+        {
+          "id": "new-kayak-14",
+          "text": "And it has two seats, so both me and my wife can get in.",
+          "start": 51.86,
+          "end": 55.71,
+          "subs": {
+            "vi": "Và nó có hai chỗ ngồi, nên cả tôi và vợ đều ngồi vào được."
+          }
+        },
+        {
+          "id": "new-kayak-15",
+          "text": "We can paddle together, which is nice.",
+          "start": 56.5,
+          "end": 59.07,
+          "subs": {
+            "vi": "Chúng tôi có thể chèo cùng nhau, thật là vui."
+          }
+        },
+        {
+          "id": "new-kayak-16",
+          "text": "Now a quick review.",
+          "start": 59.86,
+          "end": 61.33,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "new-kayak-17",
+          "text": "Question one: what did he buy towards the end of last summer?",
+          "start": 63.36,
+          "end": 66.76,
+          "subs": {
+            "vi": "Câu hỏi một: cuối mùa hè năm ngoái anh ấy đã mua gì?"
+          }
+        },
+        {
+          "id": "new-kayak-18",
+          "text": "he bought an inflatable kayak.",
+          "start": 67.85,
+          "end": 69.95,
+          "subs": {
+            "vi": "anh ấy đã mua một chiếc kayak bơm hơi."
+          }
+        },
+        {
+          "id": "new-kayak-19",
+          "text": "Question two: why did he never use it?",
+          "start": 71.98,
+          "end": 74.54,
+          "subs": {
+            "vi": "Câu hỏi hai: vì sao anh ấy chưa bao giờ dùng nó?"
+          }
+        },
+        {
+          "id": "new-kayak-20",
+          "text": "because winter came, it was too cold, and he didn't want to use it in the rain.",
+          "start": 75.63,
+          "end": 80.39,
+          "subs": {
+            "vi": "vì mùa đông đến, trời quá lạnh, và anh ấy không muốn dùng khi trời mưa."
+          }
+        },
+        {
+          "id": "new-kayak-21",
+          "text": "Question three: where is the lake?",
+          "start": 82.43,
+          "end": 84.62,
+          "subs": {
+            "vi": "Câu hỏi ba: cái hồ ở đâu?"
+          }
+        },
+        {
+          "id": "new-kayak-22",
+          "text": "it is just a couple of miles down the road from where he lives.",
+          "start": 85.72,
+          "end": 89.18,
+          "subs": {
+            "vi": "nó cách nhà anh ấy chỉ vài dặm đường."
+          }
+        },
+        {
+          "id": "new-kayak-23",
+          "text": "Question four: why can't he use it on a windy day?",
+          "start": 91.22,
+          "end": 94.25,
+          "subs": {
+            "vi": "Câu hỏi bốn: vì sao anh ấy không dùng được vào ngày có gió?"
+          }
+        },
+        {
+          "id": "new-kayak-24",
+          "text": "because there's a chance it might blow away.",
+          "start": 95.35,
+          "end": 97.83,
+          "subs": {
+            "vi": "vì có khả năng nó sẽ bị gió thổi bay."
+          }
+        },
+        {
+          "id": "new-kayak-25",
+          "text": "Question five: who can get in the kayak?",
+          "start": 99.86,
+          "end": 102.51,
+          "subs": {
+            "vi": "Câu hỏi năm: ai ngồi vào kayak được?"
+          }
+        },
+        {
+          "id": "new-kayak-26",
+          "text": "he and his wife can get in, because it has two seats.",
+          "start": 103.61,
+          "end": 107.0,
+          "subs": {
+            "vi": "anh ấy và vợ ngồi vào được, vì nó có hai chỗ ngồi."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/english/talks/001TLKS/044-UK-Conor-Kayak.htm",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "A2",
+      "vocab": [
+        {
+          "word": "Towards the end of ...",
+          "meaning": "vào gần cuối ...",
+          "star": true,
+          "ipa": "/təˈwɔːrdz ði end əv/",
+          "example": "Towards the end of last summer, I bought a kayak."
+        },
+        {
+          "word": "inflatable kayak",
+          "meaning": "thuyền kayak bơm hơi",
+          "ipa": "/ɪnˈfleɪ.t̬ə.bəl ˈkaɪ.æk/",
+          "example": "I bought an inflatable kayak."
+        },
+        {
+          "word": "unfortunately",
+          "meaning": "tiếc là",
+          "ipa": "/ʌnˈfɔːr.tʃən.ət.li/",
+          "example": "Unfortunately, I never used it."
+        },
+        {
+          "word": "never actually had the chance to ...",
+          "meaning": "chưa thật sự có dịp ...",
+          "star": true,
+          "ipa": "/ˈnev.ɚ ˈæk.tʃu.ə.li hæd ðə tʃæns tuː/",
+          "example": "I never actually had the chance to use it."
+        },
+        {
+          "word": "didn't really want to ...",
+          "meaning": "không thật sự muốn ...",
+          "ipa": "/ˈdɪd.ənt ˈrɪə.li wɑːnt tuː/",
+          "example": "I didn't really want to go out."
+        },
+        {
+          "word": "in the rain",
+          "meaning": "khi trời mưa",
+          "ipa": "/ɪn ðə reɪn/",
+          "example": "I didn't want to use it in the rain."
+        },
+        {
+          "word": "literally",
+          "meaning": "đúng nghĩa là, thật sự là",
+          "ipa": "/ˈlɪt̬.ɚ.əl.i/",
+          "example": "It's literally next door."
+        },
+        {
+          "word": "a couple of miles down the road",
+          "meaning": "cách vài dặm đường",
+          "star": true,
+          "ipa": "/ə ˈkʌp.əl əv maɪlz daʊn ðə roʊd/",
+          "example": "The lake is a couple of miles down the road."
+        },
+        {
+          "word": "try and get out as much as possible",
+          "meaning": "cố gắng ra ngoài càng nhiều càng tốt",
+          "star": true,
+          "ipa": "/traɪ ænd ɡet aʊt æz mʌtʃ æz ˈpɑː.sə.bəl/",
+          "example": "I'm going to try and get out as much as possible."
+        },
+        {
+          "word": "whenever I can",
+          "meaning": "bất cứ khi nào có thể",
+          "ipa": "/wenˈev.ɚ aɪ kæn/",
+          "example": "I'll use it whenever I can."
+        },
+        {
+          "word": "which means ...",
+          "meaning": "nghĩa là ...",
+          "star": true,
+          "ipa": "/wɪtʃ miːnz/",
+          "example": "It's inflatable, which means it fits in my car."
+        },
+        {
+          "word": "easily fit into ...",
+          "meaning": "dễ dàng cho vừa vào ...",
+          "ipa": "/ˈiː.zəl.i fɪt ˈɪn.tuː/",
+          "example": "It can easily fit into my car."
+        },
+        {
+          "word": "a good thing",
+          "meaning": "một điều tốt",
+          "ipa": "/ə ɡʊd θɪŋ/",
+          "example": "That is a good thing."
+        },
+        {
+          "word": "windy day",
+          "meaning": "ngày có gió",
+          "ipa": "/ˈwɪn.di deɪ/",
+          "example": "I can't use it on a windy day."
+        },
+        {
+          "word": "there's a chance it might ...",
+          "meaning": "có khả năng nó sẽ ...",
+          "star": true,
+          "ipa": "/ðerz ə tʃæns ɪt maɪt/",
+          "example": "There's a chance it might blow away."
+        },
+        {
+          "word": "blow away",
+          "meaning": "bị gió thổi bay",
+          "ipa": "/bloʊ əˈweɪ/",
+          "example": "The wind may blow it away."
+        },
+        {
+          "word": "stripe",
+          "meaning": "sọc",
+          "ipa": "/straɪp/",
+          "example": "It has a blue stripe."
+        },
+        {
+          "word": "down both sides",
+          "meaning": "dọc hai bên",
+          "ipa": "/daʊn boʊθ saɪdz/",
+          "example": "There's a stripe down both sides."
+        },
+        {
+          "word": "two seats",
+          "meaning": "hai chỗ ngồi",
+          "ipa": "/tuː siːts/",
+          "example": "It has two seats."
+        },
+        {
+          "word": "get in",
+          "meaning": "ngồi vào, lên",
+          "ipa": "/ɡet ɪn/",
+          "example": "We can both get in."
+        },
+        {
+          "word": "paddle together",
+          "meaning": "chèo cùng nhau",
+          "ipa": "/ˈpæd.əl təˈɡeð.ɚ/",
+          "example": "We can paddle together."
+        },
+        {
+          "word": "which is nice",
+          "meaning": "thật là vui, thật dễ chịu",
+          "ipa": "/wɪtʃ ɪz naɪs/",
+          "example": "We paddle together, which is nice."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "learning-guitar",
+      "kind": "static",
+      "title": "Learning-Guitar",
+      "langId": "en",
+      "createdAt": 1797562626285,
+      "audioUrl": "lessons/voa/learning-guitar.mp3",
+      "duration": 102.312,
+      "sentences": [
+        {
+          "id": "learning-guitar-1",
+          "text": "Conor, UK.",
+          "start": 0.0,
+          "end": 1.64,
+          "subs": {
+            "vi": "Conor, UK."
+          }
+        },
+        {
+          "id": "learning-guitar-2",
+          "text": "This morning I had my first ever guitar lesson.",
+          "start": 2.43,
+          "end": 6.2,
+          "subs": {
+            "vi": "Sáng nay tôi có buổi học guitar đầu tiên trong đời."
+          }
+        },
+        {
+          "id": "learning-guitar-3",
+          "text": "I've been trying to teach myself using the internet.",
+          "start": 6.99,
+          "end": 10.64,
+          "subs": {
+            "vi": "Tôi đã cố tự học bằng internet."
+          }
+        },
+        {
+          "id": "learning-guitar-4",
+          "text": "I've been using videos online, and some books that I found in a charity shop.",
+          "start": 11.43,
+          "end": 16.57,
+          "subs": {
+            "vi": "Tôi đã dùng video trên mạng, và vài cuốn sách tôi tìm thấy ở một cửa hàng đồ từ thiện."
+          }
+        },
+        {
+          "id": "learning-guitar-5",
+          "text": "But I've reached a point now where I think I would probably learn more by having a teacher.",
+          "start": 17.36,
+          "end": 23.32,
+          "subs": {
+            "vi": "Nhưng bây giờ tôi đã đến lúc mà tôi nghĩ mình có lẽ sẽ học được nhiều hơn khi có một giáo viên."
+          }
+        },
+        {
+          "id": "learning-guitar-6",
+          "text": "This lesson was a group lesson, and I met lots of new people.",
+          "start": 24.11,
+          "end": 28.48,
+          "subs": {
+            "vi": "Buổi học này là một buổi học nhóm, và tôi gặp rất nhiều người mới."
+          }
+        },
+        {
+          "id": "learning-guitar-7",
+          "text": "It was a mixed age group.",
+          "start": 29.27,
+          "end": 31.39,
+          "subs": {
+            "vi": "Nhóm có đủ các độ tuổi."
+          }
+        },
+        {
+          "id": "learning-guitar-8",
+          "text": "But I have a feeling that I was probably the oldest one there.",
+          "start": 32.18,
+          "end": 36.41,
+          "subs": {
+            "vi": "Nhưng tôi có cảm giác là mình có lẽ lớn tuổi nhất ở đó."
+          }
+        },
+        {
+          "id": "learning-guitar-9",
+          "text": "We were shown three different chords.",
+          "start": 37.19,
+          "end": 39.7,
+          "subs": {
+            "vi": "Chúng tôi được chỉ ba hợp âm khác nhau."
+          }
+        },
+        {
+          "id": "learning-guitar-10",
+          "text": "And I need to make sure that I practice them, ready for our next lesson.",
+          "start": 40.48,
+          "end": 45.03,
+          "subs": {
+            "vi": "Và tôi cần chắc chắn là mình luyện tập chúng, sẵn sàng cho buổi học tiếp theo."
+          }
+        },
+        {
+          "id": "learning-guitar-11",
+          "text": "We're going to try and learn a song using those three chords.",
+          "start": 45.81,
+          "end": 49.88,
+          "subs": {
+            "vi": "Chúng tôi sẽ cố học một bài hát bằng ba hợp âm đó."
+          }
+        },
+        {
+          "id": "learning-guitar-12",
+          "text": "Now a quick review.",
+          "start": 50.66,
+          "end": 52.42,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "learning-guitar-13",
+          "text": "Question one: what did he do this morning?",
+          "start": 54.46,
+          "end": 57.13,
+          "subs": {
+            "vi": "Câu hỏi một: sáng nay anh ấy đã làm gì?"
+          }
+        },
+        {
+          "id": "learning-guitar-14",
+          "text": "he had his first ever guitar lesson.",
+          "start": 58.23,
+          "end": 61.11,
+          "subs": {
+            "vi": "anh ấy có buổi học guitar đầu tiên trong đời."
+          }
+        },
+        {
+          "id": "learning-guitar-15",
+          "text": "Question two: how did he try to learn before?",
+          "start": 63.15,
+          "end": 66.01,
+          "subs": {
+            "vi": "Câu hỏi hai: trước đây anh ấy cố học bằng cách nào?"
+          }
+        },
+        {
+          "id": "learning-guitar-16",
+          "text": "he used videos online and some books from a charity shop.",
+          "start": 67.11,
+          "end": 71.2,
+          "subs": {
+            "vi": "anh ấy dùng video trên mạng và vài cuốn sách từ một cửa hàng đồ từ thiện."
+          }
+        },
+        {
+          "id": "learning-guitar-17",
+          "text": "Question three: why did he decide to have a teacher?",
+          "start": 73.23,
+          "end": 76.39,
+          "subs": {
+            "vi": "Câu hỏi ba: vì sao anh ấy quyết định học với giáo viên?"
+          }
+        },
+        {
+          "id": "learning-guitar-18",
+          "text": "because he reached a point where he thinks he would learn more with a teacher.",
+          "start": 77.48,
+          "end": 81.81,
+          "subs": {
+            "vi": "vì anh ấy đã đến lúc nghĩ rằng mình sẽ học được nhiều hơn khi có giáo viên."
+          }
+        },
+        {
+          "id": "learning-guitar-19",
+          "text": "Question four: what kind of lesson was it?",
+          "start": 83.85,
+          "end": 86.49,
+          "subs": {
+            "vi": "Câu hỏi bốn: đó là loại buổi học nào?"
+          }
+        },
+        {
+          "id": "learning-guitar-20",
+          "text": "it was a group lesson, with a mixed age group.",
+          "start": 87.59,
+          "end": 90.94,
+          "subs": {
+            "vi": "đó là một buổi học nhóm, có đủ các độ tuổi."
+          }
+        },
+        {
+          "id": "learning-guitar-21",
+          "text": "Question five: what are they going to do in the next lesson?",
+          "start": 92.97,
+          "end": 96.53,
+          "subs": {
+            "vi": "Câu hỏi năm: trong buổi học tới họ sẽ làm gì?"
+          }
+        },
+        {
+          "id": "learning-guitar-22",
+          "text": "they are going to try and learn a song using three chords.",
+          "start": 97.63,
+          "end": 101.53,
+          "subs": {
+            "vi": "họ sẽ cố học một bài hát bằng ba hợp âm."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/english/talks/001TLKS/043-UK-Conor-Guitar.htm",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "A2",
+      "vocab": [
+        {
+          "word": "my first ever ...",
+          "meaning": "lần đầu tiên trong đời của tôi ...",
+          "star": true,
+          "ipa": "/maɪ fɝːst ˈev.ɚ/",
+          "example": "It was my first ever guitar lesson."
+        },
+        {
+          "word": "guitar lesson",
+          "meaning": "buổi học guitar",
+          "ipa": "/ɡɪˈtɑːr ˈles.ən/",
+          "example": "I had a guitar lesson today."
+        },
+        {
+          "word": "teach myself",
+          "meaning": "tự học",
+          "star": true,
+          "ipa": "/tiːtʃ maɪˈself/",
+          "example": "I tried to teach myself."
+        },
+        {
+          "word": "using the internet",
+          "meaning": "bằng internet",
+          "ipa": "/ˈjuː.zɪŋ ði ˈɪn.t̬ɚ.net/",
+          "example": "I learned using the internet."
+        },
+        {
+          "word": "videos online",
+          "meaning": "video trên mạng",
+          "ipa": "/ˈvɪd.i.oʊz ɑːnˈlaɪn/",
+          "example": "I watch videos online."
+        },
+        {
+          "word": "charity shop",
+          "meaning": "cửa hàng đồ từ thiện",
+          "ipa": "/ˈtʃer.ə.t̬i ʃɑːp/",
+          "example": "I found books in a charity shop."
+        },
+        {
+          "word": "I've reached a point where ...",
+          "meaning": "tôi đã đến lúc mà ...",
+          "star": true,
+          "ipa": "/aɪv riːtʃt ə pɔɪnt wer/",
+          "example": "I've reached a point where I need help."
+        },
+        {
+          "word": "learn more by having a teacher",
+          "meaning": "học được nhiều hơn khi có giáo viên",
+          "ipa": "/lɝːn mɔːr baɪ ˈhæv.ɪŋ ə ˈtiː.tʃɚ/",
+          "example": "I'd learn more by having a teacher."
+        },
+        {
+          "word": "group lesson",
+          "meaning": "buổi học nhóm",
+          "ipa": "/ɡruːp ˈles.ən/",
+          "example": "It was a group lesson."
+        },
+        {
+          "word": "lots of new people",
+          "meaning": "rất nhiều người mới",
+          "ipa": "/lɑːts əv nuː ˈpiː.pəl/",
+          "example": "I met lots of new people."
+        },
+        {
+          "word": "mixed age group",
+          "meaning": "nhóm có nhiều độ tuổi",
+          "ipa": "/mɪkst eɪdʒ ɡruːp/",
+          "example": "It was a mixed age group."
+        },
+        {
+          "word": "I have a feeling that ...",
+          "meaning": "tôi có cảm giác là ...",
+          "star": true,
+          "ipa": "/aɪ hæv ə ˈfiː.lɪŋ ðæt/",
+          "example": "I have a feeling that I was the oldest."
+        },
+        {
+          "word": "the oldest one there",
+          "meaning": "người lớn tuổi nhất ở đó",
+          "ipa": "/ði ˈoʊl.dɪst wʌn ðer/",
+          "example": "I was the oldest one there."
+        },
+        {
+          "word": "we were shown ...",
+          "meaning": "chúng tôi được chỉ ...",
+          "ipa": "/wi wɝː ʃoʊn/",
+          "example": "We were shown three chords."
+        },
+        {
+          "word": "chord",
+          "meaning": "hợp âm",
+          "ipa": "/kɔːrd/",
+          "example": "I learned three chords."
+        },
+        {
+          "word": "make sure that ...",
+          "meaning": "chắc chắn rằng ...",
+          "star": true,
+          "ipa": "/meɪk ʃʊr ðæt/",
+          "example": "I need to make sure that I practice."
+        },
+        {
+          "word": "practice",
+          "meaning": "luyện tập",
+          "ipa": "/ˈpræk.tɪs/",
+          "example": "I practice every day."
+        },
+        {
+          "word": "ready for our next lesson",
+          "meaning": "sẵn sàng cho buổi học tiếp theo",
+          "star": true,
+          "ipa": "/ˈred.i fɔːr aʊr nekst ˈles.ən/",
+          "example": "Practice, ready for our next lesson."
+        },
+        {
+          "word": "try and learn a song",
+          "meaning": "cố học một bài hát",
+          "ipa": "/traɪ ænd lɝːn ə sɑːŋ/",
+          "example": "We'll try and learn a song."
+        },
+        {
+          "word": "those three chords",
+          "meaning": "ba hợp âm đó",
+          "ipa": "/ðoʊz θriː kɔːrdz/",
+          "example": "We'll use those three chords."
+        },
+        {
+          "word": "this morning",
+          "meaning": "sáng nay",
+          "ipa": "/ðɪs ˈmɔːr.nɪŋ/",
+          "example": "This morning I had a lesson."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "new-bike",
+      "kind": "static",
+      "title": "New-Bike",
+      "langId": "en",
+      "createdAt": 1797562734781,
+      "audioUrl": "lessons/voa/new-bike.mp3",
+      "duration": 111.216,
+      "sentences": [
+        {
+          "id": "new-bike-1",
+          "text": "Conor, UK.",
+          "start": 0.0,
+          "end": 1.52,
+          "subs": {
+            "vi": "Conor, UK."
+          }
+        },
+        {
+          "id": "new-bike-2",
+          "text": "I've recently seen a lot of cycling on the television.",
+          "start": 2.3,
+          "end": 5.43,
+          "subs": {
+            "vi": "Gần đây tôi xem rất nhiều môn đua xe đạp trên tivi."
+          }
+        },
+        {
+          "id": "new-bike-3",
+          "text": "And I decided that I wanted to give it a try for myself.",
+          "start": 6.22,
+          "end": 9.54,
+          "subs": {
+            "vi": "Và tôi quyết định muốn tự mình thử một lần."
+          }
+        },
+        {
+          "id": "new-bike-4",
+          "text": "So I've gone down to the local bike shop, and I asked them, What's the best bike to buy?",
+          "start": 10.32,
+          "end": 15.66,
+          "subs": {
+            "vi": "Nên tôi đã đến cửa hàng xe đạp ở gần đây, và tôi hỏi họ, \"Xe đạp nào tốt nhất để mua?\""
+          }
+        },
+        {
+          "id": "new-bike-5",
+          "text": "And they showed me a really nice red bike.",
+          "start": 16.76,
+          "end": 19.31,
+          "subs": {
+            "vi": "Và họ cho tôi xem một chiếc xe đạp màu đỏ rất đẹp."
+          }
+        },
+        {
+          "id": "new-bike-6",
+          "text": "I thought it looked great, so I bought it on the spot.",
+          "start": 20.1,
+          "end": 23.03,
+          "subs": {
+            "vi": "Tôi thấy nó trông tuyệt, nên tôi mua nó ngay tại chỗ."
+          }
+        },
+        {
+          "id": "new-bike-7",
+          "text": "I've been riding it now for a few months, and it's been a really good bike.",
+          "start": 23.82,
+          "end": 27.88,
+          "subs": {
+            "vi": "Bây giờ tôi đã đi nó được vài tháng, và nó là một chiếc xe thật sự tốt."
+          }
+        },
+        {
+          "id": "new-bike-8",
+          "text": "But I feel like I've started to outgrow it, and I need to buy something better.",
+          "start": 28.67,
+          "end": 33.0,
+          "subs": {
+            "vi": "Nhưng tôi cảm thấy mình bắt đầu lớn hơn nó rồi, và tôi cần mua thứ gì đó tốt hơn."
+          }
+        },
+        {
+          "id": "new-bike-9",
+          "text": "So I've done some research online.",
+          "start": 33.78,
+          "end": 36.02,
+          "subs": {
+            "vi": "Nên tôi đã tìm hiểu một chút trên mạng."
+          }
+        },
+        {
+          "id": "new-bike-10",
+          "text": "I've looked at lots of different reviews.",
+          "start": 36.81,
+          "end": 39.24,
+          "subs": {
+            "vi": "Tôi đã xem rất nhiều bài đánh giá khác nhau."
+          }
+        },
+        {
+          "id": "new-bike-11",
+          "text": "And I've also decided that if I'm going to be spending more money on the bike, then I'd like it to be in my favorite color, which is yellow.",
+          "start": 40.03,
+          "end": 47.98,
+          "subs": {
+            "vi": "Và tôi cũng đã quyết định rằng nếu tôi sắp bỏ thêm nhiều tiền cho chiếc xe, thì tôi muốn nó có màu tôi thích nhất, là màu vàng."
+          }
+        },
+        {
+          "id": "new-bike-12",
+          "text": "So I found the one that I wanted, and I ordered it yesterday.",
+          "start": 48.77,
+          "end": 52.49,
+          "subs": {
+            "vi": "Nên tôi đã tìm được chiếc tôi muốn, và tôi đã đặt hàng hôm qua."
+          }
+        },
+        {
+          "id": "new-bike-13",
+          "text": "And hopefully it should be here by the end of next week, ready for me to ride.",
+          "start": 53.28,
+          "end": 57.7,
+          "subs": {
+            "vi": "Và hy vọng nó sẽ về đến đây trước cuối tuần sau, sẵn sàng cho tôi đạp."
+          }
+        },
+        {
+          "id": "new-bike-14",
+          "text": "Now a quick review.",
+          "start": 58.49,
+          "end": 60.1,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "new-bike-15",
+          "text": "Question one: why did he want to try cycling?",
+          "start": 62.14,
+          "end": 65.27,
+          "subs": {
+            "vi": "Câu hỏi một: vì sao anh ấy muốn thử đạp xe?"
+          }
+        },
+        {
+          "id": "new-bike-16",
+          "text": "because he saw a lot of cycling on the television.",
+          "start": 66.36,
+          "end": 69.3,
+          "subs": {
+            "vi": "vì anh ấy xem rất nhiều môn đua xe đạp trên tivi."
+          }
+        },
+        {
+          "id": "new-bike-17",
+          "text": "Question two: what did he do at the bike shop?",
+          "start": 71.33,
+          "end": 74.34,
+          "subs": {
+            "vi": "Câu hỏi hai: anh ấy đã làm gì ở cửa hàng xe đạp?"
+          }
+        },
+        {
+          "id": "new-bike-18",
+          "text": "he asked what the best bike to buy was, and he bought a red bike on the spot.",
+          "start": 75.44,
+          "end": 80.06,
+          "subs": {
+            "vi": "anh ấy hỏi xe nào tốt nhất để mua, và mua một chiếc xe đỏ ngay tại chỗ."
+          }
+        },
+        {
+          "id": "new-bike-19",
+          "text": "Question three: how long has he been riding it?",
+          "start": 82.09,
+          "end": 85.24,
+          "subs": {
+            "vi": "Câu hỏi ba: anh ấy đã đi chiếc xe đó bao lâu rồi?"
+          }
+        },
+        {
+          "id": "new-bike-20",
+          "text": "he has been riding it for a few months.",
+          "start": 86.34,
+          "end": 88.77,
+          "subs": {
+            "vi": "anh ấy đã đi nó được vài tháng."
+          }
+        },
+        {
+          "id": "new-bike-21",
+          "text": "Question four: why does he want a new bike?",
+          "start": 90.81,
+          "end": 93.65,
+          "subs": {
+            "vi": "Câu hỏi bốn: vì sao anh ấy muốn một chiếc xe mới?"
+          }
+        },
+        {
+          "id": "new-bike-22",
+          "text": "because he feels like he has started to outgrow it, and he needs something better.",
+          "start": 94.74,
+          "end": 99.07,
+          "subs": {
+            "vi": "vì anh ấy cảm thấy mình đã bắt đầu lớn hơn chiếc xe đó, và cần thứ gì đó tốt hơn."
+          }
+        },
+        {
+          "id": "new-bike-23",
+          "text": "Question five: what color is the new bike, and when will it arrive?",
+          "start": 101.11,
+          "end": 105.44,
+          "subs": {
+            "vi": "Câu hỏi năm: chiếc xe mới màu gì, và khi nào về?"
+          }
+        },
+        {
+          "id": "new-bike-24",
+          "text": "it is yellow, and hopefully it will be here by the end of next week.",
+          "start": 106.53,
+          "end": 110.43,
+          "subs": {
+            "vi": "nó màu vàng, và hy vọng sẽ về đến trước cuối tuần sau."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/english/talks/001TLKS/042-UK-Conor-Bike.htm",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "A2",
+      "vocab": [
+        {
+          "word": "cycling",
+          "meaning": "môn đua xe đạp, đạp xe",
+          "ipa": "/ˈsaɪ.klɪŋ/",
+          "example": "I watched cycling on television."
+        },
+        {
+          "word": "give it a try",
+          "meaning": "thử một lần",
+          "star": true,
+          "ipa": "/ɡɪv ɪt ə traɪ/",
+          "example": "I wanted to give it a try."
+        },
+        {
+          "word": "the local bike shop",
+          "meaning": "cửa hàng xe đạp gần nhà",
+          "ipa": "/ðə ˈloʊ.kəl baɪk ʃɑːp/",
+          "example": "I went to the local bike shop."
+        },
+        {
+          "word": "What's the best bike to buy?",
+          "meaning": "Xe đạp nào tốt nhất để mua?",
+          "ipa": "/wʌts ðə best baɪk tə baɪ/",
+          "example": "What's the best bike to buy?"
+        },
+        {
+          "word": "on the spot",
+          "meaning": "ngay tại chỗ, ngay lập tức",
+          "star": true,
+          "ipa": "/ɑːn ðə spɑːt/",
+          "example": "I bought it on the spot."
+        },
+        {
+          "word": "look great",
+          "meaning": "trông tuyệt",
+          "ipa": "/lʊk ɡreɪt/",
+          "example": "I thought it looked great."
+        },
+        {
+          "word": "I feel like ...",
+          "meaning": "tôi cảm thấy là ...",
+          "ipa": "/aɪ fiːl laɪk/",
+          "example": "I feel like I need a change."
+        },
+        {
+          "word": "for a few months",
+          "meaning": "được vài tháng",
+          "ipa": "/fɔːr ə fjuː mʌnθs/",
+          "example": "I've been riding it for a few months."
+        },
+        {
+          "word": "outgrow",
+          "meaning": "lớn hơn, không còn hợp nữa",
+          "star": true,
+          "ipa": "/aʊtˈɡroʊ/",
+          "example": "I've started to outgrow it."
+        },
+        {
+          "word": "something better",
+          "meaning": "thứ gì đó tốt hơn",
+          "ipa": "/ˈsʌm.θɪŋ ˈbet̬.ɚ/",
+          "example": "I need to buy something better."
+        },
+        {
+          "word": "do some research online",
+          "meaning": "tìm hiểu trên mạng",
+          "star": true,
+          "ipa": "/duː sʌm ˈriː.sɝːtʃ ɑːnˈlaɪn/",
+          "example": "I've done some research online."
+        },
+        {
+          "word": "reviews",
+          "meaning": "các bài đánh giá",
+          "ipa": "/rɪˈvjuːz/",
+          "example": "I looked at lots of reviews."
+        },
+        {
+          "word": "spend more money on ...",
+          "meaning": "bỏ thêm tiền cho ...",
+          "ipa": "/spend mɔːr ˈmʌn.i ɑːn/",
+          "example": "I'll spend more money on the bike."
+        },
+        {
+          "word": "if I'm going to ..., then I'd like ...",
+          "meaning": "nếu tôi sắp ..., thì tôi muốn ...",
+          "star": true,
+          "ipa": "/ɪf aɪm ˈɡoʊ.ɪŋ tuː den aɪd laɪk/",
+          "example": "If I'm going to spend more, then I'd like it in yellow."
+        },
+        {
+          "word": "my favorite color",
+          "meaning": "màu tôi thích nhất",
+          "ipa": "/maɪ ˈfeɪ.vɚ.ɪt ˈkʌl.ɚ/",
+          "example": "Yellow is my favorite color."
+        },
+        {
+          "word": "the one that I wanted",
+          "meaning": "chiếc mà tôi muốn",
+          "ipa": "/ðə wʌn ðæt aɪ ˈwɑːn.t̬ɪd/",
+          "example": "I found the one that I wanted."
+        },
+        {
+          "word": "order",
+          "meaning": "đặt hàng",
+          "ipa": "/ˈɔːr.dɚ/",
+          "example": "I ordered it yesterday."
+        },
+        {
+          "word": "yesterday",
+          "meaning": "hôm qua",
+          "ipa": "/ˈjes.tɚ.deɪ/",
+          "example": "I ordered it yesterday."
+        },
+        {
+          "word": "hopefully it should be here by ...",
+          "meaning": "hy vọng nó sẽ về đến đây trước ...",
+          "star": true,
+          "ipa": "/ˈhoʊp.fəl.i ɪt ʃʊd bi hɪr baɪ/",
+          "example": "Hopefully it should be here by Friday."
+        },
+        {
+          "word": "by the end of next week",
+          "meaning": "trước cuối tuần sau",
+          "ipa": "/baɪ ði end əv nekst wiːk/",
+          "example": "It should come by the end of next week."
+        },
+        {
+          "word": "ready for me to ride",
+          "meaning": "sẵn sàng cho tôi đạp",
+          "ipa": "/ˈred.i fɔːr mi tuː raɪd/",
+          "example": "It will be ready for me to ride."
+        },
+        {
+          "word": "recently",
+          "meaning": "gần đây",
+          "ipa": "/ˈriː.sənt.li/",
+          "example": "I've recently seen a lot of cycling."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "day-at-the-beach",
+      "kind": "static",
+      "title": "Day-at-the-Beach",
+      "langId": "en",
+      "createdAt": 1797562836925,
+      "audioUrl": "lessons/voa/day-at-the-beach.mp3",
+      "duration": 108.48,
+      "sentences": [
+        {
+          "id": "day-at-the-beach-1",
+          "text": "Conor, UK.",
+          "start": 0.0,
+          "end": 1.47,
+          "subs": {
+            "vi": "Conor, UK."
+          }
+        },
+        {
+          "id": "day-at-the-beach-2",
+          "text": "Last weekend my wife asked me if I wanted to go to the beach with her.",
+          "start": 2.26,
+          "end": 6.66,
+          "subs": {
+            "vi": "Cuối tuần trước vợ tôi hỏi tôi có muốn đi biển với cô ấy không."
+          }
+        },
+        {
+          "id": "day-at-the-beach-3",
+          "text": "The weather was really nice, and it was a really sunny day.",
+          "start": 7.44,
+          "end": 10.93,
+          "subs": {
+            "vi": "Thời tiết rất đẹp, và hôm đó là một ngày rất nhiều nắng."
+          }
+        },
+        {
+          "id": "day-at-the-beach-4",
+          "text": "I thought that was a great idea.",
+          "start": 11.72,
+          "end": 13.6,
+          "subs": {
+            "vi": "Tôi nghĩ đó là một ý tưởng tuyệt vời."
+          }
+        },
+        {
+          "id": "day-at-the-beach-5",
+          "text": "So I said, Yes, let's go.",
+          "start": 14.38,
+          "end": 16.84,
+          "subs": {
+            "vi": "Nên tôi nói, \"Được, mình đi thôi.\""
+          }
+        },
+        {
+          "id": "day-at-the-beach-6",
+          "text": "So we packed up some towels, and we made ourselves a picnic.",
+          "start": 17.62,
+          "end": 21.28,
+          "subs": {
+            "vi": "Nên chúng tôi gói vài chiếc khăn tắm, và tự làm cho mình một bữa picnic."
+          }
+        },
+        {
+          "id": "day-at-the-beach-7",
+          "text": "In that picnic we had sandwiches, we had some sausage rolls, and we had some chocolate bars.",
+          "start": 22.07,
+          "end": 28.1,
+          "subs": {
+            "vi": "Trong bữa picnic đó, chúng tôi có bánh sandwich, có vài chiếc bánh cuộn xúc xích, và có vài thanh sô cô la."
+          }
+        },
+        {
+          "id": "day-at-the-beach-8",
+          "text": "We decided to take the train, because it was cheaper.",
+          "start": 28.88,
+          "end": 32.08,
+          "subs": {
+            "vi": "Chúng tôi quyết định đi tàu, vì nó rẻ hơn."
+          }
+        },
+        {
+          "id": "day-at-the-beach-9",
+          "text": "And the train station was right next door to the beach that we wanted to visit, which was good.",
+          "start": 32.87,
+          "end": 38.13,
+          "subs": {
+            "vi": "Và ga tàu nằm ngay cạnh bãi biển mà chúng tôi muốn đến, điều đó thật tốt."
+          }
+        },
+        {
+          "id": "day-at-the-beach-10",
+          "text": "Unfortunately though, when we actually got there and we got off the train, it was raining.",
+          "start": 38.92,
+          "end": 44.35,
+          "subs": {
+            "vi": "Nhưng tiếc là khi chúng tôi thật sự đến nơi và xuống tàu, trời đang mưa."
+          }
+        },
+        {
+          "id": "day-at-the-beach-11",
+          "text": "And we thought that might spoil the day.",
+          "start": 45.14,
+          "end": 47.23,
+          "subs": {
+            "vi": "Và chúng tôi nghĩ điều đó có thể làm hỏng cả ngày."
+          }
+        },
+        {
+          "id": "day-at-the-beach-12",
+          "text": "But as it turned out, we actually had a really nice time.",
+          "start": 48.02,
+          "end": 51.65,
+          "subs": {
+            "vi": "Nhưng rốt cuộc, chúng tôi thật sự có một khoảng thời gian rất vui."
+          }
+        },
+        {
+          "id": "day-at-the-beach-13",
+          "text": "We walked around the harbor.",
+          "start": 52.44,
+          "end": 54.1,
+          "subs": {
+            "vi": "Chúng tôi đi dạo quanh bến cảng."
+          }
+        },
+        {
+          "id": "day-at-the-beach-14",
+          "text": "And we stopped and got ourselves some fish and chips.",
+          "start": 54.89,
+          "end": 57.94,
+          "subs": {
+            "vi": "Và chúng tôi dừng lại mua cho mình một ít cá và khoai tây chiên."
+          }
+        },
+        {
+          "id": "day-at-the-beach-15",
+          "text": "And then we headed home for the night.",
+          "start": 58.73,
+          "end": 60.82,
+          "subs": {
+            "vi": "Rồi chúng tôi về nhà vào buổi tối."
+          }
+        },
+        {
+          "id": "day-at-the-beach-16",
+          "text": "Now a quick review.",
+          "start": 61.61,
+          "end": 63.11,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "day-at-the-beach-17",
+          "text": "Question one: why did they go to the beach?",
+          "start": 65.14,
+          "end": 67.72,
+          "subs": {
+            "vi": "Câu hỏi một: vì sao họ đi biển?"
+          }
+        },
+        {
+          "id": "day-at-the-beach-18",
+          "text": "because the weather was really nice, and it was a sunny day.",
+          "start": 68.81,
+          "end": 72.37,
+          "subs": {
+            "vi": "vì thời tiết rất đẹp, và hôm đó là một ngày nắng."
+          }
+        },
+        {
+          "id": "day-at-the-beach-19",
+          "text": "Question two: what was in the picnic?",
+          "start": 74.41,
+          "end": 76.82,
+          "subs": {
+            "vi": "Câu hỏi hai: trong bữa picnic có gì?"
+          }
+        },
+        {
+          "id": "day-at-the-beach-20",
+          "text": "they had sandwiches, sausage rolls, and chocolate bars.",
+          "start": 77.91,
+          "end": 81.69,
+          "subs": {
+            "vi": "họ có bánh sandwich, bánh cuộn xúc xích và các thanh sô cô la."
+          }
+        },
+        {
+          "id": "day-at-the-beach-21",
+          "text": "Question three: why did they take the train?",
+          "start": 83.73,
+          "end": 86.61,
+          "subs": {
+            "vi": "Câu hỏi ba: vì sao họ đi tàu?"
+          }
+        },
+        {
+          "id": "day-at-the-beach-22",
+          "text": "because it was cheaper, and the station was right next door to the beach.",
+          "start": 87.71,
+          "end": 91.82,
+          "subs": {
+            "vi": "vì nó rẻ hơn, và ga tàu nằm ngay cạnh bãi biển."
+          }
+        },
+        {
+          "id": "day-at-the-beach-23",
+          "text": "Question four: what was the weather like when they got there?",
+          "start": 93.86,
+          "end": 97.13,
+          "subs": {
+            "vi": "Câu hỏi bốn: khi họ đến nơi thì thời tiết thế nào?"
+          }
+        },
+        {
+          "id": "day-at-the-beach-24",
+          "text": "it was raining.",
+          "start": 98.23,
+          "end": 99.48,
+          "subs": {
+            "vi": "trời đang mưa."
+          }
+        },
+        {
+          "id": "day-at-the-beach-25",
+          "text": "Question five: what did they eat before they headed home?",
+          "start": 101.52,
+          "end": 104.91,
+          "subs": {
+            "vi": "Câu hỏi năm: họ ăn gì trước khi về nhà?"
+          }
+        },
+        {
+          "id": "day-at-the-beach-26",
+          "text": "they ate fish and chips.",
+          "start": 106.01,
+          "end": 107.69,
+          "subs": {
+            "vi": "họ ăn cá và khoai tây chiên."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/english/talks/001TLKS/041-UK-Conor-Beach.htm",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "A2",
+      "vocab": [
+        {
+          "word": "last weekend",
+          "meaning": "cuối tuần trước",
+          "ipa": "/læst ˈwiːk.end/",
+          "example": "Last weekend we went to the beach."
+        },
+        {
+          "word": "ask me if I wanted to ...",
+          "meaning": "hỏi tôi có muốn ... không",
+          "ipa": "/æsk mi ɪf aɪ ˈwɑːn.t̬ɪd tuː/",
+          "example": "She asked me if I wanted to go."
+        },
+        {
+          "word": "a really sunny day",
+          "meaning": "một ngày rất nhiều nắng",
+          "ipa": "/ə ˈrɪə.li ˈsʌn.i deɪ/",
+          "example": "It was a really sunny day."
+        },
+        {
+          "word": "a great idea",
+          "meaning": "một ý tưởng tuyệt vời",
+          "ipa": "/ə ɡreɪt aɪˈdiː.ə/",
+          "example": "I thought that was a great idea."
+        },
+        {
+          "word": "pack up ...",
+          "meaning": "gói, thu dọn ...",
+          "star": true,
+          "ipa": "/pæk ʌp/",
+          "example": "We packed up some towels."
+        },
+        {
+          "word": "make ourselves a picnic",
+          "meaning": "tự làm cho mình một bữa picnic",
+          "ipa": "/meɪk aʊrˈselvz ə ˈpɪk.nɪk/",
+          "example": "We made ourselves a picnic."
+        },
+        {
+          "word": "sausage roll",
+          "meaning": "bánh cuộn xúc xích",
+          "ipa": "/ˈsɔː.sɪdʒ roʊl/",
+          "example": "We had some sausage rolls."
+        },
+        {
+          "word": "chocolate bar",
+          "meaning": "thanh sô cô la",
+          "ipa": "/ˈtʃɑːk.lət bɑːr/",
+          "example": "I brought a chocolate bar."
+        },
+        {
+          "word": "take the train",
+          "meaning": "đi tàu",
+          "ipa": "/teɪk ðə treɪn/",
+          "example": "We decided to take the train."
+        },
+        {
+          "word": "cheaper",
+          "meaning": "rẻ hơn",
+          "ipa": "/ˈtʃiː.pɚ/",
+          "example": "The train was cheaper."
+        },
+        {
+          "word": "right next door to ...",
+          "meaning": "ngay cạnh ...",
+          "star": true,
+          "ipa": "/raɪt nekst dɔːr tuː/",
+          "example": "The station was right next door to the beach."
+        },
+        {
+          "word": "get off the train",
+          "meaning": "xuống tàu",
+          "star": true,
+          "ipa": "/ɡet ɔːf ðə treɪn/",
+          "example": "We got off the train."
+        },
+        {
+          "word": "unfortunately though, ...",
+          "meaning": "tuy nhiên tiếc là ...",
+          "ipa": "/ʌnˈfɔːr.tʃən.ət.li ðoʊ/",
+          "example": "Unfortunately though, it was raining."
+        },
+        {
+          "word": "it was raining",
+          "meaning": "trời đang mưa",
+          "ipa": "/ɪt wʌz ˈreɪ.nɪŋ/",
+          "example": "When we arrived, it was raining."
+        },
+        {
+          "word": "spoil the day",
+          "meaning": "làm hỏng cả ngày",
+          "star": true,
+          "ipa": "/spɔɪl ðə deɪ/",
+          "example": "We thought the rain might spoil the day."
+        },
+        {
+          "word": "as it turned out, ...",
+          "meaning": "rốt cuộc thì ...",
+          "star": true,
+          "ipa": "/æz ɪt tɝːnd aʊt/",
+          "example": "As it turned out, we had a nice time."
+        },
+        {
+          "word": "have a really nice time",
+          "meaning": "có một khoảng thời gian rất vui",
+          "ipa": "/hæv ə ˈrɪə.li naɪs taɪm/",
+          "example": "We had a really nice time."
+        },
+        {
+          "word": "walk around the harbor",
+          "meaning": "đi dạo quanh bến cảng",
+          "ipa": "/wɔːk əˈraʊnd ðə ˈhɑːr.bɚ/",
+          "example": "We walked around the harbor."
+        },
+        {
+          "word": "get ourselves some ...",
+          "meaning": "mua cho mình một ít ...",
+          "ipa": "/ɡet aʊrˈselvz sʌm/",
+          "example": "We got ourselves some fish and chips."
+        },
+        {
+          "word": "fish and chips",
+          "meaning": "cá và khoai tây chiên",
+          "ipa": "/fɪʃ ən tʃɪps/",
+          "example": "We had fish and chips."
+        },
+        {
+          "word": "head home for the night",
+          "meaning": "về nhà cho buổi tối",
+          "star": true,
+          "ipa": "/hed hoʊm fɔːr ðə naɪt/",
+          "example": "We headed home for the night."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    },
+    {
+      "id": "neighborhood-walk",
+      "kind": "static",
+      "title": "Neighborhood-Walk",
+      "langId": "en",
+      "createdAt": 1797562957470,
+      "audioUrl": "lessons/voa/neighborhood-walk.mp3",
+      "duration": 126.192,
+      "sentences": [
+        {
+          "id": "neighborhood-walk-1",
+          "text": "Katy, UK.",
+          "start": 0.0,
+          "end": 1.66,
+          "subs": {
+            "vi": "Katy, UK."
+          }
+        },
+        {
+          "id": "neighborhood-walk-2",
+          "text": "I'm going to describe my favorite walk in my neighborhood.",
+          "start": 2.45,
+          "end": 6.37,
+          "subs": {
+            "vi": "Tôi sẽ mô tả con đường đi dạo yêu thích của tôi trong khu phố."
+          }
+        },
+        {
+          "id": "neighborhood-walk-3",
+          "text": "First of all, I go out of my estate.",
+          "start": 7.15,
+          "end": 10.07,
+          "subs": {
+            "vi": "Trước hết, tôi đi ra khỏi khu nhà của mình."
+          }
+        },
+        {
+          "id": "neighborhood-walk-4",
+          "text": "And very soon I am on a small canal.",
+          "start": 10.85,
+          "end": 13.62,
+          "subs": {
+            "vi": "Và rất nhanh tôi đã ở bên một con kênh nhỏ."
+          }
+        },
+        {
+          "id": "neighborhood-walk-5",
+          "text": "It is lined with beautiful trees, which change color depending on the season.",
+          "start": 14.41,
+          "end": 19.77,
+          "subs": {
+            "vi": "Hai bên kênh có hàng cây rất đẹp, đổi màu tùy theo mùa."
+          }
+        },
+        {
+          "id": "neighborhood-walk-6",
+          "text": "Sometimes I see fish in the water.",
+          "start": 20.55,
+          "end": 23.22,
+          "subs": {
+            "vi": "Đôi khi tôi thấy cá dưới nước."
+          }
+        },
+        {
+          "id": "neighborhood-walk-7",
+          "text": "But often I'll see lots of different water birds, coots, ducks.",
+          "start": 24.01,
+          "end": 28.14,
+          "subs": {
+            "vi": "Nhưng thường thì tôi thấy rất nhiều loài chim nước khác nhau, như chim cuốc, vịt."
+          }
+        },
+        {
+          "id": "neighborhood-walk-8",
+          "text": "And then further along there's an area where all the swans are, and the geese.",
+          "start": 28.93,
+          "end": 33.74,
+          "subs": {
+            "vi": "Và rồi đi xa hơn một chút có một khu vực nơi có tất cả các con thiên nga và ngỗng."
+          }
+        },
+        {
+          "id": "neighborhood-walk-9",
+          "text": "And the other day I saw some baby ducklings.",
+          "start": 34.53,
+          "end": 37.7,
+          "subs": {
+            "vi": "Và hôm trước tôi thấy mấy chú vịt con."
+          }
+        },
+        {
+          "id": "neighborhood-walk-10",
+          "text": "I think there was about three of them.",
+          "start": 38.49,
+          "end": 41.06,
+          "subs": {
+            "vi": "Tôi nghĩ có khoảng ba con."
+          }
+        },
+        {
+          "id": "neighborhood-walk-11",
+          "text": "And earlier in the year, there were some cygnets.",
+          "start": 41.85,
+          "end": 45.05,
+          "subs": {
+            "vi": "Và hồi đầu năm, có mấy chú thiên nga con."
+          }
+        },
+        {
+          "id": "neighborhood-walk-12",
+          "text": "Further on, there's a water sports center.",
+          "start": 45.83,
+          "end": 48.74,
+          "subs": {
+            "vi": "Đi tiếp, có một trung tâm thể thao dưới nước."
+          }
+        },
+        {
+          "id": "neighborhood-walk-13",
+          "text": "So sometimes I see people water-skiing and windsurfing.",
+          "start": 49.53,
+          "end": 53.55,
+          "subs": {
+            "vi": "Nên đôi khi tôi thấy mọi người trượt nước và lướt ván buồm."
+          }
+        },
+        {
+          "id": "neighborhood-walk-14",
+          "text": "And there's a kiosk where you can buy cold drinks, and maybe have an ice cream.",
+          "start": 54.33,
+          "end": 59.33,
+          "subs": {
+            "vi": "Và có một ki-ốt nơi bạn có thể mua đồ uống lạnh, và có thể ăn một cây kem."
+          }
+        },
+        {
+          "id": "neighborhood-walk-15",
+          "text": "Further along there's a very large bridge you can walk across.",
+          "start": 60.12,
+          "end": 64.09,
+          "subs": {
+            "vi": "Đi xa hơn nữa có một cây cầu rất lớn bạn có thể đi bộ qua."
+          }
+        },
+        {
+          "id": "neighborhood-walk-16",
+          "text": "There's also a theater.",
+          "start": 64.87,
+          "end": 66.75,
+          "subs": {
+            "vi": "Còn có một nhà hát."
+          }
+        },
+        {
+          "id": "neighborhood-walk-17",
+          "text": "And on the last Saturday of every month, there's a makers market, which is a lot of fun.",
+          "start": 67.54,
+          "end": 73.26,
+          "subs": {
+            "vi": "Và vào thứ Bảy cuối cùng của mỗi tháng, có một chợ đồ thủ công, rất vui."
+          }
+        },
+        {
+          "id": "neighborhood-walk-18",
+          "text": "Now a quick review.",
+          "start": 74.04,
+          "end": 75.71,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "neighborhood-walk-19",
+          "text": "Question one: what is she going to describe?",
+          "start": 77.74,
+          "end": 80.34,
+          "subs": {
+            "vi": "Câu hỏi một: cô ấy sẽ mô tả điều gì?"
+          }
+        },
+        {
+          "id": "neighborhood-walk-20",
+          "text": "she is going to describe her favorite walk in her neighborhood.",
+          "start": 81.44,
+          "end": 85.17,
+          "subs": {
+            "vi": "cô ấy sẽ mô tả con đường đi dạo yêu thích trong khu phố của mình."
+          }
+        },
+        {
+          "id": "neighborhood-walk-21",
+          "text": "Question two: what is the canal lined with?",
+          "start": 87.2,
+          "end": 90.06,
+          "subs": {
+            "vi": "Câu hỏi hai: hai bên kênh có gì?"
+          }
+        },
+        {
+          "id": "neighborhood-walk-22",
+          "text": "it is lined with beautiful trees, which change color depending on the season.",
+          "start": 91.16,
+          "end": 96.52,
+          "subs": {
+            "vi": "có hàng cây rất đẹp, đổi màu tùy theo mùa."
+          }
+        },
+        {
+          "id": "neighborhood-walk-23",
+          "text": "Question three: what animals does she see?",
+          "start": 98.56,
+          "end": 101.18,
+          "subs": {
+            "vi": "Câu hỏi ba: cô ấy thấy những loài vật nào?"
+          }
+        },
+        {
+          "id": "neighborhood-walk-24",
+          "text": "she sees fish, coots, ducks, swans, geese, ducklings, and cygnets.",
+          "start": 102.28,
+          "end": 107.01,
+          "subs": {
+            "vi": "cô ấy thấy cá, chim cuốc, vịt, thiên nga, ngỗng, vịt con và thiên nga con."
+          }
+        },
+        {
+          "id": "neighborhood-walk-25",
+          "text": "Question four: what can you buy at the kiosk?",
+          "start": 109.05,
+          "end": 111.79,
+          "subs": {
+            "vi": "Câu hỏi bốn: có thể mua gì ở ki-ốt?"
+          }
+        },
+        {
+          "id": "neighborhood-walk-26",
+          "text": "you can buy cold drinks, and maybe have an ice cream.",
+          "start": 112.89,
+          "end": 116.5,
+          "subs": {
+            "vi": "bạn có thể mua đồ uống lạnh, và có thể ăn một cây kem."
+          }
+        },
+        {
+          "id": "neighborhood-walk-27",
+          "text": "Question five: when is the makers market?",
+          "start": 118.53,
+          "end": 121.4,
+          "subs": {
+            "vi": "Câu hỏi năm: chợ đồ thủ công diễn ra khi nào?"
+          }
+        },
+        {
+          "id": "neighborhood-walk-28",
+          "text": "it is on the last Saturday of every month.",
+          "start": 122.49,
+          "end": 125.41,
+          "subs": {
+            "vi": "vào thứ Bảy cuối cùng của mỗi tháng."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/english/talks/001TLKS/040-UK-Katy-Walk.htm",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "A2",
+      "vocab": [
+        {
+          "word": "I'm going to describe ...",
+          "meaning": "tôi sẽ mô tả ...",
+          "star": true,
+          "ipa": "/aɪm ˈɡoʊ.ɪŋ tuː dɪˈskraɪb/",
+          "example": "I'm going to describe my favorite walk."
+        },
+        {
+          "word": "favorite walk",
+          "meaning": "con đường đi dạo yêu thích",
+          "ipa": "/ˈfeɪ.vɚ.ɪt wɔːk/",
+          "example": "This is my favorite walk."
+        },
+        {
+          "word": "neighborhood",
+          "meaning": "khu phố",
+          "ipa": "/ˈneɪ.bɚ.hʊd/",
+          "example": "I love my neighborhood."
+        },
+        {
+          "word": "estate",
+          "meaning": "khu nhà ở, khu dân cư",
+          "ipa": "/ɪˈsteɪt/",
+          "example": "I go out of my estate."
+        },
+        {
+          "word": "canal",
+          "meaning": "con kênh",
+          "ipa": "/kəˈnæl/",
+          "example": "I walk along a small canal."
+        },
+        {
+          "word": "lined with ...",
+          "meaning": "hai bên có hàng ...",
+          "star": true,
+          "ipa": "/laɪnd wɪð/",
+          "example": "The canal is lined with trees."
+        },
+        {
+          "word": "depending on the season",
+          "meaning": "tùy theo mùa",
+          "star": true,
+          "ipa": "/dɪˈpen.dɪŋ ɑːn ðə ˈsiː.zən/",
+          "example": "The trees change color depending on the season."
+        },
+        {
+          "word": "water birds",
+          "meaning": "các loài chim nước",
+          "ipa": "/ˈwɑː.t̬ɚ bɝːdz/",
+          "example": "I see lots of different water birds."
+        },
+        {
+          "word": "swans and geese",
+          "meaning": "thiên nga và ngỗng",
+          "ipa": "/swɑːnz ænd ɡiːs/",
+          "example": "There are swans and geese."
+        },
+        {
+          "word": "the other day, ...",
+          "meaning": "hôm trước, ...",
+          "star": true,
+          "ipa": "/ði ˈʌð.ɚ deɪ/",
+          "example": "The other day I saw some ducklings."
+        },
+        {
+          "word": "duckling",
+          "meaning": "vịt con",
+          "ipa": "/ˈdʌk.lɪŋ/",
+          "example": "I saw some baby ducklings."
+        },
+        {
+          "word": "cygnet",
+          "meaning": "thiên nga con",
+          "ipa": "/ˈsɪɡ.nət/",
+          "example": "There were some cygnets."
+        },
+        {
+          "word": "earlier in the year",
+          "meaning": "hồi đầu năm",
+          "ipa": "/ˈɝː.li.ɚ ɪn ðə jɪr/",
+          "example": "Earlier in the year, there were cygnets."
+        },
+        {
+          "word": "further along, there's ...",
+          "meaning": "đi xa hơn một chút, có ...",
+          "star": true,
+          "ipa": "/ˈfɝː.ðɚ əˈlɔːŋ ðerz/",
+          "example": "Further along there's a bridge."
+        },
+        {
+          "word": "water sports center",
+          "meaning": "trung tâm thể thao dưới nước",
+          "ipa": "/ˈwɑː.t̬ɚ spɔːrts ˈsen.t̬ɚ/",
+          "example": "There's a water sports center."
+        },
+        {
+          "word": "water-skiing and windsurfing",
+          "meaning": "trượt nước và lướt ván buồm",
+          "ipa": "/ˈwɑː.t̬ɚ skiː.ɪŋ ænd ˈwɪndˌsɝː.fɪŋ/",
+          "example": "I see people water-skiing and windsurfing."
+        },
+        {
+          "word": "kiosk",
+          "meaning": "ki-ốt, quầy nhỏ",
+          "ipa": "/ˈkiː.ɑːsk/",
+          "example": "There's a kiosk by the canal."
+        },
+        {
+          "word": "cold drinks",
+          "meaning": "đồ uống lạnh",
+          "ipa": "/koʊld drɪŋks/",
+          "example": "You can buy cold drinks."
+        },
+        {
+          "word": "walk across a bridge",
+          "meaning": "đi bộ qua cầu",
+          "ipa": "/wɔːk əˈkrɔːs ə brɪdʒ/",
+          "example": "You can walk across the bridge."
+        },
+        {
+          "word": "theater",
+          "meaning": "nhà hát",
+          "ipa": "/ˈθiː.ə.t̬ɚ/",
+          "example": "There's also a theater."
+        },
+        {
+          "word": "on the last Saturday of every month",
+          "meaning": "vào thứ Bảy cuối cùng của mỗi tháng",
+          "star": true,
+          "ipa": "/ɑːn ðə læst ˈsæt̬.ɚ.deɪ əv ˈev.ri mʌnθ/",
+          "example": "There's a market on the last Saturday of every month."
+        },
+        {
+          "word": "makers market",
+          "meaning": "chợ đồ thủ công",
+          "ipa": "/ˈmeɪ.kɚz ˈmɑːr.kɪt/",
+          "example": "The makers market is a lot of fun."
+        },
+        {
+          "word": "a lot of fun",
+          "meaning": "rất vui",
+          "ipa": "/ə lɑːt əv fʌn/",
+          "example": "The market is a lot of fun."
+        },
+        {
+          "word": "review",
+          "meaning": "ôn tập",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Now a quick review."
+        }
+      ]
+    }
+  ]
+}
