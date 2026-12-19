@@ -16566,6 +16566,529 @@
           "example": "I'm happier just staying home."
         }
       ]
+    },
+    {
+      "id": "redo-1-3-study-and-learning-q-and-a",
+      "kind": "static",
+      "title": "Redo 1.3 - Study and Learning Q and A",
+      "langId": "en",
+      "createdAt": 1797672351627,
+      "audioUrl": "lessons/voa/redo-1-3-study-and-learning-q-and-a.mp3",
+      "duration": 307.32,
+      "sentences": [
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-1",
+          "text": "Why do you think many people want to study abroad?",
+          "start": 0.0,
+          "end": 2.89,
+          "subs": {
+            "vi": "Theo bạn, vì sao nhiều người muốn đi du học?"
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-2",
+          "text": "The main reason many people want to study abroad is that they want a better education and more career opportunities.",
+          "start": 5.54,
+          "end": 13.81,
+          "subs": {
+            "vi": "Lý do chính khiến nhiều người muốn đi du học là họ muốn có nền giáo dục tốt hơn và nhiều cơ hội nghề nghiệp hơn."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-3",
+          "text": "For starters, some of my friends, after graduating in Vietnam, want to continue their studies in Japan or Canada, because the quality of education there is higher.",
+          "start": 16.15,
+          "end": 27.49,
+          "subs": {
+            "vi": "Trước hết, một số bạn của tôi, sau khi tốt nghiệp ở Việt Nam, muốn học tiếp ở Nhật hoặc Canada, vì chất lượng giáo dục ở đó cao hơn."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-4",
+          "text": "Plus, the governments in those countries invest a lot in education, so students have more chances to do research and get hands-on experience in a laboratory.",
+          "start": 29.84,
+          "end": 40.96,
+          "subs": {
+            "vi": "Thêm nữa, chính phủ ở những nước đó đầu tư rất nhiều cho giáo dục, nên sinh viên có nhiều cơ hội hơn để nghiên cứu và có kinh nghiệm thực tế trong phòng thí nghiệm."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-5",
+          "text": "I do think studying abroad is a good choice, but it depends on a person's goals and situation.",
+          "start": 43.3,
+          "end": 50.25,
+          "subs": {
+            "vi": "Tôi nghĩ du học là một lựa chọn tốt, nhưng còn tùy vào mục tiêu và hoàn cảnh của mỗi người."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-6",
+          "text": "Do you enjoy learning English?",
+          "start": 51.03,
+          "end": 53.17,
+          "subs": {
+            "vi": "Bạn có thích học tiếng Anh không?"
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-7",
+          "text": "Well, I really enjoy learning English.",
+          "start": 55.83,
+          "end": 59.08,
+          "subs": {
+            "vi": "Ừm, tôi thật sự thích học tiếng Anh."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-8",
+          "text": "I'm finding that it helps me broaden my horizons and communicate with people from all over the world.",
+          "start": 61.43,
+          "end": 68.27,
+          "subs": {
+            "vi": "Tôi nhận thấy nó giúp tôi mở rộng tầm nhìn và giao tiếp với mọi người trên khắp thế giới."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-9",
+          "text": "For example, last time I had a chat with a colleague from India about his country, and he shared a lot of stories about his village.",
+          "start": 70.62,
+          "end": 79.39,
+          "subs": {
+            "vi": "Ví dụ, lần trước tôi có trò chuyện với một đồng nghiệp người Ấn Độ về đất nước của anh ấy, và anh ấy kể cho tôi rất nhiều chuyện về ngôi làng của mình."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-10",
+          "text": "It makes me feel more confident, and it strengthens our friendship.",
+          "start": 81.73,
+          "end": 86.01,
+          "subs": {
+            "vi": "Điều đó khiến tôi tự tin hơn, và nó làm tình bạn của chúng tôi thêm gắn bó."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-11",
+          "text": "Do you think learning a foreign language is more difficult for adults than for children?",
+          "start": 86.8,
+          "end": 91.53,
+          "subs": {
+            "vi": "Bạn có nghĩ học ngoại ngữ khó hơn với người lớn so với trẻ em không?"
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-12",
+          "text": "I think learning a foreign language is harder for adults, especially for those who work full-time.",
+          "start": 94.19,
+          "end": 100.82,
+          "subs": {
+            "vi": "Tôi nghĩ học ngoại ngữ khó hơn với người lớn, nhất là những người làm việc toàn thời gian."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-13",
+          "text": "Compared to children, it seems like adults don't have much time to study because they have family and work.",
+          "start": 103.17,
+          "end": 110.5,
+          "subs": {
+            "vi": "So với trẻ em, có vẻ như người lớn không có nhiều thời gian để học vì họ có gia đình và công việc."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-14",
+          "text": "Most of the time, adults are busy earning money to cover their expenses, so they are often tired in the evening.",
+          "start": 112.84,
+          "end": 120.58,
+          "subs": {
+            "vi": "Phần lớn thời gian, người lớn bận kiếm tiền để trang trải chi phí, nên buổi tối họ thường mệt."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-15",
+          "text": "On the other hand, children can imitate easily because they have fewer worries.",
+          "start": 122.92,
+          "end": 128.5,
+          "subs": {
+            "vi": "Mặt khác, trẻ em bắt chước rất dễ vì chúng ít lo lắng hơn."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-16",
+          "text": "The bottom line is, adults can still learn well, but they need a lot more discipline.",
+          "start": 130.84,
+          "end": 136.52,
+          "subs": {
+            "vi": "Điều cốt lõi là, người lớn vẫn có thể học tốt, nhưng cần nhiều kỷ luật hơn rất nhiều."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-17",
+          "text": "What do you usually do on your way to work?",
+          "start": 137.3,
+          "end": 139.95,
+          "subs": {
+            "vi": "Bạn thường làm gì trên đường đi làm?"
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-18",
+          "text": "On a work day, all I really do on my way to work is listen to English podcasts.",
+          "start": 142.61,
+          "end": 148.54,
+          "subs": {
+            "vi": "Vào ngày đi làm, việc duy nhất tôi thực sự làm trên đường đi làm là nghe podcast tiếng Anh."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-19",
+          "text": "For example, this morning I listened to an episode about health.",
+          "start": 150.89,
+          "end": 155.5,
+          "subs": {
+            "vi": "Ví dụ, sáng nay tôi nghe một tập nói về sức khỏe."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-20",
+          "text": "It helps me stay healthy and learn more about mental and physical health.",
+          "start": 157.85,
+          "end": 162.9,
+          "subs": {
+            "vi": "Nó giúp tôi khỏe mạnh và hiểu thêm về sức khỏe tinh thần và thể chất."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-21",
+          "text": "I'm happier just learning something new during my commute.",
+          "start": 165.24,
+          "end": 169.38,
+          "subs": {
+            "vi": "Tôi vui hơn khi chỉ học được điều gì đó mới trong lúc đi làm."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-22",
+          "text": "Do you think people learn better by listening or by reading?",
+          "start": 170.16,
+          "end": 173.6,
+          "subs": {
+            "vi": "Bạn nghĩ con người học tốt hơn bằng cách nghe hay bằng cách đọc?"
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-23",
+          "text": "I think listening is better, because it's the core skill for real-life communication.",
+          "start": 176.26,
+          "end": 181.88,
+          "subs": {
+            "vi": "Tôi nghĩ nghe tốt hơn, vì đó là kỹ năng cốt lõi của giao tiếp thực tế."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-24",
+          "text": "For starters, you can listen anywhere, even on the go, without holding a book or staring at a screen.",
+          "start": 184.23,
+          "end": 190.98,
+          "subs": {
+            "vi": "Trước hết, bạn có thể nghe ở bất cứ đâu, kể cả khi đang di chuyển, mà không cần cầm sách hay nhìn chằm chằm vào màn hình."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-25",
+          "text": "More often than not, when you exercise or commute, you can just turn on a podcast and learn something new.",
+          "start": 193.33,
+          "end": 200.34,
+          "subs": {
+            "vi": "Thường thì, khi bạn tập thể dục hoặc đi làm, bạn chỉ cần bật một podcast và học được điều gì đó mới."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-26",
+          "text": "On the other hand, reading helps too, because it forces you to focus and improves your writing skills.",
+          "start": 202.69,
+          "end": 209.61,
+          "subs": {
+            "vi": "Mặt khác, đọc cũng có ích, vì nó buộc bạn tập trung và cải thiện kỹ năng viết."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-27",
+          "text": "I do think both work, but listening is my go-to way to learn.",
+          "start": 211.95,
+          "end": 216.57,
+          "subs": {
+            "vi": "Tôi nghĩ cả hai đều hiệu quả, nhưng nghe là cách học quen thuộc của tôi."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-28",
+          "text": "Now a quick review.",
+          "start": 218.91,
+          "end": 220.82,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-29",
+          "text": "Question one: why do many people want to study abroad, and where do the man's friends want to go?",
+          "start": 221.6,
+          "end": 227.3,
+          "subs": {
+            "vi": "Câu hỏi một: vì sao nhiều người muốn đi du học, và những người bạn của người đàn ông muốn đi đâu?"
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-30",
+          "text": "they want a better education and more career opportunities, and his friends want to continue their studies in Japan or Canada.",
+          "start": 229.96,
+          "end": 238.96,
+          "subs": {
+            "vi": "họ muốn có nền giáo dục tốt hơn và nhiều cơ hội nghề nghiệp hơn, và bạn của anh ấy muốn học tiếp ở Nhật hoặc Canada."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-31",
+          "text": "Question two: why does the man enjoy learning English, and what happened with his colleague from India?",
+          "start": 239.75,
+          "end": 245.42,
+          "subs": {
+            "vi": "Câu hỏi hai: vì sao người đàn ông thích học tiếng Anh, và chuyện gì đã xảy ra với đồng nghiệp người Ấn Độ?"
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-32",
+          "text": "it helps him broaden his horizons and talk with people from all over the world, and he had a chat with a colleague who shared a lot of stories about his village.",
+          "start": 248.08,
+          "end": 258.36,
+          "subs": {
+            "vi": "nó giúp anh ấy mở rộng tầm nhìn và nói chuyện với mọi người trên khắp thế giới, và anh ấy đã trò chuyện với một đồng nghiệp, người kể rất nhiều chuyện về ngôi làng của mình."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-33",
+          "text": "Question three: why does the man think learning a language is harder for adults?",
+          "start": 259.14,
+          "end": 263.66,
+          "subs": {
+            "vi": "Câu hỏi ba: vì sao người đàn ông nghĩ học ngoại ngữ khó hơn với người lớn?"
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-34",
+          "text": "adults don't have much time because they have family and work, and they are often tired after earning money to cover their expenses.",
+          "start": 266.32,
+          "end": 275.14,
+          "subs": {
+            "vi": "người lớn không có nhiều thời gian vì họ có gia đình và công việc, và họ thường mệt sau khi kiếm tiền để trang trải chi phí."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-35",
+          "text": "Question four: what does the man do on his way to work, and how does it make him feel?",
+          "start": 275.92,
+          "end": 280.9,
+          "subs": {
+            "vi": "Câu hỏi bốn: người đàn ông làm gì trên đường đi làm, và điều đó khiến anh ấy cảm thấy thế nào?"
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-36",
+          "text": "he listens to English podcasts, and he is happier just learning something new during his commute.",
+          "start": 283.56,
+          "end": 289.83,
+          "subs": {
+            "vi": "anh ấy nghe podcast tiếng Anh, và anh ấy vui hơn khi chỉ học được điều gì đó mới trong lúc đi làm."
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-37",
+          "text": "Question five: why does the man think listening is better, and what is his go-to way to learn?",
+          "start": 290.61,
+          "end": 296.07,
+          "subs": {
+            "vi": "Câu hỏi năm: vì sao người đàn ông nghĩ nghe tốt hơn, và cách học quen thuộc của anh ấy là gì?"
+          }
+        },
+        {
+          "id": "redo-1-3-study-and-learning-q-and-a-38",
+          "text": "it is the core skill for real-life communication and he can do it anywhere, and listening is his go-to way to learn.",
+          "start": 298.73,
+          "end": 306.53,
+          "subs": {
+            "vi": "nó là kỹ năng cốt lõi của giao tiếp thực tế và anh ấy có thể nghe ở bất cứ đâu, và nghe là cách học quen thuộc của anh ấy."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "REDO SELF",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "Redo 1",
+      "vocab": [
+        {
+          "word": "study abroad",
+          "meaning": "du học",
+          "ipa": "/ˈstʌd.i əˈbrɔːd/",
+          "example": "Many people want to study abroad."
+        },
+        {
+          "word": "career opportunities",
+          "meaning": "cơ hội nghề nghiệp",
+          "ipa": "/kəˈrɪr ˌɑː.pɚˈtuː.nə.t̬iz/",
+          "example": "Studying abroad gives me more career opportunities."
+        },
+        {
+          "word": "hands-on experience",
+          "meaning": "kinh nghiệm thực tế",
+          "ipa": "/ˌhændz ˈɑːn ɪkˈspɪr.i.əns/",
+          "example": "Students get hands-on experience in a laboratory."
+        },
+        {
+          "word": "invest in",
+          "meaning": "đầu tư vào",
+          "ipa": "/ɪnˈvest ɪn/",
+          "example": "The government invests a lot in education."
+        },
+        {
+          "word": "laboratory",
+          "meaning": "phòng thí nghiệm",
+          "ipa": "/ˈlæb.rə.tɔːr.i/",
+          "example": "I do a lot of work in the laboratory."
+        },
+        {
+          "word": "broaden my horizons",
+          "meaning": "mở rộng tầm nhìn",
+          "ipa": "/ˈbrɑː.dən maɪ həˈraɪ.zənz/",
+          "example": "English helps me broaden my horizons."
+        },
+        {
+          "word": "strengthen",
+          "meaning": "làm vững mạnh hơn, củng cố",
+          "ipa": "/ˈstreŋ.θən/",
+          "example": "It strengthens our friendship."
+        },
+        {
+          "word": "full-time",
+          "meaning": "toàn thời gian",
+          "ipa": "/ˌfʊl ˈtaɪm/",
+          "example": "Many adults work full-time."
+        },
+        {
+          "word": "discipline",
+          "meaning": "kỷ luật, sự tự giác",
+          "ipa": "/ˈdɪs.ə.plɪn/",
+          "example": "Adults need a lot more discipline."
+        },
+        {
+          "word": "imitate",
+          "meaning": "bắt chước",
+          "ipa": "/ˈɪm.ə.teɪt/",
+          "example": "Children can imitate easily."
+        },
+        {
+          "word": "cover expenses",
+          "meaning": "trang trải chi phí",
+          "ipa": "/ˈkʌv.ɚ ɪkˈspen.sɪz/",
+          "example": "Adults earn money to cover their expenses."
+        },
+        {
+          "word": "commute",
+          "meaning": "đi lại hằng ngày giữa nhà và chỗ làm",
+          "ipa": "/kəˈmjuːt/",
+          "example": "I listen to podcasts during my commute."
+        },
+        {
+          "word": "episode",
+          "meaning": "một tập (của podcast, phim)",
+          "ipa": "/ˈep.ə.soʊd/",
+          "example": "This morning I listened to an episode about health."
+        },
+        {
+          "word": "core skill",
+          "meaning": "kỹ năng cốt lõi",
+          "ipa": "/kɔːr skɪl/",
+          "example": "Listening is the core skill for communication."
+        },
+        {
+          "word": "The main reason ... is that ...",
+          "meaning": "lý do chính ... là ...",
+          "star": true,
+          "ipa": "/ðə meɪn ˈriː.zən ɪz ðæt/",
+          "example": "The main reason is that they want a better education."
+        },
+        {
+          "word": "For starters, ...",
+          "meaning": "trước hết, ...",
+          "star": true,
+          "ipa": "/fɚ ˈstɑːr.t̬ɚz/",
+          "example": "For starters, you can listen anywhere."
+        },
+        {
+          "word": "Plus, ...",
+          "meaning": "thêm nữa, ...",
+          "star": true,
+          "ipa": "/plʌs/",
+          "example": "Plus, the quality of education is higher."
+        },
+        {
+          "word": "I do think ..., but it depends on ...",
+          "meaning": "tôi thật sự nghĩ ..., nhưng còn tùy vào ...",
+          "star": true,
+          "ipa": "/aɪ duː θɪŋk bʌt ɪt dɪˈpen.dz ɑːn/",
+          "example": "I do think it's a good choice, but it depends on your goals."
+        },
+        {
+          "word": "I'm finding that ...",
+          "meaning": "tôi nhận thấy rằng ...",
+          "star": true,
+          "ipa": "/aɪm ˈfaɪn.dɪŋ ðæt/",
+          "example": "I'm finding that English helps me communicate."
+        },
+        {
+          "word": "have a chat with ...",
+          "meaning": "trò chuyện với ...",
+          "star": true,
+          "ipa": "/hæv ə tʃæt wɪð/",
+          "example": "I had a chat with a colleague from India."
+        },
+        {
+          "word": "from all over the world",
+          "meaning": "từ khắp nơi trên thế giới",
+          "star": true,
+          "ipa": "/frʌm ɔːl ˈoʊ.vɚ ðə wɝːld/",
+          "example": "I talk with people from all over the world."
+        },
+        {
+          "word": "On the other hand, ...",
+          "meaning": "mặt khác, ...",
+          "star": true,
+          "ipa": "/ɑːn ði ˈʌð.ɚ hænd/",
+          "example": "On the other hand, children can imitate easily."
+        },
+        {
+          "word": "on the go",
+          "meaning": "khi đang di chuyển, đang bận rộn",
+          "star": true,
+          "ipa": "/ɑːn ðə ɡoʊ/",
+          "example": "You can listen on the go."
+        },
+        {
+          "word": "More often than not, ...",
+          "meaning": "thường thì, ...",
+          "star": true,
+          "ipa": "/mɔːr ˈɔː.fən ðæn nɑːt/",
+          "example": "More often than not, I just turn on a podcast."
+        },
+        {
+          "word": "my go-to way to ...",
+          "meaning": "cách quen thuộc, cách tôi hay dùng nhất để ...",
+          "star": true,
+          "ipa": "/maɪ ˈɡoʊ.tuː weɪ tuː/",
+          "example": "Listening is my go-to way to learn."
+        }
+      ]
     }
   ]
 }
