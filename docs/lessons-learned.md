@@ -641,3 +641,10 @@ Cách làm và các bẫy gặp phải:
 - Giờ người học không tải file của folder có `hidden: true` (và service worker cũng không lưu chúng); admin (dev + `?admin=khóa`) vẫn tải đủ để quản lý, `loadLessons(fetchFn, includeHidden)`.
 - Folder có mật khẩu (`lock`) vẫn tải cho mọi người vì cần sẵn dữ liệu khi nhập đúng mật khẩu.
 - Hệ quả: bài của folder ẩn không còn trong thống kê/tiến độ của người học; muốn bật lại folder thì bỏ ẩn trong admin rồi deploy.
+
+## Xem phim + Shadow: dừng rồi phát lại không chạy (2026-12-20) - CHƯA tái hiện được
+
+- Báo cáo: ở chế độ xem phim có Shadow, bấm dừng rồi bấm phát lại thì không chạy nữa.
+- Đã mô phỏng trên Chrome (dev và bản build có service worker), bấm nút và phím Space ngẫu nhiên hàng trăm lần: giữa câu, sát cuối câu, trong lúc chờ nói theo, hệ số shadow 1.0 / 1.2 / 1.3 / 2.5, danh sách và bài lẻ, lặp 1 bài, chế độ F / A / M, bật nhạc nền, dừng 3 / 25 / 30 / 90 giây rồi phát. Không lần nào bị kẹt: bấm phát luôn chạy tiếp hoặc vào pha chờ nói theo.
+- Chưa sửa code, vì chưa có nguyên nhân thật. Không đoán rồi sửa: cần các bước chính xác (bài nào, đang ở pha nào, trình duyệt nào, có bật nhạc / lặp bài / F-A-M không).
+- Điểm cần lưu ý khi tái hiện: trong pha chờ nói theo, âm thanh đang tạm dừng nên nút hiện "Phát"; bấm nó là "sang câu tiếp" chứ không phải "tiếp tục". Nếu muốn dừng hẳn trong pha chờ thì hiện chưa có cách.
