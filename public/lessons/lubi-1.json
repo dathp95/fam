@@ -1,0 +1,2537 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "lubi-1-1-daily-life-q-and-a",
+      "kind": "static",
+      "title": "Lubi 1.1 - Daily Life Q and A",
+      "langId": "en",
+      "createdAt": 1797855876707,
+      "audioUrl": "lessons/voa/lubi-1-1-daily-life-q-and-a.mp3",
+      "duration": 255.576,
+      "sentences": [
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-1",
+          "text": "What do you usually do in the evening after work?",
+          "start": 0.0,
+          "end": 2.79,
+          "subs": {
+            "vi": "Bạn thường làm gì vào buổi tối sau giờ làm?"
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-2",
+          "text": "More often than not, I cook dinner with my wife after work, and then I wash the dishes and relax for a while.",
+          "start": 4.82,
+          "end": 12.32,
+          "subs": {
+            "vi": "Thường thì sau giờ làm, tôi nấu bữa tối với vợ, rồi rửa bát và nghỉ ngơi một lát."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-3",
+          "text": "After that, I try to get some studying done, but it doesn't always work.",
+          "start": 14.35,
+          "end": 19.19,
+          "subs": {
+            "vi": "Sau đó, tôi cố gắng học một chút, nhưng không phải lúc nào cũng được."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-4",
+          "text": "Today, for example, I got home at about six and helped my wife with dinner, and afterwards I cleaned the kitchen.",
+          "start": 21.22,
+          "end": 28.69,
+          "subs": {
+            "vi": "Ví dụ hôm nay, tôi về đến nhà lúc khoảng sáu giờ và giúp vợ nấu bữa tối, rồi sau đó tôi dọn bếp."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-5",
+          "text": "It's nice, because we share the housework, and it makes our daily life so much easier.",
+          "start": 30.73,
+          "end": 36.4,
+          "subs": {
+            "vi": "Thật dễ chịu, vì chúng tôi chia sẻ việc nhà, và nó làm cuộc sống hằng ngày dễ hơn rất nhiều."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-6",
+          "text": "Do you prefer to study in the morning or in the evening?",
+          "start": 37.18,
+          "end": 40.33,
+          "subs": {
+            "vi": "Bạn thích học vào buổi sáng hay buổi tối hơn?"
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-7",
+          "text": "I'm definitely a morning person, so I prefer studying in the morning.",
+          "start": 42.37,
+          "end": 47.1,
+          "subs": {
+            "vi": "Tôi chắc chắn là người của buổi sáng, nên tôi thích học vào buổi sáng hơn."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-8",
+          "text": "For example, when I was a kid, I often got up early and studied before school.",
+          "start": 49.14,
+          "end": 54.69,
+          "subs": {
+            "vi": "Ví dụ, hồi còn nhỏ, tôi thường dậy sớm và học trước khi đến trường."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-9",
+          "text": "These days, it depends on how tired I am, but I try to stick to my routine.",
+          "start": 56.72,
+          "end": 62.54,
+          "subs": {
+            "vi": "Dạo này, còn tùy tôi mệt thế nào, nhưng tôi cố giữ đúng thói quen của mình."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-10",
+          "text": "It helps me stay focused for the rest of the day.",
+          "start": 64.57,
+          "end": 68.08,
+          "subs": {
+            "vi": "Nó giúp tôi tập trung trong suốt phần còn lại của ngày."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-11",
+          "text": "Do you like cooking?",
+          "start": 68.87,
+          "end": 70.53,
+          "subs": {
+            "vi": "Bạn có thích nấu ăn không?"
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-12",
+          "text": "I like cooking a lot, but I'm not great.",
+          "start": 72.57,
+          "end": 75.64,
+          "subs": {
+            "vi": "Tôi rất thích nấu ăn, nhưng tôi nấu không giỏi."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-13",
+          "text": "Sometimes I help my wife prepare dinner.",
+          "start": 77.68,
+          "end": 81.0,
+          "subs": {
+            "vi": "Thỉnh thoảng tôi giúp vợ chuẩn bị bữa tối."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-14",
+          "text": "Last time, I grilled some chicken, and let's just say, it wasn't great.",
+          "start": 83.03,
+          "end": 88.03,
+          "subs": {
+            "vi": "Lần trước, tôi nướng một ít thịt gà, và nói thế này nhé, nó không ngon lắm."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-15",
+          "text": "So I watched a few videos on YouTube, and the next time it came out much better, which made me feel a lot more confident.",
+          "start": 90.06,
+          "end": 98.11,
+          "subs": {
+            "vi": "Nên tôi xem vài video trên YouTube, và lần sau nó ra tốt hơn nhiều, điều đó làm tôi tự tin hơn hẳn."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-16",
+          "text": "Do you think people cook less today than in the past?",
+          "start": 98.9,
+          "end": 101.83,
+          "subs": {
+            "vi": "Bạn có nghĩ ngày nay mọi người nấu ăn ít hơn trước đây không?"
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-17",
+          "text": "I think people cook less today than in the past, because there are more restaurants and street food stalls.",
+          "start": 103.87,
+          "end": 110.33,
+          "subs": {
+            "vi": "Tôi nghĩ ngày nay mọi người nấu ăn ít hơn trước đây, vì có nhiều nhà hàng và quán ăn vỉa hè hơn."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-18",
+          "text": "For example, many younger people prefer eating out because they feel exhausted after a long, busy day.",
+          "start": 112.37,
+          "end": 120.05,
+          "subs": {
+            "vi": "Ví dụ, nhiều người trẻ thích ăn ngoài vì họ thấy kiệt sức sau một ngày dài và bận rộn."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-19",
+          "text": "Plus, it's a great way to hang out with friends or colleagues.",
+          "start": 122.09,
+          "end": 126.32,
+          "subs": {
+            "vi": "Hơn nữa, đó là cách tuyệt vời để đi chơi với bạn bè hoặc đồng nghiệp."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-20",
+          "text": "On the other hand, some older people still prefer cooking at home, because it feels cozy and makes the house feel warmer.",
+          "start": 128.35,
+          "end": 136.3,
+          "subs": {
+            "vi": "Mặt khác, một số người lớn tuổi vẫn thích nấu ăn ở nhà, vì nó ấm cúng và làm ngôi nhà cảm thấy ấm áp hơn."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-21",
+          "text": "By and large, I believe people cook less these days, although it depends on their lifestyle and personal preference.",
+          "start": 138.34,
+          "end": 145.95,
+          "subs": {
+            "vi": "Nhìn chung, tôi tin ngày nay mọi người nấu ăn ít đi, dù điều đó còn tùy lối sống và sở thích cá nhân của họ."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-22",
+          "text": "What's your favorite Vietnamese dish?",
+          "start": 146.74,
+          "end": 149.27,
+          "subs": {
+            "vi": "Món Việt Nam yêu thích của bạn là gì?"
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-23",
+          "text": "My favorite dish is pho, which is famous for its rich, flavorful broth.",
+          "start": 151.3,
+          "end": 156.59,
+          "subs": {
+            "vi": "Món yêu thích của tôi là phở, nổi tiếng với nước dùng đậm đà, thơm ngon."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-24",
+          "text": "For example, I had a bowl of pho yesterday, and the broth was slightly sweet and the beef was really tender.",
+          "start": 158.62,
+          "end": 166.09,
+          "subs": {
+            "vi": "Ví dụ, hôm qua tôi ăn một tô phở, nước dùng hơi ngọt và thịt bò rất mềm."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-25",
+          "text": "It made me feel warm and comforted.",
+          "start": 168.13,
+          "end": 171.13,
+          "subs": {
+            "vi": "Nó làm tôi cảm thấy ấm áp và dễ chịu."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-26",
+          "text": "Please try it.",
+          "start": 173.17,
+          "end": 174.83,
+          "subs": {
+            "vi": "Hãy thử nhé."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-27",
+          "text": "I recommend it.",
+          "start": 176.87,
+          "end": 178.53,
+          "subs": {
+            "vi": "Tôi khuyên bạn đấy."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-28",
+          "text": "Now a quick review.",
+          "start": 180.56,
+          "end": 182.46,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-29",
+          "text": "Question one: what does the man usually do after work, and what happens with his studying?",
+          "start": 183.25,
+          "end": 188.15,
+          "subs": {
+            "vi": "Câu hỏi một: người đàn ông thường làm gì sau giờ làm, và việc học của anh ấy thế nào?"
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-30",
+          "text": "he cooks dinner with his wife, washes the dishes and relaxes, and he tries to study, but it does not always work.",
+          "start": 190.19,
+          "end": 197.88,
+          "subs": {
+            "vi": "anh ấy nấu bữa tối với vợ, rửa bát và nghỉ ngơi, và anh ấy cố gắng học, nhưng không phải lúc nào cũng được."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-31",
+          "text": "Question two: when does the man prefer to study, and why?",
+          "start": 198.66,
+          "end": 202.0,
+          "subs": {
+            "vi": "Câu hỏi hai: người đàn ông thích học vào lúc nào, và vì sao?"
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-32",
+          "text": "he prefers the morning, because he is a morning person.",
+          "start": 204.04,
+          "end": 207.96,
+          "subs": {
+            "vi": "anh ấy thích buổi sáng, vì anh ấy là người của buổi sáng."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-33",
+          "text": "Question three: what happened when the man grilled chicken, and what did he do?",
+          "start": 208.74,
+          "end": 212.76,
+          "subs": {
+            "vi": "Câu hỏi ba: chuyện gì xảy ra khi người đàn ông nướng thịt gà, và anh ấy đã làm gì?"
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-34",
+          "text": "the chicken was not great, so he watched a few videos on YouTube, and the next time it came out much better.",
+          "start": 214.79,
+          "end": 221.95,
+          "subs": {
+            "vi": "thịt gà không ngon lắm, nên anh ấy xem vài video trên YouTube, và lần sau nó ra tốt hơn nhiều."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-35",
+          "text": "Question four: why does the man think people cook less today, and why do some older people still cook at home?",
+          "start": 222.74,
+          "end": 228.91,
+          "subs": {
+            "vi": "Câu hỏi bốn: vì sao người đàn ông nghĩ ngày nay mọi người nấu ăn ít hơn, và vì sao một số người lớn tuổi vẫn nấu ăn ở nhà?"
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-36",
+          "text": "he thinks there are more restaurants and street food stalls, and younger people feel exhausted, but older people find home cooking cozy and warm.",
+          "start": 230.95,
+          "end": 240.46,
+          "subs": {
+            "vi": "anh ấy nghĩ có nhiều nhà hàng và quán ăn vỉa hè hơn, và người trẻ thấy kiệt sức, nhưng người lớn tuổi thấy nấu ăn ở nhà ấm cúng và ấm áp."
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-37",
+          "text": "Question five: what is the man's favorite dish famous for, and what does he say at the end?",
+          "start": 241.25,
+          "end": 246.51,
+          "subs": {
+            "vi": "Câu hỏi năm: món yêu thích của người đàn ông nổi tiếng nhờ điều gì, và anh ấy nói gì ở cuối?"
+          }
+        },
+        {
+          "id": "lubi-1-1-daily-life-q-and-a-38",
+          "text": "pho is famous for its rich, flavorful broth, and he says please try it, he recommends it.",
+          "start": 248.54,
+          "end": 254.79,
+          "subs": {
+            "vi": "phở nổi tiếng nhờ nước dùng đậm đà, thơm ngon, và anh ấy nói hãy thử nhé, anh ấy khuyên dùng."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "REDO SELF",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "LUBI 1",
+      "vocab": [
+        {
+          "word": "housework",
+          "meaning": "việc nhà",
+          "ipa": "/ˈhaʊs.wɝːk/",
+          "example": "We share the housework."
+        },
+        {
+          "word": "routine",
+          "meaning": "thói quen, nếp sinh hoạt đều đặn",
+          "ipa": "/ruːˈtiːn/",
+          "example": "I try to stick to my routine."
+        },
+        {
+          "word": "focused",
+          "meaning": "tập trung",
+          "ipa": "/ˈfoʊ.kəst/",
+          "example": "It helps me stay focused."
+        },
+        {
+          "word": "confident",
+          "meaning": "tự tin",
+          "ipa": "/ˈkɑːn.fə.dənt/",
+          "example": "I feel a lot more confident."
+        },
+        {
+          "word": "grill",
+          "meaning": "nướng (trên vỉ)",
+          "ipa": "/ɡrɪl/",
+          "example": "I grilled some chicken."
+        },
+        {
+          "word": "exhausted",
+          "meaning": "kiệt sức",
+          "ipa": "/ɪɡˈzɑː.stɪd/",
+          "example": "They feel exhausted after a long day."
+        },
+        {
+          "word": "cozy",
+          "meaning": "ấm cúng",
+          "ipa": "/ˈkoʊ.zi/",
+          "example": "It feels cozy at home."
+        },
+        {
+          "word": "lifestyle",
+          "meaning": "lối sống",
+          "ipa": "/ˈlaɪf.staɪl/",
+          "example": "It depends on their lifestyle."
+        },
+        {
+          "word": "personal preference",
+          "meaning": "sở thích cá nhân",
+          "ipa": "/ˈpɝː.sən.əl ˈpref.ɚ.əns/",
+          "example": "It depends on personal preference."
+        },
+        {
+          "word": "street food stall",
+          "meaning": "quán ăn vỉa hè",
+          "ipa": "/striːt fuːd stɑːl/",
+          "example": "There are more street food stalls."
+        },
+        {
+          "word": "eat out",
+          "meaning": "ăn ngoài",
+          "ipa": "/iːt aʊt/",
+          "example": "Many young people prefer to eat out."
+        },
+        {
+          "word": "hang out",
+          "meaning": "đi chơi, dành thời gian với bạn bè",
+          "ipa": "/hæŋ aʊt/",
+          "example": "I hang out with my friends on weekends."
+        },
+        {
+          "word": "pho",
+          "meaning": "phở",
+          "ipa": "/fʌ/",
+          "example": "Pho is my favorite dish."
+        },
+        {
+          "word": "broth",
+          "meaning": "nước dùng",
+          "ipa": "/brɑːθ/",
+          "example": "The broth was slightly sweet."
+        },
+        {
+          "word": "flavorful",
+          "meaning": "đậm vị, thơm ngon",
+          "ipa": "/ˈfleɪ.vɚ.fəl/",
+          "example": "The soup is rich and flavorful."
+        },
+        {
+          "word": "tender",
+          "meaning": "mềm (thịt)",
+          "ipa": "/ˈten.dɚ/",
+          "example": "The beef was really tender."
+        },
+        {
+          "word": "comforted",
+          "meaning": "thấy dễ chịu, được xoa dịu",
+          "ipa": "/ˈkʌm.fɚ.t̬ɪd/",
+          "example": "It made me feel warm and comforted."
+        },
+        {
+          "word": "More often than not, ...",
+          "meaning": "thường thì, phần lớn thời gian",
+          "star": true,
+          "ipa": "/mɔːr ˈɑː.fən ðæn nɑːt/",
+          "example": "More often than not, I cook dinner with my wife."
+        },
+        {
+          "word": "I try to ..., but it doesn't always work.",
+          "meaning": "tôi cố làm ..., nhưng không phải lúc nào cũng được",
+          "star": true,
+          "ipa": "/aɪ traɪ tuː bʌt ɪt ˈdʌz.ənt ˈɑːl.weɪz wɝːk/",
+          "example": "I try to study, but it doesn't always work."
+        },
+        {
+          "word": "so much easier",
+          "meaning": "dễ hơn nhiều",
+          "star": true,
+          "ipa": "/soʊ mʌtʃ ˈiː.zi.ɚ/",
+          "example": "It makes our life so much easier."
+        },
+        {
+          "word": "I'm definitely a ... person",
+          "meaning": "tôi chắc chắn là người thích ...",
+          "star": true,
+          "ipa": "/aɪm ˈdef.ən.ət.li ə ˈpɝː.sən/",
+          "example": "I'm definitely a morning person."
+        },
+        {
+          "word": "It depends on how tired I am.",
+          "meaning": "còn tùy tôi mệt thế nào",
+          "star": true,
+          "ipa": "/ɪt dɪˈpendz ɑːn haʊ ˈtaɪɚd aɪ æm/",
+          "example": "It depends on how tired I am."
+        },
+        {
+          "word": "These days, ...",
+          "meaning": "dạo này, ngày nay",
+          "star": true,
+          "ipa": "/ðiːz deɪz/",
+          "example": "These days, I get up at five."
+        },
+        {
+          "word": "Let's just say, it wasn't great.",
+          "meaning": "nói thế này nhé, nó không tốt lắm",
+          "star": true,
+          "ipa": "/lets dʒʌst seɪ ɪt ˈwʌz.ənt ɡreɪt/",
+          "example": "I tried it. Let's just say, it wasn't great."
+        },
+        {
+          "word": "Plus, ...",
+          "meaning": "hơn nữa, thêm vào đó",
+          "star": true,
+          "ipa": "/plʌs/",
+          "example": "Plus, it's a great way to meet people."
+        },
+        {
+          "word": "On the other hand, ...",
+          "meaning": "mặt khác, ...",
+          "star": true,
+          "ipa": "/ɑːn ði ˈʌð.ɚ hænd/",
+          "example": "On the other hand, some people prefer cooking."
+        },
+        {
+          "word": "By and large, ...",
+          "meaning": "nhìn chung, ...",
+          "star": true,
+          "ipa": "/baɪ ænd lɑːrdʒ/",
+          "example": "By and large, I believe it depends on the person."
+        },
+        {
+          "word": "... is famous for ...",
+          "meaning": "nổi tiếng về ...",
+          "star": true,
+          "ipa": "/ɪz ˈfeɪ.məs fɔːr/",
+          "example": "Pho is famous for its rich broth."
+        },
+        {
+          "word": "Please try it. I recommend it.",
+          "meaning": "hãy thử nhé, tôi khuyên bạn đấy",
+          "star": true,
+          "ipa": "/pliːz traɪ ɪt aɪ ˌrek.əˈmend ɪt/",
+          "example": "The food is great. Please try it. I recommend it."
+        }
+      ]
+    },
+    {
+      "id": "lubi-1-2-routine-and-life-q-and-a",
+      "kind": "static",
+      "title": "Lubi 1.2 - Routine and Life Q and A",
+      "langId": "en",
+      "createdAt": 1797856117878,
+      "audioUrl": "lessons/voa/lubi-1-2-routine-and-life-q-and-a.mp3",
+      "duration": 268.632,
+      "sentences": [
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-1",
+          "text": "What time do you usually get up on a work day?",
+          "start": 0.0,
+          "end": 2.67,
+          "subs": {
+            "vi": "Bạn thường dậy lúc mấy giờ vào ngày đi làm?"
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-2",
+          "text": "Well, usually on a work day, I get up at around five or five thirty.",
+          "start": 4.7,
+          "end": 9.68,
+          "subs": {
+            "vi": "Ừm, thường thì vào ngày đi làm, tôi dậy khoảng năm giờ hoặc năm rưỡi."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-3",
+          "text": "For example, this morning I got up early to prepare some food to take to work and practice my English listening.",
+          "start": 11.71,
+          "end": 18.85,
+          "subs": {
+            "vi": "Ví dụ, sáng nay tôi dậy sớm để chuẩn bị ít đồ ăn mang đi làm và luyện nghe tiếng Anh."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-4",
+          "text": "I find it difficult to get up early, but I think it's good for my health, and it helps me stick to my routine.",
+          "start": 20.88,
+          "end": 28.14,
+          "subs": {
+            "vi": "Tôi thấy dậy sớm khá khó, nhưng tôi nghĩ nó tốt cho sức khỏe, và giúp tôi giữ đúng thói quen của mình."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-5",
+          "text": "Do you think having a daily routine is important?",
+          "start": 28.93,
+          "end": 32.08,
+          "subs": {
+            "vi": "Bạn có nghĩ việc có một thói quen hằng ngày là quan trọng không?"
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-6",
+          "text": "I think a daily routine is very important, because it helps me stay healthy and build good habits.",
+          "start": 34.11,
+          "end": 40.72,
+          "subs": {
+            "vi": "Tôi nghĩ thói quen hằng ngày rất quan trọng, vì nó giúp tôi khỏe mạnh và xây dựng thói quen tốt."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-7",
+          "text": "For example, when I get up early, I can get a lot done and prepare breakfast for my wife, and it helps me stay focused for the rest of the day.",
+          "start": 42.75,
+          "end": 51.71,
+          "subs": {
+            "vi": "Ví dụ, khi tôi dậy sớm, tôi làm được rất nhiều việc và chuẩn bị bữa sáng cho vợ, và nó giúp tôi tập trung suốt phần còn lại của ngày."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-8",
+          "text": "Most of the time, I stick to my routine, but then sometimes I lose it and have to get back on track.",
+          "start": 53.75,
+          "end": 60.64,
+          "subs": {
+            "vi": "Phần lớn thời gian, tôi giữ đúng thói quen, nhưng đôi khi tôi đánh mất nó và phải quay lại đúng nhịp."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-9",
+          "text": "The bottom line is, a routine is essential, especially for me.",
+          "start": 62.68,
+          "end": 67.36,
+          "subs": {
+            "vi": "Điều cốt lõi là, thói quen hằng ngày rất cần thiết, nhất là với tôi."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-10",
+          "text": "Where are you from, and what's it like?",
+          "start": 68.15,
+          "end": 70.36,
+          "subs": {
+            "vi": "Bạn đến từ đâu, và nơi đó thế nào?"
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-11",
+          "text": "I'm from Vietnam.",
+          "start": 72.4,
+          "end": 74.32,
+          "subs": {
+            "vi": "Tôi đến từ Việt Nam."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-12",
+          "text": "I guess the good thing about Vietnam is that it's a friendly and safe country, and it's famous for its pho.",
+          "start": 76.36,
+          "end": 83.06,
+          "subs": {
+            "vi": "Tôi nghĩ điều tốt ở Việt Nam là đó là một đất nước thân thiện và an toàn, và nổi tiếng với món phở."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-13",
+          "text": "People there usually feel safe, even when they walk around at night.",
+          "start": 85.1,
+          "end": 89.49,
+          "subs": {
+            "vi": "Người dân ở đó thường cảm thấy an toàn, ngay cả khi đi dạo ban đêm."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-14",
+          "text": "On the other hand, the traffic jams and the air pollution can be a real problem, but the government is working on it, so I hope it will be a cleaner and better place to live in the future.",
+          "start": 91.53,
+          "end": 103.37,
+          "subs": {
+            "vi": "Mặt khác, kẹt xe và ô nhiễm không khí có thể là vấn đề lớn, nhưng chính phủ đang xử lý, nên tôi hy vọng nơi đó sẽ sạch hơn và là nơi sống tốt hơn trong tương lai."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-15",
+          "text": "Do you think it's better to live in a big city or in a small town?",
+          "start": 104.15,
+          "end": 108.1,
+          "subs": {
+            "vi": "Bạn nghĩ sống ở thành phố lớn hay thị trấn nhỏ thì tốt hơn?"
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-16",
+          "text": "I think the city is better, because it's very convenient and has more modern facilities.",
+          "start": 110.13,
+          "end": 116.11,
+          "subs": {
+            "vi": "Tôi nghĩ thành phố tốt hơn, vì nó rất tiện lợi và có nhiều tiện ích hiện đại hơn."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-17",
+          "text": "For example, my home is near a supermarket, and I often go there to buy vegetables, meat, and other things.",
+          "start": 118.15,
+          "end": 125.79,
+          "subs": {
+            "vi": "Ví dụ, nhà tôi ở gần một siêu thị, và tôi thường đến đó mua rau, thịt và nhiều thứ khác."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-18",
+          "text": "Compared to the city, it seems like everyone in the countryside is more relaxed, and I really enjoy the peaceful atmosphere there.",
+          "start": 127.82,
+          "end": 136.73,
+          "subs": {
+            "vi": "So với thành phố, có vẻ như ai ở nông thôn cũng thoải mái hơn, và tôi rất thích bầu không khí yên bình ở đó."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-19",
+          "text": "The air is really fresh, too.",
+          "start": 138.77,
+          "end": 141.06,
+          "subs": {
+            "vi": "Không khí ở đó cũng rất trong lành."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-20",
+          "text": "But by and large, the city is the way to go for me.",
+          "start": 143.09,
+          "end": 147.08,
+          "subs": {
+            "vi": "Nhưng nhìn chung, thành phố là lựa chọn đúng đắn với tôi."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-21",
+          "text": "What do you like to do on weekends?",
+          "start": 147.87,
+          "end": 149.89,
+          "subs": {
+            "vi": "Bạn thích làm gì vào cuối tuần?"
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-22",
+          "text": "All I really do on weekends is do the housework and go shopping with my wife.",
+          "start": 151.92,
+          "end": 157.43,
+          "subs": {
+            "vi": "Việc duy nhất tôi thực sự làm vào cuối tuần là làm việc nhà và đi mua sắm với vợ."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-23",
+          "text": "For example, last weekend we went shopping at a supermarket near my home and got food ready for the week, and afterwards we went to the movies to see the latest film.",
+          "start": 159.46,
+          "end": 170.7,
+          "subs": {
+            "vi": "Ví dụ, cuối tuần trước chúng tôi đi siêu thị gần nhà và chuẩn bị sẵn đồ ăn cho cả tuần, rồi sau đó đi xem bộ phim mới nhất."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-24",
+          "text": "It was a great chance to spend quality time together.",
+          "start": 172.73,
+          "end": 176.17,
+          "subs": {
+            "vi": "Đó là cơ hội tuyệt vời để chúng tôi dành thời gian chất lượng bên nhau."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-25",
+          "text": "I'm happier just spending time with her.",
+          "start": 178.21,
+          "end": 180.95,
+          "subs": {
+            "vi": "Tôi vui hơn khi chỉ ở bên cô ấy."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-26",
+          "text": "Now a quick review.",
+          "start": 182.98,
+          "end": 184.74,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-27",
+          "text": "Question one: what time does the man usually get up on a work day, and what did he do this morning?",
+          "start": 185.53,
+          "end": 191.49,
+          "subs": {
+            "vi": "Câu hỏi một: người đàn ông thường dậy lúc mấy giờ vào ngày đi làm, và sáng nay anh ấy đã làm gì?"
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-28",
+          "text": "he usually gets up at around five or five thirty, and this morning he got up early to prepare food to take to work and practice his English listening.",
+          "start": 193.52,
+          "end": 203.44,
+          "subs": {
+            "vi": "anh ấy thường dậy khoảng năm giờ hoặc năm rưỡi, và sáng nay anh ấy dậy sớm để chuẩn bị đồ ăn mang đi làm và luyện nghe tiếng Anh."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-29",
+          "text": "Question two: why does the man think a daily routine is important, and what happens when he loses it?",
+          "start": 204.23,
+          "end": 210.72,
+          "subs": {
+            "vi": "Câu hỏi hai: vì sao người đàn ông nghĩ thói quen hằng ngày là quan trọng, và chuyện gì xảy ra khi anh ấy đánh mất nó?"
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-30",
+          "text": "it helps him stay healthy and focused, and when he loses his routine, he has to get back on track.",
+          "start": 212.75,
+          "end": 219.45,
+          "subs": {
+            "vi": "nó giúp anh ấy khỏe mạnh và tập trung, và khi đánh mất thói quen, anh ấy phải quay lại đúng nhịp."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-31",
+          "text": "Question three: what does the man like about his country, and what is a problem there?",
+          "start": 220.24,
+          "end": 225.21,
+          "subs": {
+            "vi": "Câu hỏi ba: người đàn ông thích điều gì về đất nước của mình, và vấn đề ở đó là gì?"
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-32",
+          "text": "he likes that it is friendly and safe, and he says the traffic jams and the air pollution can be a real problem.",
+          "start": 227.25,
+          "end": 234.67,
+          "subs": {
+            "vi": "anh ấy thích việc đất nước thân thiện và an toàn, và nói kẹt xe và ô nhiễm không khí có thể là vấn đề lớn."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-33",
+          "text": "Question four: why does the man think the city is better, and what does he enjoy about the countryside?",
+          "start": 235.46,
+          "end": 241.63,
+          "subs": {
+            "vi": "Câu hỏi bốn: vì sao người đàn ông nghĩ thành phố tốt hơn, và anh ấy thích gì ở nông thôn?"
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-34",
+          "text": "he thinks the city is more convenient and has more modern facilities, but he enjoys the peaceful atmosphere in the countryside.",
+          "start": 243.67,
+          "end": 251.98,
+          "subs": {
+            "vi": "anh ấy nghĩ thành phố tiện lợi hơn và có nhiều tiện ích hiện đại hơn, nhưng anh ấy thích bầu không khí yên bình ở nông thôn."
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-35",
+          "text": "Question five: what did the man and his wife do last weekend, and how does he feel about it?",
+          "start": 252.77,
+          "end": 258.53,
+          "subs": {
+            "vi": "Câu hỏi năm: người đàn ông và vợ đã làm gì vào cuối tuần trước, và anh ấy cảm thấy thế nào?"
+          }
+        },
+        {
+          "id": "lubi-1-2-routine-and-life-q-and-a-36",
+          "text": "they went shopping, got food ready for the week and went to the movies, and he is happier just spending time with her.",
+          "start": 260.57,
+          "end": 267.85,
+          "subs": {
+            "vi": "họ đi mua sắm, chuẩn bị sẵn đồ ăn cho cả tuần và đi xem phim, và anh ấy vui hơn khi chỉ ở bên cô ấy."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "REDO SELF",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "LUBI 1",
+      "vocab": [
+        {
+          "word": "routine",
+          "meaning": "thói quen, nếp sinh hoạt đều đặn",
+          "ipa": "/ruːˈtiːn/",
+          "example": "I try to stick to my routine."
+        },
+        {
+          "word": "essential",
+          "meaning": "cần thiết, thiết yếu",
+          "ipa": "/ɪˈsen.ʃəl/",
+          "example": "A routine is essential for me."
+        },
+        {
+          "word": "safe",
+          "meaning": "an toàn",
+          "ipa": "/seɪf/",
+          "example": "People there feel safe at night."
+        },
+        {
+          "word": "traffic jam",
+          "meaning": "kẹt xe",
+          "ipa": "/ˈtræf.ɪk dʒæm/",
+          "example": "The traffic jams can be a real problem."
+        },
+        {
+          "word": "air pollution",
+          "meaning": "ô nhiễm không khí",
+          "ipa": "/er pəˈluː.ʃən/",
+          "example": "The air pollution is a problem in big cities."
+        },
+        {
+          "word": "convenient",
+          "meaning": "tiện lợi",
+          "ipa": "/kənˈviː.njənt/",
+          "example": "The city is very convenient."
+        },
+        {
+          "word": "facilities",
+          "meaning": "tiện ích, cơ sở vật chất",
+          "ipa": "/fəˈsɪl.ə.t̬iz/",
+          "example": "The city has more modern facilities."
+        },
+        {
+          "word": "countryside",
+          "meaning": "vùng nông thôn",
+          "ipa": "/ˈkʌn.tri.saɪd/",
+          "example": "I enjoy the peaceful countryside."
+        },
+        {
+          "word": "atmosphere",
+          "meaning": "bầu không khí",
+          "ipa": "/ˈæt.mə.sfɪr/",
+          "example": "I like the peaceful atmosphere."
+        },
+        {
+          "word": "relaxed",
+          "meaning": "thoải mái, thư giãn",
+          "ipa": "/rɪˈlækst/",
+          "example": "Everyone there seems more relaxed."
+        },
+        {
+          "word": "housework",
+          "meaning": "việc nhà",
+          "ipa": "/ˈhaʊs.wɝːk/",
+          "example": "All I do on weekends is the housework."
+        },
+        {
+          "word": "go shopping",
+          "meaning": "đi mua sắm",
+          "ipa": "/ɡoʊ ˈʃɑː.pɪŋ/",
+          "example": "We went shopping at the supermarket."
+        },
+        {
+          "word": "the movies",
+          "meaning": "rạp chiếu phim (cách nói Mỹ, Canada)",
+          "ipa": "/ðə ˈmuː.viz/",
+          "example": "We went to the movies last weekend."
+        },
+        {
+          "word": "quality time",
+          "meaning": "thời gian chất lượng bên nhau",
+          "ipa": "/ˈkwɑː.lə.t̬i taɪm/",
+          "example": "We spend quality time together."
+        },
+        {
+          "word": "Well, usually on a work day, ...",
+          "meaning": "ừm, thường thì vào ngày đi làm, ...",
+          "star": true,
+          "ipa": "/wel ˈjuː.ʒu.ə.li ɑːn ə wɝːk deɪ/",
+          "example": "Well, usually on a work day, I get up at five."
+        },
+        {
+          "word": "I find it difficult to ...",
+          "meaning": "tôi thấy khó khi ...",
+          "star": true,
+          "ipa": "/aɪ faɪnd ɪt ˈdɪf.ɪ.kəlt tuː/",
+          "example": "I find it difficult to get up early."
+        },
+        {
+          "word": "stick to my routine",
+          "meaning": "giữ đúng thói quen của mình",
+          "star": true,
+          "ipa": "/stɪk tuː maɪ ruːˈtiːn/",
+          "example": "It helps me stick to my routine."
+        },
+        {
+          "word": "get a lot done",
+          "meaning": "làm được rất nhiều việc",
+          "star": true,
+          "ipa": "/ɡet ə lɑːt dʌn/",
+          "example": "When I get up early, I get a lot done."
+        },
+        {
+          "word": "Most of the time, ..., but then ...",
+          "meaning": "phần lớn thời gian ..., nhưng đôi khi ...",
+          "star": true,
+          "ipa": "/moʊst əv ðə taɪm bʌt ðen/",
+          "example": "Most of the time, I stick to it, but then I lose it."
+        },
+        {
+          "word": "get back on track",
+          "meaning": "quay lại đúng nhịp, làm lại cho đúng",
+          "star": true,
+          "ipa": "/ɡet bæk ɑːn træk/",
+          "example": "I lose my routine and have to get back on track."
+        },
+        {
+          "word": "The bottom line is, ...",
+          "meaning": "điều cốt lõi là, ...",
+          "star": true,
+          "ipa": "/ðə ˈbɑː.t̬əm laɪn ɪz/",
+          "example": "The bottom line is, a routine is essential."
+        },
+        {
+          "word": "I guess the good thing about ... is that ...",
+          "meaning": "tôi đoán điều tốt ở ... là ...",
+          "star": true,
+          "ipa": "/aɪ ɡes ðə ɡʊd θɪŋ əˈbaʊt ɪz ðæt/",
+          "example": "I guess the good thing about my city is that it's friendly."
+        },
+        {
+          "word": "... can be a real problem",
+          "meaning": "... có thể là vấn đề lớn",
+          "star": true,
+          "ipa": "/kæn bi ə ˈriː.əl ˈprɑː.bləm/",
+          "example": "The traffic can be a real problem."
+        },
+        {
+          "word": "Compared to ..., it seems like ...",
+          "meaning": "so với ..., có vẻ như ...",
+          "star": true,
+          "ipa": "/kəmˈperd tuː ɪt siːmz laɪk/",
+          "example": "Compared to the city, it seems like everyone is more relaxed."
+        },
+        {
+          "word": "By and large, ... is the way to go",
+          "meaning": "nhìn chung, ... là lựa chọn đúng đắn",
+          "star": true,
+          "ipa": "/baɪ ænd lɑːrdʒ ɪz ðə weɪ tuː ɡoʊ/",
+          "example": "By and large, the city is the way to go for me."
+        },
+        {
+          "word": "All I really do on weekends is ...",
+          "meaning": "việc duy nhất tôi thực sự làm cuối tuần là ...",
+          "star": true,
+          "ipa": "/ɑːl aɪ ˈriː.ə.li duː ɑːn ˈwiː.kendz ɪz/",
+          "example": "All I really do on weekends is watch TV."
+        },
+        {
+          "word": "I'm happier just ...ing",
+          "meaning": "tôi vui hơn khi chỉ ...",
+          "star": true,
+          "ipa": "/aɪm ˈhæp.i.ɚ dʒʌst/",
+          "example": "I'm happier just staying home."
+        }
+      ]
+    },
+    {
+      "id": "lubi-1-3-study-and-learning-q-and-a",
+      "kind": "static",
+      "title": "Lubi 1.3 - Study and Learning Q and A",
+      "langId": "en",
+      "createdAt": 1797856359424,
+      "audioUrl": "lessons/voa/lubi-1-3-study-and-learning-q-and-a.mp3",
+      "duration": 269.496,
+      "sentences": [
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-1",
+          "text": "Why do you think many people want to study abroad?",
+          "start": 0.0,
+          "end": 2.89,
+          "subs": {
+            "vi": "Theo bạn, vì sao nhiều người muốn đi du học?"
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-2",
+          "text": "The main reason many people want to study abroad is that they want a better education and more career opportunities.",
+          "start": 4.92,
+          "end": 11.79,
+          "subs": {
+            "vi": "Lý do chính khiến nhiều người muốn đi du học là họ muốn có nền giáo dục tốt hơn và nhiều cơ hội nghề nghiệp hơn."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-3",
+          "text": "For starters, some of my friends, after graduating in Vietnam, want to continue their studies in Japan or Canada, because the quality of education there is higher.",
+          "start": 13.83,
+          "end": 23.79,
+          "subs": {
+            "vi": "Trước hết, một số bạn của tôi, sau khi tốt nghiệp ở Việt Nam, muốn học tiếp ở Nhật hoặc Canada, vì chất lượng giáo dục ở đó cao hơn."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-4",
+          "text": "Plus, the governments in those countries invest a lot in education, so students have more chances to do research and get hands-on experience in a laboratory.",
+          "start": 25.83,
+          "end": 35.24,
+          "subs": {
+            "vi": "Thêm nữa, chính phủ ở những nước đó đầu tư rất nhiều cho giáo dục, nên sinh viên có nhiều cơ hội hơn để nghiên cứu và có kinh nghiệm thực tế trong phòng thí nghiệm."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-5",
+          "text": "I do think studying abroad is a good choice, but it depends on a person's goals and situation.",
+          "start": 37.28,
+          "end": 42.85,
+          "subs": {
+            "vi": "Tôi nghĩ du học là một lựa chọn tốt, nhưng còn tùy vào mục tiêu và hoàn cảnh của mỗi người."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-6",
+          "text": "Do you enjoy learning English?",
+          "start": 43.64,
+          "end": 45.66,
+          "subs": {
+            "vi": "Bạn có thích học tiếng Anh không?"
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-7",
+          "text": "Well, I really enjoy learning English.",
+          "start": 47.7,
+          "end": 50.25,
+          "subs": {
+            "vi": "Ừm, tôi thật sự thích học tiếng Anh."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-8",
+          "text": "I'm finding that it helps me broaden my horizons and communicate with people from all over the world.",
+          "start": 52.28,
+          "end": 58.19,
+          "subs": {
+            "vi": "Tôi nhận thấy nó giúp tôi mở rộng tầm nhìn và giao tiếp với mọi người trên khắp thế giới."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-9",
+          "text": "For example, last time I had a chat with a colleague from India about his country, and he shared a lot of stories about his village.",
+          "start": 60.23,
+          "end": 67.63,
+          "subs": {
+            "vi": "Ví dụ, lần trước tôi có trò chuyện với một đồng nghiệp người Ấn Độ về đất nước của anh ấy, và anh ấy kể cho tôi rất nhiều chuyện về ngôi làng của mình."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-10",
+          "text": "It makes me feel more confident, and it strengthens our friendship.",
+          "start": 69.66,
+          "end": 73.44,
+          "subs": {
+            "vi": "Điều đó khiến tôi tự tin hơn, và nó làm tình bạn của chúng tôi thêm gắn bó."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-11",
+          "text": "Do you think learning a foreign language is more difficult for adults than for children?",
+          "start": 74.22,
+          "end": 79.29,
+          "subs": {
+            "vi": "Bạn có nghĩ học ngoại ngữ khó hơn với người lớn so với trẻ em không?"
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-12",
+          "text": "I think learning a foreign language is harder for adults, especially for those who work full-time.",
+          "start": 81.33,
+          "end": 86.97,
+          "subs": {
+            "vi": "Tôi nghĩ học ngoại ngữ khó hơn với người lớn, nhất là những người làm việc toàn thời gian."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-13",
+          "text": "Compared to children, it seems like adults don't have much time to study because they have family and work.",
+          "start": 89.01,
+          "end": 95.16,
+          "subs": {
+            "vi": "So với trẻ em, có vẻ như người lớn không có nhiều thời gian để học vì họ có gia đình và công việc."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-14",
+          "text": "Most of the time, adults are busy earning money to cover their expenses, so they are often tired in the evening.",
+          "start": 97.19,
+          "end": 103.75,
+          "subs": {
+            "vi": "Phần lớn thời gian, người lớn bận kiếm tiền để trang trải chi phí, nên buổi tối họ thường mệt."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-15",
+          "text": "On the other hand, children can imitate easily because they have fewer worries.",
+          "start": 105.79,
+          "end": 110.43,
+          "subs": {
+            "vi": "Mặt khác, trẻ em bắt chước rất dễ vì chúng ít lo lắng hơn."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-16",
+          "text": "The bottom line is, adults can still learn well, but they need a lot more discipline.",
+          "start": 112.46,
+          "end": 117.67,
+          "subs": {
+            "vi": "Điều cốt lõi là, người lớn vẫn có thể học tốt, nhưng cần nhiều kỷ luật hơn rất nhiều."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-17",
+          "text": "What do you usually do on your way to work?",
+          "start": 118.46,
+          "end": 121.01,
+          "subs": {
+            "vi": "Bạn thường làm gì trên đường đi làm?"
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-18",
+          "text": "On a work day, all I really do on my way to work is listen to English podcasts.",
+          "start": 123.05,
+          "end": 128.07,
+          "subs": {
+            "vi": "Vào ngày đi làm, việc duy nhất tôi thực sự làm trên đường đi làm là nghe podcast tiếng Anh."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-19",
+          "text": "For example, this morning I listened to an episode about health.",
+          "start": 130.1,
+          "end": 133.81,
+          "subs": {
+            "vi": "Ví dụ, sáng nay tôi nghe một tập nói về sức khỏe."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-20",
+          "text": "It helps me stay healthy and learn more about mental and physical health.",
+          "start": 135.84,
+          "end": 140.09,
+          "subs": {
+            "vi": "Nó giúp tôi khỏe mạnh và hiểu thêm về sức khỏe tinh thần và thể chất."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-21",
+          "text": "I'm happier just learning something new during my commute.",
+          "start": 142.13,
+          "end": 145.42,
+          "subs": {
+            "vi": "Tôi vui hơn khi chỉ học được điều gì đó mới trong lúc đi làm."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-22",
+          "text": "Do you think people learn better by listening or by reading?",
+          "start": 146.21,
+          "end": 149.79,
+          "subs": {
+            "vi": "Bạn nghĩ con người học tốt hơn bằng cách nghe hay bằng cách đọc?"
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-23",
+          "text": "I think listening is better, because it's the core skill for real-life communication.",
+          "start": 151.83,
+          "end": 156.95,
+          "subs": {
+            "vi": "Tôi nghĩ nghe tốt hơn, vì đó là kỹ năng cốt lõi của giao tiếp thực tế."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-24",
+          "text": "For starters, you can listen anywhere, even on the go, without holding a book or staring at a screen.",
+          "start": 158.98,
+          "end": 164.96,
+          "subs": {
+            "vi": "Trước hết, bạn có thể nghe ở bất cứ đâu, kể cả khi đang di chuyển, mà không cần cầm sách hay nhìn chằm chằm vào màn hình."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-25",
+          "text": "More often than not, when you exercise or commute, you can just turn on a podcast and learn something new.",
+          "start": 167.0,
+          "end": 173.2,
+          "subs": {
+            "vi": "Thường thì, khi bạn tập thể dục hoặc đi làm, bạn chỉ cần bật một podcast và học được điều gì đó mới."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-26",
+          "text": "On the other hand, reading helps too, because it forces you to focus and improves your writing skills.",
+          "start": 175.23,
+          "end": 181.05,
+          "subs": {
+            "vi": "Mặt khác, đọc cũng có ích, vì nó buộc bạn tập trung và cải thiện kỹ năng viết."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-27",
+          "text": "I do think both work, but listening is my go-to way to learn.",
+          "start": 183.08,
+          "end": 187.0,
+          "subs": {
+            "vi": "Tôi nghĩ cả hai đều hiệu quả, nhưng nghe là cách học quen thuộc của tôi."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-28",
+          "text": "Now a quick review.",
+          "start": 189.03,
+          "end": 190.65,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-29",
+          "text": "Question one: why do many people want to study abroad, and where do the man's friends want to go?",
+          "start": 191.43,
+          "end": 197.08,
+          "subs": {
+            "vi": "Câu hỏi một: vì sao nhiều người muốn đi du học, và những người bạn của người đàn ông muốn đi đâu?"
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-30",
+          "text": "they want a better education and more career opportunities, and his friends want to continue their studies in Japan or Canada.",
+          "start": 199.12,
+          "end": 206.49,
+          "subs": {
+            "vi": "họ muốn có nền giáo dục tốt hơn và nhiều cơ hội nghề nghiệp hơn, và bạn của anh ấy muốn học tiếp ở Nhật hoặc Canada."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-31",
+          "text": "Question two: why does the man enjoy learning English, and what happened with his colleague from India?",
+          "start": 207.28,
+          "end": 213.4,
+          "subs": {
+            "vi": "Câu hỏi hai: vì sao người đàn ông thích học tiếng Anh, và chuyện gì đã xảy ra với đồng nghiệp người Ấn Độ?"
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-32",
+          "text": "it helps him broaden his horizons and talk with people from all over the world, and he had a chat with a colleague who shared a lot of stories about his village.",
+          "start": 215.44,
+          "end": 224.52,
+          "subs": {
+            "vi": "nó giúp anh ấy mở rộng tầm nhìn và nói chuyện với mọi người trên khắp thế giới, và anh ấy đã trò chuyện với một đồng nghiệp, người kể rất nhiều chuyện về ngôi làng của mình."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-33",
+          "text": "Question three: why does the man think learning a language is harder for adults?",
+          "start": 225.3,
+          "end": 230.11,
+          "subs": {
+            "vi": "Câu hỏi ba: vì sao người đàn ông nghĩ học ngoại ngữ khó hơn với người lớn?"
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-34",
+          "text": "adults don't have much time because they have family and work, and they are often tired after earning money to cover their expenses.",
+          "start": 232.15,
+          "end": 239.74,
+          "subs": {
+            "vi": "người lớn không có nhiều thời gian vì họ có gia đình và công việc, và họ thường mệt sau khi kiếm tiền để trang trải chi phí."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-35",
+          "text": "Question four: what does the man do on his way to work, and how does it make him feel?",
+          "start": 240.52,
+          "end": 245.55,
+          "subs": {
+            "vi": "Câu hỏi bốn: người đàn ông làm gì trên đường đi làm, và điều đó khiến anh ấy cảm thấy thế nào?"
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-36",
+          "text": "he listens to English podcasts, and he is happier just learning something new during his commute.",
+          "start": 247.58,
+          "end": 253.16,
+          "subs": {
+            "vi": "anh ấy nghe podcast tiếng Anh, và anh ấy vui hơn khi chỉ học được điều gì đó mới trong lúc đi làm."
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-37",
+          "text": "Question five: why does the man think listening is better, and what is his go-to way to learn?",
+          "start": 253.94,
+          "end": 259.64,
+          "subs": {
+            "vi": "Câu hỏi năm: vì sao người đàn ông nghĩ nghe tốt hơn, và cách học quen thuộc của anh ấy là gì?"
+          }
+        },
+        {
+          "id": "lubi-1-3-study-and-learning-q-and-a-38",
+          "text": "it is the core skill for real-life communication and he can do it anywhere, and listening is his go-to way to learn.",
+          "start": 261.67,
+          "end": 268.71,
+          "subs": {
+            "vi": "nó là kỹ năng cốt lõi của giao tiếp thực tế và anh ấy có thể nghe ở bất cứ đâu, và nghe là cách học quen thuộc của anh ấy."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "REDO SELF",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "LUBI 1",
+      "vocab": [
+        {
+          "word": "study abroad",
+          "meaning": "du học",
+          "ipa": "/ˈstʌd.i əˈbrɔːd/",
+          "example": "Many people want to study abroad."
+        },
+        {
+          "word": "career opportunities",
+          "meaning": "cơ hội nghề nghiệp",
+          "ipa": "/kəˈrɪr ˌɑː.pɚˈtuː.nə.t̬iz/",
+          "example": "Studying abroad gives me more career opportunities."
+        },
+        {
+          "word": "hands-on experience",
+          "meaning": "kinh nghiệm thực tế",
+          "ipa": "/ˌhændz ˈɑːn ɪkˈspɪr.i.əns/",
+          "example": "Students get hands-on experience in a laboratory."
+        },
+        {
+          "word": "invest in",
+          "meaning": "đầu tư vào",
+          "ipa": "/ɪnˈvest ɪn/",
+          "example": "The government invests a lot in education."
+        },
+        {
+          "word": "laboratory",
+          "meaning": "phòng thí nghiệm",
+          "ipa": "/ˈlæb.rə.tɔːr.i/",
+          "example": "I do a lot of work in the laboratory."
+        },
+        {
+          "word": "broaden my horizons",
+          "meaning": "mở rộng tầm nhìn",
+          "ipa": "/ˈbrɑː.dən maɪ həˈraɪ.zənz/",
+          "example": "English helps me broaden my horizons."
+        },
+        {
+          "word": "strengthen",
+          "meaning": "làm vững mạnh hơn, củng cố",
+          "ipa": "/ˈstreŋ.θən/",
+          "example": "It strengthens our friendship."
+        },
+        {
+          "word": "full-time",
+          "meaning": "toàn thời gian",
+          "ipa": "/ˌfʊl ˈtaɪm/",
+          "example": "Many adults work full-time."
+        },
+        {
+          "word": "discipline",
+          "meaning": "kỷ luật, sự tự giác",
+          "ipa": "/ˈdɪs.ə.plɪn/",
+          "example": "Adults need a lot more discipline."
+        },
+        {
+          "word": "imitate",
+          "meaning": "bắt chước",
+          "ipa": "/ˈɪm.ə.teɪt/",
+          "example": "Children can imitate easily."
+        },
+        {
+          "word": "cover expenses",
+          "meaning": "trang trải chi phí",
+          "ipa": "/ˈkʌv.ɚ ɪkˈspen.sɪz/",
+          "example": "Adults earn money to cover their expenses."
+        },
+        {
+          "word": "commute",
+          "meaning": "đi lại hằng ngày giữa nhà và chỗ làm",
+          "ipa": "/kəˈmjuːt/",
+          "example": "I listen to podcasts during my commute."
+        },
+        {
+          "word": "episode",
+          "meaning": "một tập (của podcast, phim)",
+          "ipa": "/ˈep.ə.soʊd/",
+          "example": "This morning I listened to an episode about health."
+        },
+        {
+          "word": "core skill",
+          "meaning": "kỹ năng cốt lõi",
+          "ipa": "/kɔːr skɪl/",
+          "example": "Listening is the core skill for communication."
+        },
+        {
+          "word": "The main reason ... is that ...",
+          "meaning": "lý do chính ... là ...",
+          "star": true,
+          "ipa": "/ðə meɪn ˈriː.zən ɪz ðæt/",
+          "example": "The main reason is that they want a better education."
+        },
+        {
+          "word": "For starters, ...",
+          "meaning": "trước hết, ...",
+          "star": true,
+          "ipa": "/fɚ ˈstɑːr.t̬ɚz/",
+          "example": "For starters, you can listen anywhere."
+        },
+        {
+          "word": "Plus, ...",
+          "meaning": "thêm nữa, ...",
+          "star": true,
+          "ipa": "/plʌs/",
+          "example": "Plus, the quality of education is higher."
+        },
+        {
+          "word": "I do think ..., but it depends on ...",
+          "meaning": "tôi thật sự nghĩ ..., nhưng còn tùy vào ...",
+          "star": true,
+          "ipa": "/aɪ duː θɪŋk bʌt ɪt dɪˈpen.dz ɑːn/",
+          "example": "I do think it's a good choice, but it depends on your goals."
+        },
+        {
+          "word": "I'm finding that ...",
+          "meaning": "tôi nhận thấy rằng ...",
+          "star": true,
+          "ipa": "/aɪm ˈfaɪn.dɪŋ ðæt/",
+          "example": "I'm finding that English helps me communicate."
+        },
+        {
+          "word": "have a chat with ...",
+          "meaning": "trò chuyện với ...",
+          "star": true,
+          "ipa": "/hæv ə tʃæt wɪð/",
+          "example": "I had a chat with a colleague from India."
+        },
+        {
+          "word": "from all over the world",
+          "meaning": "từ khắp nơi trên thế giới",
+          "star": true,
+          "ipa": "/frʌm ɔːl ˈoʊ.vɚ ðə wɝːld/",
+          "example": "I talk with people from all over the world."
+        },
+        {
+          "word": "On the other hand, ...",
+          "meaning": "mặt khác, ...",
+          "star": true,
+          "ipa": "/ɑːn ði ˈʌð.ɚ hænd/",
+          "example": "On the other hand, children can imitate easily."
+        },
+        {
+          "word": "on the go",
+          "meaning": "khi đang di chuyển, đang bận rộn",
+          "star": true,
+          "ipa": "/ɑːn ðə ɡoʊ/",
+          "example": "You can listen on the go."
+        },
+        {
+          "word": "More often than not, ...",
+          "meaning": "thường thì, ...",
+          "star": true,
+          "ipa": "/mɔːr ˈɔː.fən ðæn nɑːt/",
+          "example": "More often than not, I just turn on a podcast."
+        },
+        {
+          "word": "my go-to way to ...",
+          "meaning": "cách quen thuộc, cách tôi hay dùng nhất để ...",
+          "star": true,
+          "ipa": "/maɪ ˈɡoʊ.tuː weɪ tuː/",
+          "example": "Listening is my go-to way to learn."
+        }
+      ]
+    },
+    {
+      "id": "lubi-1-4-daily-habits-q-and-a",
+      "kind": "static",
+      "title": "Lubi 1.4 - Daily Habits Q and A",
+      "langId": "en",
+      "createdAt": 1797856571207,
+      "audioUrl": "lessons/voa/lubi-1-4-daily-habits-q-and-a.mp3",
+      "duration": 235.776,
+      "sentences": [
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-1",
+          "text": "What do you usually do during your lunch break?",
+          "start": 0.0,
+          "end": 2.57,
+          "subs": {
+            "vi": "Bạn thường làm gì trong giờ nghỉ trưa?"
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-2",
+          "text": "Well, usually during my lunch break, I have lunch with my friends.",
+          "start": 4.61,
+          "end": 8.29,
+          "subs": {
+            "vi": "Ừm, thường thì trong giờ nghỉ trưa, tôi ăn trưa với bạn bè."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-3",
+          "text": "Most of the time, I have lunch on time, but then sometimes, when I have a lot of work, I end up having lunch late.",
+          "start": 10.32,
+          "end": 16.67,
+          "subs": {
+            "vi": "Phần lớn thời gian, tôi ăn trưa đúng giờ, nhưng đôi khi, khi có nhiều việc, tôi rốt cuộc ăn trưa muộn."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-4",
+          "text": "I try to take a short walk after lunch, but it doesn't always work.",
+          "start": 18.7,
+          "end": 22.55,
+          "subs": {
+            "vi": "Tôi cố đi bộ một đoạn ngắn sau bữa trưa, nhưng không phải lúc nào cũng được."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-5",
+          "text": "It helps me stay awake for the rest of the afternoon.",
+          "start": 24.58,
+          "end": 27.71,
+          "subs": {
+            "vi": "Nó giúp tôi tỉnh táo suốt phần còn lại của buổi chiều."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-6",
+          "text": "Do you think people should take regular breaks during work?",
+          "start": 28.49,
+          "end": 31.74,
+          "subs": {
+            "vi": "Bạn có nghĩ mọi người nên nghỉ giải lao đều đặn trong giờ làm việc không?"
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-7",
+          "text": "I think people should take regular breaks during work, because it helps them reduce stress and relax after long hours.",
+          "start": 33.77,
+          "end": 40.38,
+          "subs": {
+            "vi": "Tôi nghĩ mọi người nên nghỉ giải lao đều đặn trong lúc làm việc, vì nó giúp họ giảm căng thẳng và thư giãn sau nhiều giờ làm việc."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-8",
+          "text": "More often than not, people feel tired and overwhelmed during a long meeting or a heavy workload.",
+          "start": 42.42,
+          "end": 47.82,
+          "subs": {
+            "vi": "Thường thì, mọi người cảm thấy mệt và quá tải trong một cuộc họp dài hoặc khi khối lượng công việc nặng."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-9",
+          "text": "Working too long without a break can be a real problem, because it can affect their health in the long run.",
+          "start": 49.86,
+          "end": 55.17,
+          "subs": {
+            "vi": "Làm việc quá lâu mà không nghỉ có thể là một vấn đề lớn, vì về lâu dài nó có thể ảnh hưởng đến sức khỏe."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-10",
+          "text": "I do think people should take a short break when they need one, but it depends on their situation and preferences.",
+          "start": 57.2,
+          "end": 63.33,
+          "subs": {
+            "vi": "Tôi thật sự nghĩ mọi người nên nghỉ một chút khi cần, nhưng còn tùy vào hoàn cảnh và sở thích của mỗi người."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-11",
+          "text": "Do you like shopping?",
+          "start": 64.12,
+          "end": 65.64,
+          "subs": {
+            "vi": "Bạn có thích đi mua sắm không?"
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-12",
+          "text": "I guess the good thing about shopping is that it helps me relax and reduce stress.",
+          "start": 67.67,
+          "end": 72.07,
+          "subs": {
+            "vi": "Tôi nghĩ điều tốt ở việc mua sắm là nó giúp tôi thư giãn và giảm căng thẳng."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-13",
+          "text": "For example, last time I went shopping with my wife to stock up on groceries for the week.",
+          "start": 74.1,
+          "end": 79.13,
+          "subs": {
+            "vi": "Ví dụ, lần trước tôi đi mua sắm với vợ để mua dự trữ thực phẩm cho cả tuần."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-14",
+          "text": "Let's just say we had a great time, and it was a nice chance to spend quality time together.",
+          "start": 81.16,
+          "end": 86.04,
+          "subs": {
+            "vi": "Cứ cho là chúng tôi đã có một khoảng thời gian tuyệt vời, và đó là một dịp tốt để dành thời gian chất lượng bên nhau."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-15",
+          "text": "I'm happier just walking around the store with her.",
+          "start": 88.07,
+          "end": 91.03,
+          "subs": {
+            "vi": "Tôi vui hơn khi chỉ đi dạo trong cửa hàng cùng cô ấy."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-16",
+          "text": "Do you think online shopping will replace shopping in stores?",
+          "start": 91.82,
+          "end": 95.38,
+          "subs": {
+            "vi": "Bạn có nghĩ mua sắm online sẽ thay thế việc mua sắm ở cửa hàng không?"
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-17",
+          "text": "I don't think online shopping will replace shopping in stores, because stores let people see and try things in person, which websites can't offer.",
+          "start": 97.41,
+          "end": 105.39,
+          "subs": {
+            "vi": "Tôi không nghĩ mua sắm online sẽ thay thế mua sắm ở cửa hàng, vì cửa hàng cho phép mọi người tận mắt xem và thử đồ, điều mà website không làm được."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-18",
+          "text": "Compared to stores, it seems like online shopping is more convenient, and it helps people save time and compare more options before buying something.",
+          "start": 107.42,
+          "end": 116.0,
+          "subs": {
+            "vi": "So với cửa hàng, có vẻ như mua sắm online tiện hơn, và nó giúp mọi người tiết kiệm thời gian và so sánh nhiều lựa chọn hơn trước khi mua."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-19",
+          "text": "On the other hand, when you shop in stores, you can see things in person, try them on, and check the quality.",
+          "start": 118.03,
+          "end": 123.73,
+          "subs": {
+            "vi": "Mặt khác, khi mua ở cửa hàng, bạn có thể tận mắt xem, thử đồ và kiểm tra chất lượng."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-20",
+          "text": "By and large, I think a mix of both is the way to go, but it depends on each person's preferences.",
+          "start": 125.76,
+          "end": 131.65,
+          "subs": {
+            "vi": "Nhìn chung, tôi nghĩ kết hợp cả hai là lựa chọn đúng đắn, nhưng còn tùy vào sở thích của mỗi người."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-21",
+          "text": "Do you prefer spending time with friends or with family?",
+          "start": 132.43,
+          "end": 135.63,
+          "subs": {
+            "vi": "Bạn thích dành thời gian với bạn bè hay với gia đình hơn?"
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-22",
+          "text": "Well, I'd say I prefer spending time with my family.",
+          "start": 137.67,
+          "end": 140.91,
+          "subs": {
+            "vi": "Ừm, tôi nghĩ tôi thích dành thời gian với gia đình hơn."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-23",
+          "text": "The main reason is that it helps me relieve stress and feel close to them.",
+          "start": 142.95,
+          "end": 146.89,
+          "subs": {
+            "vi": "Lý do chính là nó giúp tôi giảm căng thẳng và cảm thấy gần gũi với họ."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-24",
+          "text": "For example, last night, after a long, busy day, I had dinner with my family, and we shared stories and had a chat.",
+          "start": 148.93,
+          "end": 155.41,
+          "subs": {
+            "vi": "Ví dụ, tối qua, sau một ngày dài bận rộn, tôi ăn tối cùng gia đình, và chúng tôi kể chuyện cho nhau nghe và trò chuyện."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-25",
+          "text": "It was such a cozy atmosphere at home.",
+          "start": 157.45,
+          "end": 160.12,
+          "subs": {
+            "vi": "Đó là một bầu không khí ấm cúng làm sao ở nhà."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-26",
+          "text": "Now a quick review.",
+          "start": 162.15,
+          "end": 163.91,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-27",
+          "text": "Question one: what does the man usually do during his lunch break, and what happens when he has a lot of work?",
+          "start": 164.7,
+          "end": 171.02,
+          "subs": {
+            "vi": "Câu hỏi một: người đàn ông thường làm gì trong giờ nghỉ trưa, và chuyện gì xảy ra khi anh ấy có nhiều việc?"
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-28",
+          "text": "he has lunch with his friends, and when he has a lot of work, he ends up having lunch late.",
+          "start": 173.05,
+          "end": 177.55,
+          "subs": {
+            "vi": "anh ấy ăn trưa với bạn bè, và khi có nhiều việc, anh ấy rốt cuộc ăn trưa muộn."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-29",
+          "text": "Question two: why does the man think people should take regular breaks, and what can happen without them?",
+          "start": 178.33,
+          "end": 184.44,
+          "subs": {
+            "vi": "Câu hỏi hai: vì sao người đàn ông nghĩ mọi người nên nghỉ giải lao đều đặn, và chuyện gì có thể xảy ra nếu không nghỉ?"
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-30",
+          "text": "it helps people reduce stress and relax, and working too long without a break can affect their health in the long run.",
+          "start": 186.47,
+          "end": 192.72,
+          "subs": {
+            "vi": "nó giúp mọi người giảm căng thẳng và thư giãn, và làm việc quá lâu mà không nghỉ có thể ảnh hưởng đến sức khỏe về lâu dài."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-31",
+          "text": "Question three: what did the man and his wife do last time they went shopping, and how does he feel about it?",
+          "start": 193.5,
+          "end": 199.56,
+          "subs": {
+            "vi": "Câu hỏi ba: lần trước người đàn ông và vợ đi mua sắm đã làm gì, và anh ấy cảm thấy thế nào?"
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-32",
+          "text": "they stocked up on groceries for the week, and he is happier just walking around the store with her.",
+          "start": 201.59,
+          "end": 206.81,
+          "subs": {
+            "vi": "họ mua dự trữ thực phẩm cho cả tuần, và anh ấy vui hơn khi chỉ đi dạo trong cửa hàng cùng cô ấy."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-33",
+          "text": "Question four: why does the man think online shopping will not replace stores, and what does he think is the way to go?",
+          "start": 207.59,
+          "end": 214.66,
+          "subs": {
+            "vi": "Câu hỏi bốn: vì sao người đàn ông nghĩ mua sắm online sẽ không thay thế cửa hàng, và anh ấy nghĩ đâu là lựa chọn đúng đắn?"
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-34",
+          "text": "stores let people see and try things in person, and he thinks a mix of both is the way to go.",
+          "start": 216.69,
+          "end": 222.05,
+          "subs": {
+            "vi": "cửa hàng cho phép mọi người tận mắt xem và thử đồ, và anh ấy nghĩ kết hợp cả hai là lựa chọn đúng đắn."
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-35",
+          "text": "Question five: who does the man prefer spending time with, and what did he do last night?",
+          "start": 222.84,
+          "end": 228.05,
+          "subs": {
+            "vi": "Câu hỏi năm: người đàn ông thích dành thời gian với ai hơn, và tối qua anh ấy đã làm gì?"
+          }
+        },
+        {
+          "id": "lubi-1-4-daily-habits-q-and-a-36",
+          "text": "he prefers his family, and last night he had dinner with them, shared stories and had a chat.",
+          "start": 230.09,
+          "end": 234.99,
+          "subs": {
+            "vi": "anh ấy thích ở bên gia đình hơn, và tối qua anh ấy ăn tối cùng họ, kể chuyện và trò chuyện."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "REDO SELF",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "LUBI 1",
+      "vocab": [
+        {
+          "word": "lunch break",
+          "meaning": "giờ nghỉ trưa",
+          "ipa": "/lʌntʃ breɪk/",
+          "example": "I have lunch with my friends during my lunch break."
+        },
+        {
+          "word": "on time",
+          "meaning": "đúng giờ",
+          "ipa": "/ɑːn taɪm/",
+          "example": "Most of the time, I have lunch on time."
+        },
+        {
+          "word": "stay awake",
+          "meaning": "giữ cho tỉnh táo",
+          "ipa": "/steɪ əˈweɪk/",
+          "example": "A short walk helps me stay awake."
+        },
+        {
+          "word": "overwhelmed",
+          "meaning": "quá tải, choáng ngợp",
+          "ipa": "/ˌoʊ.vɚˈwelmd/",
+          "example": "People feel tired and overwhelmed."
+        },
+        {
+          "word": "heavy workload",
+          "meaning": "khối lượng công việc nặng",
+          "ipa": "/ˌhev.i ˈwɝːk.loʊd/",
+          "example": "A heavy workload can be stressful."
+        },
+        {
+          "word": "in the long run",
+          "meaning": "về lâu dài",
+          "ipa": "/ɪn ðə lɔːŋ rʌn/",
+          "example": "It can affect their health in the long run."
+        },
+        {
+          "word": "groceries",
+          "meaning": "thực phẩm, đồ tạp hóa",
+          "ipa": "/ˈɡroʊ.sɚ.iz/",
+          "example": "We stock up on groceries for the week."
+        },
+        {
+          "word": "replace",
+          "meaning": "thay thế",
+          "ipa": "/rɪˈpleɪs/",
+          "example": "Online shopping will not replace stores."
+        },
+        {
+          "word": "in person",
+          "meaning": "trực tiếp, tận mắt",
+          "ipa": "/ɪn ˈpɝː.sən/",
+          "example": "You can see things in person in a store."
+        },
+        {
+          "word": "try on",
+          "meaning": "thử (quần áo, giày)",
+          "ipa": "/traɪ ɑːn/",
+          "example": "You can try them on before you buy."
+        },
+        {
+          "word": "relieve stress",
+          "meaning": "giải tỏa căng thẳng",
+          "ipa": "/rɪˈliːv stres/",
+          "example": "Time with family helps me relieve stress."
+        },
+        {
+          "word": "cozy",
+          "meaning": "ấm cúng, dễ chịu",
+          "ipa": "/ˈkoʊ.zi/",
+          "example": "It was such a cozy atmosphere at home."
+        },
+        {
+          "word": "I'd say ...",
+          "meaning": "tôi nghĩ là ...",
+          "star": true,
+          "ipa": "/aɪd seɪ/",
+          "example": "Well, I'd say I prefer my family."
+        },
+        {
+          "word": "end up having ...",
+          "meaning": "rốt cuộc là ...",
+          "star": true,
+          "ipa": "/end ʌp ˈhæv.ɪŋ/",
+          "example": "I end up having lunch late."
+        },
+        {
+          "word": "I try to ..., but it doesn't always work",
+          "meaning": "tôi cố ..., nhưng không phải lúc nào cũng được",
+          "star": true,
+          "ipa": "/aɪ traɪ tuː bʌt ɪt ˈdʌz.ənt ˈɔːl.weɪz wɝːk/",
+          "example": "I try to take a short walk, but it doesn't always work."
+        },
+        {
+          "word": "More often than not, ...",
+          "meaning": "thường thì, ...",
+          "star": true,
+          "ipa": "/mɔːr ˈɔː.fən ðæn nɑːt/",
+          "example": "More often than not, people feel tired."
+        },
+        {
+          "word": "stock up on ...",
+          "meaning": "mua dự trữ ...",
+          "star": true,
+          "ipa": "/stɑːk ʌp ɑːn/",
+          "example": "We stock up on groceries every week."
+        },
+        {
+          "word": "Let's just say, ...",
+          "meaning": "cứ cho là ..., nói vậy cho gọn là ...",
+          "star": true,
+          "ipa": "/lets dʒʌst seɪ/",
+          "example": "Let's just say we had a great time."
+        },
+        {
+          "word": "a mix of both is the way to go",
+          "meaning": "kết hợp cả hai là lựa chọn đúng đắn",
+          "star": true,
+          "ipa": "/ə mɪks əv boʊθ ɪz ðə weɪ tuː ɡoʊ/",
+          "example": "By and large, a mix of both is the way to go."
+        },
+        {
+          "word": "feel close to ...",
+          "meaning": "cảm thấy gần gũi với ...",
+          "star": true,
+          "ipa": "/fiːl kloʊs tuː/",
+          "example": "It helps me feel close to my family."
+        }
+      ]
+    },
+    {
+      "id": "lubi-1-5-technology-and-reading-q-and-a",
+      "kind": "static",
+      "title": "Lubi 1.5 - Technology and Reading Q and A",
+      "langId": "en",
+      "createdAt": 1797856803540,
+      "audioUrl": "lessons/voa/lubi-1-5-technology-and-reading-q-and-a.mp3",
+      "duration": 262.536,
+      "sentences": [
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-1",
+          "text": "Do you think technology brings people closer together or makes them more distant?",
+          "start": 0.0,
+          "end": 4.66,
+          "subs": {
+            "vi": "Bạn có nghĩ công nghệ đưa mọi người lại gần nhau hơn hay khiến họ xa cách hơn không?"
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-2",
+          "text": "I think technology brings people closer together, because it helps them stay in touch, even from a distance.",
+          "start": 6.7,
+          "end": 12.92,
+          "subs": {
+            "vi": "Tôi nghĩ công nghệ đưa mọi người lại gần nhau hơn, vì nó giúp họ giữ liên lạc, kể cả khi ở xa."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-3",
+          "text": "More often than not, people use messaging apps to make video calls with family and friends who live far away.",
+          "start": 14.95,
+          "end": 21.54,
+          "subs": {
+            "vi": "Thường thì, mọi người dùng ứng dụng nhắn tin để gọi video với gia đình và bạn bè sống ở xa."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-4",
+          "text": "Compared to face-to-face communication, it seems like video calls are more convenient and save a lot of time.",
+          "start": 23.57,
+          "end": 30.3,
+          "subs": {
+            "vi": "So với giao tiếp trực tiếp, có vẻ như gọi video tiện hơn và tiết kiệm rất nhiều thời gian."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-5",
+          "text": "On the other hand, people can feel more distant when they stare at their phones instead of talking.",
+          "start": 32.33,
+          "end": 37.81,
+          "subs": {
+            "vi": "Mặt khác, mọi người có thể cảm thấy xa cách hơn khi cứ nhìn chằm chằm vào điện thoại thay vì nói chuyện."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-6",
+          "text": "The bottom line is, technology is useful, but we shouldn't let it replace real conversations.",
+          "start": 39.85,
+          "end": 45.35,
+          "subs": {
+            "vi": "Điều cốt lõi là, công nghệ rất hữu ích, nhưng chúng ta không nên để nó thay thế những cuộc trò chuyện thật."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-7",
+          "text": "How often do you use your phone every day?",
+          "start": 46.14,
+          "end": 48.88,
+          "subs": {
+            "vi": "Bạn dùng điện thoại thường xuyên đến mức nào mỗi ngày?"
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-8",
+          "text": "Well, I'd say I use my phone throughout the day, mostly for messages and English podcasts.",
+          "start": 50.91,
+          "end": 56.34,
+          "subs": {
+            "vi": "Ừm, tôi nghĩ tôi dùng điện thoại suốt cả ngày, chủ yếu để nhắn tin và nghe podcast tiếng Anh."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-9",
+          "text": "I find it difficult to be without my phone, but sometimes, when I need a peaceful atmosphere to read a book, I put it in another room.",
+          "start": 58.38,
+          "end": 65.85,
+          "subs": {
+            "vi": "Tôi thấy khó mà không có điện thoại bên mình, nhưng đôi khi, khi cần một không gian yên tĩnh để đọc sách, tôi để nó ở phòng khác."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-10",
+          "text": "All I really do is use it in a smart way, like listening to English podcasts on my way to work.",
+          "start": 67.88,
+          "end": 73.99,
+          "subs": {
+            "vi": "Việc duy nhất tôi thực sự làm là dùng nó một cách thông minh, như nghe podcast tiếng Anh trên đường đi làm."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-11",
+          "text": "Do you think children should have smartphones?",
+          "start": 74.77,
+          "end": 77.42,
+          "subs": {
+            "vi": "Bạn có nghĩ trẻ em nên có điện thoại thông minh không?"
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-12",
+          "text": "I don't think children should have smartphones, because they often can't manage their time well when they use them.",
+          "start": 79.45,
+          "end": 85.32,
+          "subs": {
+            "vi": "Tôi không nghĩ trẻ em nên có điện thoại thông minh, vì chúng thường không quản lý được thời gian khi dùng."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-13",
+          "text": "For starters, children should focus on their studies and read paper books, because smartphones can easily distract them.",
+          "start": 87.35,
+          "end": 94.39,
+          "subs": {
+            "vi": "Trước hết, trẻ em nên tập trung vào việc học và đọc sách giấy, vì điện thoại dễ làm chúng xao nhãng."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-14",
+          "text": "Spending too much time on a phone can be a real problem for kids, because it can hurt their sleep and their grades.",
+          "start": 96.43,
+          "end": 102.74,
+          "subs": {
+            "vi": "Dành quá nhiều thời gian cho điện thoại có thể là vấn đề lớn với trẻ, vì nó có thể ảnh hưởng đến giấc ngủ và điểm số."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-15",
+          "text": "On the other hand, a phone can help children contact their parents in an emergency.",
+          "start": 104.78,
+          "end": 109.78,
+          "subs": {
+            "vi": "Mặt khác, điện thoại có thể giúp trẻ liên lạc với bố mẹ trong trường hợp khẩn cấp."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-16",
+          "text": "By and large, limiting screen time is the way to go.",
+          "start": 111.81,
+          "end": 115.64,
+          "subs": {
+            "vi": "Nhìn chung, hạn chế thời gian dùng màn hình là lựa chọn đúng đắn."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-17",
+          "text": "Do you often read books?",
+          "start": 116.42,
+          "end": 118.32,
+          "subs": {
+            "vi": "Bạn có thường đọc sách không?"
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-18",
+          "text": "Well, I'd say I don't often read books, but sometimes I go to a bookstore on the weekend.",
+          "start": 120.36,
+          "end": 125.52,
+          "subs": {
+            "vi": "Ừm, tôi nghĩ tôi không hay đọc sách, nhưng đôi khi tôi đến hiệu sách vào cuối tuần."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-19",
+          "text": "Most of the time, I'm busy with work and housework, but then sometimes I spend a lot of time reading some of my favorite books.",
+          "start": 127.56,
+          "end": 134.91,
+          "subs": {
+            "vi": "Phần lớn thời gian, tôi bận công việc và việc nhà, nhưng đôi khi tôi dành nhiều thời gian đọc vài cuốn sách yêu thích."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-20",
+          "text": "I'm happier just reading a good story or learning something new.",
+          "start": 136.95,
+          "end": 140.74,
+          "subs": {
+            "vi": "Tôi vui hơn khi chỉ đọc một câu chuyện hay hoặc học điều gì đó mới."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-21",
+          "text": "Do you think reading books will become less popular in the future?",
+          "start": 141.53,
+          "end": 144.99,
+          "subs": {
+            "vi": "Bạn có nghĩ việc đọc sách sẽ ít phổ biến hơn trong tương lai không?"
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-22",
+          "text": "I don't think reading books will become less popular in the future, because reading forces you to focus on the information.",
+          "start": 147.03,
+          "end": 154.04,
+          "subs": {
+            "vi": "Tôi không nghĩ việc đọc sách sẽ ít phổ biến hơn trong tương lai, vì đọc sách buộc bạn tập trung vào thông tin."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-23",
+          "text": "More often than not, people enjoy the feel and smell of a real book, and some even like to collect rare books.",
+          "start": 156.08,
+          "end": 162.61,
+          "subs": {
+            "vi": "Thường thì, mọi người thích cảm giác và mùi của một cuốn sách thật, và có người còn thích sưu tầm sách hiếm."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-24",
+          "text": "Compared to reading on a screen, it seems like paper books are easier to focus on, because you don't get distracted by notifications.",
+          "start": 164.65,
+          "end": 172.36,
+          "subs": {
+            "vi": "So với đọc trên màn hình, có vẻ như sách giấy dễ tập trung hơn, vì bạn không bị thông báo làm xao nhãng."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-25",
+          "text": "I do think some people will read less, but it depends on their age and habits.",
+          "start": 174.39,
+          "end": 179.03,
+          "subs": {
+            "vi": "Tôi thật sự nghĩ một số người sẽ đọc ít đi, nhưng còn tùy vào độ tuổi và thói quen của họ."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-26",
+          "text": "Now a quick review.",
+          "start": 181.07,
+          "end": 183.02,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-27",
+          "text": "Question one: why does the man think technology brings people closer together, and what is the other side?",
+          "start": 183.8,
+          "end": 190.0,
+          "subs": {
+            "vi": "Câu hỏi một: vì sao người đàn ông nghĩ công nghệ đưa mọi người lại gần nhau hơn, và mặt còn lại là gì?"
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-28",
+          "text": "it helps people stay in touch even from a distance, but people can feel more distant when they stare at their phones instead of talking.",
+          "start": 192.04,
+          "end": 199.65,
+          "subs": {
+            "vi": "nó giúp mọi người giữ liên lạc kể cả khi ở xa, nhưng mọi người có thể cảm thấy xa cách hơn khi cứ nhìn chằm chằm vào điện thoại thay vì nói chuyện."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-29",
+          "text": "Question two: how does the man use his phone, and what does he do when he wants to read?",
+          "start": 200.44,
+          "end": 205.29,
+          "subs": {
+            "vi": "Câu hỏi hai: người đàn ông dùng điện thoại như thế nào, và anh ấy làm gì khi muốn đọc sách?"
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-30",
+          "text": "he uses it for messages and English podcasts, and he puts it in another room when he needs a peaceful atmosphere to read.",
+          "start": 207.33,
+          "end": 214.25,
+          "subs": {
+            "vi": "anh ấy dùng để nhắn tin và nghe podcast tiếng Anh, và để nó ở phòng khác khi cần một không gian yên tĩnh để đọc."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-31",
+          "text": "Question three: why does the man think children should not have smartphones, and what does he think is the way to go?",
+          "start": 215.03,
+          "end": 221.4,
+          "subs": {
+            "vi": "Câu hỏi ba: vì sao người đàn ông nghĩ trẻ em không nên có điện thoại thông minh, và anh ấy nghĩ đâu là lựa chọn đúng đắn?"
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-32",
+          "text": "smartphones can easily distract them and they often can't manage their time, and he thinks limiting screen time is the way to go.",
+          "start": 223.43,
+          "end": 230.98,
+          "subs": {
+            "vi": "điện thoại dễ làm chúng xao nhãng và chúng thường không quản lý được thời gian, và anh ấy nghĩ hạn chế thời gian dùng màn hình là lựa chọn đúng đắn."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-33",
+          "text": "Question four: how often does the man read books, and what makes him happier?",
+          "start": 231.76,
+          "end": 236.14,
+          "subs": {
+            "vi": "Câu hỏi bốn: người đàn ông có thường đọc sách không, và điều gì khiến anh ấy vui hơn?"
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-34",
+          "text": "he doesn't read often because he is busy with work and housework, but he is happier just reading a good story or learning something new.",
+          "start": 238.17,
+          "end": 245.45,
+          "subs": {
+            "vi": "anh ấy không hay đọc vì bận công việc và việc nhà, nhưng anh ấy vui hơn khi chỉ đọc một câu chuyện hay hoặc học điều gì đó mới."
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-35",
+          "text": "Question five: why does the man think reading books will not become less popular, and what do people enjoy about a real book?",
+          "start": 246.24,
+          "end": 253.64,
+          "subs": {
+            "vi": "Câu hỏi năm: vì sao người đàn ông nghĩ việc đọc sách sẽ không ít phổ biến hơn, và mọi người thích điều gì ở một cuốn sách thật?"
+          }
+        },
+        {
+          "id": "lubi-1-5-technology-and-reading-q-and-a-36",
+          "text": "reading forces you to focus on the information, and people enjoy the feel and smell of a real book.",
+          "start": 255.67,
+          "end": 261.75,
+          "subs": {
+            "vi": "đọc sách buộc bạn tập trung vào thông tin, và mọi người thích cảm giác và mùi của một cuốn sách thật."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "REDO SELF",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "LUBI 1",
+      "vocab": [
+        {
+          "word": "stay in touch",
+          "meaning": "giữ liên lạc",
+          "ipa": "/steɪ ɪn tʌtʃ/",
+          "example": "Technology helps people stay in touch."
+        },
+        {
+          "word": "from a distance",
+          "meaning": "từ xa, khi ở xa",
+          "ipa": "/frʌm ə ˈdɪs.təns/",
+          "example": "We can talk even from a distance."
+        },
+        {
+          "word": "video call",
+          "meaning": "cuộc gọi video",
+          "ipa": "/ˈvɪd.i.oʊ kɔːl/",
+          "example": "I make video calls with my family."
+        },
+        {
+          "word": "face-to-face",
+          "meaning": "trực tiếp, gặp mặt",
+          "ipa": "/ˌfeɪs tə ˈfeɪs/",
+          "example": "Face-to-face communication feels more personal."
+        },
+        {
+          "word": "stare at",
+          "meaning": "nhìn chằm chằm vào",
+          "ipa": "/ster æt/",
+          "example": "People stare at their phones all day."
+        },
+        {
+          "word": "throughout the day",
+          "meaning": "suốt cả ngày",
+          "ipa": "/θruːˈaʊt ðə deɪ/",
+          "example": "I use my phone throughout the day."
+        },
+        {
+          "word": "put away",
+          "meaning": "cất đi",
+          "ipa": "/pʊt əˈweɪ/",
+          "example": "I put my phone away when I read."
+        },
+        {
+          "word": "manage time",
+          "meaning": "quản lý thời gian",
+          "ipa": "/ˈmæn.ɪdʒ taɪm/",
+          "example": "Children often can't manage their time well."
+        },
+        {
+          "word": "distract",
+          "meaning": "làm xao nhãng",
+          "ipa": "/dɪˈstrækt/",
+          "example": "Smartphones can easily distract children."
+        },
+        {
+          "word": "paper books",
+          "meaning": "sách giấy",
+          "ipa": "/ˈpeɪ.pɚ bʊks/",
+          "example": "I prefer reading paper books."
+        },
+        {
+          "word": "screen time",
+          "meaning": "thời gian dùng màn hình",
+          "ipa": "/skriːn taɪm/",
+          "example": "Limiting screen time is the way to go."
+        },
+        {
+          "word": "in an emergency",
+          "meaning": "trong trường hợp khẩn cấp",
+          "ipa": "/ɪn ən ɪˈmɝː.dʒən.si/",
+          "example": "A phone helps in an emergency."
+        },
+        {
+          "word": "bookstore",
+          "meaning": "hiệu sách",
+          "ipa": "/ˈbʊk.stɔːr/",
+          "example": "I sometimes go to a bookstore on the weekend."
+        },
+        {
+          "word": "notifications",
+          "meaning": "thông báo (trên điện thoại)",
+          "ipa": "/ˌnoʊ.t̬ə.fɪˈkeɪ.ʃənz/",
+          "example": "Notifications can distract you."
+        },
+        {
+          "word": "I find it difficult to be without ...",
+          "meaning": "tôi thấy khó khi không có ...",
+          "star": true,
+          "ipa": "/aɪ faɪnd ɪt ˈdɪf.ɪ.kəlt tuː bi wɪˈðaʊt/",
+          "example": "I find it difficult to be without my phone."
+        },
+        {
+          "word": "All I really do is use ... in a smart way",
+          "meaning": "việc tôi thực sự làm là dùng ... một cách thông minh",
+          "star": true,
+          "ipa": "/ɔːl aɪ ˈriː.ə.li duː ɪz juːz ɪn ə smɑːrt weɪ/",
+          "example": "All I really do is use it in a smart way."
+        },
+        {
+          "word": "I don't think ... should ...",
+          "meaning": "tôi không nghĩ ... nên ...",
+          "star": true,
+          "ipa": "/aɪ doʊnt θɪŋk ʃʊd/",
+          "example": "I don't think children should have smartphones."
+        },
+        {
+          "word": "spend a lot of time ...ing",
+          "meaning": "dành nhiều thời gian làm gì",
+          "star": true,
+          "ipa": "/spend ə lɑːt əv taɪm/",
+          "example": "I spend a lot of time reading."
+        },
+        {
+          "word": "... forces you to focus",
+          "meaning": "... buộc bạn phải tập trung",
+          "star": true,
+          "ipa": "/ˈfɔːr.sɪz juː tuː ˈfoʊ.kəs/",
+          "example": "Reading forces you to focus."
+        },
+        {
+          "word": "get distracted",
+          "meaning": "bị xao nhãng",
+          "star": true,
+          "ipa": "/ɡet dɪˈstræk.tɪd/",
+          "example": "You don't get distracted by notifications."
+        }
+      ]
+    }
+  ]
+}

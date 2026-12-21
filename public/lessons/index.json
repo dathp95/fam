@@ -50,7 +50,8 @@
       "lock": {
         "salt": "d83bd8fab8271b84",
         "hash": "0e8743b578d2687198128c05970e5b258d1614ea531452ec99b250d4af7b5966"
-      }
+      },
+      "hidden": true
     },
     {
       "name": "Redo 1",
@@ -74,6 +75,28 @@
       "lock": {
         "salt": "d9a344c0b08fda19",
         "hash": "1d9d7e330e4ab5f176b0bb00793298d49ea536b0bf43f6d457d40abd516e8d17"
+      }
+    },
+    {
+      "name": "LUBI 1",
+      "file": "lubi-1.json",
+      "lock": {
+        "salt": "8ac3d6687ddd57f8",
+        "hash": "a3a95e228af08048a4ba34a1843c485b10b43549612f4ff17503933850ee331b"
+      }
+    },
+    {
+      "name": "LUBI 2",
+      "lock": {
+        "salt": "3d4e193c6582fddd",
+        "hash": "13ca59a3dd9cf72c0ed1c0adc316bcefca71f47048539161b8a7ec96f4085515"
+      }
+    },
+    {
+      "name": "LUBI 3",
+      "lock": {
+        "salt": "c5d288548d1856bc",
+        "hash": "20e34fea6079fd7f8b6e1e9ad65a874d5dd9f8ee0079ade54bf8330a9fc20a33"
       }
     }
   ]
