@@ -52,10 +52,9 @@ describe('shipped catalogs', () => {
     expect(Object.keys(import.meta.glob('../../public/pictures/*'))).toEqual([])
   })
 
-  it('keeps the existing lesson (and its order) and ignores its legacy seriesId', () => {
-    const lesson = catalog.lessons.find((l) => l.id === 'voa-l01-welcome')
-    expect(lesson).toBeDefined()
-    expect(lesson && 'seriesId' in lesson).toBe(false)
-    expect(lesson?.order).toBe(1)
+  it('ignores the legacy seriesId of every lesson', () => {
+    // The lesson this test used to name (voa-l01-welcome) is no longer shipped, so it checks them all.
+    expect(catalog.lessons.length).toBeGreaterThan(0)
+    expect(catalog.lessons.filter((l) => 'seriesId' in l)).toEqual([])
   })
 })

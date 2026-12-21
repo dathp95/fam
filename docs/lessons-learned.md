@@ -648,3 +648,13 @@ Cách làm và các bẫy gặp phải:
 - Đã mô phỏng trên Chrome (dev và bản build có service worker), bấm nút và phím Space ngẫu nhiên hàng trăm lần: giữa câu, sát cuối câu, trong lúc chờ nói theo, hệ số shadow 1.0 / 1.2 / 1.3 / 2.5, danh sách và bài lẻ, lặp 1 bài, chế độ F / A / M, bật nhạc nền, dừng 3 / 25 / 30 / 90 giây rồi phát. Không lần nào bị kẹt: bấm phát luôn chạy tiếp hoặc vào pha chờ nói theo.
 - Chưa sửa code, vì chưa có nguyên nhân thật. Không đoán rồi sửa: cần các bước chính xác (bài nào, đang ở pha nào, trình duyệt nào, có bật nhạc / lặp bài / F-A-M không).
 - Điểm cần lưu ý khi tái hiện: trong pha chờ nói theo, âm thanh đang tạm dừng nên nút hiện "Phát"; bấm nó là "sang câu tiếp" chứ không phải "tiếp tục". Nếu muốn dừng hẳn trong pha chờ thì hiện chưa có cách.
+
+## Redo 1: lời và âm thanh lệch nhau do bộ nhớ đệm giữ mp3 cũ (2026-12-21)
+
+- Báo cáo: vài bài Redo 1 nghe không khớp lời, nghi do xóa file rồi nạp lại.
+- Đã kiểm tra bằng Whisper (small.en) cả 34 bài Redo 1: độ khớp chữ - tiếng 93-100% (không bài nào lời khác hẳn audio), thời lượng JSON = thời lượng file mp3 ở cả 34 bài, và đo năng lượng âm thanh thì mốc câu trong JSON đúng chỗ có tiếng (Whisper chỉ lệch ở các quãng lặng, không phải lỗi dữ liệu). Tức là DỮ LIỆU TRONG REPO ĐỀU KHỚP.
+- Nguyên nhân thật: commit "REDO 1 - c2" thay 52 file mp3 CÙNG TÊN. Service worker giữ audio theo URL, "cache first" và không bao giờ hỏi lại, trong khi file JSON thì "stale-while-revalidate" (cập nhật). Máy đã nghe/tải bài trước đó sẽ phát mp3 CŨ với lời và mốc thời gian MỚI.
+- Cách sửa: `lessonAudioUrl()` (catalog.ts) thêm `?v=<createdAt>-<thời lượng>` vào URL audio của bài; bài làm lại có createdAt/thời lượng khác nên thành URL mới, cache cũ không còn dính. App, Home (tải offline, trạng thái đã tải) và Listen đều dùng hàm này. `CACHE_VERSION` của sw.js lên 4 để xóa cache audio cũ (bài đã tải offline phải tải lại một lần).
+- Đã kiểm trên bản build: audio phát được và lưu trong cache `fam-media-v4` với URL có `?v=`.
+- Bài học: file nội dung đổi mà giữ nguyên tên thì mọi cache cache-first sẽ giữ bản cũ. Khi làm lại một bài, URL của nó phải đổi theo nội dung. Nếu làm lại bài mà thời lượng và createdAt đều giữ nguyên thì URL không đổi: chạy lại bằng process_lesson thì createdAt mới nên vẫn ổn.
+- Dọn thêm: test "keeps the existing lesson" của shippedCatalog đòi bài `voa-l01-welcome` đã bị bỏ khỏi catalog từ trước (test đỏ sẵn); đổi thành kiểm tra mọi bài đều không có `seriesId`.

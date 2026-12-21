@@ -12,7 +12,7 @@
  * A new worker waits until the page sends {type: 'SKIP_WAITING'}, so an update never swaps files mid-lesson.
  */
 
-const CACHE_VERSION = 3
+const CACHE_VERSION = 4
 const STATIC_CACHE = `fam-static-v${CACHE_VERSION}`
 const MEDIA_CACHE = `fam-media-v${CACHE_VERSION}`
 const DATA_CACHE = `fam-data-v${CACHE_VERSION}`

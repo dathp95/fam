@@ -43,6 +43,16 @@ export function assetUrl(path: string, base: string = import.meta.env.BASE_URL):
   return root + path.replace(/^(?:\.?\/)+/, '')
 }
 
+/**
+ * Where a catalog lesson's audio is fetched from. The service worker keeps audio by URL and never asks again, so a
+ * file replaced under the same name (the lesson was re-made) would play the OLD audio under the NEW text. The version
+ * in the query changes with the lesson (its creation time and exact length), so a re-made lesson is a new file for it.
+ */
+export function lessonAudioUrl(lesson: Pick<StaticLesson, 'audioUrl' | 'duration' | 'createdAt'>, base?: string): string {
+  const version = `${lesson.createdAt.toString(36)}-${Math.round(lesson.duration * 1000).toString(36)}`
+  return `${assetUrl(lesson.audioUrl, base)}?v=${version}`
+}
+
 function parseSentences(raw: unknown, lessonId: string, duration: number): ParseResult<TimedSentence[]> {
   if (!Array.isArray(raw) || raw.length === 0) return fail('thiếu danh sách câu (sentences).')
   const seen = new Set<string>()

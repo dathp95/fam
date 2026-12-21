@@ -6,7 +6,7 @@ import { useDownloads } from '../hooks/useDownloads.ts'
 import { useOfflineMusic } from '../hooks/useOfflineMusic.ts'
 import { OfflineRing } from './OfflineRing.tsx'
 import { browserEnv } from '../lib/offline.ts'
-import { assetUrl } from '../lib/catalog.ts'
+import { lessonAudioUrl } from '../lib/catalog.ts'
 import type { Messages } from '../lib/messages.ts'
 import type { LoadedCatalog } from '../lib/catalog.ts'
 import { currentLesson, defaultTab, nextSort, orderedLessons, sortByLessonOrder, stepTab, tabsFor, unfinishedLessons, type HomeTab, type SortOrder } from '../lib/homeTabs.ts'
@@ -125,7 +125,7 @@ export function Home({
   const openList = useMemo(() => (catalog ? openLessons(catalog.lessons, catalog.folders, unlocked) : []), [catalog, unlocked])
   const folderAudio = useMemo(() => {
     const open = openList
-    return new Map(listFolders(open, catalog?.folders ?? []).map((f) => [f.name, lessonsInFolder(open, f.name).map((l) => assetUrl(l.audioUrl))]))
+    return new Map(listFolders(open, catalog?.folders ?? []).map((f) => [f.name, lessonsInFolder(open, f.name).map((l) => lessonAudioUrl(l))]))
   }, [catalog, openList])
   // Words a lesson marked with "*" are starred once, the first time the lesson is open to this learner.
   useEffect(() => {
@@ -354,7 +354,7 @@ export function Home({
         vocabRead={vocabRead.has(l.id)}
         favorite={favorites.lessons.includes(l.id)}
         onFavorite={() => changeFavorites(toggleLesson(favorites, l.id))}
-        offline={downloadStatus([assetUrl(l.audioUrl)], l.title, 16)}
+        offline={downloadStatus([lessonAudioUrl(l)], l.title, 16)}
         onEdit={onEditStatic && (() => onEditStatic(l))}
         onDelete={onDeleteStatic && (() => onDeleteStatic(l))}
         onMove={onMoveStatic && ((to) => onMoveStatic(l, to))}

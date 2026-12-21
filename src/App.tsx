@@ -16,7 +16,7 @@ import { useLang } from './hooks/useLang.ts'
 import { useTheme } from './hooks/useTheme.ts'
 import { deleteCatalogLesson, moveCatalogLesson, setFolderHidden, setFolderPassword, swapFolders } from './lib/adminPublish.ts'
 import { cleanFolderName, folderOf } from './lib/folders.ts'
-import { assetUrl, loadCatalog, type LoadedCatalog } from './lib/catalog.ts'
+import { lessonAudioUrl, loadCatalog, type LoadedCatalog } from './lib/catalog.ts'
 import { dictationXp, forgetDictation, loadDictations, recordDictation, resumeDictation, saveDictations, type Dictations } from './lib/dictate.ts'
 import { averageScore } from './lib/diff.ts'
 import { SHADOW_XP } from './lib/shadow.ts'
@@ -155,7 +155,7 @@ export default function App() {
       case 'tts':
         return null
       case 'static':
-        return assetUrl(lesson.audioUrl)
+        return lessonAudioUrl(lesson)
       case 'media':
         try {
           const blob = await getMedia(lesson.id)
@@ -223,7 +223,7 @@ export default function App() {
   async function editStatic(lesson: StaticLesson) {
     setMessage('')
     try {
-      const res = await fetch(assetUrl(lesson.audioUrl))
+      const res = await fetch(lessonAudioUrl(lesson))
       if (!res.ok) throw new Error(String(res.status))
       setView({ name: 'review', draft: draftFromStaticLesson(lesson, await res.blob()) })
     } catch {

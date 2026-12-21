@@ -1,4 +1,4 @@
-import { assetUrl } from '../lib/catalog.ts'
+import { assetUrl, lessonAudioUrl } from '../lib/catalog.ts'
 import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { useLang } from '../hooks/useLang.ts'
 import { useListenPlayer } from '../hooks/useListenPlayer.ts'
@@ -293,7 +293,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
     let stale = false
     void (async () => {
       try {
-        const source = next.kind === 'static' ? await (await fetch(assetUrl(next.audioUrl))).blob() : await resolveRef.current(next)
+        const source = next.kind === 'static' ? await (await fetch(lessonAudioUrl(next))).blob() : await resolveRef.current(next)
         if (!stale && source) prefetched.current = { id: next.id, source }
       } catch {
         // No luck (offline, a failed read): the next lesson is loaded the usual way when its turn comes.
@@ -316,7 +316,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       // locked screen while audio plays, and then anything that waits (a timer, a caption) never runs.
       if (inBackground() || !captioned) {
         if (ready) handOff(ready)
-        else if (next.kind === 'static') handOff(assetUrl(next.audioUrl))
+        else if (next.kind === 'static') handOff(lessonAudioUrl(next))
       }
       const src = ready ?? (await resolveSource(next))
       if (src === undefined) {

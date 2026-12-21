@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import { assetUrl, loadCatalog, loadLessons, parseLessonsFile, parseStaticLesson } from './catalog.ts'
+import { assetUrl, lessonAudioUrl, loadCatalog, loadLessons, parseLessonsFile, parseStaticLesson } from './catalog.ts'
 
 /** Valid lesson fixture (test data only, not real content). */
 const lesson = (over: Record<string, unknown> = {}) => ({
@@ -214,6 +214,17 @@ describe('assetUrl', () => {
   it('tolerates a base without trailing slash and a leading ./ or /', () => {
     expect(assetUrl('./lessons/a.mp3', '/fam')).toBe('/fam/lessons/a.mp3')
     expect(assetUrl('/lessons/a.mp3', '/')).toBe('/lessons/a.mp3')
+  })
+})
+
+describe('lessonAudioUrl', () => {
+  const base = { audioUrl: 'lessons/voa/a.mp3', duration: 210.696, createdAt: 1796097068661 }
+  it('keeps the path and adds a version that changes when the lesson is re-made', () => {
+    const url = lessonAudioUrl(base, '/')
+    expect(url.startsWith('/lessons/voa/a.mp3?v=')).toBe(true)
+    expect(lessonAudioUrl(base, '/')).toBe(url)
+    expect(lessonAudioUrl({ ...base, duration: 210.7 }, '/')).not.toBe(url)
+    expect(lessonAudioUrl({ ...base, createdAt: base.createdAt + 1 }, '/')).not.toBe(url)
   })
 })
 
