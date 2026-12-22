@@ -62,12 +62,17 @@
       }
     },
     {
+      "name": "A21",
+      "file": "a21.json"
+    },
+    {
       "name": "CANoe-CAPL",
       "file": "canoe-capl.json",
       "lock": {
         "salt": "9343b073ef531270",
         "hash": "fa4cdebc63a3a37217d1f2285d68b8ed58c200244d08b32113629f7043f6e024"
-      }
+      },
+      "hidden": true
     },
     {
       "name": "HSK1",
@@ -90,14 +95,16 @@
       "lock": {
         "salt": "3d4e193c6582fddd",
         "hash": "13ca59a3dd9cf72c0ed1c0adc316bcefca71f47048539161b8a7ec96f4085515"
-      }
+      },
+      "hidden": true
     },
     {
       "name": "LUBI 3",
       "lock": {
         "salt": "c5d288548d1856bc",
         "hash": "20e34fea6079fd7f8b6e1e9ad65a874d5dd9f8ee0079ade54bf8330a9fc20a33"
-      }
+      },
+      "hidden": true
     }
   ]
 }
