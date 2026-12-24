@@ -105,6 +105,10 @@
         "hash": "20e34fea6079fd7f8b6e1e9ad65a874d5dd9f8ee0079ade54bf8330a9fc20a33"
       },
       "hidden": true
+    },
+    {
+      "name": "B1",
+      "file": "b1.json"
     }
   ]
 }

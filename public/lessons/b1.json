@@ -1,0 +1,3496 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "teen-life-then-and-now-part-3",
+      "kind": "static",
+      "title": "Teen-Life-Then-And-Now-Part-3",
+      "langId": "en",
+      "createdAt": 1798093974007,
+      "audioUrl": "lessons/voa/teen-life-then-and-now-part-3.mp3",
+      "duration": 127.464,
+      "sentences": [
+        {
+          "id": "teen-life-then-and-now-part-3-1",
+          "text": "How is life different for teenagers today?",
+          "start": 0.0,
+          "end": 2.77,
+          "subs": {
+            "vi": "Cuộc sống của thiếu niên ngày nay khác thế nào?"
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-2",
+          "text": "I would say it is very different, mainly because of technology.",
+          "start": 4.8,
+          "end": 9.1,
+          "subs": {
+            "vi": "Mình nghĩ là khác nhiều, chủ yếu do công nghệ."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-3",
+          "text": "In the past, people had to plan way in advance to meet their friends.",
+          "start": 11.14,
+          "end": 15.82,
+          "subs": {
+            "vi": "Ngày trước, muốn gặp bạn phải hẹn từ rất sớm."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-4",
+          "text": "Today, a quick message is enough.",
+          "start": 17.86,
+          "end": 20.31,
+          "subs": {
+            "vi": "Bây giờ chỉ cần một tin nhắn nhanh."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-5",
+          "text": "So life is easier, but maybe less patient.",
+          "start": 22.34,
+          "end": 25.64,
+          "subs": {
+            "vi": "Nên cuộc sống dễ hơn, nhưng có lẽ con người kém kiên nhẫn hơn."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-6",
+          "text": "Do you think children should play outside more?",
+          "start": 26.42,
+          "end": 29.07,
+          "subs": {
+            "vi": "Bạn có nghĩ trẻ em nên ra ngoài chơi nhiều hơn không?"
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-7",
+          "text": "Yes, I definitely think so.",
+          "start": 31.1,
+          "end": 33.41,
+          "subs": {
+            "vi": "Có, mình chắc chắn nghĩ vậy."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-8",
+          "text": "Playing outside helps them stay healthy and make friends.",
+          "start": 35.45,
+          "end": 39.29,
+          "subs": {
+            "vi": "Chơi ngoài trời giúp các em khỏe mạnh và kết bạn."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-9",
+          "text": "If they stay indoors all day, they may miss out on many things.",
+          "start": 41.33,
+          "end": 45.58,
+          "subs": {
+            "vi": "Nếu ở trong nhà cả ngày, các em có thể bỏ lỡ nhiều thứ."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-10",
+          "text": "For example, they can learn to solve small problems by themselves.",
+          "start": 47.62,
+          "end": 52.01,
+          "subs": {
+            "vi": "Ví dụ, các em có thể học cách tự giải quyết những vấn đề nhỏ."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-11",
+          "text": "Why do some parents keep their children at home?",
+          "start": 52.8,
+          "end": 55.69,
+          "subs": {
+            "vi": "Vì sao một số cha mẹ giữ con ở nhà?"
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-12",
+          "text": "I think the main reason is safety.",
+          "start": 57.72,
+          "end": 60.29,
+          "subs": {
+            "vi": "Mình nghĩ lý do chính là sự an toàn."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-13",
+          "text": "Parents see a lot of bad news, so they feel worried.",
+          "start": 62.33,
+          "end": 65.84,
+          "subs": {
+            "vi": "Cha mẹ xem nhiều tin xấu nên thấy lo."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-14",
+          "text": "That said, the world may not be more dangerous than before.",
+          "start": 67.87,
+          "end": 71.55,
+          "subs": {
+            "vi": "Dù vậy, thế giới có thể không nguy hiểm hơn trước."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-15",
+          "text": "We just hear about problems much faster.",
+          "start": 73.58,
+          "end": 76.47,
+          "subs": {
+            "vi": "Chỉ là ta biết các vấn đề nhanh hơn nhiều."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-16",
+          "text": "Is it good for young people to be bored sometimes?",
+          "start": 77.26,
+          "end": 80.26,
+          "subs": {
+            "vi": "Người trẻ thỉnh thoảng thấy chán có tốt không?"
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-17",
+          "text": "Actually, I think it can be very useful.",
+          "start": 82.3,
+          "end": 84.99,
+          "subs": {
+            "vi": "Thật ra mình nghĩ điều đó có thể rất có ích."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-18",
+          "text": "When children are bored, they have to use their imagination.",
+          "start": 87.02,
+          "end": 90.94,
+          "subs": {
+            "vi": "Khi chán, trẻ phải dùng trí tưởng tượng."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-19",
+          "text": "They might draw, build something or start a new hobby.",
+          "start": 92.98,
+          "end": 96.53,
+          "subs": {
+            "vi": "Các em có thể vẽ, lắp ghép gì đó hoặc bắt đầu một sở thích mới."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-20",
+          "text": "A phone takes that chance away very quickly.",
+          "start": 98.57,
+          "end": 101.91,
+          "subs": {
+            "vi": "Điện thoại lấy mất cơ hội đó rất nhanh."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-21",
+          "text": "Do you think entertainment was more special in the past?",
+          "start": 102.7,
+          "end": 105.8,
+          "subs": {
+            "vi": "Bạn có nghĩ ngày xưa giải trí đặc biệt hơn không?"
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-22",
+          "text": "To some extent, yes.",
+          "start": 107.83,
+          "end": 109.85,
+          "subs": {
+            "vi": "Ở mức độ nào đó thì có."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-23",
+          "text": "Watching a movie with friends was a big deal.",
+          "start": 111.89,
+          "end": 115.21,
+          "subs": {
+            "vi": "Xem phim với bạn bè từng là chuyện lớn."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-24",
+          "text": "People had to wait for it, so they enjoyed it more.",
+          "start": 117.24,
+          "end": 120.68,
+          "subs": {
+            "vi": "Người ta phải chờ đợi nên tận hưởng nhiều hơn."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-part-3-25",
+          "text": "Today we have many choices, but we do not always value them.",
+          "start": 122.71,
+          "end": 126.68,
+          "subs": {
+            "vi": "Ngày nay ta có nhiều lựa chọn, nhưng không phải lúc nào cũng trân trọng."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/english/1501/1525-RachelTodd-PastNow-Teens.htm",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "B1",
+      "vocab": [
+        {
+          "word": "way in advance",
+          "meaning": "từ rất sớm",
+          "star": true,
+          "ipa": "/weɪ ɪn ədˈvæns/",
+          "example": "Book way in advance."
+        },
+        {
+          "word": "miss out on",
+          "meaning": "bỏ lỡ",
+          "star": true,
+          "ipa": "/mɪs aʊt ɑːn/",
+          "example": "Don't miss out on fun."
+        },
+        {
+          "word": "a big deal",
+          "meaning": "chuyện lớn",
+          "star": true,
+          "ipa": "/ə bɪɡ diːl/",
+          "example": "A new bike was a big deal."
+        },
+        {
+          "word": "I would say",
+          "meaning": "tôi cho là",
+          "ipa": "/aɪ wʊd seɪ/",
+          "example": "I would say it's true."
+        },
+        {
+          "word": "mainly because of",
+          "meaning": "chủ yếu là do",
+          "ipa": "/ˈmeɪnli bɪˈkʌz əv/",
+          "example": "It's late mainly because of traffic."
+        },
+        {
+          "word": "patient",
+          "meaning": "kiên nhẫn",
+          "ipa": "/ˈpeɪʃnt/",
+          "example": "Please be patient with me."
+        },
+        {
+          "word": "indoors",
+          "meaning": "trong nhà",
+          "ipa": "/ˌɪnˈdɔːrz/",
+          "example": "We stay indoors on rainy days."
+        },
+        {
+          "word": "by themselves",
+          "meaning": "tự mình",
+          "ipa": "/baɪ ðəmˈselvz/",
+          "example": "Kids can eat by themselves."
+        },
+        {
+          "word": "safety",
+          "meaning": "sự an toàn",
+          "ipa": "/ˈseɪfti/",
+          "example": "Safety comes first."
+        },
+        {
+          "word": "worried",
+          "meaning": "lo lắng",
+          "ipa": "/ˈwɜːrid/",
+          "example": "My mom was very worried."
+        },
+        {
+          "word": "that said",
+          "meaning": "dù vậy",
+          "ipa": "/ðæt sed/",
+          "example": "That said, I like it."
+        },
+        {
+          "word": "dangerous",
+          "meaning": "nguy hiểm",
+          "ipa": "/ˈdeɪndʒərəs/",
+          "example": "This road is dangerous."
+        },
+        {
+          "word": "useful",
+          "meaning": "có ích",
+          "ipa": "/ˈjuːsfl/",
+          "example": "This app is really useful."
+        },
+        {
+          "word": "imagination",
+          "meaning": "trí tưởng tượng",
+          "ipa": "/ɪˌmædʒɪˈneɪʃn/",
+          "example": "Books help your imagination."
+        },
+        {
+          "word": "hobby",
+          "meaning": "sở thích",
+          "ipa": "/ˈhɑːbi/",
+          "example": "Cooking is my hobby."
+        },
+        {
+          "word": "take away",
+          "meaning": "lấy mất",
+          "ipa": "/teɪk əˈweɪ/",
+          "example": "Phones take away our time."
+        },
+        {
+          "word": "to some extent",
+          "meaning": "ở mức độ nào đó",
+          "ipa": "/tə sʌm ɪkˈstent/",
+          "example": "I agree to some extent."
+        },
+        {
+          "word": "entertainment",
+          "meaning": "giải trí",
+          "ipa": "/ˌentərˈteɪnmənt/",
+          "example": "The city has good entertainment."
+        },
+        {
+          "word": "choice",
+          "meaning": "lựa chọn",
+          "ipa": "/tʃɔɪs/",
+          "example": "We have many choices."
+        },
+        {
+          "word": "value",
+          "meaning": "trân trọng",
+          "ipa": "/ˈvæljuː/",
+          "example": "I value my free time."
+        }
+      ]
+    },
+    {
+      "id": "teen-life-then-and-now",
+      "kind": "static",
+      "title": "Teen-Life-Then-And-Now",
+      "langId": "en",
+      "createdAt": 1798094413396,
+      "audioUrl": "lessons/voa/teen-life-then-and-now.mp3",
+      "duration": 532.896,
+      "sentences": [
+        {
+          "id": "teen-life-then-and-now-1",
+          "text": "Rachel, did you grow up in New Zealand?",
+          "start": 0.0,
+          "end": 2.96,
+          "subs": {
+            "vi": "Rachel, bạn lớn lên ở New Zealand phải không?"
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-2",
+          "text": "Yes. I did.",
+          "start": 4.99,
+          "end": 6.61,
+          "subs": {
+            "vi": "Ừ, đúng vậy."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-3",
+          "text": "Nice. I grew up in the States, and I thought we would talk about how life is so different for teens today than it was for our generation.",
+          "start": 7.39,
+          "end": 16.18,
+          "subs": {
+            "vi": "Hay đấy. Mình lớn lên ở Mỹ, và mình nghĩ tụi mình sẽ nói về chuyện cuộc sống của teen ngày nay khác hẳn thế hệ mình thế nào."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-4",
+          "text": "Okay. I think we can do that.",
+          "start": 18.22,
+          "end": 20.41,
+          "subs": {
+            "vi": "Được. Mình nghĩ nói được đấy."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-5",
+          "text": "Obviously the first thing is that when we were young, we didn't have smartphones and things like that. We didn't have the internet, actually.",
+          "start": 21.19,
+          "end": 29.91,
+          "subs": {
+            "vi": "Rõ ràng điều đầu tiên là hồi nhỏ tụi mình không có điện thoại thông minh hay mấy thứ như vậy. Thật ra là không có internet."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-6",
+          "text": "We didn't have internet. We didn't have email.",
+          "start": 31.94,
+          "end": 34.83,
+          "subs": {
+            "vi": "Tụi mình không có internet. Cũng không có email."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-7",
+          "text": "Yeah. I remember if you wanted to meet a friend, you would have to plan it way in advance.",
+          "start": 35.62,
+          "end": 41.21,
+          "subs": {
+            "vi": "Ừ. Mình nhớ nếu muốn gặp bạn, bạn phải hẹn từ rất sớm."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-8",
+          "text": "Yes.",
+          "start": 43.25,
+          "end": 44.21,
+          "subs": {
+            "vi": "Đúng."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-9",
+          "text": "You would have to wait by the phone. Remember that, waiting by the phone?",
+          "start": 45.0,
+          "end": 49.61,
+          "subs": {
+            "vi": "Bạn phải ngồi chờ cạnh điện thoại. Nhớ không, chờ bên điện thoại ấy?"
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-10",
+          "text": "You couldn't go outside, because if you were waiting for the call, you had to wait at your house until you got the call, and then.",
+          "start": 50.4,
+          "end": 58.09,
+          "subs": {
+            "vi": "Bạn không ra ngoài được, vì nếu đang chờ cuộc gọi thì phải ở nhà cho đến khi nhận được, rồi..."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-11",
+          "text": "We didn't even have an answering machine at my house.",
+          "start": 60.12,
+          "end": 63.01,
+          "subs": {
+            "vi": "Nhà mình còn không có máy trả lời tự động."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-12",
+          "text": "Wow, my gosh. That's really old school.",
+          "start": 63.79,
+          "end": 66.97,
+          "subs": {
+            "vi": "Trời đất. Xưa thật đấy."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-13",
+          "text": "We used to have to wait by the phone.",
+          "start": 69.0,
+          "end": 71.19,
+          "subs": {
+            "vi": "Tụi mình từng phải chờ bên điện thoại."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-14",
+          "text": "Yeah.",
+          "start": 71.98,
+          "end": 73.06,
+          "subs": {
+            "vi": "Ừ."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-15",
+          "text": "I used to spend every afternoon after school on the phone with my friends.",
+          "start": 75.1,
+          "end": 79.83,
+          "subs": {
+            "vi": "Chiều nào tan học mình cũng nói chuyện điện thoại với bạn."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-16",
+          "text": "After we got home from school, we would call each other and discuss the day's events, I suppose.",
+          "start": 81.86,
+          "end": 87.61,
+          "subs": {
+            "vi": "Đi học về là tụi mình gọi cho nhau, chắc là để bàn chuyện trong ngày."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-17",
+          "text": "Yeah, you had so much to share. That's true. I think.",
+          "start": 88.39,
+          "end": 91.93,
+          "subs": {
+            "vi": "Ừ, có biết bao chuyện để kể. Đúng thế. Mình nghĩ..."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-18",
+          "text": "So, my teens these days, they come home from school, they get on their phones, and they text all their friends.",
+          "start": 93.96,
+          "end": 100.59,
+          "subs": {
+            "vi": "Còn tụi teen nhà mình bây giờ, đi học về là cầm điện thoại nhắn tin cho bạn bè."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-19",
+          "text": "Right. And they do it all day, like it's constant. Constant chatter.",
+          "start": 101.38,
+          "end": 106.33,
+          "subs": {
+            "vi": "Đúng. Mà nhắn cả ngày, kiểu như liên tục. Tán chuyện không ngớt."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-20",
+          "text": "Yeah.",
+          "start": 108.36,
+          "end": 109.23,
+          "subs": {
+            "vi": "Ừ."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-21",
+          "text": "I think maybe that's why I'm not so into texting. It's just too much work.",
+          "start": 110.02,
+          "end": 115.13,
+          "subs": {
+            "vi": "Mình nghĩ có lẽ vì thế mà mình không mê nhắn tin lắm. Mệt quá."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-22",
+          "text": "I like to build up the mystery of not knowing what somebody did for a while.",
+          "start": 115.92,
+          "end": 121.13,
+          "subs": {
+            "vi": "Mình thích giữ chút bí ẩn, một thời gian không biết người ta đã làm gì."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-23",
+          "text": "Mm, yeah. But I was thinking about it recently, and I think that it was similar, because we used to telephone a lot.",
+          "start": 123.17,
+          "end": 130.81,
+          "subs": {
+            "vi": "Ừm. Nhưng gần đây mình nghĩ lại, thấy cũng giống nhau, vì hồi đó tụi mình gọi điện nhiều."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-24",
+          "text": "But then we did have to wait a long time before finding out the news.",
+          "start": 132.84,
+          "end": 137.38,
+          "subs": {
+            "vi": "Nhưng hồi đó phải chờ lâu mới biết tin."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-25",
+          "text": "True. Yeah, I read once about how a lot of the movie plots from the sixties, seventies, and eighties wouldn't work today because of cell phones.",
+          "start": 138.17,
+          "end": 148.01,
+          "subs": {
+            "vi": "Đúng. Mình từng đọc là nhiều cốt truyện phim thập niên 60, 70, 80 bây giờ không còn hợp lý vì đã có điện thoại di động."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-26",
+          "text": "Yes.",
+          "start": 150.05,
+          "end": 151.01,
+          "subs": {
+            "vi": "Đúng."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-27",
+          "text": "Because a lot of the story lines.",
+          "start": 151.8,
+          "end": 154.3,
+          "subs": {
+            "vi": "Vì nhiều cốt truyện..."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-28",
+          "text": "are about missed communication and.",
+          "start": 156.34,
+          "end": 159.15,
+          "subs": {
+            "vi": "...xoay quanh chuyện liên lạc lỡ nhau và..."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-29",
+          "text": "Right, right. Yeah.",
+          "start": 159.94,
+          "end": 161.89,
+          "subs": {
+            "vi": "Đúng, đúng. Ừ."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-30",
+          "text": "Yes. And somebody arrived and somebody else didn't.",
+          "start": 163.92,
+          "end": 167.26,
+          "subs": {
+            "vi": "Ừ. Người này đến mà người kia không đến."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-31",
+          "text": "Another one I think that's really obvious is bottled water.",
+          "start": 168.05,
+          "end": 172.25,
+          "subs": {
+            "vi": "Một thứ nữa mình thấy rất rõ là nước đóng chai."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-32",
+          "text": "When I grew up, there was no such thing as bottled water. You had to get water from a faucet, right?",
+          "start": 173.04,
+          "end": 179.79,
+          "subs": {
+            "vi": "Hồi mình lớn lên làm gì có nước đóng chai. Phải lấy nước từ vòi, đúng không?"
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-33",
+          "text": "Yes, or a tap.",
+          "start": 181.82,
+          "end": 183.34,
+          "subs": {
+            "vi": "Ừ, hay còn gọi là \"tap\"."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-34",
+          "text": "Yeah, and I think I remember when they first started coming out with bottled water. I think I was about fourteen or fifteen.",
+          "start": 184.13,
+          "end": 192.05,
+          "subs": {
+            "vi": "Ừ, mình nhớ lúc người ta mới bắt đầu bán nước đóng chai. Hình như mình khoảng 14, 15 tuổi."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-35",
+          "text": "It was a bit later in New Zealand, I think.",
+          "start": 194.09,
+          "end": 196.85,
+          "subs": {
+            "vi": "Mình nghĩ ở New Zealand thì muộn hơn một chút."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-36",
+          "text": "Yeah. That was crazy. I mean, do you remember what it was like when people were first drinking bottled water, how strange it seemed at the time?",
+          "start": 197.64,
+          "end": 207.03,
+          "subs": {
+            "vi": "Ừ. Lạ thật. Bạn nhớ lúc người ta mới uống nước đóng chai, hồi đó thấy kỳ cỡ nào không?"
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-37",
+          "text": "Everyone was like, Why don't you get it from the tap?",
+          "start": 207.82,
+          "end": 211.4,
+          "subs": {
+            "vi": "Ai cũng kiểu: \"Sao không uống nước vòi?\""
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-38",
+          "text": "Well, it's very clean in New Zealand, so the tap water was clean. So, there was really no reason.",
+          "start": 213.43,
+          "end": 219.85,
+          "subs": {
+            "vi": "Ở New Zealand rất sạch, nên nước vòi cũng sạch. Thật sự chẳng có lý do gì."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-39",
+          "text": "Yeah, if you come from a temperate climate, it was never a problem, right?",
+          "start": 220.63,
+          "end": 225.44,
+          "subs": {
+            "vi": "Ừ, nếu bạn đến từ vùng khí hậu ôn đới thì đó không bao giờ là vấn đề, đúng không?"
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-40",
+          "text": "Because you just I'm from a temperate climate as well, and so the water doesn't really have problems with bacteria or things like that.",
+          "start": 226.22,
+          "end": 235.01,
+          "subs": {
+            "vi": "Vì... mình cũng ở vùng ôn đới, nên nước không mấy khi bị vi khuẩn hay những thứ tương tự."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-41",
+          "text": "It's always clean. It used to be clean. In New Zealand, it's probably still clean.",
+          "start": 235.8,
+          "end": 241.81,
+          "subs": {
+            "vi": "Nước luôn sạch. Trước đây thì sạch. Ở New Zealand chắc vẫn sạch."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-42",
+          "text": "The rivers used to be clean, but they're not so clean now.",
+          "start": 243.84,
+          "end": 247.4,
+          "subs": {
+            "vi": "Sông ngòi trước đây sạch, giờ thì không còn sạch lắm."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-43",
+          "text": "Oh really? Even in New Zealand?",
+          "start": 248.18,
+          "end": 250.93,
+          "subs": {
+            "vi": "Thật à? Ngay cả ở New Zealand?"
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-44",
+          "text": "Problems, yeah.",
+          "start": 252.96,
+          "end": 254.5,
+          "subs": {
+            "vi": "Ừ, cũng có vấn đề."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-45",
+          "text": "Oh, really. Shocking.",
+          "start": 255.29,
+          "end": 257.21,
+          "subs": {
+            "vi": "Vậy à. Bất ngờ thật."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-46",
+          "text": "Mm, it's a bit sad.",
+          "start": 259.25,
+          "end": 261.13,
+          "subs": {
+            "vi": "Ừm, cũng hơi buồn."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-47",
+          "text": "Yeah. How about other things that we used to do when we were kids?",
+          "start": 261.91,
+          "end": 266.02,
+          "subs": {
+            "vi": "Ừ. Còn những việc khác tụi mình từng làm hồi nhỏ thì sao?"
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-48",
+          "text": "One thing, I think, compared to kids today, is we used to spend a lot of time outside.",
+          "start": 266.81,
+          "end": 272.89,
+          "subs": {
+            "vi": "Theo mình, so với trẻ con bây giờ, một điều là hồi đó tụi mình ở ngoài trời rất nhiều."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-49",
+          "text": "Yes.",
+          "start": 274.92,
+          "end": 275.89,
+          "subs": {
+            "vi": "Đúng."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-50",
+          "text": "Actually, our parents would not allow us to stay inside. You had to go outside.",
+          "start": 276.67,
+          "end": 282.29,
+          "subs": {
+            "vi": "Thật ra bố mẹ không cho tụi mình ở trong nhà. Phải ra ngoài."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-51",
+          "text": "You had to go outside.",
+          "start": 284.33,
+          "end": 285.85,
+          "subs": {
+            "vi": "Phải ra ngoài."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-52",
+          "text": "Right?",
+          "start": 286.63,
+          "end": 287.74,
+          "subs": {
+            "vi": "Đúng không?"
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-53",
+          "text": "It's the opposite today.",
+          "start": 289.78,
+          "end": 291.46,
+          "subs": {
+            "vi": "Bây giờ thì ngược lại."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-54",
+          "text": "Yeah.",
+          "start": 292.25,
+          "end": 293.31,
+          "subs": {
+            "vi": "Ừ."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-55",
+          "text": "They tend to make them stay inside, and won't let them go outside.",
+          "start": 295.34,
+          "end": 299.41,
+          "subs": {
+            "vi": "Người ta thường bắt con ở trong nhà, không cho ra ngoài."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-56",
+          "text": "Why is that? What's the rationale for why they should stay inside?",
+          "start": 300.19,
+          "end": 304.54,
+          "subs": {
+            "vi": "Sao vậy? Lý do gì mà tụi nhỏ phải ở trong nhà?"
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-57",
+          "text": "Safety.",
+          "start": 306.58,
+          "end": 307.69,
+          "subs": {
+            "vi": "An toàn."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-58",
+          "text": "Safety?",
+          "start": 308.47,
+          "end": 309.7,
+          "subs": {
+            "vi": "An toàn à?"
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-59",
+          "text": "Mm.",
+          "start": 311.74,
+          "end": 312.7,
+          "subs": {
+            "vi": "Ừm."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-60",
+          "text": "Yeah.",
+          "start": 313.49,
+          "end": 314.57,
+          "subs": {
+            "vi": "Ừ."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-61",
+          "text": "We didn't use to hear about all of the kidnappings and abuse in the media, so people weren't afraid of it.",
+          "start": 316.61,
+          "end": 322.52,
+          "subs": {
+            "vi": "Hồi trước tụi mình không nghe báo đài đưa tin về bắt cóc và ngược đãi, nên mọi người không sợ."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-62",
+          "text": "Right. Yeah. And the crazy thing is, I think.",
+          "start": 323.3,
+          "end": 326.53,
+          "subs": {
+            "vi": "Đúng. Ừ. Và điều lạ là, mình nghĩ..."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-63",
+          "text": "You hear about it now.",
+          "start": 328.56,
+          "end": 330.05,
+          "subs": {
+            "vi": "Giờ thì nghe suốt."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-64",
+          "text": "It's actually safer now, right? They say.",
+          "start": 330.84,
+          "end": 334.06,
+          "subs": {
+            "vi": "Thật ra bây giờ an toàn hơn, đúng không? Người ta nói..."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-65",
+          "text": "Yeah, it's safer now.",
+          "start": 336.1,
+          "end": 337.83,
+          "subs": {
+            "vi": "Ừ, giờ an toàn hơn."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-66",
+          "text": "Even in the States, where they hear about this, I think statistics say that it's actually safer than it was before, but the perception is there.",
+          "start": 338.62,
+          "end": 347.84,
+          "subs": {
+            "vi": "Ngay ở Mỹ, nơi người ta nghe tin kiểu này, mình nghĩ số liệu cho thấy thật ra an toàn hơn trước, nhưng cảm giác sợ vẫn còn."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-67",
+          "text": "Although that could be because the children are all inside.",
+          "start": 349.87,
+          "end": 353.43,
+          "subs": {
+            "vi": "Dù vậy, có thể là vì trẻ con đều ở trong nhà."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-68",
+          "text": "That's true. Yeah.",
+          "start": 354.22,
+          "end": 355.93,
+          "subs": {
+            "vi": "Cũng đúng. Ừ."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-69",
+          "text": "That's a difficult one to figure out. But I don't think it's that unsafe to play outside.",
+          "start": 357.96,
+          "end": 363.15,
+          "subs": {
+            "vi": "Cái đó khó mà biết được. Nhưng mình không nghĩ chơi ngoài trời nguy hiểm đến vậy."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-70",
+          "text": "I think it's better for kids socially, for their bodies, for their development to play outside if they can.",
+          "start": 365.18,
+          "end": 371.69,
+          "subs": {
+            "vi": "Mình nghĩ nếu được thì chơi ngoài trời tốt hơn cho trẻ về giao tiếp, thể chất và sự phát triển."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-71",
+          "text": "I agree. I totally agree. Kids definitely should be outside. And kids should be bored.",
+          "start": 372.48,
+          "end": 378.89,
+          "subs": {
+            "vi": "Mình đồng ý. Hoàn toàn đồng ý. Trẻ nhất định nên ra ngoài. Và trẻ cũng nên biết chán."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-72",
+          "text": "I think one of the things that kids miss out on is boredom.",
+          "start": 379.68,
+          "end": 383.67,
+          "subs": {
+            "vi": "Mình nghĩ một trong những thứ trẻ bỏ lỡ là cảm giác buồn chán."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-73",
+          "text": "They're never bored now. They've always got a screen to look at.",
+          "start": 385.7,
+          "end": 389.38,
+          "subs": {
+            "vi": "Giờ chúng chẳng bao giờ chán. Lúc nào cũng có màn hình để nhìn."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-74",
+          "text": "Right. So, obviously when we were young, you had nothing to do, so you had to go outside and find something.",
+          "start": 390.17,
+          "end": 397.49,
+          "subs": {
+            "vi": "Đúng. Hồi nhỏ tụi mình không có gì làm, nên phải ra ngoài tìm trò."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-75",
+          "text": "Climb a tree.",
+          "start": 399.53,
+          "end": 400.76,
+          "subs": {
+            "vi": "Leo cây."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-76",
+          "text": "Yeah. Exactly. Oh, that's so fun.",
+          "start": 401.54,
+          "end": 404.43,
+          "subs": {
+            "vi": "Ừ. Chính xác. Ôi, vui lắm."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-77",
+          "text": "I thought of something. We used to have video watching parties.",
+          "start": 406.46,
+          "end": 410.21,
+          "subs": {
+            "vi": "Mình vừa nhớ ra một chuyện. Tụi mình hay tổ chức tiệc xem băng phim."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-78",
+          "text": "Oh, yeah.",
+          "start": 411.0,
+          "end": 412.37,
+          "subs": {
+            "vi": "À, đúng rồi."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-79",
+          "text": "Because only one person in ten had a video machine.",
+          "start": 414.41,
+          "end": 418.01,
+          "subs": {
+            "vi": "Vì mười người mới có một người có đầu máy."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-80",
+          "text": "Right.",
+          "start": 418.8,
+          "end": 419.91,
+          "subs": {
+            "vi": "Ừ."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-81",
+          "text": "We would all go to the video store together, and argue over which videos to watch, and choose some horror movies and some comedies.",
+          "start": 421.94,
+          "end": 429.39,
+          "subs": {
+            "vi": "Cả nhóm cùng ra tiệm băng, cãi nhau xem nên xem phim nào, rồi chọn vài phim kinh dị và phim hài."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-82",
+          "text": "And then go to one person's house, and all watch them all together.",
+          "start": 431.42,
+          "end": 435.56,
+          "subs": {
+            "vi": "Sau đó đến nhà một người và cùng xem hết."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-83",
+          "text": "I do remember that. Yeah. It was a big thing.",
+          "start": 436.34,
+          "end": 439.9,
+          "subs": {
+            "vi": "Mình nhớ chứ. Hồi đó là chuyện lớn đấy."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-84",
+          "text": "No Netflix binging, but yeah, having a video party at someone's house was a big deal.",
+          "start": 441.94,
+          "end": 447.68,
+          "subs": {
+            "vi": "Không có chuyện cày Netflix, nhưng tiệc xem phim ở nhà ai đó là một dịp đáng kể."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-85",
+          "text": "And I think movies were a much bigger deal back then because we didn't have screen time.",
+          "start": 448.46,
+          "end": 453.99,
+          "subs": {
+            "vi": "Mình nghĩ hồi đó phim là chuyện lớn hơn nhiều vì tụi mình không có \"screen time\"."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-86",
+          "text": "There was no such thing as screen time. You had your TV, but that was not the same thing.",
+          "start": 454.78,
+          "end": 460.9,
+          "subs": {
+            "vi": "Làm gì có khái niệm thời gian dùng màn hình. Có tivi, nhưng không giống vậy."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-87",
+          "text": "Your parents wouldn't let you watch that much TV anyway. And so a movie was a big deal.",
+          "start": 461.69,
+          "end": 468.01,
+          "subs": {
+            "vi": "Dù sao bố mẹ cũng không cho xem tivi nhiều. Nên xem phim là chuyện lớn."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-88",
+          "text": "It was more of a big deal. You didn't just watch it on Netflix when you were bored.",
+          "start": 470.04,
+          "end": 474.73,
+          "subs": {
+            "vi": "Nó đáng kể hơn. Đâu phải cứ chán là mở Netflix xem."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-89",
+          "text": "Yeah, but a kid these days, they're just on their screen all the time. It's just more digital pixels. Yeah, different times.",
+          "start": 475.51,
+          "end": 483.87,
+          "subs": {
+            "vi": "Ừ, còn trẻ bây giờ lúc nào cũng dán vào màn hình. Chỉ là thêm mấy điểm ảnh số. Ừ, thời thế khác rồi."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-90",
+          "text": "Now a quick review.",
+          "start": 485.9,
+          "end": 487.4,
+          "subs": {
+            "vi": "Bây giờ hãy ôn tập nhanh."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-91",
+          "text": "Question one: what did they have to do to get a call?",
+          "start": 489.43,
+          "end": 492.53,
+          "subs": {
+            "vi": "Câu hỏi một: họ phải làm gì để nhận cuộc gọi?"
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-92",
+          "text": "They had to wait at home by the phone.",
+          "start": 493.32,
+          "end": 495.92,
+          "subs": {
+            "vi": "Họ phải ở nhà chờ bên điện thoại."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-93",
+          "text": "Question two: why isn't the man so into texting?",
+          "start": 497.95,
+          "end": 501.22,
+          "subs": {
+            "vi": "Câu hỏi hai: vì sao người đàn ông không mê nhắn tin?"
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-94",
+          "text": "He says it's too much work.",
+          "start": 502.01,
+          "end": 504.08,
+          "subs": {
+            "vi": "Anh ấy nói mệt quá."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-95",
+          "text": "Question three: why didn't people need bottled water in New Zealand?",
+          "start": 506.11,
+          "end": 510.51,
+          "subs": {
+            "vi": "Câu hỏi ba: vì sao người New Zealand không cần nước đóng chai?"
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-96",
+          "text": "Because the tap water was clean.",
+          "start": 511.3,
+          "end": 513.68,
+          "subs": {
+            "vi": "Vì nước vòi sạch."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-97",
+          "text": "Question four: why do kids stay inside today?",
+          "start": 515.71,
+          "end": 519.05,
+          "subs": {
+            "vi": "Câu hỏi bốn: vì sao trẻ ngày nay ở trong nhà?"
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-98",
+          "text": "Because of safety.",
+          "start": 519.84,
+          "end": 521.53,
+          "subs": {
+            "vi": "Vì lý do an toàn."
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-99",
+          "text": "Question five: what was a video party like?",
+          "start": 523.56,
+          "end": 526.59,
+          "subs": {
+            "vi": "Câu hỏi năm: tiệc xem phim như thế nào?"
+          }
+        },
+        {
+          "id": "teen-life-then-and-now-100",
+          "text": "Friends rented videos and watched them together at one person's house.",
+          "start": 527.38,
+          "end": 532.11,
+          "subs": {
+            "vi": "Bạn bè thuê băng rồi cùng xem ở nhà một người."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/english/1501/1525-RachelTodd-PastNow-Teens.htm",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "B1",
+      "vocab": [
+        {
+          "word": "teens",
+          "meaning": "thiếu niên",
+          "ipa": "/tiːnz/",
+          "example": "Life is different for teens today."
+        },
+        {
+          "word": "generation",
+          "meaning": "thế hệ",
+          "ipa": "/ˌdʒen.əˈreɪ.ʃən/",
+          "example": "It was different for our generation."
+        },
+        {
+          "word": "smartphone",
+          "meaning": "điện thoại thông minh",
+          "ipa": "/ˈsmɑːrt.foʊn/",
+          "example": "We didn't have smartphones."
+        },
+        {
+          "word": "way in advance",
+          "meaning": "từ rất sớm",
+          "star": true,
+          "ipa": "/weɪ ɪn ədˈvæns/",
+          "example": "You had to plan way in advance."
+        },
+        {
+          "word": "answering machine",
+          "meaning": "máy trả lời tự động",
+          "ipa": "/ˈæn.sɚ.ɪŋ məˌʃiːn/",
+          "example": "We didn't have an answering machine."
+        },
+        {
+          "word": "old school",
+          "meaning": "xưa, kiểu cổ điển",
+          "star": true,
+          "ipa": "/ˌoʊld ˈskuːl/",
+          "example": "That's really old school."
+        },
+        {
+          "word": "constant chatter",
+          "meaning": "tán chuyện không ngớt",
+          "ipa": "/ˈkɑːn.stənt ˈtʃæt̬.ɚ/",
+          "example": "It was constant chatter all day."
+        },
+        {
+          "word": "not so into ...",
+          "meaning": "không mê ... lắm",
+          "star": true,
+          "ipa": "/nɑːt soʊ ˈɪn.tuː/",
+          "example": "I'm not so into texting."
+        },
+        {
+          "word": "mystery",
+          "meaning": "sự bí ẩn",
+          "ipa": "/ˈmɪs.tɚ.i/",
+          "example": "I like to build up the mystery."
+        },
+        {
+          "word": "story line",
+          "meaning": "cốt truyện",
+          "ipa": "/ˈstɔːr.i laɪn/",
+          "example": "The story lines are about phones."
+        },
+        {
+          "word": "bottled water",
+          "meaning": "nước đóng chai",
+          "ipa": "/ˈbɑː.t̬əld ˈwɑː.t̬ɚ/",
+          "example": "There was no bottled water."
+        },
+        {
+          "word": "faucet",
+          "meaning": "vòi nước",
+          "ipa": "/ˈfɑː.sɪt/",
+          "example": "Get water from the faucet."
+        },
+        {
+          "word": "temperate climate",
+          "meaning": "khí hậu ôn đới",
+          "ipa": "/ˈtem.pɚ.ət ˈklaɪ.mət/",
+          "example": "I'm from a temperate climate."
+        },
+        {
+          "word": "rationale",
+          "meaning": "lý do, cơ sở",
+          "ipa": "/ˌræʃ.əˈnæl/",
+          "example": "What's the rationale for that?"
+        },
+        {
+          "word": "kidnapping",
+          "meaning": "vụ bắt cóc",
+          "ipa": "/ˈkɪd.næp.ɪŋ/",
+          "example": "You hear about kidnappings now."
+        },
+        {
+          "word": "perception",
+          "meaning": "cảm nhận, cách nhìn",
+          "ipa": "/pɚˈsep.ʃən/",
+          "example": "The perception is still there."
+        },
+        {
+          "word": "figure out",
+          "meaning": "hiểu ra, tìm ra",
+          "ipa": "/ˌfɪɡ.jɚ ˈaʊt/",
+          "example": "That's difficult to figure out."
+        },
+        {
+          "word": "miss out on ...",
+          "meaning": "bỏ lỡ ...",
+          "star": true,
+          "ipa": "/mɪs aʊt ɑːn/",
+          "example": "Kids miss out on boredom."
+        },
+        {
+          "word": "boredom",
+          "meaning": "sự buồn chán",
+          "ipa": "/ˈbɔːr.dəm/",
+          "example": "Kids miss out on boredom."
+        },
+        {
+          "word": "horror movie",
+          "meaning": "phim kinh dị",
+          "ipa": "/ˈhɔːr.ɚ ˌmuː.vi/",
+          "example": "We chose some horror movies."
+        },
+        {
+          "word": "a big deal",
+          "meaning": "chuyện lớn, dịp đáng kể",
+          "star": true,
+          "ipa": "/ə bɪɡ diːl/",
+          "example": "A movie was a big deal."
+        },
+        {
+          "word": "binging",
+          "meaning": "xem hoặc ăn liên tù tì",
+          "ipa": "/ˈbɪn.dʒɪŋ/",
+          "example": "There was no Netflix binging."
+        },
+        {
+          "word": "screen time",
+          "meaning": "thời gian dùng màn hình",
+          "ipa": "/ˈskriːn taɪm/",
+          "example": "There was no screen time."
+        }
+      ]
+    },
+    {
+      "id": "robots-and-ai-part-3",
+      "kind": "static",
+      "title": "Robots-And-AI-Part-3",
+      "langId": "en",
+      "createdAt": 1798094506298,
+      "audioUrl": "lessons/voa/robots-and-ai-part-3.mp3",
+      "duration": 127.152,
+      "sentences": [
+        {
+          "id": "robots-and-ai-part-3-1",
+          "text": "How will AI change the way people work?",
+          "start": 0.0,
+          "end": 2.81,
+          "subs": {
+            "vi": "AI sẽ thay đổi cách con người làm việc thế nào?"
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-2",
+          "text": "I think it will take over many repetitive tasks.",
+          "start": 4.85,
+          "end": 8.67,
+          "subs": {
+            "vi": "Mình nghĩ nó sẽ làm thay nhiều việc lặp đi lặp lại."
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-3",
+          "text": "For example, it can organize data or write simple reports.",
+          "start": 10.7,
+          "end": 15.32,
+          "subs": {
+            "vi": "Ví dụ, nó có thể sắp xếp dữ liệu hoặc viết báo cáo đơn giản."
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-4",
+          "text": "As a result, people can spend more time on difficult problems.",
+          "start": 17.35,
+          "end": 21.87,
+          "subs": {
+            "vi": "Nhờ vậy, con người có thêm thời gian cho các vấn đề khó."
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-5",
+          "text": "It can also help them stay on task.",
+          "start": 23.9,
+          "end": 26.5,
+          "subs": {
+            "vi": "Nó cũng giúp họ tập trung vào việc."
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-6",
+          "text": "Do you think AI can be creative?",
+          "start": 27.29,
+          "end": 29.79,
+          "subs": {
+            "vi": "Bạn có nghĩ AI có thể sáng tạo không?"
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-7",
+          "text": "To some extent, yes.",
+          "start": 31.82,
+          "end": 34.04,
+          "subs": {
+            "vi": "Ở mức độ nào đó thì có."
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-8",
+          "text": "It can already paint pictures and write poems.",
+          "start": 36.07,
+          "end": 39.61,
+          "subs": {
+            "vi": "Nó đã vẽ được tranh và làm được thơ."
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-9",
+          "text": "However, it learns from what humans have made before.",
+          "start": 41.64,
+          "end": 45.39,
+          "subs": {
+            "vi": "Tuy nhiên, nó học từ những gì con người đã làm ra."
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-10",
+          "text": "So, for me, human feelings are still very important.",
+          "start": 47.42,
+          "end": 51.44,
+          "subs": {
+            "vi": "Nên với mình, cảm xúc con người vẫn rất quan trọng."
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-11",
+          "text": "What are the risks of using AI?",
+          "start": 52.22,
+          "end": 54.49,
+          "subs": {
+            "vi": "Dùng AI có rủi ro gì?"
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-12",
+          "text": "One risk is that some people may use it in the wrong way.",
+          "start": 56.52,
+          "end": 60.85,
+          "subs": {
+            "vi": "Một rủi ro là có người dùng nó sai cách."
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-13",
+          "text": "They could spread false information, for instance.",
+          "start": 62.88,
+          "end": 66.39,
+          "subs": {
+            "vi": "Ví dụ, họ có thể lan truyền tin sai."
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-14",
+          "text": "That is why we need responsible people at the helm.",
+          "start": 68.42,
+          "end": 72.17,
+          "subs": {
+            "vi": "Vì vậy cần những người có trách nhiệm cầm lái."
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-15",
+          "text": "Clear rules are necessary too.",
+          "start": 74.21,
+          "end": 77.09,
+          "subs": {
+            "vi": "Cũng cần có quy định rõ ràng."
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-16",
+          "text": "Which jobs should robots do?",
+          "start": 77.88,
+          "end": 80.07,
+          "subs": {
+            "vi": "Robot nên làm những công việc nào?"
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-17",
+          "text": "In my opinion, they should do dangerous jobs first.",
+          "start": 82.1,
+          "end": 86.14,
+          "subs": {
+            "vi": "Theo mình, trước hết chúng nên làm các việc nguy hiểm."
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-18",
+          "text": "They can work in very hot places or check damaged buildings.",
+          "start": 88.18,
+          "end": 92.55,
+          "subs": {
+            "vi": "Chúng có thể làm ở nơi rất nóng hoặc kiểm tra công trình hư hỏng."
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-19",
+          "text": "This way, people do not have to put their lives at risk.",
+          "start": 94.58,
+          "end": 98.31,
+          "subs": {
+            "vi": "Như vậy con người không phải liều mạng."
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-20",
+          "text": "That would be a great benefit to society.",
+          "start": 100.34,
+          "end": 103.4,
+          "subs": {
+            "vi": "Đó sẽ là lợi ích lớn cho xã hội."
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-21",
+          "text": "Would you like to have a robot at home?",
+          "start": 104.18,
+          "end": 106.49,
+          "subs": {
+            "vi": "Bạn có muốn có một robot ở nhà không?"
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-22",
+          "text": "Yes, I would love to.",
+          "start": 108.53,
+          "end": 110.72,
+          "subs": {
+            "vi": "Có, mình rất muốn."
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-23",
+          "text": "It could clean the floor and remind me of my plans.",
+          "start": 112.75,
+          "end": 116.69,
+          "subs": {
+            "vi": "Nó có thể lau sàn và nhắc mình về kế hoạch."
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-24",
+          "text": "Then I would have more time for my family.",
+          "start": 118.73,
+          "end": 121.9,
+          "subs": {
+            "vi": "Khi đó mình có thêm thời gian cho gia đình."
+          }
+        },
+        {
+          "id": "robots-and-ai-part-3-25",
+          "text": "I would still cook with them, though.",
+          "start": 123.94,
+          "end": 126.37,
+          "subs": {
+            "vi": "Nhưng mình vẫn sẽ nấu ăn cùng gia đình."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/english/1501/1532-Patricia-AI-Robots.htm",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "B1",
+      "vocab": [
+        {
+          "word": "stay on task",
+          "meaning": "tập trung vào việc",
+          "star": true,
+          "ipa": "/steɪ ɑːn tæsk/",
+          "example": "A list helps me stay on task."
+        },
+        {
+          "word": "at the helm",
+          "meaning": "nắm quyền dẫn dắt",
+          "star": true,
+          "ipa": "/æt ðə helm/",
+          "example": "She is at the helm now."
+        },
+        {
+          "word": "take over",
+          "meaning": "làm thay, tiếp quản",
+          "ipa": "/teɪk ˈoʊvər/",
+          "example": "Machines take over hard work."
+        },
+        {
+          "word": "repetitive",
+          "meaning": "lặp đi lặp lại",
+          "ipa": "/rɪˈpetətɪv/",
+          "example": "The work is very repetitive."
+        },
+        {
+          "word": "organize data",
+          "meaning": "sắp xếp dữ liệu",
+          "ipa": "/ˈɔːrɡənaɪz ˈdeɪtə/",
+          "example": "This tool can organize data."
+        },
+        {
+          "word": "report",
+          "meaning": "báo cáo",
+          "ipa": "/rɪˈpɔːrt/",
+          "example": "I write a report weekly."
+        },
+        {
+          "word": "as a result",
+          "meaning": "nhờ vậy, kết quả là",
+          "ipa": "/əz ə rɪˈzʌlt/",
+          "example": "As a result, we saved time."
+        },
+        {
+          "word": "creative",
+          "meaning": "sáng tạo",
+          "ipa": "/kriˈeɪtɪv/",
+          "example": "My wife is very creative."
+        },
+        {
+          "word": "poem",
+          "meaning": "bài thơ",
+          "ipa": "/ˈpoʊəm/",
+          "example": "He wrote a short poem."
+        },
+        {
+          "word": "risk",
+          "meaning": "rủi ro",
+          "ipa": "/rɪsk/",
+          "example": "Every plan has some risk."
+        },
+        {
+          "word": "spread",
+          "meaning": "lan truyền",
+          "ipa": "/spred/",
+          "example": "News can spread very fast."
+        },
+        {
+          "word": "false information",
+          "meaning": "thông tin sai",
+          "ipa": "/fɔːls ˌɪnfərˈmeɪʃn/",
+          "example": "Don't share false information."
+        },
+        {
+          "word": "responsible",
+          "meaning": "có trách nhiệm",
+          "ipa": "/rɪˈspɑːnsəbl/",
+          "example": "He is a responsible driver."
+        },
+        {
+          "word": "rule",
+          "meaning": "quy định",
+          "ipa": "/ruːl/",
+          "example": "We follow the safety rules."
+        },
+        {
+          "word": "in my opinion",
+          "meaning": "theo tôi",
+          "ipa": "/ɪn maɪ əˈpɪnjən/",
+          "example": "In my opinion, it's fair."
+        },
+        {
+          "word": "damaged",
+          "meaning": "bị hư hỏng",
+          "ipa": "/ˈdæmɪdʒd/",
+          "example": "The car was badly damaged."
+        },
+        {
+          "word": "put their lives at risk",
+          "meaning": "liều mạng",
+          "ipa": "/pʊt ðer laɪvz æt rɪsk/",
+          "example": "Firefighters put their lives at risk."
+        },
+        {
+          "word": "benefit",
+          "meaning": "lợi ích",
+          "ipa": "/ˈbenɪfɪt/",
+          "example": "Exercise has many benefits."
+        },
+        {
+          "word": "society",
+          "meaning": "xã hội",
+          "ipa": "/səˈsaɪəti/",
+          "example": "Science helps our society."
+        },
+        {
+          "word": "remind me of",
+          "meaning": "nhắc tôi về",
+          "ipa": "/rɪˈmaɪnd mi əv/",
+          "example": "Please remind me of the meeting."
+        }
+      ]
+    },
+    {
+      "id": "robots-and-ai",
+      "kind": "static",
+      "title": "Robots-And-AI",
+      "langId": "en",
+      "createdAt": 1798094755761,
+      "audioUrl": "lessons/voa/robots-and-ai.mp3",
+      "duration": 304.488,
+      "sentences": [
+        {
+          "id": "robots-and-ai-1",
+          "text": "Hi, John.",
+          "start": 0.0,
+          "end": 1.3,
+          "subs": {
+            "vi": "Chào John."
+          }
+        },
+        {
+          "id": "robots-and-ai-2",
+          "text": "Hey.",
+          "start": 3.34,
+          "end": 4.33,
+          "subs": {
+            "vi": "Chào bạn."
+          }
+        },
+        {
+          "id": "robots-and-ai-3",
+          "text": "Today we're talking about artificial intelligence, or AI.",
+          "start": 5.11,
+          "end": 8.81,
+          "subs": {
+            "vi": "Hôm nay mình nói về trí tuệ nhân tạo, hay AI."
+          }
+        },
+        {
+          "id": "robots-and-ai-4",
+          "text": "Maybe we'll get into a little bit of robotics.",
+          "start": 9.6,
+          "end": 12.49,
+          "subs": {
+            "vi": "Có lẽ mình cũng bàn một chút về robot."
+          }
+        },
+        {
+          "id": "robots-and-ai-5",
+          "text": "I like it.",
+          "start": 14.52,
+          "end": 15.75,
+          "subs": {
+            "vi": "Mình thích đấy."
+          }
+        },
+        {
+          "id": "robots-and-ai-6",
+          "text": "I just wanted to know your take on how you think this will change our society.",
+          "start": 16.54,
+          "end": 20.86,
+          "subs": {
+            "vi": "Mình muốn biết quan điểm của bạn về việc điều này sẽ thay đổi xã hội ra sao."
+          }
+        },
+        {
+          "id": "robots-and-ai-7",
+          "text": "I mean the advancements that have been made so far in AI and robotics.",
+          "start": 21.65,
+          "end": 26.48,
+          "subs": {
+            "vi": "Ý mình là những tiến bộ đã đạt được đến nay về AI và robot."
+          }
+        },
+        {
+          "id": "robots-and-ai-8",
+          "text": "Well, I mean, we've already seen a huge push towards AI.",
+          "start": 28.51,
+          "end": 32.12,
+          "subs": {
+            "vi": "Chà, mình thấy đã có một làn sóng rất mạnh hướng đến AI."
+          }
+        },
+        {
+          "id": "robots-and-ai-9",
+          "text": "It ranges from AI in think tanks and things of that nature to people just exploring the idea of AI.",
+          "start": 34.15,
+          "end": 41.02,
+          "subs": {
+            "vi": "Từ AI trong các viện nghiên cứu chính sách và những nơi tương tự, đến những người chỉ đang khám phá ý tưởng về AI."
+          }
+        },
+        {
+          "id": "robots-and-ai-10",
+          "text": "They use it to write their own books, poetry and art.",
+          "start": 43.06,
+          "end": 46.3,
+          "subs": {
+            "vi": "Họ dùng nó để viết sách, làm thơ và sáng tác nghệ thuật."
+          }
+        },
+        {
+          "id": "robots-and-ai-11",
+          "text": "There is AI that is painting.",
+          "start": 48.34,
+          "end": 50.5,
+          "subs": {
+            "vi": "Có cả AI biết vẽ tranh."
+          }
+        },
+        {
+          "id": "robots-and-ai-12",
+          "text": "I think the possibilities are endless.",
+          "start": 52.54,
+          "end": 54.85,
+          "subs": {
+            "vi": "Mình nghĩ khả năng là vô tận."
+          }
+        },
+        {
+          "id": "robots-and-ai-13",
+          "text": "We will see development and exploration into ideas and areas we've never even thought of.",
+          "start": 56.88,
+          "end": 62.33,
+          "subs": {
+            "vi": "Chúng ta sẽ thấy sự phát triển và khám phá những ý tưởng, lĩnh vực chưa từng nghĩ tới."
+          }
+        },
+        {
+          "id": "robots-and-ai-14",
+          "text": "Think about the idea of an AI painter or sculptor.",
+          "start": 64.37,
+          "end": 67.64,
+          "subs": {
+            "vi": "Hãy nghĩ đến một họa sĩ hay nhà điêu khắc AI."
+          }
+        },
+        {
+          "id": "robots-and-ai-15",
+          "text": "They can probably pull together the knowledge of all the painters and artists of the world.",
+          "start": 69.67,
+          "end": 74.45,
+          "subs": {
+            "vi": "Có lẽ nó gom được kiến thức của mọi họa sĩ và nghệ sĩ trên thế giới."
+          }
+        },
+        {
+          "id": "robots-and-ai-16",
+          "text": "And they could form some entirely new form of expressionism or something of that nature.",
+          "start": 76.49,
+          "end": 81.77,
+          "subs": {
+            "vi": "Rồi tạo ra một dạng trường phái biểu hiện hoàn toàn mới, hay đại loại vậy."
+          }
+        },
+        {
+          "id": "robots-and-ai-17",
+          "text": "Then there's the idea of AI in medicine.",
+          "start": 83.81,
+          "end": 86.48,
+          "subs": {
+            "vi": "Rồi còn ý tưởng dùng AI trong y học."
+          }
+        },
+        {
+          "id": "robots-and-ai-18",
+          "text": "It can explore different ways of doing things, things that humans have never thought of.",
+          "start": 88.51,
+          "end": 93.39,
+          "subs": {
+            "vi": "Nó có thể khám phá những cách làm khác, những điều con người chưa từng nghĩ tới."
+          }
+        },
+        {
+          "id": "robots-and-ai-19",
+          "text": "Computers can process and, for lack of a better word, think at sheer speed.",
+          "start": 95.42,
+          "end": 100.04,
+          "subs": {
+            "vi": "Máy tính có thể xử lý và, tạm gọi là suy nghĩ, với tốc độ cực nhanh."
+          }
+        },
+        {
+          "id": "robots-and-ai-20",
+          "text": "So I think the potential for growth in this area is endless.",
+          "start": 102.07,
+          "end": 105.51,
+          "subs": {
+            "vi": "Nên mình nghĩ tiềm năng phát triển của lĩnh vực này là vô tận."
+          }
+        },
+        {
+          "id": "robots-and-ai-21",
+          "text": "Overall, do you think these things will improve or worsen our society?",
+          "start": 106.3,
+          "end": 110.5,
+          "subs": {
+            "vi": "Nhìn chung, bạn nghĩ những thứ này sẽ làm xã hội tốt lên hay xấu đi?"
+          }
+        },
+        {
+          "id": "robots-and-ai-22",
+          "text": "Well, like anything, I think it has the potential to do both.",
+          "start": 112.54,
+          "end": 116.31,
+          "subs": {
+            "vi": "Chà, như mọi thứ khác, mình nghĩ nó có thể làm cả hai."
+          }
+        },
+        {
+          "id": "robots-and-ai-23",
+          "text": "If we're not careful, it could lead to the corruption of minds.",
+          "start": 118.34,
+          "end": 121.81,
+          "subs": {
+            "vi": "Nếu không cẩn thận, nó có thể làm tha hóa tâm trí con người."
+          }
+        },
+        {
+          "id": "robots-and-ai-24",
+          "text": "People could abuse these advancements to oppress or subjugate others.",
+          "start": 123.84,
+          "end": 128.07,
+          "subs": {
+            "vi": "Người ta có thể lạm dụng các tiến bộ này để áp bức hoặc thống trị người khác."
+          }
+        },
+        {
+          "id": "robots-and-ai-25",
+          "text": "With the proper minds at the helm, this could benefit humanity.",
+          "start": 130.1,
+          "end": 133.95,
+          "subs": {
+            "vi": "Nếu có những người đúng đắn cầm lái, nó có thể mang lại lợi ích cho nhân loại."
+          }
+        },
+        {
+          "id": "robots-and-ai-26",
+          "text": "AI could take care of things like surgeries and exploration into dangerous areas.",
+          "start": 135.98,
+          "end": 141.39,
+          "subs": {
+            "vi": "AI có thể lo những việc như phẫu thuật và thám hiểm những vùng nguy hiểm."
+          }
+        },
+        {
+          "id": "robots-and-ai-27",
+          "text": "Then humans would no longer need to endanger themselves to engage in exploration.",
+          "start": 143.42,
+          "end": 148.45,
+          "subs": {
+            "vi": "Khi đó con người không còn phải liều mình để đi thám hiểm."
+          }
+        },
+        {
+          "id": "robots-and-ai-28",
+          "text": "These AIs can do the exploration for us, and we can benefit from what they find.",
+          "start": 150.48,
+          "end": 155.67,
+          "subs": {
+            "vi": "Các AI này có thể thám hiểm thay ta, và ta hưởng lợi từ những gì chúng tìm thấy."
+          }
+        },
+        {
+          "id": "robots-and-ai-29",
+          "text": "That's not to say that humans can't still explore all these amazing new things.",
+          "start": 157.7,
+          "end": 162.34,
+          "subs": {
+            "vi": "Nói vậy không có nghĩa là con người không còn được khám phá những điều mới tuyệt vời."
+          }
+        },
+        {
+          "id": "robots-and-ai-30",
+          "text": "It just means that we can reduce that crazy level of danger.",
+          "start": 164.38,
+          "end": 168.1,
+          "subs": {
+            "vi": "Chỉ là ta có thể giảm mức độ nguy hiểm khủng khiếp đó."
+          }
+        },
+        {
+          "id": "robots-and-ai-31",
+          "text": "Then humans can spend their time exploring other pastimes and leisure activities.",
+          "start": 170.14,
+          "end": 174.94,
+          "subs": {
+            "vi": "Khi đó con người có thể dành thời gian cho những thú vui và hoạt động giải trí khác."
+          }
+        },
+        {
+          "id": "robots-and-ai-32",
+          "text": "Those can improve their minds, their bodies and their souls, however you want to put it.",
+          "start": 176.98,
+          "end": 182.02,
+          "subs": {
+            "vi": "Những thứ đó giúp trí óc, cơ thể và tâm hồn tốt hơn, bạn muốn gọi sao cũng được."
+          }
+        },
+        {
+          "id": "robots-and-ai-33",
+          "text": "Interesting, very interesting ideas.",
+          "start": 182.81,
+          "end": 185.55,
+          "subs": {
+            "vi": "Hay đấy, những ý tưởng rất thú vị."
+          }
+        },
+        {
+          "id": "robots-and-ai-34",
+          "text": "Say you could have AI or a robot to help you with something in your everyday life.",
+          "start": 186.34,
+          "end": 191.24,
+          "subs": {
+            "vi": "Giả sử bạn có AI hay robot giúp một việc trong cuộc sống hằng ngày."
+          }
+        },
+        {
+          "id": "robots-and-ai-35",
+          "text": "What do you think you would want help with? What would you use a robot for?",
+          "start": 192.02,
+          "end": 195.8,
+          "subs": {
+            "vi": "Bạn muốn được giúp việc gì? Bạn sẽ dùng robot để làm gì?"
+          }
+        },
+        {
+          "id": "robots-and-ai-36",
+          "text": "What activities or tasks? Basically, it would be like a personal assistant.",
+          "start": 197.83,
+          "end": 202.47,
+          "subs": {
+            "vi": "Hoạt động hay công việc gì à? Về cơ bản, nó sẽ giống một trợ lý riêng."
+          }
+        },
+        {
+          "id": "robots-and-ai-37",
+          "text": "I would have somebody to help me organize my day and my activities.",
+          "start": 204.5,
+          "end": 208.61,
+          "subs": {
+            "vi": "Mình sẽ có người giúp sắp xếp ngày và các hoạt động."
+          }
+        },
+        {
+          "id": "robots-and-ai-38",
+          "text": "It would help me stay on task, stay focused and take care of the cleaning.",
+          "start": 210.65,
+          "end": 214.85,
+          "subs": {
+            "vi": "Nó giúp mình bám sát công việc, giữ tập trung và lo dọn dẹp."
+          }
+        },
+        {
+          "id": "robots-and-ai-39",
+          "text": "I love cooking, so I would probably still want to do some of that myself.",
+          "start": 216.89,
+          "end": 221.17,
+          "subs": {
+            "vi": "Mình thích nấu ăn, nên chắc vẫn muốn tự làm một phần."
+          }
+        },
+        {
+          "id": "robots-and-ai-40",
+          "text": "But there may be days when I'm busy.",
+          "start": 223.2,
+          "end": 225.46,
+          "subs": {
+            "vi": "Nhưng có thể có những ngày mình bận."
+          }
+        },
+        {
+          "id": "robots-and-ai-41",
+          "text": "So an AI, whether it's in robot form or something like that, could take care of those tasks for me.",
+          "start": 227.5,
+          "end": 233.5,
+          "subs": {
+            "vi": "Khi đó một AI, dạng robot hay gì đó tương tự, có thể làm các việc ấy cho mình."
+          }
+        },
+        {
+          "id": "robots-and-ai-42",
+          "text": "Then I could be more productive in the other areas of my life that need it. That would be fantastic.",
+          "start": 235.54,
+          "end": 241.11,
+          "subs": {
+            "vi": "Rồi mình làm việc hiệu quả hơn ở những mặt khác cần đến. Vậy thì tuyệt vời."
+          }
+        },
+        {
+          "id": "robots-and-ai-43",
+          "text": "Yeah, I agree. I would love to have someone who could do chores around the house for me, like cleaning.",
+          "start": 241.9,
+          "end": 247.78,
+          "subs": {
+            "vi": "Ừ, mình đồng ý. Mình rất muốn có ai làm việc nhà giúp, như dọn dẹp."
+          }
+        },
+        {
+          "id": "robots-and-ai-44",
+          "text": "Yeah, thanks for your ideas, John. It was awesome to talk to you.",
+          "start": 248.57,
+          "end": 252.56,
+          "subs": {
+            "vi": "Cảm ơn ý kiến của bạn, John. Nói chuyện với bạn thật tuyệt."
+          }
+        },
+        {
+          "id": "robots-and-ai-45",
+          "text": "Not a problem. I look forward to the next time we talk.",
+          "start": 254.59,
+          "end": 258.03,
+          "subs": {
+            "vi": "Không có gì. Mình mong đến lần nói chuyện tới."
+          }
+        },
+        {
+          "id": "robots-and-ai-46",
+          "text": "Now a quick review.",
+          "start": 258.82,
+          "end": 260.41,
+          "subs": {
+            "vi": "Giờ mình ôn nhanh nhé."
+          }
+        },
+        {
+          "id": "robots-and-ai-47",
+          "text": "What are Patricia and John talking about?",
+          "start": 261.19,
+          "end": 263.93,
+          "subs": {
+            "vi": "Patricia và John đang nói về điều gì?"
+          }
+        },
+        {
+          "id": "robots-and-ai-48",
+          "text": "They are talking about artificial intelligence and robotics.",
+          "start": 265.97,
+          "end": 269.53,
+          "subs": {
+            "vi": "Họ đang nói về trí tuệ nhân tạo và robot."
+          }
+        },
+        {
+          "id": "robots-and-ai-49",
+          "text": "What creative things can AI do, according to John?",
+          "start": 270.31,
+          "end": 273.75,
+          "subs": {
+            "vi": "Theo John, AI làm được những việc sáng tạo nào?"
+          }
+        },
+        {
+          "id": "robots-and-ai-50",
+          "text": "It can write books and poetry, and it can paint.",
+          "start": 275.78,
+          "end": 278.72,
+          "subs": {
+            "vi": "Nó viết được sách, làm thơ và vẽ tranh."
+          }
+        },
+        {
+          "id": "robots-and-ai-51",
+          "text": "What risk does John mention?",
+          "start": 279.5,
+          "end": 281.38,
+          "subs": {
+            "vi": "John nhắc đến rủi ro nào?"
+          }
+        },
+        {
+          "id": "robots-and-ai-52",
+          "text": "People could use AI to oppress others.",
+          "start": 283.42,
+          "end": 286.04,
+          "subs": {
+            "vi": "Người ta có thể dùng AI để áp bức người khác."
+          }
+        },
+        {
+          "id": "robots-and-ai-53",
+          "text": "How could AI help with exploration?",
+          "start": 286.82,
+          "end": 289.25,
+          "subs": {
+            "vi": "AI có thể giúp việc thám hiểm thế nào?"
+          }
+        },
+        {
+          "id": "robots-and-ai-54",
+          "text": "It could explore dangerous areas instead of humans.",
+          "start": 291.29,
+          "end": 294.51,
+          "subs": {
+            "vi": "Nó có thể thám hiểm vùng nguy hiểm thay con người."
+          }
+        },
+        {
+          "id": "robots-and-ai-55",
+          "text": "What would John use a robot for?",
+          "start": 295.3,
+          "end": 297.51,
+          "subs": {
+            "vi": "John sẽ dùng robot để làm gì?"
+          }
+        },
+        {
+          "id": "robots-and-ai-56",
+          "text": "He would use it as a personal assistant to organize his day and clean.",
+          "start": 299.54,
+          "end": 303.7,
+          "subs": {
+            "vi": "Anh ấy sẽ dùng nó làm trợ lý riêng để sắp xếp ngày và dọn dẹp."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/english/1501/1532-Patricia-AI-Robots.htm",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "B1",
+      "vocab": [
+        {
+          "word": "your take on ...",
+          "meaning": "quan điểm của bạn về ...",
+          "star": true,
+          "ipa": "/jɔːr teɪk ɑːn/",
+          "example": "What's your take on AI?"
+        },
+        {
+          "word": "or something of that nature",
+          "meaning": "hoặc đại loại vậy",
+          "star": true,
+          "ipa": "/ɔːr ˈsʌmθɪŋ əv ðæt ˈneɪtʃər/",
+          "example": "A drawing or something of that nature."
+        },
+        {
+          "word": "for lack of a better word",
+          "meaning": "tạm gọi vậy",
+          "star": true,
+          "ipa": "/fər læk əv ə ˈbetər wɜːrd/",
+          "example": "It's, for lack of a better word, magic."
+        },
+        {
+          "word": "at the helm",
+          "meaning": "nắm quyền dẫn dắt",
+          "star": true,
+          "ipa": "/æt ðə helm/",
+          "example": "We need good people at the helm."
+        },
+        {
+          "word": "stay on task",
+          "meaning": "tập trung vào việc đang làm",
+          "star": true,
+          "ipa": "/steɪ ɑːn tæsk/",
+          "example": "Music helps me stay on task."
+        },
+        {
+          "word": "artificial intelligence",
+          "meaning": "trí tuệ nhân tạo",
+          "ipa": "/ˌɑːrtɪˈfɪʃl ɪnˈtelɪdʒəns/",
+          "example": "I use artificial intelligence daily."
+        },
+        {
+          "word": "robotics",
+          "meaning": "ngành robot",
+          "ipa": "/roʊˈbɑːtɪks/",
+          "example": "He studies robotics at school."
+        },
+        {
+          "word": "advancement",
+          "meaning": "sự tiến bộ",
+          "ipa": "/ədˈvænsmənt/",
+          "example": "This is a big advancement."
+        },
+        {
+          "word": "a huge push towards",
+          "meaning": "làn sóng thúc đẩy mạnh về",
+          "ipa": "/ə hjuːdʒ pʊʃ təˈwɔːrdz/",
+          "example": "A huge push towards electric cars."
+        },
+        {
+          "word": "think tank",
+          "meaning": "viện nghiên cứu chính sách",
+          "ipa": "/ˈθɪŋk tæŋk/",
+          "example": "She works at a think tank."
+        },
+        {
+          "word": "the possibilities are endless",
+          "meaning": "khả năng là vô tận",
+          "ipa": "/ðə ˌpɑːsəˈbɪlətiz ɑːr ˈendləs/",
+          "example": "With AI, the possibilities are endless."
+        },
+        {
+          "word": "sculptor",
+          "meaning": "nhà điêu khắc",
+          "ipa": "/ˈskʌlptər/",
+          "example": "The sculptor made this statue."
+        },
+        {
+          "word": "sheer speed",
+          "meaning": "tốc độ cực nhanh",
+          "ipa": "/ʃɪr spiːd/",
+          "example": "The sheer speed surprised me."
+        },
+        {
+          "word": "worsen",
+          "meaning": "làm xấu đi",
+          "ipa": "/ˈwɜːrsn/",
+          "example": "Stress can worsen your sleep."
+        },
+        {
+          "word": "oppress",
+          "meaning": "áp bức",
+          "ipa": "/əˈpres/",
+          "example": "Leaders should not oppress people."
+        },
+        {
+          "word": "humanity",
+          "meaning": "nhân loại",
+          "ipa": "/hjuːˈmænəti/",
+          "example": "Science can help humanity."
+        },
+        {
+          "word": "endanger",
+          "meaning": "gây nguy hiểm",
+          "ipa": "/ɪnˈdeɪndʒər/",
+          "example": "Don't endanger your own life."
+        },
+        {
+          "word": "pastime",
+          "meaning": "thú tiêu khiển",
+          "ipa": "/ˈpæstaɪm/",
+          "example": "Reading is my favorite pastime."
+        },
+        {
+          "word": "leisure",
+          "meaning": "thời gian rảnh, giải trí",
+          "ipa": "/ˈliːʒər/",
+          "example": "I swim in my leisure time."
+        },
+        {
+          "word": "personal assistant",
+          "meaning": "trợ lý riêng",
+          "ipa": "/ˈpɜːrsənl əˈsɪstənt/",
+          "example": "My boss has a personal assistant."
+        },
+        {
+          "word": "productive",
+          "meaning": "làm việc hiệu quả",
+          "ipa": "/prəˈdʌktɪv/",
+          "example": "I'm productive in the morning."
+        },
+        {
+          "word": "chores",
+          "meaning": "việc nhà",
+          "ipa": "/tʃɔːrz/",
+          "example": "We share the chores."
+        },
+        {
+          "word": "look forward to",
+          "meaning": "mong chờ",
+          "ipa": "/lʊk ˈfɔːrwərd tuː/",
+          "example": "I look forward to the weekend."
+        }
+      ]
+    },
+    {
+      "id": "technology-better-or-worse-part-3",
+      "kind": "static",
+      "title": "Technology-Better-Or-Worse-Part-3",
+      "langId": "en",
+      "createdAt": 1798094851804,
+      "audioUrl": "lessons/voa/technology-better-or-worse-part-3.mp3",
+      "duration": 119.784,
+      "sentences": [
+        {
+          "id": "technology-better-or-worse-part-3-1",
+          "text": "Is technology making life better or worse?",
+          "start": 0.0,
+          "end": 2.86,
+          "subs": {
+            "vi": "Công nghệ đang làm cuộc sống tốt lên hay xấu đi?"
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-2",
+          "text": "I think it is doing both.",
+          "start": 4.9,
+          "end": 6.82,
+          "subs": {
+            "vi": "Mình nghĩ cả hai."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-3",
+          "text": "It has its advantages and disadvantages.",
+          "start": 8.86,
+          "end": 11.89,
+          "subs": {
+            "vi": "Nó có mặt lợi và mặt hại."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-4",
+          "text": "We can access information easily, but we can also become addicted to our phones.",
+          "start": 13.92,
+          "end": 18.8,
+          "subs": {
+            "vi": "Ta tiếp cận thông tin dễ dàng, nhưng cũng có thể nghiện điện thoại."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-5",
+          "text": "It really depends on how we use it.",
+          "start": 20.83,
+          "end": 23.33,
+          "subs": {
+            "vi": "Thật ra còn tùy ta dùng nó thế nào."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-6",
+          "text": "How has the internet changed the way people learn?",
+          "start": 24.12,
+          "end": 27.08,
+          "subs": {
+            "vi": "Internet đã thay đổi cách con người học thế nào?"
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-7",
+          "text": "It has made learning much more convenient.",
+          "start": 29.11,
+          "end": 31.81,
+          "subs": {
+            "vi": "Nó làm việc học tiện hơn nhiều."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-8",
+          "text": "People can look up almost anything in a few seconds.",
+          "start": 33.84,
+          "end": 36.94,
+          "subs": {
+            "vi": "Người ta tra được gần như mọi thứ trong vài giây."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-9",
+          "text": "For instance, I often watch tutorials when I want to learn something new.",
+          "start": 38.98,
+          "end": 43.04,
+          "subs": {
+            "vi": "Ví dụ, mình hay xem bài hướng dẫn khi muốn học điều mới."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-10",
+          "text": "Still, we need to check whether the information is true.",
+          "start": 45.07,
+          "end": 48.25,
+          "subs": {
+            "vi": "Dù vậy, ta cần kiểm tra thông tin có đúng không."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-11",
+          "text": "Can online chatting replace face-to-face conversation?",
+          "start": 49.03,
+          "end": 52.69,
+          "subs": {
+            "vi": "Trò chuyện trên mạng có thay được nói chuyện trực tiếp không?"
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-12",
+          "text": "No, I do not think so.",
+          "start": 54.72,
+          "end": 56.6,
+          "subs": {
+            "vi": "Không, mình không nghĩ vậy."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-13",
+          "text": "Messages are fast, but they cannot take the place of a real talk.",
+          "start": 58.63,
+          "end": 62.6,
+          "subs": {
+            "vi": "Tin nhắn thì nhanh, nhưng không thay được một cuộc trò chuyện thật."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-14",
+          "text": "When we meet in person, we can see each other's faces.",
+          "start": 64.63,
+          "end": 67.73,
+          "subs": {
+            "vi": "Khi gặp trực tiếp, ta thấy được nét mặt của nhau."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-15",
+          "text": "That helps us understand each other better.",
+          "start": 69.77,
+          "end": 72.46,
+          "subs": {
+            "vi": "Điều đó giúp ta hiểu nhau hơn."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-16",
+          "text": "What can parents do to limit screen time?",
+          "start": 73.25,
+          "end": 75.7,
+          "subs": {
+            "vi": "Cha mẹ có thể làm gì để hạn chế thời gian dùng màn hình?"
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-17",
+          "text": "First of all, they should set a good example.",
+          "start": 77.74,
+          "end": 80.38,
+          "subs": {
+            "vi": "Trước hết, họ nên làm gương tốt."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-18",
+          "text": "They can put boundaries in place, such as no phones at dinner.",
+          "start": 82.42,
+          "end": 85.88,
+          "subs": {
+            "vi": "Họ có thể đặt giới hạn, như không dùng điện thoại trong bữa tối."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-19",
+          "text": "They can also plan family activities.",
+          "start": 87.91,
+          "end": 90.61,
+          "subs": {
+            "vi": "Họ cũng có thể lên kế hoạch hoạt động gia đình."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-20",
+          "text": "In that way, children will not feel bored.",
+          "start": 92.64,
+          "end": 95.24,
+          "subs": {
+            "vi": "Như vậy trẻ sẽ không thấy chán."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-21",
+          "text": "Which area has benefited the most from technology?",
+          "start": 96.02,
+          "end": 99.25,
+          "subs": {
+            "vi": "Lĩnh vực nào được lợi nhiều nhất từ công nghệ?"
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-22",
+          "text": "Medicine is the first thing that comes to mind.",
+          "start": 101.28,
+          "end": 104.19,
+          "subs": {
+            "vi": "Y học là điều đầu tiên mình nghĩ tới."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-23",
+          "text": "Doctors now have much better tools than before.",
+          "start": 106.22,
+          "end": 109.3,
+          "subs": {
+            "vi": "Bác sĩ giờ có công cụ tốt hơn trước nhiều."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-24",
+          "text": "Some robots can even help with surgery.",
+          "start": 111.34,
+          "end": 114.15,
+          "subs": {
+            "vi": "Một số robot còn hỗ trợ phẫu thuật được."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-part-3-25",
+          "text": "This makes a big difference in people's lives.",
+          "start": 116.18,
+          "end": 119.0,
+          "subs": {
+            "vi": "Điều này tạo khác biệt lớn cho cuộc sống con người."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/english/1501/1531-Patricia-Technology.htm",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "B1",
+      "vocab": [
+        {
+          "word": "take the place of",
+          "meaning": "thay thế",
+          "star": true,
+          "ipa": "/teɪk ðə pleɪs əv/",
+          "example": "Video can't take the place of visits."
+        },
+        {
+          "word": "put boundaries in place",
+          "meaning": "đặt ra giới hạn",
+          "star": true,
+          "ipa": "/pʊt ˈbaʊndriz ɪn pleɪs/",
+          "example": "We put boundaries in place early."
+        },
+        {
+          "word": "comes to mind",
+          "meaning": "chợt nghĩ đến",
+          "star": true,
+          "ipa": "/kʌmz tə maɪnd/",
+          "example": "Nothing comes to mind now."
+        },
+        {
+          "word": "advantage",
+          "meaning": "mặt lợi",
+          "ipa": "/ədˈvæntɪdʒ/",
+          "example": "The main advantage is speed."
+        },
+        {
+          "word": "disadvantage",
+          "meaning": "mặt hại",
+          "ipa": "/ˌdɪsədˈvæntɪdʒ/",
+          "example": "The only disadvantage is price."
+        },
+        {
+          "word": "access",
+          "meaning": "tiếp cận",
+          "ipa": "/ˈækses/",
+          "example": "Students can access the library."
+        },
+        {
+          "word": "become addicted to",
+          "meaning": "bị nghiện",
+          "ipa": "/bɪˈkʌm əˈdɪktɪd tuː/",
+          "example": "Some people become addicted to games."
+        },
+        {
+          "word": "depend on",
+          "meaning": "tùy vào",
+          "ipa": "/dɪˈpend ɑːn/",
+          "example": "Prices depend on the season."
+        },
+        {
+          "word": "convenient",
+          "meaning": "tiện lợi",
+          "ipa": "/kənˈviːniənt/",
+          "example": "Online payment is very convenient."
+        },
+        {
+          "word": "look up",
+          "meaning": "tra cứu",
+          "ipa": "/lʊk ʌp/",
+          "example": "I look up new words."
+        },
+        {
+          "word": "tutorial",
+          "meaning": "bài hướng dẫn",
+          "ipa": "/tuːˈtɔːriəl/",
+          "example": "This tutorial is very clear."
+        },
+        {
+          "word": "whether",
+          "meaning": "liệu có ... không",
+          "ipa": "/ˈweðər/",
+          "example": "Check whether it is true."
+        },
+        {
+          "word": "replace",
+          "meaning": "thay thế",
+          "ipa": "/rɪˈpleɪs/",
+          "example": "Can robots replace people?"
+        },
+        {
+          "word": "face-to-face",
+          "meaning": "trực tiếp",
+          "ipa": "/ˌfeɪs tə ˈfeɪs/",
+          "example": "I like face-to-face meetings."
+        },
+        {
+          "word": "in person",
+          "meaning": "gặp trực tiếp",
+          "ipa": "/ɪn ˈpɜːrsn/",
+          "example": "Let's talk in person."
+        },
+        {
+          "word": "screen time",
+          "meaning": "thời gian dùng màn hình",
+          "ipa": "/ˈskriːn taɪm/",
+          "example": "I cut my screen time."
+        },
+        {
+          "word": "set a good example",
+          "meaning": "làm gương tốt",
+          "ipa": "/set ə ɡʊd ɪɡˈzæmpl/",
+          "example": "Teachers set a good example."
+        },
+        {
+          "word": "activity",
+          "meaning": "hoạt động",
+          "ipa": "/ækˈtɪvəti/",
+          "example": "Camping is a fun activity."
+        },
+        {
+          "word": "surgery",
+          "meaning": "phẫu thuật",
+          "ipa": "/ˈsɜːrdʒəri/",
+          "example": "He had surgery last year."
+        },
+        {
+          "word": "make a big difference",
+          "meaning": "tạo khác biệt lớn",
+          "ipa": "/meɪk ə bɪɡ ˈdɪfrəns/",
+          "example": "Good sleep makes a big difference."
+        }
+      ]
+    },
+    {
+      "id": "technology-better-or-worse",
+      "kind": "static",
+      "title": "Technology-Better-Or-Worse",
+      "langId": "en",
+      "createdAt": 1798095081256,
+      "audioUrl": "lessons/voa/technology-better-or-worse.mp3",
+      "duration": 306.264,
+      "sentences": [
+        {
+          "id": "technology-better-or-worse-1",
+          "text": "Technology. Patricia, is it changing people for the better or for the worse?",
+          "start": 0.0,
+          "end": 5.33,
+          "subs": {
+            "vi": "Công nghệ. Patricia, nó đang làm con người tốt lên hay xấu đi?"
+          }
+        },
+        {
+          "id": "technology-better-or-worse-2",
+          "text": "I think it's doing both. It depends on the person.",
+          "start": 7.37,
+          "end": 10.54,
+          "subs": {
+            "vi": "Mình nghĩ cả hai. Còn tùy người."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-3",
+          "text": "I think technology is an amazing tool and resource.",
+          "start": 12.58,
+          "end": 16.06,
+          "subs": {
+            "vi": "Mình nghĩ công nghệ là công cụ và nguồn lực tuyệt vời."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-4",
+          "text": "But I also think that people can easily become addicted to things.",
+          "start": 18.1,
+          "end": 22.04,
+          "subs": {
+            "vi": "Nhưng mình cũng nghĩ người ta dễ bị nghiện."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-5",
+          "text": "I agree.",
+          "start": 22.82,
+          "end": 24.15,
+          "subs": {
+            "vi": "Mình đồng ý."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-6",
+          "text": "Yeah, like their phones or social media.",
+          "start": 26.18,
+          "end": 28.88,
+          "subs": {
+            "vi": "Ừ, như điện thoại hay mạng xã hội."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-7",
+          "text": "It's like anything in life. It has its advantages and disadvantages.",
+          "start": 30.91,
+          "end": 35.67,
+          "subs": {
+            "vi": "Giống mọi thứ trong đời. Nó có mặt lợi và mặt hại."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-8",
+          "text": "What do you think is one of the biggest advantages it has for us right now?",
+          "start": 36.46,
+          "end": 41.69,
+          "subs": {
+            "vi": "Bạn nghĩ một trong những lợi ích lớn nhất của nó hiện nay là gì?"
+          }
+        },
+        {
+          "id": "technology-better-or-worse-9",
+          "text": "I think information. We can access information so easily now.",
+          "start": 43.73,
+          "end": 48.08,
+          "subs": {
+            "vi": "Mình nghĩ là thông tin. Bây giờ mình tiếp cận thông tin rất dễ."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-10",
+          "text": "We can look up anything we can dream of doing.",
+          "start": 50.11,
+          "end": 52.88,
+          "subs": {
+            "vi": "Muốn làm gì mình cũng tra được."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-11",
+          "text": "We can Google it and find either a tutorial or a book.",
+          "start": 54.91,
+          "end": 58.42,
+          "subs": {
+            "vi": "Mình lên Google là tìm được bài hướng dẫn hoặc sách."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-12",
+          "text": "There's just endless information about every topic.",
+          "start": 60.46,
+          "end": 63.87,
+          "subs": {
+            "vi": "Chủ đề nào cũng có thông tin vô tận."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-13",
+          "text": "And if you can't find what you're looking for, you can write about it yourself online and help other people.",
+          "start": 65.9,
+          "end": 71.48,
+          "subs": {
+            "vi": "Nếu không tìm thấy thứ cần, bạn có thể tự viết lên mạng và giúp người khác."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-14",
+          "text": "So that is huge right now.",
+          "start": 73.51,
+          "end": 75.44,
+          "subs": {
+            "vi": "Nên hiện giờ điều đó rất lớn."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-15",
+          "text": "Okay. What about a negative side of technology?",
+          "start": 76.22,
+          "end": 79.9,
+          "subs": {
+            "vi": "Được. Còn mặt tiêu cực của công nghệ thì sao?"
+          }
+        },
+        {
+          "id": "technology-better-or-worse-16",
+          "text": "Is there something you think it's doing to impact us negatively?",
+          "start": 80.69,
+          "end": 84.8,
+          "subs": {
+            "vi": "Có điều gì bạn nghĩ nó đang ảnh hưởng xấu đến mình không?"
+          }
+        },
+        {
+          "id": "technology-better-or-worse-17",
+          "text": "I mean, it definitely impacts our relationships.",
+          "start": 86.83,
+          "end": 90.03,
+          "subs": {
+            "vi": "Ý mình là nó chắc chắn ảnh hưởng đến các mối quan hệ."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-18",
+          "text": "This is especially true for people who are inclined to be introverted.",
+          "start": 92.06,
+          "end": 96.15,
+          "subs": {
+            "vi": "Điều này đúng nhất với người có xu hướng hướng nội."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-19",
+          "text": "They're not forced to go outside their comfort zone so much.",
+          "start": 98.18,
+          "end": 101.72,
+          "subs": {
+            "vi": "Họ ít bị buộc phải bước ra khỏi vùng an toàn."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-20",
+          "text": "They can stay home and send messages, or just play video games and not really.",
+          "start": 103.75,
+          "end": 108.8,
+          "subs": {
+            "vi": "Họ có thể ở nhà nhắn tin, hoặc chỉ chơi game và không thật sự..."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-21",
+          "text": "Engage?",
+          "start": 109.58,
+          "end": 110.89,
+          "subs": {
+            "vi": "Tham gia à?"
+          }
+        },
+        {
+          "id": "technology-better-or-worse-22",
+          "text": "Yes, engage in socializing with an actual human being.",
+          "start": 112.92,
+          "end": 116.79,
+          "subs": {
+            "vi": "Đúng, tham gia giao tiếp với một con người thật."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-23",
+          "text": "It is nice to be able to exchange messages easily.",
+          "start": 118.82,
+          "end": 122.21,
+          "subs": {
+            "vi": "Nhắn tin qua lại dễ dàng thì cũng hay."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-24",
+          "text": "But that doesn't take the place of actually talking to a human face to face.",
+          "start": 124.25,
+          "end": 128.45,
+          "subs": {
+            "vi": "Nhưng nó không thay thế được việc nói chuyện trực tiếp."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-25",
+          "text": "I think our society still needs that in-person connection.",
+          "start": 130.49,
+          "end": 134.29,
+          "subs": {
+            "vi": "Mình nghĩ xã hội vẫn cần sự kết nối trực tiếp đó."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-26",
+          "text": "Some people aren't getting that anymore because they're so involved with their online presence.",
+          "start": 136.32,
+          "end": 141.65,
+          "subs": {
+            "vi": "Một số người không còn có điều đó vì quá bận tâm đến hình ảnh trên mạng."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-27",
+          "text": "Okay. I think a big part of that is the technological advances surrounding things like social media.",
+          "start": 142.44,
+          "end": 149.79,
+          "subs": {
+            "vi": "Được. Mình nghĩ phần lớn là do các tiến bộ công nghệ quanh những thứ như mạng xã hội."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-28",
+          "text": "How do you feel about children being exposed to social media?",
+          "start": 150.58,
+          "end": 154.78,
+          "subs": {
+            "vi": "Bạn nghĩ sao về việc trẻ em tiếp xúc với mạng xã hội?"
+          }
+        },
+        {
+          "id": "technology-better-or-worse-29",
+          "text": "I definitely think it should be limited for them.",
+          "start": 156.82,
+          "end": 159.49,
+          "subs": {
+            "vi": "Mình chắc chắn nghĩ nên giới hạn cho các em."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-30",
+          "text": "Parents really need to be role models for their children and put boundaries in place for themselves as well.",
+          "start": 161.52,
+          "end": 167.77,
+          "subs": {
+            "vi": "Cha mẹ cần làm gương cho con và cũng phải đặt giới hạn cho chính mình."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-31",
+          "text": "The best way is to limit their own screen time and what they're doing on social media.",
+          "start": 169.8,
+          "end": 174.97,
+          "subs": {
+            "vi": "Cách tốt nhất là tự hạn chế thời gian dùng màn hình và việc mình làm trên mạng."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-32",
+          "text": "Then children can learn what is healthy.",
+          "start": 177.0,
+          "end": 179.36,
+          "subs": {
+            "vi": "Khi đó trẻ học được thế nào là lành mạnh."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-33",
+          "text": "I think it's all about balance. There needs to be a healthy balance.",
+          "start": 181.39,
+          "end": 185.29,
+          "subs": {
+            "vi": "Mình nghĩ quan trọng là cân bằng. Cần có sự cân bằng lành mạnh."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-34",
+          "text": "Parents may find that their children are spending too much time in front of a screen or on social media.",
+          "start": 187.32,
+          "end": 193.42,
+          "subs": {
+            "vi": "Cha mẹ có thể thấy con dành quá nhiều thời gian trước màn hình hay mạng xã hội."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-35",
+          "text": "Or their children may be being bullied.",
+          "start": 195.46,
+          "end": 197.81,
+          "subs": {
+            "vi": "Hoặc con đang bị bắt nạt."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-36",
+          "text": "Then they need to be involved and set boundaries for their kids.",
+          "start": 199.85,
+          "end": 203.6,
+          "subs": {
+            "vi": "Khi đó họ cần quan tâm sát sao và đặt giới hạn cho con."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-37",
+          "text": "Okay. Last question for you.",
+          "start": 204.38,
+          "end": 206.81,
+          "subs": {
+            "vi": "Được. Câu hỏi cuối nhé."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-38",
+          "text": "What do you think is the most important and beneficial technological advancement that we've seen?",
+          "start": 207.6,
+          "end": 213.85,
+          "subs": {
+            "vi": "Theo bạn tiến bộ công nghệ quan trọng và hữu ích nhất mà ta từng thấy là gì?"
+          }
+        },
+        {
+          "id": "technology-better-or-worse-39",
+          "text": "It doesn't have to be today. You can go back to whenever.",
+          "start": 214.63,
+          "end": 218.45,
+          "subs": {
+            "vi": "Không nhất thiết là thời nay. Bạn có thể quay lại bất cứ thời nào."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-40",
+          "text": "Probably technological advancement in medicine.",
+          "start": 220.49,
+          "end": 223.73,
+          "subs": {
+            "vi": "Có lẽ là tiến bộ công nghệ trong y học."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-41",
+          "text": "It's probably the thing that has seriously affected our society and our world the most.",
+          "start": 225.77,
+          "end": 230.98,
+          "subs": {
+            "vi": "Có lẽ nó tác động mạnh nhất đến xã hội và thế giới."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-42",
+          "text": "Being able to mass produce vaccines comes to mind, or robots that can perform surgery.",
+          "start": 233.02,
+          "end": 238.78,
+          "subs": {
+            "vi": "Mình nghĩ ngay đến việc sản xuất vắc-xin hàng loạt, hay robot biết phẫu thuật."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-43",
+          "text": "Things like that have really made a big difference in people's everyday lives around the globe.",
+          "start": 240.82,
+          "end": 245.98,
+          "subs": {
+            "vi": "Những thứ như vậy đã tạo khác biệt lớn trong đời sống con người khắp thế giới."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-44",
+          "text": "Nice. All right. Well, that's all the questions I have for you. Thanks again for coming.",
+          "start": 246.77,
+          "end": 252.94,
+          "subs": {
+            "vi": "Hay đấy. Mình hết câu hỏi rồi. Cảm ơn bạn đã đến."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-45",
+          "text": "Now a quick review.",
+          "start": 254.98,
+          "end": 256.52,
+          "subs": {
+            "vi": "Giờ mình ôn nhanh nhé."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-46",
+          "text": "What are John and Patricia talking about?",
+          "start": 258.55,
+          "end": 261.05,
+          "subs": {
+            "vi": "John và Patricia đang nói về điều gì?"
+          }
+        },
+        {
+          "id": "technology-better-or-worse-47",
+          "text": "They are talking about how technology is changing people.",
+          "start": 261.84,
+          "end": 265.88,
+          "subs": {
+            "vi": "Họ nói về việc công nghệ đang thay đổi con người ra sao."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-48",
+          "text": "What is one big advantage of technology?",
+          "start": 267.91,
+          "end": 270.7,
+          "subs": {
+            "vi": "Một lợi ích lớn của công nghệ là gì?"
+          }
+        },
+        {
+          "id": "technology-better-or-worse-49",
+          "text": "We can access information very easily.",
+          "start": 271.49,
+          "end": 274.73,
+          "subs": {
+            "vi": "Mình tiếp cận thông tin rất dễ."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-50",
+          "text": "What negative effect does Patricia mention?",
+          "start": 276.77,
+          "end": 279.46,
+          "subs": {
+            "vi": "Patricia nhắc đến tác động xấu nào?"
+          }
+        },
+        {
+          "id": "technology-better-or-worse-51",
+          "text": "It affects relationships because people socialize less face to face.",
+          "start": 280.25,
+          "end": 285.15,
+          "subs": {
+            "vi": "Nó ảnh hưởng các mối quan hệ vì người ta ít giao tiếp trực tiếp hơn."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-52",
+          "text": "What should parents do?",
+          "start": 287.18,
+          "end": 288.75,
+          "subs": {
+            "vi": "Cha mẹ nên làm gì?"
+          }
+        },
+        {
+          "id": "technology-better-or-worse-53",
+          "text": "They should be good role models and set boundaries for their kids.",
+          "start": 289.54,
+          "end": 293.93,
+          "subs": {
+            "vi": "Họ nên làm gương tốt và đặt giới hạn cho con."
+          }
+        },
+        {
+          "id": "technology-better-or-worse-54",
+          "text": "Which technological advancement does Patricia think is important?",
+          "start": 295.97,
+          "end": 300.13,
+          "subs": {
+            "vi": "Patricia cho rằng tiến bộ công nghệ nào quan trọng?"
+          }
+        },
+        {
+          "id": "technology-better-or-worse-55",
+          "text": "She thinks advancement in medicine is probably the most important.",
+          "start": 300.91,
+          "end": 305.48,
+          "subs": {
+            "vi": "Cô ấy nghĩ tiến bộ trong y học có lẽ quan trọng nhất."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://elllo.org/english/1501/1531-Patricia-Technology.htm",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "B1",
+      "vocab": [
+        {
+          "word": "for the better or for the worse",
+          "meaning": "theo hướng tốt hay xấu",
+          "star": true,
+          "ipa": "/fər ðə ˈbetər ɔːr fər ðə wɜːrs/",
+          "example": "Life changed for the better."
+        },
+        {
+          "word": "comfort zone",
+          "meaning": "vùng an toàn",
+          "star": true,
+          "ipa": "/ˈkʌmfərt zoʊn/",
+          "example": "I left my comfort zone."
+        },
+        {
+          "word": "take the place of",
+          "meaning": "thay thế",
+          "star": true,
+          "ipa": "/teɪk ðə pleɪs əv/",
+          "example": "Texts can't take the place of talks."
+        },
+        {
+          "word": "put boundaries in place",
+          "meaning": "đặt ra giới hạn",
+          "star": true,
+          "ipa": "/pʊt ˈbaʊndriz ɪn pleɪs/",
+          "example": "Parents should put boundaries in place."
+        },
+        {
+          "word": "comes to mind",
+          "meaning": "chợt nghĩ đến",
+          "star": true,
+          "ipa": "/kʌmz tə maɪnd/",
+          "example": "One name comes to mind."
+        },
+        {
+          "word": "resource",
+          "meaning": "nguồn lực, nguồn tài liệu",
+          "ipa": "/ˈriːsɔːrs/",
+          "example": "The internet is a great resource."
+        },
+        {
+          "word": "become addicted to",
+          "meaning": "bị nghiện",
+          "ipa": "/bɪˈkʌm əˈdɪktɪd tuː/",
+          "example": "I became addicted to coffee."
+        },
+        {
+          "word": "advantages and disadvantages",
+          "meaning": "mặt lợi và mặt hại",
+          "ipa": "/ədˈvæntɪdʒɪz ənd ˌdɪsədˈvæntɪdʒɪz/",
+          "example": "Cars have advantages and disadvantages."
+        },
+        {
+          "word": "access",
+          "meaning": "tiếp cận",
+          "ipa": "/ˈækses/",
+          "example": "We can access news online."
+        },
+        {
+          "word": "look up",
+          "meaning": "tra cứu",
+          "ipa": "/lʊk ʌp/",
+          "example": "I look up new words."
+        },
+        {
+          "word": "tutorial",
+          "meaning": "bài hướng dẫn",
+          "ipa": "/tuːˈtɔːriəl/",
+          "example": "I watched a cooking tutorial."
+        },
+        {
+          "word": "impact",
+          "meaning": "ảnh hưởng",
+          "ipa": "/ɪmˈpækt/",
+          "example": "Phones impact our sleep."
+        },
+        {
+          "word": "be inclined to",
+          "meaning": "có xu hướng",
+          "ipa": "/bi ɪnˈklaɪnd tuː/",
+          "example": "I'm inclined to stay home."
+        },
+        {
+          "word": "introverted",
+          "meaning": "hướng nội",
+          "ipa": "/ˈɪntrəvɜːrtɪd/",
+          "example": "My brother is quite introverted."
+        },
+        {
+          "word": "engage in",
+          "meaning": "tham gia vào",
+          "ipa": "/ɪnˈɡeɪdʒ ɪn/",
+          "example": "She engages in team sports."
+        },
+        {
+          "word": "in-person",
+          "meaning": "trực tiếp",
+          "ipa": "/ˌɪn ˈpɜːrsn/",
+          "example": "We had an in-person meeting."
+        },
+        {
+          "word": "online presence",
+          "meaning": "hình ảnh trên mạng",
+          "ipa": "/ˌɑːnˈlaɪn ˈprezns/",
+          "example": "He has a big online presence."
+        },
+        {
+          "word": "be exposed to",
+          "meaning": "tiếp xúc với",
+          "ipa": "/bi ɪkˈspoʊzd tuː/",
+          "example": "Kids are exposed to ads."
+        },
+        {
+          "word": "role model",
+          "meaning": "tấm gương",
+          "ipa": "/ˈroʊl mɑːdl/",
+          "example": "My dad is my role model."
+        },
+        {
+          "word": "screen time",
+          "meaning": "thời gian dùng màn hình",
+          "ipa": "/ˈskriːn taɪm/",
+          "example": "I limit my screen time."
+        },
+        {
+          "word": "bully",
+          "meaning": "bắt nạt",
+          "ipa": "/ˈbʊli/",
+          "example": "No one should bully others."
+        },
+        {
+          "word": "mass produce",
+          "meaning": "sản xuất hàng loạt",
+          "ipa": "/ˌmæs prəˈduːs/",
+          "example": "They mass produce these cars."
+        },
+        {
+          "word": "perform surgery",
+          "meaning": "thực hiện phẫu thuật",
+          "ipa": "/pərˈfɔːrm ˈsɜːrdʒəri/",
+          "example": "Robots can perform surgery."
+        }
+      ]
+    }
+  ]
+}
