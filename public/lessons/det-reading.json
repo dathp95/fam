@@ -1,0 +1,607 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "resilience-and-determination",
+      "kind": "static",
+      "title": "Resilience-and-Determination",
+      "langId": "en",
+      "createdAt": 1798284799479,
+      "audioUrl": "lessons/voa/resilience-and-determination.mp3",
+      "duration": 193.656,
+      "sentences": [
+        {
+          "id": "resilience-and-determination-1",
+          "text": "In the face of adversity, it is important to remain strong and not turn away from challenges.",
+          "start": 0.0,
+          "end": 5.77,
+          "subs": {
+            "vi": "Khi gặp nghịch cảnh, điều quan trọng là giữ vững tinh thần và không quay lưng với thử thách."
+          }
+        },
+        {
+          "id": "resilience-and-determination-2",
+          "text": "While it is normally better to find a middle ground, sometimes compromise is unacceptable.",
+          "start": 6.55,
+          "end": 12.08,
+          "subs": {
+            "vi": "Tuy thường tốt hơn nếu tìm được tiếng nói chung, đôi khi thỏa hiệp là điều không thể chấp nhận."
+          }
+        },
+        {
+          "id": "resilience-and-determination-3",
+          "text": "When opinions are wide of the mark, it is crucial to correct inaccurate information.",
+          "start": 12.87,
+          "end": 17.89,
+          "subs": {
+            "vi": "Khi các ý kiến sai lệch xa thực tế, việc đính chính thông tin không chính xác là rất cần thiết."
+          }
+        },
+        {
+          "id": "resilience-and-determination-4",
+          "text": "In a race, coming in second place means you must strive harder and apply more effort next time.",
+          "start": 18.68,
+          "end": 24.54,
+          "subs": {
+            "vi": "Trong một cuộc đua, về nhì nghĩa là lần sau bạn phải cố gắng hơn và bỏ ra nhiều công sức hơn."
+          }
+        },
+        {
+          "id": "resilience-and-determination-5",
+          "text": "Finally, getting along with others is essential for teamwork and success.",
+          "start": 25.33,
+          "end": 29.65,
+          "subs": {
+            "vi": "Cuối cùng, hòa hợp với người khác là điều thiết yếu để làm việc nhóm và đạt được thành công."
+          }
+        },
+        {
+          "id": "resilience-and-determination-6",
+          "text": "Let's review the question.",
+          "start": 30.44,
+          "end": 32.22,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "resilience-and-determination-7",
+          "text": "Why is it important for people to overcome challenges?",
+          "start": 34.57,
+          "end": 38.51,
+          "subs": {
+            "vi": "Vì sao việc vượt qua thử thách lại quan trọng?"
+          }
+        },
+        {
+          "id": "resilience-and-determination-8",
+          "text": "I would have to say that challenges help people grow.",
+          "start": 39.61,
+          "end": 43.19,
+          "subs": {
+            "vi": "Tôi phải nói rằng thử thách giúp con người trưởng thành."
+          }
+        },
+        {
+          "id": "resilience-and-determination-9",
+          "text": "More often than not, we learn the most from difficult situations.",
+          "start": 43.98,
+          "end": 48.14,
+          "subs": {
+            "vi": "Thường thì chúng ta học được nhiều nhất từ những tình huống khó."
+          }
+        },
+        {
+          "id": "resilience-and-determination-10",
+          "text": "If we remain strong and solve problems step by step, we become more confident.",
+          "start": 48.92,
+          "end": 53.88,
+          "subs": {
+            "vi": "Nếu giữ vững tinh thần và giải quyết từng bước, chúng ta tự tin hơn."
+          }
+        },
+        {
+          "id": "resilience-and-determination-11",
+          "text": "In the long run, this experience is very valuable.",
+          "start": 54.66,
+          "end": 58.03,
+          "subs": {
+            "vi": "Về lâu dài, trải nghiệm này rất đáng giá."
+          }
+        },
+        {
+          "id": "resilience-and-determination-12",
+          "text": "Do you think compromise is always a good thing?",
+          "start": 60.37,
+          "end": 63.5,
+          "subs": {
+            "vi": "Bạn có nghĩ thỏa hiệp luôn là điều tốt không?"
+          }
+        },
+        {
+          "id": "resilience-and-determination-13",
+          "text": "To some extent, yes.",
+          "start": 64.6,
+          "end": 66.67,
+          "subs": {
+            "vi": "Ở một mức độ nào đó thì có."
+          }
+        },
+        {
+          "id": "resilience-and-determination-14",
+          "text": "It helps people find a middle ground and keep a balance.",
+          "start": 67.46,
+          "end": 70.9,
+          "subs": {
+            "vi": "Nó giúp mọi người tìm tiếng nói chung và giữ cân bằng."
+          }
+        },
+        {
+          "id": "resilience-and-determination-15",
+          "text": "On the other hand, compromise is unacceptable when safety is involved.",
+          "start": 71.68,
+          "end": 76.37,
+          "subs": {
+            "vi": "Mặt khác, thỏa hiệp là không thể chấp nhận khi liên quan đến an toàn."
+          }
+        },
+        {
+          "id": "resilience-and-determination-16",
+          "text": "The bottom line is, some rules should not change.",
+          "start": 77.16,
+          "end": 80.23,
+          "subs": {
+            "vi": "Cốt lõi là có những quy tắc không nên thay đổi."
+          }
+        },
+        {
+          "id": "resilience-and-determination-17",
+          "text": "How should people deal with different opinions?",
+          "start": 82.58,
+          "end": 85.64,
+          "subs": {
+            "vi": "Mọi người nên ứng xử thế nào với các ý kiến khác nhau?"
+          }
+        },
+        {
+          "id": "resilience-and-determination-18",
+          "text": "First of all, they should listen carefully.",
+          "start": 86.73,
+          "end": 89.62,
+          "subs": {
+            "vi": "Trước hết, họ nên lắng nghe cẩn thận."
+          }
+        },
+        {
+          "id": "resilience-and-determination-19",
+          "text": "A different point of view can be very useful.",
+          "start": 90.41,
+          "end": 93.08,
+          "subs": {
+            "vi": "Một góc nhìn khác có thể rất hữu ích."
+          }
+        },
+        {
+          "id": "resilience-and-determination-20",
+          "text": "However, if an idea is wide of the mark, we should correct it politely.",
+          "start": 93.86,
+          "end": 98.43,
+          "subs": {
+            "vi": "Tuy nhiên, nếu một ý kiến sai xa thực tế, ta nên đính chính lịch sự."
+          }
+        },
+        {
+          "id": "resilience-and-determination-21",
+          "text": "It is important to communicate clearly and rely on accurate information.",
+          "start": 99.22,
+          "end": 103.9,
+          "subs": {
+            "vi": "Điều quan trọng là giao tiếp rõ ràng và dựa vào thông tin chính xác."
+          }
+        },
+        {
+          "id": "resilience-and-determination-22",
+          "text": "Is winning always important in a competition?",
+          "start": 106.25,
+          "end": 109.59,
+          "subs": {
+            "vi": "Trong thi đấu, chiến thắng có phải lúc nào cũng quan trọng không?"
+          }
+        },
+        {
+          "id": "resilience-and-determination-23",
+          "text": "Not really.",
+          "start": 110.69,
+          "end": 112.33,
+          "subs": {
+            "vi": "Không hẳn."
+          }
+        },
+        {
+          "id": "resilience-and-determination-24",
+          "text": "Coming in second place can also be a good lesson.",
+          "start": 113.12,
+          "end": 116.27,
+          "subs": {
+            "vi": "Về nhì cũng có thể là một bài học hay."
+          }
+        },
+        {
+          "id": "resilience-and-determination-25",
+          "text": "It shows that we still have a long way to go.",
+          "start": 117.05,
+          "end": 119.75,
+          "subs": {
+            "vi": "Nó cho thấy chúng ta vẫn còn một chặng đường dài."
+          }
+        },
+        {
+          "id": "resilience-and-determination-26",
+          "text": "Then we can make the best of it and try harder next time.",
+          "start": 120.53,
+          "end": 123.8,
+          "subs": {
+            "vi": "Khi đó ta có thể tận dụng nó và cố gắng hơn lần sau."
+          }
+        },
+        {
+          "id": "resilience-and-determination-27",
+          "text": "What makes a good team?",
+          "start": 126.15,
+          "end": 128.22,
+          "subs": {
+            "vi": "Điều gì tạo nên một đội tốt?"
+          }
+        },
+        {
+          "id": "resilience-and-determination-28",
+          "text": "By and large, a good team needs members who get along with others.",
+          "start": 129.32,
+          "end": 134.06,
+          "subs": {
+            "vi": "Nhìn chung, một đội tốt cần những thành viên hòa hợp với người khác."
+          }
+        },
+        {
+          "id": "resilience-and-determination-29",
+          "text": "They share the workload and complement each other.",
+          "start": 134.84,
+          "end": 137.82,
+          "subs": {
+            "vi": "Họ chia sẻ công việc và bổ sung cho nhau."
+          }
+        },
+        {
+          "id": "resilience-and-determination-30",
+          "text": "They also look out for each other under pressure.",
+          "start": 138.61,
+          "end": 141.35,
+          "subs": {
+            "vi": "Họ cũng giúp đỡ nhau khi chịu áp lực."
+          }
+        },
+        {
+          "id": "resilience-and-determination-31",
+          "text": "As a result, the whole team can achieve success.",
+          "start": 142.14,
+          "end": 145.29,
+          "subs": {
+            "vi": "Nhờ vậy, cả đội có thể đạt được thành công."
+          }
+        },
+        {
+          "id": "resilience-and-determination-32",
+          "text": "Why are challenges good for us?",
+          "start": 147.64,
+          "end": 150.48,
+          "subs": {
+            "vi": "Bài thuyết trình: Vì sao thử thách tốt cho chúng ta?"
+          }
+        },
+        {
+          "id": "resilience-and-determination-33",
+          "text": "In my opinion, challenges are an important part of personal growth.",
+          "start": 151.57,
+          "end": 155.97,
+          "subs": {
+            "vi": "Theo tôi, thử thách là một phần quan trọng để trưởng thành."
+          }
+        },
+        {
+          "id": "resilience-and-determination-34",
+          "text": "First of all, difficult situations teach us to solve problems step by step.",
+          "start": 156.76,
+          "end": 161.88,
+          "subs": {
+            "vi": "Trước hết, tình huống khó dạy ta giải quyết vấn đề từng bước."
+          }
+        },
+        {
+          "id": "resilience-and-determination-35",
+          "text": "They also help us become more patient and confident.",
+          "start": 162.66,
+          "end": 166.03,
+          "subs": {
+            "vi": "Chúng cũng giúp ta kiên nhẫn và tự tin hơn."
+          }
+        },
+        {
+          "id": "resilience-and-determination-36",
+          "text": "For example, a student who fails a test can find the mistakes and study in a better way.",
+          "start": 166.82,
+          "end": 172.06,
+          "subs": {
+            "vi": "Ví dụ, một học sinh thi trượt có thể tìm lỗi sai và học theo cách tốt hơn."
+          }
+        },
+        {
+          "id": "resilience-and-determination-37",
+          "text": "The next time, that student will probably feel more prepared.",
+          "start": 172.84,
+          "end": 176.59,
+          "subs": {
+            "vi": "Lần sau, bạn ấy có lẽ sẽ thấy sẵn sàng hơn."
+          }
+        },
+        {
+          "id": "resilience-and-determination-38",
+          "text": "Of course, challenges can cause stress, so it is fine to ask for help.",
+          "start": 177.38,
+          "end": 181.9,
+          "subs": {
+            "vi": "Tất nhiên, thử thách có thể gây căng thẳng, nên nhờ giúp đỡ là bình thường."
+          }
+        },
+        {
+          "id": "resilience-and-determination-39",
+          "text": "With support and effort, most problems become easier to handle.",
+          "start": 182.69,
+          "end": 186.7,
+          "subs": {
+            "vi": "Có sự hỗ trợ và nỗ lực, hầu hết vấn đề trở nên dễ xử lý hơn."
+          }
+        },
+        {
+          "id": "resilience-and-determination-40",
+          "text": "In conclusion, I believe that we should face challenges instead of turning away from them.",
+          "start": 187.49,
+          "end": 192.87,
+          "subs": {
+            "vi": "Tóm lại, tôi tin rằng ta nên đối mặt với thử thách thay vì quay lưng."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "in the face of",
+          "meaning": "khi đối mặt với",
+          "ipa": "/ɪn ðə feɪs əv/",
+          "example": "Stay calm in the face of problems."
+        },
+        {
+          "word": "adversity",
+          "meaning": "nghịch cảnh",
+          "ipa": "/ədˈvɝː.sə.t̬i/",
+          "example": "She stayed strong in adversity."
+        },
+        {
+          "word": "remain strong",
+          "meaning": "giữ vững tinh thần",
+          "ipa": "/rɪˈmeɪn strɑːŋ/",
+          "example": "We must remain strong."
+        },
+        {
+          "word": "turn away from",
+          "meaning": "quay lưng với",
+          "ipa": "/tɝːn əˈweɪ frəm/",
+          "example": "Don't turn away from challenges."
+        },
+        {
+          "word": "challenge",
+          "meaning": "thử thách",
+          "ipa": "/ˈtʃæl.ɪndʒ/",
+          "example": "This job is a big challenge."
+        },
+        {
+          "word": "normally",
+          "meaning": "thường thì",
+          "ipa": "/ˈnɔːr.mə.li/",
+          "example": "I normally get up early."
+        },
+        {
+          "word": "find a middle ground",
+          "meaning": "tìm tiếng nói chung",
+          "ipa": "/faɪnd ə ˈmɪd.əl ɡraʊnd/",
+          "example": "Let's find a middle ground."
+        },
+        {
+          "word": "compromise",
+          "meaning": "sự thỏa hiệp",
+          "ipa": "/ˈkɑːm.prə.maɪz/",
+          "example": "We reached a fair compromise."
+        },
+        {
+          "word": "unacceptable",
+          "meaning": "không thể chấp nhận",
+          "ipa": "/ˌʌn.əkˈsep.tə.bəl/",
+          "example": "Being rude is unacceptable."
+        },
+        {
+          "word": "opinion",
+          "meaning": "ý kiến",
+          "ipa": "/əˈpɪn.jən/",
+          "example": "Everyone has a different opinion."
+        },
+        {
+          "word": "wide of the mark",
+          "meaning": "sai xa",
+          "ipa": "/waɪd əv ðə mɑːrk/",
+          "example": "My guess was wide of the mark."
+        },
+        {
+          "word": "crucial",
+          "meaning": "rất quan trọng",
+          "ipa": "/ˈkruː.ʃəl/",
+          "example": "Testing is crucial for safety."
+        },
+        {
+          "word": "inaccurate",
+          "meaning": "không chính xác",
+          "ipa": "/ɪnˈæk.jɚ.ət/",
+          "example": "The report was inaccurate."
+        },
+        {
+          "word": "come in second place",
+          "meaning": "về nhì",
+          "ipa": "/kʌm ɪn ˈsek.ənd pleɪs/",
+          "example": "He came in second place."
+        },
+        {
+          "word": "strive",
+          "meaning": "cố gắng",
+          "ipa": "/straɪv/",
+          "example": "I strive to do better."
+        },
+        {
+          "word": "apply effort",
+          "meaning": "bỏ công sức",
+          "ipa": "/əˈplaɪ ˈef.ɚt/",
+          "example": "Apply more effort next time."
+        },
+        {
+          "word": "get along with",
+          "meaning": "hòa hợp với",
+          "ipa": "/ɡet əˈlɑːŋ wɪð/",
+          "example": "I get along with my team."
+        },
+        {
+          "word": "essential",
+          "meaning": "thiết yếu",
+          "ipa": "/ɪˈsen.ʃəl/",
+          "example": "Sleep is essential for health."
+        },
+        {
+          "word": "teamwork",
+          "meaning": "làm việc nhóm",
+          "ipa": "/ˈtiːm.wɝːk/",
+          "example": "Good teamwork saves a lot of time."
+        },
+        {
+          "word": "success",
+          "meaning": "thành công",
+          "ipa": "/səkˈses/",
+          "example": "Hard work leads to success."
+        },
+        {
+          "word": "get along with others",
+          "meaning": "hòa hợp với người khác",
+          "ipa": "/ɡet əˈlɑːŋ wɪð ˈʌð.ɚz/",
+          "example": "Getting along with others is essential."
+        },
+        {
+          "word": "i would have to say",
+          "meaning": "tôi phải nói là",
+          "ipa": "/aɪ wʊd hæv tuː seɪ/",
+          "example": "I would have to say yes."
+        },
+        {
+          "word": "more often than not",
+          "meaning": "thường thì",
+          "ipa": "/mɔːr ˈɔːf.ən ðæn nɑːt/",
+          "example": "More often than not, I agree."
+        },
+        {
+          "word": "step by step",
+          "meaning": "từng bước một",
+          "ipa": "/step baɪ step/",
+          "example": "Solve it step by step."
+        },
+        {
+          "word": "in the long run",
+          "meaning": "về lâu dài",
+          "ipa": "/ɪn ðə lɑːŋ rʌn/",
+          "example": "It helps in the long run."
+        },
+        {
+          "word": "to some extent",
+          "meaning": "ở mức độ nào đó",
+          "ipa": "/tuː sʌm ɪkˈstent/",
+          "example": "To some extent, I agree."
+        },
+        {
+          "word": "keep a balance",
+          "meaning": "giữ cân bằng",
+          "ipa": "/kiːp ə ˈbæl.əns/",
+          "example": "I try to keep a balance."
+        },
+        {
+          "word": "on the other hand",
+          "meaning": "mặt khác",
+          "ipa": "/ɑːn ði ˈʌð.ɚ hænd/",
+          "example": "On the other hand, it's risky."
+        },
+        {
+          "word": "the bottom line is",
+          "meaning": "cốt lõi là",
+          "ipa": "/ðə ˈbɑː.t̬əm laɪn ɪz/",
+          "example": "The bottom line is safety."
+        },
+        {
+          "word": "a different point of view",
+          "meaning": "một góc nhìn khác",
+          "ipa": "/ə ˈdɪf.ɚ.ənt pɔɪnt əv vjuː/",
+          "example": "He gave a different point of view."
+        },
+        {
+          "word": "communicate clearly",
+          "meaning": "giao tiếp rõ ràng",
+          "ipa": "/kəˈmjuː.nə.keɪt ˈklɪr.li/",
+          "example": "Engineers must communicate clearly."
+        },
+        {
+          "word": "rely on",
+          "meaning": "dựa vào",
+          "ipa": "/rɪˈlaɪ ɑːn/",
+          "example": "We rely on accurate data."
+        },
+        {
+          "word": "a long way to go",
+          "meaning": "còn chặng đường dài",
+          "ipa": "/ə lɑːŋ weɪ tuː ɡoʊ/",
+          "example": "I have a long way to go."
+        },
+        {
+          "word": "make the best of it",
+          "meaning": "tận dụng tình huống",
+          "ipa": "/meɪk ðə best əv ɪt/",
+          "example": "Let's make the best of it."
+        },
+        {
+          "word": "share the workload",
+          "meaning": "chia sẻ công việc",
+          "ipa": "/ʃer ðə ˈwɝːk.loʊd/",
+          "example": "We share the workload equally."
+        },
+        {
+          "word": "complement each other",
+          "meaning": "bổ sung cho nhau",
+          "ipa": "/ˈkɑːm.plə.ment iːtʃ ˈʌð.ɚ/",
+          "example": "Our skills complement each other."
+        },
+        {
+          "word": "look out for each other",
+          "meaning": "quan tâm giúp nhau",
+          "ipa": "/lʊk aʊt fɔːr iːtʃ ˈʌð.ɚ/",
+          "example": "Good friends look out for each other."
+        }
+      ]
+    }
+  ]
+}
