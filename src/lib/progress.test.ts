@@ -15,6 +15,7 @@ import {
   recordListen,
   recordVocab,
   SKILL,
+  forgetLesson,
   recordPosition,
   resumePosition,
   parseProgress,
@@ -309,6 +310,19 @@ describe('listening progress', () => {
     expect(p.streak).toBe(2)
     p = recordListen(p, 'l1', at('2026-11-24T10:00:00'))
     expect(p.streak).toBe(1)
+  })
+
+  it('forgetLesson drops the place, attempts and pass of one lesson, and keeps XP and the others', () => {
+    let p = recordListen(progress(), 'a', at('2026-11-20T09:00:00'), 20)
+    p = recordPosition(recordPosition(p, 'a', 42), 'b', 10)
+    p = recordLessonDone(recordAttempt(p, 'a', 90), 'a', 90)
+    const f = forgetLesson(p, 'a')
+    expect(f.listens).not.toHaveProperty('a')
+    expect(f.history).not.toHaveProperty('a')
+    expect(f.lessonsDone).not.toHaveProperty('a')
+    expect(f.listens.b.position).toBe(10)
+    expect(f.xp).toBe(p.xp)
+    expect(forgetLesson(f, 'a')).toBe(f)
   })
 
   it('recordPosition stores where to continue without XP or streak, and under 1 s clears it', () => {

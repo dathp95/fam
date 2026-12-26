@@ -25,6 +25,7 @@ import { draftFromStaticLesson } from './lib/editStatic.ts'
 import { DICTATION_ENABLED, hasAdminAccess, hasAdminParam, isSourcePickerVisible } from './lib/features.ts'
 import {
   LISTEN_XP,
+  forgetLesson,
   loadProgress,
   recordAnswer,
   recordVocab,
@@ -241,6 +242,9 @@ File audio được chuyển vào inbox/lessons/done/, file của thư mục đ�
       setMessage(r.error)
       return
     }
+    // What was remembered of the lesson (place, attempts, dictation) must not come back when it is made again.
+    setProgress((p) => forgetLesson(p, lesson.id))
+    setDictations((d) => forgetDictation(d, lesson.id))
     const c = await loadCatalog()
     setCatalog(c)
   }

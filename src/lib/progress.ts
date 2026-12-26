@@ -244,6 +244,19 @@ export function recordPosition(p: Progress, lessonId: string, seconds: number, n
   return { ...p, listens: { ...p.listens, [lessonId]: info } }
 }
 
+/**
+ * Forget what is remembered of one lesson (listens and place, attempts, pass), e.g. when the lesson is removed
+ * from the catalog: a lesson made again under the same id must start fresh. XP, streak and calendar stay.
+ * Same object when nothing is remembered. Pure.
+ */
+export function forgetLesson(p: Progress, lessonId: string): Progress {
+  if (!Object.hasOwn(p.listens, lessonId) && !Object.hasOwn(p.history, lessonId) && !Object.hasOwn(p.lessonsDone, lessonId)) return p
+  const { [lessonId]: _l, ...listens } = p.listens
+  const { [lessonId]: _h, ...history } = p.history
+  const { [lessonId]: _d, ...lessonsDone } = p.lessonsDone
+  return { ...p, listens, history, lessonsDone }
+}
+
 /** Where to continue a lesson from (seconds), or 0 to start at the beginning. */
 export function resumePosition(p: Progress, lessonId: string): number {
   return (Object.hasOwn(p.listens, lessonId) ? p.listens[lessonId].position : undefined) ?? 0

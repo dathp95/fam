@@ -2,6 +2,24 @@
 
 Ghi ngắn, mới nhất ở trên cùng. Mỗi mục: chuyện gì xảy ra, vì sao, lần sau làm gì. (Bài học về chuẩn bị bài nghe nằm ở `docs/lesson-notes.md`.)
 
+## Nhận hội thoại "Man:/Woman:" bằng quy tắc đoán thì phải quét cả kho file, không thử một file
+
+**Chuyện gì (AutoDownload, 26/12/2026):** ba lần liền người dùng báo cùng một lỗi trên ba file khác nhau (`A1-Object-Pronouns`, `Redo 1.1 - Daily Life Q and A`, `DET-READING/1-Resilience-and-Determination`): audio vẫn đọc "Man", "Woman" thành lời, phụ đề VI còn nhãn, giọng chia theo dấu "?".
+
+**Vì sao:** bộ nhận hội thoại (`apply_dialogue` trong `text_to_audio.py`) là một quy tắc đoán, và mỗi lần mình chỉnh nó theo đúng một file vừa lỗi:
+- Lần 1: chỉ nhận khi nhãn chiếm >= 1/3 số dòng. Bài có lượt nói dài nhiều dòng không nhãn bị loại.
+- Lần 2: đổi sang "dòng đầu phải có nhãn". Bài mở đầu bằng vài dòng độc thoại rồi mới tới "Woman:/Man:" lại bị loại.
+- Dòng `Presentation: ...` bị coi là một người nói thứ ba (hoặc bị đọc nguyên chữ "Presentation").
+Mỗi lần mình chỉ kiểm tra file người dùng vừa gửi nên lỗi kế tiếp mới lộ ra.
+
+**Đã sửa:** nhận hội thoại khi có 2-4 người nói và (dòng đầu có nhãn hoặc có đủ nhãn nam lẫn nữ); dòng không nhãn ở đầu bài dùng giọng người nói đầu tiên; `Presentation:` chỉ là nhãn phần, bị bỏ và đọc bằng giọng người nói đầu. Sau đó quét toàn bộ `FAM/inbox` (hơn 570 file) bằng một script kiểm tra: còn nhãn trong lời đọc, nhãn còn trong VI, số dòng EN và VI lệch nhau, file có nhãn Man/Woman mà không được nhận. Kết quả sạch (141 file hội thoại, 0 lỗi).
+
+**Lần sau:**
+1. Khi sửa một quy tắc nhận dạng (đoán cấu trúc từ văn bản), **không chốt sau khi thử một file**. Viết ngay script quét cả kho dữ liệu thật và in ra: file được nhận, file không được nhận mà có dấu hiệu (ví dụ có dòng `Man:`), và dòng còn sót nhãn.
+2. Đừng dùng tỉ lệ hoặc "dòng đầu" làm điều kiện cứng; dùng tín hiệu trực tiếp (có đủ nhãn nam và nữ, 2-4 nhãn khác nhau) và để các dòng thừa nối theo người nói trước.
+3. Mỗi lần người dùng báo "vẫn còn lỗi ở file X", coi X là một mẫu của cả nhóm: hỏi "những file nào khác trong kho có cấu trúc giống X?" rồi sửa cho cả nhóm.
+4. Sau khi sửa phải tạo lại audio và chạy lại `process_lesson --force`; audio và JSON đã publish vẫn mang lỗi cũ.
+
 ## Rà soát tỉ mỉ các trường hợp biên (boundary)
 
 **Chuyện gì (shadow, 29/11/2026):** ở câu cuối, thẻ "+40 XP" hiện ra khi người học chưa kịp nói theo xong.
@@ -658,3 +676,13 @@ Cách làm và các bẫy gặp phải:
 - Đã kiểm trên bản build: audio phát được và lưu trong cache `fam-media-v4` với URL có `?v=`.
 - Bài học: file nội dung đổi mà giữ nguyên tên thì mọi cache cache-first sẽ giữ bản cũ. Khi làm lại một bài, URL của nó phải đổi theo nội dung. Nếu làm lại bài mà thời lượng và createdAt đều giữ nguyên thì URL không đổi: chạy lại bằng process_lesson thì createdAt mới nên vẫn ổn.
 - Dọn thêm: test "keeps the existing lesson" của shippedCatalog đòi bài `voa-l01-welcome` đã bị bỏ khỏi catalog từ trước (test đỏ sẵn); đổi thành kiểm tra mọi bài đều không có `seriesId`.
+
+## 2026-12-26 — Xóa bài rồi nạp lại vẫn còn "dữ liệu cũ" (thanh đã nghe dở, lần chép, điểm)
+
+**Hiện tượng:** xóa bài (admin) rồi nạp lại cùng tên, thẻ bài vẫn hiện thanh "đã nghe đến phút..." của lần trước.
+
+**Nguyên nhân:** catalog (JSON, mp3) được xóa thật, nhưng việc học của bài được lưu trong trình duyệt theo **mã bài**: `fam.prog` (vị trí nghe dở, số lần nghe, điểm các lần, bài đã đạt) và `fam.dictate` (chép dở). Bài nạp lại có cùng mã (suy ra từ tên) nên các dữ liệu này gắn lại vào bài mới. Tệ hơn: vị trí cũ tính theo audio cũ, không còn đúng với audio/mốc thời gian mới.
+
+**Cách sửa:** `forgetLesson(progress, id)` (progress.ts) xóa listens/history/lessonsDone của bài; `deleteStatic` (App.tsx) gọi nó cùng `forgetDictation`. XP, streak, lịch giữ nguyên. Có test.
+
+**Còn lại, không sửa được từ code:** máy khác (hoặc bản đã deploy) vẫn giữ dữ liệu cũ của mã đó vì việc xóa chỉ chạy trên trình duyệt của admin. Ngôi sao yêu thích (`fam.favorites`) cũng giữ theo mã, cố ý không xóa vì là lựa chọn của người dùng.
