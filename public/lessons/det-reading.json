@@ -7638,6 +7638,2867 @@
           "example": "This phone has new features."
         }
       ]
+    },
+    {
+      "id": "life-in-the-countryside",
+      "kind": "static",
+      "title": "Life-in-the-Countryside",
+      "langId": "en",
+      "createdAt": 1798447889550,
+      "audioUrl": "lessons/voa/life-in-the-countryside.mp3",
+      "duration": 153.672,
+      "sentences": [
+        {
+          "id": "life-in-the-countryside-1",
+          "text": "Living in a rural area has its unique challenges and benefits.",
+          "start": 0.0,
+          "end": 4.3,
+          "subs": {
+            "vi": "Sống ở nông thôn có những khó khăn và lợi ích riêng."
+          }
+        },
+        {
+          "id": "life-in-the-countryside-2",
+          "text": "For instance, a typical rural school might have fewer resources compared to urban ones, but each pupil often receives more personalized attention.",
+          "start": 4.78,
+          "end": 14.29,
+          "subs": {
+            "vi": "Chẳng hạn, một trường điển hình ở nông thôn có thể có ít nguồn lực hơn trường thành thị, nhưng mỗi học sinh thường được quan tâm sát sao hơn."
+          }
+        },
+        {
+          "id": "life-in-the-countryside-3",
+          "text": "The bond between students and teachers is very strong, and there is generally a sense of community.",
+          "start": 14.76,
+          "end": 20.99,
+          "subs": {
+            "vi": "Mối gắn kết giữa học sinh và giáo viên rất bền chặt, và nhìn chung mọi người có tinh thần cộng đồng."
+          }
+        },
+        {
+          "id": "life-in-the-countryside-4",
+          "text": "Another advantage is the clean, fresh air in the countryside.",
+          "start": 21.46,
+          "end": 25.62,
+          "subs": {
+            "vi": "Một lợi thế khác là không khí sạch và trong lành ở nông thôn."
+          }
+        },
+        {
+          "id": "life-in-the-countryside-5",
+          "text": "While some might miss the conveniences of city life, there's something peaceful about seeing lots of open space and green fields.",
+          "start": 26.1,
+          "end": 33.78,
+          "subs": {
+            "vi": "Dù một số người có thể nhớ tiện nghi thành phố, ngắm không gian rộng mở và cánh đồng xanh vẫn đem lại cảm giác bình yên."
+          }
+        },
+        {
+          "id": "life-in-the-countryside-6",
+          "text": "Let's review the question.",
+          "start": 34.26,
+          "end": 35.99,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "life-in-the-countryside-7",
+          "text": "Why do some people prefer living in the countryside?",
+          "start": 36.47,
+          "end": 39.52,
+          "subs": {
+            "vi": "Vì sao một số người thích sống ở nông thôn?"
+          }
+        },
+        {
+          "id": "life-in-the-countryside-8",
+          "text": "First of all, life there is usually quieter and slower.",
+          "start": 41.56,
+          "end": 45.45,
+          "subs": {
+            "vi": "Trước hết, cuộc sống ở đó thường yên tĩnh và chậm rãi hơn."
+          }
+        },
+        {
+          "id": "life-in-the-countryside-9",
+          "text": "People can also enjoy fresh air and open space.",
+          "start": 47.17,
+          "end": 50.95,
+          "subs": {
+            "vi": "Mọi người cũng được tận hưởng không khí trong lành và không gian rộng."
+          }
+        },
+        {
+          "id": "life-in-the-countryside-10",
+          "text": "What problems do rural areas often have?",
+          "start": 51.42,
+          "end": 54.36,
+          "subs": {
+            "vi": "Vùng nông thôn thường gặp vấn đề gì?"
+          }
+        },
+        {
+          "id": "life-in-the-countryside-11",
+          "text": "More often than not, there are fewer jobs and services.",
+          "start": 56.39,
+          "end": 60.58,
+          "subs": {
+            "vi": "Thường thì có ít việc làm và dịch vụ hơn."
+          }
+        },
+        {
+          "id": "life-in-the-countryside-12",
+          "text": "Some people also have to travel far to see a doctor.",
+          "start": 62.3,
+          "end": 66.22,
+          "subs": {
+            "vi": "Một số người còn phải đi xa để khám bệnh."
+          }
+        },
+        {
+          "id": "life-in-the-countryside-13",
+          "text": "Is a small class better for students?",
+          "start": 66.69,
+          "end": 69.03,
+          "subs": {
+            "vi": "Lớp ít học sinh có tốt hơn không?"
+          }
+        },
+        {
+          "id": "life-in-the-countryside-14",
+          "text": "To some extent, yes, because the teacher can help each student.",
+          "start": 71.06,
+          "end": 75.39,
+          "subs": {
+            "vi": "Ở mức độ nào đó thì có, vì giáo viên có thể giúp từng em."
+          }
+        },
+        {
+          "id": "life-in-the-countryside-15",
+          "text": "However, a large class gives students more chances to make friends.",
+          "start": 77.11,
+          "end": 81.73,
+          "subs": {
+            "vi": "Tuy nhiên, lớp đông cho học sinh nhiều cơ hội kết bạn hơn."
+          }
+        },
+        {
+          "id": "life-in-the-countryside-16",
+          "text": "Would you like to live in the countryside?",
+          "start": 82.2,
+          "end": 84.51,
+          "subs": {
+            "vi": "Bạn có muốn sống ở nông thôn không?"
+          }
+        },
+        {
+          "id": "life-in-the-countryside-17",
+          "text": "To be honest, I would like to live there for a while.",
+          "start": 86.55,
+          "end": 90.13,
+          "subs": {
+            "vi": "Thật lòng, tôi muốn sống ở đó một thời gian."
+          }
+        },
+        {
+          "id": "life-in-the-countryside-18",
+          "text": "It would be a nice break from the noise of the city.",
+          "start": 91.85,
+          "end": 95.22,
+          "subs": {
+            "vi": "Đó sẽ là quãng nghỉ dễ chịu khỏi tiếng ồn thành phố."
+          }
+        },
+        {
+          "id": "life-in-the-countryside-19",
+          "text": "How can life in rural areas be improved?",
+          "start": 95.69,
+          "end": 98.53,
+          "subs": {
+            "vi": "Làm sao cải thiện đời sống ở nông thôn?"
+          }
+        },
+        {
+          "id": "life-in-the-countryside-20",
+          "text": "I would say that better roads and internet would help a lot.",
+          "start": 100.57,
+          "end": 104.61,
+          "subs": {
+            "vi": "Tôi cho rằng đường sá và mạng tốt hơn sẽ giúp ích nhiều."
+          }
+        },
+        {
+          "id": "life-in-the-countryside-21",
+          "text": "On top of that, schools should receive more support.",
+          "start": 106.33,
+          "end": 109.82,
+          "subs": {
+            "vi": "Thêm vào đó, trường học nên được hỗ trợ nhiều hơn."
+          }
+        },
+        {
+          "id": "life-in-the-countryside-22",
+          "text": "Is the countryside a good place to live?",
+          "start": 110.29,
+          "end": 112.7,
+          "subs": {
+            "vi": "Bài thuyết trình: Nông thôn có phải nơi đáng sống không?"
+          }
+        },
+        {
+          "id": "life-in-the-countryside-23",
+          "text": "In my opinion, the countryside is a good place to live for many people.",
+          "start": 113.48,
+          "end": 117.95,
+          "subs": {
+            "vi": "Theo tôi, nông thôn là nơi đáng sống với nhiều người."
+          }
+        },
+        {
+          "id": "life-in-the-countryside-24",
+          "text": "First of all, it offers clean air and a peaceful environment.",
+          "start": 118.43,
+          "end": 122.3,
+          "subs": {
+            "vi": "Trước hết, nơi đây có không khí sạch và môi trường yên bình."
+          }
+        },
+        {
+          "id": "life-in-the-countryside-25",
+          "text": "People there often know each other well and are ready to help.",
+          "start": 122.77,
+          "end": 126.31,
+          "subs": {
+            "vi": "Người dân thường biết rõ nhau và sẵn lòng giúp đỡ."
+          }
+        },
+        {
+          "id": "life-in-the-countryside-26",
+          "text": "For example, a child in a small village can play outside and receive care from kind neighbours.",
+          "start": 126.78,
+          "end": 133.27,
+          "subs": {
+            "vi": "Ví dụ, trẻ ở làng nhỏ có thể chơi ngoài trời và được hàng xóm quan tâm."
+          }
+        },
+        {
+          "id": "life-in-the-countryside-27",
+          "text": "These simple things can make daily life less stressful.",
+          "start": 133.75,
+          "end": 137.14,
+          "subs": {
+            "vi": "Những điều giản dị này có thể giúp cuộc sống bớt căng thẳng."
+          }
+        },
+        {
+          "id": "life-in-the-countryside-28",
+          "text": "Of course, there may be fewer jobs, shops and hospitals.",
+          "start": 137.61,
+          "end": 141.39,
+          "subs": {
+            "vi": "Tất nhiên, có thể ít việc làm, cửa hàng và bệnh viện hơn."
+          }
+        },
+        {
+          "id": "life-in-the-countryside-29",
+          "text": "However, better roads and internet can reduce some of these problems.",
+          "start": 141.86,
+          "end": 146.09,
+          "subs": {
+            "vi": "Tuy nhiên, đường sá và mạng tốt hơn có thể giảm bớt các vấn đề này."
+          }
+        },
+        {
+          "id": "life-in-the-countryside-30",
+          "text": "In conclusion, I believe that rural life is attractive when people have good basic services.",
+          "start": 146.57,
+          "end": 153.2,
+          "subs": {
+            "vi": "Tóm lại, tôi tin rằng cuộc sống nông thôn hấp dẫn khi người dân có dịch vụ cơ bản tốt."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "rural",
+          "meaning": "thuộc nông thôn",
+          "ipa": "/ˈrʊrəl/",
+          "example": "They live in rural areas."
+        },
+        {
+          "word": "urban",
+          "meaning": "thuộc thành thị",
+          "ipa": "/ˈɜːrbən/",
+          "example": "Urban life is busy."
+        },
+        {
+          "word": "unique",
+          "meaning": "riêng, độc đáo",
+          "ipa": "/juˈniːk/",
+          "example": "Each village is unique."
+        },
+        {
+          "word": "challenge",
+          "meaning": "khó khăn",
+          "ipa": "/ˈtʃælɪndʒ/",
+          "example": "It is a big challenge."
+        },
+        {
+          "word": "benefit",
+          "meaning": "lợi ích",
+          "ipa": "/ˈbenɪfɪt/",
+          "example": "Exercise has many benefits."
+        },
+        {
+          "word": "typical",
+          "meaning": "điển hình",
+          "ipa": "/ˈtɪpɪkəl/",
+          "example": "This is a typical day."
+        },
+        {
+          "word": "resource",
+          "meaning": "nguồn lực",
+          "ipa": "/ˈriːsɔːrs/",
+          "example": "The school needs more resources."
+        },
+        {
+          "word": "pupil",
+          "meaning": "học sinh",
+          "ipa": "/ˈpjuːpəl/",
+          "example": "Every pupil has a book."
+        },
+        {
+          "word": "personalized",
+          "meaning": "riêng cho từng người",
+          "ipa": "/ˈpɜːrsənəlaɪzd/",
+          "example": "I need personalized advice."
+        },
+        {
+          "word": "attention",
+          "meaning": "sự quan tâm",
+          "ipa": "/əˈtenʃən/",
+          "example": "Babies need much attention."
+        },
+        {
+          "word": "bond",
+          "meaning": "mối gắn kết",
+          "ipa": "/bɑːnd/",
+          "example": "They share a close bond."
+        },
+        {
+          "word": "community",
+          "meaning": "cộng đồng",
+          "ipa": "/kəˈmjuːnəti/",
+          "example": "We help our community."
+        },
+        {
+          "word": "advantage",
+          "meaning": "lợi thế",
+          "ipa": "/ədˈvæntɪdʒ/",
+          "example": "That is a great advantage."
+        },
+        {
+          "word": "countryside",
+          "meaning": "miền quê",
+          "ipa": "/ˈkʌntrisaɪd/",
+          "example": "I love the countryside."
+        },
+        {
+          "word": "convenience",
+          "meaning": "tiện nghi",
+          "ipa": "/kənˈviːniəns/",
+          "example": "Shops add much convenience."
+        },
+        {
+          "word": "peaceful",
+          "meaning": "bình yên",
+          "ipa": "/ˈpiːsfəl/",
+          "example": "The lake is peaceful."
+        },
+        {
+          "word": "open space",
+          "meaning": "không gian rộng",
+          "ipa": "/ˈoʊpən speɪs/",
+          "example": "We need more open space."
+        },
+        {
+          "word": "field",
+          "meaning": "cánh đồng",
+          "ipa": "/fiːld/",
+          "example": "Cows eat in the field."
+        },
+        {
+          "word": "service",
+          "meaning": "dịch vụ",
+          "ipa": "/ˈsɜːrvɪs/",
+          "example": "The service is good."
+        },
+        {
+          "word": "improve",
+          "meaning": "cải thiện",
+          "ipa": "/ɪmˈpruːv/",
+          "example": "I want to improve."
+        }
+      ]
+    },
+    {
+      "id": "sharing-halloween-candy-fairly",
+      "kind": "static",
+      "title": "Sharing-Halloween-Candy-Fairly",
+      "langId": "en",
+      "createdAt": 1798448022657,
+      "audioUrl": "lessons/voa/sharing-halloween-candy-fairly.mp3",
+      "duration": 129.936,
+      "sentences": [
+        {
+          "id": "sharing-halloween-candy-fairly-1",
+          "text": "Emma and Sarah collected a lot of candy on Halloween night.",
+          "start": 0.0,
+          "end": 3.73,
+          "subs": {
+            "vi": "Emma và Sarah xin được rất nhiều kẹo vào đêm Halloween."
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-2",
+          "text": "They decided to share their candy fairly between the two of them.",
+          "start": 4.2,
+          "end": 7.64,
+          "subs": {
+            "vi": "Hai chị em quyết định chia đều số kẹo cho nhau."
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-3",
+          "text": "Emma counted all the pieces first while Sarah sorted them into different groups.",
+          "start": 8.11,
+          "end": 12.75,
+          "subs": {
+            "vi": "Emma đếm tất cả các viên kẹo trước, còn Sarah phân chúng thành từng nhóm."
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-4",
+          "text": "They put all the chocolate bars in one pile, and all the gummy candies in another.",
+          "start": 13.23,
+          "end": 17.92,
+          "subs": {
+            "vi": "Họ để tất cả thanh sô cô la vào một đống và kẹo dẻo vào một đống khác."
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-5",
+          "text": "At the end, both sisters were happy with their equal shares.",
+          "start": 18.39,
+          "end": 21.81,
+          "subs": {
+            "vi": "Cuối cùng, cả hai chị em đều hài lòng với phần kẹo bằng nhau."
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-6",
+          "text": "Let's review the question.",
+          "start": 22.28,
+          "end": 24.21,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-7",
+          "text": "Why is it important to share things fairly?",
+          "start": 24.68,
+          "end": 27.5,
+          "subs": {
+            "vi": "Vì sao chia sẻ công bằng lại quan trọng?"
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-8",
+          "text": "First of all, it helps people avoid arguments.",
+          "start": 29.53,
+          "end": 32.68,
+          "subs": {
+            "vi": "Trước hết, nó giúp mọi người tránh cãi nhau."
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-9",
+          "text": "It also shows that we respect each other.",
+          "start": 34.4,
+          "end": 37.29,
+          "subs": {
+            "vi": "Nó cũng cho thấy ta tôn trọng nhau."
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-10",
+          "text": "Did you like sweets when you were a child?",
+          "start": 37.77,
+          "end": 40.27,
+          "subs": {
+            "vi": "Hồi nhỏ bạn có thích đồ ngọt không?"
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-11",
+          "text": "Definitely, I loved them, like most children do.",
+          "start": 42.3,
+          "end": 45.65,
+          "subs": {
+            "vi": "Chắc chắn rồi, tôi rất mê, như hầu hết trẻ con."
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-12",
+          "text": "Every now and then, I still enjoy some chocolate.",
+          "start": 47.37,
+          "end": 50.62,
+          "subs": {
+            "vi": "Thỉnh thoảng tôi vẫn ăn một ít sô cô la."
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-13",
+          "text": "How can parents teach children to share?",
+          "start": 51.09,
+          "end": 53.76,
+          "subs": {
+            "vi": "Cha mẹ có thể dạy con chia sẻ thế nào?"
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-14",
+          "text": "I would say that parents should set a good example.",
+          "start": 55.8,
+          "end": 58.9,
+          "subs": {
+            "vi": "Tôi cho rằng cha mẹ nên làm gương."
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-15",
+          "text": "On top of that, they can praise children when they share.",
+          "start": 60.62,
+          "end": 63.97,
+          "subs": {
+            "vi": "Thêm vào đó, họ có thể khen khi con biết chia sẻ."
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-16",
+          "text": "What do brothers and sisters often argue about?",
+          "start": 64.44,
+          "end": 67.64,
+          "subs": {
+            "vi": "Anh chị em thường cãi nhau về chuyện gì?"
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-17",
+          "text": "More often than not, they argue about toys or food.",
+          "start": 69.67,
+          "end": 73.18,
+          "subs": {
+            "vi": "Thường thì họ cãi nhau về đồ chơi hoặc đồ ăn."
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-18",
+          "text": "They may also disagree about whose turn it is.",
+          "start": 74.91,
+          "end": 78.01,
+          "subs": {
+            "vi": "Họ cũng có thể bất đồng xem đến lượt ai."
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-19",
+          "text": "Which festivals do children enjoy in your country?",
+          "start": 78.48,
+          "end": 81.73,
+          "subs": {
+            "vi": "Trẻ em ở nước bạn thích lễ hội nào?"
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-20",
+          "text": "Children here really enjoy the Mid-Autumn Festival.",
+          "start": 83.77,
+          "end": 87.23,
+          "subs": {
+            "vi": "Trẻ em ở đây rất thích Tết Trung thu."
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-21",
+          "text": "They carry lanterns and eat mooncakes with their families.",
+          "start": 88.95,
+          "end": 92.61,
+          "subs": {
+            "vi": "Các em rước đèn và ăn bánh trung thu cùng gia đình."
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-22",
+          "text": "Should children learn to share?",
+          "start": 93.08,
+          "end": 95.2,
+          "subs": {
+            "vi": "Bài thuyết trình: Trẻ em có nên học cách chia sẻ không?"
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-23",
+          "text": "In my opinion, learning to share is very important for children.",
+          "start": 95.99,
+          "end": 100.1,
+          "subs": {
+            "vi": "Theo tôi, học cách chia sẻ rất quan trọng với trẻ em."
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-24",
+          "text": "First of all, it helps them get along with other people.",
+          "start": 100.57,
+          "end": 103.8,
+          "subs": {
+            "vi": "Trước hết, nó giúp các em hòa hợp với người khác."
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-25",
+          "text": "It also teaches them what being fair means.",
+          "start": 104.27,
+          "end": 107.21,
+          "subs": {
+            "vi": "Nó cũng dạy các em thế nào là công bằng."
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-26",
+          "text": "For example, two sisters can count their sweets and divide them equally.",
+          "start": 107.68,
+          "end": 111.86,
+          "subs": {
+            "vi": "Ví dụ, hai chị em có thể đếm kẹo và chia đều."
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-27",
+          "text": "In this way, both of them feel respected and happy.",
+          "start": 112.34,
+          "end": 115.56,
+          "subs": {
+            "vi": "Nhờ vậy, cả hai đều thấy được tôn trọng và vui vẻ."
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-28",
+          "text": "Of course, young children may not want to share at first.",
+          "start": 116.03,
+          "end": 119.5,
+          "subs": {
+            "vi": "Tất nhiên, trẻ nhỏ lúc đầu có thể không muốn chia sẻ."
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-29",
+          "text": "However, parents can guide them with patience and good examples.",
+          "start": 119.97,
+          "end": 123.75,
+          "subs": {
+            "vi": "Tuy nhiên, cha mẹ có thể hướng dẫn bằng sự kiên nhẫn và làm gương."
+          }
+        },
+        {
+          "id": "sharing-halloween-candy-fairly-30",
+          "text": "In conclusion, I believe that sharing is a small habit that builds strong relationships.",
+          "start": 124.22,
+          "end": 129.46,
+          "subs": {
+            "vi": "Tóm lại, tôi tin rằng chia sẻ là thói quen nhỏ giúp xây dựng tình cảm bền chặt."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "collect",
+          "meaning": "thu gom, xin được",
+          "ipa": "/kəˈlekt/",
+          "example": "I collect old stamps."
+        },
+        {
+          "word": "candy",
+          "meaning": "kẹo",
+          "ipa": "/ˈkændi/",
+          "example": "This candy is sweet."
+        },
+        {
+          "word": "decide",
+          "meaning": "quyết định",
+          "ipa": "/dɪˈsaɪd/",
+          "example": "We decide to stay."
+        },
+        {
+          "word": "share",
+          "meaning": "chia sẻ",
+          "ipa": "/ʃer/",
+          "example": "I share my lunch."
+        },
+        {
+          "word": "fairly",
+          "meaning": "công bằng",
+          "ipa": "/ˈferli/",
+          "example": "Please treat everyone fairly."
+        },
+        {
+          "word": "between",
+          "meaning": "giữa (hai)",
+          "ipa": "/bɪˈtwiːn/",
+          "example": "Divide it between us."
+        },
+        {
+          "word": "count",
+          "meaning": "đếm",
+          "ipa": "/kaʊnt/",
+          "example": "She counts the coins."
+        },
+        {
+          "word": "piece",
+          "meaning": "viên, miếng",
+          "ipa": "/piːs/",
+          "example": "Take one piece only."
+        },
+        {
+          "word": "sort",
+          "meaning": "phân loại",
+          "ipa": "/sɔːrt/",
+          "example": "We sort the rubbish."
+        },
+        {
+          "word": "group",
+          "meaning": "nhóm",
+          "ipa": "/ɡruːp/",
+          "example": "Make three small groups."
+        },
+        {
+          "word": "chocolate bar",
+          "meaning": "thanh sô cô la",
+          "ipa": "/ˈtʃɔːklət bɑːr/",
+          "example": "I buy a chocolate bar."
+        },
+        {
+          "word": "pile",
+          "meaning": "đống",
+          "ipa": "/paɪl/",
+          "example": "There is a pile here."
+        },
+        {
+          "word": "gummy candy",
+          "meaning": "kẹo dẻo",
+          "ipa": "/ˈɡʌmi ˈkændi/",
+          "example": "Kids love gummy candy."
+        },
+        {
+          "word": "another",
+          "meaning": "cái khác",
+          "ipa": "/əˈnʌðər/",
+          "example": "Try another one."
+        },
+        {
+          "word": "equal",
+          "meaning": "bằng nhau",
+          "ipa": "/ˈiːkwəl/",
+          "example": "We have equal parts."
+        },
+        {
+          "word": "argument",
+          "meaning": "cuộc cãi nhau",
+          "ipa": "/ˈɑːrɡjumənt/",
+          "example": "They had an argument."
+        },
+        {
+          "word": "set an example",
+          "meaning": "làm gương",
+          "ipa": "/set ən ɪɡˈzæmpəl/",
+          "example": "Adults set an example."
+        },
+        {
+          "word": "praise",
+          "meaning": "khen ngợi",
+          "ipa": "/preɪz/",
+          "example": "Mothers praise good behaviour."
+        },
+        {
+          "word": "festival",
+          "meaning": "lễ hội",
+          "ipa": "/ˈfestɪvəl/",
+          "example": "The festival is fun."
+        },
+        {
+          "word": "lantern",
+          "meaning": "đèn lồng",
+          "ipa": "/ˈlæntərn/",
+          "example": "The child holds a lantern."
+        }
+      ]
+    },
+    {
+      "id": "understanding-food-deserts",
+      "kind": "static",
+      "title": "Understanding-Food-Deserts",
+      "langId": "en",
+      "createdAt": 1798448144635,
+      "audioUrl": "lessons/voa/understanding-food-deserts.mp3",
+      "duration": 147.96,
+      "sentences": [
+        {
+          "id": "understanding-food-deserts-1",
+          "text": "Food deserts are areas where residents have limited access to affordable and nutritious grocery stores.",
+          "start": 0.0,
+          "end": 6.8,
+          "subs": {
+            "vi": "Vùng thiếu thực phẩm lành mạnh là nơi cư dân khó tiếp cận các cửa hàng thực phẩm bổ dưỡng, giá phải chăng."
+          }
+        },
+        {
+          "id": "understanding-food-deserts-2",
+          "text": "These areas are often found in low-income neighborhoods where supermarkets have closed due to economic factors.",
+          "start": 7.27,
+          "end": 14.31,
+          "subs": {
+            "vi": "Chúng thường ở các khu thu nhập thấp, nơi siêu thị đã đóng cửa vì yếu tố kinh tế."
+          }
+        },
+        {
+          "id": "understanding-food-deserts-3",
+          "text": "Urban researchers study these areas to understand why some communities lack access to fresh food.",
+          "start": 14.79,
+          "end": 21.35,
+          "subs": {
+            "vi": "Các nhà nghiên cứu đô thị tìm hiểu vì sao một số cộng đồng khó tiếp cận thực phẩm tươi."
+          }
+        },
+        {
+          "id": "understanding-food-deserts-4",
+          "text": "They examine factors such as population density, transport options, and income levels.",
+          "start": 21.82,
+          "end": 27.93,
+          "subs": {
+            "vi": "Họ xem xét mật độ dân số, phương tiện đi lại và mức thu nhập."
+          }
+        },
+        {
+          "id": "understanding-food-deserts-5",
+          "text": "Research shows that food deserts can have serious health consequences for residents, including higher rates of obesity and diabetes.",
+          "start": 28.4,
+          "end": 37.24,
+          "subs": {
+            "vi": "Nghiên cứu cho thấy chúng có thể gây hậu quả sức khỏe nghiêm trọng, như tỷ lệ béo phì và tiểu đường cao hơn."
+          }
+        },
+        {
+          "id": "understanding-food-deserts-6",
+          "text": "Let's review the question.",
+          "start": 37.72,
+          "end": 39.45,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "understanding-food-deserts-7",
+          "text": "Where do you usually buy fresh food?",
+          "start": 39.92,
+          "end": 42.12,
+          "subs": {
+            "vi": "Bạn thường mua thực phẩm tươi ở đâu?"
+          }
+        },
+        {
+          "id": "understanding-food-deserts-8",
+          "text": "More often than not, I go to the local market.",
+          "start": 44.15,
+          "end": 47.18,
+          "subs": {
+            "vi": "Thường thì tôi ra chợ gần nhà."
+          }
+        },
+        {
+          "id": "understanding-food-deserts-9",
+          "text": "It is close to my home, and the vegetables are fresh.",
+          "start": 48.9,
+          "end": 52.37,
+          "subs": {
+            "vi": "Chợ gần nhà và rau củ thì tươi."
+          }
+        },
+        {
+          "id": "understanding-food-deserts-10",
+          "text": "Why do some people have an unhealthy diet?",
+          "start": 52.84,
+          "end": 55.58,
+          "subs": {
+            "vi": "Vì sao một số người ăn uống không lành mạnh?"
+          }
+        },
+        {
+          "id": "understanding-food-deserts-11",
+          "text": "First of all, fast food is cheap and convenient.",
+          "start": 57.62,
+          "end": 60.65,
+          "subs": {
+            "vi": "Trước hết, đồ ăn nhanh rẻ và tiện."
+          }
+        },
+        {
+          "id": "understanding-food-deserts-12",
+          "text": "Some people are also too busy to cook at home.",
+          "start": 62.37,
+          "end": 65.31,
+          "subs": {
+            "vi": "Một số người cũng quá bận để nấu ăn ở nhà."
+          }
+        },
+        {
+          "id": "understanding-food-deserts-13",
+          "text": "How does income affect what people eat?",
+          "start": 65.78,
+          "end": 68.16,
+          "subs": {
+            "vi": "Thu nhập ảnh hưởng thế nào đến việc ăn uống?"
+          }
+        },
+        {
+          "id": "understanding-food-deserts-14",
+          "text": "I would say that it has a strong influence.",
+          "start": 70.2,
+          "end": 72.61,
+          "subs": {
+            "vi": "Tôi cho rằng nó ảnh hưởng rất lớn."
+          }
+        },
+        {
+          "id": "understanding-food-deserts-15",
+          "text": "Families with a low income may choose cheaper food.",
+          "start": 74.33,
+          "end": 77.46,
+          "subs": {
+            "vi": "Gia đình thu nhập thấp có thể chọn đồ rẻ hơn."
+          }
+        },
+        {
+          "id": "understanding-food-deserts-16",
+          "text": "What can a government do to solve this problem?",
+          "start": 77.93,
+          "end": 80.82,
+          "subs": {
+            "vi": "Chính phủ có thể làm gì để giải quyết vấn đề này?"
+          }
+        },
+        {
+          "id": "understanding-food-deserts-17",
+          "text": "The government could support new shops in poor areas.",
+          "start": 82.85,
+          "end": 85.93,
+          "subs": {
+            "vi": "Chính phủ có thể hỗ trợ mở cửa hàng ở khu nghèo."
+          }
+        },
+        {
+          "id": "understanding-food-deserts-18",
+          "text": "On top of that, better buses would help residents travel.",
+          "start": 87.65,
+          "end": 91.19,
+          "subs": {
+            "vi": "Thêm vào đó, xe buýt tốt hơn sẽ giúp cư dân đi lại."
+          }
+        },
+        {
+          "id": "understanding-food-deserts-19",
+          "text": "Do you think cooking at home is healthier?",
+          "start": 91.66,
+          "end": 93.85,
+          "subs": {
+            "vi": "Bạn có nghĩ nấu ăn ở nhà lành mạnh hơn không?"
+          }
+        },
+        {
+          "id": "understanding-food-deserts-20",
+          "text": "Definitely, because we can choose what goes into our food.",
+          "start": 95.89,
+          "end": 99.28,
+          "subs": {
+            "vi": "Chắc chắn rồi, vì ta chọn được nguyên liệu."
+          }
+        },
+        {
+          "id": "understanding-food-deserts-21",
+          "text": "For example, I can use less salt and oil.",
+          "start": 101.0,
+          "end": 103.7,
+          "subs": {
+            "vi": "Ví dụ, tôi có thể dùng ít muối và dầu hơn."
+          }
+        },
+        {
+          "id": "understanding-food-deserts-22",
+          "text": "How can we help people in food deserts?",
+          "start": 104.17,
+          "end": 106.46,
+          "subs": {
+            "vi": "Bài thuyết trình: Làm thế nào giúp người sống ở vùng thiếu thực phẩm lành mạnh?"
+          }
+        },
+        {
+          "id": "understanding-food-deserts-23",
+          "text": "In my opinion, everyone should be able to buy healthy food near home.",
+          "start": 107.24,
+          "end": 111.79,
+          "subs": {
+            "vi": "Theo tôi, ai cũng nên mua được thực phẩm lành mạnh gần nhà."
+          }
+        },
+        {
+          "id": "understanding-food-deserts-24",
+          "text": "The main problem in food deserts is that fresh food is hard to get.",
+          "start": 112.26,
+          "end": 116.44,
+          "subs": {
+            "vi": "Vấn đề chính ở những vùng này là khó mua được thực phẩm tươi."
+          }
+        },
+        {
+          "id": "understanding-food-deserts-25",
+          "text": "As a result, many residents rely on cheap and processed food.",
+          "start": 116.92,
+          "end": 121.1,
+          "subs": {
+            "vi": "Hệ quả là nhiều cư dân phải dựa vào đồ rẻ và chế biến sẵn."
+          }
+        },
+        {
+          "id": "understanding-food-deserts-26",
+          "text": "For example, a family without a car may buy instant noodles from a small shop.",
+          "start": 121.58,
+          "end": 126.77,
+          "subs": {
+            "vi": "Ví dụ, một gia đình không có ô tô có thể mua mì gói ở tiệm nhỏ."
+          }
+        },
+        {
+          "id": "understanding-food-deserts-27",
+          "text": "One solution is to organize weekly markets where farmers sell vegetables.",
+          "start": 127.24,
+          "end": 132.34,
+          "subs": {
+            "vi": "Một giải pháp là tổ chức chợ phiên hằng tuần để nông dân bán rau."
+          }
+        },
+        {
+          "id": "understanding-food-deserts-28",
+          "text": "The government could also improve public transport to large supermarkets.",
+          "start": 132.81,
+          "end": 137.57,
+          "subs": {
+            "vi": "Chính phủ cũng có thể cải thiện giao thông công cộng đến siêu thị lớn."
+          }
+        },
+        {
+          "id": "understanding-food-deserts-29",
+          "text": "Of course, these changes need time and money.",
+          "start": 138.04,
+          "end": 141.12,
+          "subs": {
+            "vi": "Tất nhiên, những thay đổi này cần thời gian và tiền bạc."
+          }
+        },
+        {
+          "id": "understanding-food-deserts-30",
+          "text": "In conclusion, I believe that access to fresh food is essential for a healthy community.",
+          "start": 141.6,
+          "end": 147.49,
+          "subs": {
+            "vi": "Tóm lại, tôi tin rằng tiếp cận thực phẩm tươi là điều thiết yếu cho cộng đồng khỏe mạnh."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "resident",
+          "meaning": "cư dân",
+          "ipa": "/ˈrezɪdənt/",
+          "example": "Residents need clean water."
+        },
+        {
+          "word": "limited",
+          "meaning": "hạn chế",
+          "ipa": "/ˈlɪmɪtɪd/",
+          "example": "We have limited time."
+        },
+        {
+          "word": "access",
+          "meaning": "sự tiếp cận",
+          "ipa": "/ˈækses/",
+          "example": "Students need internet access."
+        },
+        {
+          "word": "affordable",
+          "meaning": "giá phải chăng",
+          "ipa": "/əˈfɔːrdəbəl/",
+          "example": "The rent is affordable."
+        },
+        {
+          "word": "nutritious",
+          "meaning": "bổ dưỡng",
+          "ipa": "/nuˈtrɪʃəs/",
+          "example": "Eggs are very nutritious."
+        },
+        {
+          "word": "grocery store",
+          "meaning": "cửa hàng thực phẩm",
+          "ipa": "/ˈɡroʊsəri stɔːr/",
+          "example": "The grocery store is closed."
+        },
+        {
+          "word": "low-income",
+          "meaning": "thu nhập thấp",
+          "ipa": "/ˌloʊ ˈɪnkʌm/",
+          "example": "They help low-income families."
+        },
+        {
+          "word": "neighborhood",
+          "meaning": "khu dân cư",
+          "ipa": "/ˈneɪbərhʊd/",
+          "example": "My neighborhood is quiet."
+        },
+        {
+          "word": "economic",
+          "meaning": "thuộc kinh tế",
+          "ipa": "/ˌiːkəˈnɑːmɪk/",
+          "example": "It is an economic problem."
+        },
+        {
+          "word": "urban",
+          "meaning": "thuộc đô thị",
+          "ipa": "/ˈɜːrbən/",
+          "example": "Urban life is busy."
+        },
+        {
+          "word": "researcher",
+          "meaning": "nhà nghiên cứu",
+          "ipa": "/ˈriːsɜːrtʃər/",
+          "example": "The researcher asks questions."
+        },
+        {
+          "word": "community",
+          "meaning": "cộng đồng",
+          "ipa": "/kəˈmjuːnəti/",
+          "example": "Our community is friendly."
+        },
+        {
+          "word": "lack",
+          "meaning": "thiếu",
+          "ipa": "/læk/",
+          "example": "Many areas lack parks."
+        },
+        {
+          "word": "examine",
+          "meaning": "xem xét",
+          "ipa": "/ɪɡˈzæmɪn/",
+          "example": "We examine the results."
+        },
+        {
+          "word": "factor",
+          "meaning": "yếu tố",
+          "ipa": "/ˈfæktər/",
+          "example": "Price is one factor."
+        },
+        {
+          "word": "population density",
+          "meaning": "mật độ dân số",
+          "ipa": "/ˌpɑːpjuˈleɪʃən ˈdensəti/",
+          "example": "Population density is high here."
+        },
+        {
+          "word": "transport",
+          "meaning": "giao thông, đi lại",
+          "ipa": "/ˈtrænspɔːrt/",
+          "example": "Public transport is cheap."
+        },
+        {
+          "word": "consequence",
+          "meaning": "hậu quả",
+          "ipa": "/ˈkɑːnsəkwens/",
+          "example": "Every choice has a consequence."
+        },
+        {
+          "word": "obesity",
+          "meaning": "béo phì",
+          "ipa": "/oʊˈbiːsəti/",
+          "example": "Exercise helps prevent obesity."
+        },
+        {
+          "word": "diabetes",
+          "meaning": "bệnh tiểu đường",
+          "ipa": "/ˌdaɪəˈbiːtiːz/",
+          "example": "Sugar can affect diabetes."
+        }
+      ]
+    },
+    {
+      "id": "a-brief-delay-at-the-restaurant",
+      "kind": "static",
+      "title": "A-Brief-Delay-at-the-Restaurant",
+      "langId": "en",
+      "createdAt": 1798448255251,
+      "audioUrl": "lessons/voa/a-brief-delay-at-the-restaurant.mp3",
+      "duration": 130.152,
+      "sentences": [
+        {
+          "id": "a-brief-delay-at-the-restaurant-1",
+          "text": "When I arrived at the restaurant, the hostess told me to wait in the lounge area.",
+          "start": 0.0,
+          "end": 4.81,
+          "subs": {
+            "vi": "Khi tôi đến nhà hàng, nhân viên đón khách bảo tôi đợi ở khu vực chờ."
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-2",
+          "text": "She mentioned that there would be a short delay before our table was ready.",
+          "start": 5.28,
+          "end": 9.51,
+          "subs": {
+            "vi": "Cô ấy nói phải đợi một lát mới có bàn cho chúng tôi."
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-3",
+          "text": "I noticed a black cat sitting by the door, looking as if it wanted to go outside.",
+          "start": 9.99,
+          "end": 14.84,
+          "subs": {
+            "vi": "Tôi thấy một con mèo đen ngồi cạnh cửa, trông như muốn ra ngoài."
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-4",
+          "text": "The waiter came back to serve us some water and apologized for the wait.",
+          "start": 15.32,
+          "end": 19.86,
+          "subs": {
+            "vi": "Nhân viên phục vụ quay lại rót nước cho chúng tôi và xin lỗi vì để chờ."
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-5",
+          "text": "We decided to look at the menu until we were seated.",
+          "start": 20.34,
+          "end": 23.61,
+          "subs": {
+            "vi": "Chúng tôi quyết định xem thực đơn trong lúc đợi được xếp bàn."
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-6",
+          "text": "Let's review the question.",
+          "start": 24.08,
+          "end": 25.82,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-7",
+          "text": "How often do you eat at restaurants?",
+          "start": 26.29,
+          "end": 28.43,
+          "subs": {
+            "vi": "Bạn đi ăn nhà hàng thường xuyên không?"
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-8",
+          "text": "Not very often, maybe once or twice a month.",
+          "start": 30.47,
+          "end": 33.33,
+          "subs": {
+            "vi": "Không thường lắm, khoảng một hai lần mỗi tháng."
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-9",
+          "text": "We usually go out to celebrate something special.",
+          "start": 35.05,
+          "end": 38.01,
+          "subs": {
+            "vi": "Chúng tôi thường đi ăn khi có dịp đặc biệt."
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-10",
+          "text": "How do you feel when you have to wait for a table?",
+          "start": 38.49,
+          "end": 41.49,
+          "subs": {
+            "vi": "Bạn thấy thế nào khi phải chờ bàn?"
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-11",
+          "text": "To be honest, I get a bit impatient when I am hungry.",
+          "start": 43.53,
+          "end": 46.8,
+          "subs": {
+            "vi": "Thật lòng, tôi hơi sốt ruột khi đói."
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-12",
+          "text": "However, I don't mind if the staff are polite.",
+          "start": 48.52,
+          "end": 51.34,
+          "subs": {
+            "vi": "Nhưng tôi không phiền nếu nhân viên lịch sự."
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-13",
+          "text": "What makes a restaurant worth visiting?",
+          "start": 51.81,
+          "end": 54.0,
+          "subs": {
+            "vi": "Điều gì khiến một nhà hàng đáng đến?"
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-14",
+          "text": "First of all, the food should be fresh and tasty.",
+          "start": 56.04,
+          "end": 58.95,
+          "subs": {
+            "vi": "Trước hết, đồ ăn phải tươi ngon."
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-15",
+          "text": "On top of that, friendly service makes a big difference.",
+          "start": 60.67,
+          "end": 63.92,
+          "subs": {
+            "vi": "Thêm vào đó, phục vụ thân thiện tạo khác biệt lớn."
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-16",
+          "text": "What do you do while you are waiting?",
+          "start": 64.39,
+          "end": 66.51,
+          "subs": {
+            "vi": "Bạn làm gì trong lúc chờ?"
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-17",
+          "text": "More often than not, I look through the menu.",
+          "start": 68.55,
+          "end": 71.26,
+          "subs": {
+            "vi": "Thường thì tôi xem thực đơn."
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-18",
+          "text": "Sometimes I chat with my family or check my phone.",
+          "start": 72.99,
+          "end": 76.38,
+          "subs": {
+            "vi": "Đôi khi tôi trò chuyện với gia đình hoặc xem điện thoại."
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-19",
+          "text": "Is it easy to work as a waiter?",
+          "start": 76.85,
+          "end": 78.9,
+          "subs": {
+            "vi": "Làm phục vụ bàn có dễ không?"
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-20",
+          "text": "I don't think so, because they are on their feet all day.",
+          "start": 80.93,
+          "end": 84.18,
+          "subs": {
+            "vi": "Tôi không nghĩ vậy, vì họ phải đứng cả ngày."
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-21",
+          "text": "They also need to stay calm with unhappy customers.",
+          "start": 85.9,
+          "end": 89.08,
+          "subs": {
+            "vi": "Họ cũng cần bình tĩnh với khách không hài lòng."
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-22",
+          "text": "Is good service important in a restaurant?",
+          "start": 89.55,
+          "end": 92.15,
+          "subs": {
+            "vi": "Bài thuyết trình: Phục vụ tốt có quan trọng với nhà hàng không?"
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-23",
+          "text": "In my opinion, good service is just as important as good food.",
+          "start": 92.94,
+          "end": 97.39,
+          "subs": {
+            "vi": "Theo tôi, phục vụ tốt quan trọng không kém đồ ăn ngon."
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-24",
+          "text": "Customers want to feel welcome as soon as they arrive.",
+          "start": 97.86,
+          "end": 101.35,
+          "subs": {
+            "vi": "Khách muốn cảm thấy được chào đón ngay khi đến."
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-25",
+          "text": "If there is a delay, the staff should explain it politely.",
+          "start": 101.82,
+          "end": 105.36,
+          "subs": {
+            "vi": "Nếu có chậm trễ, nhân viên nên giải thích lịch sự."
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-26",
+          "text": "For example, a waiter can offer some water and apologize for the wait.",
+          "start": 105.83,
+          "end": 110.4,
+          "subs": {
+            "vi": "Ví dụ, phục vụ có thể mời nước và xin lỗi vì để khách chờ."
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-27",
+          "text": "This small action helps people stay calm and patient.",
+          "start": 110.87,
+          "end": 114.55,
+          "subs": {
+            "vi": "Hành động nhỏ này giúp khách bình tĩnh và kiên nhẫn."
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-28",
+          "text": "Of course, delicious food is still the main reason people visit a restaurant.",
+          "start": 115.03,
+          "end": 120.0,
+          "subs": {
+            "vi": "Tất nhiên, đồ ăn ngon vẫn là lý do chính khiến người ta đến."
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-29",
+          "text": "However, rude service can easily spoil a nice meal.",
+          "start": 120.48,
+          "end": 124.08,
+          "subs": {
+            "vi": "Nhưng phục vụ thô lỗ dễ làm hỏng một bữa ăn ngon."
+          }
+        },
+        {
+          "id": "a-brief-delay-at-the-restaurant-30",
+          "text": "In conclusion, I believe that friendly service makes customers want to come back.",
+          "start": 124.56,
+          "end": 129.68,
+          "subs": {
+            "vi": "Tóm lại, tôi tin phục vụ thân thiện khiến khách muốn quay lại."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "arrive",
+          "meaning": "đến nơi",
+          "ipa": "/əˈraɪv/",
+          "example": "We arrive at noon."
+        },
+        {
+          "word": "hostess",
+          "meaning": "nữ nhân viên đón khách",
+          "ipa": "/ˈhoʊstəs/",
+          "example": "The hostess greets every guest."
+        },
+        {
+          "word": "lounge area",
+          "meaning": "khu vực chờ",
+          "ipa": "/laʊndʒ ˈeriə/",
+          "example": "Sit in the lounge area."
+        },
+        {
+          "word": "mention",
+          "meaning": "đề cập, nói",
+          "ipa": "/ˈmenʃən/",
+          "example": "He did not mention the price."
+        },
+        {
+          "word": "delay",
+          "meaning": "sự chậm trễ",
+          "ipa": "/dɪˈleɪ/",
+          "example": "Sorry for the delay."
+        },
+        {
+          "word": "ready",
+          "meaning": "sẵn sàng",
+          "ipa": "/ˈredi/",
+          "example": "Dinner is ready."
+        },
+        {
+          "word": "notice",
+          "meaning": "để ý thấy",
+          "ipa": "/ˈnoʊtɪs/",
+          "example": "I notice a small change."
+        },
+        {
+          "word": "outside",
+          "meaning": "bên ngoài",
+          "ipa": "/ˌaʊtˈsaɪd/",
+          "example": "The dog waits outside."
+        },
+        {
+          "word": "waiter",
+          "meaning": "phục vụ bàn",
+          "ipa": "/ˈweɪtər/",
+          "example": "The waiter brings the soup."
+        },
+        {
+          "word": "serve",
+          "meaning": "phục vụ",
+          "ipa": "/sɜːrv/",
+          "example": "They serve breakfast here."
+        },
+        {
+          "word": "apologize",
+          "meaning": "xin lỗi",
+          "ipa": "/əˈpɑːlədʒaɪz/",
+          "example": "I apologize for the noise."
+        },
+        {
+          "word": "menu",
+          "meaning": "thực đơn",
+          "ipa": "/ˈmenjuː/",
+          "example": "The menu looks great."
+        },
+        {
+          "word": "seated",
+          "meaning": "đã được xếp chỗ",
+          "ipa": "/ˈsiːtɪd/",
+          "example": "Guests are seated quickly."
+        },
+        {
+          "word": "impatient",
+          "meaning": "sốt ruột",
+          "ipa": "/ɪmˈpeɪʃənt/",
+          "example": "Children get impatient fast."
+        },
+        {
+          "word": "staff",
+          "meaning": "nhân viên",
+          "ipa": "/stæf/",
+          "example": "The staff are very kind."
+        },
+        {
+          "word": "polite",
+          "meaning": "lịch sự",
+          "ipa": "/pəˈlaɪt/",
+          "example": "Please be polite."
+        },
+        {
+          "word": "service",
+          "meaning": "sự phục vụ",
+          "ipa": "/ˈsɜːrvɪs/",
+          "example": "The service is excellent."
+        },
+        {
+          "word": "customer",
+          "meaning": "khách hàng",
+          "ipa": "/ˈkʌstəmər/",
+          "example": "Every customer matters."
+        },
+        {
+          "word": "celebrate",
+          "meaning": "ăn mừng",
+          "ipa": "/ˈselɪbreɪt/",
+          "example": "We celebrate birthdays together."
+        },
+        {
+          "word": "reservation",
+          "meaning": "việc đặt chỗ",
+          "ipa": "/ˌrezərˈveɪʃən/",
+          "example": "I have a reservation."
+        }
+      ]
+    },
+    {
+      "id": "a-travelers-tale",
+      "kind": "static",
+      "title": "A-Travelers-Tale",
+      "langId": "en",
+      "createdAt": 1798448359864,
+      "audioUrl": "lessons/voa/a-travelers-tale.mp3",
+      "duration": 129.888,
+      "sentences": [
+        {
+          "id": "a-travelers-tale-1",
+          "text": "When I traveled to the east, I was in awe of the amazing landscapes.",
+          "start": 0.0,
+          "end": 4.18,
+          "subs": {
+            "vi": "Khi đi về phía đông, tôi choáng ngợp trước cảnh quan tuyệt đẹp."
+          }
+        },
+        {
+          "id": "a-travelers-tale-2",
+          "text": "My first impression was that I would never want to leave.",
+          "start": 4.66,
+          "end": 7.95,
+          "subs": {
+            "vi": "Ấn tượng đầu tiên của tôi là mình sẽ không bao giờ muốn rời đi."
+          }
+        },
+        {
+          "id": "a-travelers-tale-3",
+          "text": "One morning, I woke up late and had to make a quick decision to catch the sunrise.",
+          "start": 8.43,
+          "end": 13.47,
+          "subs": {
+            "vi": "Một sáng nọ, tôi dậy muộn và phải quyết định thật nhanh để kịp ngắm bình minh."
+          }
+        },
+        {
+          "id": "a-travelers-tale-4",
+          "text": "I grabbed a drink to enjoy along the way, yet I couldn't finish it because I was too excited to get into the day.",
+          "start": 13.95,
+          "end": 20.25,
+          "subs": {
+            "vi": "Tôi lấy vội đồ uống để dùng dọc đường, nhưng không uống hết vì quá háo hức bắt đầu ngày mới."
+          }
+        },
+        {
+          "id": "a-travelers-tale-5",
+          "text": "Some people might hate rushing, but it was worth it.",
+          "start": 20.72,
+          "end": 23.77,
+          "subs": {
+            "vi": "Một số người có thể ghét vội vã, nhưng việc đó rất đáng."
+          }
+        },
+        {
+          "id": "a-travelers-tale-6",
+          "text": "Let's review the question.",
+          "start": 24.25,
+          "end": 26.03,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "a-travelers-tale-7",
+          "text": "Do you like travelling to new places?",
+          "start": 26.51,
+          "end": 28.84,
+          "subs": {
+            "vi": "Bạn có thích du lịch đến nơi mới không?"
+          }
+        },
+        {
+          "id": "a-travelers-tale-8",
+          "text": "Definitely, it gives me a chance to see something different.",
+          "start": 30.88,
+          "end": 34.15,
+          "subs": {
+            "vi": "Chắc chắn rồi, nó cho tôi cơ hội thấy điều khác lạ."
+          }
+        },
+        {
+          "id": "a-travelers-tale-9",
+          "text": "It also helps me relax after a busy week.",
+          "start": 35.87,
+          "end": 38.83,
+          "subs": {
+            "vi": "Nó cũng giúp tôi thư giãn sau một tuần bận rộn."
+          }
+        },
+        {
+          "id": "a-travelers-tale-10",
+          "text": "What kind of scenery do you enjoy?",
+          "start": 39.3,
+          "end": 41.49,
+          "subs": {
+            "vi": "Bạn thích loại phong cảnh nào?"
+          }
+        },
+        {
+          "id": "a-travelers-tale-11",
+          "text": "I really enjoy the sea, especially early in the morning.",
+          "start": 43.53,
+          "end": 46.8,
+          "subs": {
+            "vi": "Tôi rất thích biển, nhất là lúc sáng sớm."
+          }
+        },
+        {
+          "id": "a-travelers-tale-12",
+          "text": "The fresh air makes me feel calm.",
+          "start": 48.52,
+          "end": 50.9,
+          "subs": {
+            "vi": "Không khí trong lành làm tôi thấy bình yên."
+          }
+        },
+        {
+          "id": "a-travelers-tale-13",
+          "text": "Are you usually an early riser?",
+          "start": 51.38,
+          "end": 53.4,
+          "subs": {
+            "vi": "Bạn có thường dậy sớm không?"
+          }
+        },
+        {
+          "id": "a-travelers-tale-14",
+          "text": "Yes, I usually get up at around five o'clock.",
+          "start": 55.44,
+          "end": 58.4,
+          "subs": {
+            "vi": "Có, tôi thường dậy khoảng năm giờ."
+          }
+        },
+        {
+          "id": "a-travelers-tale-15",
+          "text": "Mornings are quiet, so I can plan the day ahead.",
+          "start": 60.12,
+          "end": 62.98,
+          "subs": {
+            "vi": "Buổi sáng yên tĩnh nên tôi có thể lên kế hoạch cho ngày mới."
+          }
+        },
+        {
+          "id": "a-travelers-tale-16",
+          "text": "How do you feel when you have to rush?",
+          "start": 63.46,
+          "end": 65.65,
+          "subs": {
+            "vi": "Bạn thấy thế nào khi phải vội?"
+          }
+        },
+        {
+          "id": "a-travelers-tale-17",
+          "text": "To be honest, I often feel stressed.",
+          "start": 67.68,
+          "end": 70.28,
+          "subs": {
+            "vi": "Thật lòng, tôi thường thấy căng thẳng."
+          }
+        },
+        {
+          "id": "a-travelers-tale-18",
+          "text": "That is why I try to prepare things the night before.",
+          "start": 72.0,
+          "end": 75.15,
+          "subs": {
+            "vi": "Vì vậy tôi cố chuẩn bị mọi thứ từ tối hôm trước."
+          }
+        },
+        {
+          "id": "a-travelers-tale-19",
+          "text": "Why are first impressions important?",
+          "start": 75.63,
+          "end": 77.91,
+          "subs": {
+            "vi": "Vì sao ấn tượng đầu tiên lại quan trọng?"
+          }
+        },
+        {
+          "id": "a-travelers-tale-20",
+          "text": "First of all, people often remember them for a long time.",
+          "start": 79.95,
+          "end": 83.53,
+          "subs": {
+            "vi": "Trước hết, người ta thường nhớ chúng rất lâu."
+          }
+        },
+        {
+          "id": "a-travelers-tale-21",
+          "text": "However, I would say that they are not always correct.",
+          "start": 85.26,
+          "end": 88.53,
+          "subs": {
+            "vi": "Tuy nhiên, tôi cho rằng chúng không phải lúc nào cũng đúng."
+          }
+        },
+        {
+          "id": "a-travelers-tale-22",
+          "text": "Is it worth getting up early to see something beautiful?",
+          "start": 89.0,
+          "end": 92.13,
+          "subs": {
+            "vi": "Bài thuyết trình: Có đáng dậy sớm để ngắm cảnh đẹp không?"
+          }
+        },
+        {
+          "id": "a-travelers-tale-23",
+          "text": "In my opinion, it is certainly worth getting up early to enjoy nature.",
+          "start": 92.91,
+          "end": 97.29,
+          "subs": {
+            "vi": "Theo tôi, dậy sớm để tận hưởng thiên nhiên rất đáng."
+          }
+        },
+        {
+          "id": "a-travelers-tale-24",
+          "text": "The morning is usually quiet, so we can relax and clear our minds.",
+          "start": 97.76,
+          "end": 101.9,
+          "subs": {
+            "vi": "Buổi sáng thường yên tĩnh nên ta có thể thư giãn đầu óc."
+          }
+        },
+        {
+          "id": "a-travelers-tale-25",
+          "text": "A beautiful view can also give us energy for the whole day.",
+          "start": 102.37,
+          "end": 106.13,
+          "subs": {
+            "vi": "Cảnh đẹp cũng có thể tiếp năng lượng cho cả ngày."
+          }
+        },
+        {
+          "id": "a-travelers-tale-26",
+          "text": "For example, watching the sunrise on a trip often becomes a special memory.",
+          "start": 106.6,
+          "end": 111.46,
+          "subs": {
+            "vi": "Ví dụ, ngắm bình minh trong chuyến đi thường thành kỷ niệm đặc biệt."
+          }
+        },
+        {
+          "id": "a-travelers-tale-27",
+          "text": "We may forget an ordinary morning, but we remember moments like that.",
+          "start": 111.93,
+          "end": 116.04,
+          "subs": {
+            "vi": "Ta có thể quên một buổi sáng bình thường, nhưng nhớ những khoảnh khắc ấy."
+          }
+        },
+        {
+          "id": "a-travelers-tale-28",
+          "text": "Of course, some people hate waking up early or rushing.",
+          "start": 116.52,
+          "end": 119.86,
+          "subs": {
+            "vi": "Tất nhiên, một số người ghét dậy sớm hay vội vã."
+          }
+        },
+        {
+          "id": "a-travelers-tale-29",
+          "text": "However, going to bed a little earlier can solve this problem.",
+          "start": 120.33,
+          "end": 123.99,
+          "subs": {
+            "vi": "Tuy nhiên, đi ngủ sớm hơn một chút có thể giải quyết việc này."
+          }
+        },
+        {
+          "id": "a-travelers-tale-30",
+          "text": "In conclusion, I believe that a little effort can bring a wonderful experience.",
+          "start": 124.46,
+          "end": 129.41,
+          "subs": {
+            "vi": "Tóm lại, tôi tin một chút cố gắng có thể mang lại trải nghiệm tuyệt vời."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "travel",
+          "meaning": "đi du lịch",
+          "ipa": "/ˈtrævəl/",
+          "example": "We travel by train."
+        },
+        {
+          "word": "east",
+          "meaning": "phía đông",
+          "ipa": "/iːst/",
+          "example": "The sun rises in the east."
+        },
+        {
+          "word": "awe",
+          "meaning": "sự thán phục",
+          "ipa": "/ɔː/",
+          "example": "We watched in awe."
+        },
+        {
+          "word": "amazing",
+          "meaning": "tuyệt vời",
+          "ipa": "/əˈmeɪzɪŋ/",
+          "example": "The view is amazing."
+        },
+        {
+          "word": "landscape",
+          "meaning": "cảnh quan",
+          "ipa": "/ˈlændskeɪp/",
+          "example": "The landscape is green."
+        },
+        {
+          "word": "impression",
+          "meaning": "ấn tượng",
+          "ipa": "/ɪmˈpreʃən/",
+          "example": "He made a good impression."
+        },
+        {
+          "word": "leave",
+          "meaning": "rời đi",
+          "ipa": "/liːv/",
+          "example": "I don't want to leave."
+        },
+        {
+          "word": "wake up",
+          "meaning": "thức dậy",
+          "ipa": "/weɪk ʌp/",
+          "example": "I wake up at five."
+        },
+        {
+          "word": "quick",
+          "meaning": "nhanh",
+          "ipa": "/kwɪk/",
+          "example": "Take a quick shower."
+        },
+        {
+          "word": "decision",
+          "meaning": "quyết định",
+          "ipa": "/dɪˈsɪʒən/",
+          "example": "It was a hard decision."
+        },
+        {
+          "word": "sunrise",
+          "meaning": "bình minh",
+          "ipa": "/ˈsʌnraɪz/",
+          "example": "The sunrise is beautiful."
+        },
+        {
+          "word": "grab",
+          "meaning": "lấy vội",
+          "ipa": "/ɡræb/",
+          "example": "I grab my bag."
+        },
+        {
+          "word": "drink",
+          "meaning": "đồ uống",
+          "ipa": "/drɪŋk/",
+          "example": "Would you like a drink?"
+        },
+        {
+          "word": "along the way",
+          "meaning": "dọc đường",
+          "ipa": "/əˈlɔːŋ ðə weɪ/",
+          "example": "We stopped along the way."
+        },
+        {
+          "word": "finish",
+          "meaning": "làm hết",
+          "ipa": "/ˈfɪnɪʃ/",
+          "example": "Please finish your meal."
+        },
+        {
+          "word": "excited",
+          "meaning": "háo hức",
+          "ipa": "/ɪkˈsaɪtɪd/",
+          "example": "The kids are excited."
+        },
+        {
+          "word": "rush",
+          "meaning": "vội vã",
+          "ipa": "/rʌʃ/",
+          "example": "Don't rush your breakfast."
+        },
+        {
+          "word": "worth",
+          "meaning": "đáng",
+          "ipa": "/wɜːrθ/",
+          "example": "It is worth a try."
+        },
+        {
+          "word": "scenery",
+          "meaning": "phong cảnh",
+          "ipa": "/ˈsiːnəri/",
+          "example": "I love mountain scenery."
+        },
+        {
+          "word": "memory",
+          "meaning": "kỷ niệm",
+          "ipa": "/ˈmeməri/",
+          "example": "This is a happy memory."
+        }
+      ]
+    },
+    {
+      "id": "successful-garage-sale-with-friends",
+      "kind": "static",
+      "title": "Successful-Garage-Sale-with-Friends",
+      "langId": "en",
+      "createdAt": 1798448452075,
+      "audioUrl": "lessons/voa/successful-garage-sale-with-friends.mp3",
+      "duration": 134.568,
+      "sentences": [
+        {
+          "id": "successful-garage-sale-with-friends-1",
+          "text": "Sarah and her friends decided to organize a garage sale last Saturday.",
+          "start": 0.0,
+          "end": 4.81,
+          "subs": {
+            "vi": "Thứ Bảy tuần trước, Sarah và các bạn quyết định tổ chức bán đồ cũ tại nhà."
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-2",
+          "text": "They had been collecting old items from their apartments for weeks.",
+          "start": 5.28,
+          "end": 9.15,
+          "subs": {
+            "vi": "Họ đã gom đồ cũ từ các căn hộ của mình suốt nhiều tuần."
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-3",
+          "text": "Sarah brought some books and clothes, while her friend Mike contributed furniture and kitchen appliances.",
+          "start": 9.63,
+          "end": 15.44,
+          "subs": {
+            "vi": "Sarah mang đến vài cuốn sách và quần áo, còn Mike góp đồ nội thất và thiết bị nhà bếp."
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-4",
+          "text": "The sale was a huge success, with dozens of people browsing through their items.",
+          "start": 15.92,
+          "end": 20.99,
+          "subs": {
+            "vi": "Buổi bán hàng thành công rực rỡ, với hàng chục người ghé xem đồ."
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-5",
+          "text": "By the end of the day, they had sold almost everything and split the profits equally.",
+          "start": 21.46,
+          "end": 26.46,
+          "subs": {
+            "vi": "Đến cuối ngày, họ bán được gần hết mọi thứ và chia đều tiền lãi."
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-6",
+          "text": "Let's review the question.",
+          "start": 26.94,
+          "end": 28.77,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-7",
+          "text": "Have you ever sold anything second-hand?",
+          "start": 29.24,
+          "end": 31.82,
+          "subs": {
+            "vi": "Bạn đã bao giờ bán đồ cũ chưa?"
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-8",
+          "text": "Yes, I have sold a few things online.",
+          "start": 33.85,
+          "end": 36.47,
+          "subs": {
+            "vi": "Có, tôi từng bán vài món trên mạng."
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-9",
+          "text": "It was quick, and I earned a little extra money.",
+          "start": 38.2,
+          "end": 41.01,
+          "subs": {
+            "vi": "Việc đó nhanh và tôi kiếm thêm được ít tiền."
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-10",
+          "text": "What do you usually do with things you no longer need?",
+          "start": 41.49,
+          "end": 44.69,
+          "subs": {
+            "vi": "Bạn thường làm gì với đồ không còn cần?"
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-11",
+          "text": "More often than not, I give them to relatives.",
+          "start": 46.72,
+          "end": 49.66,
+          "subs": {
+            "vi": "Thường thì tôi cho người thân."
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-12",
+          "text": "If they are too old, I recycle them.",
+          "start": 51.38,
+          "end": 54.0,
+          "subs": {
+            "vi": "Nếu đồ quá cũ, tôi đem tái chế."
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-13",
+          "text": "Why do some people like buying used items?",
+          "start": 54.48,
+          "end": 57.22,
+          "subs": {
+            "vi": "Vì sao một số người thích mua đồ đã qua sử dụng?"
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-14",
+          "text": "First of all, used items are much cheaper.",
+          "start": 59.25,
+          "end": 62.04,
+          "subs": {
+            "vi": "Trước hết, đồ cũ rẻ hơn nhiều."
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-15",
+          "text": "On top of that, buying them helps reduce waste.",
+          "start": 63.77,
+          "end": 66.73,
+          "subs": {
+            "vi": "Thêm vào đó, mua đồ cũ giúp giảm rác thải."
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-16",
+          "text": "Do you enjoy doing activities with friends?",
+          "start": 67.2,
+          "end": 69.82,
+          "subs": {
+            "vi": "Bạn có thích làm các hoạt động với bạn bè không?"
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-17",
+          "text": "Definitely, everything feels more fun with friends.",
+          "start": 71.86,
+          "end": 75.03,
+          "subs": {
+            "vi": "Chắc chắn rồi, làm gì cùng bạn cũng vui hơn."
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-18",
+          "text": "We can also share the work and support each other.",
+          "start": 76.76,
+          "end": 79.59,
+          "subs": {
+            "vi": "Chúng tôi còn chia sẻ công việc và hỗ trợ nhau."
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-19",
+          "text": "Is it easy to throw old things away?",
+          "start": 80.07,
+          "end": 82.62,
+          "subs": {
+            "vi": "Vứt đồ cũ đi có dễ không?"
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-20",
+          "text": "Not for me, because some things bring back memories.",
+          "start": 84.65,
+          "end": 87.73,
+          "subs": {
+            "vi": "Với tôi thì không, vì có món gợi lại kỷ niệm."
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-21",
+          "text": "However, keeping too much makes the house messy.",
+          "start": 89.46,
+          "end": 92.37,
+          "subs": {
+            "vi": "Nhưng giữ quá nhiều khiến nhà bừa bộn."
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-22",
+          "text": "Should people sell the things they no longer use?",
+          "start": 92.84,
+          "end": 95.73,
+          "subs": {
+            "vi": "Bài thuyết trình: Có nên bán những món đồ không còn dùng không?"
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-23",
+          "text": "In my opinion, selling unused things is a very sensible idea.",
+          "start": 96.51,
+          "end": 100.94,
+          "subs": {
+            "vi": "Theo tôi, bán đồ không dùng đến là ý rất hợp lý."
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-24",
+          "text": "First of all, it creates more space and keeps the house tidy.",
+          "start": 101.41,
+          "end": 105.24,
+          "subs": {
+            "vi": "Trước hết, nó tạo thêm không gian và giữ nhà gọn gàng."
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-25",
+          "text": "It can also bring in some extra money.",
+          "start": 105.71,
+          "end": 108.16,
+          "subs": {
+            "vi": "Nó cũng có thể mang lại thêm chút tiền."
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-26",
+          "text": "For example, a group of friends can hold a sale together and share the profits.",
+          "start": 108.64,
+          "end": 113.42,
+          "subs": {
+            "vi": "Ví dụ, một nhóm bạn có thể cùng bán đồ và chia tiền lãi."
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-27",
+          "text": "At the same time, other people can buy useful items at a low price.",
+          "start": 113.9,
+          "end": 118.61,
+          "subs": {
+            "vi": "Đồng thời, người khác mua được đồ hữu ích với giá rẻ."
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-28",
+          "text": "Of course, preparing a sale takes time and effort.",
+          "start": 119.08,
+          "end": 122.16,
+          "subs": {
+            "vi": "Tất nhiên, chuẩn bị bán đồ tốn thời gian và công sức."
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-29",
+          "text": "However, working with friends makes the task easier and more enjoyable.",
+          "start": 122.64,
+          "end": 127.16,
+          "subs": {
+            "vi": "Tuy nhiên, làm cùng bạn bè khiến việc dễ và vui hơn."
+          }
+        },
+        {
+          "id": "successful-garage-sale-with-friends-30",
+          "text": "In conclusion, I believe that reusing old things is good for both people and the environment.",
+          "start": 127.63,
+          "end": 134.09,
+          "subs": {
+            "vi": "Tóm lại, tôi tin tái sử dụng đồ cũ tốt cho cả con người và môi trường."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "organize",
+          "meaning": "tổ chức",
+          "ipa": "/ˈɔːrɡənaɪz/",
+          "example": "We organize a picnic."
+        },
+        {
+          "word": "garage sale",
+          "meaning": "buổi bán đồ cũ tại nhà",
+          "ipa": "/ɡəˈrɑːʒ seɪl/",
+          "example": "They hold a garage sale."
+        },
+        {
+          "word": "collect",
+          "meaning": "gom",
+          "ipa": "/kəˈlekt/",
+          "example": "I collect empty bottles."
+        },
+        {
+          "word": "item",
+          "meaning": "món đồ",
+          "ipa": "/ˈaɪtəm/",
+          "example": "This item is cheap."
+        },
+        {
+          "word": "apartment",
+          "meaning": "căn hộ",
+          "ipa": "/əˈpɑːrtmənt/",
+          "example": "My apartment is small."
+        },
+        {
+          "word": "bring",
+          "meaning": "mang đến",
+          "ipa": "/brɪŋ/",
+          "example": "Please bring your book."
+        },
+        {
+          "word": "clothes",
+          "meaning": "quần áo",
+          "ipa": "/kloʊðz/",
+          "example": "These clothes are clean."
+        },
+        {
+          "word": "contribute",
+          "meaning": "đóng góp",
+          "ipa": "/kənˈtrɪbjuːt/",
+          "example": "Everyone can contribute ideas."
+        },
+        {
+          "word": "furniture",
+          "meaning": "đồ nội thất",
+          "ipa": "/ˈfɜːrnɪtʃər/",
+          "example": "The furniture is new."
+        },
+        {
+          "word": "kitchen",
+          "meaning": "nhà bếp",
+          "ipa": "/ˈkɪtʃən/",
+          "example": "The kitchen is bright."
+        },
+        {
+          "word": "appliance",
+          "meaning": "thiết bị gia dụng",
+          "ipa": "/əˈplaɪəns/",
+          "example": "This appliance saves energy."
+        },
+        {
+          "word": "success",
+          "meaning": "sự thành công",
+          "ipa": "/səkˈses/",
+          "example": "The show was a success."
+        },
+        {
+          "word": "dozen",
+          "meaning": "một tá, hàng chục",
+          "ipa": "/ˈdʌzən/",
+          "example": "I bought a dozen eggs."
+        },
+        {
+          "word": "browse",
+          "meaning": "xem lướt",
+          "ipa": "/braʊz/",
+          "example": "We browse the market."
+        },
+        {
+          "word": "sell",
+          "meaning": "bán",
+          "ipa": "/sel/",
+          "example": "They sell fresh fruit."
+        },
+        {
+          "word": "almost",
+          "meaning": "gần như",
+          "ipa": "/ˈɔːlmoʊst/",
+          "example": "I am almost ready."
+        },
+        {
+          "word": "split",
+          "meaning": "chia",
+          "ipa": "/splɪt/",
+          "example": "Let's split the bill."
+        },
+        {
+          "word": "profit",
+          "meaning": "tiền lãi",
+          "ipa": "/ˈprɑːfɪt/",
+          "example": "The shop makes a profit."
+        },
+        {
+          "word": "second-hand",
+          "meaning": "đã qua sử dụng",
+          "ipa": "/ˌsekənd ˈhænd/",
+          "example": "I buy second-hand books."
+        },
+        {
+          "word": "waste",
+          "meaning": "rác thải, lãng phí",
+          "ipa": "/weɪst/",
+          "example": "We should reduce waste."
+        }
+      ]
+    },
+    {
+      "id": "pros-and-cons-of-year-round-schooling",
+      "kind": "static",
+      "title": "Pros-and-Cons-of-Year-Round-Schooling",
+      "langId": "en",
+      "createdAt": 1798448567065,
+      "audioUrl": "lessons/voa/pros-and-cons-of-year-round-schooling.mp3",
+      "duration": 149.352,
+      "sentences": [
+        {
+          "id": "pros-and-cons-of-year-round-schooling-1",
+          "text": "Year-round schooling is an educational calendar system that distributes the traditional summer break into shorter breaks throughout the year.",
+          "start": 0.0,
+          "end": 7.78,
+          "subs": {
+            "vi": "Học quanh năm là lịch học chia kỳ nghỉ hè truyền thống thành các kỳ nghỉ ngắn hơn trong năm."
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-2",
+          "text": "Supporters argue that this system helps students retain information better because there are fewer long periods away from learning.",
+          "start": 8.26,
+          "end": 15.47,
+          "subs": {
+            "vi": "Người ủng hộ cho rằng nó giúp học sinh nhớ kiến thức tốt hơn vì ít phải nghỉ học lâu."
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-3",
+          "text": "They also believe that year-round schools can reduce the learning loss that often occurs during traditional summer vacations.",
+          "start": 15.94,
+          "end": 23.03,
+          "subs": {
+            "vi": "Họ cũng tin rằng cách này giảm mai một kiến thức thường xảy ra trong kỳ nghỉ hè."
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-4",
+          "text": "However, critics point out that this system can create scheduling challenges for families and may not necessarily improve academic outcomes compared to traditional calendars.",
+          "start": 23.5,
+          "end": 33.57,
+          "subs": {
+            "vi": "Tuy nhiên, người phản đối chỉ ra rằng nó gây khó sắp xếp cho gia đình và chưa chắc cải thiện kết quả học tập."
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-5",
+          "text": "Let's review the question.",
+          "start": 34.04,
+          "end": 35.97,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-6",
+          "text": "Did you enjoy your summer holidays at school?",
+          "start": 36.44,
+          "end": 39.23,
+          "subs": {
+            "vi": "Hồi đi học bạn có thích nghỉ hè không?"
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-7",
+          "text": "Definitely, it was my favourite time of the year.",
+          "start": 41.27,
+          "end": 44.59,
+          "subs": {
+            "vi": "Chắc chắn rồi, đó là thời gian tôi thích nhất trong năm."
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-8",
+          "text": "I spent most of my days playing outside with friends.",
+          "start": 46.31,
+          "end": 49.99,
+          "subs": {
+            "vi": "Tôi dành phần lớn thời gian chơi ngoài trời với bạn."
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-9",
+          "text": "Do you think long holidays make students forget things?",
+          "start": 50.46,
+          "end": 53.59,
+          "subs": {
+            "vi": "Bạn có nghĩ nghỉ dài làm học sinh quên bài?"
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-10",
+          "text": "I would say so, especially with maths and languages.",
+          "start": 55.63,
+          "end": 59.38,
+          "subs": {
+            "vi": "Tôi cho là vậy, nhất là toán và ngoại ngữ."
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-11",
+          "text": "However, reading a little every day can help a lot.",
+          "start": 61.1,
+          "end": 64.68,
+          "subs": {
+            "vi": "Nhưng đọc một chút mỗi ngày giúp ích nhiều."
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-12",
+          "text": "What should children do during their holidays?",
+          "start": 65.16,
+          "end": 67.85,
+          "subs": {
+            "vi": "Trẻ nên làm gì trong kỳ nghỉ?"
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-13",
+          "text": "First of all, they need enough time to rest.",
+          "start": 69.89,
+          "end": 72.94,
+          "subs": {
+            "vi": "Trước hết, các em cần đủ thời gian nghỉ ngơi."
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-14",
+          "text": "On top of that, they can learn a practical skill.",
+          "start": 74.66,
+          "end": 78.06,
+          "subs": {
+            "vi": "Thêm vào đó, các em có thể học một kỹ năng thực tế."
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-15",
+          "text": "Why might parents dislike frequent school breaks?",
+          "start": 78.53,
+          "end": 81.63,
+          "subs": {
+            "vi": "Vì sao phụ huynh có thể không thích nghỉ nhiều đợt?"
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-16",
+          "text": "More often than not, they still have to work.",
+          "start": 83.67,
+          "end": 86.77,
+          "subs": {
+            "vi": "Thường thì họ vẫn phải đi làm."
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-17",
+          "text": "It can be difficult to find someone to look after the children.",
+          "start": 88.49,
+          "end": 92.27,
+          "subs": {
+            "vi": "Khó tìm được người trông con."
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-18",
+          "text": "How do you remember new information?",
+          "start": 92.74,
+          "end": 95.1,
+          "subs": {
+            "vi": "Bạn ghi nhớ thông tin mới bằng cách nào?"
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-19",
+          "text": "I usually write it down and review it later.",
+          "start": 97.14,
+          "end": 100.45,
+          "subs": {
+            "vi": "Tôi thường ghi ra rồi ôn lại sau."
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-20",
+          "text": "Using it in real sentences also helps me remember.",
+          "start": 102.18,
+          "end": 106.05,
+          "subs": {
+            "vi": "Dùng nó trong câu thật cũng giúp tôi nhớ."
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-21",
+          "text": "Is year-round schooling a good idea?",
+          "start": 106.52,
+          "end": 109.02,
+          "subs": {
+            "vi": "Bài thuyết trình: Học quanh năm có phải ý hay không?"
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-22",
+          "text": "In my opinion, year-round schooling can be a good idea if it is planned well.",
+          "start": 109.81,
+          "end": 114.28,
+          "subs": {
+            "vi": "Theo tôi, học quanh năm có thể là ý hay nếu được sắp xếp tốt."
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-23",
+          "text": "Shorter breaks may help students remember what they have learned.",
+          "start": 114.76,
+          "end": 118.32,
+          "subs": {
+            "vi": "Kỳ nghỉ ngắn hơn có thể giúp học sinh nhớ bài đã học."
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-24",
+          "text": "They also give pupils and teachers a chance to rest more often.",
+          "start": 118.79,
+          "end": 122.73,
+          "subs": {
+            "vi": "Chúng cũng giúp học sinh và giáo viên được nghỉ thường xuyên hơn."
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-25",
+          "text": "For example, a child who studies a foreign language will not stop practising for too long.",
+          "start": 123.21,
+          "end": 128.26,
+          "subs": {
+            "vi": "Ví dụ, trẻ học ngoại ngữ sẽ không bị ngừng luyện quá lâu."
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-26",
+          "text": "On the other hand, many parents find it hard to arrange childcare.",
+          "start": 128.73,
+          "end": 132.72,
+          "subs": {
+            "vi": "Mặt khác, nhiều phụ huynh khó sắp xếp người trông con."
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-27",
+          "text": "Some children also love having a long summer to explore new activities.",
+          "start": 133.19,
+          "end": 137.64,
+          "subs": {
+            "vi": "Một số trẻ cũng thích có mùa hè dài để thử hoạt động mới."
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-28",
+          "text": "Therefore, schools should discuss the plan with families before making a change.",
+          "start": 138.12,
+          "end": 142.47,
+          "subs": {
+            "vi": "Vì vậy, trường nên bàn với gia đình trước khi thay đổi."
+          }
+        },
+        {
+          "id": "pros-and-cons-of-year-round-schooling-29",
+          "text": "In conclusion, I believe that the best calendar is one that supports both learning and family life.",
+          "start": 142.94,
+          "end": 148.88,
+          "subs": {
+            "vi": "Tóm lại, tôi tin lịch học tốt nhất là lịch hỗ trợ cả việc học lẫn đời sống gia đình."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "educational",
+          "meaning": "thuộc giáo dục",
+          "ipa": "/ˌedʒuˈkeɪʃənəl/",
+          "example": "This is an educational game."
+        },
+        {
+          "word": "calendar",
+          "meaning": "lịch",
+          "ipa": "/ˈkælɪndər/",
+          "example": "Check the school calendar."
+        },
+        {
+          "word": "distribute",
+          "meaning": "phân bổ",
+          "ipa": "/dɪˈstrɪbjuːt/",
+          "example": "We distribute the work evenly."
+        },
+        {
+          "word": "traditional",
+          "meaning": "truyền thống",
+          "ipa": "/trəˈdɪʃənəl/",
+          "example": "I like traditional food."
+        },
+        {
+          "word": "break",
+          "meaning": "kỳ nghỉ",
+          "ipa": "/breɪk/",
+          "example": "Let's take a break."
+        },
+        {
+          "word": "supporter",
+          "meaning": "người ủng hộ",
+          "ipa": "/səˈpɔːrtər/",
+          "example": "Supporters like this plan."
+        },
+        {
+          "word": "argue",
+          "meaning": "lập luận",
+          "ipa": "/ˈɑːrɡjuː/",
+          "example": "Some people argue against it."
+        },
+        {
+          "word": "retain",
+          "meaning": "ghi nhớ, giữ lại",
+          "ipa": "/rɪˈteɪn/",
+          "example": "Children retain songs easily."
+        },
+        {
+          "word": "information",
+          "meaning": "thông tin",
+          "ipa": "/ˌɪnfərˈmeɪʃən/",
+          "example": "This information is useful."
+        },
+        {
+          "word": "period",
+          "meaning": "khoảng thời gian",
+          "ipa": "/ˈpɪriəd/",
+          "example": "It was a busy period."
+        },
+        {
+          "word": "reduce",
+          "meaning": "giảm",
+          "ipa": "/rɪˈduːs/",
+          "example": "We reduce our costs."
+        },
+        {
+          "word": "loss",
+          "meaning": "sự mất mát",
+          "ipa": "/lɔːs/",
+          "example": "It is a big loss."
+        },
+        {
+          "word": "occur",
+          "meaning": "xảy ra",
+          "ipa": "/əˈkɜːr/",
+          "example": "Accidents can occur anywhere."
+        },
+        {
+          "word": "vacation",
+          "meaning": "kỳ nghỉ",
+          "ipa": "/veɪˈkeɪʃən/",
+          "example": "Our vacation starts soon."
+        },
+        {
+          "word": "critic",
+          "meaning": "người phản đối",
+          "ipa": "/ˈkrɪtɪk/",
+          "example": "Critics are not convinced."
+        },
+        {
+          "word": "scheduling",
+          "meaning": "việc sắp xếp lịch",
+          "ipa": "/ˈskedʒuːlɪŋ/",
+          "example": "Scheduling is difficult today."
+        },
+        {
+          "word": "challenge",
+          "meaning": "thử thách",
+          "ipa": "/ˈtʃælɪndʒ/",
+          "example": "This is a new challenge."
+        },
+        {
+          "word": "necessarily",
+          "meaning": "nhất thiết",
+          "ipa": "/ˌnesəˈserəli/",
+          "example": "Expensive is not necessarily better."
+        },
+        {
+          "word": "academic",
+          "meaning": "thuộc học tập",
+          "ipa": "/ˌækəˈdemɪk/",
+          "example": "Her academic results improved."
+        },
+        {
+          "word": "outcome",
+          "meaning": "kết quả",
+          "ipa": "/ˈaʊtkʌm/",
+          "example": "We hope for a good outcome."
+        }
+      ]
     }
   ]
 }
