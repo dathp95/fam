@@ -686,3 +686,9 @@ Cách làm và các bẫy gặp phải:
 **Cách sửa:** `forgetLesson(progress, id)` (progress.ts) xóa listens/history/lessonsDone của bài; `deleteStatic` (App.tsx) gọi nó cùng `forgetDictation`. XP, streak, lịch giữ nguyên. Có test.
 
 **Còn lại, không sửa được từ code:** máy khác (hoặc bản đã deploy) vẫn giữ dữ liệu cũ của mã đó vì việc xóa chỉ chạy trên trình duyệt của admin. Ngôi sao yêu thích (`fam.favorites`) cũng giữ theo mã, cố ý không xóa vì là lựa chọn của người dùng.
+
+## 2026-12-28 — Bỏ quy tắc "*" đánh dấu từ yêu thích trong file bài
+
+**Yêu cầu:** sao yêu thích chỉ do người học tự bấm, không tự gắn từ file .txt/vocab nữa.
+
+**Đã làm:** hoàn lại commit 101e84c: bỏ `star` ở `VocabItem`, `parseVocab`/`formatVocab`, `process_lesson.py` (dòng bắt đầu bằng `*` giờ là chữ thường như mọi dòng khác), `seedStarred`/`fam.favorites.seeded` và hiệu ứng gắn sao trong Home. Sao đã gắn trước đó nằm trong `fam.favorites` của người học nên giữ nguyên (đó là dữ liệu của họ); `fam.favorites.seeded` còn lại trong localStorage là vô hại.
