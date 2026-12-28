@@ -5151,6 +5151,2493 @@
           "example": "We take care of pets."
         }
       ]
+    },
+    {
+      "id": "seeking-help-from-a-neighbor",
+      "kind": "static",
+      "title": "Seeking-Help-from-a-Neighbor",
+      "langId": "en",
+      "createdAt": 1798447015942,
+      "audioUrl": "lessons/voa/seeking-help-from-a-neighbor.mp3",
+      "duration": 137.016,
+      "sentences": [
+        {
+          "id": "seeking-help-from-a-neighbor-1",
+          "text": "When the weather turned windy, the trees began to move violently.",
+          "start": 0.0,
+          "end": 3.87,
+          "subs": {
+            "vi": "Khi gió nổi lên, cây cối bắt đầu lay động dữ dội."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-2",
+          "text": "The noise was so loud that I couldn't hear myself think.",
+          "start": 4.35,
+          "end": 7.59,
+          "subs": {
+            "vi": "Tiếng ồn lớn đến mức tôi không thể suy nghĩ được."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-3",
+          "text": "I realized then that I needed to prepare for the storm.",
+          "start": 8.07,
+          "end": 11.34,
+          "subs": {
+            "vi": "Lúc đó tôi nhận ra mình cần chuẩn bị đối phó với cơn bão."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-4",
+          "text": "I was unsure how to secure the windows and where to find shelter.",
+          "start": 11.81,
+          "end": 15.66,
+          "subs": {
+            "vi": "Tôi không biết phải gia cố cửa sổ thế nào hay tìm chỗ trú ở đâu."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-5",
+          "text": "Feeling tired, I decided to ask my neighbor for help.",
+          "start": 16.13,
+          "end": 19.6,
+          "subs": {
+            "vi": "Thấy mệt, tôi quyết định nhờ người hàng xóm giúp."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-6",
+          "text": "She came from next door with sandbags and tools.",
+          "start": 20.07,
+          "end": 23.03,
+          "subs": {
+            "vi": "Cô ấy từ nhà bên sang, mang theo bao cát và dụng cụ."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-7",
+          "text": "Let's review the question.",
+          "start": 23.5,
+          "end": 25.38,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-8",
+          "text": "How should people prepare for a storm?",
+          "start": 25.86,
+          "end": 28.22,
+          "subs": {
+            "vi": "Mọi người nên chuẩn bị cho cơn bão thế nào?"
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-9",
+          "text": "First of all, they should close the windows and check the roof.",
+          "start": 30.25,
+          "end": 34.48,
+          "subs": {
+            "vi": "Trước hết, nên đóng cửa sổ và kiểm tra mái nhà."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-10",
+          "text": "It is also a good idea to keep food, water and a torch ready.",
+          "start": 36.2,
+          "end": 40.94,
+          "subs": {
+            "vi": "Cũng nên chuẩn bị sẵn đồ ăn, nước và đèn pin."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-11",
+          "text": "Why is it good to have friendly neighbours?",
+          "start": 41.41,
+          "end": 43.92,
+          "subs": {
+            "vi": "Vì sao có hàng xóm thân thiện là điều tốt?"
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-12",
+          "text": "They can help quickly when something goes wrong.",
+          "start": 45.95,
+          "end": 49.32,
+          "subs": {
+            "vi": "Họ có thể giúp nhanh khi có chuyện."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-13",
+          "text": "On top of that, they make us feel safer.",
+          "start": 51.04,
+          "end": 54.31,
+          "subs": {
+            "vi": "Thêm vào đó, họ khiến ta thấy an toàn hơn."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-14",
+          "text": "Why do some people find it hard to ask for help?",
+          "start": 54.79,
+          "end": 57.75,
+          "subs": {
+            "vi": "Vì sao một số người thấy khó mở lời nhờ giúp?"
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-15",
+          "text": "To be honest, they may not want to bother other people.",
+          "start": 59.78,
+          "end": 63.32,
+          "subs": {
+            "vi": "Thật ra, có thể họ không muốn làm phiền người khác."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-16",
+          "text": "Some people also feel shy or a little embarrassed.",
+          "start": 65.04,
+          "end": 68.93,
+          "subs": {
+            "vi": "Một số người còn thấy ngại hoặc hơi xấu hổ."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-17",
+          "text": "What can you do to be a good neighbour?",
+          "start": 69.41,
+          "end": 71.6,
+          "subs": {
+            "vi": "Bạn có thể làm gì để là người hàng xóm tốt?"
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-18",
+          "text": "I would say that a friendly greeting is a good start.",
+          "start": 73.63,
+          "end": 77.36,
+          "subs": {
+            "vi": "Tôi cho rằng một lời chào thân thiện là khởi đầu tốt."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-19",
+          "text": "We can also lend a hand when they need it.",
+          "start": 79.08,
+          "end": 82.31,
+          "subs": {
+            "vi": "Ta cũng có thể giúp một tay khi họ cần."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-20",
+          "text": "Can bad weather change people's daily plans?",
+          "start": 82.78,
+          "end": 85.76,
+          "subs": {
+            "vi": "Thời tiết xấu có làm thay đổi kế hoạch hằng ngày không?"
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-21",
+          "text": "Definitely, because heavy rain or strong wind makes travel difficult.",
+          "start": 87.8,
+          "end": 92.8,
+          "subs": {
+            "vi": "Chắc chắn rồi, vì mưa to gió lớn làm việc đi lại khó khăn."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-22",
+          "text": "More often than not, people stay at home until it passes.",
+          "start": 94.52,
+          "end": 98.73,
+          "subs": {
+            "vi": "Thường thì mọi người ở nhà đến khi trời yên."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-23",
+          "text": "Is it good to ask neighbours for help?",
+          "start": 99.2,
+          "end": 101.59,
+          "subs": {
+            "vi": "Bài thuyết trình: Nhờ hàng xóm giúp đỡ có tốt không?"
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-24",
+          "text": "In my opinion, asking a neighbour for help is a wise choice when we really need it.",
+          "start": 102.37,
+          "end": 107.11,
+          "subs": {
+            "vi": "Theo tôi, nhờ hàng xóm giúp là lựa chọn khôn ngoan khi ta thật sự cần."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-25",
+          "text": "First of all, neighbours live close to us, so they can come very quickly.",
+          "start": 107.58,
+          "end": 111.65,
+          "subs": {
+            "vi": "Trước hết, hàng xóm ở gần nên có thể đến rất nhanh."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-26",
+          "text": "They may also have the tools or experience that we do not have.",
+          "start": 112.12,
+          "end": 115.68,
+          "subs": {
+            "vi": "Họ cũng có thể có dụng cụ hoặc kinh nghiệm mà ta không có."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-27",
+          "text": "For example, before a storm, a neighbour can help us protect the windows.",
+          "start": 116.15,
+          "end": 120.34,
+          "subs": {
+            "vi": "Ví dụ, trước cơn bão, hàng xóm có thể giúp ta che chắn cửa sổ."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-28",
+          "text": "Working together is faster and safer than doing everything alone.",
+          "start": 120.81,
+          "end": 124.83,
+          "subs": {
+            "vi": "Cùng làm thì nhanh và an toàn hơn tự làm một mình."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-29",
+          "text": "Of course, we should be polite and respect their time.",
+          "start": 125.3,
+          "end": 128.35,
+          "subs": {
+            "vi": "Tất nhiên, ta nên lịch sự và tôn trọng thời gian của họ."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-30",
+          "text": "We can also offer to help them in return.",
+          "start": 128.83,
+          "end": 131.62,
+          "subs": {
+            "vi": "Ta cũng có thể đề nghị giúp lại họ."
+          }
+        },
+        {
+          "id": "seeking-help-from-a-neighbor-31",
+          "text": "In conclusion, I believe that good neighbours make our lives safer and easier.",
+          "start": 132.09,
+          "end": 136.54,
+          "subs": {
+            "vi": "Tóm lại, tôi tin rằng hàng xóm tốt giúp cuộc sống an toàn và dễ dàng hơn."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "windy",
+          "meaning": "nhiều gió",
+          "ipa": "/ˈwɪndi/",
+          "example": "It is windy today."
+        },
+        {
+          "word": "violently",
+          "meaning": "dữ dội",
+          "ipa": "/ˈvaɪələntli/",
+          "example": "The door shook violently."
+        },
+        {
+          "word": "noise",
+          "meaning": "tiếng ồn",
+          "ipa": "/nɔɪz/",
+          "example": "The noise is very loud."
+        },
+        {
+          "word": "loud",
+          "meaning": "ồn, to",
+          "ipa": "/laʊd/",
+          "example": "The music is too loud."
+        },
+        {
+          "word": "realize",
+          "meaning": "nhận ra",
+          "ipa": "/ˈriːəlaɪz/",
+          "example": "I realize my mistake."
+        },
+        {
+          "word": "then",
+          "meaning": "lúc đó",
+          "ipa": "/ðen/",
+          "example": "I knew it then."
+        },
+        {
+          "word": "prepare for",
+          "meaning": "chuẩn bị cho",
+          "ipa": "/prɪˈper fɔːr/",
+          "example": "We prepare for the test."
+        },
+        {
+          "word": "storm",
+          "meaning": "cơn bão",
+          "ipa": "/stɔːrm/",
+          "example": "A big storm is coming."
+        },
+        {
+          "word": "unsure",
+          "meaning": "không chắc",
+          "ipa": "/ˌʌnˈʃʊr/",
+          "example": "I am unsure about it."
+        },
+        {
+          "word": "secure",
+          "meaning": "gia cố, giữ chặt",
+          "ipa": "/sɪˈkjʊr/",
+          "example": "Please secure the door."
+        },
+        {
+          "word": "shelter",
+          "meaning": "chỗ trú",
+          "ipa": "/ˈʃeltər/",
+          "example": "We find a safe shelter."
+        },
+        {
+          "word": "tired",
+          "meaning": "mệt",
+          "ipa": "/ˈtaɪərd/",
+          "example": "I feel very tired."
+        },
+        {
+          "word": "neighbor",
+          "meaning": "hàng xóm",
+          "ipa": "/ˈneɪbər/",
+          "example": "My neighbor is friendly."
+        },
+        {
+          "word": "next door",
+          "meaning": "nhà bên cạnh",
+          "ipa": "/ˌnekst ˈdɔːr/",
+          "example": "They live next door."
+        },
+        {
+          "word": "sandbag",
+          "meaning": "bao cát",
+          "ipa": "/ˈsændbæɡ/",
+          "example": "We carry a heavy sandbag."
+        },
+        {
+          "word": "tool",
+          "meaning": "dụng cụ",
+          "ipa": "/tuːl/",
+          "example": "This tool is useful."
+        },
+        {
+          "word": "roof",
+          "meaning": "mái nhà",
+          "ipa": "/ruːf/",
+          "example": "The roof is very old."
+        },
+        {
+          "word": "torch",
+          "meaning": "đèn pin",
+          "ipa": "/tɔːrtʃ/",
+          "example": "Keep a torch nearby."
+        },
+        {
+          "word": "bother",
+          "meaning": "làm phiền",
+          "ipa": "/ˈbɑːðər/",
+          "example": "I don't want to bother you."
+        },
+        {
+          "word": "lend a hand",
+          "meaning": "giúp một tay",
+          "ipa": "/lend ə hænd/",
+          "example": "Can you lend a hand?"
+        }
+      ]
+    },
+    {
+      "id": "whiskers-stormy-hideaway",
+      "kind": "static",
+      "title": "Whiskers-Stormy-Hideaway",
+      "langId": "en",
+      "createdAt": 1798447155763,
+      "audioUrl": "lessons/voa/whiskers-stormy-hideaway.mp3",
+      "duration": 123.288,
+      "sentences": [
+        {
+          "id": "whiskers-stormy-hideaway-1",
+          "text": "Our cat Whiskers always hides when storms come.",
+          "start": 0.0,
+          "end": 3.1,
+          "subs": {
+            "vi": "Cô mèo Whiskers nhà chúng tôi luôn trốn mỗi khi có bão."
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-2",
+          "text": "She runs straight under the bed and stays there until the thunder stops.",
+          "start": 3.58,
+          "end": 7.57,
+          "subs": {
+            "vi": "Nó chạy thẳng xuống gầm giường và ở đó cho đến khi hết tiếng sấm."
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-3",
+          "text": "We try to coax her out with treats, but she won't come out.",
+          "start": 8.04,
+          "end": 11.53,
+          "subs": {
+            "vi": "Chúng tôi thử dùng đồ ăn thưởng để dụ nó ra, nhưng nó nhất quyết không chịu."
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-4",
+          "text": "After the storm passes, she slowly comes back to us like nothing happened.",
+          "start": 12.0,
+          "end": 16.4,
+          "subs": {
+            "vi": "Khi bão qua, nó từ từ quay lại với chúng tôi như thể chưa có chuyện gì xảy ra."
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-5",
+          "text": "Let's review the question.",
+          "start": 16.88,
+          "end": 18.81,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-6",
+          "text": "Why are many animals afraid of thunder?",
+          "start": 19.28,
+          "end": 21.78,
+          "subs": {
+            "vi": "Vì sao nhiều con vật sợ sấm?"
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-7",
+          "text": "First of all, thunder is very loud and sudden.",
+          "start": 23.82,
+          "end": 26.9,
+          "subs": {
+            "vi": "Trước hết, tiếng sấm rất to và bất ngờ."
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-8",
+          "text": "Animals do not understand where the noise comes from.",
+          "start": 28.62,
+          "end": 31.96,
+          "subs": {
+            "vi": "Con vật không hiểu tiếng ồn từ đâu ra."
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-9",
+          "text": "How can you help a frightened pet?",
+          "start": 32.44,
+          "end": 34.8,
+          "subs": {
+            "vi": "Bạn có thể giúp thú cưng đang sợ bằng cách nào?"
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-10",
+          "text": "I would say that we should stay calm and speak softly.",
+          "start": 36.83,
+          "end": 40.15,
+          "subs": {
+            "vi": "Tôi cho rằng ta nên bình tĩnh và nói nhẹ nhàng."
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-11",
+          "text": "It is also helpful to give it a quiet place to hide.",
+          "start": 41.87,
+          "end": 45.22,
+          "subs": {
+            "vi": "Cho nó một chỗ yên tĩnh để trốn cũng có ích."
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-12",
+          "text": "Do you prefer cats or dogs?",
+          "start": 45.69,
+          "end": 47.93,
+          "subs": {
+            "vi": "Bạn thích mèo hay chó hơn?"
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-13",
+          "text": "To be honest, I prefer cats because they are quiet.",
+          "start": 49.96,
+          "end": 53.4,
+          "subs": {
+            "vi": "Thật lòng, tôi thích mèo hơn vì chúng trầm lặng."
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-14",
+          "text": "They are also quite easy to look after in a small home.",
+          "start": 55.13,
+          "end": 58.66,
+          "subs": {
+            "vi": "Chúng cũng khá dễ chăm trong nhà nhỏ."
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-15",
+          "text": "What do you usually do on a stormy day?",
+          "start": 59.14,
+          "end": 61.64,
+          "subs": {
+            "vi": "Ngày mưa bão bạn thường làm gì?"
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-16",
+          "text": "I usually stay indoors and close all the windows.",
+          "start": 63.67,
+          "end": 67.09,
+          "subs": {
+            "vi": "Tôi thường ở trong nhà và đóng hết cửa sổ."
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-17",
+          "text": "Every now and then, I read a book or cook something warm.",
+          "start": 68.81,
+          "end": 72.47,
+          "subs": {
+            "vi": "Thỉnh thoảng tôi đọc sách hoặc nấu món gì nóng."
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-18",
+          "text": "Should pet owners be patient?",
+          "start": 72.94,
+          "end": 75.11,
+          "subs": {
+            "vi": "Người nuôi thú cưng có nên kiên nhẫn không?"
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-19",
+          "text": "Definitely, because animals need time to feel safe.",
+          "start": 77.14,
+          "end": 80.61,
+          "subs": {
+            "vi": "Chắc chắn rồi, vì con vật cần thời gian để thấy an toàn."
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-20",
+          "text": "Shouting at them only makes things worse.",
+          "start": 82.33,
+          "end": 85.14,
+          "subs": {
+            "vi": "Quát chúng chỉ làm mọi chuyện tệ hơn."
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-21",
+          "text": "How should we treat a frightened pet?",
+          "start": 85.62,
+          "end": 88.07,
+          "subs": {
+            "vi": "Bài thuyết trình: Nên đối xử thế nào với thú cưng đang sợ?"
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-22",
+          "text": "In my opinion, we should be gentle and patient with a frightened pet.",
+          "start": 88.86,
+          "end": 92.97,
+          "subs": {
+            "vi": "Theo tôi, ta nên nhẹ nhàng và kiên nhẫn với thú cưng đang sợ."
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-23",
+          "text": "First of all, loud noises such as thunder can make an animal feel unsafe.",
+          "start": 93.44,
+          "end": 98.2,
+          "subs": {
+            "vi": "Trước hết, tiếng động lớn như sấm có thể khiến con vật thấy không an toàn."
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-24",
+          "text": "If we pull it out by force, it may become even more scared.",
+          "start": 98.68,
+          "end": 102.31,
+          "subs": {
+            "vi": "Nếu ta cố lôi nó ra, nó có thể càng sợ hơn."
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-25",
+          "text": "For example, when a cat hides under the bed, we can leave some treats nearby.",
+          "start": 102.78,
+          "end": 107.28,
+          "subs": {
+            "vi": "Ví dụ, khi mèo trốn dưới gầm giường, ta có thể để ít đồ ăn thưởng gần đó."
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-26",
+          "text": "Then we can speak softly and wait until it is ready.",
+          "start": 107.75,
+          "end": 110.88,
+          "subs": {
+            "vi": "Sau đó nói nhẹ nhàng và đợi đến khi nó sẵn sàng."
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-27",
+          "text": "Of course, this may take a long time.",
+          "start": 111.36,
+          "end": 113.91,
+          "subs": {
+            "vi": "Tất nhiên, việc này có thể mất nhiều thời gian."
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-28",
+          "text": "However, a calm home helps the pet trust us more.",
+          "start": 114.38,
+          "end": 117.6,
+          "subs": {
+            "vi": "Tuy nhiên, một mái nhà yên tĩnh giúp thú cưng tin ta hơn."
+          }
+        },
+        {
+          "id": "whiskers-stormy-hideaway-29",
+          "text": "In conclusion, I believe that patience is the best way to help a scared animal.",
+          "start": 118.08,
+          "end": 122.81,
+          "subs": {
+            "vi": "Tóm lại, tôi tin rằng kiên nhẫn là cách tốt nhất để giúp một con vật đang sợ."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "hide",
+          "meaning": "trốn",
+          "ipa": "/haɪd/",
+          "example": "The cat likes to hide."
+        },
+        {
+          "word": "storm",
+          "meaning": "cơn bão",
+          "ipa": "/stɔːrm/",
+          "example": "The storm is very strong."
+        },
+        {
+          "word": "straight",
+          "meaning": "thẳng",
+          "ipa": "/streɪt/",
+          "example": "Go straight to bed."
+        },
+        {
+          "word": "under",
+          "meaning": "bên dưới",
+          "ipa": "/ˈʌndər/",
+          "example": "It sleeps under the table."
+        },
+        {
+          "word": "stay",
+          "meaning": "ở lại",
+          "ipa": "/steɪ/",
+          "example": "We stay at home."
+        },
+        {
+          "word": "until",
+          "meaning": "cho đến khi",
+          "ipa": "/ənˈtɪl/",
+          "example": "Wait until I come."
+        },
+        {
+          "word": "thunder",
+          "meaning": "tiếng sấm",
+          "ipa": "/ˈθʌndər/",
+          "example": "The thunder is very loud."
+        },
+        {
+          "word": "coax",
+          "meaning": "dỗ, dụ",
+          "ipa": "/koʊks/",
+          "example": "I coax the cat gently."
+        },
+        {
+          "word": "treat",
+          "meaning": "đồ ăn thưởng",
+          "ipa": "/triːt/",
+          "example": "My dog loves treats."
+        },
+        {
+          "word": "come out",
+          "meaning": "đi ra",
+          "ipa": "/kʌm aʊt/",
+          "example": "She won't come out."
+        },
+        {
+          "word": "pass",
+          "meaning": "qua đi",
+          "ipa": "/pæs/",
+          "example": "The rain will pass."
+        },
+        {
+          "word": "slowly",
+          "meaning": "chậm rãi",
+          "ipa": "/ˈsloʊli/",
+          "example": "He walks very slowly."
+        },
+        {
+          "word": "like nothing happened",
+          "meaning": "như chưa có gì",
+          "ipa": "/laɪk ˈnʌθɪŋ ˈhæpənd/",
+          "example": "She sleeps like nothing happened."
+        },
+        {
+          "word": "afraid of",
+          "meaning": "sợ",
+          "ipa": "/əˈfreɪd əv/",
+          "example": "I am afraid of thunder."
+        },
+        {
+          "word": "sudden",
+          "meaning": "đột ngột",
+          "ipa": "/ˈsʌdən/",
+          "example": "We heard a sudden noise."
+        },
+        {
+          "word": "frightened",
+          "meaning": "hoảng sợ",
+          "ipa": "/ˈfraɪtənd/",
+          "example": "The puppy looks frightened."
+        },
+        {
+          "word": "softly",
+          "meaning": "nhẹ nhàng",
+          "ipa": "/ˈsɔːftli/",
+          "example": "Please speak softly."
+        },
+        {
+          "word": "indoors",
+          "meaning": "trong nhà",
+          "ipa": "/ˌɪnˈdɔːrz/",
+          "example": "We play indoors today."
+        },
+        {
+          "word": "patient",
+          "meaning": "kiên nhẫn",
+          "ipa": "/ˈpeɪʃənt/",
+          "example": "Be patient with children."
+        },
+        {
+          "word": "shout",
+          "meaning": "quát, hét",
+          "ipa": "/ʃaʊt/",
+          "example": "Don't shout at him."
+        }
+      ]
+    },
+    {
+      "id": "planning-the-annual-neighborhood-block-party",
+      "kind": "static",
+      "title": "Planning-the-Annual-Neighborhood-Block-Party",
+      "langId": "en",
+      "createdAt": 1798447285709,
+      "audioUrl": "lessons/voa/planning-the-annual-neighborhood-block-party.mp3",
+      "duration": 137.52,
+      "sentences": [
+        {
+          "id": "planning-the-annual-neighborhood-block-party-1",
+          "text": "The neighborhood association is planning their annual block party for next month.",
+          "start": 0.0,
+          "end": 5.07,
+          "subs": {
+            "vi": "Hội dân cư đang lên kế hoạch tổ chức ngày hội khu phố hằng năm vào tháng tới."
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-2",
+          "text": "They are organizing games for children and setting up food stations throughout the street.",
+          "start": 5.55,
+          "end": 10.71,
+          "subs": {
+            "vi": "Họ đang chuẩn bị các trò chơi cho trẻ em và bố trí những quầy đồ ăn dọc con phố."
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-3",
+          "text": "Last year, the event was a huge success with over a hundred families participating.",
+          "start": 11.19,
+          "end": 16.48,
+          "subs": {
+            "vi": "Năm ngoái, sự kiện thành công rực rỡ với hơn một trăm gia đình tham gia."
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-4",
+          "text": "This time they hope to have even more people join in the fun.",
+          "start": 16.95,
+          "end": 20.58,
+          "subs": {
+            "vi": "Lần này, họ hy vọng sẽ có nhiều người đến chung vui hơn nữa."
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-5",
+          "text": "The committee has already secured permits and ordered decorations for the celebration.",
+          "start": 21.06,
+          "end": 26.25,
+          "subs": {
+            "vi": "Ban tổ chức đã xin được giấy phép và đặt mua đồ trang trí cho ngày hội."
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-6",
+          "text": "Let's review the question.",
+          "start": 26.72,
+          "end": 28.46,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-7",
+          "text": "Why do neighbourhoods organise parties?",
+          "start": 28.93,
+          "end": 31.34,
+          "subs": {
+            "vi": "Vì sao các khu phố tổ chức tiệc?"
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-8",
+          "text": "First of all, it gives people a chance to meet each other.",
+          "start": 33.37,
+          "end": 36.55,
+          "subs": {
+            "vi": "Trước hết, đó là dịp để mọi người gặp gỡ nhau."
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-9",
+          "text": "It also makes the area feel friendlier and safer.",
+          "start": 38.27,
+          "end": 41.35,
+          "subs": {
+            "vi": "Nó cũng khiến khu phố thân thiện và an toàn hơn."
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-10",
+          "text": "What do children enjoy at a street party?",
+          "start": 41.82,
+          "end": 44.45,
+          "subs": {
+            "vi": "Trẻ em thích gì ở tiệc đường phố?"
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-11",
+          "text": "More often than not, they love the games and the tasty food.",
+          "start": 46.48,
+          "end": 49.94,
+          "subs": {
+            "vi": "Thường thì các em mê trò chơi và đồ ăn ngon."
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-12",
+          "text": "They can also make new friends from nearby homes.",
+          "start": 51.67,
+          "end": 54.75,
+          "subs": {
+            "vi": "Các em cũng có thể kết bạn mới ở những nhà gần đó."
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-13",
+          "text": "What is difficult about planning a big event?",
+          "start": 55.22,
+          "end": 57.72,
+          "subs": {
+            "vi": "Tổ chức một sự kiện lớn khó ở điểm nào?"
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-14",
+          "text": "I would say that managing time and money is the hardest part.",
+          "start": 59.76,
+          "end": 63.41,
+          "subs": {
+            "vi": "Tôi cho rằng quản lý thời gian và tiền bạc là khó nhất."
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-15",
+          "text": "The organisers also have to think about bad weather.",
+          "start": 65.13,
+          "end": 68.38,
+          "subs": {
+            "vi": "Ban tổ chức còn phải tính đến thời tiết xấu."
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-16",
+          "text": "Would you like to help organise a local event?",
+          "start": 68.86,
+          "end": 71.57,
+          "subs": {
+            "vi": "Bạn có muốn giúp tổ chức một sự kiện địa phương không?"
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-17",
+          "text": "To be honest, I would like to help with a small task.",
+          "start": 73.61,
+          "end": 76.78,
+          "subs": {
+            "vi": "Thật lòng, tôi muốn giúp một việc nhỏ."
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-18",
+          "text": "For example, I could set up tables or take photos.",
+          "start": 78.51,
+          "end": 81.8,
+          "subs": {
+            "vi": "Ví dụ, tôi có thể kê bàn hoặc chụp ảnh."
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-19",
+          "text": "Are local events still important today?",
+          "start": 82.28,
+          "end": 84.71,
+          "subs": {
+            "vi": "Sự kiện địa phương ngày nay còn quan trọng không?"
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-20",
+          "text": "Definitely, because many people spend too much time on their phones.",
+          "start": 86.74,
+          "end": 90.61,
+          "subs": {
+            "vi": "Chắc chắn rồi, vì nhiều người dành quá nhiều thời gian cho điện thoại."
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-21",
+          "text": "These events help them talk face to face.",
+          "start": 92.34,
+          "end": 95.06,
+          "subs": {
+            "vi": "Những sự kiện này giúp họ trò chuyện trực tiếp."
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-22",
+          "text": "Are neighbourhood parties worth organising?",
+          "start": 95.53,
+          "end": 98.01,
+          "subs": {
+            "vi": "Bài thuyết trình: Tiệc khu phố có đáng tổ chức không?"
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-23",
+          "text": "In my opinion, a neighbourhood party is well worth organising.",
+          "start": 98.79,
+          "end": 103.03,
+          "subs": {
+            "vi": "Theo tôi, tiệc khu phố rất đáng để tổ chức."
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-24",
+          "text": "First of all, it brings together people who live close but rarely talk.",
+          "start": 103.5,
+          "end": 107.95,
+          "subs": {
+            "vi": "Trước hết, nó gắn kết những người ở gần nhau nhưng ít trò chuyện."
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-25",
+          "text": "It also gives children a safe and happy place to play.",
+          "start": 108.42,
+          "end": 111.76,
+          "subs": {
+            "vi": "Nó cũng cho trẻ em một nơi vui chơi an toàn."
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-26",
+          "text": "For example, while the children join the games, parents can share food and get to know each other.",
+          "start": 112.24,
+          "end": 118.03,
+          "subs": {
+            "vi": "Ví dụ, khi trẻ chơi trò chơi, cha mẹ có thể cùng ăn và làm quen."
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-27",
+          "text": "Later, these neighbours may feel more comfortable asking each other for help.",
+          "start": 118.51,
+          "end": 123.1,
+          "subs": {
+            "vi": "Về sau, hàng xóm có thể thoải mái nhờ nhau giúp hơn."
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-28",
+          "text": "Of course, planning takes time, money and official permission.",
+          "start": 123.57,
+          "end": 127.44,
+          "subs": {
+            "vi": "Tất nhiên, việc chuẩn bị tốn thời gian, tiền bạc và cần xin phép."
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-29",
+          "text": "However, the work becomes easier when everyone helps a little.",
+          "start": 127.92,
+          "end": 131.76,
+          "subs": {
+            "vi": "Tuy nhiên, việc sẽ nhẹ hơn khi mỗi người góp một chút."
+          }
+        },
+        {
+          "id": "planning-the-annual-neighborhood-block-party-30",
+          "text": "In conclusion, I believe that such events can build a stronger community.",
+          "start": 132.24,
+          "end": 137.05,
+          "subs": {
+            "vi": "Tóm lại, tôi tin rằng những sự kiện như vậy có thể giúp cộng đồng gắn bó hơn."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "neighborhood",
+          "meaning": "khu phố",
+          "ipa": "/ˈneɪbərhʊd/",
+          "example": "My neighborhood is quiet."
+        },
+        {
+          "word": "association",
+          "meaning": "hội, hiệp hội",
+          "ipa": "/əˌsoʊsiˈeɪʃən/",
+          "example": "He joins a local association."
+        },
+        {
+          "word": "annual",
+          "meaning": "hằng năm",
+          "ipa": "/ˈænjuəl/",
+          "example": "It is an annual event."
+        },
+        {
+          "word": "block party",
+          "meaning": "tiệc khu phố",
+          "ipa": "/blɑːk ˈpɑːrti/",
+          "example": "We enjoy the block party."
+        },
+        {
+          "word": "organize",
+          "meaning": "tổ chức",
+          "ipa": "/ˈɔːrɡənaɪz/",
+          "example": "They organize a picnic."
+        },
+        {
+          "word": "set up",
+          "meaning": "bố trí, dựng",
+          "ipa": "/set ʌp/",
+          "example": "We set up the tables."
+        },
+        {
+          "word": "food station",
+          "meaning": "quầy đồ ăn",
+          "ipa": "/fuːd ˈsteɪʃən/",
+          "example": "The food station opens early."
+        },
+        {
+          "word": "throughout",
+          "meaning": "khắp",
+          "ipa": "/θruːˈaʊt/",
+          "example": "Music plays throughout the park."
+        },
+        {
+          "word": "success",
+          "meaning": "thành công",
+          "ipa": "/səkˈses/",
+          "example": "The show was a success."
+        },
+        {
+          "word": "participate",
+          "meaning": "tham gia",
+          "ipa": "/pɑːrˈtɪsɪpeɪt/",
+          "example": "Many students participate today."
+        },
+        {
+          "word": "hope",
+          "meaning": "hy vọng",
+          "ipa": "/hoʊp/",
+          "example": "I hope to see you."
+        },
+        {
+          "word": "join in",
+          "meaning": "cùng tham gia",
+          "ipa": "/dʒɔɪn ɪn/",
+          "example": "Please join in the game."
+        },
+        {
+          "word": "committee",
+          "meaning": "ban tổ chức",
+          "ipa": "/kəˈmɪti/",
+          "example": "The committee meets on Friday."
+        },
+        {
+          "word": "secure",
+          "meaning": "xin được, giành được",
+          "ipa": "/sɪˈkjʊr/",
+          "example": "They secure a permit."
+        },
+        {
+          "word": "permit",
+          "meaning": "giấy phép",
+          "ipa": "/ˈpɜːrmɪt/",
+          "example": "You need a permit."
+        },
+        {
+          "word": "decoration",
+          "meaning": "đồ trang trí",
+          "ipa": "/ˌdekəˈreɪʃən/",
+          "example": "The decorations look lovely."
+        },
+        {
+          "word": "celebration",
+          "meaning": "lễ hội, ăn mừng",
+          "ipa": "/ˌselɪˈbreɪʃən/",
+          "example": "We attend the celebration."
+        },
+        {
+          "word": "friendly",
+          "meaning": "thân thiện",
+          "ipa": "/ˈfrendli/",
+          "example": "People here are friendly."
+        },
+        {
+          "word": "organiser",
+          "meaning": "người tổ chức",
+          "ipa": "/ˈɔːrɡənaɪzər/",
+          "example": "Ask the organiser first."
+        },
+        {
+          "word": "face to face",
+          "meaning": "trực tiếp",
+          "ipa": "/ˌfeɪs tə ˈfeɪs/",
+          "example": "We talk face to face."
+        }
+      ]
+    },
+    {
+      "id": "planting-sunflower-seeds-with-my-daughter",
+      "kind": "static",
+      "title": "Planting-Sunflower-Seeds-with-My-Daughter",
+      "langId": "en",
+      "createdAt": 1798447385123,
+      "audioUrl": "lessons/voa/planting-sunflower-seeds-with-my-daughter.mp3",
+      "duration": 132.504,
+      "sentences": [
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-1",
+          "text": "Last weekend, my daughter and I decided to plant sunflower seeds together.",
+          "start": 0.0,
+          "end": 4.78,
+          "subs": {
+            "vi": "Cuối tuần trước, tôi và con gái quyết định cùng nhau gieo hạt hướng dương."
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-2",
+          "text": "We bought small pots from the garden center and filled them with fresh soil.",
+          "start": 5.26,
+          "end": 9.44,
+          "subs": {
+            "vi": "Chúng tôi mua những chậu nhỏ ở cửa hàng làm vườn rồi đổ đất mới vào."
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-3",
+          "text": "She carefully placed one seed in each pot and covered them with dirt.",
+          "start": 9.92,
+          "end": 14.08,
+          "subs": {
+            "vi": "Con bé cẩn thận đặt một hạt vào mỗi chậu và phủ đất lên."
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-4",
+          "text": "We watered the pots and put them on the sunny windowsill.",
+          "start": 14.55,
+          "end": 17.92,
+          "subs": {
+            "vi": "Chúng tôi tưới nước rồi đặt các chậu trên bậu cửa sổ đầy nắng."
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-5",
+          "text": "Now we check them every day to see if they are growing.",
+          "start": 18.39,
+          "end": 21.57,
+          "subs": {
+            "vi": "Giờ đây, ngày nào chúng tôi cũng kiểm tra xem hạt có nảy mầm và phát triển không."
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-6",
+          "text": "Let's review the question.",
+          "start": 22.04,
+          "end": 23.82,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-7",
+          "text": "Why do some people enjoy gardening?",
+          "start": 24.3,
+          "end": 26.73,
+          "subs": {
+            "vi": "Vì sao một số người thích làm vườn?"
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-8",
+          "text": "First of all, it helps them relax after a busy week.",
+          "start": 28.76,
+          "end": 32.51,
+          "subs": {
+            "vi": "Trước hết, nó giúp họ thư giãn sau một tuần bận rộn."
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-9",
+          "text": "It is also exciting to watch something grow.",
+          "start": 34.24,
+          "end": 37.51,
+          "subs": {
+            "vi": "Nhìn cây lớn lên cũng rất thú vị."
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-10",
+          "text": "What can children learn from planting seeds?",
+          "start": 37.98,
+          "end": 40.53,
+          "subs": {
+            "vi": "Trẻ em học được gì từ việc gieo hạt?"
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-11",
+          "text": "I would say that they learn to be patient.",
+          "start": 42.57,
+          "end": 45.36,
+          "subs": {
+            "vi": "Tôi cho rằng các em học được tính kiên nhẫn."
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-12",
+          "text": "They also see that living things need care every day.",
+          "start": 47.08,
+          "end": 50.76,
+          "subs": {
+            "vi": "Các em cũng hiểu rằng sinh vật cần được chăm mỗi ngày."
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-13",
+          "text": "Is it easy to grow plants in a city?",
+          "start": 51.23,
+          "end": 53.69,
+          "subs": {
+            "vi": "Trồng cây ở thành phố có dễ không?"
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-14",
+          "text": "To some extent, yes, because small pots do not need much space.",
+          "start": 55.72,
+          "end": 60.27,
+          "subs": {
+            "vi": "Ở mức độ nào đó thì dễ, vì chậu nhỏ không tốn nhiều chỗ."
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-15",
+          "text": "However, some homes do not get enough sunlight.",
+          "start": 61.99,
+          "end": 65.31,
+          "subs": {
+            "vi": "Tuy nhiên, một số nhà không đủ nắng."
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-16",
+          "text": "What do you like to do at the weekend?",
+          "start": 65.78,
+          "end": 67.81,
+          "subs": {
+            "vi": "Cuối tuần bạn thích làm gì?"
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-17",
+          "text": "More often than not, I stay at home and rest.",
+          "start": 69.84,
+          "end": 73.28,
+          "subs": {
+            "vi": "Thường thì tôi ở nhà nghỉ ngơi."
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-18",
+          "text": "Every now and then, I go for a walk in the park.",
+          "start": 75.0,
+          "end": 78.49,
+          "subs": {
+            "vi": "Thỉnh thoảng tôi đi dạo trong công viên."
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-19",
+          "text": "Why should parents spend time with their children?",
+          "start": 78.96,
+          "end": 81.56,
+          "subs": {
+            "vi": "Vì sao cha mẹ nên dành thời gian cho con?"
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-20",
+          "text": "It helps parents and children understand each other better.",
+          "start": 83.6,
+          "end": 87.42,
+          "subs": {
+            "vi": "Nó giúp cha mẹ và con cái hiểu nhau hơn."
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-21",
+          "text": "On top of that, it creates happy memories for the whole family.",
+          "start": 89.14,
+          "end": 93.52,
+          "subs": {
+            "vi": "Thêm vào đó, nó tạo kỷ niệm đẹp cho cả nhà."
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-22",
+          "text": "Is gardening a good family activity?",
+          "start": 93.99,
+          "end": 96.45,
+          "subs": {
+            "vi": "Bài thuyết trình: Làm vườn có phải hoạt động gia đình tốt không?"
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-23",
+          "text": "In my opinion, gardening is a wonderful activity for families.",
+          "start": 97.24,
+          "end": 101.47,
+          "subs": {
+            "vi": "Theo tôi, làm vườn là hoạt động tuyệt vời cho gia đình."
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-24",
+          "text": "First of all, it is simple and does not need a large garden.",
+          "start": 101.94,
+          "end": 105.76,
+          "subs": {
+            "vi": "Trước hết, nó đơn giản và không cần khu vườn rộng."
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-25",
+          "text": "It also gives parents and children a reason to work together.",
+          "start": 106.24,
+          "end": 110.09,
+          "subs": {
+            "vi": "Nó cũng cho cha mẹ và con cái lý do để cùng làm."
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-26",
+          "text": "For example, a child can plant a seed, water it and check it every morning.",
+          "start": 110.56,
+          "end": 115.42,
+          "subs": {
+            "vi": "Ví dụ, trẻ có thể gieo hạt, tưới nước và kiểm tra mỗi sáng."
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-27",
+          "text": "Through this, the child learns to be patient and responsible.",
+          "start": 115.89,
+          "end": 119.57,
+          "subs": {
+            "vi": "Qua đó, trẻ học được tính kiên nhẫn và trách nhiệm."
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-28",
+          "text": "Of course, some seeds may not grow well.",
+          "start": 120.04,
+          "end": 122.69,
+          "subs": {
+            "vi": "Tất nhiên, một số hạt có thể không lớn tốt."
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-29",
+          "text": "However, families can learn from this and try again.",
+          "start": 123.16,
+          "end": 126.46,
+          "subs": {
+            "vi": "Tuy nhiên, cả nhà có thể rút kinh nghiệm và thử lại."
+          }
+        },
+        {
+          "id": "planting-sunflower-seeds-with-my-daughter-30",
+          "text": "In conclusion, I believe that small activities like this can bring a family closer.",
+          "start": 126.93,
+          "end": 132.03,
+          "subs": {
+            "vi": "Tóm lại, tôi tin rằng những việc nhỏ như vậy có thể giúp gia đình gắn bó hơn."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "weekend",
+          "meaning": "cuối tuần",
+          "ipa": "/ˈwiːkend/",
+          "example": "I rest at the weekend."
+        },
+        {
+          "word": "daughter",
+          "meaning": "con gái",
+          "ipa": "/ˈdɔːtər/",
+          "example": "Their daughter is very smart."
+        },
+        {
+          "word": "sunflower",
+          "meaning": "hoa hướng dương",
+          "ipa": "/ˈsʌnflaʊər/",
+          "example": "The sunflower is very tall."
+        },
+        {
+          "word": "seed",
+          "meaning": "hạt giống",
+          "ipa": "/siːd/",
+          "example": "Plant the seed here."
+        },
+        {
+          "word": "plant",
+          "meaning": "trồng",
+          "ipa": "/plænt/",
+          "example": "We plant a small tree."
+        },
+        {
+          "word": "pot",
+          "meaning": "chậu",
+          "ipa": "/pɑːt/",
+          "example": "This pot is new."
+        },
+        {
+          "word": "garden center",
+          "meaning": "cửa hàng làm vườn",
+          "ipa": "/ˈɡɑːrdən ˈsentər/",
+          "example": "The garden center sells flowers."
+        },
+        {
+          "word": "soil",
+          "meaning": "đất trồng",
+          "ipa": "/sɔɪl/",
+          "example": "The soil is wet."
+        },
+        {
+          "word": "carefully",
+          "meaning": "cẩn thận",
+          "ipa": "/ˈkerfəli/",
+          "example": "Carry it very carefully."
+        },
+        {
+          "word": "place",
+          "meaning": "đặt",
+          "ipa": "/pleɪs/",
+          "example": "Place it on the table."
+        },
+        {
+          "word": "cover",
+          "meaning": "phủ, che",
+          "ipa": "/ˈkʌvər/",
+          "example": "Cover it with paper."
+        },
+        {
+          "word": "dirt",
+          "meaning": "đất, bụi đất",
+          "ipa": "/dɜːrt/",
+          "example": "His shoes have some dirt."
+        },
+        {
+          "word": "water",
+          "meaning": "tưới",
+          "ipa": "/ˈwɔːtər/",
+          "example": "I water the flowers."
+        },
+        {
+          "word": "windowsill",
+          "meaning": "bậu cửa sổ",
+          "ipa": "/ˈwɪndoʊsɪl/",
+          "example": "A cup is on the windowsill."
+        },
+        {
+          "word": "grow",
+          "meaning": "lớn lên",
+          "ipa": "/ɡroʊ/",
+          "example": "The beans grow quickly."
+        },
+        {
+          "word": "gardening",
+          "meaning": "làm vườn",
+          "ipa": "/ˈɡɑːrdənɪŋ/",
+          "example": "Gardening is very relaxing."
+        },
+        {
+          "word": "sunlight",
+          "meaning": "ánh nắng",
+          "ipa": "/ˈsʌnlaɪt/",
+          "example": "Plants need enough sunlight."
+        },
+        {
+          "word": "patient",
+          "meaning": "kiên nhẫn",
+          "ipa": "/ˈpeɪʃənt/",
+          "example": "She is very patient."
+        },
+        {
+          "word": "memory",
+          "meaning": "kỷ niệm",
+          "ipa": "/ˈmeməri/",
+          "example": "It is a happy memory."
+        },
+        {
+          "word": "check",
+          "meaning": "kiểm tra",
+          "ipa": "/tʃek/",
+          "example": "I check my email."
+        }
+      ]
+    },
+    {
+      "id": "learning-to-skateboard-with-my-brothers-help",
+      "kind": "static",
+      "title": "Learning-to-Skateboard-with-My-Brothers-Help",
+      "langId": "en",
+      "createdAt": 1798447521234,
+      "audioUrl": "lessons/voa/learning-to-skateboard-with-my-brothers-help.mp3",
+      "duration": 138.864,
+      "sentences": [
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-1",
+          "text": "My older brother gave me his old skateboard last month.",
+          "start": 0.0,
+          "end": 3.44,
+          "subs": {
+            "vi": "Tháng trước, anh trai cho tôi chiếc ván trượt cũ của anh."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-2",
+          "text": "At first I was scared to try it.",
+          "start": 3.91,
+          "end": 6.03,
+          "subs": {
+            "vi": "Lúc đầu tôi sợ không dám thử."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-3",
+          "text": "The board was so wide that it looked twice as big as the one beside it, and I thought I would fall off.",
+          "start": 6.51,
+          "end": 12.2,
+          "subs": {
+            "vi": "Tấm ván rộng đến mức trông to gấp đôi chiếc bên cạnh, và tôi nghĩ mình sẽ ngã."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-4",
+          "text": "But my brother showed me how to stand on it safely.",
+          "start": 12.68,
+          "end": 15.61,
+          "subs": {
+            "vi": "Nhưng anh chỉ cho tôi cách đứng lên ván an toàn."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-5",
+          "text": "He held my hand while I practiced balancing.",
+          "start": 16.09,
+          "end": 19.09,
+          "subs": {
+            "vi": "Anh nắm tay tôi trong lúc tôi tập giữ thăng bằng."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-6",
+          "text": "Now my sister and I can ride the skateboard on our own without any help.",
+          "start": 19.57,
+          "end": 24.09,
+          "subs": {
+            "vi": "Giờ em gái tôi và tôi có thể tự trượt ván mà không cần ai giúp."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-7",
+          "text": "My brother smiles whenever he sees us ride past.",
+          "start": 24.56,
+          "end": 27.86,
+          "subs": {
+            "vi": "Anh tôi mỉm cười mỗi khi thấy chúng tôi trượt ngang qua."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-8",
+          "text": "Let's review the question.",
+          "start": 28.33,
+          "end": 30.16,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-9",
+          "text": "Why are people often scared to try a new sport?",
+          "start": 30.63,
+          "end": 33.69,
+          "subs": {
+            "vi": "Vì sao người ta thường sợ thử môn thể thao mới?"
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-10",
+          "text": "First of all, they are afraid of getting hurt.",
+          "start": 35.72,
+          "end": 38.37,
+          "subs": {
+            "vi": "Trước hết, họ sợ bị đau."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-11",
+          "text": "Some also worry that other people will laugh at them.",
+          "start": 40.09,
+          "end": 43.17,
+          "subs": {
+            "vi": "Một số người còn lo bị người khác cười."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-12",
+          "text": "What is the best way to learn a new skill?",
+          "start": 43.65,
+          "end": 46.05,
+          "subs": {
+            "vi": "Cách tốt nhất để học một kỹ năng mới là gì?"
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-13",
+          "text": "I would say that practising a little every day works best.",
+          "start": 48.09,
+          "end": 51.31,
+          "subs": {
+            "vi": "Tôi cho rằng luyện một chút mỗi ngày là hiệu quả nhất."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-14",
+          "text": "It also helps to have someone who can show you how.",
+          "start": 53.03,
+          "end": 56.07,
+          "subs": {
+            "vi": "Có người chỉ cách làm cũng rất có ích."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-15",
+          "text": "How can family members help each other learn?",
+          "start": 56.54,
+          "end": 59.26,
+          "subs": {
+            "vi": "Người trong nhà có thể giúp nhau học thế nào?"
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-16",
+          "text": "They can explain things slowly and stay patient.",
+          "start": 61.29,
+          "end": 64.18,
+          "subs": {
+            "vi": "Họ có thể giải thích chậm rãi và kiên nhẫn."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-17",
+          "text": "A few kind words can also give a learner more confidence.",
+          "start": 65.9,
+          "end": 69.51,
+          "subs": {
+            "vi": "Vài lời động viên cũng giúp người học tự tin hơn."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-18",
+          "text": "What should beginners do to stay safe?",
+          "start": 69.98,
+          "end": 72.34,
+          "subs": {
+            "vi": "Người mới tập nên làm gì để an toàn?"
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-19",
+          "text": "Definitely, they should wear a helmet and knee pads.",
+          "start": 74.38,
+          "end": 77.38,
+          "subs": {
+            "vi": "Chắc chắn họ nên đội mũ bảo hiểm và đeo đệm gối."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-20",
+          "text": "It is also wise to practise in a quiet, flat place.",
+          "start": 79.11,
+          "end": 82.59,
+          "subs": {
+            "vi": "Tập ở chỗ vắng và bằng phẳng cũng là khôn ngoan."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-21",
+          "text": "Do you give up easily when something is hard?",
+          "start": 83.07,
+          "end": 85.88,
+          "subs": {
+            "vi": "Bạn có dễ bỏ cuộc khi gặp việc khó không?"
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-22",
+          "text": "To be honest, I sometimes feel frustrated at first.",
+          "start": 87.92,
+          "end": 91.21,
+          "subs": {
+            "vi": "Thật lòng, đôi khi lúc đầu tôi thấy nản."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-23",
+          "text": "However, I usually try again after a short break.",
+          "start": 92.94,
+          "end": 96.16,
+          "subs": {
+            "vi": "Tuy nhiên, tôi thường thử lại sau khi nghỉ một lát."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-24",
+          "text": "Why is support important when we learn something new?",
+          "start": 96.63,
+          "end": 99.78,
+          "subs": {
+            "vi": "Bài thuyết trình: Vì sao sự hỗ trợ quan trọng khi ta học điều mới?"
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-25",
+          "text": "In my opinion, having someone to support us makes learning much easier.",
+          "start": 100.57,
+          "end": 105.09,
+          "subs": {
+            "vi": "Theo tôi, có người hỗ trợ giúp việc học dễ hơn nhiều."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-26",
+          "text": "First of all, a helper can show us the right way from the beginning.",
+          "start": 105.56,
+          "end": 109.48,
+          "subs": {
+            "vi": "Trước hết, người giúp có thể chỉ cho ta cách đúng ngay từ đầu."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-27",
+          "text": "This support also makes us feel less afraid of mistakes.",
+          "start": 109.96,
+          "end": 113.49,
+          "subs": {
+            "vi": "Sự hỗ trợ cũng giúp ta bớt sợ mắc lỗi."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-28",
+          "text": "For example, when a child learns to skateboard, an older brother can hold his or her hand.",
+          "start": 113.97,
+          "end": 119.76,
+          "subs": {
+            "vi": "Ví dụ, khi trẻ tập trượt ván, người anh có thể nắm tay em."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-29",
+          "text": "After some practice, the child may be able to ride alone.",
+          "start": 120.23,
+          "end": 123.91,
+          "subs": {
+            "vi": "Sau khi luyện tập, em có thể tự trượt."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-30",
+          "text": "Of course, we cannot depend on other people forever.",
+          "start": 124.39,
+          "end": 127.63,
+          "subs": {
+            "vi": "Tất nhiên, ta không thể dựa vào người khác mãi."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-31",
+          "text": "We need to practise by ourselves and solve small problems too.",
+          "start": 128.11,
+          "end": 132.12,
+          "subs": {
+            "vi": "Ta cũng cần tự luyện và tự giải quyết những vấn đề nhỏ."
+          }
+        },
+        {
+          "id": "learning-to-skateboard-with-my-brothers-help-32",
+          "text": "In conclusion, I believe that good support helps us become confident and independent.",
+          "start": 132.6,
+          "end": 138.39,
+          "subs": {
+            "vi": "Tóm lại, tôi tin rằng sự hỗ trợ tốt giúp ta tự tin và tự lập."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "older brother",
+          "meaning": "anh trai",
+          "ipa": "/ˈoʊldər ˈbrʌðər/",
+          "example": "My older brother cooks well."
+        },
+        {
+          "word": "skateboard",
+          "meaning": "ván trượt",
+          "ipa": "/ˈskeɪtbɔːrd/",
+          "example": "His skateboard is blue."
+        },
+        {
+          "word": "at first",
+          "meaning": "lúc đầu",
+          "ipa": "/ət fɜːrst/",
+          "example": "At first it was hard."
+        },
+        {
+          "word": "scared",
+          "meaning": "sợ",
+          "ipa": "/skerd/",
+          "example": "The child looks scared."
+        },
+        {
+          "word": "board",
+          "meaning": "tấm ván",
+          "ipa": "/bɔːrd/",
+          "example": "Stand on the board."
+        },
+        {
+          "word": "wide",
+          "meaning": "rộng",
+          "ipa": "/waɪd/",
+          "example": "The road is wide."
+        },
+        {
+          "word": "twice as big",
+          "meaning": "to gấp đôi",
+          "ipa": "/twaɪs əz bɪɡ/",
+          "example": "It is twice as big."
+        },
+        {
+          "word": "beside",
+          "meaning": "bên cạnh",
+          "ipa": "/bɪˈsaɪd/",
+          "example": "Sit beside me."
+        },
+        {
+          "word": "fall off",
+          "meaning": "ngã khỏi",
+          "ipa": "/fɔːl ɔːf/",
+          "example": "Don't fall off the chair."
+        },
+        {
+          "word": "safely",
+          "meaning": "an toàn",
+          "ipa": "/ˈseɪfli/",
+          "example": "Drive home safely."
+        },
+        {
+          "word": "hold",
+          "meaning": "nắm, giữ",
+          "ipa": "/hoʊld/",
+          "example": "Hold my hand, please."
+        },
+        {
+          "word": "balance",
+          "meaning": "giữ thăng bằng",
+          "ipa": "/ˈbæləns/",
+          "example": "I practise my balance."
+        },
+        {
+          "word": "ride",
+          "meaning": "cưỡi, đi (xe, ván)",
+          "ipa": "/raɪd/",
+          "example": "We ride our bikes."
+        },
+        {
+          "word": "on our own",
+          "meaning": "tự mình",
+          "ipa": "/ɑːn ˈaʊər oʊn/",
+          "example": "We did it on our own."
+        },
+        {
+          "word": "whenever",
+          "meaning": "mỗi khi",
+          "ipa": "/wenˈevər/",
+          "example": "Call me whenever you can."
+        },
+        {
+          "word": "get hurt",
+          "meaning": "bị đau",
+          "ipa": "/ɡet hɜːrt/",
+          "example": "Be careful or get hurt."
+        },
+        {
+          "word": "confidence",
+          "meaning": "sự tự tin",
+          "ipa": "/ˈkɑːnfɪdəns/",
+          "example": "Practice builds confidence."
+        },
+        {
+          "word": "helmet",
+          "meaning": "mũ bảo hiểm",
+          "ipa": "/ˈhelmɪt/",
+          "example": "Wear your helmet."
+        },
+        {
+          "word": "knee pad",
+          "meaning": "đệm gối",
+          "ipa": "/niː pæd/",
+          "example": "I need a new knee pad."
+        },
+        {
+          "word": "give up",
+          "meaning": "bỏ cuộc",
+          "ipa": "/ɡɪv ʌp/",
+          "example": "Never give up easily."
+        }
+      ]
+    },
+    {
+      "id": "warriors-in-ancient-societies",
+      "kind": "static",
+      "title": "Warriors-in-Ancient-Societies",
+      "langId": "en",
+      "createdAt": 1798447745459,
+      "audioUrl": "lessons/voa/warriors-in-ancient-societies.mp3",
+      "duration": 148.896,
+      "sentences": [
+        {
+          "id": "warriors-in-ancient-societies-1",
+          "text": "In ancient societies, warriors were often praised for their bravery on the battlefield.",
+          "start": 0.0,
+          "end": 5.14,
+          "subs": {
+            "vi": "Trong các xã hội cổ đại, chiến binh thường được ca ngợi vì lòng dũng cảm trên chiến trường."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-2",
+          "text": "Their roles were crucial in defending communities and maintaining peace.",
+          "start": 5.62,
+          "end": 9.92,
+          "subs": {
+            "vi": "Họ đóng vai trò then chốt trong việc bảo vệ cộng đồng và duy trì hòa bình."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-3",
+          "text": "They wore uniforms made of cotton and armor, ready to pull their swords at a moment's notice.",
+          "start": 10.4,
+          "end": 15.83,
+          "subs": {
+            "vi": "Họ mặc quân phục bằng vải bông và áo giáp, sẵn sàng rút kiếm bất cứ lúc nào."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-4",
+          "text": "During times of calm, they would train and prepare for future conflicts.",
+          "start": 16.3,
+          "end": 20.46,
+          "subs": {
+            "vi": "Trong thời bình, họ luyện tập và chuẩn bị cho những cuộc xung đột trong tương lai."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-5",
+          "text": "Military leaders understood that anything could happen at any time, so they emphasized constant readiness.",
+          "start": 20.93,
+          "end": 27.25,
+          "subs": {
+            "vi": "Các nhà chỉ huy quân sự hiểu rằng chuyện gì cũng có thể xảy ra bất cứ lúc nào, nên họ nhấn mạnh việc luôn sẵn sàng."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-6",
+          "text": "Once war broke out, their training and discipline were key features of their success.",
+          "start": 27.73,
+          "end": 32.58,
+          "subs": {
+            "vi": "Khi chiến tranh nổ ra, sự rèn luyện và kỷ luật là những yếu tố then chốt làm nên thành công của họ."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-7",
+          "text": "Let's review the question.",
+          "start": 33.06,
+          "end": 34.99,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-8",
+          "text": "Why is it useful to learn about ancient societies?",
+          "start": 35.46,
+          "end": 38.83,
+          "subs": {
+            "vi": "Vì sao tìm hiểu về xã hội cổ đại là có ích?"
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-9",
+          "text": "First of all, it shows us how people lived long ago.",
+          "start": 40.86,
+          "end": 44.61,
+          "subs": {
+            "vi": "Trước hết, nó cho ta thấy người xưa đã sống thế nào."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-10",
+          "text": "It also helps us understand where some customs come from.",
+          "start": 46.33,
+          "end": 50.54,
+          "subs": {
+            "vi": "Nó cũng giúp ta hiểu một số phong tục bắt nguồn từ đâu."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-11",
+          "text": "What qualities does a brave person have?",
+          "start": 51.02,
+          "end": 53.76,
+          "subs": {
+            "vi": "Người dũng cảm có những phẩm chất gì?"
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-12",
+          "text": "I would say that a brave person stays calm in difficult moments.",
+          "start": 55.79,
+          "end": 60.15,
+          "subs": {
+            "vi": "Tôi cho rằng người dũng cảm giữ được bình tĩnh lúc khó khăn."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-13",
+          "text": "They are also willing to help other people.",
+          "start": 61.87,
+          "end": 64.56,
+          "subs": {
+            "vi": "Họ cũng sẵn lòng giúp đỡ người khác."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-14",
+          "text": "Why is discipline important in everyday life?",
+          "start": 65.04,
+          "end": 68.24,
+          "subs": {
+            "vi": "Vì sao kỷ luật quan trọng trong cuộc sống hằng ngày?"
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-15",
+          "text": "Discipline helps us finish what we start.",
+          "start": 70.27,
+          "end": 73.21,
+          "subs": {
+            "vi": "Kỷ luật giúp ta hoàn thành việc đã bắt đầu."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-16",
+          "text": "On top of that, it makes good habits easier to keep.",
+          "start": 74.93,
+          "end": 78.51,
+          "subs": {
+            "vi": "Thêm vào đó, nó giúp duy trì thói quen tốt dễ hơn."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-17",
+          "text": "How can people prepare for unexpected events?",
+          "start": 78.99,
+          "end": 82.11,
+          "subs": {
+            "vi": "Làm sao để chuẩn bị cho những chuyện bất ngờ?"
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-18",
+          "text": "They can make a simple plan and keep some money aside.",
+          "start": 84.15,
+          "end": 87.75,
+          "subs": {
+            "vi": "Họ có thể lập kế hoạch đơn giản và để dành một ít tiền."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-19",
+          "text": "More often than not, being ready reduces stress.",
+          "start": 89.48,
+          "end": 93.01,
+          "subs": {
+            "vi": "Thường thì chuẩn bị sẵn giúp bớt căng thẳng."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-20",
+          "text": "Who do people admire in modern society?",
+          "start": 93.49,
+          "end": 96.37,
+          "subs": {
+            "vi": "Trong xã hội hiện đại, mọi người ngưỡng mộ ai?"
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-21",
+          "text": "To be honest, many people admire doctors and firefighters.",
+          "start": 98.41,
+          "end": 102.64,
+          "subs": {
+            "vi": "Thật ra, nhiều người ngưỡng mộ bác sĩ và lính cứu hỏa."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-22",
+          "text": "These people work hard to keep others safe.",
+          "start": 104.36,
+          "end": 107.27,
+          "subs": {
+            "vi": "Họ làm việc vất vả để giữ an toàn cho người khác."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-23",
+          "text": "Why is preparation important?",
+          "start": 107.75,
+          "end": 110.13,
+          "subs": {
+            "vi": "Bài thuyết trình: Vì sao sự chuẩn bị lại quan trọng?"
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-24",
+          "text": "In my opinion, good preparation is one of the main reasons for success.",
+          "start": 110.92,
+          "end": 115.41,
+          "subs": {
+            "vi": "Theo tôi, chuẩn bị tốt là một trong những lý do chính dẫn đến thành công."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-25",
+          "text": "First of all, it helps us stay calm when something unexpected happens.",
+          "start": 115.89,
+          "end": 120.16,
+          "subs": {
+            "vi": "Trước hết, nó giúp ta bình tĩnh khi có chuyện bất ngờ."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-26",
+          "text": "Regular practice also makes us faster and more confident.",
+          "start": 120.64,
+          "end": 124.56,
+          "subs": {
+            "vi": "Luyện tập đều đặn cũng giúp ta nhanh hơn và tự tin hơn."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-27",
+          "text": "For example, warriors in ancient societies trained even during times of peace.",
+          "start": 125.03,
+          "end": 129.98,
+          "subs": {
+            "vi": "Ví dụ, chiến binh thời cổ đại luyện tập ngay cả trong thời bình."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-28",
+          "text": "In the same way, students should study a little every day before a test.",
+          "start": 130.46,
+          "end": 134.57,
+          "subs": {
+            "vi": "Tương tự, học sinh nên học một chút mỗi ngày trước kỳ thi."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-29",
+          "text": "Of course, we cannot prepare for every single problem.",
+          "start": 135.04,
+          "end": 138.46,
+          "subs": {
+            "vi": "Tất nhiên, ta không thể chuẩn bị cho mọi vấn đề."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-30",
+          "text": "However, good habits help us deal with surprises more easily.",
+          "start": 138.93,
+          "end": 142.76,
+          "subs": {
+            "vi": "Tuy nhiên, thói quen tốt giúp ta xử lý bất ngờ dễ dàng hơn."
+          }
+        },
+        {
+          "id": "warriors-in-ancient-societies-31",
+          "text": "In conclusion, I believe that we should prepare early instead of waiting until the last minute.",
+          "start": 143.23,
+          "end": 148.42,
+          "subs": {
+            "vi": "Tóm lại, tôi tin rằng ta nên chuẩn bị sớm thay vì đợi đến phút cuối."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "ancient",
+          "meaning": "cổ đại",
+          "ipa": "/ˈeɪnʃənt/",
+          "example": "This is an ancient city."
+        },
+        {
+          "word": "society",
+          "meaning": "xã hội",
+          "ipa": "/səˈsaɪəti/",
+          "example": "Our society is changing."
+        },
+        {
+          "word": "warrior",
+          "meaning": "chiến binh",
+          "ipa": "/ˈwɔːriər/",
+          "example": "The warrior was very brave."
+        },
+        {
+          "word": "praise",
+          "meaning": "ca ngợi",
+          "ipa": "/preɪz/",
+          "example": "Teachers praise good work."
+        },
+        {
+          "word": "bravery",
+          "meaning": "lòng dũng cảm",
+          "ipa": "/ˈbreɪvəri/",
+          "example": "We admire her bravery."
+        },
+        {
+          "word": "role",
+          "meaning": "vai trò",
+          "ipa": "/roʊl/",
+          "example": "He has an important role."
+        },
+        {
+          "word": "defend",
+          "meaning": "bảo vệ",
+          "ipa": "/dɪˈfend/",
+          "example": "They defend their home."
+        },
+        {
+          "word": "community",
+          "meaning": "cộng đồng",
+          "ipa": "/kəˈmjuːnəti/",
+          "example": "Our community is friendly."
+        },
+        {
+          "word": "maintain",
+          "meaning": "duy trì",
+          "ipa": "/meɪnˈteɪn/",
+          "example": "We maintain good habits."
+        },
+        {
+          "word": "cotton",
+          "meaning": "vải bông",
+          "ipa": "/ˈkɑːtən/",
+          "example": "This shirt is cotton."
+        },
+        {
+          "word": "armor",
+          "meaning": "áo giáp",
+          "ipa": "/ˈɑːrmər/",
+          "example": "The armor was very heavy."
+        },
+        {
+          "word": "sword",
+          "meaning": "thanh kiếm",
+          "ipa": "/sɔːrd/",
+          "example": "The sword is very old."
+        },
+        {
+          "word": "calm",
+          "meaning": "yên bình",
+          "ipa": "/kɑːm/",
+          "example": "The sea is calm."
+        },
+        {
+          "word": "conflict",
+          "meaning": "xung đột",
+          "ipa": "/ˈkɑːnflɪkt/",
+          "example": "We try to avoid conflict."
+        },
+        {
+          "word": "military",
+          "meaning": "quân sự",
+          "ipa": "/ˈmɪləteri/",
+          "example": "He visits a military museum."
+        },
+        {
+          "word": "emphasize",
+          "meaning": "nhấn mạnh",
+          "ipa": "/ˈemfəsaɪz/",
+          "example": "Coaches emphasize regular practice."
+        },
+        {
+          "word": "readiness",
+          "meaning": "sự sẵn sàng",
+          "ipa": "/ˈredinəs/",
+          "example": "Readiness saves a lot of time."
+        },
+        {
+          "word": "break out",
+          "meaning": "nổ ra",
+          "ipa": "/breɪk aʊt/",
+          "example": "A storm may break out."
+        },
+        {
+          "word": "discipline",
+          "meaning": "kỷ luật",
+          "ipa": "/ˈdɪsəplɪn/",
+          "example": "Running requires some discipline."
+        },
+        {
+          "word": "feature",
+          "meaning": "đặc điểm, yếu tố",
+          "ipa": "/ˈfiːtʃər/",
+          "example": "This phone has new features."
+        }
+      ]
     }
   ]
 }

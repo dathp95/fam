@@ -1,0 +1,549 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "everyday-sentences",
+      "kind": "static",
+      "title": "Everyday-Sentences",
+      "langId": "en",
+      "createdAt": 1798365820075,
+      "audioUrl": "lessons/voa/everyday-sentences.mp3",
+      "duration": 42.456,
+      "sentences": [
+        {
+          "id": "everyday-sentences-1",
+          "text": "Before the library opens on weekdays, a long line often forms near the doors.",
+          "start": 0.0,
+          "end": 4.76,
+          "subs": {
+            "vi": "Trước khi thư viện mở cửa vào ngày thường, thường có một hàng dài người chờ gần cửa."
+          }
+        },
+        {
+          "id": "everyday-sentences-2",
+          "text": "I arrived home at midnight because there was a traffic jam.",
+          "start": 5.24,
+          "end": 8.68,
+          "subs": {
+            "vi": "Tôi về đến nhà lúc nửa đêm vì bị kẹt xe."
+          }
+        },
+        {
+          "id": "everyday-sentences-3",
+          "text": "She bit into a fresh apple, enjoying the sweet and tart taste.",
+          "start": 9.15,
+          "end": 12.79,
+          "subs": {
+            "vi": "Cô ấy cắn một miếng táo tươi, thưởng thức vị ngọt xen chua."
+          }
+        },
+        {
+          "id": "everyday-sentences-4",
+          "text": "Do you like coffee?",
+          "start": 14.51,
+          "end": 16.01,
+          "subs": {
+            "vi": "Bạn có thích cà phê không?"
+          }
+        },
+        {
+          "id": "everyday-sentences-5",
+          "text": "The driver looked in the mirror.",
+          "start": 16.79,
+          "end": 18.92,
+          "subs": {
+            "vi": "Người tài xế nhìn vào gương."
+          }
+        },
+        {
+          "id": "everyday-sentences-6",
+          "text": "The amount of waste generated per person depends largely on consumer habits.",
+          "start": 19.39,
+          "end": 24.06,
+          "subs": {
+            "vi": "Lượng rác mỗi người thải ra phụ thuộc phần lớn vào thói quen tiêu dùng."
+          }
+        },
+        {
+          "id": "everyday-sentences-7",
+          "text": "Some of the most innovative ideas happen in the most unexpected places.",
+          "start": 24.53,
+          "end": 28.77,
+          "subs": {
+            "vi": "Một số ý tưởng sáng tạo nhất lại nảy ra ở những nơi không ai ngờ tới."
+          }
+        },
+        {
+          "id": "everyday-sentences-8",
+          "text": "Therefore, I packed snacks and water for the long hike.",
+          "start": 29.24,
+          "end": 32.35,
+          "subs": {
+            "vi": "Vì vậy, tôi đã mang theo đồ ăn vặt và nước cho chuyến đi bộ đường dài."
+          }
+        },
+        {
+          "id": "everyday-sentences-9",
+          "text": "The clock chimed loudly, so everyone checked the time together.",
+          "start": 32.82,
+          "end": 36.41,
+          "subs": {
+            "vi": "Đồng hồ đổ chuông to, nên mọi người cùng xem giờ."
+          }
+        },
+        {
+          "id": "everyday-sentences-10",
+          "text": "The rate at which food rots depends on factors including its moisture, bacteria, and mold.",
+          "start": 36.88,
+          "end": 41.98,
+          "subs": {
+            "vi": "Tốc độ thức ăn bị hỏng phụ thuộc vào các yếu tố như độ ẩm, vi khuẩn và nấm mốc."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET-LISTENING",
+      "vocab": [
+        {
+          "word": "library",
+          "meaning": "thư viện",
+          "ipa": "/ˈlaɪbreri/",
+          "example": "The library opens at eight."
+        },
+        {
+          "word": "weekday",
+          "meaning": "ngày trong tuần",
+          "ipa": "/ˈwiːkdeɪ/",
+          "example": "I work on every weekday."
+        },
+        {
+          "word": "midnight",
+          "meaning": "nửa đêm",
+          "ipa": "/ˈmɪdnaɪt/",
+          "example": "I got home at midnight."
+        },
+        {
+          "word": "taste",
+          "meaning": "hương vị",
+          "ipa": "/teɪst/",
+          "example": "I like the sweet taste."
+        },
+        {
+          "word": "tart",
+          "meaning": "chua thanh",
+          "ipa": "/tɑːrt/",
+          "example": "This green apple is tart."
+        },
+        {
+          "word": "mirror",
+          "meaning": "gương",
+          "ipa": "/ˈmɪrər/",
+          "example": "The driver checked the mirror."
+        },
+        {
+          "word": "waste",
+          "meaning": "rác thải",
+          "ipa": "/weɪst/",
+          "example": "We should reduce food waste."
+        },
+        {
+          "word": "generate",
+          "meaning": "tạo ra",
+          "ipa": "/ˈdʒenəreɪt/",
+          "example": "Cities generate a lot of waste."
+        },
+        {
+          "word": "largely",
+          "meaning": "phần lớn",
+          "ipa": "/ˈlɑːrdʒli/",
+          "example": "Success largely depends on effort."
+        },
+        {
+          "word": "innovative",
+          "meaning": "sáng tạo, đổi mới",
+          "ipa": "/ˈɪnəveɪtɪv/",
+          "example": "She has an innovative idea."
+        },
+        {
+          "word": "unexpected",
+          "meaning": "bất ngờ",
+          "ipa": "/ˌʌnɪkˈspektɪd/",
+          "example": "We had an unexpected visit."
+        },
+        {
+          "word": "therefore",
+          "meaning": "vì vậy",
+          "ipa": "/ˈðerfɔːr/",
+          "example": "Therefore, I left home early."
+        },
+        {
+          "word": "hike",
+          "meaning": "chuyến đi bộ đường dài",
+          "ipa": "/haɪk/",
+          "example": "We enjoyed the long hike."
+        },
+        {
+          "word": "chime",
+          "meaning": "điểm chuông",
+          "ipa": "/tʃaɪm/",
+          "example": "The clock chimed at noon."
+        },
+        {
+          "word": "rot",
+          "meaning": "thối rữa",
+          "ipa": "/rɑːt/",
+          "example": "Fresh food can rot quickly."
+        },
+        {
+          "word": "moisture",
+          "meaning": "độ ẩm",
+          "ipa": "/ˈmɔɪstʃər/",
+          "example": "Moisture makes bread go bad."
+        },
+        {
+          "word": "bacteria",
+          "meaning": "vi khuẩn",
+          "ipa": "/bækˈtɪriə/",
+          "example": "Bacteria grow in warm places."
+        },
+        {
+          "word": "mold",
+          "meaning": "nấm mốc",
+          "ipa": "/moʊld/",
+          "example": "There is mold on bread."
+        },
+        {
+          "word": "factor",
+          "meaning": "yếu tố",
+          "ipa": "/ˈfæktər/",
+          "example": "Price is an important factor."
+        },
+        {
+          "word": "a long line forms",
+          "meaning": "hàng dài hình thành",
+          "ipa": "/ə lɔːŋ laɪn fɔːrmz/",
+          "example": "A long line forms early."
+        },
+        {
+          "word": "a traffic jam",
+          "meaning": "kẹt xe",
+          "ipa": "/ə ˈtræfɪk dʒæm/",
+          "example": "There was a traffic jam."
+        },
+        {
+          "word": "bite into",
+          "meaning": "cắn vào",
+          "ipa": "/baɪt ˈɪntuː/",
+          "example": "She bit into an apple."
+        },
+        {
+          "word": "look in the mirror",
+          "meaning": "soi, nhìn gương",
+          "ipa": "/lʊk ɪn ðə ˈmɪrər/",
+          "example": "The driver looked in the mirror."
+        },
+        {
+          "word": "consumer habits",
+          "meaning": "thói quen tiêu dùng",
+          "ipa": "/kənˈsuːmər ˈhæbɪts/",
+          "example": "Consumer habits are changing fast."
+        },
+        {
+          "word": "depend on",
+          "meaning": "phụ thuộc vào",
+          "ipa": "/dɪˈpend ɑːn/",
+          "example": "Prices depend on the season."
+        },
+        {
+          "word": "pack snacks",
+          "meaning": "mang đồ ăn vặt",
+          "ipa": "/pæk snæks/",
+          "example": "I pack snacks for trips."
+        },
+        {
+          "word": "check the time",
+          "meaning": "xem giờ",
+          "ipa": "/tʃek ðə taɪm/",
+          "example": "Everyone checked the time together."
+        },
+        {
+          "word": "food rots",
+          "meaning": "thức ăn bị hỏng",
+          "ipa": "/fuːd rɑːts/",
+          "example": "Food rots fast in summer."
+        }
+      ]
+    },
+    {
+      "id": "home-and-neighbours",
+      "kind": "static",
+      "title": "Home-And-Neighbours",
+      "langId": "en",
+      "createdAt": 1798365864459,
+      "audioUrl": "lessons/voa/home-and-neighbours.mp3",
+      "duration": 45.288,
+      "sentences": [
+        {
+          "id": "home-and-neighbours-1",
+          "text": "Meanwhile, the children finished their homework and started setting the table for dinner tonight.",
+          "start": 0.0,
+          "end": 5.2,
+          "subs": {
+            "vi": "Trong lúc đó, bọn trẻ làm xong bài tập và bắt đầu dọn bàn cho bữa tối nay."
+          }
+        },
+        {
+          "id": "home-and-neighbours-2",
+          "text": "If the rain stops, we can grill on the patio.",
+          "start": 5.67,
+          "end": 8.85,
+          "subs": {
+            "vi": "Nếu trời tạnh mưa, chúng ta có thể nướng đồ ăn ngoài sân."
+          }
+        },
+        {
+          "id": "home-and-neighbours-3",
+          "text": "When you finish your homework, could you help me cook?",
+          "start": 10.57,
+          "end": 13.34,
+          "subs": {
+            "vi": "Khi nào con làm bài xong, con giúp mẹ nấu ăn được không?"
+          }
+        },
+        {
+          "id": "home-and-neighbours-4",
+          "text": "The coach praised our effort, and the team celebrated together after the game outside.",
+          "start": 14.13,
+          "end": 19.15,
+          "subs": {
+            "vi": "Huấn luyện viên khen sự cố gắng của chúng tôi, và cả đội ăn mừng ngoài trời sau trận đấu."
+          }
+        },
+        {
+          "id": "home-and-neighbours-5",
+          "text": "Unfortunately, our usual shortcut is closed due to road work.",
+          "start": 19.63,
+          "end": 23.72,
+          "subs": {
+            "vi": "Tiếc là đường tắt chúng tôi hay đi đang đóng do thi công."
+          }
+        },
+        {
+          "id": "home-and-neighbours-6",
+          "text": "Because our neighbors were traveling all week, we agreed to water their plants daily.",
+          "start": 24.19,
+          "end": 28.88,
+          "subs": {
+            "vi": "Vì hàng xóm đi xa cả tuần, chúng tôi đồng ý tưới cây cho họ mỗi ngày."
+          }
+        },
+        {
+          "id": "home-and-neighbours-7",
+          "text": "Therefore, I saved the file and closed the laptop.",
+          "start": 29.36,
+          "end": 32.58,
+          "subs": {
+            "vi": "Vì vậy, tôi lưu tệp và gập máy tính lại."
+          }
+        },
+        {
+          "id": "home-and-neighbours-8",
+          "text": "While the soup cooled, the guests admired the garden.",
+          "start": 33.06,
+          "end": 36.31,
+          "subs": {
+            "vi": "Trong lúc súp nguội bớt, các vị khách ngắm khu vườn."
+          }
+        },
+        {
+          "id": "home-and-neighbours-9",
+          "text": "Because the tickets sold out quickly, we chose another movie.",
+          "start": 36.78,
+          "end": 40.63,
+          "subs": {
+            "vi": "Vì vé bán hết nhanh, chúng tôi đã chọn phim khác."
+          }
+        },
+        {
+          "id": "home-and-neighbours-10",
+          "text": "The dog barked loudly, and the neighbor asked what was wrong.",
+          "start": 41.11,
+          "end": 44.81,
+          "subs": {
+            "vi": "Con chó sủa to, và người hàng xóm hỏi có chuyện gì."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET-LISTENING",
+      "vocab": [
+        {
+          "word": "meanwhile",
+          "meaning": "trong lúc đó",
+          "ipa": "/ˈmiːnwaɪl/",
+          "example": "Meanwhile, I made some tea."
+        },
+        {
+          "word": "homework",
+          "meaning": "bài tập về nhà",
+          "ipa": "/ˈhoʊmwɜːrk/",
+          "example": "The children finished their homework."
+        },
+        {
+          "word": "grill",
+          "meaning": "nướng trên vỉ",
+          "ipa": "/ɡrɪl/",
+          "example": "We grill fish on Sundays."
+        },
+        {
+          "word": "patio",
+          "meaning": "sân hiên",
+          "ipa": "/ˈpætioʊ/",
+          "example": "We sit on the patio."
+        },
+        {
+          "word": "coach",
+          "meaning": "huấn luyện viên",
+          "ipa": "/koʊtʃ/",
+          "example": "The coach helped our team."
+        },
+        {
+          "word": "praise",
+          "meaning": "khen ngợi",
+          "ipa": "/preɪz/",
+          "example": "The coach praised our effort."
+        },
+        {
+          "word": "effort",
+          "meaning": "sự cố gắng",
+          "ipa": "/ˈefərt/",
+          "example": "Thank you for your effort."
+        },
+        {
+          "word": "celebrate",
+          "meaning": "ăn mừng",
+          "ipa": "/ˈselɪbreɪt/",
+          "example": "The team celebrated after winning."
+        },
+        {
+          "word": "unfortunately",
+          "meaning": "tiếc là",
+          "ipa": "/ʌnˈfɔːrtʃənətli/",
+          "example": "Unfortunately, the shop is closed."
+        },
+        {
+          "word": "shortcut",
+          "meaning": "đường tắt",
+          "ipa": "/ˈʃɔːrtkʌt/",
+          "example": "This shortcut saves ten minutes."
+        },
+        {
+          "word": "road work",
+          "meaning": "thi công đường",
+          "ipa": "/ˈroʊd wɜːrk/",
+          "example": "Road work slows the traffic."
+        },
+        {
+          "word": "neighbor",
+          "meaning": "hàng xóm",
+          "ipa": "/ˈneɪbər/",
+          "example": "Our neighbor is very friendly."
+        },
+        {
+          "word": "agree",
+          "meaning": "đồng ý",
+          "ipa": "/əˈɡriː/",
+          "example": "We agreed to help them."
+        },
+        {
+          "word": "water",
+          "meaning": "tưới nước",
+          "ipa": "/ˈwɔːtər/",
+          "example": "I water the plants daily."
+        },
+        {
+          "word": "daily",
+          "meaning": "mỗi ngày",
+          "ipa": "/ˈdeɪli/",
+          "example": "I exercise daily after work."
+        },
+        {
+          "word": "laptop",
+          "meaning": "máy tính xách tay",
+          "ipa": "/ˈlæptɑːp/",
+          "example": "She closed her laptop quietly."
+        },
+        {
+          "word": "cool",
+          "meaning": "nguội đi",
+          "ipa": "/kuːl/",
+          "example": "Let the soup cool first."
+        },
+        {
+          "word": "admire",
+          "meaning": "ngắm, trầm trồ",
+          "ipa": "/ədˈmaɪər/",
+          "example": "The guests admired the garden."
+        },
+        {
+          "word": "bark",
+          "meaning": "sủa",
+          "ipa": "/bɑːrk/",
+          "example": "Dogs bark at strange people."
+        },
+        {
+          "word": "set the table",
+          "meaning": "bày bàn ăn",
+          "ipa": "/set ðə ˈteɪbəl/",
+          "example": "Please set the table now."
+        },
+        {
+          "word": "help me cook",
+          "meaning": "giúp tôi nấu ăn",
+          "ipa": "/help miː kʊk/",
+          "example": "Can you help me cook?"
+        },
+        {
+          "word": "due to",
+          "meaning": "do, bởi vì",
+          "ipa": "/duː tuː/",
+          "example": "It closed due to rain."
+        },
+        {
+          "word": "all week",
+          "meaning": "cả tuần",
+          "ipa": "/ɔːl wiːk/",
+          "example": "They were away all week."
+        },
+        {
+          "word": "save the file",
+          "meaning": "lưu tệp",
+          "ipa": "/seɪv ðə faɪl/",
+          "example": "Remember to save the file."
+        },
+        {
+          "word": "sell out",
+          "meaning": "bán hết",
+          "ipa": "/sel aʊt/",
+          "example": "The tickets sold out quickly."
+        },
+        {
+          "word": "ask what was wrong",
+          "meaning": "hỏi có chuyện gì",
+          "ipa": "/æsk wʌt wəz rɔːŋ/",
+          "example": "She asked what was wrong."
+        }
+      ]
+    }
+  ]
+}

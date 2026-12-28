@@ -34,6 +34,9 @@
       "file": "det-reading.json"
     },
     {
+      "name": "DET LISTENING"
+    },
+    {
       "name": "Redo 1",
       "file": "redo-1.json",
       "lock": {
@@ -116,6 +119,10 @@
       "name": "B1",
       "file": "b1.json",
       "hidden": true
+    },
+    {
+      "name": "DET-LISTENING",
+      "file": "det-listening.json"
     }
   ]
 }
