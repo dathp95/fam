@@ -692,3 +692,15 @@ Cách làm và các bẫy gặp phải:
 **Yêu cầu:** sao yêu thích chỉ do người học tự bấm, không tự gắn từ file .txt/vocab nữa.
 
 **Đã làm:** hoàn lại commit 101e84c: bỏ `star` ở `VocabItem`, `parseVocab`/`formatVocab`, `process_lesson.py` (dòng bắt đầu bằng `*` giờ là chữ thường như mọi dòng khác), `seedStarred`/`fam.favorites.seeded` và hiệu ứng gắn sao trong Home. Sao đã gắn trước đó nằm trong `fam.favorites` của người học nên giữ nguyên (đó là dữ liệu của họ); `fam.favorites.seeded` còn lại trong localStorage là vô hại.
+
+## 2026-12-28 — Chép chính tả: nghỉ vài phút rồi bấm nghe thì im lặng (chưa tái hiện được)
+
+**Hiện tượng (người dùng báo):** ở màn chép chính tả, để yên vài phút rồi bấm "Nghe câu" thì không có tiếng.
+
+**Đã thử tái hiện:** bản build có service worker, Chrome mô phỏng điện thoại, mở chép chính tả, nghe một câu, để yên 6 phút thật rồi bấm nghe lại: vẫn phát (readyState 4, `play()` thành công). Thử ép phần tử audio bị bỏ (`load()` khi chặn mạng) cũng không tái hiện, vì Chrome desktop nạp lại từ bộ nhớ đệm. Không thấy lỗi trên desktop.
+
+**Lỗ hổng tìm được trong code (nguyên nhân khả dĩ trên điện thoại, chưa kiểm chứng trên máy thật):** `useSegmentPlayer.play` khi file chưa có metadata thì chờ sự kiện `loadedmetadata`. Nếu trình duyệt đã bỏ file sau thời gian nghỉ (hoặc phần tử ở trạng thái lỗi), sự kiện này không bao giờ đến, nên nút nghe im lặng mãi. `play()` bị từ chối cũng chỉ tắt biểu tượng, không thử lại.
+
+**Đã sửa (phòng thủ):** nếu phần tử đang lỗi hoặc đã mất file thì gọi `load()` lại rồi mới phát; nếu `play()` bị từ chối (trừ `AbortError`) thì nạp lại và thử một lần nữa; sự kiện `error` kết thúc việc chờ. Không có test tự động vì dự án chưa có môi trường DOM.
+
+**Cần người dùng xác nhận:** nếu vẫn lỗi, cho biết điện thoại/trình duyệt (iPhone Safari hay Android Chrome), mở từ biểu tượng PWA hay trình duyệt, và có tắt màn hình/chuyển app trong lúc nghỉ không.

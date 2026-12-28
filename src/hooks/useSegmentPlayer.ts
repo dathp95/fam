@@ -56,11 +56,19 @@ export function useSegmentPlayer(source: PlaybackSource) {
       clearPending()
       window.clearInterval(timer.current)
 
-      const run = () => {
+      const run = (retry = true) => {
         el.currentTime = start
         el.playbackRate = rate
         setPlaying(true)
-        el.play().catch(() => setPlaying(false))
+        el.play().catch((e: unknown) => {
+          // After a long pause the browser may have dropped the file (the connection went away): load it again once.
+          if (retry && !(e instanceof DOMException && e.name === 'AbortError')) {
+            waitThen(() => run(false), true)
+          } else {
+            setPlaying(false)
+          }
+        })
+        window.clearInterval(timer.current)
         timer.current = window.setInterval(() => {
           if (el.currentTime >= end || el.ended) {
             el.pause()
@@ -70,16 +78,36 @@ export function useSegmentPlayer(source: PlaybackSource) {
         }, 60)
       }
 
-      if (el.readyState < HTMLMediaElement.HAVE_METADATA) {
-        const onReady = () => {
-          cancelPending.current = null
-          run()
+      /** Run `go` once the metadata is there; `reload` asks the browser to fetch the file again first. */
+      const waitThen = (go: () => void, reload: boolean) => {
+        clearPending()
+        if (reload) el.load()
+        if (!reload && el.readyState >= HTMLMediaElement.HAVE_METADATA) {
+          go()
+          return
         }
-        el.addEventListener('loadedmetadata', onReady, { once: true })
-        cancelPending.current = () => el.removeEventListener('loadedmetadata', onReady)
-      } else {
-        run()
+        const off = () => {
+          el.removeEventListener('loadedmetadata', onReady)
+          el.removeEventListener('error', onFail)
+        }
+        const onReady = () => {
+          off()
+          cancelPending.current = null
+          go()
+        }
+        const onFail = () => {
+          off()
+          cancelPending.current = null
+          setPlaying(false)
+        }
+        el.addEventListener('loadedmetadata', onReady)
+        el.addEventListener('error', onFail)
+        cancelPending.current = off
       }
+
+      // A file that failed or was dropped never fires loadedmetadata by itself: ask for it again.
+      const dropped = el.error !== null || (el.readyState < HTMLMediaElement.HAVE_METADATA && el.networkState !== HTMLMediaElement.NETWORK_LOADING)
+      waitThen(run.bind(null, true), dropped)
     },
     [clearPending],
   )
