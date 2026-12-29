@@ -1,0 +1,1284 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "claude-code-skills",
+      "kind": "static",
+      "title": "Claude-Code-Skills",
+      "langId": "en",
+      "createdAt": 1798558787834,
+      "audioUrl": "lessons/voa/claude-code-skills.mp3",
+      "duration": 207.816,
+      "sentences": [
+        {
+          "id": "claude-code-skills-1",
+          "text": "Every time you explain your team's coding standards to Claude, you're repeating yourself.",
+          "start": 0.0,
+          "end": 5.1,
+          "subs": {
+            "vi": "Mỗi lần bạn giải thích quy chuẩn code của nhóm cho Claude là bạn đang lặp lại chính mình."
+          }
+        },
+        {
+          "id": "claude-code-skills-2",
+          "text": "Every PR review, you re-describe how you want feedback structured.",
+          "start": 5.57,
+          "end": 9.9,
+          "subs": {
+            "vi": "Lần review PR nào bạn cũng mô tả lại mình muốn nhận xét được trình bày ra sao."
+          }
+        },
+        {
+          "id": "claude-code-skills-3",
+          "text": "Every commit message, you remind Claude of your preferred format.",
+          "start": 10.37,
+          "end": 14.34,
+          "subs": {
+            "vi": "Commit message nào bạn cũng phải nhắc Claude về định dạng mình thích."
+          }
+        },
+        {
+          "id": "claude-code-skills-4",
+          "text": "And skills fix this.",
+          "start": 14.81,
+          "end": 16.47,
+          "subs": {
+            "vi": "Và skill giải quyết chuyện này."
+          }
+        },
+        {
+          "id": "claude-code-skills-5",
+          "text": "A skill is a markdown file that teaches Claude how to do something once, and Claude applies that knowledge automatically whenever it's relevant.",
+          "start": 16.95,
+          "end": 25.64,
+          "subs": {
+            "vi": "Skill là một file markdown dạy Claude cách làm một việc chỉ một lần, rồi Claude tự áp dụng mỗi khi phù hợp."
+          }
+        },
+        {
+          "id": "claude-code-skills-6",
+          "text": "Agent skills are folders of instructions, scripts, and resources that agents can discover and use to do things more accurately and efficiently.",
+          "start": 26.12,
+          "end": 35.44,
+          "subs": {
+            "vi": "Agent skill là các thư mục chứa hướng dẫn, script và tài nguyên mà agent có thể tìm thấy và dùng để làm việc chính xác, hiệu quả hơn."
+          }
+        },
+        {
+          "id": "claude-code-skills-7",
+          "text": "With Claude Code, we have the SKILL.md file.",
+          "start": 35.91,
+          "end": 39.09,
+          "subs": {
+            "vi": "Với Claude Code, ta có file SKILL.md."
+          }
+        },
+        {
+          "id": "claude-code-skills-8",
+          "text": "The description is how Claude decides whether to use the skill.",
+          "start": 39.56,
+          "end": 43.29,
+          "subs": {
+            "vi": "Claude dựa vào phần mô tả để quyết định có dùng skill đó hay không."
+          }
+        },
+        {
+          "id": "claude-code-skills-9",
+          "text": "When you ask Claude to review this PR, it matches your request against available skill descriptions and finds this one.",
+          "start": 43.76,
+          "end": 51.04,
+          "subs": {
+            "vi": "Khi bạn nhờ Claude review PR này, nó đối chiếu yêu cầu với các mô tả skill đang có và tìm ra cái này."
+          }
+        },
+        {
+          "id": "claude-code-skills-10",
+          "text": "Claude reads your request, compares it to all available skill descriptions, and activates the ones that match.",
+          "start": 51.52,
+          "end": 58.39,
+          "subs": {
+            "vi": "Claude đọc yêu cầu, so với mọi mô tả skill hiện có, rồi kích hoạt những cái khớp."
+          }
+        },
+        {
+          "id": "claude-code-skills-11",
+          "text": "You can store skills in a few places depending on who needs them.",
+          "start": 58.86,
+          "end": 62.71,
+          "subs": {
+            "vi": "Bạn có thể lưu skill ở vài nơi, tùy ai cần dùng."
+          }
+        },
+        {
+          "id": "claude-code-skills-12",
+          "text": "Personal skills go in the home directory .claude/skills and follow you across all your projects.",
+          "start": 63.18,
+          "end": 69.53,
+          "subs": {
+            "vi": "Skill cá nhân nằm trong .claude/skills ở thư mục home và đi theo bạn qua mọi dự án."
+          }
+        },
+        {
+          "id": "claude-code-skills-13",
+          "text": "These are your preferences, your commit message style, your documentation format, how you like code explained.",
+          "start": 70.0,
+          "end": 76.61,
+          "subs": {
+            "vi": "Đó là sở thích của bạn: kiểu viết commit, định dạng tài liệu, cách bạn muốn được giải thích code."
+          }
+        },
+        {
+          "id": "claude-code-skills-14",
+          "text": "Project skills go in the .claude/skills inside of the root directory of your repository.",
+          "start": 77.08,
+          "end": 83.28,
+          "subs": {
+            "vi": "Skill dự án nằm trong .claude/skills ở thư mục gốc của repository."
+          }
+        },
+        {
+          "id": "claude-code-skills-15",
+          "text": "Anyone who clones the repository gets these skills automatically.",
+          "start": 83.76,
+          "end": 88.27,
+          "subs": {
+            "vi": "Ai clone repository về cũng tự động có các skill này."
+          }
+        },
+        {
+          "id": "claude-code-skills-16",
+          "text": "This is where team standards live, like your company's brand guidelines, preferred fonts, and colors that you use for web design.",
+          "start": 88.75,
+          "end": 96.84,
+          "subs": {
+            "vi": "Đây là nơi đặt quy chuẩn của nhóm, như hướng dẫn thương hiệu, phông chữ và màu sắc dùng cho thiết kế web của công ty."
+          }
+        },
+        {
+          "id": "claude-code-skills-17",
+          "text": "Claude Code has several ways to customize behavior.",
+          "start": 97.32,
+          "end": 100.78,
+          "subs": {
+            "vi": "Claude Code có nhiều cách tùy chỉnh hành vi."
+          }
+        },
+        {
+          "id": "claude-code-skills-18",
+          "text": "Skills are unique because they're automatic and task-specific.",
+          "start": 101.26,
+          "end": 105.13,
+          "subs": {
+            "vi": "Skill đặc biệt ở chỗ tự động và dành riêng cho từng việc."
+          }
+        },
+        {
+          "id": "claude-code-skills-19",
+          "text": "CLAUDE.md files load into every conversation.",
+          "start": 105.6,
+          "end": 109.16,
+          "subs": {
+            "vi": "File CLAUDE.md được nạp vào mọi cuộc trò chuyện."
+          }
+        },
+        {
+          "id": "claude-code-skills-20",
+          "text": "If you want Claude to always use TypeScript strict mode, that goes in your CLAUDE.md file.",
+          "start": 109.63,
+          "end": 115.3,
+          "subs": {
+            "vi": "Nếu muốn Claude luôn dùng TypeScript strict mode thì ghi vào file CLAUDE.md."
+          }
+        },
+        {
+          "id": "claude-code-skills-21",
+          "text": "Skills, on the other hand, load on demand when they match your request.",
+          "start": 115.78,
+          "end": 120.01,
+          "subs": {
+            "vi": "Ngược lại, skill chỉ được nạp khi cần, lúc khớp với yêu cầu của bạn."
+          }
+        },
+        {
+          "id": "claude-code-skills-22",
+          "text": "It only loads in the name and description, so it doesn't fill up your entire context window.",
+          "start": 120.48,
+          "end": 126.08,
+          "subs": {
+            "vi": "Ban đầu nó chỉ nạp tên và mô tả, nên không chiếm hết cửa sổ ngữ cảnh."
+          }
+        },
+        {
+          "id": "claude-code-skills-23",
+          "text": "Your PR review checklist doesn't need to be in the context when you're debugging.",
+          "start": 126.56,
+          "end": 131.36,
+          "subs": {
+            "vi": "Lúc bạn đang gỡ lỗi thì không cần checklist review PR trong ngữ cảnh."
+          }
+        },
+        {
+          "id": "claude-code-skills-24",
+          "text": "It loads when you actually ask for a review.",
+          "start": 131.84,
+          "end": 134.49,
+          "subs": {
+            "vi": "Nó chỉ nạp khi bạn thật sự yêu cầu review."
+          }
+        },
+        {
+          "id": "claude-code-skills-25",
+          "text": "Slash commands require you to type them.",
+          "start": 134.96,
+          "end": 137.58,
+          "subs": {
+            "vi": "Lệnh gạch chéo bắt bạn phải gõ."
+          }
+        },
+        {
+          "id": "claude-code-skills-26",
+          "text": "Skills don't.",
+          "start": 138.06,
+          "end": 139.41,
+          "subs": {
+            "vi": "Skill thì không."
+          }
+        },
+        {
+          "id": "claude-code-skills-27",
+          "text": "Claude applies them when it recognizes the situation.",
+          "start": 139.88,
+          "end": 143.44,
+          "subs": {
+            "vi": "Claude tự áp dụng khi nhận ra tình huống."
+          }
+        },
+        {
+          "id": "claude-code-skills-28",
+          "text": "Skills work best for specialized knowledge that applies to specific tasks.",
+          "start": 143.91,
+          "end": 148.72,
+          "subs": {
+            "vi": "Skill hợp nhất với kiến thức chuyên biệt cho từng việc cụ thể."
+          }
+        },
+        {
+          "id": "claude-code-skills-29",
+          "text": "Code review standards your team follows.",
+          "start": 149.19,
+          "end": 151.79,
+          "subs": {
+            "vi": "Quy chuẩn review code mà nhóm bạn tuân theo."
+          }
+        },
+        {
+          "id": "claude-code-skills-30",
+          "text": "Commit message formats that you prefer.",
+          "start": 152.27,
+          "end": 154.84,
+          "subs": {
+            "vi": "Định dạng commit message bạn thích."
+          }
+        },
+        {
+          "id": "claude-code-skills-31",
+          "text": "Brand guidelines of your organization.",
+          "start": 155.32,
+          "end": 157.94,
+          "subs": {
+            "vi": "Hướng dẫn thương hiệu của tổ chức."
+          }
+        },
+        {
+          "id": "claude-code-skills-32",
+          "text": "If you find yourself explaining the same thing to Claude repeatedly, well, that's a skill waiting to be written.",
+          "start": 158.41,
+          "end": 165.14,
+          "subs": {
+            "vi": "Nếu thấy mình cứ giải thích đi giải thích lại một chuyện cho Claude, thì đó là một skill đang chờ được viết."
+          }
+        },
+        {
+          "id": "claude-code-skills-33",
+          "text": "Let's review the question.",
+          "start": 165.61,
+          "end": 167.44,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "claude-code-skills-34",
+          "text": "What is a skill?",
+          "start": 167.92,
+          "end": 169.27,
+          "subs": {
+            "vi": "Skill là gì?"
+          }
+        },
+        {
+          "id": "claude-code-skills-35",
+          "text": "It is a markdown file that teaches Claude how to do something.",
+          "start": 171.3,
+          "end": 174.96,
+          "subs": {
+            "vi": "Là một file markdown dạy Claude cách làm một việc."
+          }
+        },
+        {
+          "id": "claude-code-skills-36",
+          "text": "How does Claude decide to use a skill?",
+          "start": 175.43,
+          "end": 177.82,
+          "subs": {
+            "vi": "Claude quyết định dùng skill bằng cách nào?"
+          }
+        },
+        {
+          "id": "claude-code-skills-37",
+          "text": "It matches your request with the skill description.",
+          "start": 179.85,
+          "end": 182.81,
+          "subs": {
+            "vi": "Nó đối chiếu yêu cầu của bạn với mô tả của skill."
+          }
+        },
+        {
+          "id": "claude-code-skills-38",
+          "text": "Where do personal skills go?",
+          "start": 183.28,
+          "end": 185.28,
+          "subs": {
+            "vi": "Skill cá nhân đặt ở đâu?"
+          }
+        },
+        {
+          "id": "claude-code-skills-39",
+          "text": "They go in .claude/skills in the home directory.",
+          "start": 187.32,
+          "end": 190.56,
+          "subs": {
+            "vi": "Đặt trong .claude/skills ở thư mục home."
+          }
+        },
+        {
+          "id": "claude-code-skills-40",
+          "text": "How are skills different from CLAUDE.md files?",
+          "start": 191.04,
+          "end": 194.31,
+          "subs": {
+            "vi": "Skill khác file CLAUDE.md thế nào?"
+          }
+        },
+        {
+          "id": "claude-code-skills-41",
+          "text": "CLAUDE.md always loads, but skills load only when needed.",
+          "start": 196.34,
+          "end": 200.16,
+          "subs": {
+            "vi": "CLAUDE.md luôn được nạp, còn skill chỉ nạp khi cần."
+          }
+        },
+        {
+          "id": "claude-code-skills-42",
+          "text": "When should you write a skill?",
+          "start": 200.64,
+          "end": 202.4,
+          "subs": {
+            "vi": "Khi nào nên viết skill?"
+          }
+        },
+        {
+          "id": "claude-code-skills-43",
+          "text": "When you keep explaining the same thing to Claude.",
+          "start": 204.43,
+          "end": 207.34,
+          "subs": {
+            "vi": "Khi bạn cứ phải giải thích mãi một chuyện cho Claude."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Tech talk practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "TOOLS LEARNING",
+      "vocab": [
+        {
+          "word": "coding standards",
+          "meaning": "quy chuẩn viết code",
+          "ipa": "/ˈkoʊdɪŋ ˈstændərdz/",
+          "example": "We follow strict coding standards."
+        },
+        {
+          "word": "feedback",
+          "meaning": "góp ý",
+          "ipa": "/ˈfiːdbæk/",
+          "example": "Thanks for your helpful feedback."
+        },
+        {
+          "word": "preferred",
+          "meaning": "ưa thích",
+          "ipa": "/prɪˈfɜːrd/",
+          "example": "This is my preferred format."
+        },
+        {
+          "word": "remind",
+          "meaning": "nhắc",
+          "ipa": "/rɪˈmaɪnd/",
+          "example": "Please remind me tomorrow."
+        },
+        {
+          "word": "apply",
+          "meaning": "áp dụng",
+          "ipa": "/əˈplaɪ/",
+          "example": "Apply the rule every time."
+        },
+        {
+          "word": "relevant",
+          "meaning": "phù hợp, liên quan",
+          "ipa": "/ˈreləvənt/",
+          "example": "Share only relevant information."
+        },
+        {
+          "word": "resource",
+          "meaning": "tài nguyên",
+          "ipa": "/ˈriːsɔːrs/",
+          "example": "This website is a useful resource."
+        },
+        {
+          "word": "efficiently",
+          "meaning": "hiệu quả",
+          "ipa": "/ɪˈfɪʃəntli/",
+          "example": "She works quickly and efficiently."
+        },
+        {
+          "word": "description",
+          "meaning": "mô tả",
+          "ipa": "/dɪˈskrɪpʃən/",
+          "example": "Read the description first."
+        },
+        {
+          "word": "request",
+          "meaning": "yêu cầu",
+          "ipa": "/rɪˈkwest/",
+          "example": "I sent a request yesterday."
+        },
+        {
+          "word": "match",
+          "meaning": "khớp",
+          "ipa": "/mætʃ/",
+          "example": "These colors match well."
+        },
+        {
+          "word": "activate",
+          "meaning": "kích hoạt",
+          "ipa": "/ˈæktɪveɪt/",
+          "example": "Activate your account today."
+        },
+        {
+          "word": "store",
+          "meaning": "lưu trữ",
+          "ipa": "/stɔːr/",
+          "example": "Store the files safely."
+        },
+        {
+          "word": "directory",
+          "meaning": "thư mục",
+          "ipa": "/dəˈrektəri/",
+          "example": "Open the project directory."
+        },
+        {
+          "word": "repository",
+          "meaning": "kho mã nguồn",
+          "ipa": "/rɪˈpɑːzətɔːri/",
+          "example": "Clone the repository first."
+        },
+        {
+          "word": "guideline",
+          "meaning": "hướng dẫn",
+          "ipa": "/ˈɡaɪdlaɪn/",
+          "example": "Follow the safety guidelines."
+        },
+        {
+          "word": "customize",
+          "meaning": "tùy chỉnh",
+          "ipa": "/ˈkʌstəmaɪz/",
+          "example": "You can customize the settings."
+        },
+        {
+          "word": "on demand",
+          "meaning": "khi cần",
+          "ipa": "/ɑːn dɪˈmænd/",
+          "example": "Videos are available on demand."
+        },
+        {
+          "word": "recognize",
+          "meaning": "nhận ra",
+          "ipa": "/ˈrekəɡnaɪz/",
+          "example": "I recognize this pattern."
+        },
+        {
+          "word": "repeatedly",
+          "meaning": "lặp đi lặp lại",
+          "ipa": "/rɪˈpiːtɪdli/",
+          "example": "He asked the question repeatedly."
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting-skills",
+      "kind": "static",
+      "title": "Troubleshooting-Skills",
+      "langId": "en",
+      "createdAt": 1798559035746,
+      "audioUrl": "lessons/voa/troubleshooting-skills.mp3",
+      "duration": 276.168,
+      "sentences": [
+        {
+          "id": "troubleshooting-skills-1",
+          "text": "When skills don't work, the problem usually falls into one of a few categories.",
+          "start": 0.0,
+          "end": 4.54,
+          "subs": {
+            "vi": "Khi skill không hoạt động, vấn đề thường rơi vào một trong vài nhóm."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-2",
+          "text": "The skill doesn't trigger, doesn't load, has conflicts, or fails at runtime.",
+          "start": 5.02,
+          "end": 9.75,
+          "subs": {
+            "vi": "Skill không được kích hoạt, không nạp, bị xung đột, hoặc lỗi khi đang chạy."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-3",
+          "text": "But, good news, most fixes are pretty straightforward.",
+          "start": 10.23,
+          "end": 13.47,
+          "subs": {
+            "vi": "Nhưng tin vui là phần lớn cách sửa khá đơn giản."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-4",
+          "text": "Here are some of them.",
+          "start": 13.95,
+          "end": 15.7,
+          "subs": {
+            "vi": "Sau đây là một vài cách."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-5",
+          "text": "First thing we can do is try the agent skills validator command.",
+          "start": 16.18,
+          "end": 20.19,
+          "subs": {
+            "vi": "Việc đầu tiên có thể làm là thử lệnh kiểm tra agent skill."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-6",
+          "text": "Depending on your operating system, installation steps will differ, but we recommend using UV as it's the easiest way to get it installed fast.",
+          "start": 20.67,
+          "end": 29.51,
+          "subs": {
+            "vi": "Các bước cài đặt khác nhau tùy hệ điều hành, nhưng nên dùng UV vì đó là cách cài nhanh và dễ nhất."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-7",
+          "text": "Once installed, either navigate to your skill directory or run this command from anywhere.",
+          "start": 29.98,
+          "end": 35.46,
+          "subs": {
+            "vi": "Cài xong, bạn vào thư mục skill, hoặc chạy lệnh này từ bất cứ đâu."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-8",
+          "text": "Your skill exists, it passes the validator, but Claude isn't using it when expected.",
+          "start": 35.93,
+          "end": 41.25,
+          "subs": {
+            "vi": "Skill đã có, đã qua trình kiểm tra, nhưng Claude không dùng nó đúng lúc bạn mong."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-9",
+          "text": "Well, the cause is almost always the description.",
+          "start": 41.72,
+          "end": 44.68,
+          "subs": {
+            "vi": "Thủ phạm gần như luôn là phần mô tả."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-10",
+          "text": "Claude uses semantic matching, so your request needs to overlap with the description's meaning.",
+          "start": 45.15,
+          "end": 50.65,
+          "subs": {
+            "vi": "Claude đối chiếu theo ngữ nghĩa, nên yêu cầu của bạn phải trùng ý với phần mô tả."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-11",
+          "text": "If there's not enough overlap, no match.",
+          "start": 51.13,
+          "end": 53.87,
+          "subs": {
+            "vi": "Trùng không đủ thì không khớp."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-12",
+          "text": "Check your description against how you're phrasing requests.",
+          "start": 54.35,
+          "end": 57.88,
+          "subs": {
+            "vi": "Đối chiếu phần mô tả với cách bạn hay đặt yêu cầu."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-13",
+          "text": "Add trigger phrases users would actually say.",
+          "start": 58.35,
+          "end": 61.34,
+          "subs": {
+            "vi": "Thêm những câu người dùng thật sự sẽ nói."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-14",
+          "text": "Test with variations.",
+          "start": 61.81,
+          "end": 63.86,
+          "subs": {
+            "vi": "Thử nhiều biến thể."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-15",
+          "text": "Help me profile this.",
+          "start": 64.33,
+          "end": 66.23,
+          "subs": {
+            "vi": "Giúp tôi đo hiệu năng cái này."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-16",
+          "text": "Why is this slow?",
+          "start": 66.71,
+          "end": 68.42,
+          "subs": {
+            "vi": "Sao nó chậm vậy?"
+          }
+        },
+        {
+          "id": "troubleshooting-skills-17",
+          "text": "Make this faster.",
+          "start": 69.2,
+          "end": 70.94,
+          "subs": {
+            "vi": "Làm nó nhanh hơn."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-18",
+          "text": "If any fail to trigger, add those keywords to your description.",
+          "start": 71.41,
+          "end": 75.24,
+          "subs": {
+            "vi": "Câu nào không kích hoạt được thì thêm từ khóa đó vào phần mô tả."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-19",
+          "text": "If your skill doesn't appear when you ask Claude what skills are available, well, check these things.",
+          "start": 75.71,
+          "end": 81.21,
+          "subs": {
+            "vi": "Nếu hỏi Claude có những skill nào mà skill của bạn không hiện ra, hãy kiểm tra những điều sau."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-20",
+          "text": "Skills must be in the right location with the right structure.",
+          "start": 81.69,
+          "end": 85.17,
+          "subs": {
+            "vi": "Skill phải nằm đúng chỗ và đúng cấu trúc."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-21",
+          "text": "The SKILL.md file must be inside of a named directory, not at the skills root.",
+          "start": 85.65,
+          "end": 91.13,
+          "subs": {
+            "vi": "File SKILL.md phải nằm trong một thư mục có tên, không để ngay ở gốc thư mục skills."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-22",
+          "text": "The file name must be exactly SKILL.md, all caps on the skill, lowercase md.",
+          "start": 91.6,
+          "end": 97.08,
+          "subs": {
+            "vi": "Tên file phải đúng là SKILL.md: chữ SKILL viết hoa hết, đuôi md viết thường."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-23",
+          "text": "Just crossing things off the list here, okay?",
+          "start": 97.55,
+          "end": 100.34,
+          "subs": {
+            "vi": "Mình đang gạch dần từng mục trong danh sách nhé."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-24",
+          "text": "Just crossing them off.",
+          "start": 101.13,
+          "end": 102.94,
+          "subs": {
+            "vi": "Cứ gạch đi từng cái."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-25",
+          "text": "Run claude --debug to see loading errors.",
+          "start": 103.41,
+          "end": 106.08,
+          "subs": {
+            "vi": "Chạy claude --debug để xem lỗi nạp."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-26",
+          "text": "Look for messages mentioning your skill name.",
+          "start": 106.55,
+          "end": 109.42,
+          "subs": {
+            "vi": "Tìm những thông báo có nhắc tên skill của bạn."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-27",
+          "text": "Sometimes this will just solve the problem for you.",
+          "start": 109.89,
+          "end": 112.97,
+          "subs": {
+            "vi": "Đôi khi chỉ vậy là giải quyết được."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-28",
+          "text": "If Claude uses the wrong skill or seems confused, your descriptions are probably too similar.",
+          "start": 113.44,
+          "end": 118.97,
+          "subs": {
+            "vi": "Nếu Claude dùng nhầm skill hoặc có vẻ lẫn lộn, có lẽ các mô tả quá giống nhau."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-29",
+          "text": "Make them distinct.",
+          "start": 119.44,
+          "end": 121.3,
+          "subs": {
+            "vi": "Hãy làm chúng khác biệt."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-30",
+          "text": "Remember, being as specific as possible doesn't just help with Claude deciding when to use your skill, but also helps avoid conflicts with other similar sounding skills.",
+          "start": 121.77,
+          "end": 131.48,
+          "subs": {
+            "vi": "Nhớ rằng mô tả càng cụ thể càng tốt, không chỉ giúp Claude biết khi nào dùng skill mà còn tránh đụng các skill nghe na ná."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-31",
+          "text": "If your personal skill is being ignored, an enterprise or higher priority skill might have the same name, so investigate that.",
+          "start": 131.95,
+          "end": 139.83,
+          "subs": {
+            "vi": "Nếu skill cá nhân bị bỏ qua, có thể skill của công ty hoặc skill ưu tiên cao hơn đang trùng tên, hãy kiểm tra."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-32",
+          "text": "If you see an enterprise code review and you also have a personal code review, well, the enterprise one will win every time.",
+          "start": 140.3,
+          "end": 147.9,
+          "subs": {
+            "vi": "Nếu công ty có skill review code mà bạn cũng có một cái riêng, thì cái của công ty luôn thắng."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-33",
+          "text": "So your solution is to rename your skill to something a little bit more distinct.",
+          "start": 148.37,
+          "end": 153.22,
+          "subs": {
+            "vi": "Cách giải quyết là đổi tên skill cho khác đi một chút."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-34",
+          "text": "Talk to your admin about the enterprise skill, but you'll have a better chance with number one probably.",
+          "start": 153.7,
+          "end": 159.23,
+          "subs": {
+            "vi": "Cũng có thể hỏi quản trị viên về skill của công ty, nhưng cách một chắc dễ thành hơn."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-35",
+          "text": "Install the plugin but can't see its skills?",
+          "start": 159.7,
+          "end": 162.47,
+          "subs": {
+            "vi": "Cài plugin rồi mà không thấy skill của nó?"
+          }
+        },
+        {
+          "id": "troubleshooting-skills-36",
+          "text": "Well, clear the cache.",
+          "start": 163.25,
+          "end": 165.13,
+          "subs": {
+            "vi": "Hãy xóa cache."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-37",
+          "text": "Restart Claude Code and reinstall.",
+          "start": 165.6,
+          "end": 168.28,
+          "subs": {
+            "vi": "Khởi động lại Claude Code rồi cài lại."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-38",
+          "text": "If skills still don't appear, the plugin structure just might be wrong.",
+          "start": 168.75,
+          "end": 172.64,
+          "subs": {
+            "vi": "Nếu vẫn không hiện, có thể cấu trúc plugin bị sai."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-39",
+          "text": "This is when the validator tool makes sense.",
+          "start": 173.12,
+          "end": 175.84,
+          "subs": {
+            "vi": "Lúc này dùng công cụ kiểm tra là hợp lý."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-40",
+          "text": "The skill loads but fails during execution.",
+          "start": 176.31,
+          "end": 179.34,
+          "subs": {
+            "vi": "Skill nạp được nhưng lỗi khi thực thi."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-41",
+          "text": "If your skill uses external packages, they must be installed.",
+          "start": 179.82,
+          "end": 183.83,
+          "subs": {
+            "vi": "Nếu skill dùng gói bên ngoài thì phải cài chúng."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-42",
+          "text": "Add this info to your description.",
+          "start": 184.3,
+          "end": 186.64,
+          "subs": {
+            "vi": "Ghi thông tin này vào phần mô tả."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-43",
+          "text": "Scripts need execute permission.",
+          "start": 187.11,
+          "end": 189.52,
+          "subs": {
+            "vi": "Script cần quyền thực thi."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-44",
+          "text": "Use forward slashes everywhere, even on Windows.",
+          "start": 189.99,
+          "end": 193.31,
+          "subs": {
+            "vi": "Luôn dùng dấu gạch chéo xuôi, kể cả trên Windows."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-45",
+          "text": "So here's a quick checklist.",
+          "start": 193.79,
+          "end": 195.88,
+          "subs": {
+            "vi": "Đây là danh sách kiểm tra nhanh."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-46",
+          "text": "Not triggering?",
+          "start": 196.35,
+          "end": 197.9,
+          "subs": {
+            "vi": "Không kích hoạt?"
+          }
+        },
+        {
+          "id": "troubleshooting-skills-47",
+          "text": "Well, improve your description and trigger phrases.",
+          "start": 198.68,
+          "end": 201.76,
+          "subs": {
+            "vi": "Cải thiện mô tả và câu kích hoạt."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-48",
+          "text": "Not loading?",
+          "start": 202.24,
+          "end": 203.75,
+          "subs": {
+            "vi": "Không nạp?"
+          }
+        },
+        {
+          "id": "troubleshooting-skills-49",
+          "text": "Check your path, file name, YAML syntax.",
+          "start": 204.54,
+          "end": 207.47,
+          "subs": {
+            "vi": "Kiểm tra đường dẫn, tên file, cú pháp YAML."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-50",
+          "text": "Wrong skill used?",
+          "start": 207.95,
+          "end": 209.68,
+          "subs": {
+            "vi": "Dùng nhầm skill?"
+          }
+        },
+        {
+          "id": "troubleshooting-skills-51",
+          "text": "Make your descriptions a little bit more distinct.",
+          "start": 210.47,
+          "end": 213.5,
+          "subs": {
+            "vi": "Làm các mô tả khác nhau hơn."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-52",
+          "text": "Are you being shadowed?",
+          "start": 213.97,
+          "end": 215.73,
+          "subs": {
+            "vi": "Skill bị che khuất?"
+          }
+        },
+        {
+          "id": "troubleshooting-skills-53",
+          "text": "Check the priority and rename if needed.",
+          "start": 216.52,
+          "end": 219.26,
+          "subs": {
+            "vi": "Kiểm tra mức ưu tiên và đổi tên nếu cần."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-54",
+          "text": "Plugins are missing?",
+          "start": 219.73,
+          "end": 221.42,
+          "subs": {
+            "vi": "Mất plugin?"
+          }
+        },
+        {
+          "id": "troubleshooting-skills-55",
+          "text": "Clear your cache and reinstall.",
+          "start": 222.21,
+          "end": 224.57,
+          "subs": {
+            "vi": "Xóa cache rồi cài lại."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-56",
+          "text": "Runtime failure?",
+          "start": 225.04,
+          "end": 226.75,
+          "subs": {
+            "vi": "Lỗi khi chạy?"
+          }
+        },
+        {
+          "id": "troubleshooting-skills-57",
+          "text": "Check dependencies, permissions, and paths.",
+          "start": 227.54,
+          "end": 230.35,
+          "subs": {
+            "vi": "Kiểm tra thư viện phụ thuộc, quyền và đường dẫn."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-58",
+          "text": "Let's review the question.",
+          "start": 230.82,
+          "end": 232.75,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-59",
+          "text": "What should you check if a skill does not trigger?",
+          "start": 233.22,
+          "end": 235.89,
+          "subs": {
+            "vi": "Skill không kích hoạt thì nên kiểm tra gì?"
+          }
+        },
+        {
+          "id": "troubleshooting-skills-60",
+          "text": "Check the description and add the phrases users actually say.",
+          "start": 237.93,
+          "end": 241.8,
+          "subs": {
+            "vi": "Kiểm tra phần mô tả và thêm những câu người dùng hay nói."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-61",
+          "text": "What must the skill file be called?",
+          "start": 242.27,
+          "end": 244.66,
+          "subs": {
+            "vi": "File skill phải đặt tên là gì?"
+          }
+        },
+        {
+          "id": "troubleshooting-skills-62",
+          "text": "It must be called SKILL.md, inside a named directory.",
+          "start": 246.69,
+          "end": 250.75,
+          "subs": {
+            "vi": "Phải là SKILL.md, nằm trong một thư mục có tên."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-63",
+          "text": "How can you see loading errors?",
+          "start": 251.23,
+          "end": 253.35,
+          "subs": {
+            "vi": "Làm sao xem lỗi nạp?"
+          }
+        },
+        {
+          "id": "troubleshooting-skills-64",
+          "text": "Run claude --debug and look for your skill name.",
+          "start": 255.38,
+          "end": 258.51,
+          "subs": {
+            "vi": "Chạy claude --debug và tìm tên skill của bạn."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-65",
+          "text": "What if an enterprise skill has the same name as yours?",
+          "start": 258.98,
+          "end": 262.42,
+          "subs": {
+            "vi": "Nếu skill của công ty trùng tên với skill của bạn thì sao?"
+          }
+        },
+        {
+          "id": "troubleshooting-skills-66",
+          "text": "The enterprise one wins, so rename your skill.",
+          "start": 264.45,
+          "end": 267.72,
+          "subs": {
+            "vi": "Skill của công ty được ưu tiên, nên hãy đổi tên skill của mình."
+          }
+        },
+        {
+          "id": "troubleshooting-skills-67",
+          "text": "What should you check for a runtime failure?",
+          "start": 268.2,
+          "end": 270.7,
+          "subs": {
+            "vi": "Lỗi khi chạy thì kiểm tra gì?"
+          }
+        },
+        {
+          "id": "troubleshooting-skills-68",
+          "text": "Check dependencies, permissions, and paths.",
+          "start": 272.74,
+          "end": 275.69,
+          "subs": {
+            "vi": "Kiểm tra gói phụ thuộc, quyền và đường dẫn."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Tech talk practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "TOOLS LEARNING",
+      "vocab": [
+        {
+          "word": "trigger",
+          "meaning": "kích hoạt",
+          "ipa": "/ˈtrɪɡər/",
+          "example": "This button can trigger an alarm."
+        },
+        {
+          "word": "load",
+          "meaning": "nạp",
+          "ipa": "/loʊd/",
+          "example": "The page takes time to load."
+        },
+        {
+          "word": "conflict",
+          "meaning": "xung đột",
+          "ipa": "/ˈkɑːnflɪkt/",
+          "example": "The two files have a conflict."
+        },
+        {
+          "word": "runtime",
+          "meaning": "thời gian chạy",
+          "ipa": "/ˈrʌntaɪm/",
+          "example": "We found an error at runtime."
+        },
+        {
+          "word": "straightforward",
+          "meaning": "đơn giản",
+          "ipa": "/ˌstreɪtˈfɔːrwərd/",
+          "example": "The test is quite straightforward."
+        },
+        {
+          "word": "validator",
+          "meaning": "trình kiểm tra",
+          "ipa": "/ˈvælɪdeɪtər/",
+          "example": "Run the validator before release."
+        },
+        {
+          "word": "installation",
+          "meaning": "việc cài đặt",
+          "ipa": "/ˌɪnstəˈleɪʃən/",
+          "example": "The installation takes five minutes."
+        },
+        {
+          "word": "navigate",
+          "meaning": "đi đến",
+          "ipa": "/ˈnævɪɡeɪt/",
+          "example": "Navigate to the main folder."
+        },
+        {
+          "word": "description",
+          "meaning": "mô tả",
+          "ipa": "/dɪˈskrɪpʃən/",
+          "example": "Write a clear description."
+        },
+        {
+          "word": "semantic",
+          "meaning": "thuộc ngữ nghĩa",
+          "ipa": "/sɪˈmæntɪk/",
+          "example": "The system uses semantic search."
+        },
+        {
+          "word": "overlap",
+          "meaning": "trùng, chồng lên",
+          "ipa": "/ˌoʊvərˈlæp/",
+          "example": "Our working hours overlap."
+        },
+        {
+          "word": "variation",
+          "meaning": "biến thể",
+          "ipa": "/ˌveriˈeɪʃən/",
+          "example": "Try a few variations."
+        },
+        {
+          "word": "structure",
+          "meaning": "cấu trúc",
+          "ipa": "/ˈstrʌktʃər/",
+          "example": "Check the folder structure."
+        },
+        {
+          "word": "distinct",
+          "meaning": "khác biệt",
+          "ipa": "/dɪˈstɪŋkt/",
+          "example": "Each part has a distinct name."
+        },
+        {
+          "word": "priority",
+          "meaning": "mức ưu tiên",
+          "ipa": "/praɪˈɔːrəti/",
+          "example": "Safety is our top priority."
+        },
+        {
+          "word": "rename",
+          "meaning": "đổi tên",
+          "ipa": "/ˌriːˈneɪm/",
+          "example": "Please rename this file."
+        },
+        {
+          "word": "execution",
+          "meaning": "sự thực thi",
+          "ipa": "/ˌeksɪˈkjuːʃən/",
+          "example": "The error happened during execution."
+        },
+        {
+          "word": "dependency",
+          "meaning": "thư viện phụ thuộc",
+          "ipa": "/dɪˈpendənsi/",
+          "example": "One dependency is missing."
+        },
+        {
+          "word": "permission",
+          "meaning": "quyền",
+          "ipa": "/pərˈmɪʃən/",
+          "example": "You need permission to run it."
+        },
+        {
+          "word": "checklist",
+          "meaning": "danh sách kiểm tra",
+          "ipa": "/ˈtʃeklɪst/",
+          "example": "Follow the checklist carefully."
+        }
+      ]
+    }
+  ]
+}

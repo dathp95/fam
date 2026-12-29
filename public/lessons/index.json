@@ -126,6 +126,7 @@
     },
     {
       "name": "TOOLS LEARNING",
+      "file": "tools-learning.json",
       "lock": {
         "salt": "43b161796b38fcec",
         "hash": "7a9d82f07e4633a3319a7f32c3dc21702daced7bef9cd74c8f92fde69c98e297"
