@@ -712,3 +712,11 @@ Cách làm và các bẫy gặp phải:
 **Đã làm:** `.sentence-row.active .sentence-text .vi` dùng `--fam-accent` (cùng màu `.cinema-sub`) và đậm 600 ([index.css](src/index.css)). Chỉ đổi màu, không đổi bố cục. Lưu ý: vàng `#F2A81D` trên nền xanh nhạt của hàng đang phát ở giao diện sáng có độ tương phản thấp (~2:1); nếu khó đọc thì pha vàng với màu chữ cho đậm hơn ở giao diện sáng.
 
 **Chỉnh tiếp (cùng ngày):** giao diện sáng dùng vàng sậm hơn (`color-mix(var(--fam-accent) 55%, #000)` ≈ #855C10, tương phản khoảng 5:1 trên nền hàng đang phát); giao diện tối (theo hệ thống hoặc ép tay) giữ vàng gốc như xem phim.
+
+## 2026-12-29 — Nghe thường + Shadow: thanh trên/dưới và thanh đếm shadow cứ hiện lại sau mỗi câu
+
+**Yêu cầu:** khi bật Shadow ở chế độ nghe thường, ẩn thanh điều hướng trên và dưới (kể cả thanh thời gian và thanh đếm shadow).
+
+**Nguyên nhân:** các thanh tự ẩn sau 2,5 s khi đang phát, nhưng shadow dừng sau mỗi câu: `playing` đổi liên tục nên `hideAfter` đổi giữa 2,5 s và 5 s, và mỗi lần đổi effect hiện thanh lại.
+
+**Cách sửa:** `hideAfter` dùng 2,5 s khi `shadow` bật (như xem phim), nên giá trị không đổi theo các lần dừng. Thanh đếm shadow và hàng tua nằm trong thanh dưới nên ẩn cùng. Hiện lại bằng chạm hai lần (cơ chế có sẵn). Đã kiểm tra trên bản build: 14 lần lấy mẫu trong 21 s với nhiều lần chờ shadow, cả hai thanh luôn ở trạng thái `faded`.

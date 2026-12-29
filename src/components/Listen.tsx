@@ -692,9 +692,10 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   const [exitShown, setExitShown] = useState(0) // counts the "show" requests: each one restarts the timer
   const [exitVisible, setExitVisible] = useState(false)
   const [barVisible, setBarVisible] = useState(true) // the control bar stays a second longer than the close button
-  // The bars hide by themselves, 2.5 s after the lesson starts playing (and in cinema mode), or 5 s without a touch while it
+  // The bars hide by themselves, 2.5 s after the lesson starts playing (and in cinema or shadow mode), or 5 s without a touch while it
   // is paused; touching the screen brings them back.
-  const hideAfter = cinema || playing ? BARS_HIDE_MS : BARS_HIDE_PAUSED_MS
+  // In shadow mode the lesson stops after every sentence: the bars must not come back at each pause (nor the countdown in them).
+  const hideAfter = cinema || playing || shadow ? BARS_HIDE_MS : BARS_HIDE_PAUSED_MS
   useEffect(() => {
     const show = window.setTimeout(() => {
       setExitVisible(true)
