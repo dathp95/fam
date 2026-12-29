@@ -704,3 +704,9 @@ Cách làm và các bẫy gặp phải:
 **Đã sửa (phòng thủ):** nếu phần tử đang lỗi hoặc đã mất file thì gọi `load()` lại rồi mới phát; nếu `play()` bị từ chối (trừ `AbortError`) thì nạp lại và thử một lần nữa; sự kiện `error` kết thúc việc chờ. Không có test tự động vì dự án chưa có môi trường DOM.
 
 **Cần người dùng xác nhận:** nếu vẫn lỗi, cho biết điện thoại/trình duyệt (iPhone Safari hay Android Chrome), mở từ biểu tượng PWA hay trình duyệt, và có tắt màn hình/chuyển app trong lúc nghỉ không.
+
+## 2026-12-29 — Nghe thường: phụ đề VN của câu đang phát màu vàng
+
+**Yêu cầu:** ở chế độ nghe thường có sub EN và VN, câu đang nghe hiện phụ đề tiếng Việt màu vàng như ở xem phim.
+
+**Đã làm:** `.sentence-row.active .sentence-text .vi` dùng `--fam-accent` (cùng màu `.cinema-sub`) và đậm 600 ([index.css](src/index.css)). Chỉ đổi màu, không đổi bố cục. Lưu ý: vàng `#F2A81D` trên nền xanh nhạt của hàng đang phát ở giao diện sáng có độ tương phản thấp (~2:1); nếu khó đọc thì pha vàng với màu chữ cho đậm hơn ở giao diện sáng.
