@@ -10499,6 +10499,2056 @@
           "example": "We hope for a good outcome."
         }
       ]
+    },
+    {
+      "id": "why-leaves-change-colors-in-autumn",
+      "kind": "static",
+      "title": "Why-Leaves-Change-Colors-in-Autumn",
+      "langId": "en",
+      "createdAt": 1798555883909,
+      "audioUrl": "lessons/voa/why-leaves-change-colors-in-autumn.mp3",
+      "duration": 138.144,
+      "sentences": [
+        {
+          "id": "why-leaves-change-colors-in-autumn-1",
+          "text": "Ms. Chen explains why leaves change colors in autumn to her science class.",
+          "start": 0.0,
+          "end": 4.9,
+          "subs": {
+            "vi": "Cô Chen giải thích cho lớp khoa học vì sao lá đổi màu vào mùa thu."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-2",
+          "text": "During the summer, leaves are green because they contain a chemical called chlorophyll.",
+          "start": 5.38,
+          "end": 10.52,
+          "subs": {
+            "vi": "Vào mùa hè, lá màu xanh vì chứa một chất gọi là diệp lục."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-3",
+          "text": "Chlorophyll helps plants make food from sunlight.",
+          "start": 11.0,
+          "end": 14.03,
+          "subs": {
+            "vi": "Diệp lục giúp cây tạo thức ăn từ ánh sáng mặt trời."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-4",
+          "text": "When autumn comes, the days get shorter and there is less sunlight.",
+          "start": 14.5,
+          "end": 18.32,
+          "subs": {
+            "vi": "Khi mùa thu đến, ngày ngắn lại và ánh nắng ít đi."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-5",
+          "text": "The plant stops making chlorophyll because it does not need as much food.",
+          "start": 18.8,
+          "end": 23.1,
+          "subs": {
+            "vi": "Cây ngừng tạo diệp lục vì không cần nhiều thức ăn như trước."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-6",
+          "text": "Without chlorophyll, other colors like yellow and red become visible in the leaves.",
+          "start": 23.58,
+          "end": 28.65,
+          "subs": {
+            "vi": "Khi không còn diệp lục, những màu khác như vàng và đỏ hiện rõ trên lá."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-7",
+          "text": "Let's review the question.",
+          "start": 29.12,
+          "end": 30.95,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-8",
+          "text": "What is your favourite season?",
+          "start": 31.43,
+          "end": 33.31,
+          "subs": {
+            "vi": "Bạn thích mùa nào nhất?"
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-9",
+          "text": "I like autumn the most because the weather is cool.",
+          "start": 35.34,
+          "end": 38.8,
+          "subs": {
+            "vi": "Tôi thích mùa thu nhất vì trời mát."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-10",
+          "text": "It is perfect for a walk in the park.",
+          "start": 40.53,
+          "end": 43.15,
+          "subs": {
+            "vi": "Rất hợp để đi dạo trong công viên."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-11",
+          "text": "Did you enjoy science lessons at school?",
+          "start": 43.62,
+          "end": 46.15,
+          "subs": {
+            "vi": "Hồi đi học bạn có thích môn khoa học không?"
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-12",
+          "text": "Yes, I did, especially when we did experiments.",
+          "start": 48.18,
+          "end": 51.79,
+          "subs": {
+            "vi": "Có, nhất là khi được làm thí nghiệm."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-13",
+          "text": "They helped me understand how things work.",
+          "start": 53.51,
+          "end": 56.28,
+          "subs": {
+            "vi": "Chúng giúp tôi hiểu mọi thứ vận hành ra sao."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-14",
+          "text": "Why are trees important in cities?",
+          "start": 56.76,
+          "end": 59.09,
+          "subs": {
+            "vi": "Vì sao cây xanh quan trọng trong thành phố?"
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-15",
+          "text": "First of all, they give us shade on hot days.",
+          "start": 61.13,
+          "end": 64.32,
+          "subs": {
+            "vi": "Trước hết, chúng cho bóng mát ngày nắng."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-16",
+          "text": "On top of that, they make the streets look more pleasant.",
+          "start": 66.05,
+          "end": 69.75,
+          "subs": {
+            "vi": "Thêm vào đó, chúng làm đường phố dễ chịu hơn."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-17",
+          "text": "How does the weather affect your mood?",
+          "start": 70.22,
+          "end": 72.39,
+          "subs": {
+            "vi": "Thời tiết ảnh hưởng thế nào đến tâm trạng bạn?"
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-18",
+          "text": "To be honest, hot weather makes me feel tired.",
+          "start": 74.43,
+          "end": 77.91,
+          "subs": {
+            "vi": "Thật lòng, trời nóng làm tôi thấy mệt."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-19",
+          "text": "On a cool day, I feel more active and cheerful.",
+          "start": 79.64,
+          "end": 83.27,
+          "subs": {
+            "vi": "Ngày mát, tôi thấy năng động và vui hơn."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-20",
+          "text": "How can teachers make science interesting?",
+          "start": 83.74,
+          "end": 86.36,
+          "subs": {
+            "vi": "Giáo viên có thể làm môn khoa học thú vị bằng cách nào?"
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-21",
+          "text": "I would say that they should use real examples.",
+          "start": 88.4,
+          "end": 91.77,
+          "subs": {
+            "vi": "Tôi cho rằng nên dùng ví dụ thực tế."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-22",
+          "text": "For instance, students can collect leaves and compare them.",
+          "start": 93.49,
+          "end": 97.46,
+          "subs": {
+            "vi": "Chẳng hạn, học sinh có thể nhặt lá và so sánh."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-23",
+          "text": "Why should children learn about nature?",
+          "start": 97.93,
+          "end": 100.22,
+          "subs": {
+            "vi": "Bài thuyết trình: Vì sao trẻ em nên tìm hiểu về thiên nhiên?"
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-24",
+          "text": "In my opinion, learning about nature is very useful for children.",
+          "start": 101.0,
+          "end": 105.47,
+          "subs": {
+            "vi": "Theo tôi, tìm hiểu thiên nhiên rất có ích cho trẻ."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-25",
+          "text": "It helps them understand the world around them.",
+          "start": 105.95,
+          "end": 108.84,
+          "subs": {
+            "vi": "Nó giúp các em hiểu thế giới xung quanh."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-26",
+          "text": "It also encourages them to ask questions and stay curious.",
+          "start": 109.31,
+          "end": 113.45,
+          "subs": {
+            "vi": "Nó cũng khuyến khích các em đặt câu hỏi và giữ sự tò mò."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-27",
+          "text": "For example, a teacher can ask students why leaves turn yellow in autumn.",
+          "start": 113.92,
+          "end": 118.56,
+          "subs": {
+            "vi": "Ví dụ, giáo viên có thể hỏi vì sao lá ngả vàng vào mùa thu."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-28",
+          "text": "The children can then collect leaves and discuss what they see.",
+          "start": 119.03,
+          "end": 122.76,
+          "subs": {
+            "vi": "Sau đó các em nhặt lá và trao đổi điều mình thấy."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-29",
+          "text": "This kind of lesson is easier to remember than reading from a book.",
+          "start": 123.23,
+          "end": 127.3,
+          "subs": {
+            "vi": "Bài học kiểu này dễ nhớ hơn là chỉ đọc sách."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-30",
+          "text": "When children understand nature, they are more likely to protect it.",
+          "start": 127.77,
+          "end": 131.74,
+          "subs": {
+            "vi": "Khi hiểu thiên nhiên, trẻ có xu hướng bảo vệ nó hơn."
+          }
+        },
+        {
+          "id": "why-leaves-change-colors-in-autumn-31",
+          "text": "In conclusion, I believe that simple lessons outdoors can bring great benefits.",
+          "start": 132.21,
+          "end": 137.67,
+          "subs": {
+            "vi": "Tóm lại, tôi tin những bài học ngoài trời đơn giản mang lại lợi ích lớn."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "explain",
+          "meaning": "giải thích",
+          "ipa": "/ɪkˈspleɪn/",
+          "example": "Please explain this word."
+        },
+        {
+          "word": "leaf",
+          "meaning": "lá (số nhiều: leaves)",
+          "ipa": "/liːf/",
+          "example": "A leaf fell down."
+        },
+        {
+          "word": "autumn",
+          "meaning": "mùa thu",
+          "ipa": "/ˈɔːtəm/",
+          "example": "Autumn is very pleasant."
+        },
+        {
+          "word": "science",
+          "meaning": "khoa học",
+          "ipa": "/ˈsaɪəns/",
+          "example": "I enjoy science books."
+        },
+        {
+          "word": "during",
+          "meaning": "trong suốt",
+          "ipa": "/ˈdʊrɪŋ/",
+          "example": "I rest during lunch."
+        },
+        {
+          "word": "contain",
+          "meaning": "chứa",
+          "ipa": "/kənˈteɪn/",
+          "example": "This box contains tools."
+        },
+        {
+          "word": "chemical",
+          "meaning": "chất hóa học",
+          "ipa": "/ˈkemɪkəl/",
+          "example": "This chemical is safe."
+        },
+        {
+          "word": "chlorophyll",
+          "meaning": "diệp lục",
+          "ipa": "/ˈklɔːrəfɪl/",
+          "example": "Chlorophyll is green."
+        },
+        {
+          "word": "plant",
+          "meaning": "cây",
+          "ipa": "/plænt/",
+          "example": "This plant needs water."
+        },
+        {
+          "word": "sunlight",
+          "meaning": "ánh nắng",
+          "ipa": "/ˈsʌnlaɪt/",
+          "example": "The room gets sunlight."
+        },
+        {
+          "word": "shorter",
+          "meaning": "ngắn hơn",
+          "ipa": "/ˈʃɔːrtər/",
+          "example": "This road is shorter."
+        },
+        {
+          "word": "visible",
+          "meaning": "nhìn thấy được",
+          "ipa": "/ˈvɪzəbəl/",
+          "example": "The moon is visible."
+        },
+        {
+          "word": "season",
+          "meaning": "mùa",
+          "ipa": "/ˈsiːzən/",
+          "example": "Every season is different."
+        },
+        {
+          "word": "weather",
+          "meaning": "thời tiết",
+          "ipa": "/ˈweðər/",
+          "example": "The weather is nice."
+        },
+        {
+          "word": "temperature",
+          "meaning": "nhiệt độ",
+          "ipa": "/ˈtemprətʃər/",
+          "example": "The temperature drops quickly."
+        },
+        {
+          "word": "shade",
+          "meaning": "bóng mát",
+          "ipa": "/ʃeɪd/",
+          "example": "We sit in the shade."
+        },
+        {
+          "word": "experiment",
+          "meaning": "thí nghiệm",
+          "ipa": "/ɪkˈsperɪmənt/",
+          "example": "We did an experiment."
+        },
+        {
+          "word": "compare",
+          "meaning": "so sánh",
+          "ipa": "/kəmˈper/",
+          "example": "Compare these two leaves."
+        },
+        {
+          "word": "nature",
+          "meaning": "thiên nhiên",
+          "ipa": "/ˈneɪtʃər/",
+          "example": "I love being in nature."
+        },
+        {
+          "word": "curious",
+          "meaning": "tò mò",
+          "ipa": "/ˈkjʊriəs/",
+          "example": "Children are very curious."
+        }
+      ]
+    },
+    {
+      "id": "family-jigsaw-puzzle-challenge",
+      "kind": "static",
+      "title": "Family-Jigsaw-Puzzle-Challenge",
+      "langId": "en",
+      "createdAt": 1798555941298,
+      "audioUrl": "lessons/voa/family-jigsaw-puzzle-challenge.mp3",
+      "duration": 127.056,
+      "sentences": [
+        {
+          "id": "family-jigsaw-puzzle-challenge-1",
+          "text": "Last weekend, our family decided to work on a big jigsaw puzzle together.",
+          "start": 0.0,
+          "end": 4.9,
+          "subs": {
+            "vi": "Cuối tuần trước, gia đình tôi quyết định cùng nhau ghép một bộ tranh lớn."
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-2",
+          "text": "We spent the whole afternoon on it, but it was harder than we expected.",
+          "start": 5.38,
+          "end": 9.54,
+          "subs": {
+            "vi": "Chúng tôi dành cả buổi chiều cho nó, nhưng nó khó hơn dự kiến."
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-3",
+          "text": "The puzzle had 1000 small pieces, and many of them looked almost identical.",
+          "start": 10.01,
+          "end": 15.18,
+          "subs": {
+            "vi": "Bộ tranh có 1000 mảnh nhỏ, nhiều mảnh trông gần giống hệt nhau."
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-4",
+          "text": "My sister found the corner pieces first, which helped us start the edges.",
+          "start": 15.65,
+          "end": 20.08,
+          "subs": {
+            "vi": "Chị tôi tìm được các mảnh góc trước, giúp chúng tôi bắt đầu ghép các cạnh."
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-5",
+          "text": "Let's review the question.",
+          "start": 20.55,
+          "end": 22.48,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-6",
+          "text": "What do you usually do with your family at weekends?",
+          "start": 22.95,
+          "end": 25.94,
+          "subs": {
+            "vi": "Cuối tuần bạn thường làm gì cùng gia đình?"
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-7",
+          "text": "More often than not, we cook a nice meal together.",
+          "start": 27.97,
+          "end": 31.34,
+          "subs": {
+            "vi": "Thường thì chúng tôi cùng nấu một bữa ngon."
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-8",
+          "text": "After that, we chat and relax at home.",
+          "start": 33.06,
+          "end": 35.92,
+          "subs": {
+            "vi": "Sau đó cả nhà trò chuyện và nghỉ ngơi."
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-9",
+          "text": "Did you like puzzles when you were a child?",
+          "start": 36.4,
+          "end": 39.0,
+          "subs": {
+            "vi": "Hồi nhỏ bạn có thích trò ghép hình không?"
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-10",
+          "text": "Yes, I did, although I often lost some pieces.",
+          "start": 41.03,
+          "end": 44.3,
+          "subs": {
+            "vi": "Có, dù tôi hay làm mất vài mảnh."
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-11",
+          "text": "It taught me to be patient.",
+          "start": 46.03,
+          "end": 48.19,
+          "subs": {
+            "vi": "Nó dạy tôi tính kiên nhẫn."
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-12",
+          "text": "Why are family activities important?",
+          "start": 48.67,
+          "end": 51.41,
+          "subs": {
+            "vi": "Vì sao hoạt động gia đình lại quan trọng?"
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-13",
+          "text": "First of all, they bring people closer together.",
+          "start": 53.44,
+          "end": 56.5,
+          "subs": {
+            "vi": "Trước hết, chúng giúp mọi người gần gũi hơn."
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-14",
+          "text": "They also create memories that last for years.",
+          "start": 58.22,
+          "end": 61.42,
+          "subs": {
+            "vi": "Chúng cũng tạo ra kỷ niệm lâu dài."
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-15",
+          "text": "What do you do when a task is harder than you expected?",
+          "start": 61.9,
+          "end": 65.07,
+          "subs": {
+            "vi": "Bạn làm gì khi việc khó hơn dự kiến?"
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-16",
+          "text": "I usually break it into smaller steps.",
+          "start": 67.11,
+          "end": 69.85,
+          "subs": {
+            "vi": "Tôi thường chia nó thành các bước nhỏ."
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-17",
+          "text": "If I am still stuck, I ask for help.",
+          "start": 71.57,
+          "end": 74.27,
+          "subs": {
+            "vi": "Nếu vẫn bí, tôi nhờ giúp đỡ."
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-18",
+          "text": "Do people spend too much time on their phones at home?",
+          "start": 74.74,
+          "end": 77.96,
+          "subs": {
+            "vi": "Ở nhà người ta có dùng điện thoại quá nhiều không?"
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-19",
+          "text": "I would say so, especially in the evening.",
+          "start": 80.0,
+          "end": 82.84,
+          "subs": {
+            "vi": "Tôi cho là có, nhất là buổi tối."
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-20",
+          "text": "That is why doing something together is a good idea.",
+          "start": 84.56,
+          "end": 88.22,
+          "subs": {
+            "vi": "Vì vậy cùng làm việc gì đó là ý hay."
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-21",
+          "text": "Should families spend more time doing activities together?",
+          "start": 88.69,
+          "end": 92.06,
+          "subs": {
+            "vi": "Bài thuyết trình: Gia đình có nên dành nhiều thời gian hơn cho hoạt động chung không?"
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-22",
+          "text": "In my opinion, families should spend more time doing things together.",
+          "start": 92.84,
+          "end": 96.86,
+          "subs": {
+            "vi": "Theo tôi, các gia đình nên dành nhiều thời gian hơn để làm việc cùng nhau."
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-23",
+          "text": "Many people are busy with work, study and their phones.",
+          "start": 97.33,
+          "end": 100.75,
+          "subs": {
+            "vi": "Nhiều người bận công việc, học hành và điện thoại."
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-24",
+          "text": "Shared activities give them a chance to talk and laugh.",
+          "start": 101.22,
+          "end": 104.49,
+          "subs": {
+            "vi": "Hoạt động chung cho họ cơ hội trò chuyện và cười đùa."
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-25",
+          "text": "For example, a jigsaw puzzle requires everyone to cooperate.",
+          "start": 104.97,
+          "end": 108.96,
+          "subs": {
+            "vi": "Ví dụ, ghép hình đòi hỏi mọi người phải hợp tác."
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-26",
+          "text": "One person can find the corners while another builds the edges.",
+          "start": 109.43,
+          "end": 113.16,
+          "subs": {
+            "vi": "Người này tìm mảnh góc trong khi người kia ghép cạnh."
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-27",
+          "text": "Of course, not every family has a lot of free time.",
+          "start": 113.63,
+          "end": 116.93,
+          "subs": {
+            "vi": "Tất nhiên, không phải gia đình nào cũng rảnh nhiều."
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-28",
+          "text": "However, even one afternoon a week can make a difference.",
+          "start": 117.4,
+          "end": 120.82,
+          "subs": {
+            "vi": "Nhưng chỉ một buổi chiều mỗi tuần cũng tạo khác biệt."
+          }
+        },
+        {
+          "id": "family-jigsaw-puzzle-challenge-29",
+          "text": "In conclusion, I believe that simple activities can build a strong family bond.",
+          "start": 121.29,
+          "end": 126.58,
+          "subs": {
+            "vi": "Tóm lại, tôi tin những hoạt động đơn giản có thể xây dựng tình cảm gia đình bền chặt."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "weekend",
+          "meaning": "cuối tuần",
+          "ipa": "/ˈwiːkend/",
+          "example": "I rest at the weekend."
+        },
+        {
+          "word": "decide",
+          "meaning": "quyết định",
+          "ipa": "/dɪˈsaɪd/",
+          "example": "We decide together."
+        },
+        {
+          "word": "jigsaw puzzle",
+          "meaning": "tranh ghép hình",
+          "ipa": "/ˈdʒɪɡsɔː ˈpʌzəl/",
+          "example": "This jigsaw puzzle is big."
+        },
+        {
+          "word": "together",
+          "meaning": "cùng nhau",
+          "ipa": "/təˈɡeðər/",
+          "example": "Let's eat together."
+        },
+        {
+          "word": "spend",
+          "meaning": "dành (thời gian)",
+          "ipa": "/spend/",
+          "example": "I spend time reading."
+        },
+        {
+          "word": "whole",
+          "meaning": "cả, toàn bộ",
+          "ipa": "/hoʊl/",
+          "example": "I worked the whole day."
+        },
+        {
+          "word": "harder",
+          "meaning": "khó hơn",
+          "ipa": "/ˈhɑːrdər/",
+          "example": "This level is harder."
+        },
+        {
+          "word": "expect",
+          "meaning": "dự kiến, mong đợi",
+          "ipa": "/ɪkˈspekt/",
+          "example": "We expect some rain."
+        },
+        {
+          "word": "piece",
+          "meaning": "mảnh",
+          "ipa": "/piːs/",
+          "example": "One piece is missing."
+        },
+        {
+          "word": "identical",
+          "meaning": "giống hệt",
+          "ipa": "/aɪˈdentɪkəl/",
+          "example": "The twins look identical."
+        },
+        {
+          "word": "corner",
+          "meaning": "góc",
+          "ipa": "/ˈkɔːrnər/",
+          "example": "Sit in the corner."
+        },
+        {
+          "word": "edge",
+          "meaning": "cạnh, mép",
+          "ipa": "/edʒ/",
+          "example": "Hold it by the edge."
+        },
+        {
+          "word": "challenge",
+          "meaning": "thử thách",
+          "ipa": "/ˈtʃælɪndʒ/",
+          "example": "I like a challenge."
+        },
+        {
+          "word": "patient",
+          "meaning": "kiên nhẫn",
+          "ipa": "/ˈpeɪʃənt/",
+          "example": "Please be patient."
+        },
+        {
+          "word": "teamwork",
+          "meaning": "làm việc nhóm",
+          "ipa": "/ˈtiːmwɜːrk/",
+          "example": "Teamwork makes it easier."
+        },
+        {
+          "word": "solve",
+          "meaning": "giải quyết",
+          "ipa": "/sɑːlv/",
+          "example": "We solve problems together."
+        },
+        {
+          "word": "complete",
+          "meaning": "hoàn thành",
+          "ipa": "/kəmˈpliːt/",
+          "example": "We complete the picture."
+        },
+        {
+          "word": "bond",
+          "meaning": "sự gắn kết",
+          "ipa": "/bɑːnd/",
+          "example": "They have a close bond."
+        },
+        {
+          "word": "memory",
+          "meaning": "kỷ niệm",
+          "ipa": "/ˈmeməri/",
+          "example": "It is a sweet memory."
+        },
+        {
+          "word": "screen",
+          "meaning": "màn hình",
+          "ipa": "/skriːn/",
+          "example": "Turn off the screen."
+        }
+      ]
+    },
+    {
+      "id": "distributing-aid-to-stranded-hikers",
+      "kind": "static",
+      "title": "Distributing-Aid-to-Stranded-Hikers",
+      "langId": "en",
+      "createdAt": 1798556007437,
+      "audioUrl": "lessons/voa/distributing-aid-to-stranded-hikers.mp3",
+      "duration": 137.496,
+      "sentences": [
+        {
+          "id": "distributing-aid-to-stranded-hikers-1",
+          "text": "When the helicopter landed, the rescue team quickly began to distribute food and blankets to the stranded hikers.",
+          "start": 0.0,
+          "end": 6.82,
+          "subs": {
+            "vi": "Khi trực thăng hạ cánh, đội cứu hộ nhanh chóng phát thức ăn và chăn cho những người đi bộ bị mắc kẹt."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-2",
+          "text": "Despite the little resources they had, everyone received some help.",
+          "start": 7.3,
+          "end": 11.41,
+          "subs": {
+            "vi": "Dù nguồn tiếp tế ít ỏi, ai cũng nhận được một phần trợ giúp."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-3",
+          "text": "The temperature was cold, making it hard to stay warm.",
+          "start": 11.88,
+          "end": 15.47,
+          "subs": {
+            "vi": "Nhiệt độ thấp khiến việc giữ ấm trở nên khó khăn."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-4",
+          "text": "So, the team worked fast, knowing that time was of the essence.",
+          "start": 15.94,
+          "end": 20.05,
+          "subs": {
+            "vi": "Vì vậy, cả đội làm việc nhanh vì biết từng phút đều quý giá."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-5",
+          "text": "Perhaps if they had more supplies, no one would feel left out.",
+          "start": 20.53,
+          "end": 24.47,
+          "subs": {
+            "vi": "Có lẽ nếu có nhiều đồ tiếp tế hơn, sẽ không ai cảm thấy bị bỏ rơi."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-6",
+          "text": "To ensure everyone knew the safety plan, each person was given a copy of the instructions to begin their journey to safety.",
+          "start": 24.94,
+          "end": 32.61,
+          "subs": {
+            "vi": "Để mọi người nắm kế hoạch an toàn, mỗi người được phát một bản hướng dẫn để bắt đầu di chuyển đến nơi an toàn."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-7",
+          "text": "Let's review the question.",
+          "start": 33.08,
+          "end": 34.82,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-8",
+          "text": "Do you like hiking?",
+          "start": 35.29,
+          "end": 36.69,
+          "subs": {
+            "vi": "Bạn có thích đi bộ đường dài không?"
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-9",
+          "text": "Yes, I do, although I don't have many chances to go.",
+          "start": 38.73,
+          "end": 42.33,
+          "subs": {
+            "vi": "Có, dù tôi không có nhiều dịp đi."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-10",
+          "text": "It is a good way to exercise and enjoy nature.",
+          "start": 44.06,
+          "end": 47.21,
+          "subs": {
+            "vi": "Đó là cách tốt để vận động và tận hưởng thiên nhiên."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-11",
+          "text": "What should people take when they go hiking?",
+          "start": 47.68,
+          "end": 50.09,
+          "subs": {
+            "vi": "Đi bộ đường dài nên mang theo gì?"
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-12",
+          "text": "First of all, they should take enough water and food.",
+          "start": 52.12,
+          "end": 55.06,
+          "subs": {
+            "vi": "Trước hết, nên mang đủ nước và đồ ăn."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-13",
+          "text": "A warm jacket and a map are also useful.",
+          "start": 56.78,
+          "end": 59.69,
+          "subs": {
+            "vi": "Một chiếc áo ấm và bản đồ cũng hữu ích."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-14",
+          "text": "How can people stay safe outdoors?",
+          "start": 60.17,
+          "end": 62.48,
+          "subs": {
+            "vi": "Làm sao để an toàn khi ở ngoài thiên nhiên?"
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-15",
+          "text": "I would say that they should check the weather first.",
+          "start": 64.51,
+          "end": 67.16,
+          "subs": {
+            "vi": "Tôi cho rằng nên xem thời tiết trước."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-16",
+          "text": "They should also tell someone where they are going.",
+          "start": 68.88,
+          "end": 71.57,
+          "subs": {
+            "vi": "Cũng nên báo cho ai đó biết mình đi đâu."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-17",
+          "text": "Have you ever helped someone in a difficult situation?",
+          "start": 72.05,
+          "end": 75.15,
+          "subs": {
+            "vi": "Bạn đã từng giúp ai lúc khó khăn chưa?"
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-18",
+          "text": "Yes, I once helped a neighbor whose motorbike broke down.",
+          "start": 77.19,
+          "end": 80.67,
+          "subs": {
+            "vi": "Có, tôi từng giúp hàng xóm bị hỏng xe máy."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-19",
+          "text": "It was a small thing, but he was very grateful.",
+          "start": 82.4,
+          "end": 85.24,
+          "subs": {
+            "vi": "Việc nhỏ thôi nhưng anh ấy rất biết ơn."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-20",
+          "text": "Why do people volunteer to help others?",
+          "start": 85.71,
+          "end": 88.31,
+          "subs": {
+            "vi": "Vì sao người ta tình nguyện giúp người khác?"
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-21",
+          "text": "More often than not, they want to make a difference.",
+          "start": 90.34,
+          "end": 93.25,
+          "subs": {
+            "vi": "Thường thì họ muốn tạo ra thay đổi."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-22",
+          "text": "Helping others can also make them feel happy.",
+          "start": 94.98,
+          "end": 97.91,
+          "subs": {
+            "vi": "Giúp người cũng khiến họ thấy vui."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-23",
+          "text": "How can people prepare for emergencies outdoors?",
+          "start": 98.39,
+          "end": 101.56,
+          "subs": {
+            "vi": "Bài thuyết trình: Làm thế nào chuẩn bị cho tình huống khẩn cấp ngoài trời?"
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-24",
+          "text": "In my opinion, good preparation is the key to staying safe outdoors.",
+          "start": 102.35,
+          "end": 107.06,
+          "subs": {
+            "vi": "Theo tôi, chuẩn bị tốt là chìa khóa để an toàn ngoài trời."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-25",
+          "text": "The weather can change suddenly, especially in the mountains.",
+          "start": 107.53,
+          "end": 111.14,
+          "subs": {
+            "vi": "Thời tiết có thể đổi đột ngột, nhất là ở vùng núi."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-26",
+          "text": "People should therefore carry warm clothes, food and water.",
+          "start": 111.61,
+          "end": 115.34,
+          "subs": {
+            "vi": "Vì vậy nên mang quần áo ấm, đồ ăn và nước."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-27",
+          "text": "For example, a small blanket can help a lost hiker stay warm at night.",
+          "start": 115.82,
+          "end": 120.48,
+          "subs": {
+            "vi": "Ví dụ, một tấm chăn nhỏ giúp người bị lạc giữ ấm ban đêm."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-28",
+          "text": "It is also wise to share the route with family or friends.",
+          "start": 120.95,
+          "end": 124.61,
+          "subs": {
+            "vi": "Chia sẻ lộ trình với người thân hay bạn bè cũng là khôn ngoan."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-29",
+          "text": "If something goes wrong, the rescue team will know where to look.",
+          "start": 125.08,
+          "end": 128.83,
+          "subs": {
+            "vi": "Nếu có sự cố, đội cứu hộ sẽ biết tìm ở đâu."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-30",
+          "text": "Of course, we cannot predict every problem.",
+          "start": 129.31,
+          "end": 132.36,
+          "subs": {
+            "vi": "Tất nhiên, ta không thể đoán hết mọi sự cố."
+          }
+        },
+        {
+          "id": "distributing-aid-to-stranded-hikers-31",
+          "text": "In conclusion, I believe that a simple plan can save lives.",
+          "start": 132.84,
+          "end": 137.02,
+          "subs": {
+            "vi": "Tóm lại, tôi tin một kế hoạch đơn giản có thể cứu mạng người."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "helicopter",
+          "meaning": "trực thăng",
+          "ipa": "/ˈhelɪkɑːptər/",
+          "example": "A helicopter flies overhead."
+        },
+        {
+          "word": "land",
+          "meaning": "hạ cánh",
+          "ipa": "/lænd/",
+          "example": "The plane lands safely."
+        },
+        {
+          "word": "rescue team",
+          "meaning": "đội cứu hộ",
+          "ipa": "/ˈreskjuː tiːm/",
+          "example": "The rescue team arrived."
+        },
+        {
+          "word": "distribute",
+          "meaning": "phân phát",
+          "ipa": "/dɪˈstrɪbjuːt/",
+          "example": "We distribute free books."
+        },
+        {
+          "word": "blanket",
+          "meaning": "chăn",
+          "ipa": "/ˈblæŋkɪt/",
+          "example": "I need a warm blanket."
+        },
+        {
+          "word": "stranded",
+          "meaning": "bị mắc kẹt",
+          "ipa": "/ˈstrændɪd/",
+          "example": "We were stranded overnight."
+        },
+        {
+          "word": "hiker",
+          "meaning": "người đi bộ đường dài",
+          "ipa": "/ˈhaɪkər/",
+          "example": "The hiker carries a bag."
+        },
+        {
+          "word": "resource",
+          "meaning": "nguồn lực",
+          "ipa": "/ˈriːsɔːrs/",
+          "example": "Water is a precious resource."
+        },
+        {
+          "word": "receive",
+          "meaning": "nhận",
+          "ipa": "/rɪˈsiːv/",
+          "example": "They receive free meals."
+        },
+        {
+          "word": "temperature",
+          "meaning": "nhiệt độ",
+          "ipa": "/ˈtemprətʃər/",
+          "example": "The temperature is low."
+        },
+        {
+          "word": "essence",
+          "meaning": "điều cốt yếu",
+          "ipa": "/ˈesəns/",
+          "example": "Speed is of the essence."
+        },
+        {
+          "word": "perhaps",
+          "meaning": "có lẽ",
+          "ipa": "/pərˈhæps/",
+          "example": "Perhaps we should wait."
+        },
+        {
+          "word": "supplies",
+          "meaning": "đồ tiếp tế",
+          "ipa": "/səˈplaɪz/",
+          "example": "We packed extra supplies."
+        },
+        {
+          "word": "left out",
+          "meaning": "bị bỏ rơi",
+          "ipa": "/left aʊt/",
+          "example": "Nobody likes feeling left out."
+        },
+        {
+          "word": "ensure",
+          "meaning": "bảo đảm",
+          "ipa": "/ɪnˈʃʊr/",
+          "example": "Please ensure the door is locked."
+        },
+        {
+          "word": "safety",
+          "meaning": "sự an toàn",
+          "ipa": "/ˈseɪfti/",
+          "example": "Safety comes first."
+        },
+        {
+          "word": "instructions",
+          "meaning": "bản hướng dẫn",
+          "ipa": "/ɪnˈstrʌkʃənz/",
+          "example": "Read the instructions carefully."
+        },
+        {
+          "word": "journey",
+          "meaning": "hành trình",
+          "ipa": "/ˈdʒɜːrni/",
+          "example": "It was a long journey."
+        },
+        {
+          "word": "volunteer",
+          "meaning": "tình nguyện",
+          "ipa": "/ˌvɑːlənˈtɪr/",
+          "example": "I volunteer at weekends."
+        },
+        {
+          "word": "grateful",
+          "meaning": "biết ơn",
+          "ipa": "/ˈɡreɪtfəl/",
+          "example": "I am grateful for your help."
+        }
+      ]
+    },
+    {
+      "id": "revival-of-the-golden-eagle-population",
+      "kind": "static",
+      "title": "Revival-of-the-Golden-Eagle-Population",
+      "langId": "en",
+      "createdAt": 1798556087997,
+      "audioUrl": "lessons/voa/revival-of-the-golden-eagle-population.mp3",
+      "duration": 135.024,
+      "sentences": [
+        {
+          "id": "revival-of-the-golden-eagle-population-1",
+          "text": "The wildlife conservation team has been tracking the golden eagle population for five years.",
+          "start": 0.0,
+          "end": 5.82,
+          "subs": {
+            "vi": "Nhóm bảo tồn động vật hoang dã đã theo dõi quần thể đại bàng vàng suốt năm năm."
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-2",
+          "text": "These endangered birds were once nearly extinct in this region, but now their numbers are slowly increasing.",
+          "start": 6.29,
+          "end": 12.83,
+          "subs": {
+            "vi": "Loài chim nguy cấp này từng gần như biến mất khỏi khu vực, nhưng giờ số lượng đang tăng dần."
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-3",
+          "text": "The team uses special cameras and GPS devices to monitor the eagles' movements and nesting patterns.",
+          "start": 13.3,
+          "end": 20.39,
+          "subs": {
+            "vi": "Nhóm dùng máy ảnh chuyên dụng và thiết bị GPS để theo dõi việc di chuyển và làm tổ của đại bàng."
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-4",
+          "text": "The results show that the birds are returning to areas they had not visited for decades.",
+          "start": 20.86,
+          "end": 26.03,
+          "subs": {
+            "vi": "Kết quả cho thấy chúng đang trở lại những nơi đã không lui tới trong nhiều thập kỷ."
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-5",
+          "text": "Let's review the question.",
+          "start": 26.51,
+          "end": 28.29,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-6",
+          "text": "Do you like watching animals?",
+          "start": 28.76,
+          "end": 30.78,
+          "subs": {
+            "vi": "Bạn có thích ngắm động vật không?"
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-7",
+          "text": "Yes, I do, especially birds in the early morning.",
+          "start": 32.82,
+          "end": 35.9,
+          "subs": {
+            "vi": "Có, nhất là chim vào sáng sớm."
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-8",
+          "text": "Watching them helps me feel relaxed.",
+          "start": 37.62,
+          "end": 40.17,
+          "subs": {
+            "vi": "Ngắm chúng giúp tôi thấy thư giãn."
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-9",
+          "text": "Why do some animals become endangered?",
+          "start": 40.65,
+          "end": 43.2,
+          "subs": {
+            "vi": "Vì sao một số loài trở nên nguy cấp?"
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-10",
+          "text": "First of all, people destroy their natural homes.",
+          "start": 45.23,
+          "end": 48.46,
+          "subs": {
+            "vi": "Trước hết, con người phá môi trường sống của chúng."
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-11",
+          "text": "Illegal hunting is also a serious problem.",
+          "start": 50.18,
+          "end": 53.23,
+          "subs": {
+            "vi": "Săn bắt trái phép cũng là vấn đề nghiêm trọng."
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-12",
+          "text": "How can technology help protect wildlife?",
+          "start": 53.71,
+          "end": 56.55,
+          "subs": {
+            "vi": "Công nghệ giúp bảo vệ động vật hoang dã thế nào?"
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-13",
+          "text": "Cameras can record animals without disturbing them.",
+          "start": 58.58,
+          "end": 61.85,
+          "subs": {
+            "vi": "Máy ảnh ghi lại động vật mà không làm phiền chúng."
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-14",
+          "text": "On top of that, GPS shows where they travel.",
+          "start": 63.57,
+          "end": 66.65,
+          "subs": {
+            "vi": "Thêm vào đó, GPS cho biết chúng đi đâu."
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-15",
+          "text": "What can ordinary people do to protect nature?",
+          "start": 67.13,
+          "end": 70.16,
+          "subs": {
+            "vi": "Người bình thường có thể làm gì để bảo vệ thiên nhiên?"
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-16",
+          "text": "I would say that small actions matter a lot.",
+          "start": 72.19,
+          "end": 75.13,
+          "subs": {
+            "vi": "Tôi cho rằng việc nhỏ cũng rất có ý nghĩa."
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-17",
+          "text": "For example, we can throw away less plastic.",
+          "start": 76.85,
+          "end": 79.76,
+          "subs": {
+            "vi": "Ví dụ, ta có thể bớt thải rác nhựa."
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-18",
+          "text": "Have you ever visited a national park?",
+          "start": 80.24,
+          "end": 82.74,
+          "subs": {
+            "vi": "Bạn đã từng đến vườn quốc gia chưa?"
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-19",
+          "text": "Not very often, but I would love to go more.",
+          "start": 84.77,
+          "end": 87.57,
+          "subs": {
+            "vi": "Không thường lắm, nhưng tôi muốn đi nhiều hơn."
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-20",
+          "text": "It is a chance to get away from city noise.",
+          "start": 89.29,
+          "end": 92.08,
+          "subs": {
+            "vi": "Đó là dịp tránh xa tiếng ồn thành phố."
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-21",
+          "text": "Why should we protect endangered animals?",
+          "start": 92.55,
+          "end": 95.32,
+          "subs": {
+            "vi": "Bài thuyết trình: Vì sao nên bảo vệ động vật nguy cấp?"
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-22",
+          "text": "In my opinion, protecting endangered animals is our shared responsibility.",
+          "start": 96.11,
+          "end": 101.08,
+          "subs": {
+            "vi": "Theo tôi, bảo vệ động vật nguy cấp là trách nhiệm chung."
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-23",
+          "text": "Every species plays a role in keeping nature balanced.",
+          "start": 101.56,
+          "end": 104.92,
+          "subs": {
+            "vi": "Mỗi loài đều góp phần giữ cân bằng tự nhiên."
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-24",
+          "text": "If one animal disappears, many others may be affected.",
+          "start": 105.4,
+          "end": 108.98,
+          "subs": {
+            "vi": "Nếu một loài biến mất, nhiều loài khác có thể bị ảnh hưởng."
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-25",
+          "text": "For example, eagles help control the number of small animals.",
+          "start": 109.45,
+          "end": 113.42,
+          "subs": {
+            "vi": "Ví dụ, đại bàng giúp kiểm soát số lượng thú nhỏ."
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-26",
+          "text": "Modern technology allows scientists to monitor them without getting too close.",
+          "start": 113.9,
+          "end": 118.99,
+          "subs": {
+            "vi": "Công nghệ hiện đại giúp nhà khoa học theo dõi mà không cần đến quá gần."
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-27",
+          "text": "Of course, conservation projects can be expensive and take many years.",
+          "start": 119.47,
+          "end": 124.25,
+          "subs": {
+            "vi": "Tất nhiên, dự án bảo tồn có thể tốn kém và mất nhiều năm."
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-28",
+          "text": "However, the recovery of a species shows that the effort is worthwhile.",
+          "start": 124.72,
+          "end": 129.24,
+          "subs": {
+            "vi": "Tuy nhiên, sự phục hồi của một loài cho thấy công sức bỏ ra là xứng đáng."
+          }
+        },
+        {
+          "id": "revival-of-the-golden-eagle-population-29",
+          "text": "In conclusion, I believe that we should protect wildlife before it is too late.",
+          "start": 129.72,
+          "end": 134.55,
+          "subs": {
+            "vi": "Tóm lại, tôi tin nên bảo vệ động vật hoang dã trước khi quá muộn."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "wildlife",
+          "meaning": "động vật hoang dã",
+          "ipa": "/ˈwaɪldlaɪf/",
+          "example": "We must protect wildlife."
+        },
+        {
+          "word": "conservation",
+          "meaning": "sự bảo tồn",
+          "ipa": "/ˌkɑːnsərˈveɪʃən/",
+          "example": "Conservation needs public support."
+        },
+        {
+          "word": "track",
+          "meaning": "theo dõi",
+          "ipa": "/træk/",
+          "example": "We track the delivery."
+        },
+        {
+          "word": "golden eagle",
+          "meaning": "đại bàng vàng",
+          "ipa": "/ˌɡoʊldən ˈiːɡəl/",
+          "example": "A golden eagle flies high."
+        },
+        {
+          "word": "population",
+          "meaning": "quần thể, dân số",
+          "ipa": "/ˌpɑːpjuˈleɪʃən/",
+          "example": "The population is growing."
+        },
+        {
+          "word": "endangered",
+          "meaning": "có nguy cơ tuyệt chủng",
+          "ipa": "/ɪnˈdeɪndʒərd/",
+          "example": "Pandas were endangered animals."
+        },
+        {
+          "word": "extinct",
+          "meaning": "tuyệt chủng",
+          "ipa": "/ɪkˈstɪŋkt/",
+          "example": "Dinosaurs are extinct."
+        },
+        {
+          "word": "region",
+          "meaning": "khu vực",
+          "ipa": "/ˈriːdʒən/",
+          "example": "It rains a lot in this region."
+        },
+        {
+          "word": "increase",
+          "meaning": "tăng lên",
+          "ipa": "/ɪnˈkriːs/",
+          "example": "Prices increase every year."
+        },
+        {
+          "word": "special",
+          "meaning": "đặc biệt, chuyên dụng",
+          "ipa": "/ˈspeʃəl/",
+          "example": "You need special tools."
+        },
+        {
+          "word": "device",
+          "meaning": "thiết bị",
+          "ipa": "/dɪˈvaɪs/",
+          "example": "This device is very small."
+        },
+        {
+          "word": "monitor",
+          "meaning": "giám sát",
+          "ipa": "/ˈmɑːnɪtər/",
+          "example": "Nurses monitor the patient."
+        },
+        {
+          "word": "movement",
+          "meaning": "sự di chuyển",
+          "ipa": "/ˈmuːvmənt/",
+          "example": "The camera detects movement."
+        },
+        {
+          "word": "nest",
+          "meaning": "tổ, làm tổ",
+          "ipa": "/nest/",
+          "example": "Birds nest in tall trees."
+        },
+        {
+          "word": "pattern",
+          "meaning": "quy luật, tập tính",
+          "ipa": "/ˈpætərn/",
+          "example": "I see a clear pattern."
+        },
+        {
+          "word": "return",
+          "meaning": "quay trở lại",
+          "ipa": "/rɪˈtɜːrn/",
+          "example": "He will return next week."
+        },
+        {
+          "word": "decade",
+          "meaning": "thập kỷ",
+          "ipa": "/ˈdekeɪd/",
+          "example": "A decade is ten years."
+        },
+        {
+          "word": "protect",
+          "meaning": "bảo vệ",
+          "ipa": "/prəˈtekt/",
+          "example": "Helmets protect our heads."
+        },
+        {
+          "word": "habitat",
+          "meaning": "môi trường sống",
+          "ipa": "/ˈhæbɪtæt/",
+          "example": "The forest is their habitat."
+        },
+        {
+          "word": "hunting",
+          "meaning": "việc săn bắn",
+          "ipa": "/ˈhʌntɪŋ/",
+          "example": "Hunting is not allowed here."
+        }
+      ]
+    },
+    {
+      "id": "sarahs-first-laundry-experience",
+      "kind": "static",
+      "title": "Sarahs-First-Laundry-Experience",
+      "langId": "en",
+      "createdAt": 1798556179441,
+      "audioUrl": "lessons/voa/sarahs-first-laundry-experience.mp3",
+      "duration": 137.352,
+      "sentences": [
+        {
+          "id": "sarahs-first-laundry-experience-1",
+          "text": "Sarah stared at the pile of dirty clothes on her dorm room floor.",
+          "start": 0.0,
+          "end": 3.56,
+          "subs": {
+            "vi": "Sarah nhìn chằm chằm vào đống quần áo bẩn trên sàn phòng ký túc xá."
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-2",
+          "text": "She had never done laundry before leaving for college.",
+          "start": 4.03,
+          "end": 7.11,
+          "subs": {
+            "vi": "Trước khi đi học đại học, cô chưa từng tự giặt đồ."
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-3",
+          "text": "Her mom had always taken care of it at home.",
+          "start": 7.59,
+          "end": 10.43,
+          "subs": {
+            "vi": "Ở nhà, mẹ cô luôn lo việc đó."
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-4",
+          "text": "Now she needed to learn quickly or she would run out of clean clothes.",
+          "start": 10.9,
+          "end": 14.87,
+          "subs": {
+            "vi": "Giờ cô cần học nhanh, nếu không sẽ hết quần áo sạch."
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-5",
+          "text": "She grabbed her basket and headed to the laundry room, hoping she wouldn't ruin anything important.",
+          "start": 15.34,
+          "end": 20.89,
+          "subs": {
+            "vi": "Cô xách giỏ đi đến phòng giặt, hy vọng mình không làm hỏng món đồ nào quan trọng."
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-6",
+          "text": "Let's review the question.",
+          "start": 21.37,
+          "end": 23.27,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-7",
+          "text": "Who usually does the laundry in your home?",
+          "start": 23.74,
+          "end": 26.25,
+          "subs": {
+            "vi": "Ở nhà bạn ai thường giặt đồ?"
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-8",
+          "text": "My wife and I both take care of it.",
+          "start": 28.28,
+          "end": 31.34,
+          "subs": {
+            "vi": "Vợ chồng tôi cùng lo việc đó."
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-9",
+          "text": "We usually do laundry twice a week.",
+          "start": 33.06,
+          "end": 36.09,
+          "subs": {
+            "vi": "Chúng tôi thường giặt đồ hai lần một tuần."
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-10",
+          "text": "What household chore do you dislike?",
+          "start": 36.56,
+          "end": 39.0,
+          "subs": {
+            "vi": "Bạn không thích việc nhà nào?"
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-11",
+          "text": "To be honest, I don't like dealing with a pile of dirty clothes.",
+          "start": 41.03,
+          "end": 45.24,
+          "subs": {
+            "vi": "Thật lòng, tôi không thích xử lý một đống quần áo bẩn."
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-12",
+          "text": "I am also afraid that hot water might ruin my work shirts.",
+          "start": 46.96,
+          "end": 51.46,
+          "subs": {
+            "vi": "Tôi cũng sợ nước nóng làm hỏng áo đi làm."
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-13",
+          "text": "What do you do when you run out of something at home?",
+          "start": 51.93,
+          "end": 54.63,
+          "subs": {
+            "vi": "Khi nhà hết món gì đó bạn làm thế nào?"
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-14",
+          "text": "If we run out of detergent, I head to a shop nearby.",
+          "start": 56.66,
+          "end": 60.8,
+          "subs": {
+            "vi": "Nếu hết nước giặt, tôi ra cửa hàng gần nhà."
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-15",
+          "text": "I often take advantage of discounts and buy a bit more.",
+          "start": 62.52,
+          "end": 66.75,
+          "subs": {
+            "vi": "Tôi hay tận dụng khuyến mãi và mua dư một chút."
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-16",
+          "text": "Is it difficult to live away from home for the first time?",
+          "start": 67.22,
+          "end": 70.37,
+          "subs": {
+            "vi": "Lần đầu sống xa nhà có khó không?"
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-17",
+          "text": "Definitely, some students just stare at the washing machine at first.",
+          "start": 72.41,
+          "end": 76.78,
+          "subs": {
+            "vi": "Chắc chắn rồi, lúc đầu có sinh viên chỉ biết nhìn chằm chằm vào máy giặt."
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-18",
+          "text": "However, they soon learn to take care of themselves.",
+          "start": 78.51,
+          "end": 82.11,
+          "subs": {
+            "vi": "Nhưng rồi họ sớm học được cách tự chăm lo cho mình."
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-19",
+          "text": "How do you keep your home tidy?",
+          "start": 82.59,
+          "end": 84.71,
+          "subs": {
+            "vi": "Bạn giữ nhà cửa gọn gàng bằng cách nào?"
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-20",
+          "text": "I get rid of things that I no longer use.",
+          "start": 86.74,
+          "end": 90.06,
+          "subs": {
+            "vi": "Tôi bỏ đi những món không còn dùng."
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-21",
+          "text": "I also take advantage of my free time at weekends to clean.",
+          "start": 91.78,
+          "end": 96.62,
+          "subs": {
+            "vi": "Tôi cũng tận dụng thời gian rảnh cuối tuần để dọn dẹp."
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-22",
+          "text": "Should young people learn to do housework?",
+          "start": 97.09,
+          "end": 99.64,
+          "subs": {
+            "vi": "Bài thuyết trình: Người trẻ có nên học làm việc nhà không?"
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-23",
+          "text": "In my opinion, every young person should learn to do laundry and other basic chores.",
+          "start": 100.43,
+          "end": 105.52,
+          "subs": {
+            "vi": "Theo tôi, người trẻ nào cũng nên học giặt đồ và làm các việc nhà cơ bản khác."
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-24",
+          "text": "These skills help them become independent.",
+          "start": 106.0,
+          "end": 108.74,
+          "subs": {
+            "vi": "Những kỹ năng này giúp họ trở nên tự lập."
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-25",
+          "text": "Sooner or later, their parents will not be there to take care of everything.",
+          "start": 109.21,
+          "end": 113.4,
+          "subs": {
+            "vi": "Sớm muộn gì bố mẹ cũng không còn ở bên để lo liệu mọi thứ."
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-26",
+          "text": "For example, a student in a dorm room may soon run out of clean clothes.",
+          "start": 113.87,
+          "end": 118.15,
+          "subs": {
+            "vi": "Ví dụ, sinh viên ở phòng ký túc xá có thể nhanh chóng hết quần áo sạch."
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-27",
+          "text": "Without any practice, a pile of dirty clothes can make them feel stressed.",
+          "start": 118.63,
+          "end": 122.98,
+          "subs": {
+            "vi": "Nếu chưa từng làm, một đống quần áo bẩn có thể khiến họ căng thẳng."
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-28",
+          "text": "They might even ruin their favourite shirt on the first try.",
+          "start": 123.45,
+          "end": 126.82,
+          "subs": {
+            "vi": "Thậm chí họ có thể làm hỏng chiếc áo yêu thích ngay lần đầu."
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-29",
+          "text": "Parents can help by giving children small tasks, which teaches them to be responsible.",
+          "start": 127.29,
+          "end": 132.51,
+          "subs": {
+            "vi": "Cha mẹ có thể giúp bằng cách giao con việc nhỏ, qua đó dạy con có trách nhiệm."
+          }
+        },
+        {
+          "id": "sarahs-first-laundry-experience-30",
+          "text": "In conclusion, I believe that housework is an essential life skill.",
+          "start": 132.98,
+          "end": 136.88,
+          "subs": {
+            "vi": "Tóm lại, tôi tin làm việc nhà là kỹ năng sống thiết yếu."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "stare",
+          "meaning": "nhìn chằm chằm",
+          "ipa": "/ster/",
+          "example": "Don't stare at people."
+        },
+        {
+          "word": "pile",
+          "meaning": "đống",
+          "ipa": "/paɪl/",
+          "example": "A pile of books."
+        },
+        {
+          "word": "dirty",
+          "meaning": "bẩn",
+          "ipa": "/ˈdɜːrti/",
+          "example": "My shoes are dirty."
+        },
+        {
+          "word": "dorm room",
+          "meaning": "phòng ký túc xá",
+          "ipa": "/dɔːrm ruːm/",
+          "example": "My dorm room is tiny."
+        },
+        {
+          "word": "floor",
+          "meaning": "sàn nhà",
+          "ipa": "/flɔːr/",
+          "example": "The floor is wet."
+        },
+        {
+          "word": "laundry",
+          "meaning": "việc giặt giũ",
+          "ipa": "/ˈlɔːndri/",
+          "example": "I hate doing laundry."
+        },
+        {
+          "word": "college",
+          "meaning": "đại học, cao đẳng",
+          "ipa": "/ˈkɑːlɪdʒ/",
+          "example": "She goes to college."
+        },
+        {
+          "word": "leave for",
+          "meaning": "rời đi đến",
+          "ipa": "/liːv fɔːr/",
+          "example": "We leave for work early."
+        },
+        {
+          "word": "care",
+          "meaning": "sự chăm sóc",
+          "ipa": "/ker/",
+          "example": "Take care of yourself."
+        },
+        {
+          "word": "quickly",
+          "meaning": "nhanh chóng",
+          "ipa": "/ˈkwɪkli/",
+          "example": "He learns quickly."
+        },
+        {
+          "word": "clean",
+          "meaning": "sạch",
+          "ipa": "/kliːn/",
+          "example": "Wear a clean shirt."
+        },
+        {
+          "word": "basket",
+          "meaning": "cái giỏ",
+          "ipa": "/ˈbæskɪt/",
+          "example": "Put it in the basket."
+        },
+        {
+          "word": "head",
+          "meaning": "đi đến",
+          "ipa": "/hed/",
+          "example": "Let's head home."
+        },
+        {
+          "word": "ruin",
+          "meaning": "làm hỏng",
+          "ipa": "/ˈruːɪn/",
+          "example": "Rain can ruin the day."
+        },
+        {
+          "word": "important",
+          "meaning": "quan trọng",
+          "ipa": "/ɪmˈpɔːrtənt/",
+          "example": "This file is important."
+        },
+        {
+          "word": "chore",
+          "meaning": "việc vặt trong nhà",
+          "ipa": "/tʃɔːr/",
+          "example": "Washing dishes is a chore."
+        },
+        {
+          "word": "iron",
+          "meaning": "ủi đồ",
+          "ipa": "/ˈaɪərn/",
+          "example": "I iron my shirts."
+        },
+        {
+          "word": "independent",
+          "meaning": "tự lập",
+          "ipa": "/ˌɪndɪˈpendənt/",
+          "example": "She is very independent."
+        },
+        {
+          "word": "responsible",
+          "meaning": "có trách nhiệm",
+          "ipa": "/rɪˈspɑːnsəbəl/",
+          "example": "He is a responsible boy."
+        },
+        {
+          "word": "detergent",
+          "meaning": "bột/nước giặt",
+          "ipa": "/dɪˈtɜːrdʒənt/",
+          "example": "We need more detergent."
+        }
+      ]
     }
   ]
 }

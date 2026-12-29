@@ -544,6 +544,544 @@
           "example": "She asked what was wrong."
         }
       ]
+    },
+    {
+      "id": "busy-days-and-weather",
+      "kind": "static",
+      "title": "Busy-Days-And-Weather",
+      "langId": "en",
+      "createdAt": 1798558270801,
+      "audioUrl": "lessons/voa/busy-days-and-weather.mp3",
+      "duration": 45.36,
+      "sentences": [
+        {
+          "id": "busy-days-and-weather-1",
+          "text": "After we cleaned the kitchen, should we bake cookies or make some tea now?",
+          "start": 0.0,
+          "end": 4.57,
+          "subs": {
+            "vi": "Dọn bếp xong rồi, giờ mình nướng bánh quy hay pha trà nhỉ?"
+          }
+        },
+        {
+          "id": "busy-days-and-weather-2",
+          "text": "Unfortunately, the bus driver missed the turn and we arrived much later than expected.",
+          "start": 5.36,
+          "end": 10.84,
+          "subs": {
+            "vi": "Không may, tài xế xe buýt lỡ chỗ rẽ và chúng tôi đến muộn hơn dự kiến nhiều."
+          }
+        },
+        {
+          "id": "busy-days-and-weather-3",
+          "text": "The teacher divides the class into four groups to discuss the topic.",
+          "start": 11.32,
+          "end": 15.69,
+          "subs": {
+            "vi": "Giáo viên chia lớp thành bốn nhóm để thảo luận chủ đề."
+          }
+        },
+        {
+          "id": "busy-days-and-weather-4",
+          "text": "She tried to explain, yet he kept talking over her.",
+          "start": 16.17,
+          "end": 19.37,
+          "subs": {
+            "vi": "Cô ấy cố giải thích, vậy mà anh ta cứ nói át đi."
+          }
+        },
+        {
+          "id": "busy-days-and-weather-5",
+          "text": "Before you print the report, carefully check the page settings.",
+          "start": 19.85,
+          "end": 23.48,
+          "subs": {
+            "vi": "Trước khi in báo cáo, hãy kiểm tra kỹ phần thiết lập trang."
+          }
+        },
+        {
+          "id": "busy-days-and-weather-6",
+          "text": "She always waits until the last moment to finish her work.",
+          "start": 23.95,
+          "end": 27.35,
+          "subs": {
+            "vi": "Cô ấy lúc nào cũng đợi đến phút chót mới làm xong việc."
+          }
+        },
+        {
+          "id": "busy-days-and-weather-7",
+          "text": "However, the restaurant closes early on weekdays and around holidays.",
+          "start": 27.82,
+          "end": 32.34,
+          "subs": {
+            "vi": "Tuy nhiên, nhà hàng đóng cửa sớm vào ngày trong tuần và dịp gần lễ."
+          }
+        },
+        {
+          "id": "busy-days-and-weather-8",
+          "text": "I wanted to take the earlier train, but my ticket was for a later departure.",
+          "start": 32.82,
+          "end": 37.53,
+          "subs": {
+            "vi": "Tôi muốn đi chuyến tàu sớm hơn, nhưng vé của tôi là cho chuyến muộn hơn."
+          }
+        },
+        {
+          "id": "busy-days-and-weather-9",
+          "text": "After the storm had passed, the sun peeked through the clouds.",
+          "start": 38.01,
+          "end": 41.55,
+          "subs": {
+            "vi": "Sau khi cơn bão qua đi, mặt trời ló ra qua những đám mây."
+          }
+        },
+        {
+          "id": "busy-days-and-weather-10",
+          "text": "Because the road was icy, we walked to class.",
+          "start": 42.02,
+          "end": 44.89,
+          "subs": {
+            "vi": "Vì đường đóng băng, chúng tôi đi bộ đến lớp."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET-LISTENING",
+      "vocab": [
+        {
+          "word": "kitchen",
+          "meaning": "nhà bếp",
+          "ipa": "/ˈkɪtʃən/",
+          "example": "We cleaned the kitchen together."
+        },
+        {
+          "word": "bake",
+          "meaning": "nướng bánh",
+          "ipa": "/beɪk/",
+          "example": "I like to bake cookies."
+        },
+        {
+          "word": "unfortunately",
+          "meaning": "không may",
+          "ipa": "/ʌnˈfɔːrtʃənətli/",
+          "example": "Unfortunately, we missed the bus."
+        },
+        {
+          "word": "expected",
+          "meaning": "dự kiến",
+          "ipa": "/ɪkˈspektɪd/",
+          "example": "He arrived later than expected."
+        },
+        {
+          "word": "divide",
+          "meaning": "chia",
+          "ipa": "/dɪˈvaɪd/",
+          "example": "The teacher divides the class."
+        },
+        {
+          "word": "discuss",
+          "meaning": "thảo luận",
+          "ipa": "/dɪˈskʌs/",
+          "example": "Let us discuss the topic."
+        },
+        {
+          "word": "explain",
+          "meaning": "giải thích",
+          "ipa": "/ɪkˈspleɪn/",
+          "example": "She tried to explain everything."
+        },
+        {
+          "word": "report",
+          "meaning": "báo cáo",
+          "ipa": "/rɪˈpɔːrt/",
+          "example": "Please print the report today."
+        },
+        {
+          "word": "settings",
+          "meaning": "thiết lập",
+          "ipa": "/ˈsetɪŋz/",
+          "example": "Check the page settings first."
+        },
+        {
+          "word": "moment",
+          "meaning": "khoảnh khắc",
+          "ipa": "/ˈmoʊmənt/",
+          "example": "Wait for the right moment."
+        },
+        {
+          "word": "however",
+          "meaning": "tuy nhiên",
+          "ipa": "/haʊˈevər/",
+          "example": "However, the shop is closed."
+        },
+        {
+          "word": "holiday",
+          "meaning": "ngày lễ",
+          "ipa": "/ˈhɑːlədeɪ/",
+          "example": "Shops close early on holidays."
+        },
+        {
+          "word": "departure",
+          "meaning": "giờ khởi hành",
+          "ipa": "/dɪˈpɑːrtʃər/",
+          "example": "Check your departure time first."
+        },
+        {
+          "word": "storm",
+          "meaning": "cơn bão",
+          "ipa": "/stɔːrm/",
+          "example": "The storm passed last night."
+        },
+        {
+          "word": "peek",
+          "meaning": "ló ra",
+          "ipa": "/piːk/",
+          "example": "The sun peeked out again."
+        },
+        {
+          "word": "icy",
+          "meaning": "đóng băng",
+          "ipa": "/ˈaɪsi/",
+          "example": "The icy road is dangerous."
+        },
+        {
+          "word": "make tea",
+          "meaning": "pha trà",
+          "ipa": "/meɪk tiː/",
+          "example": "I will make some tea."
+        },
+        {
+          "word": "miss the turn",
+          "meaning": "lỡ chỗ rẽ",
+          "ipa": "/mɪs ðə tɜːrn/",
+          "example": "The driver missed the turn."
+        },
+        {
+          "word": "than expected",
+          "meaning": "hơn dự kiến",
+          "ipa": "/ðæn ɪkˈspektɪd/",
+          "example": "It was harder than expected."
+        },
+        {
+          "word": "divide into groups",
+          "meaning": "chia nhóm",
+          "ipa": "/dɪˈvaɪd ˈɪntuː ɡruːps/",
+          "example": "We divide into four groups."
+        },
+        {
+          "word": "talk over",
+          "meaning": "nói át",
+          "ipa": "/tɔːk ˈoʊvər/",
+          "example": "Do not talk over me."
+        },
+        {
+          "word": "keep talking",
+          "meaning": "cứ nói mãi",
+          "ipa": "/kiːp ˈtɔːkɪŋ/",
+          "example": "He kept talking all night."
+        },
+        {
+          "word": "the last moment",
+          "meaning": "phút chót",
+          "ipa": "/ðə læst ˈmoʊmənt/",
+          "example": "She finished at the last moment."
+        },
+        {
+          "word": "close early",
+          "meaning": "đóng cửa sớm",
+          "ipa": "/kloʊz ˈɜːrli/",
+          "example": "The restaurant will close early."
+        },
+        {
+          "word": "take the train",
+          "meaning": "đi tàu",
+          "ipa": "/teɪk ðə treɪn/",
+          "example": "I take the train daily."
+        },
+        {
+          "word": "peek through",
+          "meaning": "ló qua",
+          "ipa": "/piːk θruː/",
+          "example": "Sunlight peeks through the window."
+        },
+        {
+          "word": "walk to class",
+          "meaning": "đi bộ đến lớp",
+          "ipa": "/wɔːk tuː klæs/",
+          "example": "We walk to class together."
+        }
+      ]
+    },
+    {
+      "id": "nature-and-daily-life",
+      "kind": "static",
+      "title": "Nature-And-Daily-Life",
+      "langId": "en",
+      "createdAt": 1798558307292,
+      "audioUrl": "lessons/voa/nature-and-daily-life.mp3",
+      "duration": 40.032,
+      "sentences": [
+        {
+          "id": "nature-and-daily-life-1",
+          "text": "When the clouds finally parted, sunlight warmed the benches and birds began singing again.",
+          "start": 0.0,
+          "end": 5.41,
+          "subs": {
+            "vi": "Khi mây cuối cùng cũng tan, nắng sưởi ấm những chiếc ghế dài và chim lại bắt đầu hót."
+          }
+        },
+        {
+          "id": "nature-and-daily-life-2",
+          "text": "The library closes promptly at seven o'clock every evening.",
+          "start": 5.89,
+          "end": 9.47,
+          "subs": {
+            "vi": "Thư viện đóng cửa đúng bảy giờ mỗi tối."
+          }
+        },
+        {
+          "id": "nature-and-daily-life-3",
+          "text": "Fish breathe using their gills to extract oxygen from water.",
+          "start": 9.95,
+          "end": 13.68,
+          "subs": {
+            "vi": "Cá thở bằng mang để lấy ô-xy từ nước."
+          }
+        },
+        {
+          "id": "nature-and-daily-life-4",
+          "text": "Birds build their nests with small twigs and leaves.",
+          "start": 14.15,
+          "end": 17.23,
+          "subs": {
+            "vi": "Chim làm tổ bằng những cành cây nhỏ và lá."
+          }
+        },
+        {
+          "id": "nature-and-daily-life-5",
+          "text": "Many people mistake the bright planet Venus for a flying saucer.",
+          "start": 17.71,
+          "end": 21.63,
+          "subs": {
+            "vi": "Nhiều người nhầm Sao Kim sáng chói là đĩa bay."
+          }
+        },
+        {
+          "id": "nature-and-daily-life-6",
+          "text": "I wanted to help, but you seemed fine without me.",
+          "start": 22.11,
+          "end": 25.07,
+          "subs": {
+            "vi": "Mình đã muốn giúp, nhưng trông bạn vẫn ổn dù không có mình."
+          }
+        },
+        {
+          "id": "nature-and-daily-life-7",
+          "text": "Everyone is pleased with the new schedule.",
+          "start": 25.54,
+          "end": 28.14,
+          "subs": {
+            "vi": "Mọi người đều hài lòng với lịch mới."
+          }
+        },
+        {
+          "id": "nature-and-daily-life-8",
+          "text": "She enjoys painting landscapes during her free time.",
+          "start": 28.62,
+          "end": 31.87,
+          "subs": {
+            "vi": "Cô ấy thích vẽ tranh phong cảnh lúc rảnh rỗi."
+          }
+        },
+        {
+          "id": "nature-and-daily-life-9",
+          "text": "Most people don't realize how much effort goes into preparing a big event.",
+          "start": 32.34,
+          "end": 36.58,
+          "subs": {
+            "vi": "Hầu hết mọi người không nhận ra chuẩn bị một sự kiện lớn tốn bao nhiêu công sức."
+          }
+        },
+        {
+          "id": "nature-and-daily-life-10",
+          "text": "I'm sure you'll do great on your next exam.",
+          "start": 37.05,
+          "end": 39.56,
+          "subs": {
+            "vi": "Mình chắc là bạn sẽ làm rất tốt trong kỳ thi tới."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET-LISTENING",
+      "vocab": [
+        {
+          "word": "cloud",
+          "meaning": "đám mây",
+          "ipa": "/klaʊd/",
+          "example": "A dark cloud covered the sky."
+        },
+        {
+          "word": "bench",
+          "meaning": "ghế dài",
+          "ipa": "/bentʃ/",
+          "example": "We sat on a bench."
+        },
+        {
+          "word": "promptly",
+          "meaning": "đúng giờ",
+          "ipa": "/ˈprɑːmptli/",
+          "example": "The class started promptly today."
+        },
+        {
+          "word": "gill",
+          "meaning": "mang cá",
+          "ipa": "/ɡɪl/",
+          "example": "Fish breathe through their gills."
+        },
+        {
+          "word": "extract",
+          "meaning": "tách, lấy ra",
+          "ipa": "/ɪkˈstrækt/",
+          "example": "We extract oil from seeds."
+        },
+        {
+          "word": "oxygen",
+          "meaning": "khí ô-xy",
+          "ipa": "/ˈɑːksɪdʒən/",
+          "example": "People need oxygen to live."
+        },
+        {
+          "word": "nest",
+          "meaning": "tổ chim",
+          "ipa": "/nest/",
+          "example": "The bird sits in its nest."
+        },
+        {
+          "word": "twig",
+          "meaning": "cành nhỏ",
+          "ipa": "/twɪɡ/",
+          "example": "A twig fell on me."
+        },
+        {
+          "word": "planet",
+          "meaning": "hành tinh",
+          "ipa": "/ˈplænɪt/",
+          "example": "Venus is a bright planet."
+        },
+        {
+          "word": "saucer",
+          "meaning": "đĩa lót",
+          "ipa": "/ˈsɔːsər/",
+          "example": "The cup sits on a saucer."
+        },
+        {
+          "word": "pleased",
+          "meaning": "hài lòng",
+          "ipa": "/pliːzd/",
+          "example": "I am pleased with it."
+        },
+        {
+          "word": "schedule",
+          "meaning": "lịch trình",
+          "ipa": "/ˈskedʒuːl/",
+          "example": "My schedule is very busy."
+        },
+        {
+          "word": "landscape",
+          "meaning": "phong cảnh",
+          "ipa": "/ˈlændskeɪp/",
+          "example": "She paints a beautiful landscape."
+        },
+        {
+          "word": "effort",
+          "meaning": "công sức",
+          "ipa": "/ˈefərt/",
+          "example": "This work takes much effort."
+        },
+        {
+          "word": "realize",
+          "meaning": "nhận ra",
+          "ipa": "/ˈriːəlaɪz/",
+          "example": "I did not realize that."
+        },
+        {
+          "word": "exam",
+          "meaning": "kỳ thi",
+          "ipa": "/ɪɡˈzæm/",
+          "example": "The exam is next week."
+        },
+        {
+          "word": "the clouds parted",
+          "meaning": "mây tản ra",
+          "ipa": "/ðə klaʊdz ˈpɑːrtɪd/",
+          "example": "Slowly, the grey clouds parted."
+        },
+        {
+          "word": "begin singing",
+          "meaning": "bắt đầu hót",
+          "ipa": "/bɪˈɡɪn ˈsɪŋɪŋ/",
+          "example": "The birds begin singing early."
+        },
+        {
+          "word": "build a nest",
+          "meaning": "làm tổ",
+          "ipa": "/bɪld ə nest/",
+          "example": "Birds build a nest there."
+        },
+        {
+          "word": "mistake for",
+          "meaning": "nhầm là",
+          "ipa": "/mɪˈsteɪk fɔːr/",
+          "example": "I mistook salt for sugar."
+        },
+        {
+          "word": "flying saucer",
+          "meaning": "đĩa bay",
+          "ipa": "/ˈflaɪɪŋ ˈsɔːsər/",
+          "example": "He saw a flying saucer."
+        },
+        {
+          "word": "without me",
+          "meaning": "không có mình",
+          "ipa": "/wɪˈðaʊt miː/",
+          "example": "They left early without me."
+        },
+        {
+          "word": "be pleased with",
+          "meaning": "hài lòng với",
+          "ipa": "/biː pliːzd wɪð/",
+          "example": "We are pleased with you."
+        },
+        {
+          "word": "free time",
+          "meaning": "thời gian rảnh",
+          "ipa": "/friː taɪm/",
+          "example": "I read in my free time."
+        },
+        {
+          "word": "goes into",
+          "meaning": "được bỏ vào",
+          "ipa": "/ɡoʊz ˈɪntuː/",
+          "example": "Much work goes into it."
+        },
+        {
+          "word": "do great",
+          "meaning": "làm rất tốt",
+          "ipa": "/duː ɡreɪt/",
+          "example": "You will do great tomorrow."
+        }
+      ]
     }
   ]
 }
