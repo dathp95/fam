@@ -710,3 +710,5 @@ Cách làm và các bẫy gặp phải:
 **Yêu cầu:** ở chế độ nghe thường có sub EN và VN, câu đang nghe hiện phụ đề tiếng Việt màu vàng như ở xem phim.
 
 **Đã làm:** `.sentence-row.active .sentence-text .vi` dùng `--fam-accent` (cùng màu `.cinema-sub`) và đậm 600 ([index.css](src/index.css)). Chỉ đổi màu, không đổi bố cục. Lưu ý: vàng `#F2A81D` trên nền xanh nhạt của hàng đang phát ở giao diện sáng có độ tương phản thấp (~2:1); nếu khó đọc thì pha vàng với màu chữ cho đậm hơn ở giao diện sáng.
+
+**Chỉnh tiếp (cùng ngày):** giao diện sáng dùng vàng sậm hơn (`color-mix(var(--fam-accent) 55%, #000)` ≈ #855C10, tương phản khoảng 5:1 trên nền hàng đang phát); giao diện tối (theo hệ thống hoặc ép tay) giữ vàng gốc như xem phim.
