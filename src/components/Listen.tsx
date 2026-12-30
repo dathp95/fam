@@ -1,5 +1,5 @@
 import { assetUrl, lessonAudioUrl } from '../lib/catalog.ts'
-import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react'
+import { memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import { useLang } from '../hooks/useLang.ts'
 import { useListenPlayer } from '../hooks/useListenPlayer.ts'
 import {
@@ -16,6 +16,7 @@ import {
   sleepRemaining,
   SLEEP_MINUTES,
   SPEEDS,
+  TEXT_SIZES,
   type ListenPrefs,
 } from '../lib/listen.ts'
 import { afterEnd, type AfterEnd, makeOrder, modeFor, modeOf, nextMode, positionOf, settingsOf, stepPosition } from '../lib/playlist.ts'
@@ -905,6 +906,15 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             </button>
           )
         })}
+        <button
+          className="btn chip"
+          aria-pressed={prefs.textSize > 0}
+          aria-label={t.listen.textSize(t.listen.textSizeNames[prefs.textSize])}
+          title={t.listen.textSize(t.listen.textSizeNames[prefs.textSize])}
+          onClick={() => updatePrefs({ textSize: (prefs.textSize + 1) % TEXT_SIZES.length })}
+        >
+          Aa
+        </button>
         <button className="btn chip icon-chip" aria-label={t.listen.cinema} title={t.listen.cinema} onClick={() => {
             setCinema(true)
             setExitShown((n) => n + 1)
@@ -1059,7 +1069,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
         </div>
       )}
 
-      <ol className="sentence-list" ref={listRef}>
+      <ol className="sentence-list" ref={listRef} style={{ '--ts': TEXT_SIZES[prefs.textSize] } as CSSProperties}>
         {sentences.map((s, i) => (
           <SentenceRow
             key={s.id}

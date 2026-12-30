@@ -735,3 +735,8 @@ Cách làm và các bẫy gặp phải:
 
 - **Cuộn theo câu khi câu đang phát to hơn:** kiểm tra trên bản build (390×800, 40 s, 11 câu): từ câu thứ 5 trở đi hàng đang phát luôn nằm đúng giữa màn hình (lệch 0px), cuộn không đổi chiều lần nào trong 400 mẫu. Các câu đầu không vào giữa được vì trang chạm đỉnh, đó là hành vi cũ. Không cần sửa code. Lý do chạy tốt: `scrollIntoView` chạy sau khi layout đã đổi (hàng trước thu lại, hàng sau phình ra trong cùng một lần render).
 - **Câu đã phát nhạt hơn:** hàng có chỉ số nhỏ hơn câu đang phát nhận lớp `played`; chữ tiếng Anh/pinyin còn 70% độ đậm, dòng dịch giữ nguyên để không mất độ tương phản. Nút ↺ không đổi.
+
+## 2026-12-30 — Đề xuất 3: nút "Aa" chọn cỡ chữ của câu (màn nghe thường)
+
+- **Làm:** nút "Aa" ở hàng trên (cạnh nút xem phim) đổi vòng thường → lớn (×1,15) → rất lớn (×1,3). Lưu ở `textSize` trong `fam.listen.prefs` (chỉ số vào `TEXT_SIZES`, giá trị sai quay về 0; tự vào bản sao lưu cùng các tùy chọn nghe khác). Danh sách đặt biến CSS `--ts`; mọi cỡ chữ của câu (EN, dịch, pinyin, chữ Hán, câu đang phát) nhân với nó.
+- **Kiểm tra:** 485 test qua (thêm kiểm tra phân tích `textSize`), tsc sạch. Trên bản build 360×740: ba mức cho EN 17 / 19,6 / 22,1px và dịch 14 / 16,1 / 18,2px, câu đang phát to hơn tương ứng; lưu `textSize` đúng; hàng nút trên vẫn một dòng ở 360px. Chưa thử trên iPhone thật.

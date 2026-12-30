@@ -223,6 +223,8 @@ const vi = {
     retry: 'Thử lại',
     jump: 'Về câu đang phát',
     cinema: 'Chế độ xem phim',
+    textSize: (name: string) => `Cỡ chữ của câu: ${name}`,
+    textSizeNames: ['thường', 'lớn', 'rất lớn'],
     cinemaExit: 'Thoát chế độ xem phim',
     musicOff: 'Bật nhạc nền',
     special: {
@@ -617,6 +619,8 @@ const en: typeof vi = {
     retry: 'Try again',
     jump: 'Back to the current sentence',
     cinema: 'Cinema mode',
+    textSize: (name: string) => `Sentence text size: ${name}`,
+    textSizeNames: ['normal', 'large', 'extra large'],
     cinemaExit: 'Leave cinema mode',
     musicOff: 'Play background music',
     special: {

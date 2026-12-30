@@ -101,13 +101,18 @@ export interface ListenPrefs {
   rate: number
   /** Shadow mode: the pause after a sentence, in times its length, one of SHADOW_FACTORS. */
   shadowFactor: number
+  /** Size of the sentences in the list: an index into TEXT_SIZES (0 = normal). */
+  textSize: number
   /** What happens when a lesson ends (see playlist.ts). */
   repeat: RepeatMode
   /** Play a list of lessons in random order. */
   shuffle: boolean
 }
 
-export const DEFAULT_LISTEN_PREFS: ListenPrefs = { showText: true, showPinyin: true, showSub: true, subLang: 'vi', rate: 1, shadowFactor: DEFAULT_SHADOW_FACTOR, repeat: 'off', shuffle: false }
+/** Scale of the sentence text in the list: normal, large, extra large. */
+export const TEXT_SIZES = [1, 1.15, 1.3] as const
+
+export const DEFAULT_LISTEN_PREFS: ListenPrefs = { showText: true, showPinyin: true, showSub: true, subLang: 'vi', rate: 1, shadowFactor: DEFAULT_SHADOW_FACTOR, textSize: 0, repeat: 'off', shuffle: false }
 
 const PREFS_KEY = 'fam.listen.prefs'
 
@@ -123,6 +128,7 @@ export function parseListenPrefs(raw: unknown): ListenPrefs {
     subLang: typeof r.subLang === 'string' && /^[a-z]{2,3}(?:-[a-z0-9]{2,8})?$/.test(r.subLang) ? r.subLang : DEFAULT_LISTEN_PREFS.subLang,
     rate: typeof r.rate === 'number' && SPEEDS.includes(r.rate) ? r.rate : DEFAULT_LISTEN_PREFS.rate,
     shadowFactor: typeof r.shadowFactor === 'number' && SHADOW_FACTORS.includes(r.shadowFactor) ? r.shadowFactor : DEFAULT_LISTEN_PREFS.shadowFactor,
+    textSize: typeof r.textSize === 'number' && Number.isInteger(r.textSize) && r.textSize >= 0 && r.textSize < TEXT_SIZES.length ? r.textSize : DEFAULT_LISTEN_PREFS.textSize,
     repeat: isRepeatMode(r.repeat) ? r.repeat : DEFAULT_LISTEN_PREFS.repeat,
     shuffle: typeof r.shuffle === 'boolean' ? r.shuffle : DEFAULT_LISTEN_PREFS.shuffle,
   }
