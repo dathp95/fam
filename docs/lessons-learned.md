@@ -730,3 +730,8 @@ Cách làm và các bẫy gặp phải:
 **Cách sửa:** `html { -webkit-text-size-adjust: 100%; text-size-adjust: 100% }` để mọi câu có cỡ chữ bình thường. Theo đề xuất của người dùng: khi điện thoại xoay ngang (chiều cao ≤ 520px), câu đang phát to hơn (EN 1,3em, dòng dịch 18px), câu chưa đọc và câu đã đọc xong giữ cỡ thường. Chưa thử trên iPhone thật: máy này chỉ mô phỏng được bố cục, không mô phỏng được việc tự phóng chữ của iOS.
 
 **Mở rộng (2026-12-30):** theo yêu cầu, câu đang phát to hơn ở cả chế độ dọc (không còn giới hạn ngang): EN 1,3em, dòng dịch 18px; khi chỉ hiện phụ đề thì 1,3em; bài tiếng Trung chữ Hán 31px (thường 24px).
+
+## 2026-12-30 — Đề xuất 1 và 2 cho màn nghe thường (cuộn theo câu, câu đã đọc nhạt hơn)
+
+- **Cuộn theo câu khi câu đang phát to hơn:** kiểm tra trên bản build (390×800, 40 s, 11 câu): từ câu thứ 5 trở đi hàng đang phát luôn nằm đúng giữa màn hình (lệch 0px), cuộn không đổi chiều lần nào trong 400 mẫu. Các câu đầu không vào giữa được vì trang chạm đỉnh, đó là hành vi cũ. Không cần sửa code. Lý do chạy tốt: `scrollIntoView` chạy sau khi layout đã đổi (hàng trước thu lại, hàng sau phình ra trong cùng một lần render).
+- **Câu đã phát nhạt hơn:** hàng có chỉ số nhỏ hơn câu đang phát nhận lớp `played`; chữ tiếng Anh/pinyin còn 70% độ đậm, dòng dịch giữ nguyên để không mất độ tương phản. Nút ↺ không đổi.

@@ -1066,6 +1066,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
             index={i}
             sentence={s}
             active={i === active}
+            played={active >= 0 && i < active}
             showText={prefs.showText}
             zh={isZh}
             showPinyin={prefs.showPinyin}
@@ -1375,6 +1376,7 @@ const SentenceRow = memo(function SentenceRow({
   index,
   sentence,
   active,
+  played,
   showText,
   zh,
   showPinyin,
@@ -1387,6 +1389,8 @@ const SentenceRow = memo(function SentenceRow({
   index: number
   sentence: TimedSentence
   active: boolean
+  /** An earlier sentence than the one being played: shown a little paler. */
+  played: boolean
   showText: boolean
   /** A Chinese lesson: the text is Hanzi (shown large) and the sentence may carry Pinyin. */
   zh: boolean
@@ -1406,7 +1410,7 @@ const SentenceRow = memo(function SentenceRow({
   const pinyin = zh && (showPinyin || revealed) ? sentence.pinyin : undefined
   const canReveal = !showText || (!showSub && !!sub) || (zh && !showPinyin && !!sentence.pinyin)
   return (
-    <li className={`sentence-row${active ? ' active' : ''}`} data-active={active} aria-current={active ? 'true' : undefined}>
+    <li className={`sentence-row${active ? ' active' : ''}${played ? ' played' : ''}`} data-active={active} aria-current={active ? 'true' : undefined}>
       <button className="replay" aria-label={t.listen.playSentence(index + 1)} title={t.listen.playSentenceTitle} onClick={() => onPlay(index)}>
         ↺
       </button>

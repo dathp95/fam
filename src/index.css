@@ -261,6 +261,8 @@ body:has(.practice) { overflow: hidden; overscroll-behavior: none; }
 /* The sentence being played is larger (portrait and landscape alike); the others keep the normal size. */
 .sentence-row.active .sentence-text .en { font-size: 1.3em; line-height: 1.3; }
 .sentence-row.active .sentence-text .vi { font-size: 18px; }
+/* Sentences already played are a little paler, so the eye stays on the one being played (the translation keeps its contrast). */
+.sentence-row.played .sentence-text .en, .sentence-row.played .sentence-text .py { opacity: 0.7; }
 .sentence-row.active .sentence-text.sub-only .vi { font-size: 1.3em; }
 .sentence-row.active .sentence-text .en.zh { font-size: 31px; line-height: 1.35; }
 /* Only the translation is shown (the English / Hanzi text is off): it is the line to read, so it gets the size of the text line */
