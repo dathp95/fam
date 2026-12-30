@@ -1279,6 +1279,964 @@
           "example": "Follow the checklist carefully."
         }
       ]
+    },
+    {
+      "id": "releasing-fable-5-1",
+      "kind": "static",
+      "title": "Releasing-Fable-5-1",
+      "langId": "en",
+      "createdAt": 1798646329516,
+      "audioUrl": "lessons/voa/releasing-fable-5-1.mp3",
+      "duration": 139.128,
+      "sentences": [
+        {
+          "id": "releasing-fable-5-1-1",
+          "text": "Today we're releasing Fable 5.1, the latest upgrade to our most capable model class.",
+          "start": 0.0,
+          "end": 6.1,
+          "subs": {
+            "vi": "Hôm nay chúng tôi ra mắt Fable 5.1, bản nâng cấp mới nhất của dòng mô hình mạnh nhất."
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-2",
+          "text": "Whatever you already hand Claude, it can take on more and do the hardest parts better.",
+          "start": 6.58,
+          "end": 11.58,
+          "subs": {
+            "vi": "Việc gì bạn đang giao cho Claude, giờ nó đảm nhận được nhiều hơn và làm phần khó nhất tốt hơn."
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-3",
+          "text": "That's possible because of how it handles multi-step work, like a complex financial model, a long mathematical proof, or a contract with hundreds of cross-references.",
+          "start": 12.05,
+          "end": 22.74,
+          "subs": {
+            "vi": "Có được vậy là nhờ cách nó xử lý công việc nhiều bước, như mô hình tài chính phức tạp, chứng minh toán dài, hay hợp đồng có hàng trăm chỗ dẫn chiếu chéo."
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-4",
+          "text": "These are the kinds of tasks where a small mistake in step 2 messes things up in step 40.",
+          "start": 23.22,
+          "end": 29.15,
+          "subs": {
+            "vi": "Đây là loại việc mà một lỗi nhỏ ở bước 2 sẽ làm hỏng mọi thứ ở bước 40."
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-5",
+          "text": "And Fable 5.1 holds up the whole way.",
+          "start": 29.63,
+          "end": 32.87,
+          "subs": {
+            "vi": "Và Fable 5.1 giữ được chất lượng suốt cả chặng."
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-6",
+          "text": "Give it a software project, and it can take on more of it than ever.",
+          "start": 33.35,
+          "end": 37.29,
+          "subs": {
+            "vi": "Giao cho nó một dự án phần mềm, nó gánh được nhiều phần hơn bao giờ hết."
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-7",
+          "text": "From code review to performance work, features that cut across an entire code base.",
+          "start": 37.77,
+          "end": 43.17,
+          "subs": {
+            "vi": "Từ review code đến tối ưu hiệu năng, cả các tính năng trải khắp toàn bộ mã nguồn."
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-8",
+          "text": "Sessions you can step away from and come back to.",
+          "start": 43.65,
+          "end": 46.39,
+          "subs": {
+            "vi": "Những phiên làm việc bạn có thể rời đi rồi quay lại."
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-9",
+          "text": "If it hits a wall, it tells you what it tried and where it got stuck.",
+          "start": 46.86,
+          "end": 50.71,
+          "subs": {
+            "vi": "Nếu bế tắc, nó cho bạn biết đã thử gì và kẹt ở đâu."
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-10",
+          "text": "And it doesn't stop at code.",
+          "start": 51.19,
+          "end": 53.04,
+          "subs": {
+            "vi": "Và nó không chỉ dừng ở code."
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-11",
+          "text": "Give Fable 5.1 an open question, and it comes back with something polished, ready for you to review.",
+          "start": 53.51,
+          "end": 60.41,
+          "subs": {
+            "vi": "Đưa cho Fable 5.1 một câu hỏi mở, nó trả về một thứ được trau chuốt, sẵn sàng để bạn xem lại."
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-12",
+          "text": "The research, the spreadsheet, the memo, the deck, all with the numbers and sources laid out so that you can check them.",
+          "start": 60.89,
+          "end": 67.66,
+          "subs": {
+            "vi": "Bản nghiên cứu, bảng tính, ghi nhớ, bộ slide, tất cả đều trình bày rõ số liệu và nguồn để bạn kiểm tra."
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-13",
+          "text": "And this model is great at science.",
+          "start": 68.14,
+          "end": 70.37,
+          "subs": {
+            "vi": "Mô hình này còn rất giỏi về khoa học."
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-14",
+          "text": "Give it a hard problem, and it works with you by reading the literature, proposing a hypothesis, and designing an experiment so that your research happens faster.",
+          "start": 70.85,
+          "end": 80.77,
+          "subs": {
+            "vi": "Đưa nó một bài toán khó, nó cùng bạn đọc tài liệu, đề xuất giả thuyết và thiết kế thí nghiệm để nghiên cứu tiến nhanh hơn."
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-15",
+          "text": "Fable 5.1 is out today, available everywhere.",
+          "start": 81.24,
+          "end": 85.12,
+          "subs": {
+            "vi": "Fable 5.1 ra mắt hôm nay, có ở khắp nơi."
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-16",
+          "text": "Hand it something big and see what it brings back.",
+          "start": 85.59,
+          "end": 88.52,
+          "subs": {
+            "vi": "Hãy giao cho nó việc lớn và xem nó mang về gì."
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-17",
+          "text": "We think it's the best model we've made for complex work, and it's ready for yours.",
+          "start": 89.0,
+          "end": 93.85,
+          "subs": {
+            "vi": "Chúng tôi cho rằng đây là mô hình tốt nhất mình từng làm cho công việc phức tạp, và nó sẵn sàng cho việc của bạn."
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-18",
+          "text": "Let's review the question.",
+          "start": 94.33,
+          "end": 96.16,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-19",
+          "text": "What is Fable 5.1?",
+          "start": 96.63,
+          "end": 98.7,
+          "subs": {
+            "vi": "Fable 5.1 là gì?"
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-20",
+          "text": "It is the latest upgrade to the company's most capable model class.",
+          "start": 100.74,
+          "end": 104.95,
+          "subs": {
+            "vi": "Là bản nâng cấp mới nhất của dòng mô hình mạnh nhất của công ty."
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-21",
+          "text": "Why does a small mistake matter in multi-step work?",
+          "start": 105.42,
+          "end": 108.69,
+          "subs": {
+            "vi": "Vì sao một lỗi nhỏ lại quan trọng trong công việc nhiều bước?"
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-22",
+          "text": "A mistake in step 2 can mess things up in step 40.",
+          "start": 110.73,
+          "end": 114.33,
+          "subs": {
+            "vi": "Một lỗi ở bước 2 có thể làm hỏng mọi thứ ở bước 40."
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-23",
+          "text": "What does it do if it hits a wall?",
+          "start": 114.81,
+          "end": 116.81,
+          "subs": {
+            "vi": "Khi bế tắc thì nó làm gì?"
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-24",
+          "text": "It tells you what it tried and where it got stuck.",
+          "start": 118.84,
+          "end": 121.54,
+          "subs": {
+            "vi": "Nó cho bạn biết đã thử gì và kẹt ở đâu."
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-25",
+          "text": "What office work can it prepare?",
+          "start": 122.01,
+          "end": 124.06,
+          "subs": {
+            "vi": "Nó chuẩn bị được những việc văn phòng nào?"
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-26",
+          "text": "It can prepare research, spreadsheets, memos, and decks.",
+          "start": 126.09,
+          "end": 129.51,
+          "subs": {
+            "vi": "Nó làm được nghiên cứu, bảng tính, ghi nhớ và slide."
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-27",
+          "text": "How does it help with science?",
+          "start": 129.98,
+          "end": 131.84,
+          "subs": {
+            "vi": "Nó giúp gì cho khoa học?"
+          }
+        },
+        {
+          "id": "releasing-fable-5-1-28",
+          "text": "It reads the literature, proposes a hypothesis, and designs an experiment.",
+          "start": 133.87,
+          "end": 138.65,
+          "subs": {
+            "vi": "Nó đọc tài liệu, đề xuất giả thuyết và thiết kế thí nghiệm."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Tech talk practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "TOOLS LEARNING",
+      "vocab": [
+        {
+          "word": "release",
+          "meaning": "phát hành",
+          "ipa": "/rɪˈliːs/",
+          "example": "They release a new version today."
+        },
+        {
+          "word": "upgrade",
+          "meaning": "bản nâng cấp",
+          "ipa": "/ˈʌpɡreɪd/",
+          "example": "I need a software upgrade."
+        },
+        {
+          "word": "capable",
+          "meaning": "có năng lực",
+          "ipa": "/ˈkeɪpəbəl/",
+          "example": "She is a capable engineer."
+        },
+        {
+          "word": "take on",
+          "meaning": "đảm nhận",
+          "ipa": "/teɪk ɑːn/",
+          "example": "I can take on more work."
+        },
+        {
+          "word": "complex",
+          "meaning": "phức tạp",
+          "ipa": "/ˈkɑːmpleks/",
+          "example": "This is a complex system."
+        },
+        {
+          "word": "proof",
+          "meaning": "phép chứng minh",
+          "ipa": "/pruːf/",
+          "example": "The proof is very long."
+        },
+        {
+          "word": "contract",
+          "meaning": "hợp đồng",
+          "ipa": "/ˈkɑːntrækt/",
+          "example": "Please read the contract carefully."
+        },
+        {
+          "word": "cross-reference",
+          "meaning": "dẫn chiếu chéo",
+          "ipa": "/ˈkrɔːs ˌrefrəns/",
+          "example": "Check every cross-reference again."
+        },
+        {
+          "word": "mess up",
+          "meaning": "làm hỏng",
+          "ipa": "/mes ʌp/",
+          "example": "Don't mess up the data."
+        },
+        {
+          "word": "entire",
+          "meaning": "toàn bộ",
+          "ipa": "/ɪnˈtaɪər/",
+          "example": "We tested the entire system."
+        },
+        {
+          "word": "session",
+          "meaning": "phiên làm việc",
+          "ipa": "/ˈseʃən/",
+          "example": "The session lasts one hour."
+        },
+        {
+          "word": "stuck",
+          "meaning": "bị kẹt",
+          "ipa": "/stʌk/",
+          "example": "I am stuck on this."
+        },
+        {
+          "word": "polished",
+          "meaning": "trau chuốt",
+          "ipa": "/ˈpɑːlɪʃt/",
+          "example": "He sent a polished report."
+        },
+        {
+          "word": "spreadsheet",
+          "meaning": "bảng tính",
+          "ipa": "/ˈspredʃiːt/",
+          "example": "Open the spreadsheet file."
+        },
+        {
+          "word": "memo",
+          "meaning": "bản ghi nhớ",
+          "ipa": "/ˈmemoʊ/",
+          "example": "I wrote a short memo."
+        },
+        {
+          "word": "deck",
+          "meaning": "bộ slide",
+          "ipa": "/dek/",
+          "example": "The deck has ten slides."
+        },
+        {
+          "word": "literature",
+          "meaning": "tài liệu nghiên cứu",
+          "ipa": "/ˈlɪtərətʃər/",
+          "example": "I read the literature first."
+        },
+        {
+          "word": "hypothesis",
+          "meaning": "giả thuyết",
+          "ipa": "/haɪˈpɑːθəsɪs/",
+          "example": "The test supports our hypothesis."
+        },
+        {
+          "word": "experiment",
+          "meaning": "thí nghiệm",
+          "ipa": "/ɪkˈsperɪmənt/",
+          "example": "We ran an experiment today."
+        },
+        {
+          "word": "available",
+          "meaning": "có sẵn",
+          "ipa": "/əˈveɪləbəl/",
+          "example": "The app is available now."
+        },
+        {
+          "word": "the latest upgrade",
+          "meaning": "bản nâng cấp mới nhất",
+          "ipa": "/ðə ˈleɪtɪst ˈʌpɡreɪd/",
+          "example": "This is the latest upgrade to our software."
+        },
+        {
+          "word": "the whole way",
+          "meaning": "suốt cả chặng",
+          "ipa": "/ðə hoʊl weɪ/",
+          "example": "My wife supported me the whole way."
+        },
+        {
+          "word": "more than ever",
+          "meaning": "hơn bao giờ hết",
+          "ipa": "/mɔːr ðən ˈevər/",
+          "example": "I need English more than ever."
+        },
+        {
+          "word": "cut across",
+          "meaning": "trải khắp nhiều phần",
+          "ipa": "/kʌt əˈkrɔːs/",
+          "example": "This issue cuts across several teams."
+        },
+        {
+          "word": "step away from",
+          "meaning": "rời đi một lúc",
+          "ipa": "/step əˈweɪ frəm/",
+          "example": "I step away from my desk at noon."
+        },
+        {
+          "word": "come back to",
+          "meaning": "quay lại với",
+          "ipa": "/kʌm bæk tuː/",
+          "example": "Let's come back to this tomorrow."
+        },
+        {
+          "word": "hit a wall",
+          "meaning": "bế tắc",
+          "ipa": "/hɪt ə wɔːl/",
+          "example": "I hit a wall with this test."
+        },
+        {
+          "word": "get stuck",
+          "meaning": "bị kẹt",
+          "ipa": "/ɡet stʌk/",
+          "example": "Ask me if you get stuck."
+        },
+        {
+          "word": "come back with",
+          "meaning": "trả về, mang lại",
+          "ipa": "/kʌm bæk wɪð/",
+          "example": "He came back with a good idea."
+        },
+        {
+          "word": "ready for review",
+          "meaning": "sẵn sàng để xem lại",
+          "ipa": "/ˈredi fər rɪˈvjuː/",
+          "example": "My report is ready for review."
+        },
+        {
+          "word": "lay out",
+          "meaning": "trình bày rõ ràng",
+          "ipa": "/leɪ aʊt/",
+          "example": "Please lay out the main points."
+        },
+        {
+          "word": "so that",
+          "meaning": "để mà",
+          "ipa": "/soʊ ðæt/",
+          "example": "I take notes so that I remember."
+        },
+        {
+          "word": "be great at",
+          "meaning": "giỏi về",
+          "ipa": "/bi ɡreɪt æt/",
+          "example": "My colleague is great at problem solving."
+        },
+        {
+          "word": "bring back",
+          "meaning": "mang về",
+          "ipa": "/brɪŋ bæk/",
+          "example": "Try it and see what it brings back."
+        }
+      ]
+    },
+    {
+      "id": "ai-and-a-new-dna-pattern",
+      "kind": "static",
+      "title": "AI-and-a-New-DNA-Pattern",
+      "langId": "en",
+      "createdAt": 1798646428174,
+      "audioUrl": "lessons/voa/ai-and-a-new-dna-pattern.mp3",
+      "duration": 150.408,
+      "sentences": [
+        {
+          "id": "ai-and-a-new-dna-pattern-1",
+          "text": "Okay, what does this actually mean?",
+          "start": 0.0,
+          "end": 2.53,
+          "subs": {
+            "vi": "Được rồi, điều này thật ra có nghĩa là gì?"
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-2",
+          "text": "I read the whole announcement and did some digging so you don't have to.",
+          "start": 3.31,
+          "end": 7.52,
+          "subs": {
+            "vi": "Mình đã đọc hết thông báo và tìm hiểu kỹ để bạn khỏi phải làm."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-3",
+          "text": "First, a little bit of context.",
+          "start": 7.99,
+          "end": 10.28,
+          "subs": {
+            "vi": "Trước hết là một chút bối cảnh."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-4",
+          "text": "Anthropic has a team of scientists working in its own biology lab.",
+          "start": 10.76,
+          "end": 15.44,
+          "subs": {
+            "vi": "Anthropic có một nhóm nhà khoa học làm việc trong phòng thí nghiệm sinh học riêng."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-5",
+          "text": "The idea is to test a new way of doing biology using AI.",
+          "start": 15.92,
+          "end": 20.77,
+          "subs": {
+            "vi": "Ý tưởng là thử một cách làm sinh học mới bằng AI."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-6",
+          "text": "Claude reads the research, searches huge amounts of DNA for proteins that nobody really understands yet, and writes up the most promising ideas.",
+          "start": 21.25,
+          "end": 31.0,
+          "subs": {
+            "vi": "Claude đọc nghiên cứu, lục tìm lượng DNA khổng lồ để tìm những protein chưa ai thật sự hiểu, rồi viết lại các ý tưởng triển vọng nhất."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-7",
+          "text": "Then, the scientists review them and test the best ones in the lab.",
+          "start": 31.47,
+          "end": 35.8,
+          "subs": {
+            "vi": "Sau đó các nhà khoa học xem lại và thử những ý tưởng tốt nhất trong phòng thí nghiệm."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-8",
+          "text": "The team asks Claude to search through a massive database of DNA sequences for interesting new enzymes.",
+          "start": 36.28,
+          "end": 43.32,
+          "subs": {
+            "vi": "Nhóm yêu cầu Claude tìm enzyme mới thú vị trong một cơ sở dữ liệu trình tự DNA khổng lồ."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-9",
+          "text": "Over 21 hours, 950 Claude agents sorted through more than 200,000 enzymes.",
+          "start": 43.79,
+          "end": 50.76,
+          "subs": {
+            "vi": "Trong 21 giờ, 950 agent Claude đã lọc qua hơn 200.000 enzyme."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-10",
+          "text": "And then one of them found something.",
+          "start": 51.23,
+          "end": 53.25,
+          "subs": {
+            "vi": "Rồi một agent đã phát hiện ra một điều."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-11",
+          "text": "Translation here, it found a repeating pattern in the DNA that nobody had noticed before.",
+          "start": 53.73,
+          "end": 59.59,
+          "subs": {
+            "vi": "Nói dễ hiểu là nó tìm thấy một mẫu lặp lại trong DNA mà trước đó chưa ai để ý."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-12",
+          "text": "And when the team ran that same prompt in another Claude model, it reacted like this.",
+          "start": 60.07,
+          "end": 65.38,
+          "subs": {
+            "vi": "Và khi nhóm chạy đúng câu lệnh đó trên một mô hình Claude khác, nó phản ứng thế này."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-13",
+          "text": "Honestly, same.",
+          "start": 65.85,
+          "end": 67.3,
+          "subs": {
+            "vi": "Thật tình, mình cũng vậy."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-14",
+          "text": "And the reason that is so exciting is because this is kind of how CRISPR started.",
+          "start": 67.77,
+          "end": 72.82,
+          "subs": {
+            "vi": "Lý do điều này đáng phấn khích là vì CRISPR cũng bắt đầu gần giống như vậy."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-15",
+          "text": "You know, the tool scientists used to edit genes.",
+          "start": 73.3,
+          "end": 76.59,
+          "subs": {
+            "vi": "Bạn biết đấy, công cụ các nhà khoa học dùng để chỉnh sửa gen."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-16",
+          "text": "Before all of that, it was just a weird repeating pattern that someone had noticed in bacteria.",
+          "start": 77.06,
+          "end": 82.98,
+          "subs": {
+            "vi": "Trước tất cả những điều đó, nó chỉ là một mẫu lặp lại kỳ lạ mà ai đó để ý thấy ở vi khuẩn."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-17",
+          "text": "Now, nobody knows what this new one does yet.",
+          "start": 83.45,
+          "end": 86.43,
+          "subs": {
+            "vi": "Hiện chưa ai biết mẫu mới này làm gì."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-18",
+          "text": "It looks like CRISPR, but they don't know if it works anything like it.",
+          "start": 86.91,
+          "end": 90.83,
+          "subs": {
+            "vi": "Nó trông giống CRISPR, nhưng họ không biết nó có hoạt động tương tự không."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-19",
+          "text": "It's really early and they're still running experiments.",
+          "start": 91.3,
+          "end": 94.57,
+          "subs": {
+            "vi": "Còn rất sớm và họ vẫn đang làm thí nghiệm."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-20",
+          "text": "And this kind of research can take experts weeks or months.",
+          "start": 95.05,
+          "end": 98.7,
+          "subs": {
+            "vi": "Loại nghiên cứu này có thể khiến chuyên gia mất hàng tuần hoặc hàng tháng."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-21",
+          "text": "So if Claude can do the researching, scientists can spend their time picking the best ideas and testing them in the lab.",
+          "start": 99.18,
+          "end": 106.46,
+          "subs": {
+            "vi": "Vậy nếu Claude làm được phần tìm hiểu, nhà khoa học có thể dành thời gian chọn ý tưởng tốt nhất và thử chúng trong phòng thí nghiệm."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-22",
+          "text": "Let's review the question.",
+          "start": 106.93,
+          "end": 108.66,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-23",
+          "text": "What is the team trying to do?",
+          "start": 109.14,
+          "end": 111.02,
+          "subs": {
+            "vi": "Nhóm đang cố làm điều gì?"
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-24",
+          "text": "They are testing a new way of doing biology using AI.",
+          "start": 113.05,
+          "end": 116.56,
+          "subs": {
+            "vi": "Họ đang thử một cách làm sinh học mới bằng AI."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-25",
+          "text": "What does Claude do in this research?",
+          "start": 117.04,
+          "end": 119.18,
+          "subs": {
+            "vi": "Claude làm gì trong nghiên cứu này?"
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-26",
+          "text": "It reads the research, searches DNA, and writes up promising ideas.",
+          "start": 121.21,
+          "end": 125.25,
+          "subs": {
+            "vi": "Nó đọc nghiên cứu, tìm trong DNA và viết lại các ý tưởng triển vọng."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-27",
+          "text": "What did one of the agents find?",
+          "start": 125.73,
+          "end": 127.8,
+          "subs": {
+            "vi": "Một agent đã tìm thấy gì?"
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-28",
+          "text": "It found a repeating pattern in the DNA that nobody had noticed.",
+          "start": 129.83,
+          "end": 133.51,
+          "subs": {
+            "vi": "Nó tìm thấy một mẫu lặp lại trong DNA mà chưa ai để ý."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-29",
+          "text": "Why is this discovery exciting?",
+          "start": 133.99,
+          "end": 136.11,
+          "subs": {
+            "vi": "Vì sao phát hiện này đáng phấn khích?"
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-30",
+          "text": "CRISPR also started as a weird repeating pattern in bacteria.",
+          "start": 138.14,
+          "end": 142.08,
+          "subs": {
+            "vi": "CRISPR cũng bắt đầu từ một mẫu lặp lại kỳ lạ ở vi khuẩn."
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-31",
+          "text": "Do scientists know what the new pattern does?",
+          "start": 142.56,
+          "end": 145.23,
+          "subs": {
+            "vi": "Các nhà khoa học có biết mẫu mới làm gì không?"
+          }
+        },
+        {
+          "id": "ai-and-a-new-dna-pattern-32",
+          "text": "Not yet. They are still running experiments.",
+          "start": 147.26,
+          "end": 149.93,
+          "subs": {
+            "vi": "Chưa. Họ vẫn đang làm thí nghiệm."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Tech talk practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "TOOLS LEARNING",
+      "vocab": [
+        {
+          "word": "announcement",
+          "meaning": "thông báo",
+          "ipa": "/əˈnaʊnsmənt/",
+          "example": "I read the new announcement."
+        },
+        {
+          "word": "context",
+          "meaning": "bối cảnh",
+          "ipa": "/ˈkɑːntekst/",
+          "example": "I need more context, please."
+        },
+        {
+          "word": "biology",
+          "meaning": "sinh học",
+          "ipa": "/baɪˈɑːlədʒi/",
+          "example": "She studies biology at university."
+        },
+        {
+          "word": "protein",
+          "meaning": "protein, chất đạm",
+          "ipa": "/ˈproʊtiːn/",
+          "example": "Eggs have a lot of protein."
+        },
+        {
+          "word": "promising",
+          "meaning": "triển vọng",
+          "ipa": "/ˈprɑːmɪsɪŋ/",
+          "example": "That is a promising idea."
+        },
+        {
+          "word": "massive",
+          "meaning": "khổng lồ",
+          "ipa": "/ˈmæsɪv/",
+          "example": "We have a massive file."
+        },
+        {
+          "word": "database",
+          "meaning": "cơ sở dữ liệu",
+          "ipa": "/ˈdeɪtəbeɪs/",
+          "example": "Search the database for errors."
+        },
+        {
+          "word": "sequence",
+          "meaning": "trình tự",
+          "ipa": "/ˈsiːkwəns/",
+          "example": "Check the test sequence again."
+        },
+        {
+          "word": "enzyme",
+          "meaning": "enzyme",
+          "ipa": "/ˈenzaɪm/",
+          "example": "This enzyme breaks down fat."
+        },
+        {
+          "word": "pattern",
+          "meaning": "mẫu, quy luật",
+          "ipa": "/ˈpætərn/",
+          "example": "I see a clear pattern."
+        },
+        {
+          "word": "notice",
+          "meaning": "để ý",
+          "ipa": "/ˈnoʊtɪs/",
+          "example": "Did you notice this problem?"
+        },
+        {
+          "word": "gene",
+          "meaning": "gen",
+          "ipa": "/dʒiːn/",
+          "example": "This gene controls eye color."
+        },
+        {
+          "word": "edit",
+          "meaning": "chỉnh sửa",
+          "ipa": "/ˈedɪt/",
+          "example": "Please edit this report."
+        },
+        {
+          "word": "bacteria",
+          "meaning": "vi khuẩn",
+          "ipa": "/bækˈtɪriə/",
+          "example": "Bacteria can grow very fast."
+        },
+        {
+          "word": "experiment",
+          "meaning": "thí nghiệm",
+          "ipa": "/ɪkˈsperɪmənt/",
+          "example": "We ran an experiment today."
+        },
+        {
+          "word": "research",
+          "meaning": "nghiên cứu",
+          "ipa": "/ˈriːsɜːrtʃ/",
+          "example": "My research takes a month."
+        },
+        {
+          "word": "review",
+          "meaning": "xem lại, đánh giá",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Please review my test results."
+        },
+        {
+          "word": "agent",
+          "meaning": "tác nhân AI",
+          "ipa": "/ˈeɪdʒənt/",
+          "example": "One agent checks the logs."
+        },
+        {
+          "word": "weird",
+          "meaning": "kỳ lạ",
+          "ipa": "/wɪrd/",
+          "example": "I heard a weird noise."
+        },
+        {
+          "word": "expert",
+          "meaning": "chuyên gia",
+          "ipa": "/ˈekspɜːrt/",
+          "example": "Ask an expert for advice."
+        },
+        {
+          "word": "do some digging",
+          "meaning": "tìm hiểu kỹ",
+          "ipa": "/duː sʌm ˈdɪɡɪŋ/",
+          "example": "I did some digging before the meeting."
+        },
+        {
+          "word": "a little bit of context",
+          "meaning": "một chút bối cảnh",
+          "ipa": "/ə ˈlɪtəl bɪt əv ˈkɑːntekst/",
+          "example": "Here is a little bit of context."
+        },
+        {
+          "word": "a new way of doing",
+          "meaning": "một cách làm mới",
+          "ipa": "/ə nuː weɪ əv ˈduːɪŋ/",
+          "example": "We need a new way of doing tests."
+        },
+        {
+          "word": "search through",
+          "meaning": "lục tìm trong",
+          "ipa": "/sɜːrtʃ θruː/",
+          "example": "I searched through the old reports."
+        },
+        {
+          "word": "write up",
+          "meaning": "viết thành báo cáo",
+          "ipa": "/raɪt ʌp/",
+          "example": "Please write up your findings."
+        },
+        {
+          "word": "sort through",
+          "meaning": "lọc qua",
+          "ipa": "/sɔːrt θruː/",
+          "example": "I sorted through many error logs."
+        },
+        {
+          "word": "a repeating pattern",
+          "meaning": "mẫu lặp lại",
+          "ipa": "/ə rɪˈpiːtɪŋ ˈpætərn/",
+          "example": "I found a repeating pattern today."
+        },
+        {
+          "word": "it's really early",
+          "meaning": "còn quá sớm",
+          "ipa": "/ɪts ˈriːəli ˈɜːrli/",
+          "example": "It's really early, so let's wait."
+        },
+        {
+          "word": "spend time doing",
+          "meaning": "dành thời gian làm",
+          "ipa": "/spend taɪm ˈduːɪŋ/",
+          "example": "I spend time practicing English daily."
+        }
+      ]
     }
   ]
 }
