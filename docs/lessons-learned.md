@@ -720,3 +720,11 @@ Cách làm và các bẫy gặp phải:
 **Nguyên nhân:** các thanh tự ẩn sau 2,5 s khi đang phát, nhưng shadow dừng sau mỗi câu: `playing` đổi liên tục nên `hideAfter` đổi giữa 2,5 s và 5 s, và mỗi lần đổi effect hiện thanh lại.
 
 **Cách sửa:** `hideAfter` dùng 2,5 s khi `shadow` bật (như xem phim), nên giá trị không đổi theo các lần dừng. Thanh đếm shadow và hàng tua nằm trong thanh dưới nên ẩn cùng. Hiện lại bằng chạm hai lần (cơ chế có sẵn). Đã kiểm tra trên bản build: 14 lần lấy mẫu trong 21 s với nhiều lần chờ shadow, cả hai thanh luôn ở trạng thái `faded`.
+
+## 2026-12-30 — Nghe thường, xoay ngang điện thoại: chữ to nhỏ không đều
+
+**Hiện tượng (iPhone, ảnh người dùng gửi):** xoay ngang thì chữ của một số câu to hơn hẳn các câu khác (cả tiếng Anh lẫn dòng dịch cỡ cố định 14px, nên không thể do CSS).
+
+**Nguyên nhân:** Safari iOS tự phóng chữ khi xoay ngang (`text-size-adjust` mặc định "auto"), và phóng từng khối một cách khác nhau theo lượng chữ trong khối. Trang chưa đặt `text-size-adjust`.
+
+**Cách sửa:** `html { -webkit-text-size-adjust: 100%; text-size-adjust: 100% }` để mọi câu có cỡ chữ bình thường. Theo đề xuất của người dùng: khi điện thoại xoay ngang (chiều cao ≤ 520px), câu đang phát to hơn (EN 1,3em, dòng dịch 18px), câu chưa đọc và câu đã đọc xong giữ cỡ thường. Chưa thử trên iPhone thật: máy này chỉ mô phỏng được bố cục, không mô phỏng được việc tự phóng chữ của iOS.
