@@ -23,17 +23,18 @@ export function Vocab({ lesson, onBack, onListen, onDictate, onRead }: { lesson:
     saveFavorites(next)
   }
   // The speaker beside a word reads it aloud with the device voice (tap again to stop).
-  const [speaking, setSpeaking] = useState<number | null>(null)
+  const [speaking, setSpeaking] = useState<string | null>(null)
   const canSpeak = ttsSupported()
   const tts = getLanguage(lesson.langId).tts
-  const say = (i: number, word: string) => {
-    if (speaking === i) {
+  /** `key` names what is read ("w3" = word 3, "e3" = its example), to show which button is on. */
+  const say = (key: string, text: string) => {
+    if (speaking === key) {
       stopSpeaking()
       setSpeaking(null)
       return
     }
-    setSpeaking(i)
-    if (!speak(word, tts, 1, () => setSpeaking((now) => (now === i ? null : now)))) setSpeaking(null)
+    setSpeaking(key)
+    if (!speak(text, tts, 1, () => setSpeaking((now) => (now === key ? null : now)))) setSpeaking(null)
   }
   useEffect(() => stopSpeaking, []) // leaving the screen stops the voice
   const end = useRef<HTMLDivElement>(null)
@@ -100,7 +101,7 @@ export function Vocab({ lesson, onBack, onListen, onDictate, onRead }: { lesson:
                   </button>
                   {v.word}
                   {canSpeak && (
-                    <button className="fav-mini words-say" aria-pressed={speaking === i} aria-label={m.words.say(v.word)} title={m.words.say(v.word)} onClick={() => say(i, v.word)}>
+                    <button className="fav-mini words-say" aria-pressed={speaking === `w${i}`} aria-label={m.words.say(v.word)} title={m.words.say(v.word)} onClick={() => say(`w${i}`, v.word)}>
                       <SpeakerIcon size={18} />
                     </button>
                   )}
@@ -109,7 +110,16 @@ export function Vocab({ lesson, onBack, onListen, onDictate, onRead }: { lesson:
               </dt>
               <dd>
                 {v.meaning}
-                {v.example && <span className="example">{v.example}</span>}
+                {v.example && (
+                  <span className="example">
+                    {canSpeak && (
+                      <button className="fav-mini words-say" aria-pressed={speaking === `e${i}`} aria-label={m.vocab.sayExample(v.example)} title={m.vocab.sayExample(v.example)} onClick={() => say(`e${i}`, v.example ?? '')}>
+                        <SpeakerIcon size={16} />
+                      </button>
+                    )}
+                    {v.example}
+                  </span>
+                )}
               </dd>
             </div>
           ))}

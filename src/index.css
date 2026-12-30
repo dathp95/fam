@@ -222,6 +222,7 @@ body:has(.practice) { overflow: hidden; overscroll-behavior: none; }
 .card.vocab dt .ipa { display: block; font-weight: 400; font-size: 14px; color: var(--muted); }
 .card.vocab dd { flex: 1 1 0; min-width: 0; margin: 0; color: var(--ink); text-align: right; }
 .card.vocab dd .example { display: block; font-size: 14px; font-style: italic; color: var(--muted); }
+.card.vocab dd .example .fav-mini { vertical-align: middle; width: 22px; height: 22px; margin-right: 2px; font-style: normal; }
 
 /* Menu tab: the folder list */
 .stack.tight { gap: 6px; }

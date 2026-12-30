@@ -167,6 +167,7 @@ const vi = {
     ofLesson: (title: string) => `Từ vựng của ${title}`,
     back: 'Về danh sách',
     listen: 'Nghe',
+    sayExample: (example: string) => `Nghe câu ví dụ: ${example}`,
   },
   streak: {
     home: 'Về trang chủ',
@@ -563,6 +564,7 @@ const en: typeof vi = {
     ofLesson: (title: string) => `Vocabulary of ${title}`,
     back: 'Back to the list',
     listen: 'Listen',
+    sayExample: (example: string) => `Hear the example: ${example}`,
   },
   streak: {
     home: 'Back to the home page',
