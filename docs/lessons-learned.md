@@ -745,3 +745,8 @@ Cách làm và các bẫy gặp phải:
 
 - **Xem phim dùng cỡ "Aa":** màn xem phim có nút "Aa" riêng (cùng giá trị `textSize`). Phần tự co chữ cho vừa màn hình (`--cinema-scale`) giờ bắt đầu từ cỡ đã chọn rồi giảm dần tới khi vừa, nên câu dài không bao giờ tràn. Kiểm tra 844×390: EN 25,4 / 29,2 / 33,0px theo ba mức, không tràn.
 - **Xoay ngang giữ mức tối đa "lớn":** danh sách câu đổi biến `--ts-pick` (lựa chọn của người học) thành `--ts`; điện thoại xoay ngang (chiều cao ≤ 520px) bị chặn ở 1,15 bằng `min()`. Đo: ngang, mức "rất lớn" ra 25,4px (bằng "lớn"); dọc vẫn 28,7px. Lựa chọn lưu không đổi, xoay dọc lại là có mức rất lớn.
+
+## 2026-12-30 — Màn "Từ vựng" của bài: thêm loa đọc từ
+
+- **Làm:** mỗi từ có nút loa ngay sau chữ (cùng kiểu với tab Từ vựng), đọc bằng giọng của máy (`speak`, ngôn ngữ theo `langId` của bài: en-US, bài tiếng Trung zh-CN). Bấm lại khi đang đọc thì dừng; đổi từ khác thì từ cũ dừng; rời màn hình cũng dừng. Máy không có giọng đọc thì không hiện nút.
+- **Kiểm tra:** bản build 360px: 24 từ có 24 nút loa; bấm nút đầu thì `aria-pressed` true và `speechSynthesis.speaking` true; ảnh chụp thẳng hàng. Chưa nghe tiếng thật (trình duyệt không đầu), chưa thử iPhone.

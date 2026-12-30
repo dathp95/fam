@@ -3,7 +3,9 @@ import { useLang } from '../hooks/useLang.ts'
 import type { MediaLesson, StaticLesson } from '../lib/types.ts'
 import { loadVocabRead, saveVocabRead, withVocabRead } from '../lib/vocabRead.ts'
 import { loadFavorites, saveFavorites, toggleWord, type Favorites } from '../lib/favorites.ts'
-import { BackIcon, FavoriteIcon, HeadphonesIcon, PencilIcon } from './icons.tsx'
+import { getLanguage } from '../lib/languages.ts'
+import { speak, stopSpeaking, ttsSupported } from '../lib/tts.ts'
+import { BackIcon, FavoriteIcon, HeadphonesIcon, PencilIcon, SpeakerIcon } from './icons.tsx'
 
 /**
  * The vocabulary of a lesson on a screen of its own, to look through before listening. The headphones
@@ -20,6 +22,20 @@ export function Vocab({ lesson, onBack, onListen, onDictate, onRead }: { lesson:
     setFavorites(next)
     saveFavorites(next)
   }
+  // The speaker beside a word reads it aloud with the device voice (tap again to stop).
+  const [speaking, setSpeaking] = useState<number | null>(null)
+  const canSpeak = ttsSupported()
+  const tts = getLanguage(lesson.langId).tts
+  const say = (i: number, word: string) => {
+    if (speaking === i) {
+      stopSpeaking()
+      setSpeaking(null)
+      return
+    }
+    setSpeaking(i)
+    if (!speak(word, tts, 1, () => setSpeaking((now) => (now === i ? null : now)))) setSpeaking(null)
+  }
+  useEffect(() => stopSpeaking, []) // leaving the screen stops the voice
   const end = useRef<HTMLDivElement>(null)
   const onReadRef = useRef(onRead)
   useEffect(() => {
@@ -83,6 +99,11 @@ export function Vocab({ lesson, onBack, onListen, onDictate, onRead }: { lesson:
                     <FavoriteIcon size={18} filled={favorites.words.includes(v.word.trim().toLowerCase())} />
                   </button>
                   {v.word}
+                  {canSpeak && (
+                    <button className="fav-mini words-say" aria-pressed={speaking === i} aria-label={m.words.say(v.word)} title={m.words.say(v.word)} onClick={() => say(i, v.word)}>
+                      <SpeakerIcon size={18} />
+                    </button>
+                  )}
                 </span>
                 {v.ipa && <span className="ipa">{v.ipa}</span>}
               </dt>
