@@ -851,13 +851,14 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
   useLayoutEffect(() => {
     const el = textRef.current
     if (!el) return
-    let scale = 1
-    el.style.setProperty('--cinema-scale', '1')
+    // Starts at the learner's text size (Aa) and shrinks until the text fits: a long sentence never overflows.
+    let scale: number = TEXT_SIZES[prefs.textSize]
+    el.style.setProperty('--cinema-scale', String(scale))
     while (el.scrollHeight > el.clientHeight + 1 && scale > 0.4) {
       scale = Math.round((scale - 0.05) * 100) / 100
       el.style.setProperty('--cinema-scale', String(scale))
     }
-  }, [cinema, cinemaIdx, showEn, showVi, viewport, current.lesson, special, step])
+  }, [cinema, cinemaIdx, showEn, showVi, viewport, current.lesson, special, step, prefs.textSize])
   const cinemaSub = stepView ? (subLang ?? subLangs[0] ?? null) : subLang
   const cinemaSentence = cinemaIdx >= 0 ? sentences[cinemaIdx] : undefined
   // Chinese lessons: the sentence text is Hanzi, and a sentence may carry its Pinyin (the 拼 switch).
@@ -1025,6 +1026,15 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
                 </button>
               )
             })}
+            <button
+              className="btn chip"
+              aria-pressed={prefs.textSize > 0}
+              aria-label={t.listen.textSize(t.listen.textSizeNames[prefs.textSize])}
+              title={t.listen.textSize(t.listen.textSizeNames[prefs.textSize])}
+              onClick={() => updatePrefs({ textSize: (prefs.textSize + 1) % TEXT_SIZES.length })}
+            >
+              Aa
+            </button>
             {(['F', 'A', 'M'] as const).map((kind) => (
               <button
                 key={kind}
