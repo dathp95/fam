@@ -169,6 +169,8 @@ const vi = {
     listen: 'Nghe',
     sayExample: (example: string) => `Nghe câu ví dụ: ${example}`,
     slowHint: 'Giữ lâu hoặc Shift + bấm: đọc chậm',
+    readAll: 'Đọc cả danh sách',
+    readStop: 'Dừng đọc',
   },
   streak: {
     home: 'Về trang chủ',
@@ -567,6 +569,8 @@ const en: typeof vi = {
     listen: 'Listen',
     sayExample: (example: string) => `Hear the example: ${example}`,
     slowHint: 'Press and hold, or Shift + click: read slowly',
+    readAll: 'Read the whole list',
+    readStop: 'Stop reading',
   },
   streak: {
     home: 'Back to the home page',

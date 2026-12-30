@@ -26,8 +26,45 @@ export function Vocab({ lesson, onBack, onListen, onDictate, onRead }: { lesson:
   const [speaking, setSpeaking] = useState<string | null>(null)
   const canSpeak = ttsSupported()
   const tts = getLanguage(lesson.langId).tts
+  // "Read the whole list": the words one after the other. Each run has a number; a stale run (stopped, or the screen left) does nothing.
+  const [readingAll, setReadingAll] = useState(false)
+  const run = useRef(0)
+  const rowsRef = useRef<HTMLDListElement>(null)
+  const endQueue = () => {
+    run.current++
+    setReadingAll(false)
+  }
+  const stopAll = () => {
+    endQueue()
+    stopSpeaking()
+    setSpeaking(null)
+  }
+  const readAll = () => {
+    if (readingAll) {
+      stopAll()
+      return
+    }
+    const mine = ++run.current
+    setReadingAll(true)
+    const step = (i: number) => {
+      if (mine !== run.current) return
+      if (i >= vocab.length) {
+        setReadingAll(false)
+        setSpeaking(null)
+        return
+      }
+      setSpeaking(`w${i}`)
+      rowsRef.current?.children[i]?.scrollIntoView({ block: 'center', behavior: 'smooth' })
+      const started = speak(vocab[i].word, tts, 1, () => {
+        if (mine === run.current) window.setTimeout(() => step(i + 1), 400)
+      })
+      if (!started) stopAll()
+    }
+    step(0)
+  }
   /** `key` names what is read ("w3" = word 3, "e3" = its example), to show which button is on. */
   const say = (key: string, text: string, rate = 1) => {
+    endQueue() // a tap on one speaker ends "read the whole list"
     if (speaking === key && rate === 1) {
       stopSpeaking()
       setSpeaking(null)
@@ -36,7 +73,13 @@ export function Vocab({ lesson, onBack, onListen, onDictate, onRead }: { lesson:
     setSpeaking(key)
     if (!speak(text, tts, rate, () => setSpeaking((now) => (now === key ? null : now)))) setSpeaking(null)
   }
-  useEffect(() => stopSpeaking, []) // leaving the screen stops the voice
+  useEffect(
+    () => () => {
+      run.current++ // a pending step of the list must not go on
+      stopSpeaking() // leaving the screen stops the voice
+    },
+    [],
+  )
   const end = useRef<HTMLDivElement>(null)
   const onReadRef = useRef(onRead)
   useEffect(() => {
@@ -84,10 +127,16 @@ export function Vocab({ lesson, onBack, onListen, onDictate, onRead }: { lesson:
         </button>
       </div>
       {vocab.length === 0 && <p className="muted">{m.vocab.none}</p>}
+      {canSpeak && vocab.length > 0 && (
+        <button className="btn read-all" aria-pressed={readingAll} onClick={readAll}>
+          <SpeakerIcon size={18} />
+          {readingAll ? m.vocab.readStop : m.vocab.readAll}
+        </button>
+      )}
       <section className="card vocab" aria-label={m.vocab.ofLesson(lesson.title)}>
-        <dl>
+        <dl ref={rowsRef}>
           {vocab.map((v, i) => (
-            <div key={i}>
+            <div key={i} className={readingAll && speaking === `w${i}` ? 'reading' : undefined}>
               <dt>
                 <span className="vocab-wordrow">
                   <button

@@ -750,3 +750,12 @@ Cách làm và các bẫy gặp phải:
 
 - **Làm:** mỗi từ có nút loa ngay sau chữ (cùng kiểu với tab Từ vựng), đọc bằng giọng của máy (`speak`, ngôn ngữ theo `langId` của bài: en-US, bài tiếng Trung zh-CN). Bấm lại khi đang đọc thì dừng; đổi từ khác thì từ cũ dừng; rời màn hình cũng dừng. Máy không có giọng đọc thì không hiện nút.
 - **Kiểm tra:** bản build 360px: 24 từ có 24 nút loa; bấm nút đầu thì `aria-pressed` true và `speechSynthesis.speaking` true; ảnh chụp thẳng hàng. Chưa nghe tiếng thật (trình duyệt không đầu), chưa thử iPhone.
+
+## 2026-12-30 — Màn Từ vựng: loa câu ví dụ, đọc chậm, đọc cả danh sách
+
+Kiểm tra bằng Chrome mô phỏng điện thoại (390×800) với `speechSynthesis` giả (mỗi câu "nói" 150 ms, `cancel` bắn `onerror` như trình duyệt thật), nên đã thử được thứ tự, dừng, chuyển nút; chưa nghe tiếng thật, chưa thử iPhone.
+
+1. **Loa câu ví dụ:** mỗi câu ví dụ có loa nhỏ trước chữ. 24 từ → 24 loa từ + 24 loa ví dụ; bấm lần nữa thì dừng; bấm nút khác thì nút cũ tắt, nút mới sáng.
+2. **Đọc chậm:** giữ nút loa 450 ms (hoặc Shift + bấm) đọc với 0,7 lần tốc độ (rate 0,67 trong thực tế). Đo: bấm thường 0,95; giữ ra đúng một lần đọc chậm (lần click sau khi thả bị bỏ qua); Shift + bấm 0,67; đang đọc thường mà giữ thì đọc lại chậm (không bị tắt); kéo ngón ra ngoài nút thì hủy; menu chuột phải/giữ lâu của trình duyệt bị chặn.
+3. **Đọc cả danh sách:** nút "Đọc cả danh sách / Dừng đọc" phía trên danh sách; đọc lần lượt từng từ (nghỉ 0,4 s), hàng đang đọc nổi nền xanh và cuộn vào giữa. Mỗi lượt đọc có số riêng (`run`) nên lượt cũ bị dừng/đã rời màn hình không đọc tiếp. Đo: đọc đủ 24 từ đúng thứ tự rồi nút tự trở lại; dừng giữa chừng không đọc thêm; bấm một loa lẻ khi đang đọc cả danh sách thì danh sách dừng, chỉ đọc từ vừa bấm; rời màn hình giữa chừng thì không có thêm câu nào và `speaking` = false.
+- Bài học khi viết: `speak()` gọi `cancel()` làm câu trước bắn `onend/onerror`; nếu không kiểm tra số lượt thì hàng đợi tự chạy tiếp ngoài ý muốn.

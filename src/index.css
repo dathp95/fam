@@ -218,6 +218,9 @@ body:has(.practice) { overflow: hidden; overscroll-behavior: none; }
 .card.vocab dl { margin: 0; display: flex; flex-direction: column; }
 .card.vocab dl > div { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; border-bottom: 1px solid var(--line); }
 .card.vocab dl > div:last-child { border-bottom: 0; }
+.card.vocab dl > div.reading { background: var(--ok-bg); margin: 0 -10px; padding-left: 10px; padding-right: 10px; border-radius: 8px; }
+.btn.read-all { align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; }
+.btn.read-all[aria-pressed='true'] { background: var(--ok-bg); border-color: var(--ok); color: var(--ok); }
 .card.vocab dt { flex: 0 0 auto; max-width: 66%; font-weight: 700; } /* a phrase stays on one line (it only wraps when wider than two thirds) */
 .card.vocab dt .ipa { display: block; font-weight: 400; font-size: 14px; color: var(--muted); }
 .card.vocab dd { flex: 1 1 0; min-width: 0; margin: 0; color: var(--ink); text-align: right; }
