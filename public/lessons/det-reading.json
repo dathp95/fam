@@ -12549,6 +12549,1150 @@
           "example": "We need more detergent."
         }
       ]
+    },
+    {
+      "id": "dressing-for-success-across-cultures",
+      "kind": "static",
+      "title": "Dressing-for-Success-Across-Cultures",
+      "langId": "en",
+      "createdAt": 1798614121612,
+      "audioUrl": "lessons/voa/dressing-for-success-across-cultures.mp3",
+      "duration": 262.656,
+      "sentences": [
+        {
+          "id": "dressing-for-success-across-cultures-1",
+          "text": "On a sunny day, it's common to see people wearing various types of clothing.",
+          "start": 0.0,
+          "end": 4.71,
+          "subs": {
+            "vi": "Vào ngày nắng, thường thấy mọi người mặc đủ loại trang phục."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-2",
+          "text": "Some might dress casually, while others prefer something more formal.",
+          "start": 5.18,
+          "end": 9.42,
+          "subs": {
+            "vi": "Có người ăn mặc thoải mái, trong khi người khác thích trang trọng hơn."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-3",
+          "text": "It's fascinating to observe how fashion differs between cultures.",
+          "start": 9.89,
+          "end": 14.26,
+          "subs": {
+            "vi": "Thật thú vị khi quan sát thời trang khác nhau thế nào giữa các nền văn hóa."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-4",
+          "text": "If you're going to an interview, you must have the right attire, or you could fail to make a good impression.",
+          "start": 14.74,
+          "end": 20.84,
+          "subs": {
+            "vi": "Nếu đi phỏng vấn, bạn phải mặc phù hợp, nếu không có thể không tạo được ấn tượng tốt."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-5",
+          "text": "And maybe, if you're lucky, you'll land the job and experience the real world of work.",
+          "start": 21.32,
+          "end": 27.03,
+          "subs": {
+            "vi": "Và nếu may mắn, có thể bạn sẽ nhận được việc và trải nghiệm môi trường làm việc thực tế."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-6",
+          "text": "Let's review the question.",
+          "start": 27.51,
+          "end": 29.24,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-7",
+          "text": "What do you usually wear to work?",
+          "start": 29.72,
+          "end": 31.64,
+          "subs": {
+            "vi": "Bạn thường mặc gì đi làm?"
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-8",
+          "text": "I usually dress casually, such as a shirt and dark trousers.",
+          "start": 33.68,
+          "end": 37.33,
+          "subs": {
+            "vi": "Tôi thường mặc thoải mái, ví dụ áo sơ mi và quần tối màu."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-9",
+          "text": "It's comfortable, but it still looks neat.",
+          "start": 39.06,
+          "end": 41.46,
+          "subs": {
+            "vi": "Vừa dễ chịu mà vẫn gọn gàng."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-10",
+          "text": "When I have an important meeting, I choose something more formal.",
+          "start": 43.18,
+          "end": 46.79,
+          "subs": {
+            "vi": "Khi có cuộc họp quan trọng, tôi chọn đồ trang trọng hơn."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-11",
+          "text": "Do you like buying new clothes?",
+          "start": 47.26,
+          "end": 49.19,
+          "subs": {
+            "vi": "Bạn có thích mua quần áo mới không?"
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-12",
+          "text": "Not really, I only buy them when I need to.",
+          "start": 51.23,
+          "end": 53.97,
+          "subs": {
+            "vi": "Không hẳn, tôi chỉ mua khi cần."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-13",
+          "text": "I prefer simple clothes that are easy to match.",
+          "start": 55.69,
+          "end": 58.84,
+          "subs": {
+            "vi": "Tôi thích đồ đơn giản, dễ phối."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-14",
+          "text": "Every now and then, I buy a nice shirt for a special occasion.",
+          "start": 60.56,
+          "end": 64.17,
+          "subs": {
+            "vi": "Thỉnh thoảng tôi mua một chiếc sơ mi đẹp cho dịp đặc biệt."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-15",
+          "text": "Do you think first impressions are important in a job interview?",
+          "start": 64.64,
+          "end": 68.47,
+          "subs": {
+            "vi": "Bạn có nghĩ ấn tượng đầu tiên quan trọng khi phỏng vấn không?"
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-16",
+          "text": "Yes, I believe they matter a lot.",
+          "start": 70.5,
+          "end": 72.93,
+          "subs": {
+            "vi": "Có, tôi tin nó rất quan trọng."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-17",
+          "text": "This is mainly because interviewers have limited time, so they often judge candidates by what they notice first.",
+          "start": 74.65,
+          "end": 80.83,
+          "subs": {
+            "vi": "Chủ yếu vì người phỏng vấn có ít thời gian nên thường đánh giá qua điều họ thấy trước."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-18",
+          "text": "That early feeling can then affect how they listen to every answer afterwards.",
+          "start": 82.55,
+          "end": 86.71,
+          "subs": {
+            "vi": "Cảm nhận ban đầu đó ảnh hưởng đến cách họ nghe các câu trả lời sau."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-19",
+          "text": "For instance, imagine two people with similar skills.",
+          "start": 88.43,
+          "end": 91.77,
+          "subs": {
+            "vi": "Ví dụ, hãy hình dung hai người có kỹ năng tương đương."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-20",
+          "text": "The one who arrives on time and wears the right attire will probably seem more reliable than the one who turns up late in very casual clothes.",
+          "start": 93.5,
+          "end": 101.57,
+          "subs": {
+            "vi": "Người đến đúng giờ và mặc phù hợp có lẽ sẽ đáng tin hơn người đến muộn, ăn mặc xuề xòa."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-21",
+          "text": "So although skills count most in the long run, if you fail to make a good impression, you may never get the chance to show them.",
+          "start": 103.29,
+          "end": 109.87,
+          "subs": {
+            "vi": "Vì vậy dù về lâu dài kỹ năng là quan trọng nhất, nếu không tạo được ấn tượng tốt, bạn có thể không có cơ hội thể hiện chúng."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-22",
+          "text": "Why does the way people dress differ between cultures?",
+          "start": 110.35,
+          "end": 113.57,
+          "subs": {
+            "vi": "Vì sao cách ăn mặc khác nhau giữa các nền văn hóa?"
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-23",
+          "text": "I think one of the main reasons is the climate.",
+          "start": 115.61,
+          "end": 118.47,
+          "subs": {
+            "vi": "Tôi nghĩ một trong những lý do chính là khí hậu."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-24",
+          "text": "People naturally choose clothes that help them feel comfortable where they live.",
+          "start": 120.19,
+          "end": 124.32,
+          "subs": {
+            "vi": "Người ta tự nhiên chọn đồ giúp mình dễ chịu ở nơi đang sống."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-25",
+          "text": "Over time, these practical choices can become part of their traditions.",
+          "start": 126.05,
+          "end": 130.16,
+          "subs": {
+            "vi": "Theo thời gian, những lựa chọn thực tế đó có thể thành truyền thống."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-26",
+          "text": "For example, in hot countries, many people wear light and loose clothing, while in cold places, thick coats are essential.",
+          "start": 131.88,
+          "end": 138.44,
+          "subs": {
+            "vi": "Ví dụ, ở xứ nóng nhiều người mặc đồ nhẹ, rộng, còn ở xứ lạnh áo khoác dày là thiết yếu."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-27",
+          "text": "As a result, what looks normal in one place may seem unusual in another.",
+          "start": 140.16,
+          "end": 144.32,
+          "subs": {
+            "vi": "Do đó, điều bình thường ở nơi này có thể lạ ở nơi khác."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-28",
+          "text": "Should companies require employees to dress formally?",
+          "start": 144.79,
+          "end": 148.04,
+          "subs": {
+            "vi": "Công ty có nên yêu cầu nhân viên ăn mặc trang trọng không?"
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-29",
+          "text": "In my view, it depends on the type of job.",
+          "start": 150.08,
+          "end": 152.82,
+          "subs": {
+            "vi": "Theo tôi, còn tùy loại công việc."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-30",
+          "text": "Formal clothes are useful when employees meet customers, because they show respect and build trust.",
+          "start": 154.54,
+          "end": 160.28,
+          "subs": {
+            "vi": "Đồ trang trọng hữu ích khi gặp khách hàng, vì thể hiện sự tôn trọng và tạo niềm tin."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-31",
+          "text": "A bank clerk, for example, may look more professional in a suit or a neat uniform.",
+          "start": 162.01,
+          "end": 166.55,
+          "subs": {
+            "vi": "Chẳng hạn, nhân viên ngân hàng trông chuyên nghiệp hơn khi mặc vest hoặc đồng phục gọn gàng."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-32",
+          "text": "However, this is not so necessary for people who work with machines or computers all day.",
+          "start": 168.27,
+          "end": 173.46,
+          "subs": {
+            "vi": "Tuy nhiên, điều này không quá cần với người làm việc cả ngày với máy móc hay máy tính."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-33",
+          "text": "In their case, comfortable and safe clothing can help them work better.",
+          "start": 175.18,
+          "end": 178.98,
+          "subs": {
+            "vi": "Với họ, đồ thoải mái và an toàn giúp làm việc tốt hơn."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-34",
+          "text": "Therefore, I believe companies should set flexible rules instead of one dress code for everyone.",
+          "start": 180.71,
+          "end": 186.23,
+          "subs": {
+            "vi": "Vì vậy tôi tin công ty nên có quy định linh hoạt thay vì một kiểu cho tất cả."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-35",
+          "text": "Part 2: Describe a piece of clothing that is special to you.",
+          "start": 187.95,
+          "end": 191.49,
+          "subs": {
+            "vi": "Bài nói Part 2: Hãy miêu tả một món quần áo đặc biệt với bạn."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-36",
+          "text": "You should say what it is, when you got it, when you wear it, and why it is special.",
+          "start": 193.21,
+          "end": 197.25,
+          "subs": {
+            "vi": "Bạn nên nói đó là gì, có khi nào, mặc khi nào và vì sao đặc biệt."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-37",
+          "text": "Well, I'd like to talk about a white shirt that means a lot to me.",
+          "start": 198.97,
+          "end": 202.51,
+          "subs": {
+            "vi": "À, tôi muốn kể về một chiếc sơ mi trắng rất ý nghĩa với tôi."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-38",
+          "text": "My wife gave it to me as a gift before an important job interview.",
+          "start": 204.23,
+          "end": 208.22,
+          "subs": {
+            "vi": "Vợ tôi tặng nó trước một buổi phỏng vấn quan trọng."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-39",
+          "text": "At that time, I was really nervous because I wanted to land that job.",
+          "start": 209.94,
+          "end": 213.86,
+          "subs": {
+            "vi": "Lúc đó tôi rất hồi hộp vì muốn nhận được công việc ấy."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-40",
+          "text": "It's a simple shirt, but it looks neat and it's very comfortable.",
+          "start": 215.58,
+          "end": 218.97,
+          "subs": {
+            "vi": "Áo đơn giản nhưng gọn gàng và rất thoải mái."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-41",
+          "text": "When I put it on, I felt much more confident.",
+          "start": 220.7,
+          "end": 223.65,
+          "subs": {
+            "vi": "Khi mặc vào, tôi thấy tự tin hơn nhiều."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-42",
+          "text": "I think it helped me make a good impression on the interviewer.",
+          "start": 225.38,
+          "end": 228.55,
+          "subs": {
+            "vi": "Tôi nghĩ nó giúp tôi tạo ấn tượng tốt với người phỏng vấn."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-43",
+          "text": "These days, I usually dress casually, so I don't wear it very often.",
+          "start": 230.27,
+          "end": 234.17,
+          "subs": {
+            "vi": "Dạo này tôi thường mặc thoải mái nên không mặc nó thường xuyên."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-44",
+          "text": "However, every now and then, I wear it to important meetings or family events.",
+          "start": 235.89,
+          "end": 240.43,
+          "subs": {
+            "vi": "Tuy nhiên thỉnh thoảng tôi mặc nó đi họp quan trọng hoặc dịp gia đình."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-45",
+          "text": "I always take care of it and wash it carefully.",
+          "start": 242.16,
+          "end": 245.09,
+          "subs": {
+            "vi": "Tôi luôn giữ gìn và giặt nó cẩn thận."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-46",
+          "text": "The main reason it's special is that it reminds me of my first steps into the real world of work.",
+          "start": 246.81,
+          "end": 252.08,
+          "subs": {
+            "vi": "Lý do chính là nó gợi nhớ những bước đầu tiên của tôi vào môi trường làm việc."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-47",
+          "text": "On top of that, it shows that someone believed in me.",
+          "start": 253.8,
+          "end": 257.0,
+          "subs": {
+            "vi": "Hơn nữa, nó cho thấy có người đã tin ở tôi."
+          }
+        },
+        {
+          "id": "dressing-for-success-across-cultures-48",
+          "text": "So, that's why this shirt is still one of my favourite things.",
+          "start": 258.72,
+          "end": 262.18,
+          "subs": {
+            "vi": "Vì vậy, chiếc áo vẫn là một trong những món tôi quý nhất."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "sunny",
+          "meaning": "có nắng",
+          "ipa": "/ˈsʌni/",
+          "example": "It is a sunny morning."
+        },
+        {
+          "word": "common",
+          "meaning": "phổ biến",
+          "ipa": "/ˈkɑːmən/",
+          "example": "This name is very common."
+        },
+        {
+          "word": "various",
+          "meaning": "nhiều, đa dạng",
+          "ipa": "/ˈveriəs/",
+          "example": "We discussed various ideas."
+        },
+        {
+          "word": "variety",
+          "meaning": "sự đa dạng",
+          "ipa": "/vəˈraɪəti/",
+          "example": "I like the variety here."
+        },
+        {
+          "word": "clothing",
+          "meaning": "quần áo",
+          "ipa": "/ˈkloʊðɪŋ/",
+          "example": "This store sells clothing."
+        },
+        {
+          "word": "casually",
+          "meaning": "thoải mái, giản dị",
+          "ipa": "/ˈkæʒuəli/",
+          "example": "He dresses casually."
+        },
+        {
+          "word": "formal",
+          "meaning": "trang trọng",
+          "ipa": "/ˈfɔːrməl/",
+          "example": "Wear a formal shirt."
+        },
+        {
+          "word": "fascinating",
+          "meaning": "thú vị, cuốn hút",
+          "ipa": "/ˈfæsɪneɪtɪŋ/",
+          "example": "The story is fascinating."
+        },
+        {
+          "word": "observe",
+          "meaning": "quan sát",
+          "ipa": "/əbˈzɜːrv/",
+          "example": "We observe the birds."
+        },
+        {
+          "word": "differ",
+          "meaning": "khác nhau",
+          "ipa": "/ˈdɪfər/",
+          "example": "Opinions differ a lot."
+        },
+        {
+          "word": "culture",
+          "meaning": "văn hóa",
+          "ipa": "/ˈkʌltʃər/",
+          "example": "I respect other cultures."
+        },
+        {
+          "word": "interview",
+          "meaning": "phỏng vấn",
+          "ipa": "/ˈɪntərvjuː/",
+          "example": "I have an interview today."
+        },
+        {
+          "word": "attire",
+          "meaning": "trang phục",
+          "ipa": "/əˈtaɪər/",
+          "example": "Business attire is required."
+        },
+        {
+          "word": "fail",
+          "meaning": "không làm được",
+          "ipa": "/feɪl/",
+          "example": "Don't fail to call me."
+        },
+        {
+          "word": "impression",
+          "meaning": "ấn tượng",
+          "ipa": "/ɪmˈpreʃən/",
+          "example": "She made a great impression."
+        },
+        {
+          "word": "maybe",
+          "meaning": "có lẽ",
+          "ipa": "/ˈmeɪbi/",
+          "example": "Maybe it will rain."
+        },
+        {
+          "word": "land a job",
+          "meaning": "nhận được việc",
+          "ipa": "/lænd ə dʒɑːb/",
+          "example": "He hopes to land a job."
+        },
+        {
+          "word": "experience",
+          "meaning": "trải nghiệm",
+          "ipa": "/ɪkˈspɪriəns/",
+          "example": "Travel to experience new things."
+        },
+        {
+          "word": "outfit",
+          "meaning": "bộ trang phục",
+          "ipa": "/ˈaʊtfɪt/",
+          "example": "I love your outfit."
+        },
+        {
+          "word": "neat",
+          "meaning": "gọn gàng",
+          "ipa": "/niːt/",
+          "example": "Keep your desk neat."
+        }
+      ]
+    },
+    {
+      "id": "challenges-and-joys-of-the-hikers-morning-routine",
+      "kind": "static",
+      "title": "Challenges-and-Joys-of-the-Hikers-Morning-Routine",
+      "langId": "en",
+      "createdAt": 1798614284984,
+      "audioUrl": "lessons/voa/challenges-and-joys-of-the-hikers-morning-routine.mp3",
+      "duration": 261.312,
+      "sentences": [
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-1",
+          "text": "Every morning, the quiet of the forest was disrupted by the daily routine of the hikers.",
+          "start": 0.0,
+          "end": 5.33,
+          "subs": {
+            "vi": "Mỗi sáng, sự yên tĩnh của khu rừng bị phá vỡ bởi sinh hoạt thường ngày của những người đi bộ đường dài."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-2",
+          "text": "They would wake up at dawn, feeling horrible from the previous day's trek.",
+          "start": 5.81,
+          "end": 9.8,
+          "subs": {
+            "vi": "Họ thức dậy lúc bình minh, người mệt rã rời sau chặng đường hôm trước."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-3",
+          "text": "Immediately, they set off to continue their journey.",
+          "start": 10.27,
+          "end": 13.4,
+          "subs": {
+            "vi": "Họ lập tức lên đường để tiếp tục hành trình."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-4",
+          "text": "If they wanted to reach the next camp before dark, they had to leave then.",
+          "start": 13.87,
+          "end": 18.01,
+          "subs": {
+            "vi": "Nếu muốn đến trại kế tiếp trước khi trời tối, họ phải đi ngay lúc đó."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-5",
+          "text": "To keep their spirits up, they would sing songs and think about the hot meal they would order once back in civilization.",
+          "start": 18.48,
+          "end": 25.26,
+          "subs": {
+            "vi": "Để giữ tinh thần, họ thường hát và nghĩ đến bữa ăn nóng hổi sẽ gọi khi trở lại nơi có người sinh sống."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-6",
+          "text": "Life on the trail was tough but rewarding.",
+          "start": 25.73,
+          "end": 28.33,
+          "subs": {
+            "vi": "Cuộc sống trên đường mòn gian khổ nhưng đáng công."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-7",
+          "text": "Let's review the question.",
+          "start": 28.81,
+          "end": 30.59,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-8",
+          "text": "What is your daily routine in the morning?",
+          "start": 31.06,
+          "end": 33.35,
+          "subs": {
+            "vi": "Thói quen buổi sáng của bạn là gì?"
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-9",
+          "text": "I usually wake up early, around five o'clock.",
+          "start": 35.38,
+          "end": 38.39,
+          "subs": {
+            "vi": "Tôi thường dậy sớm, khoảng năm giờ."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-10",
+          "text": "First, I do some light exercise, and then I have breakfast.",
+          "start": 40.11,
+          "end": 44.01,
+          "subs": {
+            "vi": "Đầu tiên tôi tập nhẹ, rồi ăn sáng."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-11",
+          "text": "After that, I set off to work before the traffic gets heavy.",
+          "start": 45.73,
+          "end": 49.36,
+          "subs": {
+            "vi": "Sau đó tôi lên đường đi làm trước khi đông xe."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-12",
+          "text": "Do you enjoy walking outdoors?",
+          "start": 49.83,
+          "end": 51.95,
+          "subs": {
+            "vi": "Bạn có thích đi bộ ngoài trời không?"
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-13",
+          "text": "Yes, I do, especially in places with fresh air.",
+          "start": 53.99,
+          "end": 57.26,
+          "subs": {
+            "vi": "Có, nhất là ở nơi không khí trong lành."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-14",
+          "text": "A short walk helps me clear my mind.",
+          "start": 58.98,
+          "end": 61.46,
+          "subs": {
+            "vi": "Một quãng đi bộ ngắn giúp đầu óc tôi thư thái."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-15",
+          "text": "I usually go with my wife at the weekend, and we try to get home before dark.",
+          "start": 63.18,
+          "end": 67.79,
+          "subs": {
+            "vi": "Cuối tuần tôi thường đi cùng vợ, và chúng tôi cố về trước khi trời tối."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-16",
+          "text": "Why do some people enjoy activities that are physically difficult?",
+          "start": 68.27,
+          "end": 72.16,
+          "subs": {
+            "vi": "Vì sao một số người thích những hoạt động vất vả về thể chất?"
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-17",
+          "text": "I think the main reason is that these activities are tough but rewarding.",
+          "start": 74.2,
+          "end": 78.36,
+          "subs": {
+            "vi": "Tôi nghĩ lý do chính là những hoạt động này vất vả nhưng đáng công."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-18",
+          "text": "When people overcome something difficult, they get a strong sense of accomplishment.",
+          "start": 80.08,
+          "end": 84.84,
+          "subs": {
+            "vi": "Khi vượt qua điều khó, người ta thấy rất có thành tựu."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-19",
+          "text": "This feeling is often deeper than the pleasure of simply relaxing at home.",
+          "start": 86.56,
+          "end": 90.72,
+          "subs": {
+            "vi": "Cảm giác đó thường sâu hơn niềm vui chỉ nghỉ ngơi ở nhà."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-20",
+          "text": "For example, hikers may feel horrible after a long trek, but they forget the pain when they finally reach the next camp.",
+          "start": 92.44,
+          "end": 99.29,
+          "subs": {
+            "vi": "Ví dụ, người đi bộ đường dài có thể mệt rã rời sau chặng dài, nhưng quên đau khi cuối cùng tới được trại kế tiếp."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-21",
+          "text": "So the difficulty itself is part of what makes the experience so valuable.",
+          "start": 101.01,
+          "end": 105.6,
+          "subs": {
+            "vi": "Vì vậy chính sự khó khăn là một phần làm trải nghiệm đáng giá."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-22",
+          "text": "How can people keep their spirits up when things get hard?",
+          "start": 106.08,
+          "end": 109.3,
+          "subs": {
+            "vi": "Làm sao để giữ tinh thần khi mọi việc trở nên khó khăn?"
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-23",
+          "text": "In my opinion, the best way is to focus on small, pleasant things.",
+          "start": 111.33,
+          "end": 115.71,
+          "subs": {
+            "vi": "Theo tôi, cách tốt nhất là tập trung vào những điều nhỏ dễ chịu."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-24",
+          "text": "A big problem can feel endless if we think about all of it at once.",
+          "start": 117.43,
+          "end": 121.37,
+          "subs": {
+            "vi": "Vấn đề lớn có thể có vẻ vô tận nếu ta nghĩ hết một lượt."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-25",
+          "text": "However, a small reward gives us a reason to continue the journey.",
+          "start": 123.09,
+          "end": 126.97,
+          "subs": {
+            "vi": "Còn một phần thưởng nhỏ cho ta lý do để đi tiếp."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-26",
+          "text": "For instance, some people sing songs with friends, while others think about a hot meal waiting for them.",
+          "start": 128.69,
+          "end": 134.38,
+          "subs": {
+            "vi": "Ví dụ, người thì hát cùng bạn bè, người thì nghĩ tới bữa ăn nóng đang chờ."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-27",
+          "text": "Sharing the difficulty also helps, because we do not feel alone.",
+          "start": 136.11,
+          "end": 139.98,
+          "subs": {
+            "vi": "Chia sẻ khó khăn cũng có ích, vì ta không thấy cô đơn."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-28",
+          "text": "Therefore, good company and a clear goal can keep our spirits up.",
+          "start": 141.7,
+          "end": 145.4,
+          "subs": {
+            "vi": "Vì vậy, bạn đồng hành tốt và mục tiêu rõ ràng giúp giữ vững tinh thần."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-29",
+          "text": "Do you think people today should spend more time away from civilization?",
+          "start": 145.87,
+          "end": 149.99,
+          "subs": {
+            "vi": "Bạn có nghĩ ngày nay người ta nên dành nhiều thời gian xa phố thị hơn không?"
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-30",
+          "text": "Yes, I believe it would be good for many of us.",
+          "start": 152.02,
+          "end": 154.76,
+          "subs": {
+            "vi": "Có, tôi tin điều đó tốt cho nhiều người."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-31",
+          "text": "Modern life is full of screens, noise and constant messages.",
+          "start": 156.48,
+          "end": 160.57,
+          "subs": {
+            "vi": "Cuộc sống hiện đại đầy màn hình, tiếng ồn và tin nhắn liên tục."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-32",
+          "text": "Spending time in nature gives our minds a chance to rest.",
+          "start": 162.29,
+          "end": 165.9,
+          "subs": {
+            "vi": "Ở giữa thiên nhiên cho đầu óc cơ hội được nghỉ."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-33",
+          "text": "For example, a weekend in the forest without a phone can make people feel calm again.",
+          "start": 167.62,
+          "end": 172.67,
+          "subs": {
+            "vi": "Ví dụ, một cuối tuần trong rừng không điện thoại có thể làm người ta bình tâm lại."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-34",
+          "text": "It also helps us value simple comforts, such as a hot shower, once we are back in civilization.",
+          "start": 174.39,
+          "end": 180.45,
+          "subs": {
+            "vi": "Nó còn giúp ta quý những tiện nghi giản đơn, như tắm nước nóng, khi trở lại phố thị."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-35",
+          "text": "However, people should prepare carefully, because nature can be dangerous.",
+          "start": 182.17,
+          "end": 186.66,
+          "subs": {
+            "vi": "Tuy nhiên cần chuẩn bị kỹ, vì thiên nhiên có thể nguy hiểm."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-36",
+          "text": "Part 2: Describe a tiring but enjoyable trip you have had.",
+          "start": 188.39,
+          "end": 192.28,
+          "subs": {
+            "vi": "Bài nói Part 2: Hãy miêu tả một chuyến đi mệt nhưng vui mà bạn đã trải qua."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-37",
+          "text": "You should say where you went, who you went with, what you did, and why you enjoyed it.",
+          "start": 194.0,
+          "end": 198.62,
+          "subs": {
+            "vi": "Bạn nên nói đi đâu, đi với ai, làm gì và vì sao thích."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-38",
+          "text": "Well, I'd like to talk about a hiking trip I took with my wife.",
+          "start": 200.34,
+          "end": 204.0,
+          "subs": {
+            "vi": "À, tôi muốn kể về một chuyến đi bộ đường dài cùng vợ."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-39",
+          "text": "We went to a small mountain not far from the city.",
+          "start": 205.72,
+          "end": 208.72,
+          "subs": {
+            "vi": "Chúng tôi đến một ngọn núi nhỏ không xa thành phố."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-40",
+          "text": "We woke up at dawn and set off early, because we wanted to get back before dark.",
+          "start": 210.45,
+          "end": 215.16,
+          "subs": {
+            "vi": "Chúng tôi dậy lúc bình minh và đi sớm, vì muốn về trước khi trời tối."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-41",
+          "text": "At first, everything was great, and we really enjoyed the fresh air.",
+          "start": 216.88,
+          "end": 220.97,
+          "subs": {
+            "vi": "Lúc đầu mọi thứ rất tuyệt, chúng tôi rất thích không khí trong lành."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-42",
+          "text": "However, after a few hours, my legs started to hurt and I felt horrible.",
+          "start": 222.69,
+          "end": 227.16,
+          "subs": {
+            "vi": "Nhưng sau vài giờ, chân tôi bắt đầu đau và người rất mệt."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-43",
+          "text": "My wife was tired too, but she told me not to give up.",
+          "start": 228.88,
+          "end": 232.32,
+          "subs": {
+            "vi": "Vợ tôi cũng mệt, nhưng cô ấy bảo tôi đừng bỏ cuộc."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-44",
+          "text": "To keep our spirits up, we sang songs and talked about what we wanted to eat.",
+          "start": 234.04,
+          "end": 238.56,
+          "subs": {
+            "vi": "Để giữ tinh thần, chúng tôi hát và nói về món muốn ăn."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-45",
+          "text": "When we finally reached the top, the view was amazing.",
+          "start": 240.28,
+          "end": 243.51,
+          "subs": {
+            "vi": "Khi cuối cùng lên tới đỉnh, cảnh đẹp tuyệt vời."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-46",
+          "text": "On top of that, it was so quiet that I could clear my mind.",
+          "start": 245.23,
+          "end": 248.81,
+          "subs": {
+            "vi": "Hơn nữa, yên tĩnh đến mức đầu óc tôi thư thái hẳn."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-47",
+          "text": "After we came down, we ordered a big hot meal, and it tasted wonderful.",
+          "start": 250.53,
+          "end": 254.86,
+          "subs": {
+            "vi": "Xuống núi, chúng tôi gọi một bữa nóng thật to, ngon tuyệt."
+          }
+        },
+        {
+          "id": "challenges-and-joys-of-the-hikers-morning-routine-48",
+          "text": "So, that trip was tough but rewarding, and I'd love to do it again.",
+          "start": 256.58,
+          "end": 260.84,
+          "subs": {
+            "vi": "Vì vậy, chuyến đi vất vả nhưng đáng công, và tôi muốn đi lần nữa."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "disrupt",
+          "meaning": "làm gián đoạn",
+          "ipa": "/dɪsˈrʌpt/",
+          "example": "Noise may disrupt my sleep."
+        },
+        {
+          "word": "quiet",
+          "meaning": "sự yên tĩnh",
+          "ipa": "/ˈkwaɪət/",
+          "example": "I enjoy the quiet."
+        },
+        {
+          "word": "daily routine",
+          "meaning": "thói quen hằng ngày",
+          "ipa": "/ˈdeɪli ruːˈtiːn/",
+          "example": "Exercise is my daily routine."
+        },
+        {
+          "word": "hiker",
+          "meaning": "người đi bộ đường dài",
+          "ipa": "/ˈhaɪkər/",
+          "example": "The hiker took a rest."
+        },
+        {
+          "word": "dawn",
+          "meaning": "bình minh",
+          "ipa": "/dɔːn/",
+          "example": "We left at dawn."
+        },
+        {
+          "word": "horrible",
+          "meaning": "tệ, khó chịu",
+          "ipa": "/ˈhɔːrəbəl/",
+          "example": "I felt horrible yesterday."
+        },
+        {
+          "word": "previous",
+          "meaning": "trước đó",
+          "ipa": "/ˈpriːviəs/",
+          "example": "Check the previous page."
+        },
+        {
+          "word": "trek",
+          "meaning": "chuyến đi bộ dài",
+          "ipa": "/trek/",
+          "example": "It was a long trek."
+        },
+        {
+          "word": "immediately",
+          "meaning": "ngay lập tức",
+          "ipa": "/ɪˈmiːdiətli/",
+          "example": "Call me immediately."
+        },
+        {
+          "word": "set off",
+          "meaning": "lên đường",
+          "ipa": "/set ɔːf/",
+          "example": "We set off early."
+        },
+        {
+          "word": "continue",
+          "meaning": "tiếp tục",
+          "ipa": "/kənˈtɪnjuː/",
+          "example": "Please continue your story."
+        },
+        {
+          "word": "journey",
+          "meaning": "hành trình",
+          "ipa": "/ˈdʒɜːrni/",
+          "example": "Enjoy your journey."
+        },
+        {
+          "word": "camp",
+          "meaning": "trại",
+          "ipa": "/kæmp/",
+          "example": "We reached the camp."
+        },
+        {
+          "word": "spirits",
+          "meaning": "tinh thần",
+          "ipa": "/ˈspɪrɪts/",
+          "example": "Music lifts my spirits."
+        },
+        {
+          "word": "order",
+          "meaning": "gọi món",
+          "ipa": "/ˈɔːrdər/",
+          "example": "I will order soup."
+        },
+        {
+          "word": "civilization",
+          "meaning": "nơi văn minh, có người ở",
+          "ipa": "/ˌsɪvələˈzeɪʃən/",
+          "example": "We returned to civilization."
+        },
+        {
+          "word": "trail",
+          "meaning": "đường mòn",
+          "ipa": "/treɪl/",
+          "example": "Follow this trail."
+        },
+        {
+          "word": "tough",
+          "meaning": "khó khăn, gian khổ",
+          "ipa": "/tʌf/",
+          "example": "It was a tough day."
+        },
+        {
+          "word": "rewarding",
+          "meaning": "đáng công",
+          "ipa": "/rɪˈwɔːrdɪŋ/",
+          "example": "Teaching is rewarding."
+        },
+        {
+          "word": "accomplishment",
+          "meaning": "thành tựu",
+          "ipa": "/əˈkɑːmplɪʃmənt/",
+          "example": "It's a great accomplishment."
+        }
+      ]
     }
   ]
 }
