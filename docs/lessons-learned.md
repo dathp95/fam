@@ -728,3 +728,5 @@ Cách làm và các bẫy gặp phải:
 **Nguyên nhân:** Safari iOS tự phóng chữ khi xoay ngang (`text-size-adjust` mặc định "auto"), và phóng từng khối một cách khác nhau theo lượng chữ trong khối. Trang chưa đặt `text-size-adjust`.
 
 **Cách sửa:** `html { -webkit-text-size-adjust: 100%; text-size-adjust: 100% }` để mọi câu có cỡ chữ bình thường. Theo đề xuất của người dùng: khi điện thoại xoay ngang (chiều cao ≤ 520px), câu đang phát to hơn (EN 1,3em, dòng dịch 18px), câu chưa đọc và câu đã đọc xong giữ cỡ thường. Chưa thử trên iPhone thật: máy này chỉ mô phỏng được bố cục, không mô phỏng được việc tự phóng chữ của iOS.
+
+**Mở rộng (2026-12-30):** theo yêu cầu, câu đang phát to hơn ở cả chế độ dọc (không còn giới hạn ngang): EN 1,3em, dòng dịch 18px; khi chỉ hiện phụ đề thì 1,3em; bài tiếng Trung chữ Hán 31px (thường 24px).

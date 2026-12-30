@@ -258,11 +258,11 @@ body:has(.practice) { overflow: hidden; overscroll-behavior: none; }
 /* On the dark theme the plain gold reads well, as in the cinema view. */
 @media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .sentence-row.active .sentence-text .vi { color: var(--fam-accent); } }
 [data-theme='dark'] .sentence-row.active .sentence-text .vi { color: var(--fam-accent); }
-/* A phone turned sideways has room to spare: the sentence being played is larger, the others keep the normal size. */
-@media (orientation: landscape) and (max-height: 520px) {
-  .sentence-row.active .sentence-text .en { font-size: 1.3em; line-height: 1.3; }
-  .sentence-row.active .sentence-text .vi { font-size: 18px; }
-}
+/* The sentence being played is larger (portrait and landscape alike); the others keep the normal size. */
+.sentence-row.active .sentence-text .en { font-size: 1.3em; line-height: 1.3; }
+.sentence-row.active .sentence-text .vi { font-size: 18px; }
+.sentence-row.active .sentence-text.sub-only .vi { font-size: 1.3em; }
+.sentence-row.active .sentence-text .en.zh { font-size: 31px; line-height: 1.35; }
 /* Only the translation is shown (the English / Hanzi text is off): it is the line to read, so it gets the size of the text line */
 .sentence-text.sub-only .vi { font-size: inherit; }
 /* Chinese lessons: Hanzi large, Pinyin small below it, then the Vietnamese */
