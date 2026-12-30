@@ -1419,6 +1419,20 @@ class ImportJsonTests(AudioFixture):
         self.assertFalse(raw.exists())
         self.assertTrue((self.root / "inbox" / "lessons" / "done" / "voa-l90-a.mp3").is_file())
 
+    def test_a_pasted_reference_link_or_note_is_saved_as_the_lesson_source(self):
+        # What the Review screen builds from the "Nguồn tham khảo" box: the link (or note) is the source url, saved untouched.
+        link = {"name": "Nguồn tham khảo", "url": "https://www.youtube.com/watch?v=abc123", "license": "Chỉ để tham khảo, không phải public domain"}
+        self.raw("voa-l90-a")
+        code, _, _ = self.run_import(self.write_json(exported(source=link)))
+        self.assertEqual(code, 0, self.output())
+        self.assertEqual(self.catalog()["lessons"][1]["source"], link)
+        # Saving the same lesson again with another link replaces the source.
+        note = {"name": "Ghi chú nguồn", "url": "Bài gốc của cô Lan", "license": "Chỉ để tham khảo, không phải public domain"}
+        code, result, _ = self.run_import(self.write_json(exported(source=note)), force=True)
+        self.assertEqual(code, 0, self.output())
+        self.assertEqual(result["action"], "replaced")
+        self.assertEqual(self.catalog()["lessons"][1]["source"], note)
+
     def test_keep_inbox_leaves_the_raw_file(self):
         raw = self.raw("voa-l90-a")
         code, _, _ = self.run_import(self.write_json(exported()), keep_inbox=True)
