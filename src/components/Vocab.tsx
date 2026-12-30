@@ -27,14 +27,14 @@ export function Vocab({ lesson, onBack, onListen, onDictate, onRead }: { lesson:
   const canSpeak = ttsSupported()
   const tts = getLanguage(lesson.langId).tts
   /** `key` names what is read ("w3" = word 3, "e3" = its example), to show which button is on. */
-  const say = (key: string, text: string) => {
-    if (speaking === key) {
+  const say = (key: string, text: string, rate = 1) => {
+    if (speaking === key && rate === 1) {
       stopSpeaking()
       setSpeaking(null)
       return
     }
     setSpeaking(key)
-    if (!speak(text, tts, 1, () => setSpeaking((now) => (now === key ? null : now)))) setSpeaking(null)
+    if (!speak(text, tts, rate, () => setSpeaking((now) => (now === key ? null : now)))) setSpeaking(null)
   }
   useEffect(() => stopSpeaking, []) // leaving the screen stops the voice
   const end = useRef<HTMLDivElement>(null)
@@ -101,9 +101,7 @@ export function Vocab({ lesson, onBack, onListen, onDictate, onRead }: { lesson:
                   </button>
                   {v.word}
                   {canSpeak && (
-                    <button className="fav-mini words-say" aria-pressed={speaking === `w${i}`} aria-label={m.words.say(v.word)} title={m.words.say(v.word)} onClick={() => say(`w${i}`, v.word)}>
-                      <SpeakerIcon size={18} />
-                    </button>
+                    <SayButton on={speaking === `w${i}`} label={m.words.say(v.word)} hint={m.vocab.slowHint} size={18} onSay={(rate) => say(`w${i}`, v.word, rate)} />
                   )}
                 </span>
                 {v.ipa && <span className="ipa">{v.ipa}</span>}
@@ -113,9 +111,7 @@ export function Vocab({ lesson, onBack, onListen, onDictate, onRead }: { lesson:
                 {v.example && (
                   <span className="example">
                     {canSpeak && (
-                      <button className="fav-mini words-say" aria-pressed={speaking === `e${i}`} aria-label={m.vocab.sayExample(v.example)} title={m.vocab.sayExample(v.example)} onClick={() => say(`e${i}`, v.example ?? '')}>
-                        <SpeakerIcon size={16} />
-                      </button>
+                      <SayButton on={speaking === `e${i}`} label={m.vocab.sayExample(v.example)} hint={m.vocab.slowHint} size={16} onSay={(rate) => say(`e${i}`, v.example ?? '', rate)} />
                     )}
                     {v.example}
                   </span>
@@ -127,5 +123,49 @@ export function Vocab({ lesson, onBack, onListen, onDictate, onRead }: { lesson:
       </section>
       <div ref={end} aria-hidden="true" />
     </div>
+  )
+}
+
+/** Pace of a slow reading (times the normal pace). */
+export const SLOW_RATE = 0.7
+/** How long a press must last to count as "hold" (ms). */
+const HOLD_MS = 450
+
+/**
+ * The speaker button: a tap reads at the normal pace, holding it (or Shift + click) reads slowly.
+ * `onSay` gets the pace. A hold must not also fire the click that follows it.
+ */
+function SayButton({ on, label, hint, size, onSay }: { on: boolean; label: string; hint: string; size: number; onSay: (rate: number) => void }) {
+  const timer = useRef<number | undefined>(undefined)
+  const held = useRef(false)
+  const cancel = () => window.clearTimeout(timer.current)
+  return (
+    <button
+      className="fav-mini words-say"
+      aria-pressed={on}
+      aria-label={label}
+      title={`${label} (${hint})`}
+      onPointerDown={() => {
+        held.current = false
+        cancel()
+        timer.current = window.setTimeout(() => {
+          held.current = true
+          onSay(SLOW_RATE)
+        }, HOLD_MS)
+      }}
+      onPointerUp={cancel}
+      onPointerLeave={cancel}
+      onPointerCancel={cancel}
+      onContextMenu={(e) => e.preventDefault()} // a long press on a phone would open the browser menu
+      onClick={(e) => {
+        if (held.current) {
+          held.current = false
+          return
+        }
+        onSay(e.shiftKey ? SLOW_RATE : 1)
+      }}
+    >
+      <SpeakerIcon size={size} />
+    </button>
   )
 }
