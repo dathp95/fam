@@ -740,3 +740,8 @@ Cách làm và các bẫy gặp phải:
 
 - **Làm:** nút "Aa" ở hàng trên (cạnh nút xem phim) đổi vòng thường → lớn (×1,15) → rất lớn (×1,3). Lưu ở `textSize` trong `fam.listen.prefs` (chỉ số vào `TEXT_SIZES`, giá trị sai quay về 0; tự vào bản sao lưu cùng các tùy chọn nghe khác). Danh sách đặt biến CSS `--ts`; mọi cỡ chữ của câu (EN, dịch, pinyin, chữ Hán, câu đang phát) nhân với nó.
 - **Kiểm tra:** 485 test qua (thêm kiểm tra phân tích `textSize`), tsc sạch. Trên bản build 360×740: ba mức cho EN 17 / 19,6 / 22,1px và dịch 14 / 16,1 / 18,2px, câu đang phát to hơn tương ứng; lưu `textSize` đúng; hàng nút trên vẫn một dòng ở 360px. Chưa thử trên iPhone thật.
+
+## 2026-12-30 — Đề xuất tiếp: "Aa" trong xem phim, và giới hạn cỡ chữ khi xoay ngang
+
+- **Xem phim dùng cỡ "Aa":** màn xem phim có nút "Aa" riêng (cùng giá trị `textSize`). Phần tự co chữ cho vừa màn hình (`--cinema-scale`) giờ bắt đầu từ cỡ đã chọn rồi giảm dần tới khi vừa, nên câu dài không bao giờ tràn. Kiểm tra 844×390: EN 25,4 / 29,2 / 33,0px theo ba mức, không tràn.
+- **Xoay ngang giữ mức tối đa "lớn":** danh sách câu đổi biến `--ts-pick` (lựa chọn của người học) thành `--ts`; điện thoại xoay ngang (chiều cao ≤ 520px) bị chặn ở 1,15 bằng `min()`. Đo: ngang, mức "rất lớn" ra 25,4px (bằng "lớn"); dọc vẫn 28,7px. Lựa chọn lưu không đổi, xoay dọc lại là có mức rất lớn.

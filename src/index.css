@@ -250,7 +250,9 @@ body:has(.practice) { overflow: hidden; overscroll-behavior: none; }
 .sentence-row.active .replay { background: var(--accent); color: var(--accent-ink); }
 .sentence-row .eye { background: transparent; color: var(--muted); }
 .sentence-row .eye[aria-pressed='true'] { color: var(--accent); }
-.sentence-list { font-size: calc(17px * var(--ts, 1)); } /* --ts: the learner's text size (Aa button) */
+.sentence-list { --ts: var(--ts-pick, 1); font-size: calc(17px * var(--ts)); } /* --ts-pick: the learner's text size (Aa button) */
+/* A phone turned sideways shows few lines: "extra large" is held to "large" there, so the sentence being played still fits. */
+@media (orientation: landscape) and (max-height: 520px) { .sentence-list { --ts: min(var(--ts-pick, 1), 1.15); } }
 .sentence-text { flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; padding: 0; cursor: pointer; }
 .sentence-text .en { font-weight: 600; }
 .sentence-text .vi { color: var(--muted); font-size: calc(14px * var(--ts, 1)); }

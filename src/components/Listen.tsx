@@ -1079,7 +1079,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
         </div>
       )}
 
-      <ol className="sentence-list" ref={listRef} style={{ '--ts': TEXT_SIZES[prefs.textSize] } as CSSProperties}>
+      <ol className="sentence-list" ref={listRef} style={{ '--ts-pick': TEXT_SIZES[prefs.textSize] } as CSSProperties}>
         {sentences.map((s, i) => (
           <SentenceRow
             key={s.id}
