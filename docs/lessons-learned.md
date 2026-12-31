@@ -765,3 +765,15 @@ Kiểm tra bằng Chrome mô phỏng điện thoại (390×800) với `speechSyn
 - **Trả lời:** KHÔNG. "Lưu bài (n câu)" ở cuối màn chạy `save()` và chỉ ghi một bài cá nhân vào trình duyệt này (IndexedDB, kiểu `MediaLesson`: tên, câu, từ vựng; không có nguồn, thư mục, trình độ). Link/ghi chú nguồn chỉ vào dữ liệu khi bấm **"Đưa vào danh mục"** (hoặc "Thay bài cũ" nếu mã bài đã có) hoặc "Xuất bài (JSON)": hai nút này gọi `buildStaticLesson`, đặt `source = {name: "Nguồn tham khảo", url: <link>, license: ...}` rồi `process_lesson.py --import-json` ghi vào file thư mục trong `public/lessons/`.
 - **Kiểm tra:** `buildStaticLesson` đã có test (link, ghi chú, link sai); thêm test Python `test_a_pasted_reference_link_or_note_is_saved_as_the_lesson_source`: nhập một bài có source là link YouTube → catalog giữ nguyên; nhập lại cùng mã với `force` và ghi chú khác → thay source. Chưa bấm thử nút trên giao diện admin thật.
 - **Dễ nhầm:** hai nhóm nút gần nhau nhưng khác đích; người dùng dán link rồi bấm "Lưu bài" sẽ tưởng link đã lưu.
+
+## 2026-12-31 — Xem phim: nút đóng (X) bị đẩy ra khỏi màn hình iPhone
+
+**Hiện tượng (iPhone, ảnh người dùng gửi):** hàng nút trên của chế độ xem phim hiện đủ nhạc, EN, VN, Aa, F, A, M nhưng không còn nút X, nên không thoát được.
+
+**Nguyên nhân:** mình thêm nút "Aa" vào hàng này (lần "đề xuất"). Hàng không xuống dòng, 8 nút 44px + khoảng cách rộng hơn màn hình 375px nên nút X (cuối hàng) bị đẩy ra ngoài. Lúc kiểm tra mình đo ở 390px (vừa khít) nên không thấy. Bài học: khi thêm nút vào hàng cố định phải đo ở chiều rộng iPhone nhỏ nhất (375/360), và nút thoát không bao giờ được phụ thuộc vào chỗ trống của hàng.
+
+**Cách sửa (theo đề xuất của người dùng + thêm lớp bảo vệ):**
+1. Bỏ nút "Aa" khỏi màn xem phim. Cỡ chữ vẫn theo mức đã chọn ở màn danh sách (xem phim bắt đầu từ `textSize` đó rồi tự co cho vừa).
+2. Nút X đặt cố định góc trên phải (`position: absolute`), hàng nút còn lại chừa 52px bên phải và được phép xuống dòng; bài tiếng Trung (thêm 中, 拼) hoặc màn hẹp chỉ làm hàng nút xuống dòng, không bao giờ làm mất nút X.
+
+**Kiểm tra:** bản build, bài tiếng Anh: 6 nút một dòng, X ở góc (right 378/390, top 10); thêm giả 2 nút (giống bài tiếng Trung): 2 dòng, X vẫn ở đúng góc. Tính tay ở 375px: 6×44 + 5×6 = 294px ≤ 375 − 24 − 52 = 299px nên một dòng. Chưa thử trên iPhone thật, và trình duyệt mô phỏng không đổi được sang 375px nên chưa đo trực tiếp ở độ rộng đó.

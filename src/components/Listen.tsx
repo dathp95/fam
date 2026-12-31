@@ -1026,15 +1026,6 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
                 </button>
               )
             })}
-            <button
-              className="btn chip"
-              aria-pressed={prefs.textSize > 0}
-              aria-label={t.listen.textSize(t.listen.textSizeNames[prefs.textSize])}
-              title={t.listen.textSize(t.listen.textSizeNames[prefs.textSize])}
-              onClick={() => updatePrefs({ textSize: (prefs.textSize + 1) % TEXT_SIZES.length })}
-            >
-              Aa
-            </button>
             {(['F', 'A', 'M'] as const).map((kind) => (
               <button
                 key={kind}
