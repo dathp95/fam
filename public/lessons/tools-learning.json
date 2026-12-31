@@ -401,7 +401,7 @@
       "level": "A2",
       "source": {
         "name": "Tech talk practice",
-        "url": "https://learningenglish.voanews.com/",
+        "url": "https://www.youtube.com/watch?v=YBa1cwaG7is&list=PLmWCw1CzcFim_hkruZSlABOUOAAQ5JMyo&index=2",
         "license": "chưa rõ"
       },
       "folder": "TOOLS LEARNING",
@@ -1153,7 +1153,7 @@
       "level": "A2",
       "source": {
         "name": "Tech talk practice",
-        "url": "https://learningenglish.voanews.com/",
+        "url": "https://www.youtube.com/watch?v=YBa1cwaG7is&list=PLmWCw1CzcFim_hkruZSlABOUOAAQ5JMyo&index=2",
         "license": "chưa rõ"
       },
       "folder": "TOOLS LEARNING",
@@ -1545,7 +1545,7 @@
       "level": "A2",
       "source": {
         "name": "Tech talk practice",
-        "url": "https://learningenglish.voanews.com/",
+        "url": "https://www.youtube.com/watch?v=ROF2Nv_KjOM",
         "license": "chưa rõ"
       },
       "folder": "TOOLS LEARNING",
@@ -2057,7 +2057,7 @@
       "level": "A2",
       "source": {
         "name": "Tech talk practice",
-        "url": "https://learningenglish.voanews.com/",
+        "url": "https://www.youtube.com/shorts/ANcPabMDH14",
         "license": "chưa rõ"
       },
       "folder": "TOOLS LEARNING",
@@ -2235,6 +2235,413 @@
           "meaning": "dành thời gian làm",
           "ipa": "/spend taɪm ˈduːɪŋ/",
           "example": "I spend time practicing English daily."
+        }
+      ]
+    },
+    {
+      "id": "cloud-sessions",
+      "kind": "static",
+      "title": "Cloud-Sessions",
+      "langId": "en",
+      "createdAt": 1798724732181,
+      "audioUrl": "lessons/voa/cloud-sessions.mp3",
+      "duration": 120.312,
+      "sentences": [
+        {
+          "id": "cloud-sessions-1",
+          "text": "Watch this.",
+          "start": 0.0,
+          "end": 1.21,
+          "subs": {
+            "vi": "Xem này."
+          }
+        },
+        {
+          "id": "cloud-sessions-2",
+          "text": "I'm going to give Claude a task and I'm going to close my laptop.",
+          "start": 1.68,
+          "end": 5.74,
+          "subs": {
+            "vi": "Mình sẽ giao cho Claude một việc rồi gập laptop lại."
+          }
+        },
+        {
+          "id": "cloud-sessions-3",
+          "text": "Then I'm going to open the Claude app on my phone.",
+          "start": 6.22,
+          "end": 9.32,
+          "subs": {
+            "vi": "Sau đó mình sẽ mở ứng dụng Claude trên điện thoại."
+          }
+        },
+        {
+          "id": "cloud-sessions-4",
+          "text": "Claude has kept working and now it has a question for me.",
+          "start": 9.8,
+          "end": 13.38,
+          "subs": {
+            "vi": "Claude vẫn tiếp tục làm và giờ nó có một câu hỏi cho mình."
+          }
+        },
+        {
+          "id": "cloud-sessions-5",
+          "text": "I answer it and Claude carries on, even though my laptop has been asleep the whole time.",
+          "start": 13.85,
+          "end": 19.57,
+          "subs": {
+            "vi": "Mình trả lời và Claude làm tiếp, dù suốt thời gian đó laptop vẫn đang ngủ."
+          }
+        },
+        {
+          "id": "cloud-sessions-6",
+          "text": "This is a Cloud session.",
+          "start": 20.05,
+          "end": 21.71,
+          "subs": {
+            "vi": "Đây là một phiên Cloud."
+          }
+        },
+        {
+          "id": "cloud-sessions-7",
+          "text": "In a Cloud session, Claude clones your repo from GitHub into a virtual machine and works on its own branch.",
+          "start": 22.18,
+          "end": 28.99,
+          "subs": {
+            "vi": "Trong phiên Cloud, Claude sao chép repo của bạn từ GitHub vào máy ảo và làm việc trên nhánh riêng."
+          }
+        },
+        {
+          "id": "cloud-sessions-8",
+          "text": "You can start a Cloud session from the desktop app, the browser, the terminal, your phone, or Slack.",
+          "start": 29.46,
+          "end": 35.68,
+          "subs": {
+            "vi": "Bạn có thể bắt đầu phiên Cloud từ ứng dụng máy tính, trình duyệt, terminal, điện thoại hoặc Slack."
+          }
+        },
+        {
+          "id": "cloud-sessions-9",
+          "text": "Use a Cloud session when a task will take longer than you'll be at your laptop, like a large refactor or a migration.",
+          "start": 36.16,
+          "end": 43.99,
+          "subs": {
+            "vi": "Hãy dùng phiên Cloud khi công việc kéo dài hơn thời gian bạn ngồi bên laptop, như tái cấu trúc lớn hoặc chuyển đổi hệ thống."
+          }
+        },
+        {
+          "id": "cloud-sessions-10",
+          "text": "For instance, you can start a task before you leave work for the day and review the result in the morning, without keeping your laptop awake.",
+          "start": 44.47,
+          "end": 52.71,
+          "subs": {
+            "vi": "Ví dụ, bạn giao việc trước khi tan làm rồi sáng hôm sau xem kết quả, không cần để laptop thức."
+          }
+        },
+        {
+          "id": "cloud-sessions-11",
+          "text": "You can also start a Cloud session when an idea comes to you while you're away from your computer.",
+          "start": 53.18,
+          "end": 59.05,
+          "subs": {
+            "vi": "Bạn cũng có thể mở phiên Cloud khi chợt có ý tưởng lúc không ở bên máy tính."
+          }
+        },
+        {
+          "id": "cloud-sessions-12",
+          "text": "And because each session works on its own branch, you can start several at once without managing multiple work trees.",
+          "start": 59.52,
+          "end": 66.34,
+          "subs": {
+            "vi": "Và vì mỗi phiên làm trên nhánh riêng, bạn có thể chạy nhiều phiên cùng lúc mà không phải quản lý nhiều worktree."
+          }
+        },
+        {
+          "id": "cloud-sessions-13",
+          "text": "So the next time you want to hand a task off or keep one going while you're away from your computer, start a Cloud session.",
+          "start": 66.82,
+          "end": 73.91,
+          "subs": {
+            "vi": "Vậy lần tới muốn bàn giao một việc, hoặc để nó chạy tiếp khi bạn rời máy, hãy mở phiên Cloud."
+          }
+        },
+        {
+          "id": "cloud-sessions-14",
+          "text": "Give Claude the task, close your laptop, and check in when you're ready.",
+          "start": 74.38,
+          "end": 78.37,
+          "subs": {
+            "vi": "Giao việc cho Claude, gập laptop, rồi ghé xem khi nào bạn sẵn sàng."
+          }
+        },
+        {
+          "id": "cloud-sessions-15",
+          "text": "Let's review the question.",
+          "start": 78.85,
+          "end": 80.58,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "cloud-sessions-16",
+          "text": "What happens when the speaker closes the laptop?",
+          "start": 81.06,
+          "end": 84.04,
+          "subs": {
+            "vi": "Chuyện gì xảy ra khi người nói gập laptop?"
+          }
+        },
+        {
+          "id": "cloud-sessions-17",
+          "text": "Claude keeps working in the cloud.",
+          "start": 86.07,
+          "end": 88.34,
+          "subs": {
+            "vi": "Claude tiếp tục làm việc trên cloud."
+          }
+        },
+        {
+          "id": "cloud-sessions-18",
+          "text": "Where does Claude work in a Cloud session?",
+          "start": 88.81,
+          "end": 91.07,
+          "subs": {
+            "vi": "Claude làm việc ở đâu trong phiên Cloud?"
+          }
+        },
+        {
+          "id": "cloud-sessions-19",
+          "text": "It works in a virtual machine, on its own branch.",
+          "start": 93.11,
+          "end": 96.09,
+          "subs": {
+            "vi": "Nó làm trong máy ảo, trên nhánh riêng."
+          }
+        },
+        {
+          "id": "cloud-sessions-20",
+          "text": "Where can you start a Cloud session?",
+          "start": 96.57,
+          "end": 98.57,
+          "subs": {
+            "vi": "Bạn có thể bắt đầu phiên Cloud ở đâu?"
+          }
+        },
+        {
+          "id": "cloud-sessions-21",
+          "text": "From the desktop app, the browser, the terminal, your phone, or Slack.",
+          "start": 100.6,
+          "end": 104.33,
+          "subs": {
+            "vi": "Từ ứng dụng máy tính, trình duyệt, terminal, điện thoại hoặc Slack."
+          }
+        },
+        {
+          "id": "cloud-sessions-22",
+          "text": "When should you use a Cloud session?",
+          "start": 104.8,
+          "end": 106.85,
+          "subs": {
+            "vi": "Khi nào nên dùng phiên Cloud?"
+          }
+        },
+        {
+          "id": "cloud-sessions-23",
+          "text": "When a task takes longer than you will be at your laptop.",
+          "start": 108.88,
+          "end": 112.08,
+          "subs": {
+            "vi": "Khi việc kéo dài hơn thời gian bạn ngồi bên laptop."
+          }
+        },
+        {
+          "id": "cloud-sessions-24",
+          "text": "Why can you run several sessions at once?",
+          "start": 112.56,
+          "end": 115.11,
+          "subs": {
+            "vi": "Vì sao có thể chạy nhiều phiên cùng lúc?"
+          }
+        },
+        {
+          "id": "cloud-sessions-25",
+          "text": "Because each session works on its own branch.",
+          "start": 117.14,
+          "end": 119.84,
+          "subs": {
+            "vi": "Vì mỗi phiên làm trên nhánh riêng."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://youtube.com/shorts/nJMwXtD56mA?si=jAq_zndwOFhTXnVX",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "TOOLS LEARNING",
+      "vocab": [
+        {
+          "word": "task",
+          "meaning": "công việc",
+          "ipa": "/tæsk/",
+          "example": "I have a new task."
+        },
+        {
+          "word": "session",
+          "meaning": "phiên làm việc",
+          "ipa": "/ˈseʃən/",
+          "example": "The session is still running."
+        },
+        {
+          "word": "clone",
+          "meaning": "sao chép",
+          "ipa": "/kloʊn/",
+          "example": "Clone the project first."
+        },
+        {
+          "word": "virtual",
+          "meaning": "ảo",
+          "ipa": "/ˈvɜːrtʃuəl/",
+          "example": "We use a virtual machine."
+        },
+        {
+          "word": "branch",
+          "meaning": "nhánh",
+          "ipa": "/bræntʃ/",
+          "example": "Create a new branch."
+        },
+        {
+          "word": "desktop",
+          "meaning": "máy tính bàn",
+          "ipa": "/ˈdesktɑːp/",
+          "example": "Open the desktop app."
+        },
+        {
+          "word": "browser",
+          "meaning": "trình duyệt",
+          "ipa": "/ˈbraʊzər/",
+          "example": "My browser is slow."
+        },
+        {
+          "word": "refactor",
+          "meaning": "tái cấu trúc mã",
+          "ipa": "/ˌriːˈfæktər/",
+          "example": "This code needs a refactor."
+        },
+        {
+          "word": "migration",
+          "meaning": "chuyển đổi hệ thống",
+          "ipa": "/maɪˈɡreɪʃən/",
+          "example": "The data migration took a week."
+        },
+        {
+          "word": "review",
+          "meaning": "xem lại",
+          "ipa": "/rɪˈvjuː/",
+          "example": "Please review the result."
+        },
+        {
+          "word": "awake",
+          "meaning": "đang thức",
+          "ipa": "/əˈweɪk/",
+          "example": "Keep the screen awake."
+        },
+        {
+          "word": "manage",
+          "meaning": "quản lý",
+          "ipa": "/ˈmænɪdʒ/",
+          "example": "I manage several test projects."
+        },
+        {
+          "word": "multiple",
+          "meaning": "nhiều",
+          "ipa": "/ˈmʌltɪpəl/",
+          "example": "We have multiple options."
+        },
+        {
+          "word": "instance",
+          "meaning": "trường hợp, ví dụ",
+          "ipa": "/ˈɪnstəns/",
+          "example": "For instance, try this one."
+        },
+        {
+          "word": "result",
+          "meaning": "kết quả",
+          "ipa": "/rɪˈzʌlt/",
+          "example": "The result looks good."
+        },
+        {
+          "word": "give someone a task",
+          "meaning": "giao cho ai một việc",
+          "ipa": "/ɡɪv ˈsʌmwʌn ə tæsk/",
+          "example": "My boss gave me a new task."
+        },
+        {
+          "word": "open the app on my phone",
+          "meaning": "mở ứng dụng trên điện thoại",
+          "ipa": "/ˈoʊpən ði æp ɑːn maɪ foʊn/",
+          "example": "I open the app on my phone."
+        },
+        {
+          "word": "keep working",
+          "meaning": "tiếp tục làm việc",
+          "ipa": "/kiːp ˈwɜːrkɪŋ/",
+          "example": "The test kept working all night."
+        },
+        {
+          "word": "carry on",
+          "meaning": "tiếp tục",
+          "ipa": "/ˈkæri ɑːn/",
+          "example": "Take a break, then carry on."
+        },
+        {
+          "word": "work on its own branch",
+          "meaning": "làm việc trên nhánh riêng",
+          "ipa": "/wɜːrk ɑːn ɪts oʊn bræntʃ/",
+          "example": "Each developer works on their own branch."
+        },
+        {
+          "word": "start a session from",
+          "meaning": "bắt đầu phiên làm việc từ",
+          "ipa": "/stɑːrt ə ˈseʃən frəm/",
+          "example": "I can start a session from my phone."
+        },
+        {
+          "word": "take longer than",
+          "meaning": "mất nhiều thời gian hơn",
+          "ipa": "/teɪk ˈlɔːŋɡər ðæn/",
+          "example": "This test takes longer than I expected."
+        },
+        {
+          "word": "leave work for the day",
+          "meaning": "tan làm",
+          "ipa": "/liːv wɜːrk fər ðə deɪ/",
+          "example": "I check email before I leave work for the day."
+        },
+        {
+          "word": "an idea comes to me",
+          "meaning": "một ý tưởng nảy ra",
+          "ipa": "/ən aɪˈdiːə kʌmz tə miː/",
+          "example": "An idea came to me on the way home."
+        },
+        {
+          "word": "several at once",
+          "meaning": "nhiều cái cùng lúc",
+          "ipa": "/ˈsevrəl ət wʌns/",
+          "example": "I can run several tests at once."
+        },
+        {
+          "word": "hand a task off",
+          "meaning": "bàn giao một việc",
+          "ipa": "/hænd ə tæsk ɔːf/",
+          "example": "I handed the task off to my teammate."
+        },
+        {
+          "word": "check in",
+          "meaning": "ghé xem tình hình",
+          "ipa": "/tʃek ɪn/",
+          "example": "I will check in after lunch."
         }
       ]
     }
