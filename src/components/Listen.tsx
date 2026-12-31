@@ -689,6 +689,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
 
   // ---- cinema mode: one sentence at a time on a black screen; a gap between sentences keeps the last one
   const [cinema, setCinema] = useState(false)
+  const cinemaTap = useRef(0) // time of the last tap on the cinema screen (double tap = leave)
   // The close button shows for a second when the mode opens, then hides; a tap on the screen brings it back.
   const [exitShown, setExitShown] = useState(0) // counts the "show" requests: each one restarts the timer
   const [exitVisible, setExitVisible] = useState(false)
@@ -986,7 +987,22 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       )}
 
       {cinema && (
-        <div className="cinema" role="dialog" aria-modal="true" aria-label={t.listen.cinema} onClick={() => setExitShown((n) => n + 1)}>
+        <div
+          className="cinema"
+          role="dialog"
+          aria-modal="true"
+          aria-label={t.listen.cinema}
+          onClick={() => setExitShown((n) => n + 1)}
+          // A second way out, in case the close button is hidden: two quick taps on the text area (not on a button).
+          onPointerDown={(e) => {
+            if ((e.target as HTMLElement).closest('button, input')) return
+            const now = Date.now()
+            if (now - cinemaTap.current < DOUBLE_TAP_MS) {
+              cinemaTap.current = 0
+              leaveCinema()
+            } else cinemaTap.current = now
+          }}
+        >
           <div className={`cinema-top${exitVisible ? ' shown' : ''}`} inert={!exitVisible}>
             {musicButton('cinema-music')}
               <button
