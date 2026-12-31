@@ -482,6 +482,12 @@ button.streak-stat:hover svg { filter: brightness(1.08); }
 /* The close button stays in the top right corner whatever the number of buttons (a long row wraps under it instead of pushing it off the screen). */
 .cinema-top { flex-wrap: wrap; gap: 6px; padding-right: 52px; }
 .cinema-top .cinema-exit { position: absolute; top: 0; right: 0; }
+/* A phone turned sideways has little height: smaller buttons keep the top row to one line. */
+@media (orientation: landscape) and (max-height: 520px) {
+  .cinema-top { gap: 6px; padding-right: 44px; }
+  .cinema-top .btn.chip, .cinema-top .cinema-music, .cinema-top .cinema-exit { min-width: 36px; min-height: 36px; height: 36px; padding-top: 0; padding-bottom: 0; font-size: 13px; }
+  .cinema-top .cinema-music, .cinema-top .cinema-exit { width: 36px; }
+}
 .cinema-music, .cinema-exit { flex: none; width: 44px; height: 44px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: var(--card); color: var(--ink); cursor: pointer; }
 .cinema-music[aria-pressed='true'] { border-color: var(--accent); color: var(--accent); }
 /* Both subtitle lines off: the round FAM app icon turns slowly (and stops in place when the lesson is paused) (tile colours come from the theme tokens) */
