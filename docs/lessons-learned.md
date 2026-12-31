@@ -777,3 +777,9 @@ Kiểm tra bằng Chrome mô phỏng điện thoại (390×800) với `speechSyn
 2. Nút X đặt cố định góc trên phải (`position: absolute`), hàng nút còn lại chừa 52px bên phải và được phép xuống dòng; bài tiếng Trung (thêm 中, 拼) hoặc màn hẹp chỉ làm hàng nút xuống dòng, không bao giờ làm mất nút X.
 
 **Kiểm tra:** bản build, bài tiếng Anh: 6 nút một dòng, X ở góc (right 378/390, top 10); thêm giả 2 nút (giống bài tiếng Trung): 2 dòng, X vẫn ở đúng góc. Tính tay ở 375px: 6×44 + 5×6 = 294px ≤ 375 − 24 − 52 = 299px nên một dòng. Chưa thử trên iPhone thật, và trình duyệt mô phỏng không đổi được sang 375px nên chưa đo trực tiếp ở độ rộng đó.
+
+## 2026-12-31 — Xem phim: ba việc chống mất nút thoát
+
+1. **Xoay ngang:** màn thấp (≤ 520px) thu nút hàng trên xuống 36px, chữ 13px, chừa 44px cho nút X. Đo ở 667×375: nút cao 36px, hàng chỉ một dòng, kể cả khi thêm giả hai nút 拼 / 中; X ở góc (right 655, top 10).
+2. **Cách thoát thứ hai:** chạm đúp (hai lần trong 350 ms) vào vùng chữ để thoát. Không tính khi chạm vào nút hoặc ô nhập. Kiểm tra bằng chuột giả (CDP): chạm một lần thì ở lại; hai lần cách 600 ms thì ở lại; chạm đúp vào nút thì ở lại; chạm chữ rồi chạm nút thì ở lại; chạm đúp vào chữ thì thoát; vào lại được.
+3. **Test chống tái phát** (`scripts/cinemaExit.test.ts`): kiểm tra trên mã nguồn (dự án chưa có môi trường DOM): nút X có trong hàng trên và gọi `leaveCinema`; CSS ghim X ở góc (`position: absolute; right: 0`) và hàng nút được xuống dòng; có cách thoát bằng chạm đúp; không đặt lại nút cỡ chữ vào hàng xem phim. Đã thử phá (đổi lại thành `margin-left: auto`) thì test báo đỏ. Giới hạn: đây là kiểm tra chữ trong mã, không đo bố cục thật. Test nằm trong `scripts/` vì thư mục đó có kiểu Node (đọc file) còn `src/` thì không; và Vitest trả về CSS rỗng nếu `import` CSS.
