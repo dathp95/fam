@@ -783,3 +783,7 @@ Kiểm tra bằng Chrome mô phỏng điện thoại (390×800) với `speechSyn
 1. **Xoay ngang:** màn thấp (≤ 520px) thu nút hàng trên xuống 36px, chữ 13px, chừa 44px cho nút X. Đo ở 667×375: nút cao 36px, hàng chỉ một dòng, kể cả khi thêm giả hai nút 拼 / 中; X ở góc (right 655, top 10).
 2. **Cách thoát thứ hai:** chạm đúp (hai lần trong 350 ms) vào vùng chữ để thoát. Không tính khi chạm vào nút hoặc ô nhập. Kiểm tra bằng chuột giả (CDP): chạm một lần thì ở lại; hai lần cách 600 ms thì ở lại; chạm đúp vào nút thì ở lại; chạm chữ rồi chạm nút thì ở lại; chạm đúp vào chữ thì thoát; vào lại được.
 3. **Test chống tái phát** (`scripts/cinemaExit.test.ts`): kiểm tra trên mã nguồn (dự án chưa có môi trường DOM): nút X có trong hàng trên và gọi `leaveCinema`; CSS ghim X ở góc (`position: absolute; right: 0`) và hàng nút được xuống dòng; có cách thoát bằng chạm đúp; không đặt lại nút cỡ chữ vào hàng xem phim. Đã thử phá (đổi lại thành `margin-left: auto`) thì test báo đỏ. Giới hạn: đây là kiểm tra chữ trong mã, không đo bố cục thật. Test nằm trong `scripts/` vì thư mục đó có kiểu Node (đọc file) còn `src/` thì không; và Vitest trả về CSS rỗng nếu `import` CSS.
+
+## Nút định vị (tâm ngắm) tự ẩn cùng hai thanh
+- Yêu cầu: nút `jump-btn` ở màn nghe vẫn nằm lại khi hai thanh trên/dưới đã mờ đi.
+- Sửa: nút dùng chung trạng thái `barsFaded` (class `faded`, cùng hiệu ứng mờ 0,25 s). Chạm đúp để gọi lại thanh thì nút hiện lại.

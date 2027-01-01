@@ -1107,7 +1107,7 @@ export function Listen({ queue, index, source, startAt, resolveSource, onFinishe
       </ol>
 
       {showJump && active >= 0 && (
-        <button className="btn primary jump-btn" aria-label={t.listen.jump} title={t.listen.jump} onClick={backToActive}>
+        <button className={`btn primary jump-btn${barsFaded ? ' faded' : ''}`} aria-label={t.listen.jump} title={t.listen.jump} onClick={backToActive}>
           <LocateIcon />
         </button>
       )}
