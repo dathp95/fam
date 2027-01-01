@@ -366,7 +366,7 @@ const vi = {
           'Bấm nút bút chì ở bài: nghe từng câu, gõ lại những gì bạn nghe được rồi bấm Kiểm tra.',
           'App so sánh từng từ và chấm điểm; từ 60 điểm là đạt. Dùng Gợi ý khi bí (bị trừ điểm), Bỏ qua để xem đáp án, Nghe lại để nghe lại câu.',
           'Chép dở thì lần sau có nút "Chép tiếp". Chép đúng giúp cộng XP.',
-          'Phím tắt trên máy tính: gõ riêng Alt để nghe lại câu; sau khi Kiểm tra, gõ riêng Shift để Làm lại, gõ riêng Ctrl (hoặc Enter) để sang câu Tiếp. Các tổ hợp như Shift+Enter hay Ctrl+C không kích hoạt phím tắt.',
+          'Phím tắt trên máy tính: gõ riêng Alt để nghe lại câu; gõ riêng Shift để Bỏ qua (sau khi Kiểm tra thì là Làm lại); sau khi Kiểm tra, gõ riêng Ctrl (hoặc Enter) để sang câu Tiếp. Các tổ hợp như Shift+Enter hay Ctrl+C không kích hoạt phím tắt.',
         ],
       },
       {
@@ -767,7 +767,7 @@ const en: typeof vi = {
           'Press the pencil button on a lesson: listen to each sentence, type what you hear, then press Check.',
           'The app compares word by word and scores you; 60 points or more is a pass. Use Hint when stuck (it costs points), Skip to see the answer, and Listen again to hear the sentence once more.',
           'If you stop halfway, a "Continue dictation" button appears next time. Correct answers earn XP.',
-          'Keyboard shortcuts on a computer: tap Alt on its own to hear the sentence again; after Check, tap Shift on its own to Try again and Ctrl (or Enter) to go Next. Combinations such as Shift+Enter or Ctrl+C do not trigger them.',
+          'Keyboard shortcuts on a computer: tap Alt on its own to hear the sentence again; tap Shift on its own to Skip (after Check it is Try again); after Check, tap Ctrl (or Enter) to go Next. Combinations such as Shift+Enter or Ctrl+C do not trigger them.',
         ],
       },
       {

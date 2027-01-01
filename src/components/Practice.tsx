@@ -222,46 +222,6 @@ export function Practice({
     }
   }, [])
 
-  // Once the sentence is checked: tapping Shift on its own = "Làm lại", tapping Ctrl on its own = "Tiếp".
-  const retryRef = useRef(retry)
-  useEffect(() => {
-    retryRef.current = retry
-  })
-  useEffect(() => {
-    if (!done) return
-    const armedAt = performance.now()
-    const shift = createModifierTap('Shift')
-    const ctrl = createModifierTap('Control')
-    const onDown = (e: KeyboardEvent) => {
-      shift.down(e)
-      ctrl.down(e)
-    }
-    const onUp = (e: KeyboardEvent) => {
-      if (e.timeStamp < armedAt) return
-      if (shift.up(e)) {
-        e.preventDefault()
-        retryRef.current()
-      } else if (ctrl.up(e)) {
-        e.preventDefault()
-        nextRef.current()
-      }
-    }
-    const cancel = () => {
-      shift.cancel()
-      ctrl.cancel()
-    }
-    document.addEventListener('keydown', onDown)
-    document.addEventListener('keyup', onUp)
-    document.addEventListener('pointerdown', cancel)
-    window.addEventListener('blur', cancel)
-    return () => {
-      document.removeEventListener('keydown', onDown)
-      document.removeEventListener('keyup', onUp)
-      document.removeEventListener('pointerdown', cancel)
-      window.removeEventListener('blur', cancel)
-    }
-  }, [done])
-
   // Auto-play each new sentence after "Tiếp" (not on the very first one: the
   // browser may block audio before any interaction, and StrictMode re-runs effects).
   const playedIndex = useRef(startAt)
@@ -291,6 +251,50 @@ export function Practice({
     document.addEventListener('keydown', onKey)
     return () => document.removeEventListener('keydown', onKey)
   }, [done])
+
+  // Tapping Shift on its own = the left button ("Bỏ qua" before the check, "Làm lại" after it);
+  // tapping Ctrl on its own = "Tiếp" (only once the sentence is checked).
+  const doneRef = useRef(done)
+  useEffect(() => {
+    doneRef.current = done
+  })
+  const shiftActionRef = useRef(done ? retry : skip)
+  useEffect(() => {
+    shiftActionRef.current = done ? retry : skip
+  })
+  useEffect(() => {
+    const armedAt = performance.now()
+    const shift = createModifierTap('Shift')
+    const ctrl = createModifierTap('Control')
+    const onDown = (e: KeyboardEvent) => {
+      shift.down(e)
+      ctrl.down(e)
+    }
+    const onUp = (e: KeyboardEvent) => {
+      if (e.timeStamp < armedAt) return
+      if (shift.up(e)) {
+        e.preventDefault()
+        shiftActionRef.current()
+      } else if (ctrl.up(e) && doneRef.current) {
+        e.preventDefault()
+        nextRef.current()
+      }
+    }
+    const cancel = () => {
+      shift.cancel()
+      ctrl.cancel()
+    }
+    document.addEventListener('keydown', onDown)
+    document.addEventListener('keyup', onUp)
+    document.addEventListener('pointerdown', cancel)
+    window.addEventListener('blur', cancel)
+    return () => {
+      document.removeEventListener('keydown', onDown)
+      document.removeEventListener('keyup', onUp)
+      document.removeEventListener('pointerdown', cancel)
+      window.removeEventListener('blur', cancel)
+    }
+  }, [])
 
   // The "⋯" menu (progress summary) closes with Escape.
   useEffect(() => {
@@ -496,7 +500,7 @@ export function Practice({
 
         {/* One button row for both states: same buttons, same place; only the labels and actions change. */}
         <div className="practice-buttons">
-          <button className="btn icon" onClick={done ? retry : skip} aria-label={done ? m.practice.retry : m.practice.skip} title={done ? `${m.practice.retry} (Shift)` : m.practice.skipTitle}>
+          <button className="btn icon" onClick={done ? retry : skip} aria-label={done ? m.practice.retry : m.practice.skip} title={`${done ? m.practice.retry : m.practice.skipTitle} (Shift)`}>
             {done ? <UndoIcon /> : <SkipNextIcon />}
           </button>
           <button className="btn icon" onClick={replay} title={shortcutHint} aria-label={playing ? m.practice.playing : m.practice.replay}>

@@ -798,3 +798,6 @@ Kiểm tra bằng Chrome mô phỏng điện thoại (390×800) với `speechSyn
 
 ## Hướng dẫn: thêm mục phím tắt chép chính tả
 - Thêm một dòng trong mục "Luyện viết" của Hướng dẫn (vi + en): Alt nghe lại, Shift làm lại, Ctrl/Enter tiếp.
+
+## Shift cũng là phím tắt "Bỏ qua"
+- Nút trái ở màn chép chính tả là "Bỏ qua" trước khi Kiểm tra và "Làm lại" sau đó; phím Shift (gõ riêng) giờ điều khiển cả hai. Ctrl vẫn chỉ hoạt động sau khi Kiểm tra. Hướng dẫn và tooltip đã cập nhật.
