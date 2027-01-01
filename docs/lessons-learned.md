@@ -795,3 +795,6 @@ Kiểm tra bằng Chrome mô phỏng điện thoại (390×800) với `speechSyn
 ## Phím tắt Shift / Ctrl ở màn chép chính tả
 - Yêu cầu: sau khi kiểm tra câu, gõ riêng Shift = "Làm lại", gõ riêng Ctrl = "Tiếp" (Enter vẫn là Tiếp).
 - Làm: `createModifierTap(key)` trong `src/lib/altTap.ts` (Alt dùng chung). Chỉ tính khi phím được bấm và nhả một mình, nên Shift+Enter (xuống dòng), Shift+chữ, Ctrl+C/V không kích hoạt. Chỉ bật khi đã có kết quả (`done`); tooltip hai nút ghi phím tắt.
+
+## Hướng dẫn: thêm mục phím tắt chép chính tả
+- Thêm một dòng trong mục "Luyện viết" của Hướng dẫn (vi + en): Alt nghe lại, Shift làm lại, Ctrl/Enter tiếp.
