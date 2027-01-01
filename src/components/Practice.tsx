@@ -14,7 +14,7 @@ import {
   type Speed,
   type Tally,
 } from '../lib/practice.ts'
-import { createAltTap, SHORTCUT_LABEL } from '../lib/altTap.ts'
+import { createAltTap, createModifierTap, SHORTCUT_LABEL } from '../lib/altTap.ts'
 import type { Progress } from '../lib/progress.ts'
 import { speak, stopSpeaking } from '../lib/tts.ts'
 import type { Lesson, PlaybackSource } from '../lib/types.ts'
@@ -221,6 +221,46 @@ export function Practice({
       window.removeEventListener('blur', cancel)
     }
   }, [])
+
+  // Once the sentence is checked: tapping Shift on its own = "Làm lại", tapping Ctrl on its own = "Tiếp".
+  const retryRef = useRef(retry)
+  useEffect(() => {
+    retryRef.current = retry
+  })
+  useEffect(() => {
+    if (!done) return
+    const armedAt = performance.now()
+    const shift = createModifierTap('Shift')
+    const ctrl = createModifierTap('Control')
+    const onDown = (e: KeyboardEvent) => {
+      shift.down(e)
+      ctrl.down(e)
+    }
+    const onUp = (e: KeyboardEvent) => {
+      if (e.timeStamp < armedAt) return
+      if (shift.up(e)) {
+        e.preventDefault()
+        retryRef.current()
+      } else if (ctrl.up(e)) {
+        e.preventDefault()
+        nextRef.current()
+      }
+    }
+    const cancel = () => {
+      shift.cancel()
+      ctrl.cancel()
+    }
+    document.addEventListener('keydown', onDown)
+    document.addEventListener('keyup', onUp)
+    document.addEventListener('pointerdown', cancel)
+    window.addEventListener('blur', cancel)
+    return () => {
+      document.removeEventListener('keydown', onDown)
+      document.removeEventListener('keyup', onUp)
+      document.removeEventListener('pointerdown', cancel)
+      window.removeEventListener('blur', cancel)
+    }
+  }, [done])
 
   // Auto-play each new sentence after "Tiếp" (not on the very first one: the
   // browser may block audio before any interaction, and StrictMode re-runs effects).
@@ -456,7 +496,7 @@ export function Practice({
 
         {/* One button row for both states: same buttons, same place; only the labels and actions change. */}
         <div className="practice-buttons">
-          <button className="btn icon" onClick={done ? retry : skip} aria-label={done ? m.practice.retry : m.practice.skip} title={done ? m.practice.retry : m.practice.skipTitle}>
+          <button className="btn icon" onClick={done ? retry : skip} aria-label={done ? m.practice.retry : m.practice.skip} title={done ? `${m.practice.retry} (Shift)` : m.practice.skipTitle}>
             {done ? <UndoIcon /> : <SkipNextIcon />}
           </button>
           <button className="btn icon" onClick={replay} title={shortcutHint} aria-label={playing ? m.practice.playing : m.practice.replay}>
@@ -466,7 +506,7 @@ export function Practice({
             className="btn primary icon"
             onClick={done ? next : check}
             aria-label={done ? (last ? m.practice.finish : m.practice.next) : m.practice.check}
-            title={done ? (last ? m.practice.finish : m.practice.next) : m.practice.check}
+            title={done ? `${last ? m.practice.finish : m.practice.next} (Ctrl / Enter)` : m.practice.check}
           >
             {done ? last ? <CheckAllIcon /> : <ArrowRightIcon /> : <CheckIcon />}
           </button>

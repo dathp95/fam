@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { createAltTap } from './altTap.ts'
+import { createAltTap, createModifierTap } from './altTap.ts'
 
 describe('createAltTap', () => {
   it('fires when Alt is pressed and released on its own', () => {
@@ -31,5 +31,35 @@ describe('createAltTap', () => {
     const t = createAltTap()
     t.down({ key: 'Alt' })
     expect(t.up({ key: 'Alt', shiftKey: true })).toBe(false)
+  })
+})
+
+describe('createModifierTap (Shift and Ctrl)', () => {
+  it('Shift and Ctrl fire only on their own key, pressed and released alone', () => {
+    const s = createModifierTap('Shift')
+    s.down({ key: 'Shift', shiftKey: true })
+    expect(s.up({ key: 'Control' })).toBe(false)
+    expect(s.up({ key: 'Shift' })).toBe(true)
+    const c = createModifierTap('Control')
+    c.down({ key: 'Control', ctrlKey: true })
+    expect(c.up({ key: 'Control' })).toBe(true)
+  })
+  it('Shift+Enter, Shift+letter and Ctrl+C never fire', () => {
+    const s = createModifierTap('Shift')
+    s.down({ key: 'Shift', shiftKey: true })
+    s.down({ key: 'Enter', shiftKey: true })
+    expect(s.up({ key: 'Shift' })).toBe(false)
+    const c = createModifierTap('Control')
+    c.down({ key: 'Control', ctrlKey: true })
+    c.down({ key: 'c', ctrlKey: true })
+    expect(c.up({ key: 'Control' })).toBe(false)
+  })
+  it('Ctrl+Shift does not fire either key', () => {
+    const c = createModifierTap('Control')
+    c.down({ key: 'Control', ctrlKey: true })
+    expect(c.up({ key: 'Control', shiftKey: true })).toBe(false)
+    const s = createModifierTap('Shift')
+    s.down({ key: 'Shift', shiftKey: true, ctrlKey: true })
+    expect(s.up({ key: 'Shift' })).toBe(false)
   })
 })
