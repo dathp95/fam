@@ -801,3 +801,9 @@ Kiểm tra bằng Chrome mô phỏng điện thoại (390×800) với `speechSyn
 
 ## Shift cũng là phím tắt "Bỏ qua"
 - Nút trái ở màn chép chính tả là "Bỏ qua" trước khi Kiểm tra và "Làm lại" sau đó; phím Shift (gõ riêng) giờ điều khiển cả hai. Ctrl vẫn chỉ hoạt động sau khi Kiểm tra. Hướng dẫn và tooltip đã cập nhật.
+
+## Đăng bài tự động báo "Không đăng được": UnicodeEncodeError
+- Hiện tượng: công cụ AutoDownload chạy `publish_lessons.py --yes` xong báo lỗi; log cuối là `UnicodeEncodeError: 'charmap' codec can't encode characters`.
+- Nguyên nhân: khi chạy qua pipe (`capture_output`), stdout của Python trên Windows dùng cp1252, nên câu `print("Thay đổi sẽ được đưa lên…")` đầu tiên bị lỗi. Script dừng trước khi commit/push nên không có gì bị đăng dở.
+- Sửa: `publish_lessons.py` (file cục bộ, nằm trong .gitignore nên không vào git) gọi `use_utf8_output()` ở đầu `main()` (stdout/stderr utf-8); công cụ AutoDownload cũng truyền `PYTHONIOENCODING=utf-8`. Test mới `tests/test_publish_lessons.py` (stdout pipe cp1252 vẫn in được tiếng Việt).
+- Rút kinh nghiệm: script có thể chạy từ công cụ khác thì mọi `print` tiếng Việt phải an toàn với pipe; thử bằng `PYTHONIOENCODING=cp1252`, đừng chỉ chạy tay trong terminal.
