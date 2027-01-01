@@ -807,3 +807,9 @@ Kiểm tra bằng Chrome mô phỏng điện thoại (390×800) với `speechSyn
 - Nguyên nhân: khi chạy qua pipe (`capture_output`), stdout của Python trên Windows dùng cp1252, nên câu `print("Thay đổi sẽ được đưa lên…")` đầu tiên bị lỗi. Script dừng trước khi commit/push nên không có gì bị đăng dở.
 - Sửa: `publish_lessons.py` (file cục bộ, nằm trong .gitignore nên không vào git) gọi `use_utf8_output()` ở đầu `main()` (stdout/stderr utf-8); công cụ AutoDownload cũng truyền `PYTHONIOENCODING=utf-8`. Test mới `tests/test_publish_lessons.py` (stdout pipe cp1252 vẫn in được tiếng Việt).
 - Rút kinh nghiệm: script có thể chạy từ công cụ khác thì mọi `print` tiếng Việt phải an toàn với pipe; thử bằng `PYTHONIOENCODING=cp1252`, đừng chỉ chạy tay trong terminal.
+
+## iPhone: kéo màn hình sang trái/phải lộ nền xanh
+- Hiện tượng: ở màn nghe trên iPhone 11, giữ và kéo trang sang trái hoặc phải thì cả trang dịch đi ~130px và lộ màu xanh (theme-color) phía sau.
+- Điều tra: đo bằng Chrome giả lập 414×896 (bài DET 47 câu, cỡ chữ lớn nhất, có bật mắt, đang đọc một câu): `scrollWidth = clientWidth = 414`, không phần tử nào tràn phải. Không tìm được phần tử nào gây tràn, nên KHÔNG khẳng định được nguyên nhân gốc (iOS cho kéo ngang/bật nảy ngang riêng).
+- Sửa phòng thủ: `html, body { overflow-x: clip; overscroll-behavior-x: none; touch-action: pan-y pinch-zoom }`. Đã kiểm tra: thêm một phần tử rộng 900px rồi `scrollTo(200, 0)` thì `scrollX` vẫn 0; cuộn dọc và thanh điều khiển dính dưới vẫn chạy. App không có vùng cuộn ngang nên không ảnh hưởng. Test chống tái phát: `scripts/noSidePan.test.ts` (đọc chữ trong CSS).
+- Chưa kiểm chứng trên iPhone thật; nếu vẫn kéo được thì cần ảnh chụp lúc đang bị và biết đang ở chế độ nào (trình duyệt hay PWA).
