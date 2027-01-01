@@ -2644,6 +2644,500 @@
           "example": "I will check in after lunch."
         }
       ]
+    },
+    {
+      "id": "introducing-claude-fable-5",
+      "kind": "static",
+      "title": "Introducing Claude Fable 5",
+      "langId": "en",
+      "createdAt": 1798768954087,
+      "audioUrl": "lessons/voa/introducing-claude-fable-5.mp3",
+      "duration": 171.672,
+      "sentences": [
+        {
+          "id": "introducing-claude-fable-5-1",
+          "text": "Today we're launching Claude Fable 5, the most capable model we've ever released to the public.",
+          "start": 0.0,
+          "end": 5.77,
+          "subs": {
+            "vi": "Hôm nay chúng tôi ra mắt Claude Fable 5, mô hình mạnh nhất từng được phát hành cho công chúng."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-2",
+          "text": "Fable 5 is a Mythos class model with safeguards that make it ready for general use.",
+          "start": 6.24,
+          "end": 11.63,
+          "subs": {
+            "vi": "Fable 5 là mô hình thuộc hạng Mythos, có các lớp bảo vệ để mọi người dùng được."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-3",
+          "text": "We didn't broadly release our previous model with this level of capability because when we finished training and testing it, we saw that the model, Claude Mythos preview, was finding thousands of cybersecurity vulnerabilities.",
+          "start": 12.1,
+          "end": 24.68,
+          "subs": {
+            "vi": "Chúng tôi đã không phát hành rộng rãi mô hình mạnh ngang mức này trước đó, vì sau khi huấn luyện và thử nghiệm, chúng tôi thấy Claude Mythos Preview tìm ra hàng nghìn lỗ hổng an ninh mạng."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-4",
+          "text": "A model that can find flaws like that can also be used to exploit them.",
+          "start": 25.16,
+          "end": 29.49,
+          "subs": {
+            "vi": "Mô hình tìm được lỗi như vậy cũng có thể bị dùng để khai thác chúng."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-5",
+          "text": "So instead of releasing it, we handed it to the people who protect the world's critical software and put it to work fixing the holes before someone could break through them.",
+          "start": 29.96,
+          "end": 38.78,
+          "subs": {
+            "vi": "Vì vậy thay vì phát hành, chúng tôi giao nó cho những người bảo vệ các phần mềm trọng yếu của thế giới, để vá lỗ hổng trước khi có ai đột nhập."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-6",
+          "text": "It was the right call for the moment, but it was never the goal.",
+          "start": 39.25,
+          "end": 42.86,
+          "subs": {
+            "vi": "Lúc đó đây là quyết định đúng, nhưng chưa bao giờ là đích đến."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-7",
+          "text": "We believe powerful AI should be safe and accessible.",
+          "start": 43.33,
+          "end": 46.65,
+          "subs": {
+            "vi": "Chúng tôi tin AI mạnh phải an toàn và dễ tiếp cận."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-8",
+          "text": "That's why we went to work on Claude Fable 5.",
+          "start": 47.13,
+          "end": 50.16,
+          "subs": {
+            "vi": "Vì thế chúng tôi bắt tay làm Claude Fable 5."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-9",
+          "text": "Every Claude model has safeguards to keep it from doing harm.",
+          "start": 50.63,
+          "end": 54.33,
+          "subs": {
+            "vi": "Mô hình Claude nào cũng có lớp bảo vệ để không gây hại."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-10",
+          "text": "Fable needed more cautious ones than anything we'd built before.",
+          "start": 54.81,
+          "end": 58.7,
+          "subs": {
+            "vi": "Fable cần những lớp bảo vệ thận trọng hơn mọi thứ chúng tôi từng làm."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-11",
+          "text": "Our safety systems for Fable 5 automatically review requests that touch on high-risk areas like cybersecurity or biology.",
+          "start": 59.18,
+          "end": 67.15,
+          "subs": {
+            "vi": "Hệ thống an toàn của Fable 5 tự động xem xét các yêu cầu đụng đến lĩnh vực rủi ro cao như an ninh mạng hay sinh học."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-12",
+          "text": "Those requests are then redirected to Opus 4.8.",
+          "start": 67.63,
+          "end": 71.52,
+          "subs": {
+            "vi": "Những yêu cầu đó sau đó được chuyển sang Opus 4.8."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-13",
+          "text": "We do that intentionally so people can continue to benefit from the capabilities of a powerful model like Fable without the cyber and biology risks that come with it.",
+          "start": 72.0,
+          "end": 81.6,
+          "subs": {
+            "vi": "Chúng tôi cố ý làm vậy để mọi người vẫn hưởng lợi từ một mô hình mạnh như Fable mà không kèm rủi ro về mạng và sinh học."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-14",
+          "text": "The safeguards are broad today, but we'll keep refining them so that they're better at allowing safe requests.",
+          "start": 82.08,
+          "end": 88.21,
+          "subs": {
+            "vi": "Hiện các lớp bảo vệ còn khá rộng, nhưng chúng tôi sẽ tiếp tục tinh chỉnh để yêu cầu an toàn được chấp nhận tốt hơn."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-15",
+          "text": "We built Claude Fable 5 for your most ambitious work.",
+          "start": 88.68,
+          "end": 92.22,
+          "subs": {
+            "vi": "Chúng tôi làm Claude Fable 5 cho những việc tham vọng nhất của bạn."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-16",
+          "text": "It can stay with a problem far longer than any model before it.",
+          "start": 92.69,
+          "end": 96.39,
+          "subs": {
+            "vi": "Nó bám theo một vấn đề lâu hơn hẳn mọi mô hình trước."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-17",
+          "text": "It's highly autonomous and can operate for days without intervention.",
+          "start": 96.87,
+          "end": 101.24,
+          "subs": {
+            "vi": "Nó có tính tự chủ cao và có thể hoạt động nhiều ngày không cần can thiệp."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-18",
+          "text": "And it's not just coding.",
+          "start": 101.72,
+          "end": 103.69,
+          "subs": {
+            "vi": "Và không chỉ viết mã."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-19",
+          "text": "It can take on projects in finance, research, economics, law, complicated tasks that used to need constant supervision.",
+          "start": 104.17,
+          "end": 111.81,
+          "subs": {
+            "vi": "Nó nhận được dự án tài chính, nghiên cứu, kinh tế, luật, những việc phức tạp trước đây cần giám sát liên tục."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-20",
+          "text": "So point it at something that matters.",
+          "start": 112.28,
+          "end": 114.9,
+          "subs": {
+            "vi": "Vậy hãy hướng nó vào điều thật sự quan trọng."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-21",
+          "text": "What's the problem we'll look back on and wonder why it took so long to solve.",
+          "start": 115.38,
+          "end": 119.7,
+          "subs": {
+            "vi": "Vấn đề nào mà sau này nhìn lại, ta sẽ tự hỏi sao mãi mới giải được?"
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-22",
+          "text": "We know what Claude Fable 5 can do.",
+          "start": 120.18,
+          "end": 122.85,
+          "subs": {
+            "vi": "Chúng tôi biết Claude Fable 5 làm được gì."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-23",
+          "text": "The interesting part is what you'll do with it.",
+          "start": 123.32,
+          "end": 126.04,
+          "subs": {
+            "vi": "Điều thú vị là bạn sẽ làm gì với nó."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-24",
+          "text": "Let's review the question.",
+          "start": 126.52,
+          "end": 128.44,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-25",
+          "text": "What is Claude Fable 5?",
+          "start": 128.92,
+          "end": 131.15,
+          "subs": {
+            "vi": "Claude Fable 5 là gì?"
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-26",
+          "text": "It is a Mythos class model with safeguards for general use.",
+          "start": 133.19,
+          "end": 137.11,
+          "subs": {
+            "vi": "Là mô hình hạng Mythos có lớp bảo vệ để mọi người dùng được."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-27",
+          "text": "Why wasn't the previous model broadly released?",
+          "start": 137.58,
+          "end": 140.54,
+          "subs": {
+            "vi": "Vì sao mô hình trước không được phát hành rộng?"
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-28",
+          "text": "It was finding thousands of cybersecurity vulnerabilities.",
+          "start": 142.58,
+          "end": 146.54,
+          "subs": {
+            "vi": "Nó đang tìm ra hàng nghìn lỗ hổng an ninh mạng."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-29",
+          "text": "Who received the previous model?",
+          "start": 147.02,
+          "end": 149.21,
+          "subs": {
+            "vi": "Ai nhận mô hình trước?"
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-30",
+          "text": "The people who protect the world's critical software.",
+          "start": 151.24,
+          "end": 154.47,
+          "subs": {
+            "vi": "Những người bảo vệ phần mềm trọng yếu của thế giới."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-31",
+          "text": "What happens to high-risk requests?",
+          "start": 154.94,
+          "end": 157.44,
+          "subs": {
+            "vi": "Các yêu cầu rủi ro cao được xử lý thế nào?"
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-32",
+          "text": "They are redirected to Opus 4.8.",
+          "start": 159.48,
+          "end": 162.58,
+          "subs": {
+            "vi": "Chúng được chuyển sang Opus 4.8."
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-33",
+          "text": "What kind of work is Fable 5 built for?",
+          "start": 163.05,
+          "end": 165.77,
+          "subs": {
+            "vi": "Fable 5 được làm cho loại việc nào?"
+          }
+        },
+        {
+          "id": "introducing-claude-fable-5-34",
+          "text": "It is built for ambitious, long and complex work.",
+          "start": 167.81,
+          "end": 171.2,
+          "subs": {
+            "vi": "Cho những việc tham vọng, dài và phức tạp."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://www.youtube.com/watch?v=Y9Wz2PV404E",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "TOOLS LEARNING",
+      "vocab": [
+        {
+          "word": "launch",
+          "meaning": "ra mắt",
+          "ipa": "/lɔːntʃ/",
+          "example": "We launch the app tomorrow."
+        },
+        {
+          "word": "capable",
+          "meaning": "có năng lực",
+          "ipa": "/ˈkeɪpəbəl/",
+          "example": "He is very capable."
+        },
+        {
+          "word": "safeguard",
+          "meaning": "lớp bảo vệ",
+          "ipa": "/ˈseɪfɡɑːrd/",
+          "example": "The system has a safeguard."
+        },
+        {
+          "word": "previous",
+          "meaning": "trước đó",
+          "ipa": "/ˈpriːviəs/",
+          "example": "Check the previous report."
+        },
+        {
+          "word": "vulnerability",
+          "meaning": "lỗ hổng",
+          "ipa": "/ˌvʌlnərəˈbɪləti/",
+          "example": "We found a vulnerability."
+        },
+        {
+          "word": "flaw",
+          "meaning": "lỗi, khiếm khuyết",
+          "ipa": "/flɔː/",
+          "example": "The design has a flaw."
+        },
+        {
+          "word": "exploit",
+          "meaning": "khai thác",
+          "ipa": "/ɪkˈsplɔɪt/",
+          "example": "Don't let anyone exploit it."
+        },
+        {
+          "word": "critical",
+          "meaning": "trọng yếu",
+          "ipa": "/ˈkrɪtɪkəl/",
+          "example": "This is a critical system."
+        },
+        {
+          "word": "accessible",
+          "meaning": "dễ tiếp cận",
+          "ipa": "/əkˈsesəbəl/",
+          "example": "The tool is accessible to everyone."
+        },
+        {
+          "word": "cautious",
+          "meaning": "thận trọng",
+          "ipa": "/ˈkɔːʃəs/",
+          "example": "Be cautious during the test."
+        },
+        {
+          "word": "redirect",
+          "meaning": "chuyển hướng",
+          "ipa": "/ˌriːdəˈrekt/",
+          "example": "They redirect my call."
+        },
+        {
+          "word": "refine",
+          "meaning": "tinh chỉnh",
+          "ipa": "/rɪˈfaɪn/",
+          "example": "We refine the process."
+        },
+        {
+          "word": "ambitious",
+          "meaning": "tham vọng",
+          "ipa": "/æmˈbɪʃəs/",
+          "example": "That's an ambitious plan."
+        },
+        {
+          "word": "autonomous",
+          "meaning": "tự chủ",
+          "ipa": "/ɔːˈtɑːnəməs/",
+          "example": "The robot is autonomous."
+        },
+        {
+          "word": "supervision",
+          "meaning": "giám sát",
+          "ipa": "/ˌsuːpərˈvɪʒən/",
+          "example": "New staff need supervision."
+        },
+        {
+          "word": "release to the public",
+          "meaning": "phát hành cho công chúng",
+          "ipa": "/rɪˈliːs tə ðə ˈpʌblɪk/",
+          "example": "The app was released to the public."
+        },
+        {
+          "word": "ready for general use",
+          "meaning": "sẵn sàng cho mọi người dùng",
+          "ipa": "/ˈredi fər ˈdʒenərəl juːs/",
+          "example": "The tool is ready for general use."
+        },
+        {
+          "word": "the right call",
+          "meaning": "quyết định đúng",
+          "ipa": "/ðə raɪt kɔːl/",
+          "example": "Waiting was the right call."
+        },
+        {
+          "word": "put it to work",
+          "meaning": "đưa vào sử dụng",
+          "ipa": "/pʊt ɪt tə wɜːrk/",
+          "example": "We put the new tool to work."
+        },
+        {
+          "word": "go to work on",
+          "meaning": "bắt tay vào làm",
+          "ipa": "/ɡoʊ tə wɜːrk ɑːn/",
+          "example": "We went to work on the bug."
+        },
+        {
+          "word": "keep from doing harm",
+          "meaning": "ngăn gây hại",
+          "ipa": "/kiːp frəm ˈduːɪŋ hɑːrm/",
+          "example": "Rules keep it from doing harm."
+        },
+        {
+          "word": "touch on",
+          "meaning": "liên quan đến",
+          "ipa": "/tʌtʃ ɑːn/",
+          "example": "My question touches on safety."
+        },
+        {
+          "word": "benefit from",
+          "meaning": "hưởng lợi từ",
+          "ipa": "/ˈbenɪfɪt frəm/",
+          "example": "Everyone benefits from clear reports."
+        },
+        {
+          "word": "keep refining",
+          "meaning": "tiếp tục tinh chỉnh",
+          "ipa": "/kiːp rɪˈfaɪnɪŋ/",
+          "example": "We keep refining the test plan."
+        },
+        {
+          "word": "stay with a problem",
+          "meaning": "bám theo một vấn đề",
+          "ipa": "/steɪ wɪð ə ˈprɑːbləm/",
+          "example": "She stays with a problem until it's solved."
+        },
+        {
+          "word": "without intervention",
+          "meaning": "không cần can thiệp",
+          "ipa": "/wɪˈðaʊt ˌɪntərˈvenʃən/",
+          "example": "The test ran without intervention."
+        },
+        {
+          "word": "take on a project",
+          "meaning": "nhận một dự án",
+          "ipa": "/teɪk ɑːn ə ˈprɑːdʒekt/",
+          "example": "I want to take on a new project."
+        },
+        {
+          "word": "look back on",
+          "meaning": "nhìn lại",
+          "ipa": "/lʊk bæk ɑːn/",
+          "example": "I look back on that project often."
+        }
+      ]
     }
   ]
 }

@@ -13693,6 +13693,1704 @@
           "example": "It's a great accomplishment."
         }
       ]
+    },
+    {
+      "id": "a-tranquil-conclusion",
+      "kind": "static",
+      "title": "A-Tranquil-Conclusion",
+      "langId": "en",
+      "createdAt": 1798769975057,
+      "audioUrl": "lessons/voa/a-tranquil-conclusion.mp3",
+      "duration": 266.832,
+      "sentences": [
+        {
+          "id": "a-tranquil-conclusion-1",
+          "text": "In the final chapter of the novel, the main character discovers a hidden paradise that seems perfectly suitable for a peaceful life.",
+          "start": 0.0,
+          "end": 7.74,
+          "subs": {
+            "vi": "Trong chương cuối của cuốn tiểu thuyết, nhân vật chính khám phá ra một thiên đường ẩn giấu, dường như hoàn toàn thích hợp cho một cuộc sống bình yên."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-2",
+          "text": "The sun was burning brightly in the sky, making the day feel like a summer dream.",
+          "start": 8.21,
+          "end": 13.02,
+          "subs": {
+            "vi": "Mặt trời rực sáng trên bầu trời, khiến ngày hôm ấy như một giấc mơ mùa hè."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-3",
+          "text": "Despite the last-minute change in the plot, the author managed to illustrate the scene vividly.",
+          "start": 13.49,
+          "end": 18.99,
+          "subs": {
+            "vi": "Dù cốt truyện thay đổi vào phút chót, tác giả vẫn khắc họa khung cảnh một cách sống động."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-4",
+          "text": "The protagonist, feeling equally excited and nervous, realized that life had not treated him unfairly after all.",
+          "start": 19.47,
+          "end": 26.29,
+          "subs": {
+            "vi": "Nhân vật chính, vừa háo hức vừa hồi hộp, nhận ra rằng rốt cuộc cuộc đời cũng không đối xử bất công với mình."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-5",
+          "text": "With a contented sigh, he walked away, using the stars to guide his path.",
+          "start": 26.76,
+          "end": 31.28,
+          "subs": {
+            "vi": "Anh thở dài mãn nguyện rồi bước đi, để những vì sao dẫn đường."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-6",
+          "text": "Let's review the question.",
+          "start": 31.76,
+          "end": 33.68,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-7",
+          "text": "Do you like reading novels?",
+          "start": 34.16,
+          "end": 36.2,
+          "subs": {
+            "vi": "Bạn có thích đọc tiểu thuyết không?"
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-8",
+          "text": "Yes, I do, especially when the main character feels real to me.",
+          "start": 38.24,
+          "end": 42.16,
+          "subs": {
+            "vi": "Có, nhất là khi nhân vật chính khiến tôi thấy chân thật."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-9",
+          "text": "I don't read every day, but I enjoy a few pages before bed.",
+          "start": 43.88,
+          "end": 47.87,
+          "subs": {
+            "vi": "Tôi không đọc mỗi ngày, nhưng thích đọc vài trang trước khi ngủ."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-10",
+          "text": "It helps me clear my mind after work.",
+          "start": 49.59,
+          "end": 52.34,
+          "subs": {
+            "vi": "Nó giúp đầu óc tôi thư thái sau giờ làm."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-11",
+          "text": "Where do you go when you want to relax?",
+          "start": 52.81,
+          "end": 55.1,
+          "subs": {
+            "vi": "Bạn đi đâu khi muốn thư giãn?"
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-12",
+          "text": "I usually go to a quiet park near my home.",
+          "start": 57.13,
+          "end": 60.23,
+          "subs": {
+            "vi": "Tôi thường đến một công viên yên tĩnh gần nhà."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-13",
+          "text": "It's perfectly suitable for a short walk.",
+          "start": 61.96,
+          "end": 64.75,
+          "subs": {
+            "vi": "Nơi đó hoàn toàn thích hợp để đi dạo ngắn."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-14",
+          "text": "When the sun is not burning brightly, I can stay there for an hour.",
+          "start": 66.47,
+          "end": 70.48,
+          "subs": {
+            "vi": "Khi trời không nắng gắt, tôi có thể ở đó cả tiếng."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-15",
+          "text": "Why do many people like stories with a happy ending?",
+          "start": 70.96,
+          "end": 74.04,
+          "subs": {
+            "vi": "Vì sao nhiều người thích truyện có cái kết có hậu?"
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-16",
+          "text": "I think the main reason is that a happy ending gives people hope.",
+          "start": 76.07,
+          "end": 80.13,
+          "subs": {
+            "vi": "Tôi nghĩ lý do chính là cái kết có hậu cho người ta hy vọng."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-17",
+          "text": "In real life, many problems have no clear answer, and sometimes people feel that life treats them unfairly.",
+          "start": 81.85,
+          "end": 88.27,
+          "subs": {
+            "vi": "Ngoài đời, nhiều vấn đề không có lời giải rõ ràng, và đôi khi người ta thấy cuộc đời đối xử bất công với mình."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-18",
+          "text": "A story, however, can show that effort and patience are finally rewarded.",
+          "start": 89.99,
+          "end": 94.61,
+          "subs": {
+            "vi": "Còn một câu chuyện có thể cho thấy nỗ lực và kiên nhẫn cuối cùng được đền đáp."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-19",
+          "text": "For example, readers often breathe a contented sigh when the main character finally finds a peaceful home.",
+          "start": 96.33,
+          "end": 102.67,
+          "subs": {
+            "vi": "Ví dụ, người đọc thường thở phào mãn nguyện khi nhân vật chính cuối cùng tìm được mái ấm bình yên."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-20",
+          "text": "That feeling stays with them after they close the book.",
+          "start": 104.39,
+          "end": 107.79,
+          "subs": {
+            "vi": "Cảm giác đó còn đọng lại sau khi họ gấp sách."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-21",
+          "text": "So a happy ending is not only pleasant but also encouraging.",
+          "start": 109.51,
+          "end": 113.5,
+          "subs": {
+            "vi": "Vì vậy cái kết có hậu không chỉ dễ chịu mà còn khích lệ."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-22",
+          "text": "Do you think reading a story is better than watching it as a film?",
+          "start": 113.97,
+          "end": 117.56,
+          "subs": {
+            "vi": "Bạn có nghĩ đọc truyện hay hơn xem phim chuyển thể không?"
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-23",
+          "text": "In my opinion, reading is often better for the imagination.",
+          "start": 119.59,
+          "end": 123.53,
+          "subs": {
+            "vi": "Theo tôi, đọc thường tốt hơn cho trí tưởng tượng."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-24",
+          "text": "A film shows us exactly what a place looks like, so we have little to add.",
+          "start": 125.25,
+          "end": 129.8,
+          "subs": {
+            "vi": "Phim cho ta thấy chính xác nơi đó trông thế nào, nên ta ít phải tự thêm vào."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-25",
+          "text": "A book only uses words, and each reader has to build the picture alone.",
+          "start": 131.52,
+          "end": 136.11,
+          "subs": {
+            "vi": "Sách chỉ dùng chữ, mỗi người đọc phải tự dựng nên hình ảnh."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-26",
+          "text": "For instance, when a writer mentions a hidden paradise, one person may imagine a beach, while another sees a green valley.",
+          "start": 137.83,
+          "end": 144.97,
+          "subs": {
+            "vi": "Ví dụ, khi nhà văn nhắc đến một thiên đường ẩn giấu, người này hình dung bãi biển, người kia thấy thung lũng xanh."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-27",
+          "text": "Of course, a good film can also illustrate a scene vividly.",
+          "start": 146.69,
+          "end": 150.44,
+          "subs": {
+            "vi": "Dĩ nhiên, một bộ phim hay cũng có thể khắc họa cảnh sống động."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-28",
+          "text": "However, I believe books leave more room for our own ideas.",
+          "start": 152.16,
+          "end": 155.84,
+          "subs": {
+            "vi": "Tuy nhiên, tôi tin sách chừa nhiều chỗ hơn cho ý tưởng của riêng ta."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-29",
+          "text": "What helps people make the right choices in life?",
+          "start": 156.32,
+          "end": 159.37,
+          "subs": {
+            "vi": "Điều gì giúp người ta đưa ra lựa chọn đúng trong đời?"
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-30",
+          "text": "I believe clear personal values help the most.",
+          "start": 161.41,
+          "end": 164.56,
+          "subs": {
+            "vi": "Tôi tin giá trị sống rõ ràng giúp nhiều nhất."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-31",
+          "text": "Values work like stars at night, because they guide our path when we are not sure where to go.",
+          "start": 166.28,
+          "end": 171.56,
+          "subs": {
+            "vi": "Giá trị sống giống sao đêm, vì chúng dẫn đường cho ta khi ta không chắc nên đi đâu."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-32",
+          "text": "Without them, people may simply follow others or change direction too quickly.",
+          "start": 173.29,
+          "end": 178.38,
+          "subs": {
+            "vi": "Không có chúng, người ta dễ chạy theo người khác hoặc đổi hướng quá vội."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-33",
+          "text": "For example, someone who values family may refuse a job that keeps them away from home every weekend.",
+          "start": 180.1,
+          "end": 186.33,
+          "subs": {
+            "vi": "Ví dụ, người coi trọng gia đình có thể từ chối công việc khiến họ xa nhà mọi cuối tuần."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-34",
+          "text": "Advice from others is useful too, especially when there is a last-minute change.",
+          "start": 188.05,
+          "end": 192.86,
+          "subs": {
+            "vi": "Lời khuyên của người khác cũng hữu ích, nhất là khi có thay đổi phút chót."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-35",
+          "text": "In the end, though, we should choose what matches our own values.",
+          "start": 194.58,
+          "end": 198.28,
+          "subs": {
+            "vi": "Nhưng cuối cùng, ta nên chọn điều phù hợp với giá trị của chính mình."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-36",
+          "text": "Part 2: Describe a quiet place where you like to relax.",
+          "start": 200.0,
+          "end": 203.63,
+          "subs": {
+            "vi": "Bài nói Part 2: Hãy miêu tả một nơi yên tĩnh bạn thích đến thư giãn."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-37",
+          "text": "You should say where it is, how often you go there, what you do there, and why you like it.",
+          "start": 205.36,
+          "end": 210.16,
+          "subs": {
+            "vi": "Bạn nên nói nơi đó ở đâu, bao lâu đến một lần, làm gì ở đó và vì sao thích."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-38",
+          "text": "Well, I'd like to talk about a small lake not far from my home.",
+          "start": 211.89,
+          "end": 215.76,
+          "subs": {
+            "vi": "À, tôi muốn kể về một cái hồ nhỏ không xa nhà."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-39",
+          "text": "It's not famous, but to me it's like a hidden paradise.",
+          "start": 217.48,
+          "end": 220.97,
+          "subs": {
+            "vi": "Nó không nổi tiếng, nhưng với tôi nó như một thiên đường ẩn giấu."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-40",
+          "text": "I usually go there at the weekend, when I have some free time.",
+          "start": 222.69,
+          "end": 226.53,
+          "subs": {
+            "vi": "Tôi thường đến đó cuối tuần, khi rảnh."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-41",
+          "text": "I like to wake up early and get there before the sun starts burning brightly.",
+          "start": 228.26,
+          "end": 232.58,
+          "subs": {
+            "vi": "Tôi thích dậy sớm và đến trước khi trời bắt đầu nắng gắt."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-42",
+          "text": "First, I take a walk around the lake and enjoy the fresh air.",
+          "start": 234.31,
+          "end": 238.2,
+          "subs": {
+            "vi": "Đầu tiên, tôi đi dạo quanh hồ và tận hưởng không khí trong lành."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-43",
+          "text": "After that, I sit under a tree and read a few pages of a novel.",
+          "start": 239.92,
+          "end": 244.01,
+          "subs": {
+            "vi": "Sau đó tôi ngồi dưới gốc cây đọc vài trang tiểu thuyết."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-44",
+          "text": "Sometimes my wife comes with me, and we talk about our week.",
+          "start": 245.73,
+          "end": 249.46,
+          "subs": {
+            "vi": "Thỉnh thoảng vợ đi cùng, và chúng tôi kể chuyện trong tuần."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-45",
+          "text": "The main reason I like it is that it helps me clear my mind.",
+          "start": 251.18,
+          "end": 255.1,
+          "subs": {
+            "vi": "Lý do chính tôi thích là nó giúp đầu óc tôi thư thái."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-46",
+          "text": "On top of that, it's perfectly suitable for people who need some quiet time.",
+          "start": 256.82,
+          "end": 261.34,
+          "subs": {
+            "vi": "Hơn nữa, nơi đó hoàn toàn thích hợp cho ai cần chút yên tĩnh."
+          }
+        },
+        {
+          "id": "a-tranquil-conclusion-47",
+          "text": "So, whenever I feel stressed, that's the place I go.",
+          "start": 263.06,
+          "end": 266.36,
+          "subs": {
+            "vi": "Vì vậy, mỗi khi căng thẳng, đó là nơi tôi tìm đến."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "chapter",
+          "meaning": "chương",
+          "ipa": "/ˈtʃæptər/",
+          "example": "Read the first chapter."
+        },
+        {
+          "word": "novel",
+          "meaning": "tiểu thuyết",
+          "ipa": "/ˈnɑːvəl/",
+          "example": "I enjoyed this novel."
+        },
+        {
+          "word": "main character",
+          "meaning": "nhân vật chính",
+          "ipa": "/meɪn ˈkærəktər/",
+          "example": "The main character is brave."
+        },
+        {
+          "word": "discover",
+          "meaning": "khám phá",
+          "ipa": "/dɪˈskʌvər/",
+          "example": "We discovered a small café."
+        },
+        {
+          "word": "hidden",
+          "meaning": "ẩn giấu",
+          "ipa": "/ˈhɪdən/",
+          "example": "It is a hidden place."
+        },
+        {
+          "word": "paradise",
+          "meaning": "thiên đường",
+          "ipa": "/ˈpærədaɪs/",
+          "example": "This island is a paradise."
+        },
+        {
+          "word": "suitable",
+          "meaning": "thích hợp",
+          "ipa": "/ˈsuːtəbəl/",
+          "example": "This room is suitable."
+        },
+        {
+          "word": "peaceful",
+          "meaning": "bình yên",
+          "ipa": "/ˈpiːsfəl/",
+          "example": "I want a peaceful life."
+        },
+        {
+          "word": "burn",
+          "meaning": "cháy, chiếu gắt",
+          "ipa": "/bɜːrn/",
+          "example": "The sun burns my skin."
+        },
+        {
+          "word": "brightly",
+          "meaning": "rực rỡ",
+          "ipa": "/ˈbraɪtli/",
+          "example": "The stars shine brightly."
+        },
+        {
+          "word": "last-minute",
+          "meaning": "phút chót",
+          "ipa": "/ˌlæst ˈmɪnɪt/",
+          "example": "It was a last-minute change."
+        },
+        {
+          "word": "plot",
+          "meaning": "cốt truyện",
+          "ipa": "/plɑːt/",
+          "example": "The plot is simple."
+        },
+        {
+          "word": "illustrate",
+          "meaning": "minh họa, khắc họa",
+          "ipa": "/ˈɪləstreɪt/",
+          "example": "Examples illustrate the idea."
+        },
+        {
+          "word": "vividly",
+          "meaning": "sống động",
+          "ipa": "/ˈvɪvɪdli/",
+          "example": "I vividly remember that day."
+        },
+        {
+          "word": "protagonist",
+          "meaning": "nhân vật chính",
+          "ipa": "/prəˈtæɡənɪst/",
+          "example": "The protagonist is a doctor."
+        },
+        {
+          "word": "equally",
+          "meaning": "như nhau",
+          "ipa": "/ˈiːkwəli/",
+          "example": "Both are equally important."
+        },
+        {
+          "word": "nervous",
+          "meaning": "hồi hộp",
+          "ipa": "/ˈnɜːrvəs/",
+          "example": "I felt nervous."
+        },
+        {
+          "word": "unfairly",
+          "meaning": "bất công",
+          "ipa": "/ˌʌnˈferli/",
+          "example": "He was treated unfairly."
+        },
+        {
+          "word": "contented",
+          "meaning": "mãn nguyện",
+          "ipa": "/kənˈtentɪd/",
+          "example": "She gave a contented smile."
+        },
+        {
+          "word": "guide",
+          "meaning": "dẫn đường",
+          "ipa": "/ɡaɪd/",
+          "example": "The map will guide us."
+        }
+      ]
+    },
+    {
+      "id": "building-trust-through-community-health-nursing",
+      "kind": "static",
+      "title": "Building-Trust-Through-Community-Health-Nursing",
+      "langId": "en",
+      "createdAt": 1798770214788,
+      "audioUrl": "lessons/voa/building-trust-through-community-health-nursing.mp3",
+      "duration": 281.208,
+      "sentences": [
+        {
+          "id": "building-trust-through-community-health-nursing-1",
+          "text": "Maria works as a public health nurse in her local community.",
+          "start": 0.0,
+          "end": 3.7,
+          "subs": {
+            "vi": "Maria làm điều dưỡng y tế công cộng tại địa phương."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-2",
+          "text": "She visits families in their homes and talks to them about vaccines and other health topics.",
+          "start": 4.18,
+          "end": 9.49,
+          "subs": {
+            "vi": "Cô đến thăm các gia đình tại nhà và trò chuyện với họ về vắc-xin cùng những chủ đề sức khỏe khác."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-3",
+          "text": "Many families are new to the country and have questions about vaccines.",
+          "start": 9.96,
+          "end": 14.38,
+          "subs": {
+            "vi": "Nhiều gia đình mới đến đất nước này và có thắc mắc về vắc-xin."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-4",
+          "text": "Maria listens to their concerns and explains how vaccines work to protect their children.",
+          "start": 14.86,
+          "end": 20.22,
+          "subs": {
+            "vi": "Maria lắng nghe những lo lắng của họ và giải thích cách vắc-xin hoạt động để bảo vệ con em họ."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-5",
+          "text": "She speaks their language and understands their culture, which helps build trust with the families.",
+          "start": 20.69,
+          "end": 26.07,
+          "subs": {
+            "vi": "Cô nói được ngôn ngữ của họ và hiểu văn hóa của họ, nhờ đó xây dựng được lòng tin với các gia đình."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-6",
+          "text": "Let's review the question.",
+          "start": 26.55,
+          "end": 28.43,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-7",
+          "text": "Do you know your neighbours well?",
+          "start": 28.9,
+          "end": 30.85,
+          "subs": {
+            "vi": "Bạn có biết rõ hàng xóm không?"
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-8",
+          "text": "Yes, I know a few of them quite well.",
+          "start": 32.89,
+          "end": 35.63,
+          "subs": {
+            "vi": "Có, tôi biết khá rõ vài người."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-9",
+          "text": "We often talk about simple things, such as food or work.",
+          "start": 37.35,
+          "end": 41.63,
+          "subs": {
+            "vi": "Chúng tôi hay trò chuyện về những chuyện đơn giản như ăn uống hay công việc."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-10",
+          "text": "It's nice to have friendly people in my local community.",
+          "start": 43.35,
+          "end": 47.49,
+          "subs": {
+            "vi": "Thật vui khi khu mình sống có những người thân thiện."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-11",
+          "text": "How do you take care of your health?",
+          "start": 47.96,
+          "end": 50.15,
+          "subs": {
+            "vi": "Bạn chăm sóc sức khỏe thế nào?"
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-12",
+          "text": "I try to sleep early and eat clean food at home.",
+          "start": 52.18,
+          "end": 55.82,
+          "subs": {
+            "vi": "Tôi cố ngủ sớm và ăn đồ sạch ở nhà."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-13",
+          "text": "I also read about simple health topics when I have time.",
+          "start": 57.54,
+          "end": 61.82,
+          "subs": {
+            "vi": "Tôi cũng đọc về các chủ đề sức khỏe đơn giản khi rảnh."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-14",
+          "text": "If I have any questions about my health, I ask a doctor.",
+          "start": 63.54,
+          "end": 67.79,
+          "subs": {
+            "vi": "Nếu có thắc mắc về sức khỏe, tôi hỏi bác sĩ."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-15",
+          "text": "Why is trust important between health workers and patients?",
+          "start": 68.27,
+          "end": 71.83,
+          "subs": {
+            "vi": "Vì sao lòng tin giữa nhân viên y tế và bệnh nhân lại quan trọng?"
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-16",
+          "text": "I think trust is important because health is a very personal matter.",
+          "start": 73.86,
+          "end": 79.05,
+          "subs": {
+            "vi": "Tôi nghĩ lòng tin quan trọng vì sức khỏe là chuyện rất riêng tư."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-17",
+          "text": "Patients need to feel safe before they share their worries honestly.",
+          "start": 80.77,
+          "end": 85.39,
+          "subs": {
+            "vi": "Người bệnh cần thấy an tâm thì mới chia sẻ thật những lo lắng."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-18",
+          "text": "If they do not trust the nurse, they may hide information or ignore good advice.",
+          "start": 87.11,
+          "end": 92.66,
+          "subs": {
+            "vi": "Nếu không tin điều dưỡng, họ có thể giấu thông tin hoặc bỏ qua lời khuyên đúng."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-19",
+          "text": "For example, parents are more likely to ask questions about vaccines when someone listens to their concerns patiently.",
+          "start": 94.38,
+          "end": 102.34,
+          "subs": {
+            "vi": "Ví dụ, cha mẹ dễ đặt câu hỏi về vắc-xin hơn khi có người kiên nhẫn lắng nghe lo lắng của họ."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-20",
+          "text": "Then the health worker can give them clear and correct information.",
+          "start": 104.06,
+          "end": 108.72,
+          "subs": {
+            "vi": "Khi đó nhân viên y tế có thể cho họ thông tin rõ ràng, chính xác."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-21",
+          "text": "So building trust is often the first step to good care.",
+          "start": 110.44,
+          "end": 114.43,
+          "subs": {
+            "vi": "Vì vậy xây dựng lòng tin thường là bước đầu của việc chăm sóc tốt."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-22",
+          "text": "What difficulties do people face when they are new to a country?",
+          "start": 114.91,
+          "end": 118.56,
+          "subs": {
+            "vi": "Người mới đến một đất nước thường gặp khó khăn gì?"
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-23",
+          "text": "In my view, language is probably the biggest difficulty.",
+          "start": 120.6,
+          "end": 124.88,
+          "subs": {
+            "vi": "Theo tôi, ngôn ngữ có lẽ là khó khăn lớn nhất."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-24",
+          "text": "People who are new to the country may not understand forms, signs or instructions.",
+          "start": 126.6,
+          "end": 132.46,
+          "subs": {
+            "vi": "Người mới đến đất nước có thể không hiểu giấy tờ, biển báo hay hướng dẫn."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-25",
+          "text": "As a result, simple tasks, such as seeing a doctor, can become stressful.",
+          "start": 134.18,
+          "end": 139.49,
+          "subs": {
+            "vi": "Do đó, việc đơn giản như đi khám cũng thành căng thẳng."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-26",
+          "text": "Cultural differences can also make them feel lost or lonely.",
+          "start": 141.22,
+          "end": 145.85,
+          "subs": {
+            "vi": "Khác biệt văn hóa cũng có thể khiến họ thấy lạc lõng, cô đơn."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-27",
+          "text": "For instance, a polite habit at home may seem strange in the new place.",
+          "start": 147.58,
+          "end": 152.74,
+          "subs": {
+            "vi": "Ví dụ, một thói quen lịch sự ở quê nhà có thể lạ lẫm ở nơi mới."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-28",
+          "text": "However, a helpful person in the local community can make this period much easier.",
+          "start": 154.47,
+          "end": 160.4,
+          "subs": {
+            "vi": "Tuy nhiên, một người nhiệt tình ở địa phương có thể giúp giai đoạn này dễ hơn nhiều."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-29",
+          "text": "How can communities help people get correct health information?",
+          "start": 160.88,
+          "end": 164.53,
+          "subs": {
+            "vi": "Cộng đồng có thể giúp người dân nhận thông tin sức khỏe đúng bằng cách nào?"
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-30",
+          "text": "I believe the information should be easy to reach and easy to understand.",
+          "start": 166.56,
+          "end": 171.97,
+          "subs": {
+            "vi": "Tôi tin thông tin phải dễ tiếp cận và dễ hiểu."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-31",
+          "text": "Many people feel confused by long documents and difficult medical words.",
+          "start": 173.69,
+          "end": 179.0,
+          "subs": {
+            "vi": "Nhiều người bối rối trước tài liệu dài và thuật ngữ y khoa khó."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-32",
+          "text": "Therefore, health workers should explain how things work in everyday language.",
+          "start": 180.73,
+          "end": 185.89,
+          "subs": {
+            "vi": "Vì vậy nhân viên y tế nên giải thích mọi thứ hoạt động ra sao bằng lời lẽ đời thường."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-33",
+          "text": "For example, a public health nurse can visit families in their homes and answer questions face to face.",
+          "start": 187.62,
+          "end": 195.02,
+          "subs": {
+            "vi": "Ví dụ, điều dưỡng y tế công cộng có thể đến thăm các gia đình tại nhà và trả lời trực tiếp."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-34",
+          "text": "Local centres could also offer short talks in different languages.",
+          "start": 196.74,
+          "end": 201.59,
+          "subs": {
+            "vi": "Trung tâm địa phương cũng có thể tổ chức buổi nói chuyện ngắn bằng nhiều ngôn ngữ."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-35",
+          "text": "In this way, families can make decisions with more confidence.",
+          "start": 203.31,
+          "end": 207.83,
+          "subs": {
+            "vi": "Nhờ vậy, các gia đình có thể quyết định tự tin hơn."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-36",
+          "text": "Part 2: Describe a person in your area who is helpful to others.",
+          "start": 209.56,
+          "end": 214.39,
+          "subs": {
+            "vi": "Bài nói Part 2: Hãy miêu tả một người ở khu bạn hay giúp đỡ người khác."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-37",
+          "text": "You should say who the person is, how you know them, what they do, and why you think they are helpful.",
+          "start": 216.11,
+          "end": 222.28,
+          "subs": {
+            "vi": "Bạn nên nói người đó là ai, bạn biết họ thế nào, họ làm gì và vì sao bạn thấy họ tốt bụng."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-38",
+          "text": "Well, I'd like to talk about a woman who lives next door to me.",
+          "start": 224.01,
+          "end": 228.12,
+          "subs": {
+            "vi": "À, tôi muốn kể về một cô sống cạnh nhà tôi."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-39",
+          "text": "I got to know her when I first moved to the neighbourhood.",
+          "start": 229.84,
+          "end": 233.54,
+          "subs": {
+            "vi": "Tôi quen cô khi mới chuyển đến khu này."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-40",
+          "text": "At that time, I didn't know anyone, so I felt a bit lost.",
+          "start": 235.26,
+          "end": 239.4,
+          "subs": {
+            "vi": "Lúc đó tôi không quen ai nên hơi lạc lõng."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-41",
+          "text": "She came to say hello and told me where to buy fresh food.",
+          "start": 241.12,
+          "end": 245.26,
+          "subs": {
+            "vi": "Cô sang chào và chỉ tôi chỗ mua thực phẩm tươi."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-42",
+          "text": "She is always patient, and she listens to people carefully.",
+          "start": 246.98,
+          "end": 251.11,
+          "subs": {
+            "vi": "Cô luôn kiên nhẫn và lắng nghe mọi người chăm chú."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-43",
+          "text": "For example, when someone has a problem, she tries to find help for them.",
+          "start": 252.84,
+          "end": 257.47,
+          "subs": {
+            "vi": "Ví dụ, khi ai gặp khó, cô cố tìm người giúp."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-44",
+          "text": "She also cares a lot about our local community.",
+          "start": 259.2,
+          "end": 262.83,
+          "subs": {
+            "vi": "Cô cũng rất quan tâm đến khu dân cư của chúng tôi."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-45",
+          "text": "On top of that, she never asks for anything in return.",
+          "start": 264.55,
+          "end": 268.61,
+          "subs": {
+            "vi": "Hơn nữa, cô không bao giờ đòi đáp lại."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-46",
+          "text": "The main reason I admire her is that she helps people feel at home.",
+          "start": 270.33,
+          "end": 275.31,
+          "subs": {
+            "vi": "Lý do chính tôi quý cô là cô giúp người khác thấy như ở nhà."
+          }
+        },
+        {
+          "id": "building-trust-through-community-health-nursing-47",
+          "text": "So, she has really built trust with everyone around her.",
+          "start": 277.03,
+          "end": 280.73,
+          "subs": {
+            "vi": "Vì vậy cô đã thật sự xây dựng được lòng tin với mọi người xung quanh."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "nurse",
+          "meaning": "điều dưỡng",
+          "ipa": "/nɜːrs/",
+          "example": "The nurse was very kind."
+        },
+        {
+          "word": "public health",
+          "meaning": "y tế công cộng",
+          "ipa": "/ˌpʌblɪk ˈhelθ/",
+          "example": "She studies public health."
+        },
+        {
+          "word": "local",
+          "meaning": "địa phương",
+          "ipa": "/ˈloʊkəl/",
+          "example": "I shop at local markets."
+        },
+        {
+          "word": "community",
+          "meaning": "cộng đồng",
+          "ipa": "/kəˈmjuːnəti/",
+          "example": "Our community is friendly."
+        },
+        {
+          "word": "visit",
+          "meaning": "đến thăm",
+          "ipa": "/ˈvɪzɪt/",
+          "example": "I visit my parents."
+        },
+        {
+          "word": "vaccine",
+          "meaning": "vắc-xin",
+          "ipa": "/vækˈsiːn/",
+          "example": "The vaccine protects children."
+        },
+        {
+          "word": "topic",
+          "meaning": "chủ đề",
+          "ipa": "/ˈtɑːpɪk/",
+          "example": "It's an interesting topic."
+        },
+        {
+          "word": "country",
+          "meaning": "đất nước",
+          "ipa": "/ˈkʌntri/",
+          "example": "It's a beautiful country."
+        },
+        {
+          "word": "question",
+          "meaning": "câu hỏi",
+          "ipa": "/ˈkwestʃən/",
+          "example": "May I ask a question?"
+        },
+        {
+          "word": "listen",
+          "meaning": "lắng nghe",
+          "ipa": "/ˈlɪsən/",
+          "example": "Please listen carefully."
+        },
+        {
+          "word": "concern",
+          "meaning": "mối lo",
+          "ipa": "/kənˈsɜːrn/",
+          "example": "I understand your concern."
+        },
+        {
+          "word": "explain",
+          "meaning": "giải thích",
+          "ipa": "/ɪkˈspleɪn/",
+          "example": "Can you explain this?"
+        },
+        {
+          "word": "work",
+          "meaning": "hoạt động",
+          "ipa": "/wɜːrk/",
+          "example": "How does it work?"
+        },
+        {
+          "word": "protect",
+          "meaning": "bảo vệ",
+          "ipa": "/prəˈtekt/",
+          "example": "Helmets protect our heads."
+        },
+        {
+          "word": "children",
+          "meaning": "trẻ em",
+          "ipa": "/ˈtʃɪldrən/",
+          "example": "The children are playing."
+        },
+        {
+          "word": "language",
+          "meaning": "ngôn ngữ",
+          "ipa": "/ˈlæŋɡwɪdʒ/",
+          "example": "I'm learning a language."
+        },
+        {
+          "word": "understand",
+          "meaning": "hiểu",
+          "ipa": "/ˌʌndərˈstænd/",
+          "example": "I understand you."
+        },
+        {
+          "word": "culture",
+          "meaning": "văn hóa",
+          "ipa": "/ˈkʌltʃər/",
+          "example": "I respect their culture."
+        },
+        {
+          "word": "trust",
+          "meaning": "lòng tin",
+          "ipa": "/trʌst/",
+          "example": "Trust takes time."
+        },
+        {
+          "word": "build",
+          "meaning": "xây dựng",
+          "ipa": "/bɪld/",
+          "example": "We build strong friendships."
+        }
+      ]
+    },
+    {
+      "id": "the-final-touch",
+      "kind": "static",
+      "title": "The-Final-Touch",
+      "langId": "en",
+      "createdAt": 1798770436417,
+      "audioUrl": "lessons/voa/the-final-touch.mp3",
+      "duration": 255.504,
+      "sentences": [
+        {
+          "id": "the-final-touch-1",
+          "text": "When she walked into her home, a surprise awaited her.",
+          "start": 0.0,
+          "end": 3.27,
+          "subs": {
+            "vi": "Khi bước vào nhà, cô gặp một bất ngờ."
+          }
+        },
+        {
+          "id": "the-final-touch-2",
+          "text": "The walls were painted in her favorite color, and there was a new sofa in the living room.",
+          "start": 3.74,
+          "end": 8.94,
+          "subs": {
+            "vi": "Tường được sơn màu cô yêu thích, và trong phòng khách có một chiếc ghế sofa mới."
+          }
+        },
+        {
+          "id": "the-final-touch-3",
+          "text": "She had been afraid that the renovations would not be finished before her parents' visit.",
+          "start": 9.41,
+          "end": 14.26,
+          "subs": {
+            "vi": "Cô từng lo việc sửa sang sẽ không xong trước khi bố mẹ đến thăm."
+          }
+        },
+        {
+          "id": "the-final-touch-4",
+          "text": "But now, with everything set up, she felt a sense of relief.",
+          "start": 14.74,
+          "end": 18.49,
+          "subs": {
+            "vi": "Nhưng giờ mọi thứ đã đâu vào đấy, cô thấy nhẹ nhõm."
+          }
+        },
+        {
+          "id": "the-final-touch-5",
+          "text": "She had worked hard to ensure that this type of project didn't fail, and seeing the results, she knew her efforts were worth it.",
+          "start": 18.96,
+          "end": 26.19,
+          "subs": {
+            "vi": "Cô đã bỏ nhiều công sức để bảo đảm dự án kiểu này không thất bại, và khi nhìn thấy kết quả, cô biết công sức của mình thật xứng đáng."
+          }
+        },
+        {
+          "id": "the-final-touch-6",
+          "text": "This was the last room to be done, and even her skeptical friend had to admit it looked amazing.",
+          "start": 26.67,
+          "end": 32.65,
+          "subs": {
+            "vi": "Đây là căn phòng cuối cùng được hoàn thiện, và ngay cả người bạn hay hoài nghi của cô cũng phải thừa nhận rằng trông nó thật tuyệt."
+          }
+        },
+        {
+          "id": "the-final-touch-7",
+          "text": "Let's review the question.",
+          "start": 33.13,
+          "end": 34.86,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "the-final-touch-8",
+          "text": "What is your favourite room at home?",
+          "start": 35.33,
+          "end": 37.33,
+          "subs": {
+            "vi": "Bạn thích phòng nào nhất trong nhà?"
+          }
+        },
+        {
+          "id": "the-final-touch-9",
+          "text": "My favourite room is the living room.",
+          "start": 39.37,
+          "end": 41.87,
+          "subs": {
+            "vi": "Phòng tôi thích nhất là phòng khách."
+          }
+        },
+        {
+          "id": "the-final-touch-10",
+          "text": "It's where my wife and I talk after dinner.",
+          "start": 43.59,
+          "end": 46.19,
+          "subs": {
+            "vi": "Đó là nơi vợ chồng tôi trò chuyện sau bữa tối."
+          }
+        },
+        {
+          "id": "the-final-touch-11",
+          "text": "When everything is neat and organized, I feel very relaxed there.",
+          "start": 47.91,
+          "end": 52.05,
+          "subs": {
+            "vi": "Khi mọi thứ gọn gàng, ngăn nắp, tôi thấy rất thư giãn."
+          }
+        },
+        {
+          "id": "the-final-touch-12",
+          "text": "Do you like surprises?",
+          "start": 52.52,
+          "end": 54.14,
+          "subs": {
+            "vi": "Bạn có thích bất ngờ không?"
+          }
+        },
+        {
+          "id": "the-final-touch-13",
+          "text": "Yes, I do, as long as they are pleasant ones.",
+          "start": 56.17,
+          "end": 59.13,
+          "subs": {
+            "vi": "Có, miễn là bất ngờ dễ chịu."
+          }
+        },
+        {
+          "id": "the-final-touch-14",
+          "text": "A small gift or a nice meal can make my day.",
+          "start": 60.85,
+          "end": 63.93,
+          "subs": {
+            "vi": "Một món quà nhỏ hay bữa ăn ngon đủ làm tôi vui cả ngày."
+          }
+        },
+        {
+          "id": "the-final-touch-15",
+          "text": "However, I'm not keen on big surprises at work.",
+          "start": 65.65,
+          "end": 68.71,
+          "subs": {
+            "vi": "Tuy nhiên, tôi không thích những bất ngờ lớn ở chỗ làm."
+          }
+        },
+        {
+          "id": "the-final-touch-16",
+          "text": "How can the colour of a room affect the way people feel?",
+          "start": 69.18,
+          "end": 72.67,
+          "subs": {
+            "vi": "Màu sắc căn phòng ảnh hưởng đến cảm giác con người ra sao?"
+          }
+        },
+        {
+          "id": "the-final-touch-17",
+          "text": "I think colour can change the mood of a room quite a lot.",
+          "start": 74.7,
+          "end": 77.97,
+          "subs": {
+            "vi": "Tôi nghĩ màu sắc có thể thay đổi không khí căn phòng khá nhiều."
+          }
+        },
+        {
+          "id": "the-final-touch-18",
+          "text": "We look at the walls all the time, even when we do not pay attention to them.",
+          "start": 79.69,
+          "end": 84.05,
+          "subs": {
+            "vi": "Ta nhìn tường suốt, kể cả khi không để ý."
+          }
+        },
+        {
+          "id": "the-final-touch-19",
+          "text": "Light colours usually make a small space feel bigger and calmer.",
+          "start": 85.77,
+          "end": 89.54,
+          "subs": {
+            "vi": "Màu sáng thường làm không gian nhỏ có cảm giác rộng và yên hơn."
+          }
+        },
+        {
+          "id": "the-final-touch-20",
+          "text": "For example, a bedroom painted in soft blue may help someone relax, while a bright red one might feel too strong.",
+          "start": 91.27,
+          "end": 97.94,
+          "subs": {
+            "vi": "Ví dụ, phòng ngủ sơn màu xanh nhạt có thể giúp thư giãn, còn đỏ chói có thể quá gắt."
+          }
+        },
+        {
+          "id": "the-final-touch-21",
+          "text": "Personal taste matters too, because a favorite color can bring back happy memories.",
+          "start": 99.67,
+          "end": 104.69,
+          "subs": {
+            "vi": "Sở thích cá nhân cũng quan trọng, vì màu yêu thích có thể gợi kỷ niệm vui."
+          }
+        },
+        {
+          "id": "the-final-touch-22",
+          "text": "So people should choose colours that suit both the room and themselves.",
+          "start": 106.41,
+          "end": 110.45,
+          "subs": {
+            "vi": "Vì vậy nên chọn màu hợp cả căn phòng lẫn bản thân."
+          }
+        },
+        {
+          "id": "the-final-touch-23",
+          "text": "Is it better to renovate a home yourself or hire professionals?",
+          "start": 110.92,
+          "end": 114.99,
+          "subs": {
+            "vi": "Tự sửa nhà hay thuê thợ thì tốt hơn?"
+          }
+        },
+        {
+          "id": "the-final-touch-24",
+          "text": "In my view, it depends on how difficult the job is.",
+          "start": 117.02,
+          "end": 120.29,
+          "subs": {
+            "vi": "Theo tôi, còn tùy công việc khó đến đâu."
+          }
+        },
+        {
+          "id": "the-final-touch-25",
+          "text": "Simple tasks, such as painting a wall, are good to do ourselves.",
+          "start": 122.01,
+          "end": 126.13,
+          "subs": {
+            "vi": "Việc đơn giản như sơn tường thì tự làm cũng hay."
+          }
+        },
+        {
+          "id": "the-final-touch-26",
+          "text": "We can save money and feel a sense of accomplishment when we finish.",
+          "start": 127.85,
+          "end": 131.89,
+          "subs": {
+            "vi": "Ta tiết kiệm tiền và thấy có thành tựu khi làm xong."
+          }
+        },
+        {
+          "id": "the-final-touch-27",
+          "text": "However, electrical or water work can be dangerous without proper skills.",
+          "start": 133.61,
+          "end": 138.13,
+          "subs": {
+            "vi": "Tuy nhiên, việc điện nước có thể nguy hiểm nếu thiếu tay nghề."
+          }
+        },
+        {
+          "id": "the-final-touch-28",
+          "text": "In those cases, hiring professionals helps ensure the project does not fail.",
+          "start": 139.85,
+          "end": 144.78,
+          "subs": {
+            "vi": "Khi đó, thuê thợ giúp bảo đảm công trình không thất bại."
+          }
+        },
+        {
+          "id": "the-final-touch-29",
+          "text": "Paying more at the beginning is often worth it in the long run.",
+          "start": 146.5,
+          "end": 150.18,
+          "subs": {
+            "vi": "Chi thêm lúc đầu thường đáng về lâu dài."
+          }
+        },
+        {
+          "id": "the-final-touch-30",
+          "text": "Why do people often feel relief when they finish a long project?",
+          "start": 150.65,
+          "end": 154.86,
+          "subs": {
+            "vi": "Vì sao người ta thường nhẹ nhõm khi xong một dự án dài?"
+          }
+        },
+        {
+          "id": "the-final-touch-31",
+          "text": "I believe the main reason is that unfinished work stays on our minds.",
+          "start": 156.89,
+          "end": 161.12,
+          "subs": {
+            "vi": "Tôi tin lý do chính là việc dang dở cứ quanh quẩn trong đầu."
+          }
+        },
+        {
+          "id": "the-final-touch-32",
+          "text": "We may be afraid that we will miss a deadline or make a serious mistake.",
+          "start": 162.85,
+          "end": 167.25,
+          "subs": {
+            "vi": "Ta có thể lo rằng sẽ trễ hạn hoặc mắc lỗi lớn."
+          }
+        },
+        {
+          "id": "the-final-touch-33",
+          "text": "The longer the project lasts, the heavier this worry can become.",
+          "start": 168.97,
+          "end": 172.81,
+          "subs": {
+            "vi": "Dự án càng dài, nỗi lo càng nặng."
+          }
+        },
+        {
+          "id": "the-final-touch-34",
+          "text": "When the last step is done, the pressure suddenly disappears.",
+          "start": 174.54,
+          "end": 178.12,
+          "subs": {
+            "vi": "Khi bước cuối hoàn thành, áp lực bỗng biến mất."
+          }
+        },
+        {
+          "id": "the-final-touch-35",
+          "text": "For instance, after working hard on a report for weeks, an engineer may finally sleep well again.",
+          "start": 179.84,
+          "end": 185.82,
+          "subs": {
+            "vi": "Ví dụ, sau nhiều tuần làm việc vất vả cho một báo cáo, một kỹ sư có thể ngủ ngon trở lại."
+          }
+        },
+        {
+          "id": "the-final-touch-36",
+          "text": "That feeling of relief is often as enjoyable as the result itself.",
+          "start": 187.55,
+          "end": 192.04,
+          "subs": {
+            "vi": "Cảm giác nhẹ nhõm đó thường dễ chịu chẳng kém kết quả."
+          }
+        },
+        {
+          "id": "the-final-touch-37",
+          "text": "Part 2: Describe a room in your home where you spend a lot of time.",
+          "start": 193.76,
+          "end": 197.47,
+          "subs": {
+            "vi": "Bài nói Part 2: Hãy miêu tả một căn phòng trong nhà mà bạn hay ở."
+          }
+        },
+        {
+          "id": "the-final-touch-38",
+          "text": "You should say which room it is, what is in it, what you do there, and why you like it.",
+          "start": 199.19,
+          "end": 203.76,
+          "subs": {
+            "vi": "Bạn nên nói đó là phòng nào, trong đó có gì, bạn làm gì ở đó và vì sao thích."
+          }
+        },
+        {
+          "id": "the-final-touch-39",
+          "text": "Well, I'd like to talk about the living room in my home.",
+          "start": 205.48,
+          "end": 208.61,
+          "subs": {
+            "vi": "À, tôi muốn kể về phòng khách nhà tôi."
+          }
+        },
+        {
+          "id": "the-final-touch-40",
+          "text": "It isn't very big, but it's bright and neat and organized.",
+          "start": 210.33,
+          "end": 213.77,
+          "subs": {
+            "vi": "Nó không lớn lắm nhưng sáng sủa và gọn gàng, ngăn nắp."
+          }
+        },
+        {
+          "id": "the-final-touch-41",
+          "text": "There is a sofa, a small table and a few green plants.",
+          "start": 215.49,
+          "end": 219.02,
+          "subs": {
+            "vi": "Trong đó có một ghế sofa, một bàn nhỏ và vài chậu cây xanh."
+          }
+        },
+        {
+          "id": "the-final-touch-42",
+          "text": "The walls are painted in a light color, so the room feels calm.",
+          "start": 220.75,
+          "end": 224.47,
+          "subs": {
+            "vi": "Tường sơn màu sáng nên phòng có cảm giác yên bình."
+          }
+        },
+        {
+          "id": "the-final-touch-43",
+          "text": "I usually spend time there after dinner.",
+          "start": 226.19,
+          "end": 228.6,
+          "subs": {
+            "vi": "Tôi thường ở đó sau bữa tối."
+          }
+        },
+        {
+          "id": "the-final-touch-44",
+          "text": "Sometimes my wife and I drink tea and talk about our day.",
+          "start": 230.32,
+          "end": 233.93,
+          "subs": {
+            "vi": "Thỉnh thoảng vợ chồng tôi uống trà và kể chuyện trong ngày."
+          }
+        },
+        {
+          "id": "the-final-touch-45",
+          "text": "Every now and then, I practise English there as well.",
+          "start": 235.65,
+          "end": 238.87,
+          "subs": {
+            "vi": "Thỉnh thoảng tôi cũng luyện tiếng Anh ở đó."
+          }
+        },
+        {
+          "id": "the-final-touch-46",
+          "text": "The main reason I like it is that it helps me clear my mind.",
+          "start": 240.6,
+          "end": 244.37,
+          "subs": {
+            "vi": "Lý do chính tôi thích là nó giúp đầu óc tôi thư thái."
+          }
+        },
+        {
+          "id": "the-final-touch-47",
+          "text": "On top of that, it's where we welcome our family and friends.",
+          "start": 246.09,
+          "end": 249.51,
+          "subs": {
+            "vi": "Hơn nữa, đó là nơi chúng tôi đón gia đình và bạn bè."
+          }
+        },
+        {
+          "id": "the-final-touch-48",
+          "text": "So, it may be simple, but to me it's the warmest place at home.",
+          "start": 251.23,
+          "end": 255.03,
+          "subs": {
+            "vi": "Vì vậy, tuy giản dị nhưng với tôi đó là nơi ấm áp nhất nhà."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "DET practice",
+        "url": "https://learningenglish.voanews.com/",
+        "license": "chưa rõ"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "surprise",
+          "meaning": "bất ngờ",
+          "ipa": "/sərˈpraɪz/",
+          "example": "What a nice surprise!"
+        },
+        {
+          "word": "await",
+          "meaning": "chờ đợi",
+          "ipa": "/əˈweɪt/",
+          "example": "A warm meal awaits you."
+        },
+        {
+          "word": "paint",
+          "meaning": "sơn",
+          "ipa": "/peɪnt/",
+          "example": "We painted the wall."
+        },
+        {
+          "word": "favorite",
+          "meaning": "yêu thích",
+          "ipa": "/ˈfeɪvərɪt/",
+          "example": "Blue is my favorite color."
+        },
+        {
+          "word": "sofa",
+          "meaning": "ghế sofa",
+          "ipa": "/ˈsoʊfə/",
+          "example": "The sofa is comfortable."
+        },
+        {
+          "word": "living room",
+          "meaning": "phòng khách",
+          "ipa": "/ˈlɪvɪŋ ruːm/",
+          "example": "We sit in the living room."
+        },
+        {
+          "word": "afraid",
+          "meaning": "lo sợ",
+          "ipa": "/əˈfreɪd/",
+          "example": "I'm afraid of being late."
+        },
+        {
+          "word": "renovation",
+          "meaning": "sửa sang",
+          "ipa": "/ˌrenəˈveɪʃən/",
+          "example": "The renovation took weeks."
+        },
+        {
+          "word": "set up",
+          "meaning": "sắp đặt xong",
+          "ipa": "/set ʌp/",
+          "example": "Everything is set up."
+        },
+        {
+          "word": "relief",
+          "meaning": "sự nhẹ nhõm",
+          "ipa": "/rɪˈliːf/",
+          "example": "It was a great relief."
+        },
+        {
+          "word": "ensure",
+          "meaning": "bảo đảm",
+          "ipa": "/ɪnˈʃʊr/",
+          "example": "Please ensure it works."
+        },
+        {
+          "word": "type",
+          "meaning": "loại, kiểu",
+          "ipa": "/taɪp/",
+          "example": "What type is this?"
+        },
+        {
+          "word": "project",
+          "meaning": "dự án",
+          "ipa": "/ˈprɑːdʒekt/",
+          "example": "The project went well."
+        },
+        {
+          "word": "fail",
+          "meaning": "thất bại",
+          "ipa": "/feɪl/",
+          "example": "The test may fail."
+        },
+        {
+          "word": "result",
+          "meaning": "kết quả",
+          "ipa": "/rɪˈzʌlt/",
+          "example": "The result was great."
+        },
+        {
+          "word": "effort",
+          "meaning": "công sức",
+          "ipa": "/ˈefərt/",
+          "example": "Thank you for your effort."
+        },
+        {
+          "word": "worth it",
+          "meaning": "xứng đáng",
+          "ipa": "/wɜːrθ ɪt/",
+          "example": "The wait was worth it."
+        },
+        {
+          "word": "skeptical",
+          "meaning": "hoài nghi",
+          "ipa": "/ˈskeptɪkəl/",
+          "example": "He sounded skeptical."
+        },
+        {
+          "word": "admit",
+          "meaning": "thừa nhận",
+          "ipa": "/ədˈmɪt/",
+          "example": "I admit I was wrong."
+        },
+        {
+          "word": "amazing",
+          "meaning": "tuyệt vời",
+          "ipa": "/əˈmeɪzɪŋ/",
+          "example": "The view is amazing."
+        }
+      ]
     }
   ]
 }
