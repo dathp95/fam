@@ -146,7 +146,9 @@ body:has(.practice) { overflow: hidden; overscroll-behavior: none; }
 @media (prefers-reduced-motion: reduce) { .playing-bars rect { animation: none; } }
 .practice-reveal { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
 .practice-reveal b { font-size: 1.05rem; line-height: 1.4; }
-.practice-reveal span { color: var(--muted); line-height: 1.4; }
+.practice-reveal span { color: color-mix(in srgb, var(--fam-accent) 55%, #000); font-weight: 600; line-height: 1.4; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .practice-reveal span { color: var(--fam-accent); } }
+[data-theme='dark'] .practice-reveal span { color: var(--fam-accent); }
 .practice .hint-btn { margin-left: auto; padding: 10px 8px; border-color: transparent; background: none; color: var(--muted); }
 .practice .hint { margin: 0; font-family: ui-monospace, Menlo, monospace; letter-spacing: 0.04em; color: var(--muted); overflow-wrap: anywhere; }
 .practice textarea { min-height: 0; max-height: 9em; font-size: 16px; line-height: 1.4; background: var(--card); resize: none; }

@@ -787,3 +787,7 @@ Kiểm tra bằng Chrome mô phỏng điện thoại (390×800) với `speechSyn
 ## Nút định vị (tâm ngắm) tự ẩn cùng hai thanh
 - Yêu cầu: nút `jump-btn` ở màn nghe vẫn nằm lại khi hai thanh trên/dưới đã mờ đi.
 - Sửa: nút dùng chung trạng thái `barsFaded` (class `faded`, cùng hiệu ứng mờ 0,25 s). Chạm đúp để gọi lại thanh thì nút hiện lại.
+
+## Chữ VN ở màn chép chính tả (khung hiện đáp án) màu vàng
+- Yêu cầu: chữ dịch VN sau khi kiểm tra câu phải cùng màu vàng với chế độ nghe thường.
+- Sửa: `.practice-reveal span` dùng cùng màu như `.sentence-row.active .vi` (vàng sậm ở nền sáng, vàng `--fam-accent` ở nền tối), đậm 600.
