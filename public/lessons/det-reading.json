@@ -17071,6 +17071,1216 @@
           "example": "I completed the plan."
         }
       ]
+    },
+    {
+      "id": "the-debate-over-nuclear-energy-and-climate-change",
+      "kind": "static",
+      "title": "The-Debate-Over-Nuclear-Energy-and-Climate-Change",
+      "langId": "en",
+      "createdAt": 1798872950705,
+      "audioUrl": "lessons/voa/the-debate-over-nuclear-energy-and-climate-change.mp3",
+      "duration": 278.64,
+      "sentences": [
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-1",
+          "text": "Nuclear energy has become a controversial topic in discussions about climate change and sustainable power generation.",
+          "start": 0.0,
+          "end": 8.17,
+          "subs": {
+            "vi": "Năng lượng hạt nhân đã trở thành chủ đề gây tranh cãi trong các thảo luận về biến đổi khí hậu và sản xuất điện bền vững."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-2",
+          "text": "Many scientists argue that nuclear power plants can provide large amounts of clean electricity without producing carbon emissions during operation.",
+          "start": 8.95,
+          "end": 18.56,
+          "subs": {
+            "vi": "Nhiều nhà khoa học cho rằng nhà máy điện hạt nhân có thể cung cấp lượng lớn điện sạch mà không tạo khí thải carbon khi vận hành."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-3",
+          "text": "Unlike fossil fuels such as coal and natural gas, nuclear reactors do not release greenhouse gases into the atmosphere.",
+          "start": 19.35,
+          "end": 27.39,
+          "subs": {
+            "vi": "Khác với nhiên liệu hóa thạch như than và khí tự nhiên, lò phản ứng hạt nhân không thải khí nhà kính vào khí quyển."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-4",
+          "text": "However, critics raise concerns about radioactive waste storage and the potential for accidents.",
+          "start": 28.18,
+          "end": 34.52,
+          "subs": {
+            "vi": "Tuy nhiên, những người phản đối nêu lo ngại về việc lưu trữ chất thải phóng xạ và khả năng xảy ra tai nạn."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-5",
+          "text": "Despite these debates, nuclear energy remains an important consideration for countries seeking to reduce their carbon footprint while meeting growing electricity demands.",
+          "start": 35.31,
+          "end": 45.73,
+          "subs": {
+            "vi": "Bất chấp tranh luận, năng lượng hạt nhân vẫn là lựa chọn đáng cân nhắc cho các nước muốn giảm dấu chân carbon trong khi đáp ứng nhu cầu điện ngày càng tăng."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-6",
+          "text": "Let's review the question.",
+          "start": 46.52,
+          "end": 48.35,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-7",
+          "text": "Do you try to save electricity at home?",
+          "start": 49.14,
+          "end": 51.59,
+          "subs": {
+            "vi": "Bạn có cố tiết kiệm điện ở nhà không?"
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-8",
+          "text": "Yes, I do, most of the time.",
+          "start": 54.25,
+          "end": 56.37,
+          "subs": {
+            "vi": "Có, phần lớn thời gian."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-9",
+          "text": "I always turn off the lights when I leave a room.",
+          "start": 58.71,
+          "end": 61.43,
+          "subs": {
+            "vi": "Tôi luôn tắt đèn khi rời phòng."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-10",
+          "text": "It is a small habit, but it helps us cut down on our electricity bill.",
+          "start": 63.78,
+          "end": 68.08,
+          "subs": {
+            "vi": "Đó là thói quen nhỏ nhưng giúp chúng tôi giảm bớt tiền điện."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-11",
+          "text": "Are you interested in news about the environment?",
+          "start": 68.87,
+          "end": 72.04,
+          "subs": {
+            "vi": "Bạn có quan tâm tin tức về môi trường không?"
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-12",
+          "text": "Yes, to some extent.",
+          "start": 74.7,
+          "end": 76.48,
+          "subs": {
+            "vi": "Có, ở mức nào đó."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-13",
+          "text": "I often read about electric cars because I work in the automotive industry.",
+          "start": 78.83,
+          "end": 83.73,
+          "subs": {
+            "vi": "Tôi hay đọc về ô tô điện vì tôi làm trong ngành ô tô."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-14",
+          "text": "It helps me keep up with new technology.",
+          "start": 86.08,
+          "end": 88.65,
+          "subs": {
+            "vi": "Việc đó giúp tôi cập nhật công nghệ mới."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-15",
+          "text": "Why is nuclear energy such a controversial topic?",
+          "start": 89.44,
+          "end": 93.02,
+          "subs": {
+            "vi": "Vì sao năng lượng hạt nhân lại gây tranh cãi đến vậy?"
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-16",
+          "text": "I think it is controversial because it has clear benefits and serious risks at the same time.",
+          "start": 95.68,
+          "end": 101.04,
+          "subs": {
+            "vi": "Tôi nghĩ nó gây tranh cãi vì vừa có lợi ích rõ ràng vừa có rủi ro nghiêm trọng."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-17",
+          "text": "On the one hand, a plant can provide large amounts of electricity with very low carbon emissions.",
+          "start": 103.39,
+          "end": 109.75,
+          "subs": {
+            "vi": "Một mặt, một nhà máy có thể cung cấp lượng lớn điện với khí thải carbon rất thấp."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-18",
+          "text": "On the other hand, many people raise concerns about radioactive waste and accidents.",
+          "start": 112.1,
+          "end": 117.29,
+          "subs": {
+            "vi": "Mặt khác, nhiều người lo ngại về chất thải phóng xạ và tai nạn."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-19",
+          "text": "For example, a family may support clean power but still not want a plant near their home.",
+          "start": 119.64,
+          "end": 124.95,
+          "subs": {
+            "vi": "Ví dụ, một gia đình có thể ủng hộ điện sạch nhưng vẫn không muốn nhà máy ở gần nhà."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-20",
+          "text": "People weigh these points differently.",
+          "start": 127.29,
+          "end": 129.53,
+          "subs": {
+            "vi": "Mỗi người cân nhắc các điểm này khác nhau."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-21",
+          "text": "That is why the debate is unlikely to end soon.",
+          "start": 131.88,
+          "end": 134.84,
+          "subs": {
+            "vi": "Vì vậy cuộc tranh luận khó kết thúc sớm."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-22",
+          "text": "What can individuals do to reduce their carbon footprint?",
+          "start": 135.62,
+          "end": 139.06,
+          "subs": {
+            "vi": "Mỗi người có thể làm gì để giảm dấu chân carbon?"
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-23",
+          "text": "I believe the easiest way is to change daily habits.",
+          "start": 141.72,
+          "end": 145.25,
+          "subs": {
+            "vi": "Tôi tin cách dễ nhất là thay đổi thói quen hằng ngày."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-24",
+          "text": "Transport is a good example.",
+          "start": 147.6,
+          "end": 149.79,
+          "subs": {
+            "vi": "Đi lại là một ví dụ hay."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-25",
+          "text": "People can walk or cycle for short trips instead of driving.",
+          "start": 152.14,
+          "end": 155.98,
+          "subs": {
+            "vi": "Người ta có thể đi bộ hoặc đạp xe cho quãng ngắn thay vì lái xe."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-26",
+          "text": "In my case, I use a car, so I can try to combine several errands into one drive.",
+          "start": 158.33,
+          "end": 163.79,
+          "subs": {
+            "vi": "Với tôi, vì dùng ô tô, tôi có thể cố gộp vài việc vặt vào một chuyến."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-27",
+          "text": "This saves fuel and time.",
+          "start": 166.13,
+          "end": 168.13,
+          "subs": {
+            "vi": "Cách này tiết kiệm nhiên liệu và thời gian."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-28",
+          "text": "So small changes can make a big difference if many people do them.",
+          "start": 170.48,
+          "end": 174.35,
+          "subs": {
+            "vi": "Vì vậy thay đổi nhỏ có thể tạo khác biệt lớn nếu nhiều người cùng làm."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-29",
+          "text": "Do you think countries should use nuclear power to fight climate change?",
+          "start": 175.13,
+          "end": 179.2,
+          "subs": {
+            "vi": "Bạn có nghĩ các nước nên dùng điện hạt nhân để chống biến đổi khí hậu không?"
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-30",
+          "text": "It depends on the country.",
+          "start": 181.86,
+          "end": 183.76,
+          "subs": {
+            "vi": "Còn tùy từng nước."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-31",
+          "text": "Nuclear power can help replace fossil fuels such as coal.",
+          "start": 186.1,
+          "end": 189.78,
+          "subs": {
+            "vi": "Điện hạt nhân có thể giúp thay thế nhiên liệu hóa thạch như than."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-32",
+          "text": "This is useful for places that need to meet growing electricity demands.",
+          "start": 192.13,
+          "end": 196.38,
+          "subs": {
+            "vi": "Điều này hữu ích cho những nơi cần đáp ứng nhu cầu điện ngày càng tăng."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-33",
+          "text": "However, a country also needs strict safety rules, trained people and a plan for waste storage.",
+          "start": 198.73,
+          "end": 204.69,
+          "subs": {
+            "vi": "Tuy nhiên, quốc gia đó cũng cần quy định an toàn chặt chẽ, người được đào tạo và kế hoạch lưu trữ chất thải."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-34",
+          "text": "Without these, the risks may be too high.",
+          "start": 207.04,
+          "end": 209.68,
+          "subs": {
+            "vi": "Thiếu những điều đó, rủi ro có thể quá cao."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-35",
+          "text": "So I see it as one option, not the only answer.",
+          "start": 212.03,
+          "end": 215.16,
+          "subs": {
+            "vi": "Vì vậy tôi xem nó là một lựa chọn, không phải đáp án duy nhất."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-36",
+          "text": "Part 2: Describe an interesting discussion you had.",
+          "start": 217.5,
+          "end": 220.84,
+          "subs": {
+            "vi": "Bài nói Part 2: Hãy miêu tả một cuộc thảo luận thú vị mà bạn đã có."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-37",
+          "text": "You should say who you talked with, what you talked about, and why it was interesting.",
+          "start": 223.19,
+          "end": 227.66,
+          "subs": {
+            "vi": "Bạn nên nói đã nói chuyện với ai, về gì và vì sao thú vị."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-38",
+          "text": "Well, I'd like to talk about a chat I had with a coworker.",
+          "start": 230.01,
+          "end": 233.4,
+          "subs": {
+            "vi": "À, tôi muốn kể về một cuộc trò chuyện với đồng nghiệp."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-39",
+          "text": "One day, during our lunch break, we started talking about electric cars.",
+          "start": 235.74,
+          "end": 240.14,
+          "subs": {
+            "vi": "Một hôm, trong giờ nghỉ trưa, chúng tôi bắt đầu nói về ô tô điện."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-40",
+          "text": "He said that electric cars are clean because they do not release gases on the road.",
+          "start": 242.49,
+          "end": 247.56,
+          "subs": {
+            "vi": "Anh ấy bảo ô tô điện sạch vì không thải khí trên đường."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-41",
+          "text": "I agreed to some extent, but I asked where the electricity comes from.",
+          "start": 249.91,
+          "end": 254.04,
+          "subs": {
+            "vi": "Tôi đồng ý một phần, nhưng hỏi điện đến từ đâu."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-42",
+          "text": "If it comes from coal, there are still carbon emissions.",
+          "start": 256.39,
+          "end": 259.68,
+          "subs": {
+            "vi": "Nếu điện từ than thì vẫn có khí thải carbon."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-43",
+          "text": "Then we talked about solar, wind and nuclear power.",
+          "start": 262.03,
+          "end": 265.25,
+          "subs": {
+            "vi": "Rồi chúng tôi bàn về điện mặt trời, điện gió và điện hạt nhân."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-44",
+          "text": "We did not agree on everything, but we tried to see both sides.",
+          "start": 267.6,
+          "end": 271.37,
+          "subs": {
+            "vi": "Chúng tôi không đồng ý hết, nhưng cố nhìn cả hai mặt."
+          }
+        },
+        {
+          "id": "the-debate-over-nuclear-energy-and-climate-change-45",
+          "text": "It was interesting because it made me think more carefully about my own work.",
+          "start": 273.72,
+          "end": 277.85,
+          "subs": {
+            "vi": "Nó thú vị vì khiến tôi suy nghĩ kỹ hơn về công việc của mình."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://duolingo.goarno.io/questions/share/read-and-complete/df760b60-17c1-4ebf-b4cd-9cca2751d54b",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "controversial",
+          "meaning": "gây tranh cãi",
+          "ipa": "/ˌkɑːntrəˈvɜːrʃəl/",
+          "example": "It is a controversial idea."
+        },
+        {
+          "word": "sustainable",
+          "meaning": "bền vững",
+          "ipa": "/səˈsteɪnəbəl/",
+          "example": "We need sustainable energy."
+        },
+        {
+          "word": "generation",
+          "meaning": "sự sản xuất (điện)",
+          "ipa": "/ˌdʒenəˈreɪʃən/",
+          "example": "Power generation is growing."
+        },
+        {
+          "word": "argue",
+          "meaning": "lập luận, cho rằng",
+          "ipa": "/ˈɑːrɡjuː/",
+          "example": "Some people argue that."
+        },
+        {
+          "word": "provide",
+          "meaning": "cung cấp",
+          "ipa": "/prəˈvaɪd/",
+          "example": "Plants provide electricity."
+        },
+        {
+          "word": "amount",
+          "meaning": "lượng",
+          "ipa": "/əˈmaʊnt/",
+          "example": "It uses a large amount."
+        },
+        {
+          "word": "emission",
+          "meaning": "khí thải",
+          "ipa": "/ɪˈmɪʃən/",
+          "example": "Cars produce emissions."
+        },
+        {
+          "word": "operation",
+          "meaning": "sự vận hành",
+          "ipa": "/ˌɑːpəˈreɪʃən/",
+          "example": "The system is in operation."
+        },
+        {
+          "word": "fossil fuel",
+          "meaning": "nhiên liệu hóa thạch",
+          "ipa": "/ˈfɑːsəl ˌfjuːəl/",
+          "example": "Coal is a fossil fuel."
+        },
+        {
+          "word": "reactor",
+          "meaning": "lò phản ứng",
+          "ipa": "/riˈæktər/",
+          "example": "The reactor is safe now."
+        },
+        {
+          "word": "release",
+          "meaning": "thải ra",
+          "ipa": "/rɪˈliːs/",
+          "example": "Factories release smoke."
+        },
+        {
+          "word": "greenhouse gas",
+          "meaning": "khí nhà kính",
+          "ipa": "/ˈɡriːnhaʊs ɡæs/",
+          "example": "We must cut greenhouse gases."
+        },
+        {
+          "word": "atmosphere",
+          "meaning": "khí quyển",
+          "ipa": "/ˈætməsfɪr/",
+          "example": "Gas goes into the atmosphere."
+        },
+        {
+          "word": "critic",
+          "meaning": "người phản đối, chỉ trích",
+          "ipa": "/ˈkrɪtɪk/",
+          "example": "Critics disagree with it."
+        },
+        {
+          "word": "concern",
+          "meaning": "mối lo ngại",
+          "ipa": "/kənˈsɜːrn/",
+          "example": "Cost is a big concern."
+        },
+        {
+          "word": "radioactive",
+          "meaning": "phóng xạ",
+          "ipa": "/ˌreɪdioʊˈæktɪv/",
+          "example": "Radioactive waste is dangerous."
+        },
+        {
+          "word": "storage",
+          "meaning": "sự lưu trữ",
+          "ipa": "/ˈstɔːrɪdʒ/",
+          "example": "We need more storage."
+        },
+        {
+          "word": "potential",
+          "meaning": "khả năng, tiềm năng",
+          "ipa": "/pəˈtenʃəl/",
+          "example": "It has great potential."
+        },
+        {
+          "word": "consideration",
+          "meaning": "điều cần cân nhắc",
+          "ipa": "/kənˌsɪdəˈreɪʃən/",
+          "example": "Safety is a key consideration."
+        },
+        {
+          "word": "demand",
+          "meaning": "nhu cầu",
+          "ipa": "/dɪˈmænd/",
+          "example": "Demand is growing fast."
+        },
+        {
+          "word": "a controversial topic",
+          "meaning": "chủ đề gây tranh cãi",
+          "ipa": "/ə ˌkɑːntrəˈvɜːrʃəl ˈtɑːpɪk/",
+          "example": "Money is a controversial topic."
+        },
+        {
+          "word": "provide large amounts of",
+          "meaning": "cung cấp lượng lớn",
+          "ipa": "/prəˈvaɪd lɑːrdʒ əˈmaʊnts əv/",
+          "example": "Books provide large amounts of information."
+        },
+        {
+          "word": "raise concerns about",
+          "meaning": "nêu lo ngại về",
+          "ipa": "/reɪz kənˈsɜːrnz əˈbaʊt/",
+          "example": "Parents raise concerns about safety."
+        },
+        {
+          "word": "the potential for",
+          "meaning": "khả năng xảy ra",
+          "ipa": "/ðə pəˈtenʃəl fɔːr/",
+          "example": "There is the potential for delays."
+        },
+        {
+          "word": "carbon footprint",
+          "meaning": "dấu chân carbon",
+          "ipa": "/ˌkɑːrbən ˈfʊtprɪnt/",
+          "example": "Cycling lowers your carbon footprint."
+        },
+        {
+          "word": "meet growing demand",
+          "meaning": "đáp ứng nhu cầu tăng",
+          "ipa": "/miːt ˈɡroʊɪŋ dɪˈmænd/",
+          "example": "We must meet growing demand."
+        },
+        {
+          "word": "cut down on",
+          "meaning": "giảm bớt",
+          "ipa": "/kʌt daʊn ɑːn/",
+          "example": "I cut down on sugar."
+        },
+        {
+          "word": "keep up with",
+          "meaning": "cập nhật, theo kịp",
+          "ipa": "/kiːp ʌp wɪð/",
+          "example": "I keep up with the news."
+        },
+        {
+          "word": "it depends on",
+          "meaning": "còn tùy vào",
+          "ipa": "/ɪt dɪˈpendz ɑːn/",
+          "example": "It depends on the weather."
+        },
+        {
+          "word": "see both sides",
+          "meaning": "nhìn cả hai mặt",
+          "ipa": "/siː boʊθ saɪdz/",
+          "example": "Try to see both sides."
+        }
+      ]
+    },
+    {
+      "id": "the-serenity-of-my-morning-walks",
+      "kind": "static",
+      "title": "The-Serenity-of-My-Morning-Walks",
+      "langId": "en",
+      "createdAt": 1798873139475,
+      "audioUrl": "lessons/voa/the-serenity-of-my-morning-walks.mp3",
+      "duration": 249.696,
+      "sentences": [
+        {
+          "id": "the-serenity-of-my-morning-walks-1",
+          "text": "Every morning, I take a long walk before anyone else is awake.",
+          "start": 0.0,
+          "end": 3.77,
+          "subs": {
+            "vi": "Mỗi sáng, tôi đi bộ một quãng dài trước khi mọi người thức dậy."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-2",
+          "text": "It's my single time of day when I can think carefully about my plans.",
+          "start": 4.56,
+          "end": 8.62,
+          "subs": {
+            "vi": "Đó là khoảng thời gian duy nhất trong ngày tôi có thể suy nghĩ kỹ về các kế hoạch."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-3",
+          "text": "I'm not sure why, but I feel more at peace during these hours.",
+          "start": 9.41,
+          "end": 13.06,
+          "subs": {
+            "vi": "Tôi không rõ vì sao, nhưng vào những giờ ấy tôi thấy bình yên hơn."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-4",
+          "text": "I usually look at the rising sun and explain to myself why I cherish these moments.",
+          "start": 13.85,
+          "end": 19.04,
+          "subs": {
+            "vi": "Tôi thường nhìn mặt trời mọc và tự lý giải vì sao mình trân trọng những khoảnh khắc này."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-5",
+          "text": "It's been a routine since I moved here.",
+          "start": 19.83,
+          "end": 22.33,
+          "subs": {
+            "vi": "Đó đã là thói quen từ khi tôi chuyển đến đây."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-6",
+          "text": "Let's review the question.",
+          "start": 23.12,
+          "end": 25.02,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-7",
+          "text": "Are you a morning person?",
+          "start": 25.8,
+          "end": 27.73,
+          "subs": {
+            "vi": "Bạn có phải người thích buổi sáng không?"
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-8",
+          "text": "Yes, I am, for the most part.",
+          "start": 30.39,
+          "end": 32.8,
+          "subs": {
+            "vi": "Có, phần lớn là vậy."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-9",
+          "text": "I usually get up at five, when the house is still quiet.",
+          "start": 35.14,
+          "end": 38.73,
+          "subs": {
+            "vi": "Tôi thường dậy lúc năm giờ, khi nhà còn yên tĩnh."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-10",
+          "text": "My head feels clear, so I can study a little before work.",
+          "start": 41.07,
+          "end": 44.82,
+          "subs": {
+            "vi": "Đầu óc tỉnh táo nên tôi học được một chút trước khi đi làm."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-11",
+          "text": "Do you like walking?",
+          "start": 45.61,
+          "end": 47.3,
+          "subs": {
+            "vi": "Bạn có thích đi bộ không?"
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-12",
+          "text": "Yes, I do, although I don't walk as often as I'd like.",
+          "start": 49.95,
+          "end": 53.49,
+          "subs": {
+            "vi": "Có, dù tôi không đi bộ thường xuyên như mong muốn."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-13",
+          "text": "I usually drive to work, so a short walk feels refreshing.",
+          "start": 55.83,
+          "end": 59.78,
+          "subs": {
+            "vi": "Tôi thường lái xe đi làm nên đi bộ một chút thấy sảng khoái."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-14",
+          "text": "At weekends, I sometimes walk with my wife.",
+          "start": 62.12,
+          "end": 65.35,
+          "subs": {
+            "vi": "Cuối tuần, đôi khi tôi đi bộ cùng vợ."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-15",
+          "text": "Why do some people enjoy being alone in the morning?",
+          "start": 66.13,
+          "end": 69.21,
+          "subs": {
+            "vi": "Vì sao một số người thích ở một mình vào buổi sáng?"
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-16",
+          "text": "I think the main reason is that mornings are free from distractions.",
+          "start": 71.87,
+          "end": 75.96,
+          "subs": {
+            "vi": "Tôi nghĩ lý do chính là buổi sáng không bị phân tâm."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-17",
+          "text": "Nobody calls or sends messages at that hour.",
+          "start": 78.3,
+          "end": 81.69,
+          "subs": {
+            "vi": "Giờ đó không ai gọi hay nhắn tin."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-18",
+          "text": "This gives people space to think carefully about their day.",
+          "start": 84.04,
+          "end": 87.57,
+          "subs": {
+            "vi": "Điều này cho người ta khoảng trống để nghĩ kỹ về ngày của mình."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-19",
+          "text": "For example, someone with a busy job can plan three main tasks during a walk.",
+          "start": 89.92,
+          "end": 94.68,
+          "subs": {
+            "vi": "Ví dụ, người bận rộn có thể lên ba việc chính khi đi bộ."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-20",
+          "text": "As a result, they start work feeling calm instead of rushed.",
+          "start": 97.03,
+          "end": 100.75,
+          "subs": {
+            "vi": "Nhờ vậy họ bắt đầu làm việc trong tâm thế bình tĩnh thay vì vội vàng."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-21",
+          "text": "So quiet time is not lonely; it is a way to recharge.",
+          "start": 103.1,
+          "end": 106.97,
+          "subs": {
+            "vi": "Vậy thời gian yên tĩnh không cô đơn; đó là cách nạp lại năng lượng."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-22",
+          "text": "How does a regular routine affect people's lives?",
+          "start": 107.76,
+          "end": 110.93,
+          "subs": {
+            "vi": "Thói quen đều đặn ảnh hưởng thế nào đến cuộc sống?"
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-23",
+          "text": "In my opinion, a routine can make life much easier.",
+          "start": 113.59,
+          "end": 117.27,
+          "subs": {
+            "vi": "Theo tôi, thói quen có thể làm cuộc sống dễ hơn nhiều."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-24",
+          "text": "When something becomes a habit, we don't have to force ourselves to do it.",
+          "start": 119.61,
+          "end": 123.8,
+          "subs": {
+            "vi": "Khi việc gì thành thói quen, ta không phải ép bản thân làm."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-25",
+          "text": "Take exercise as an example.",
+          "start": 126.14,
+          "end": 128.74,
+          "subs": {
+            "vi": "Lấy việc tập thể dục làm ví dụ."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-26",
+          "text": "A person who walks at the same time every day is more likely to stick with it.",
+          "start": 131.09,
+          "end": 135.58,
+          "subs": {
+            "vi": "Người đi bộ cùng giờ mỗi ngày dễ duy trì hơn."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-27",
+          "text": "However, a routine that is too strict may feel boring.",
+          "start": 137.93,
+          "end": 141.49,
+          "subs": {
+            "vi": "Tuy nhiên, thói quen quá cứng nhắc có thể gây chán."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-28",
+          "text": "So I believe the best routine is simple and flexible.",
+          "start": 143.84,
+          "end": 147.47,
+          "subs": {
+            "vi": "Nên tôi tin thói quen tốt nhất là đơn giản và linh hoạt."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-29",
+          "text": "Do you think cities should create more places for walking?",
+          "start": 148.25,
+          "end": 151.38,
+          "subs": {
+            "vi": "Bạn có nghĩ thành phố nên có thêm chỗ đi bộ không?"
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-30",
+          "text": "Definitely, especially in crowded areas.",
+          "start": 154.04,
+          "end": 156.97,
+          "subs": {
+            "vi": "Chắc chắn rồi, nhất là khu đông đúc."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-31",
+          "text": "Many people want to walk but have nowhere safe to go.",
+          "start": 159.32,
+          "end": 162.76,
+          "subs": {
+            "vi": "Nhiều người muốn đi bộ nhưng không có chỗ an toàn."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-32",
+          "text": "Parks and wide pavements would encourage them to move more.",
+          "start": 165.1,
+          "end": 168.73,
+          "subs": {
+            "vi": "Công viên và vỉa hè rộng sẽ khuyến khích họ vận động."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-33",
+          "text": "For instance, a small park near home allows older people to exercise and meet neighbors.",
+          "start": 171.08,
+          "end": 176.61,
+          "subs": {
+            "vi": "Chẳng hạn, công viên nhỏ gần nhà giúp người già tập thể dục và gặp hàng xóm."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-34",
+          "text": "It also offers a place to feel at peace in a noisy city.",
+          "start": 178.95,
+          "end": 182.85,
+          "subs": {
+            "vi": "Nó cũng là nơi để thấy bình yên giữa thành phố ồn ào."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-35",
+          "text": "Therefore, I see it as money well spent.",
+          "start": 185.2,
+          "end": 187.99,
+          "subs": {
+            "vi": "Vì vậy tôi xem đó là tiền chi đáng giá."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-36",
+          "text": "Part 2: Describe a morning habit you enjoy.",
+          "start": 190.33,
+          "end": 193.46,
+          "subs": {
+            "vi": "Bài nói Part 2: Hãy miêu tả một thói quen buổi sáng bạn thích."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-37",
+          "text": "You should say what the habit is, when you do it, what you do, and why you enjoy it.",
+          "start": 195.81,
+          "end": 200.32,
+          "subs": {
+            "vi": "Bạn nên nói thói quen đó là gì, làm khi nào, làm gì và vì sao thích."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-38",
+          "text": "Well, I'd like to talk about my quiet hour in the early morning.",
+          "start": 202.67,
+          "end": 206.57,
+          "subs": {
+            "vi": "À, tôi muốn kể về một giờ yên tĩnh vào sáng sớm."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-39",
+          "text": "I get up at five, before anyone else makes any noise.",
+          "start": 208.91,
+          "end": 212.35,
+          "subs": {
+            "vi": "Tôi dậy lúc năm giờ, trước khi ai đó gây tiếng động."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-40",
+          "text": "First, I drink a glass of water and stretch for a few minutes.",
+          "start": 214.7,
+          "end": 218.5,
+          "subs": {
+            "vi": "Đầu tiên, tôi uống một cốc nước và giãn cơ vài phút."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-41",
+          "text": "Then I practise English by reading and speaking aloud.",
+          "start": 220.84,
+          "end": 224.33,
+          "subs": {
+            "vi": "Sau đó tôi luyện tiếng Anh bằng cách đọc và nói to."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-42",
+          "text": "After that, I think carefully about my plan for the day.",
+          "start": 226.68,
+          "end": 230.31,
+          "subs": {
+            "vi": "Tiếp theo, tôi nghĩ kỹ về kế hoạch trong ngày."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-43",
+          "text": "It wasn't easy at first, but now it's part of my routine.",
+          "start": 232.65,
+          "end": 236.36,
+          "subs": {
+            "vi": "Lúc đầu không dễ, nhưng giờ nó là một phần thói quen."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-44",
+          "text": "The main reason I enjoy it is that it helps me clear my mind.",
+          "start": 238.7,
+          "end": 242.69,
+          "subs": {
+            "vi": "Lý do chính tôi thích là nó giúp đầu óc thư thái."
+          }
+        },
+        {
+          "id": "the-serenity-of-my-morning-walks-45",
+          "text": "So, it's a simple habit, but it makes a big difference to my day.",
+          "start": 245.04,
+          "end": 248.91,
+          "subs": {
+            "vi": "Vậy nên đây là thói quen đơn giản nhưng tạo khác biệt lớn cho ngày của tôi."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://duolingo.goarno.io/questions/share/read-and-complete/199a557c-02ad-4b7d-8754-ae8e3533ea77",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "every morning",
+          "meaning": "mỗi sáng",
+          "ipa": "/ˈevri ˈmɔːrnɪŋ/",
+          "example": "I read every morning."
+        },
+        {
+          "word": "awake",
+          "meaning": "thức",
+          "ipa": "/əˈweɪk/",
+          "example": "Is anyone awake?"
+        },
+        {
+          "word": "else",
+          "meaning": "khác, nữa",
+          "ipa": "/els/",
+          "example": "Ask someone else."
+        },
+        {
+          "word": "single",
+          "meaning": "duy nhất, đơn lẻ",
+          "ipa": "/ˈsɪŋɡəl/",
+          "example": "Not a single person came."
+        },
+        {
+          "word": "carefully",
+          "meaning": "cẩn thận, kỹ",
+          "ipa": "/ˈkerfəli/",
+          "example": "Drive carefully, please."
+        },
+        {
+          "word": "plan",
+          "meaning": "kế hoạch",
+          "ipa": "/plæn/",
+          "example": "I have a plan."
+        },
+        {
+          "word": "sure",
+          "meaning": "chắc chắn",
+          "ipa": "/ʃʊr/",
+          "example": "Are you sure?"
+        },
+        {
+          "word": "peace",
+          "meaning": "sự bình yên",
+          "ipa": "/piːs/",
+          "example": "I need some peace."
+        },
+        {
+          "word": "usually",
+          "meaning": "thường",
+          "ipa": "/ˈjuːʒuəli/",
+          "example": "I usually drive."
+        },
+        {
+          "word": "rising sun",
+          "meaning": "mặt trời mọc",
+          "ipa": "/ˈraɪzɪŋ sʌn/",
+          "example": "Look at the rising sun."
+        },
+        {
+          "word": "explain",
+          "meaning": "giải thích",
+          "ipa": "/ɪkˈspleɪn/",
+          "example": "Please explain this."
+        },
+        {
+          "word": "cherish",
+          "meaning": "trân trọng",
+          "ipa": "/ˈtʃerɪʃ/",
+          "example": "I cherish family time."
+        },
+        {
+          "word": "moment",
+          "meaning": "khoảnh khắc",
+          "ipa": "/ˈmoʊmənt/",
+          "example": "Enjoy the moment."
+        },
+        {
+          "word": "routine",
+          "meaning": "thói quen hằng ngày",
+          "ipa": "/ruːˈtiːn/",
+          "example": "Walking is my routine."
+        },
+        {
+          "word": "since",
+          "meaning": "từ khi",
+          "ipa": "/sɪns/",
+          "example": "I've lived here since 2020."
+        },
+        {
+          "word": "distraction",
+          "meaning": "sự phân tâm",
+          "ipa": "/dɪˈstrækʃən/",
+          "example": "Phones are a distraction."
+        },
+        {
+          "word": "recharge",
+          "meaning": "nạp lại năng lượng",
+          "ipa": "/ˌriːˈtʃɑːrdʒ/",
+          "example": "Sleep helps me recharge."
+        },
+        {
+          "word": "flexible",
+          "meaning": "linh hoạt",
+          "ipa": "/ˈfleksəbəl/",
+          "example": "My schedule is flexible."
+        },
+        {
+          "word": "pavement",
+          "meaning": "vỉa hè",
+          "ipa": "/ˈpeɪvmənt/",
+          "example": "Walk on the pavement."
+        },
+        {
+          "word": "encourage",
+          "meaning": "khuyến khích",
+          "ipa": "/ɪnˈkɜːrɪdʒ/",
+          "example": "Parents encourage their children."
+        },
+        {
+          "word": "take a long walk",
+          "meaning": "đi bộ quãng dài",
+          "ipa": "/teɪk ə lɔːŋ wɔːk/",
+          "example": "We take a long walk on Sundays."
+        },
+        {
+          "word": "think carefully about",
+          "meaning": "suy nghĩ kỹ về",
+          "ipa": "/θɪŋk ˈkerfəli əˈbaʊt/",
+          "example": "Think carefully about it."
+        },
+        {
+          "word": "feel at peace",
+          "meaning": "thấy bình yên",
+          "ipa": "/fiːl æt piːs/",
+          "example": "I feel at peace at home."
+        },
+        {
+          "word": "explain to myself",
+          "meaning": "tự lý giải",
+          "ipa": "/ɪkˈspleɪn tə maɪˈself/",
+          "example": "I explain to myself why."
+        },
+        {
+          "word": "be part of my routine",
+          "meaning": "là một phần thói quen",
+          "ipa": "/bi pɑːrt əv maɪ ruːˈtiːn/",
+          "example": "Reading is part of my routine."
+        },
+        {
+          "word": "free from distractions",
+          "meaning": "không bị phân tâm",
+          "ipa": "/friː frʌm dɪˈstrækʃənz/",
+          "example": "My desk is free from distractions."
+        },
+        {
+          "word": "stick with it",
+          "meaning": "duy trì việc đó",
+          "ipa": "/stɪk wɪð ɪt/",
+          "example": "It is hard, but stick with it."
+        },
+        {
+          "word": "for the most part",
+          "meaning": "phần lớn",
+          "ipa": "/fɔːr ðə moʊst pɑːrt/",
+          "example": "For the most part, I agree."
+        },
+        {
+          "word": "as often as I'd like",
+          "meaning": "thường xuyên như mong muốn",
+          "ipa": "/æz ˈɔːfən æz aɪd laɪk/",
+          "example": "I don't swim as often as I'd like."
+        },
+        {
+          "word": "well spent",
+          "meaning": "đáng giá",
+          "ipa": "/wel spent/",
+          "example": "The weekend was well spent."
+        }
+      ]
     }
   ]
 }
