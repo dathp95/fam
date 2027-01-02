@@ -16517,6 +16517,560 @@
           "example": "Store the files safely."
         }
       ]
+    },
+    {
+      "id": "designing-safer-bike-routes",
+      "kind": "static",
+      "title": "Designing-Safer-Bike-Routes",
+      "langId": "en",
+      "createdAt": 1798848646232,
+      "audioUrl": "lessons/voa/designing-safer-bike-routes.mp3",
+      "duration": 258.672,
+      "sentences": [
+        {
+          "id": "designing-safer-bike-routes-1",
+          "text": "Lisa works as a transportation planner for the city.",
+          "start": 0.0,
+          "end": 3.22,
+          "subs": {
+            "vi": "Lisa làm chuyên viên quy hoạch giao thông cho thành phố."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-2",
+          "text": "She designs bike-friendly routes through busy neighborhoods and quiet streets.",
+          "start": 4.01,
+          "end": 8.24,
+          "subs": {
+            "vi": "Cô thiết kế các tuyến đường thân thiện với xe đạp qua những khu phố đông đúc và những con đường yên tĩnh."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-3",
+          "text": "She studies traffic patterns and meets with local residents to understand their needs.",
+          "start": 9.03,
+          "end": 13.74,
+          "subs": {
+            "vi": "Cô nghiên cứu quy luật lưu thông và gặp gỡ người dân địa phương để hiểu nhu cầu của họ."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-4",
+          "text": "Her goal is to make cycling safer and more popular in the city.",
+          "start": 14.52,
+          "end": 18.47,
+          "subs": {
+            "vi": "Mục tiêu của cô là giúp việc đi xe đạp an toàn hơn và phổ biến hơn trong thành phố."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-5",
+          "text": "Last month, she completed plans for three new bike lanes that will connect parks to schools.",
+          "start": 19.25,
+          "end": 24.49,
+          "subs": {
+            "vi": "Tháng trước, cô hoàn thành kế hoạch cho ba làn đường xe đạp mới sẽ nối công viên với trường học."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-6",
+          "text": "Let's review the question.",
+          "start": 25.28,
+          "end": 27.16,
+          "subs": {
+            "vi": "Cùng ôn lại câu hỏi."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-7",
+          "text": "How do you usually get to work?",
+          "start": 27.94,
+          "end": 30.11,
+          "subs": {
+            "vi": "Bạn thường đi làm bằng gì?"
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-8",
+          "text": "I usually go to work by car.",
+          "start": 32.77,
+          "end": 35.08,
+          "subs": {
+            "vi": "Tôi thường đi làm bằng ô tô."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-9",
+          "text": "It is comfortable, especially when it rains.",
+          "start": 37.42,
+          "end": 40.6,
+          "subs": {
+            "vi": "Đi vậy thoải mái, nhất là khi trời mưa."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-10",
+          "text": "On the way, I often listen to English to practise.",
+          "start": 42.94,
+          "end": 46.31,
+          "subs": {
+            "vi": "Trên đường, tôi hay nghe tiếng Anh để luyện."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-11",
+          "text": "Did you ride a bike when you were a child?",
+          "start": 47.1,
+          "end": 49.53,
+          "subs": {
+            "vi": "Hồi nhỏ bạn có đi xe đạp không?"
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-12",
+          "text": "Yes, I did, quite often.",
+          "start": 52.19,
+          "end": 54.5,
+          "subs": {
+            "vi": "Có, khá thường xuyên."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-13",
+          "text": "I used to ride around my neighborhood with my friends.",
+          "start": 56.84,
+          "end": 60.23,
+          "subs": {
+            "vi": "Tôi từng hay đạp xe quanh xóm với bạn bè."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-14",
+          "text": "It gave us a sense of freedom.",
+          "start": 62.58,
+          "end": 64.94,
+          "subs": {
+            "vi": "Việc đó cho chúng tôi cảm giác tự do."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-15",
+          "text": "Why should cities encourage people to cycle?",
+          "start": 65.72,
+          "end": 68.54,
+          "subs": {
+            "vi": "Vì sao thành phố nên khuyến khích người dân đạp xe?"
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-16",
+          "text": "I think the main reason is that cycling is good for both people and the city.",
+          "start": 71.2,
+          "end": 76.12,
+          "subs": {
+            "vi": "Tôi nghĩ lý do chính là đạp xe tốt cho cả người dân lẫn thành phố."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-17",
+          "text": "People can get some exercise on their way to work.",
+          "start": 78.47,
+          "end": 81.65,
+          "subs": {
+            "vi": "Người ta có thể vận động ngay trên đường đi làm."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-18",
+          "text": "At the same time, more bikes may mean fewer cars on the road.",
+          "start": 83.99,
+          "end": 88.08,
+          "subs": {
+            "vi": "Đồng thời, nhiều xe đạp hơn có thể đồng nghĩa ít ô tô hơn trên đường."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-19",
+          "text": "For example, if students cycle to school, parents do not need to drive them.",
+          "start": 90.42,
+          "end": 95.47,
+          "subs": {
+            "vi": "Ví dụ, nếu học sinh đạp xe đi học, phụ huynh không cần chở."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-20",
+          "text": "This can reduce traffic during busy hours.",
+          "start": 97.82,
+          "end": 101.04,
+          "subs": {
+            "vi": "Điều này có thể giảm lưu lượng xe vào giờ cao điểm."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-21",
+          "text": "So it is a simple habit that can make a big difference.",
+          "start": 103.39,
+          "end": 107.11,
+          "subs": {
+            "vi": "Vì vậy đó là thói quen đơn giản có thể tạo khác biệt lớn."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-22",
+          "text": "How can cities make cycling safer?",
+          "start": 107.9,
+          "end": 110.5,
+          "subs": {
+            "vi": "Thành phố có thể làm gì để đạp xe an toàn hơn?"
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-23",
+          "text": "I believe there are several practical steps.",
+          "start": 113.16,
+          "end": 116.33,
+          "subs": {
+            "vi": "Tôi tin có vài bước thiết thực."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-24",
+          "text": "First, cities should build separate bike lanes.",
+          "start": 118.68,
+          "end": 121.92,
+          "subs": {
+            "vi": "Thứ nhất, nên làm làn xe đạp riêng."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-25",
+          "text": "This keeps cyclists away from cars and trucks.",
+          "start": 124.27,
+          "end": 127.54,
+          "subs": {
+            "vi": "Cách này giữ người đạp xe tránh xa ô tô và xe tải."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-26",
+          "text": "Second, planners should study traffic patterns before choosing a route.",
+          "start": 129.89,
+          "end": 134.31,
+          "subs": {
+            "vi": "Thứ hai, người quy hoạch nên nghiên cứu quy luật lưu thông trước khi chọn tuyến."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-27",
+          "text": "They should also meet with local residents to understand their needs.",
+          "start": 136.66,
+          "end": 141.15,
+          "subs": {
+            "vi": "Họ cũng nên gặp người dân địa phương để hiểu nhu cầu."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-28",
+          "text": "In this way, the new routes will be useful, not just nice on paper.",
+          "start": 143.5,
+          "end": 148.04,
+          "subs": {
+            "vi": "Như vậy các tuyến mới sẽ hữu dụng, không chỉ đẹp trên giấy."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-29",
+          "text": "Do you think bikes can replace cars?",
+          "start": 148.83,
+          "end": 151.21,
+          "subs": {
+            "vi": "Bạn có nghĩ xe đạp có thể thay thế ô tô không?"
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-30",
+          "text": "To some extent, yes, but not completely.",
+          "start": 153.87,
+          "end": 156.92,
+          "subs": {
+            "vi": "Ở mức nào đó thì có, nhưng không hoàn toàn."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-31",
+          "text": "Bikes are a great choice for short trips.",
+          "start": 159.27,
+          "end": 161.89,
+          "subs": {
+            "vi": "Xe đạp là lựa chọn tuyệt vời cho quãng ngắn."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-32",
+          "text": "They are cheap, and they are easy to park.",
+          "start": 164.24,
+          "end": 167.2,
+          "subs": {
+            "vi": "Chúng rẻ và dễ đỗ."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-33",
+          "text": "However, cars are still useful for long journeys or bad weather.",
+          "start": 169.54,
+          "end": 173.7,
+          "subs": {
+            "vi": "Tuy nhiên, ô tô vẫn hữu ích cho đường xa hoặc khi thời tiết xấu."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-34",
+          "text": "In my case, I work in the automotive industry, so I can see the value of both.",
+          "start": 176.05,
+          "end": 181.62,
+          "subs": {
+            "vi": "Với tôi, vì làm trong ngành ô tô, tôi thấy giá trị của cả hai."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-35",
+          "text": "I think the best cities give people more than one option.",
+          "start": 183.97,
+          "end": 187.7,
+          "subs": {
+            "vi": "Tôi nghĩ thành phố tốt nhất là nơi cho người dân nhiều hơn một lựa chọn."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-36",
+          "text": "Part 2: Describe a road trip you enjoy taking.",
+          "start": 190.04,
+          "end": 193.79,
+          "subs": {
+            "vi": "Bài nói Part 2: Hãy miêu tả một chuyến đi bằng ô tô mà bạn thích."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-37",
+          "text": "You should say where you go, who you go with, what you do, and why you enjoy it.",
+          "start": 196.14,
+          "end": 201.28,
+          "subs": {
+            "vi": "Bạn nên nói đi đâu, đi với ai, làm gì và vì sao thích."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-38",
+          "text": "Well, I'd like to talk about short road trips with my wife.",
+          "start": 203.63,
+          "end": 207.21,
+          "subs": {
+            "vi": "À, tôi muốn kể về những chuyến đi ngắn bằng ô tô cùng vợ."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-39",
+          "text": "Every now and then, we drive out of the city at the weekend.",
+          "start": 209.56,
+          "end": 213.31,
+          "subs": {
+            "vi": "Thỉnh thoảng, cuối tuần chúng tôi lái xe ra khỏi thành phố."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-40",
+          "text": "We usually set off early to avoid heavy traffic.",
+          "start": 215.66,
+          "end": 219.24,
+          "subs": {
+            "vi": "Chúng tôi thường đi sớm để tránh đông xe."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-41",
+          "text": "On the way, we listen to music and talk about our week.",
+          "start": 221.59,
+          "end": 225.43,
+          "subs": {
+            "vi": "Trên đường, chúng tôi nghe nhạc và kể chuyện trong tuần."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-42",
+          "text": "When we find a quiet place, we stop and enjoy the fresh air.",
+          "start": 227.78,
+          "end": 232.01,
+          "subs": {
+            "vi": "Gặp chỗ yên tĩnh, chúng tôi dừng lại và tận hưởng không khí trong lành."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-43",
+          "text": "Sometimes we try local food along the way.",
+          "start": 234.36,
+          "end": 237.79,
+          "subs": {
+            "vi": "Đôi khi chúng tôi thử món địa phương dọc đường."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-44",
+          "text": "As a test engineer, I also notice how the car feels on different roads.",
+          "start": 240.14,
+          "end": 245.12,
+          "subs": {
+            "vi": "Là kỹ sư kiểm thử, tôi cũng để ý cảm giác xe trên những loại đường khác nhau."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-45",
+          "text": "The main reason I enjoy it is that it helps me clear my mind.",
+          "start": 247.46,
+          "end": 251.76,
+          "subs": {
+            "vi": "Lý do chính tôi thích là nó giúp đầu óc thư thái."
+          }
+        },
+        {
+          "id": "designing-safer-bike-routes-46",
+          "text": "So, these trips are simple, but they are really worth it.",
+          "start": 254.11,
+          "end": 257.89,
+          "subs": {
+            "vi": "Vậy nên những chuyến đi này giản dị nhưng rất đáng."
+          }
+        }
+      ],
+      "level": "A2",
+      "source": {
+        "name": "Nguồn tham khảo",
+        "url": "https://duolingo.goarno.io/questions/fad64673-4285-43cf-b1f7-b1c14872d8b9?difficulty=A2.B1&solved=unsolved&sort=most_solvers&page=0&returnPage=0",
+        "license": "Chỉ để tham khảo, không phải public domain"
+      },
+      "folder": "DET READING",
+      "vocab": [
+        {
+          "word": "transportation",
+          "meaning": "giao thông vận tải",
+          "ipa": "/ˌtrænspərˈteɪʃən/",
+          "example": "Public transportation is cheap."
+        },
+        {
+          "word": "planner",
+          "meaning": "người quy hoạch",
+          "ipa": "/ˈplænər/",
+          "example": "She is a city planner."
+        },
+        {
+          "word": "design",
+          "meaning": "thiết kế",
+          "ipa": "/dɪˈzaɪn/",
+          "example": "They design new roads."
+        },
+        {
+          "word": "bike-friendly",
+          "meaning": "thân thiện với xe đạp",
+          "ipa": "/ˈbaɪk ˌfrendli/",
+          "example": "It is a bike-friendly city."
+        },
+        {
+          "word": "route",
+          "meaning": "tuyến đường",
+          "ipa": "/ruːt/",
+          "example": "This route is shorter."
+        },
+        {
+          "word": "busy",
+          "meaning": "đông đúc",
+          "ipa": "/ˈbɪzi/",
+          "example": "The street is busy."
+        },
+        {
+          "word": "neighborhood",
+          "meaning": "khu phố",
+          "ipa": "/ˈneɪbərhʊd/",
+          "example": "Our neighborhood is quiet."
+        },
+        {
+          "word": "quiet",
+          "meaning": "yên tĩnh",
+          "ipa": "/ˈkwaɪət/",
+          "example": "I like quiet streets."
+        },
+        {
+          "word": "study",
+          "meaning": "nghiên cứu",
+          "ipa": "/ˈstʌdi/",
+          "example": "He studies traffic data."
+        },
+        {
+          "word": "traffic",
+          "meaning": "giao thông",
+          "ipa": "/ˈtræfɪk/",
+          "example": "Traffic is heavy today."
+        },
+        {
+          "word": "pattern",
+          "meaning": "quy luật, mô hình",
+          "ipa": "/ˈpætərn/",
+          "example": "We noticed a pattern."
+        },
+        {
+          "word": "local",
+          "meaning": "địa phương",
+          "ipa": "/ˈloʊkəl/",
+          "example": "I buy local food."
+        },
+        {
+          "word": "resident",
+          "meaning": "cư dân",
+          "ipa": "/ˈrezɪdənt/",
+          "example": "Residents want more parks."
+        },
+        {
+          "word": "need",
+          "meaning": "nhu cầu",
+          "ipa": "/niːd/",
+          "example": "We understand their needs."
+        },
+        {
+          "word": "goal",
+          "meaning": "mục tiêu",
+          "ipa": "/ɡoʊl/",
+          "example": "My goal is clear."
+        },
+        {
+          "word": "cycling",
+          "meaning": "việc đạp xe",
+          "ipa": "/ˈsaɪklɪŋ/",
+          "example": "Cycling is good exercise."
+        },
+        {
+          "word": "popular",
+          "meaning": "phổ biến",
+          "ipa": "/ˈpɑːpjələr/",
+          "example": "This app is popular."
+        },
+        {
+          "word": "lane",
+          "meaning": "làn đường",
+          "ipa": "/leɪn/",
+          "example": "Use the bike lane."
+        },
+        {
+          "word": "connect",
+          "meaning": "kết nối",
+          "ipa": "/kəˈnekt/",
+          "example": "The bridge connects two areas."
+        },
+        {
+          "word": "complete",
+          "meaning": "hoàn thành",
+          "ipa": "/kəmˈpliːt/",
+          "example": "I completed the plan."
+        }
+      ]
     }
   ]
 }
